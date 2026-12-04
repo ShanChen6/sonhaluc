@@ -28,6 +28,13 @@ Nền tảng phát hành: **web, responsive** (máy tính, máy tính bảng, đ
 | [Đặc tả cơ chế chiến đấu](docs/implementation/combat-spec.md) | Công thức, hằng số tạm tính, quy tắc Sĩ khí / Lương thảo / Độ bền |
 | [Quy trình nội dung](docs/implementation/content-pipeline.md) | Chuyển GDD & kịch bản thành dữ liệu game, kiểm kê nội dung |
 | [Quy trình Git & phát hành](docs/implementation/git-workflow.md) | Nhánh `main` / `develop`, quy ước commit, build & deploy |
+| [Đặc tả AI địch](docs/implementation/ai-spec.md) | Hành vi, chấm điểm nước đi, độ khó, cách AI hiểu thủy triều và mai phục |
+| [UI/UX & luồng màn hình](docs/implementation/ui-ux.md) | Bản đồ màn hình, luồng một lượt, dự báo giao tranh, hội thoại, cài đặt, tiếp cận |
+| [Quy trình test](docs/implementation/test-process.md) | Ba tầng kiểm tra, nơi đặt test, test cho mỗi chương, smoke test trình duyệt |
+| [Nhật ký quyết định](docs/implementation/decisions.md) | Những gì Shan đã chốt, mới nhất ở trên |
+| [Câu hỏi còn mở](docs/implementation/open-questions.md) | Việc chưa chốt và đề xuất hiện tại |
+
+Hướng dẫn cho AI làm việc trong repo: [AGENTS.md](AGENTS.md).
 
 ## Trạng thái
 

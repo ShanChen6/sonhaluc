@@ -150,6 +150,8 @@ interface ChapterDef {
   };
   dialogues: { pre?: string; post?: string; supportsUnlocked: string[] };  // Ghi chú hội thoại / Support
   turnLimit?: number;
+  enemies: EnemyPlacement[];           // vị trí, cấp, hành vi AI (xem ai-spec.md)
+  reinforcements: { turn: number; units: EnemyPlacement[] }[];
 }
 ```
 
