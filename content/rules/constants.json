@@ -1,0 +1,43 @@
+{
+  "$comment": "Hằng số tạm (combat-spec.md). Cân bằng ở M6; đổi số ở đây, không sửa code.",
+  "hit": { "min": 5, "max": 100, "dexMult": 2, "avoidSpdMult": 2 },
+  "crit": { "mult": 3 },
+  "followUpSpdGap": 4,
+  "effectiveMult": 1.5,
+  "triangle": { "damage": 1, "hit": 15 },
+  "rangedPenalty": { "hit": 20, "narrowTerrainTags": ["narrow"] },
+  "brokenWeapon": { "mightMult": 0.5, "hitMult": 0.5 },
+  "morale": {
+    "start": 50,
+    "low": 30,
+    "high": 70,
+    "lowMult": 0.9,
+    "highMult": 1.1,
+    "lowHitPenalty": 10,
+    "events": {
+      "defeatCommander": 10,
+      "captureKeyPoint": 8,
+      "commandOrSupportRankUp": 5,
+      "defeatUnit": 2,
+      "keyUnitLost": -15,
+      "depotLost": -10,
+      "fortificationLost": -8,
+      "unitLost": -4,
+      "outOfSupply": -5
+    }
+  },
+  "supply": {
+    "upkeep": { "foot": 1, "cavalry": 2, "heavy": 2, "boat-light": 2, "boat-heavy": 2, "amphibious": 2, "siege": 3 },
+    "outOfSupplyPenaltyPerTurn": 1,
+    "outOfSupplyPenaltyMax": 3
+  },
+  "ai": {
+    "damage": 1,
+    "kill": 40,
+    "priority": 10,
+    "risk": 0.5,
+    "riskBoss": 0.2,
+    "terrain": 2,
+    "goal": 5
+  }
+}

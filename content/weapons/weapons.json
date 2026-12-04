@@ -1,0 +1,12 @@
+{
+  "$comment": "Vũ khí cơ bản cho trận thử M1. Số tạm.",
+  "weapons": [
+    { "id": "kiem-sat", "name": "Kiếm sắt", "type": "sword", "might": 5, "hit": 90, "crit": 0, "range": [1, 1], "durability": 40, "durabilityCostPerUse": 1 },
+    { "id": "giao-sat", "name": "Giáo sắt", "type": "spear", "might": 6, "hit": 80, "crit": 0, "range": [1, 1], "durability": 40, "durabilityCostPerUse": 1 },
+    { "id": "giao-ky", "name": "Giáo kỵ", "type": "spear", "might": 6, "hit": 80, "crit": 0, "range": [1, 1], "durability": 40, "durabilityCostPerUse": 1 },
+    { "id": "dao-phu", "name": "Đao phủ việt", "type": "axe", "might": 8, "hit": 70, "crit": 0, "range": [1, 1], "durability": 40, "durabilityCostPerUse": 1 },
+    { "id": "cung-go", "name": "Cung gỗ", "type": "bow", "might": 5, "hit": 85, "crit": 0, "range": [2, 2], "durability": 35, "durabilityCostPerUse": 1 },
+    { "id": "no-cung", "name": "Nỏ", "type": "crossbow", "might": 7, "hit": 75, "crit": 5, "range": [1, 2], "durability": 25, "durabilityCostPerUse": 1 },
+    { "id": "quat-lenh", "name": "Quạt lệnh", "type": "staff", "might": 3, "hit": 95, "crit": 5, "range": [1, 1], "durability": 50, "durabilityCostPerUse": 1 }
+  ]
+}

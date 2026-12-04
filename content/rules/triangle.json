@@ -1,0 +1,11 @@
+{
+  "$comment": "Vòng khắc chế (combat-spec.md): mỗi cặp [bên lợi thế, bên bất lợi].",
+  "pairs": [
+    ["spear", "cavalry"],
+    ["cavalry", "blade"],
+    ["blade", "spear"],
+    ["boat-light", "boat-transport"],
+    ["boat-transport", "boat-war"],
+    ["boat-war", "boat-light"]
+  ]
+}

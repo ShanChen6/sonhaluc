@@ -1,0 +1,15 @@
+{
+  "$comment": "Địa hình cơ bản cho M1. moveCost null = không đi được. Số tạm.",
+  "terrain": [
+    { "id": "plain", "name": "Đồng bằng", "moveCost": { "foot": 1, "cavalry": 1, "heavy": 1, "boat-light": null, "boat-heavy": null, "amphibious": 1 }, "avoid": 0, "defBonus": 0, "tags": [] },
+    { "id": "road", "name": "Đường cái", "moveCost": { "foot": 1, "cavalry": 1, "heavy": 1, "boat-light": null, "boat-heavy": null, "amphibious": 1 }, "avoid": 0, "defBonus": 0, "tags": [] },
+    { "id": "forest", "name": "Rừng", "moveCost": { "foot": 2, "cavalry": 3, "heavy": 2, "boat-light": null, "boat-heavy": null, "amphibious": 2 }, "avoid": 20, "defBonus": 1, "tags": ["narrow"] },
+    { "id": "hill", "name": "Gò đồi", "moveCost": { "foot": 2, "cavalry": 3, "heavy": 3, "boat-light": null, "boat-heavy": null, "amphibious": 2 }, "avoid": 15, "defBonus": 1, "supplyCostMult": 1.5, "tags": ["high-ground"] },
+    { "id": "mountain", "name": "Núi đá", "moveCost": { "foot": 3, "cavalry": null, "heavy": null, "boat-light": null, "boat-heavy": null, "amphibious": null }, "avoid": 30, "defBonus": 2, "supplyCostMult": 1.5, "tags": ["high-ground"] },
+    { "id": "swamp", "name": "Đầm lầy", "moveCost": { "foot": 2, "cavalry": 4, "heavy": 3, "boat-light": 2, "boat-heavy": null, "amphibious": 1 }, "avoid": 10, "defBonus": 0, "tags": ["narrow", "heavy-terrain"] },
+    { "id": "shallow-water", "name": "Nước nông", "moveCost": { "foot": 3, "cavalry": null, "heavy": null, "boat-light": 1, "boat-heavy": 2, "amphibious": 1 }, "avoid": 0, "defBonus": 0, "tags": ["water", "heavy-terrain"] },
+    { "id": "river", "name": "Sông sâu", "moveCost": { "foot": null, "cavalry": null, "heavy": null, "boat-light": 1, "boat-heavy": 1, "amphibious": 2 }, "avoid": 0, "defBonus": 0, "tags": ["water"] },
+    { "id": "village", "name": "Làng", "moveCost": { "foot": 1, "cavalry": 1, "heavy": 1, "boat-light": null, "boat-heavy": null, "amphibious": 1 }, "avoid": 10, "defBonus": 1, "heal": 5, "tags": ["village"] },
+    { "id": "fort", "name": "Đồn lũy", "moveCost": { "foot": 1, "cavalry": 2, "heavy": 1, "boat-light": null, "boat-heavy": null, "amphibious": 1 }, "avoid": 20, "defBonus": 2, "heal": 10, "tags": ["fortification"] }
+  ]
+}

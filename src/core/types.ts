@@ -1,0 +1,131 @@
+// Kiểu dữ liệu dùng chung của luật chơi. Bám docs/implementation/data-model.md.
+
+export type StatKey = "hp" | "atk" | "def" | "res" | "dex" | "spd" | "lck" | "mov";
+export type Stats = Record<StatKey, number>;
+
+export type Archetype = "lord" | "vanguard" | "flanker" | "wall" | "tactician" | "support" | "ranged" | "siege";
+
+export type MoveType = "foot" | "cavalry" | "heavy" | "boat-light" | "boat-heavy" | "amphibious";
+
+export type WeaponType =
+  | "sword"
+  | "spear"
+  | "axe"
+  | "bow"
+  | "crossbow"
+  | "boat-light"
+  | "boat-war"
+  | "boat-transport"
+  | "siege"
+  | "firearm"
+  | "staff";
+
+/** Nhóm trong vòng khắc chế (content/rules/triangle.json). */
+export type TriangleClass = "spear" | "cavalry" | "blade" | "boat-light" | "boat-transport" | "boat-war";
+
+export type TerrainTag = "water" | "high-ground" | "fortification" | "hidden" | "village" | "depot" | "narrow" | "heavy-terrain";
+
+export interface TerrainDef {
+  id: string;
+  name: string;
+  moveCost: Partial<Record<MoveType, number | null>>;
+  avoid: number;
+  defBonus: number;
+  heal?: number;
+  supplyCostMult?: number;
+  tags: TerrainTag[];
+}
+
+export interface WeaponDef {
+  id: string;
+  name: string;
+  type: WeaponType;
+  might: number;
+  hit: number;
+  crit: number;
+  range: [number, number];
+  durability: number;
+  durabilityCostPerUse: number;
+  effectiveAgainst?: ("fortification" | "boat-heavy" | "cavalry")[];
+}
+
+export type Faction = "player" | "enemy";
+
+export type Behavior = "charge" | "hold" | "guard-area" | "in-range";
+
+export interface UnitState {
+  id: string;
+  name: string;
+  /** Chữ viết tắt trên bàn cờ (hình tạm). */
+  label?: string;
+  faction: Faction;
+  archetypes: Archetype[];
+  moveType: MoveType;
+  stats: Stats;
+  hp: number;
+  weapon: WeaponDef;
+  /** Độ bền còn lại của vũ khí đang cầm; 0 = gãy. */
+  durability: number;
+  pos: [number, number];
+  acted: boolean;
+  /** Gục thì thua (chủ tướng, quân sư). */
+  isProtected?: boolean;
+  isBoss?: boolean;
+  isAvatar?: boolean;
+  /** Hành vi AI (chỉ phe địch). */
+  behavior?: Behavior;
+  /** Vùng kích hoạt của `guard-area`. */
+  guardArea?: [number, number][];
+  /** Đã kích hoạt (guard-area bị chạm, hoặc bị đánh). */
+  triggered?: boolean;
+}
+
+export interface Grid {
+  width: number;
+  height: number;
+  /** id địa hình theo hàng: tiles[y * width + x]. */
+  tiles: string[];
+}
+
+export interface Rules {
+  hit: { min: number; max: number; dexMult: number; avoidSpdMult: number };
+  crit: { mult: number };
+  followUpSpdGap: number;
+  effectiveMult: number;
+  triangle: { damage: number; hit: number };
+  rangedPenalty: { hit: number; narrowTerrainTags: TerrainTag[] };
+  brokenWeapon: { mightMult: number; hitMult: number };
+  morale: {
+    start: number;
+    low: number;
+    high: number;
+    lowMult: number;
+    highMult: number;
+    lowHitPenalty: number;
+    events: Record<MoraleEvent, number>;
+  };
+  supply: {
+    upkeep: Record<MoveType | "siege", number>;
+    outOfSupplyPenaltyPerTurn: number;
+    outOfSupplyPenaltyMax: number;
+  };
+  ai: { damage: number; kill: number; priority: number; risk: number; riskBoss: number; terrain: number; goal: number };
+}
+
+export type MoraleEvent =
+  | "defeatCommander"
+  | "captureKeyPoint"
+  | "commandOrSupportRankUp"
+  | "defeatUnit"
+  | "keyUnitLost"
+  | "depotLost"
+  | "fortificationLost"
+  | "unitLost"
+  | "outOfSupply";
+
+/** Mọi thứ luật chơi cần đọc mà không nằm trong trạng thái trận. */
+export interface RuleSet {
+  rules: Rules;
+  terrain: Record<string, TerrainDef>;
+  triangle: [TriangleClass, TriangleClass][];
+}

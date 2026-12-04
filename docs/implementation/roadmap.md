@@ -23,21 +23,24 @@ Lộ trình chia theo mốc (milestone). Mỗi mốc có **đầu ra kiểm ch�
 - [x] Chốt công nghệ: **Next.js + React + Tailwind + PixiJS 8**, giống Cờ Lau (xem [architecture.md](architecture.md)).
 - [x] Khởi tạo project Next.js 16 + pnpm, theo cấu hình của Cờ Lau (ESLint chặn import vào `src/core`, knip, `node:test` qua tsx, Playwright). RNG có seed ở `src/core/rng.ts`.
 - [x] CI: `pnpm check` + build + smoke test trên mỗi push vào `develop`/`main` và mỗi PR (`.github/workflows/ci.yml`).
-- [ ] Nối Vercel (preview cho `develop`, production cho `main`): Shan làm trên tài khoản Vercel, region `sin1` đã đặt trong `vercel.json`.
+- [x] Nối Vercel (preview cho `develop`, production cho `main`), region `sin1` trong `vercel.json`.
 
 **Hoàn thành khi:** `pnpm check` và `pnpm build` chạy xanh trên CI, trang landing deploy được lên Vercel.
 
 ## M1 — Lõi chiến đấu
 
-- [ ] Canvas co giãn theo màn hình, camera kéo/zoom, `InputAdapter` cho chuột/cảm ứng/bàn phím.
-- [ ] Lưới ô vuông, loại địa hình, chi phí di chuyển theo nhóm di chuyển (bộ, kỵ, thủy, bay/đặc biệt).
-- [ ] Tìm đường & vùng di chuyển (BFS/Dijkstra theo chi phí), vùng tấn công.
-- [ ] Vòng lặp lượt: Lượt ta → Lượt địch → (Lượt bên thứ ba) → sự kiện đầu lượt.
-- [ ] Giao tranh: Hit / Crit / BaseDmg / FinalDmg / Follow-up theo [combat-spec.md](combat-spec.md).
-- [ ] Vòng khắc chế (bộ binh, thủy quân, công sự).
-- [ ] Sĩ khí, Lương thảo, Độ bền vũ khí ở mức cơ bản.
-- [ ] AI địch cơ bản: tấn công mục tiêu tốt nhất trong tầm, giữ chốt, đứng yên chờ kích hoạt.
+- [x] Canvas co giãn theo màn hình (PixiJS 8, `src/app/game/stage/BattleStage.tsx`); chạm/nhấp chọn ô, Esc để hủy.
+- [ ] Camera kéo/zoom và `InputAdapter` đầy đủ (bàn phím di con trỏ): làm khi bản đồ lớn hơn màn hình (M2).
+- [x] Lưới ô vuông, loại địa hình, chi phí di chuyển theo nhóm di chuyển (`content/terrain/terrain.json`, `src/core/grid`).
+- [x] Tìm đường & vùng di chuyển (Dijkstra theo chi phí), vùng tấn công.
+- [x] Vòng lặp lượt: Lượt ta → Lượt địch → sự kiện đầu lượt (hồi máu, Lương thảo). Mọi thay đổi qua `Command`, phát lại được. Lượt bên thứ ba để sau.
+- [x] Giao tranh: Hit / Crit / BaseDmg / FinalDmg / Follow-up theo [combat-spec.md](combat-spec.md); hằng số đọc từ `content/rules/constants.json`.
+- [x] Vòng khắc chế bộ binh và thủy quân (`content/rules/triangle.json`). Đòn công sự nhân hệ số qua `effectiveAgainst`; HP công sự làm ở M2.
+- [x] Sĩ khí, Lương thảo, Độ bền vũ khí ở mức cơ bản.
+- [x] AI địch cơ bản theo [ai-spec.md](ai-spec.md): chấm điểm nước đi, hành vi `charge`, `hold`, `guard-area`, `in-range`. Phối hợp (độ khó Khó) để sau.
 - [x] Bộ RNG có seed để tái lập trận đấu và viết test (làm sớm ở M0).
+
+**Trạng thái (05/12/2026):** trận thử ở `/game` chơi được tới thắng hoặc thua; 45 test lõi và smoke test bàn cờ xanh.
 
 **Hoàn thành khi:** chơi được một trận test thắng/thua; công thức có unit test bao phủ các ca biên (clamp 5–100, Follow-up ngưỡng 4, Sĩ khí < 30 / ≥ 70).
 

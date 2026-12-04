@@ -1,0 +1,410 @@
+"use client";
+
+// Màn trận: giữ BattleState, chuyển thao tác người chơi thành Command (ui-ux.md mục 2), chạy lượt địch
+// bằng AI từng bước để người chơi theo kịp. Bàn cờ PixiJS chỉ vẽ; HUD và menu là React.
+
+import dynamic from "next/dynamic";
+import { useCallback, useEffect, useMemo, useState } from "react";
+import { nextEnemyCommand } from "@/core/ai/ai";
+import { forecast, moraleTier, type Forecast } from "@/core/combat/combat";
+import { posKey, terrainAt, unKey, type Pos } from "@/core/grid/grid";
+import { attackTiles, inRange, reachable } from "@/core/grid/pathfinding";
+import { alive, applyCommand, combatContext, type BattleEvent, type BattleSetup, type BattleState, type Command } from "@/core/turn/battle";
+import type { UnitState } from "@/core/types";
+import type { StageView } from "@/app/game/stage/BattleStage";
+
+const BattleStage = dynamic(() => import("@/app/game/stage/BattleStage"), {
+  ssr: false,
+  loading: () => <div className="flex h-full items-center justify-center text-dam">Đang trải bàn cờ…</div>,
+});
+
+type Mode =
+  | { k: "idle" }
+  | { k: "selected"; id: string }
+  | { k: "moved"; id: string; to: Pos }
+  | { k: "target"; id: string; to: Pos }
+  | { k: "forecast"; id: string; to: Pos; targetId: string };
+
+interface Props {
+  setup: BattleSetup;
+  initial: () => BattleState;
+  title: string;
+}
+
+const SPEEDS = [
+  { label: "×1", ms: 450 },
+  { label: "×2", ms: 200 },
+  { label: "×4", ms: 60 },
+] as const;
+
+function describe(e: BattleEvent, s: BattleState): string | null {
+  const name = (id: string) => s.units.find((u) => u.id === id)?.name ?? id;
+  switch (e.type) {
+    case "turn-start":
+      return `Lượt ${e.turn} · ${e.faction === "player" ? "Phe ta" : "Phe địch"}`;
+    case "combat": {
+      const parts = e.result.strikes.map((st) => {
+        const who = name(st.by === "attacker" ? e.attackerId : e.defenderId);
+        return st.hit ? `${who} ${st.crit ? "chí mạng" : "trúng"} ${st.damage}` : `${who} trượt`;
+      });
+      return `${name(e.attackerId)} đánh ${name(e.defenderId)}: ${parts.join(", ")}`;
+    }
+    case "defeated":
+      return `${name(e.unitId)} gục`;
+    case "supply":
+      return e.starved ? `Hết Lương thảo: toàn quân suy yếu` : `Lương thảo −${e.cost} (còn ${e.remaining})`;
+    case "heal":
+      return `${name(e.unitId)} hồi ${e.amount} HP`;
+    case "outcome":
+      return e.outcome === "victory" ? "Thắng trận" : e.outcome === "defeat" ? "Thua trận" : null;
+    default:
+      return null;
+  }
+}
+
+export default function BattleScreen({ setup, initial, title }: Props) {
+  const [state, setState] = useState<BattleState>(initial);
+  const [mode, setMode] = useState<Mode>({ k: "idle" });
+  const [inspect, setInspect] = useState<Pos | null>(null);
+  const [showDanger, setShowDanger] = useState(false);
+  const [speed, setSpeed] = useState(0);
+  const [log, setLog] = useState<string[]>(["Lượt 1 · Phe ta"]);
+  const [confirmEnd, setConfirmEnd] = useState(false);
+
+  const ctx = useMemo(() => combatContext(setup, state), [setup, state]);
+  const unitAt = useCallback((p: Pos) => alive(state).find((u) => u.pos[0] === p[0] && u.pos[1] === p[1]), [state]);
+
+  const run = useCallback(
+    (cmd: Command) => {
+      const { state: next, events } = applyCommand(setup, state, cmd);
+      const lines = events.map((e) => describe(e, next)).filter((x): x is string => !!x);
+      setState(next);
+      if (lines.length) setLog((l) => [...lines.reverse(), ...l].slice(0, 30));
+    },
+    [setup, state],
+  );
+
+  // Lượt địch: AI ra từng lệnh một, cách nhau theo tốc độ đã chọn.
+  useEffect(() => {
+    if (state.phase !== "enemy" || state.outcome !== "ongoing") return;
+    const t = setTimeout(() => run(nextEnemyCommand(setup, state)), SPEEDS[speed]!.ms);
+    return () => clearTimeout(t);
+  }, [state, setup, run, speed]);
+
+  const selected = mode.k === "idle" ? undefined : state.units.find((u) => u.id === mode.id);
+  const reach = useMemo(() => (selected && mode.k === "selected" ? reachable(setup.grid, setup.set, state.units, selected) : undefined), [selected, mode.k, setup, state.units]);
+  const standPos: Pos | undefined = mode.k === "moved" || mode.k === "target" || mode.k === "forecast" ? mode.to : undefined;
+
+  const targetsFrom = useCallback(
+    (u: UnitState, from: Pos) => alive(state, u.faction === "player" ? "enemy" : "player").filter((e) => inRange(from, e.pos, u.weapon.range)),
+    [state],
+  );
+
+  const inspectUnit = inspect ? unitAt(inspect) : undefined;
+  const enemyReach = useMemo(() => {
+    if (!inspectUnit || inspectUnit.faction !== "enemy") return undefined;
+    const r = reachable(setup.grid, setup.set, state.units, inspectUnit);
+    const at = attackTiles(setup.grid, r, inspectUnit.weapon.range);
+    return { move: new Set(r.cost.keys()), attack: at };
+  }, [inspectUnit, setup, state.units]);
+
+  const danger = useMemo(() => {
+    if (!showDanger) return undefined;
+    const out = new Set<number>();
+    for (const e of alive(state, "enemy")) {
+      const r = reachable(setup.grid, setup.set, state.units, e);
+      for (const k of attackTiles(setup.grid, r, e.weapon.range)) out.add(k);
+    }
+    return out;
+  }, [showDanger, setup, state]);
+
+  const view: StageView = useMemo(() => {
+    const v: StageView = { grid: setup.grid, units: state.units, dangerTiles: danger, cursor: inspect ?? undefined, phase: state.phase };
+    if (selected && reach) {
+      v.selectedId = selected.id;
+      v.moveTiles = new Set(reach.cost.keys());
+      const at = attackTiles(setup.grid, reach, selected.weapon.range);
+      for (const k of v.moveTiles) at.delete(k);
+      v.attackTiles = at;
+    } else if (selected && standPos) {
+      v.selectedId = selected.id;
+      v.previewPos = standPos;
+      if (mode.k !== "moved") v.targetIds = new Set(targetsFrom(selected, standPos).map((t) => t.id));
+    } else if (enemyReach) {
+      v.moveTiles = undefined;
+      v.attackTiles = new Set([...enemyReach.attack, ...enemyReach.move]);
+    }
+    return v;
+  }, [setup.grid, state.units, state.phase, danger, inspect, selected, reach, standPos, mode.k, targetsFrom, enemyReach]);
+
+  const fc: Forecast | undefined = useMemo(() => {
+    if (mode.k !== "forecast" || !selected) return undefined;
+    const t = state.units.find((u) => u.id === mode.targetId);
+    return t ? forecast(ctx, selected, mode.to, t) : undefined;
+  }, [mode, selected, state.units, ctx]);
+
+  const playerTurn = state.phase === "player" && state.outcome === "ongoing";
+
+  const onTile = useCallback(
+    (x: number, y: number) => {
+      const p: Pos = [x, y];
+      setInspect(p);
+      setConfirmEnd(false);
+      if (!playerTurn) return;
+      const who = unitAt(p);
+      const freshOwn = who && who.faction === "player" && !who.acted ? who : undefined;
+
+      if (mode.k === "idle") {
+        if (freshOwn) setMode({ k: "selected", id: freshOwn.id });
+        return;
+      }
+      const me = state.units.find((u) => u.id === mode.id)!;
+
+      if (mode.k === "selected") {
+        const r = reachable(setup.grid, setup.set, state.units, me);
+        if (r.cost.has(posKey(p))) return setMode({ k: "moved", id: me.id, to: p });
+        if (who && who.faction === "enemy") {
+          // Chạm thẳng vào địch: chọn ô đứng gần nhất đánh tới được.
+          const stands = [...r.cost.entries()].filter(([k]) => inRange(unKey(k), who.pos, me.weapon.range)).sort((a, b) => a[1] - b[1] || a[0] - b[0]);
+          const best = stands[0];
+          if (best) return setMode({ k: "forecast", id: me.id, to: unKey(best[0]), targetId: who.id });
+        }
+        if (freshOwn) return setMode({ k: "selected", id: freshOwn.id });
+        return setMode({ k: "idle" });
+      }
+
+      const to = mode.to;
+      const canHit = who && who.faction === "enemy" && inRange(to, who.pos, me.weapon.range);
+      if (mode.k === "forecast" && who && who.id === mode.targetId) {
+        run({ type: "act", unitId: me.id, to, action: { kind: "attack", targetId: who.id } });
+        return setMode({ k: "idle" });
+      }
+      if (canHit) return setMode({ k: "forecast", id: me.id, to, targetId: who.id });
+      if (mode.k === "moved") {
+        const r = reachable(setup.grid, setup.set, state.units, me);
+        if (r.cost.has(posKey(p))) return setMode({ k: "moved", id: me.id, to: p });
+        return setMode({ k: "selected", id: me.id });
+      }
+      setMode({ k: "moved", id: me.id, to });
+    },
+    [playerTurn, unitAt, mode, state.units, setup, run],
+  );
+
+  const cancel = useCallback(() => {
+    setMode((m) => (m.k === "forecast" || m.k === "target" ? { k: "moved", id: m.id, to: m.to } : m.k === "moved" ? { k: "selected", id: m.id } : { k: "idle" }));
+  }, []);
+
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") cancel();
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [cancel]);
+
+  const endTurn = () => {
+    const pending = alive(state, "player").some((u) => !u.acted);
+    if (pending && !confirmEnd) return setConfirmEnd(true);
+    setConfirmEnd(false);
+    setMode({ k: "idle" });
+    run({ type: "end-turn" });
+  };
+
+  const restart = () => {
+    setState(initial());
+    setMode({ k: "idle" });
+    setInspect(null);
+    setLog(["Lượt 1 · Phe ta"]);
+  };
+
+  const info = (selected && mode.k !== "idle" ? selected : inspectUnit) ?? undefined;
+  const tile = inspect ? terrainAt(setup.grid, setup.set, inspect[0], inspect[1]) : undefined;
+  const targets = selected && standPos ? targetsFrom(selected, standPos) : [];
+
+  return (
+    <div className="flex min-h-dvh flex-col lg:h-dvh lg:flex-row">
+      <section
+        className="relative max-h-[70dvh] w-full flex-none aspect-(--board) lg:max-h-none lg:flex-1 lg:aspect-auto"
+        style={{ "--board": `${setup.grid.width} / ${setup.grid.height}` } as React.CSSProperties}
+      >
+        <BattleStage view={view} onTile={onTile} />
+        {state.phase === "enemy" && state.outcome === "ongoing" && (
+          <div className="pointer-events-none absolute top-2 left-1/2 -translate-x-1/2 rounded bg-son px-3 py-1 text-sm text-giay">Lượt địch…</div>
+        )}
+      </section>
+
+      <aside className="flex flex-col gap-3 border-t border-dam/30 bg-giay p-3 text-base lg:w-96 lg:overflow-y-auto lg:border-t-0 lg:border-l">
+        <header className="flex items-baseline justify-between gap-2">
+          <h1 className="text-lg font-bold text-son">{title}</h1>
+          <span data-testid="turn" className="text-sm">
+            Lượt {state.turn} · {state.phase === "player" ? "Phe ta" : "Phe địch"}
+          </span>
+        </header>
+
+        <dl className="grid grid-cols-3 gap-2 text-sm">
+          <Meter label="Sĩ khí ta" value={state.morale.player} tier={moraleTier(setup.set, state.morale.player)} />
+          <Meter label="Sĩ khí địch" value={state.morale.enemy} tier={moraleTier(setup.set, state.morale.enemy)} />
+          <div className="rounded border border-dam/30 p-2">
+            <dt className="text-dam">Lương thảo</dt>
+            <dd className="font-semibold" data-testid="supply">
+              {state.supply.player ?? "—"}
+              {state.supplyPenalty.player > 0 && <span className="text-son"> (−{state.supplyPenalty.player})</span>}
+            </dd>
+          </div>
+        </dl>
+
+        {mode.k === "moved" && selected && (
+          <div className="flex flex-wrap gap-2" role="group" aria-label="Lệnh">
+            {targets.length > 0 && (
+              <button className="btn" onClick={() => setMode({ k: "target", id: selected.id, to: mode.to })}>
+                Đánh
+              </button>
+            )}
+            <button
+              className="btn"
+              onClick={() => {
+                run({ type: "act", unitId: selected.id, to: mode.to, action: { kind: "wait" } });
+                setMode({ k: "idle" });
+              }}
+            >
+              Chờ
+            </button>
+            <button className="btn-ghost" onClick={cancel}>
+              Hủy
+            </button>
+          </div>
+        )}
+        {mode.k === "target" && <p className="text-sm">Chạm vào một đơn vị địch có viền đỏ để xem dự báo.</p>}
+
+        {fc && selected && mode.k === "forecast" && (
+          <ForecastPanel
+            fc={fc}
+            me={selected}
+            foe={state.units.find((u) => u.id === mode.targetId)!}
+            onConfirm={() => {
+              run({ type: "act", unitId: selected.id, to: mode.to, action: { kind: "attack", targetId: mode.targetId } });
+              setMode({ k: "idle" });
+            }}
+            onCancel={cancel}
+          />
+        )}
+
+        {info && <UnitCard u={info} />}
+        {!info && tile && (
+          <p className="text-sm">
+            <b>{tile.name}</b> · Né +{tile.avoid} · Thủ +{tile.defBonus}
+            {tile.heal ? ` · Hồi ${tile.heal}%` : ""}
+          </p>
+        )}
+
+        <div className="flex flex-wrap gap-2">
+          <button className="btn" onClick={endTurn} disabled={!playerTurn}>
+            {confirmEnd ? "Còn quân chưa đi. Vẫn kết thúc?" : "Kết thúc lượt"}
+          </button>
+          <button className="btn-ghost" aria-pressed={showDanger} onClick={() => setShowDanger((d) => !d)}>
+            Vùng nguy hiểm: {showDanger ? "bật" : "tắt"}
+          </button>
+          <button className="btn-ghost" onClick={() => setSpeed((s) => (s + 1) % SPEEDS.length)}>
+            Tốc độ địch {SPEEDS[speed]!.label}
+          </button>
+        </div>
+
+        <ol className="max-h-40 overflow-y-auto text-sm text-dam lg:max-h-none" aria-label="Nhật ký trận" data-testid="log">
+          {log.map((l, i) => (
+            <li key={`${i}-${l}`}>{l}</li>
+          ))}
+        </ol>
+      </aside>
+
+      {state.outcome !== "ongoing" && (
+        <div className="fixed inset-0 z-10 flex items-center justify-center bg-muc/50 p-6" role="dialog" aria-modal="true" aria-labelledby="ket-qua">
+          <div className="w-full max-w-sm rounded bg-giay p-6 text-center shadow-lg">
+            <h2 id="ket-qua" className="mb-2 text-2xl font-bold text-son">
+              {state.outcome === "victory" ? "Thắng trận" : "Thua trận"}
+            </h2>
+            <p className="mb-4">
+              Sau {state.turn} lượt. Lương thảo đã dùng: {state.supplyUsed}.
+            </p>
+            <button className="btn" onClick={restart} autoFocus>
+              Đánh lại
+            </button>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
+function Meter({ label, value, tier }: { label: string; value: number; tier: "low" | "normal" | "high" }) {
+  return (
+    <div className="rounded border border-dam/30 p-2">
+      <dt className="text-dam">{label}</dt>
+      <dd className="font-semibold">
+        {value}
+        <span className="ml-1 text-xs font-normal text-dam">{tier === "low" ? "suy kiệt" : tier === "high" ? "hưng phấn" : ""}</span>
+      </dd>
+    </div>
+  );
+}
+
+function UnitCard({ u }: { u: UnitState }) {
+  const s = u.stats;
+  return (
+    <div className="rounded border border-dam/30 p-2 text-sm" data-testid="unit-card">
+      <p className="font-semibold">
+        {u.name} <span className="font-normal text-dam">({u.faction === "player" ? "ta" : "địch"})</span>
+        {(u.isProtected || u.isBoss) && <span className="ml-1 text-son">★</span>}
+      </p>
+      <p>
+        HP {u.hp}/{s.hp} · Công {s.atk} · Thủ {s.def} · Khéo {s.dex} · Tốc {s.spd} · May {s.lck} · Đi {s.mov}
+      </p>
+      <p>
+        {u.weapon.name} · Bền {u.durability}/{u.weapon.durability}
+        {u.durability === 0 && <span className="text-son"> (gãy)</span>}
+      </p>
+    </div>
+  );
+}
+
+function ForecastPanel({ fc, me, foe, onConfirm, onCancel }: { fc: Forecast; me: UnitState; foe: UnitState; onConfirm: () => void; onCancel: () => void }) {
+  const col = (u: UnitState, s: Forecast["attacker"], other: Forecast["attacker"]) => {
+    const after = Math.max(0, u.hp - (other.strikes > 0 ? other.damage * other.strikes : 0));
+    return (
+      <div>
+        <p className="font-semibold">{u.name}</p>
+        <p>
+          HP {u.hp} → {after}
+        </p>
+        <p>
+          Sát thương {s.canStrike ? s.damage : "—"}
+          {s.strikes > 1 && " ×2"}
+          {s.triangle > 0 && " ▲"}
+          {s.triangle < 0 && " ▼"}
+        </p>
+        <p>Trúng {s.canStrike ? `${s.hit}%` : "—"}</p>
+        <p>Chí mạng {s.canStrike ? `${s.crit}%` : "—"}</p>
+        <p>
+          Bền {u.durability}
+          {s.broken && " (gãy)"}
+        </p>
+      </div>
+    );
+  };
+  return (
+    <div className="rounded border-2 border-son p-2 text-sm" data-testid="forecast">
+      <div className="grid grid-cols-2 gap-2">
+        {col(me, fc.attacker, fc.defender)}
+        {col(foe, fc.defender, fc.attacker)}
+      </div>
+      <div className="mt-2 flex gap-2">
+        <button className="btn" onClick={onConfirm}>
+          Xác nhận đánh
+        </button>
+        <button className="btn-ghost" onClick={onCancel}>
+          Hủy
+        </button>
+      </div>
+      <p className="mt-1 text-xs text-dam">Chạm lại vào mục tiêu cũng là xác nhận.</p>
+    </div>
+  );
+}

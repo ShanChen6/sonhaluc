@@ -114,3 +114,14 @@ Hiệu ứng khi hai nhân vật có liên kết đứng trong phạm vi `≤ 2`
 - Sĩ khí đúng ranh giới `29 / 30` và `69 / 70`.
 - Vũ khí ở `durability = 1` đánh xong thì gãy ở đòn tiếp theo.
 - Cùng seed RNG cho cùng kết quả giao tranh.
+
+## Ghi chú triển khai (M1, 05/12/2026)
+
+Những chỗ spec chưa nói rõ, code đang làm như sau (đều là lựa chọn tạm, đổi được):
+
+- **Lương thảo** bắt đầu trừ từ lượt 2 của phe ta; lượt 1 không tốn. Lượt nào trừ xong còn đúng 0 thì chưa phạt, lượt sau mới phạt.
+- **Hồi máu trên ô** (`heal` của địa hình) tính theo `%` HP tối đa, làm tròn lên, đầu lượt của phe đó.
+- **Hit/Crit** dùng một lần quay RNG cho mỗi đòn (chưa dùng kiểu trung bình hai số).
+- **Dự báo** hiện HP sau trận theo giả định mọi đòn đều trúng.
+- **Cung/nỏ trên gò đồi** được `TerrainBonus = +1`.
+- **Nhóm khắc chế** suy ra từ đơn vị: kỵ binh (theo `moveType`) đứng trước, rồi tới loại vũ khí (giáo → `spear`, kiếm và đao → `blade`, thuyền theo loại thuyền).

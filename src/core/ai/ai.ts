@@ -1,0 +1,130 @@
+// AI địch cơ bản (ai-spec.md). Dùng chung tìm đường và dự báo giao tranh với người chơi.
+// Mỗi lần gọi `nextEnemyCommand` trả về lệnh cho một đơn vị (hoặc kết thúc lượt), để giao diện
+// chạy hoạt cảnh từng bước. Hàm thuần: cùng trạng thái thì cùng lệnh.
+
+import { forecast, strikeStats, triangleSign, type CombatContext } from "../combat/combat";
+import { posKey, terrainAt, unKey, type Pos } from "../grid/grid";
+import { attackTiles, distanceField, inRange, reachable } from "../grid/pathfinding";
+import { createRng } from "../rng";
+import { alive, combatContext, type BattleSetup, type BattleState, type Command } from "../turn/battle";
+import type { UnitState } from "../types";
+
+interface Candidate {
+  to: Pos;
+  targetId?: string;
+  score: number;
+  canKill: boolean;
+}
+
+/** Xác suất hạ mục tiêu (bỏ qua chí mạng): đủ máu sau 1 hay 2 đòn trúng. */
+function killChance(dmg: number, hit: number, strikes: number, hp: number): number {
+  const h = hit / 100;
+  if (dmg >= hp) return strikes >= 2 ? 1 - (1 - h) ** 2 : h;
+  if (strikes >= 2 && dmg * 2 >= hp) return h * h;
+  return 0;
+}
+
+function priorityOf(setup: BattleSetup, me: UnitState, t: UnitState): number {
+  let p = 0;
+  if (t.isProtected || t.isAvatar || t.archetypes.includes("lord")) p += 3;
+  if (t.archetypes.includes("support") || t.archetypes.includes("tactician")) p += 2;
+  if (triangleSign(setup.set, me, t) > 0) p += 1;
+  if (t.hp < t.stats.hp * 0.3) p += 1;
+  return p;
+}
+
+/** Sát thương kỳ vọng mỗi ô phải nhận ở lượt người chơi tới, từ mọi đơn vị ta đánh tới được ô đó. */
+function threatAt(ctx: CombatContext, s: BattleState, me: UnitState, threats: Map<string, Set<number>>, tile: Pos): number {
+  const k = posKey(tile);
+  let total = 0;
+  for (const p of alive(s, "player")) {
+    if (!threats.get(p.id)?.has(k)) continue;
+    const st = strikeStats(ctx, { unit: p, pos: p.pos }, { unit: me, pos: tile });
+    total += (Math.min(me.hp, st.damage) * st.hit) / 100;
+  }
+  return total;
+}
+
+function terrainScore(setup: BattleSetup, tile: Pos): number {
+  const t = terrainAt(setup.grid, setup.set, tile[0], tile[1]);
+  return t.avoid / 10 + t.defBonus;
+}
+
+function candidatesFor(setup: BattleSetup, s: BattleState, me: UnitState, threats: Map<string, Set<number>>): Candidate[] {
+  const ctx = combatContext(setup, s);
+  const w = setup.set.rules.ai;
+  const behavior = me.behavior === "guard-area" ? (me.triggered ? "charge" : "hold") : (me.behavior ?? "charge");
+  const riskW = me.isBoss || behavior === "hold" ? w.riskBoss : w.risk;
+
+  const reach = reachable(setup.grid, setup.set, s.units, me);
+  const stands: Pos[] = behavior === "hold" ? [me.pos] : [...reach.cost.keys()].map(unKey);
+  const foes = alive(s, "player");
+
+  const out: Candidate[] = [];
+  for (const to of stands) {
+    const risk = threatAt(ctx, s, me, threats, to);
+    const terrain = terrainScore(setup, to);
+    for (const t of foes) {
+      if (!inRange(to, t.pos, me.weapon.range)) continue;
+      const fc = forecast(ctx, me, to, t);
+      if (!fc.attacker.canStrike) continue;
+      const a = fc.attacker;
+      const expDmg = (Math.min(t.hp, a.damage * a.strikes) * a.hit) / 100;
+      const pKill = killChance(a.damage, a.hit, a.strikes, t.hp);
+      const counter = fc.defender.strikes > 0 && pKill < 1 ? (Math.min(me.hp, fc.defender.damage * fc.defender.strikes) * fc.defender.hit) / 100 : 0;
+      const score =
+        w.damage * expDmg + w.kill * pKill + w.priority * priorityOf(setup, me, t) - riskW * (risk + counter) + w.terrain * terrain;
+      out.push({ to, targetId: t.id, score, canKill: pKill > 0 });
+    }
+  }
+  if (out.length > 0) return out;
+
+  // Không đánh được ai.
+  if (behavior === "hold" || behavior === "in-range") return [{ to: me.pos, score: 0, canKill: false }];
+  const dist = distanceField(setup.grid, setup.set, me, foes.map((f) => f.pos));
+  for (const to of stands) {
+    const d = dist.get(posKey(to));
+    if (d === undefined) continue;
+    const risk = threatAt(ctx, s, me, threats, to);
+    out.push({ to, score: -w.goal * d - riskW * risk + w.terrain * terrainScore(setup, to), canKill: false });
+  }
+  return out.length > 0 ? out : [{ to: me.pos, score: 0, canKill: false }];
+}
+
+function rank(me: UnitState, best: Candidate): number {
+  if (best.canKill) return 0;
+  const ranged = me.weapon.range[1] > 1 || me.archetypes.includes("ranged") || me.archetypes.includes("siege");
+  if (best.targetId && ranged) return 1;
+  if (best.targetId) return 2;
+  return 3;
+}
+
+export function nextEnemyCommand(setup: BattleSetup, s: BattleState): Command {
+  const pending = alive(s, "enemy").filter((u) => !u.acted);
+  if (s.phase !== "enemy" || pending.length === 0 || s.outcome !== "ongoing") return { type: "end-turn" };
+
+  // Vùng đe dọa của từng đơn vị ta, tính một lần theo vị trí hiện tại.
+  const threats = new Map<string, Set<number>>();
+  for (const p of alive(s, "player")) {
+    const r = reachable(setup.grid, setup.set, s.units, p);
+    const set = attackTiles(setup.grid, r, p.weapon.range);
+    for (const k of r.cost.keys()) set.add(k);
+    threats.set(p.id, set);
+  }
+
+  let chosen: { me: UnitState; c: Candidate; r: number } | undefined;
+  for (const me of pending) {
+    const cands = candidatesFor(setup, s, me, threats);
+    const top = Math.max(...cands.map((c) => c.score));
+    const ties = cands.filter((c) => c.score >= top - 1e-9);
+    // Hòa điểm: chọn bằng RNG suy ra từ trạng thái, không làm tiến RNG của trận.
+    const pick = ties.length === 1 ? ties[0]! : ties[createRng(s.rngState ^ (s.turn * 7919) ^ me.id.length).int(0, ties.length - 1)]!;
+    const r = rank(me, pick);
+    if (!chosen || r < chosen.r || (r === chosen.r && pick.score > chosen.c.score) || (r === chosen.r && pick.score === chosen.c.score && me.id < chosen.me.id)) {
+      chosen = { me, c: pick, r };
+    }
+  }
+
+  const { me, c } = chosen!;
+  return { type: "act", unitId: me.id, to: c.to, action: c.targetId ? { kind: "attack", targetId: c.targetId } : { kind: "wait" } };
+}

@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 const PARTS = [
   { so: "I", ten: "Nhà Ngô", nam: "938–965" },
   { so: "II", ten: "Đinh – Tiền Lê", nam: "951–982" },
@@ -32,6 +34,13 @@ export default function Home() {
           ))}
         </ol>
       </section>
+
+      <div className="flex flex-wrap items-center gap-4">
+        <Link href="/game" className="btn">
+          Vào trận thử
+        </Link>
+        <span className="text-sm text-dam">Bàn cờ thử lõi chiến đấu, chưa phải chương lịch sử.</span>
+      </div>
 
       <footer className="text-sm text-dam">Bản chơi thử đầu tiên: Phần I, Chương 1 và trận Bạch Đằng.</footer>
     </main>

@@ -38,7 +38,7 @@ Hướng dẫn cho AI làm việc trong repo: [AGENTS.md](AGENTS.md).
 
 ## Trạng thái
 
-Dự án đang ở **M0 (Nền móng)**: tài liệu thiết kế đã có, khung project Next.js đã dựng. Mốc tiếp theo là lõi chiến đấu (M1), rồi bản chơi thử **Phần I – Nhà Ngô** (Chương 1 & Chương 6).
+Dự án đang ở **M1 (Lõi chiến đấu)**: lõi luật chơi trong `src/core/` và trận thử ở `/game` đã chạy. Mốc tiếp theo là bản chơi thử **Phần I – Nhà Ngô** (Chương 1 & Chương 6).
 
 ## Chạy trên máy
 
