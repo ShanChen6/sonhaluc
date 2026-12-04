@@ -127,6 +127,24 @@ interface WeatherRule {
 }
 ```
 
+### Bản triển khai M2 (thủy triều)
+
+Code hiện dùng `TideRule` (`src/core/environment/tide.ts`), gọn hơn `TideCycle` ở trên:
+
+```ts
+interface TideRule {
+  kind: "tide";
+  pattern: ("high" | "low")[];
+  startTurn: number;
+  overrides: Record<string, { high: string; low: string }>;  // id ô gốc → địa hình thật theo con nước
+  trapTile: string;                    // id ô gốc là bãi cọc
+  trapMoveTypes: MoveType[];           // nhóm bị mắc cọc khi nước rút, Ch.6 là ["boat-heavy"]
+  trapDamagePct: number;               // % HP tối đa mất khi mắc cọc
+}
+```
+
+Bản đồ dùng id ô gốc “ảo” (`stake-field`, `tidal-flat`). Đầu mỗi lượt ta, nếu con nước đổi, các ô này được thay bằng địa hình thật (`stake-hidden`/`stake-revealed`, `shallow-water`/`mudflat`) và lưu ở `BattleState.tiles`. AI chỉ thấy địa hình thật, nên khi nước lên nó không biết có cọc.
+
 ## Chương
 
 Bám đúng 6 trường đặc tả trong GDD mục 3.2:
@@ -155,6 +173,17 @@ interface ChapterDef {
 }
 ```
 
+### File chương ở M2
+
+`content/chapters/part-<n>/<id>.json`, kiểm bằng schema Zod ở `src/data/schema.ts`. Khác bản thiết kế ở trên:
+
+- **Bản đồ viết thẳng trong JSON** (`map.rows` + `map.legend`), chưa dùng Tiled. `map.environment` là một `TideRule` hoặc bỏ trống.
+- `areas`: tên vùng → `{ rect: [x0, y0, x1, y1] }` hoặc `{ tiles: [[x, y], …] }`. Điều kiện nhiệm vụ và `guardArea` gọi vùng bằng tên.
+- `player`, `enemies`: danh sách đặt quân `{ id, unitId, at, behavior?, guardArea?, isBoss?, moveType?, weaponId? }`. `moveType`/`weaponId` ghi đè đơn vị gốc (Ngô Quyền đi thuyền ở Ch.6).
+- `items`: rương `{ id, tag, name, at, supply? }`, nhặt khi đi vào ô.
+- `startingSupply`, `startingMorale`, `seed`, `hints`, `dialogues: { pre?, post? }`, `supportsUnlocked` nằm ở gốc; chưa có `deployment` và `events` (để M3).
+- Điều kiện thua chưa khai báo: luôn là đơn vị `isProtected` gục (quân sư, chủ tướng), hết quân, hoặc quá `turnLimit`.
+
 ## Nhiệm vụ 4 tầng
 
 ```ts
@@ -176,6 +205,12 @@ type Condition =
   | { type: "any"; of: Condition[] };
 
 interface Objective { id: string; text: string; condition: Condition; reward?: Reward }
+
+// Đã có trong code ở M2: defeat-unit, defeat-all, reach-tile, protect-unit, collect, morale-at-least,
+// turns-at-most, no-unit-lost, all, any, cùng hai loại mới:
+//   { type: "counter-at-least"; counter: string; value: number }   // bộ đếm sự kiện, ví dụ "stake-trap"
+//   { type: "unit-action"; unitId; action: "stand-on"; area: string; turns: number }
+// `area` là tên vùng trong `areas` của chương. `morale-at-least` xét ở thời điểm thắng.
 
 interface Objectives {
   primary: Objective;                  // Chính — bắt buộc

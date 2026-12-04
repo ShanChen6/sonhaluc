@@ -9,7 +9,9 @@ import { nextEnemyCommand } from "@/core/ai/ai";
 import { forecast, moraleTier, type Forecast } from "@/core/combat/combat";
 import { posKey, terrainAt, unKey, type Pos } from "@/core/grid/grid";
 import { attackTiles, inRange, reachable } from "@/core/grid/pathfinding";
-import { alive, applyCommand, combatContext, type BattleEvent, type BattleSetup, type BattleState, type Command } from "@/core/turn/battle";
+import { turnsUntilChange } from "@/core/environment/tide";
+import { evaluate, type Objective, type Objectives } from "@/core/objectives/objectives";
+import { alive, applyCommand, boardOf, combatContext, type BattleEvent, type BattleSetup, type BattleState, type Command } from "@/core/turn/battle";
 import type { UnitState } from "@/core/types";
 import type { StageView } from "@/app/game/stage/BattleStage";
 
@@ -25,10 +27,36 @@ type Mode =
   | { k: "target"; id: string; to: Pos }
   | { k: "forecast"; id: string; to: Pos; targetId: string };
 
+export interface BattleResult {
+  outcome: "victory" | "defeat";
+  turns: number;
+  /** id các nhiệm vụ đã đạt (chỉ tính khi thắng). */
+  achieved: string[];
+}
+
 interface Props {
   setup: BattleSetup;
   initial: () => BattleState;
   title: string;
+  objectives?: Objectives;
+  /** Mẹo hiện ở đầu trận. */
+  hints?: string[];
+  /** Có thì màn kết quả hiện nút "Tiếp tục". */
+  onFinish?: (r: BattleResult) => void;
+  onExit?: () => void;
+}
+
+const TIER_LABEL: Record<Exclude<keyof Objectives, "primary">, string> = {
+  secondary: "Phụ",
+  character: "Nhân vật",
+  mastery: "Tinh thông",
+};
+
+function objectiveList(o: Objectives): { tier: string; obj: Objective }[] {
+  return [
+    { tier: "Chính", obj: o.primary },
+    ...(["secondary", "character", "mastery"] as const).flatMap((t) => o[t].map((obj) => ({ tier: TIER_LABEL[t], obj }))),
+  ];
 }
 
 const SPEEDS = [
@@ -55,6 +83,16 @@ function describe(e: BattleEvent, s: BattleState): string | null {
       return e.starved ? `Hết Lương thảo: toàn quân suy yếu` : `Lương thảo −${e.cost} (còn ${e.remaining})`;
     case "heal":
       return `${name(e.unitId)} hồi ${e.amount} HP`;
+    case "tide":
+      return e.tide === "low" ? "Nước rút: bãi cọc lộ ra" : "Nước lên: cọc chìm dưới mặt sông";
+    case "trapped":
+      return `${name(e.unitId)} mắc cọc, mất ${e.damage} HP`;
+    case "skill":
+      return e.skill === "hieu-lenh-bach-dang" ? `${name(e.unitId)} phát Hiệu lệnh Bạch Đằng: sĩ khí +5` : `${name(e.unitId)} dùng kỹ năng`;
+    case "reinforce":
+      return `Viện binh địch kéo tới (${e.unitIds.length} đơn vị)`;
+    case "item":
+      return `${name(e.unitId)} nhặt được vật phẩm`;
     case "outcome":
       return e.outcome === "victory" ? "Thắng trận" : e.outcome === "defeat" ? "Thua trận" : null;
     default:
@@ -62,16 +100,17 @@ function describe(e: BattleEvent, s: BattleState): string | null {
   }
 }
 
-export default function BattleScreen({ setup, initial, title }: Props) {
+export default function BattleScreen({ setup, initial, title, objectives, hints, onFinish, onExit }: Props) {
   const [state, setState] = useState<BattleState>(initial);
   const [mode, setMode] = useState<Mode>({ k: "idle" });
   const [inspect, setInspect] = useState<Pos | null>(null);
   const [showDanger, setShowDanger] = useState(false);
   const [speed, setSpeed] = useState(0);
-  const [log, setLog] = useState<string[]>(["Lượt 1 · Phe ta"]);
+  const [log, setLog] = useState<string[]>(() => ["Lượt 1 · Phe ta", ...(hints ?? []).map((h) => `Mẹo: ${h}`)]);
   const [confirmEnd, setConfirmEnd] = useState(false);
 
   const ctx = useMemo(() => combatContext(setup, state), [setup, state]);
+  const grid = useMemo(() => boardOf(setup, state), [setup, state]);
   const unitAt = useCallback((p: Pos) => alive(state).find((u) => u.pos[0] === p[0] && u.pos[1] === p[1]), [state]);
 
   const run = useCallback(
@@ -92,7 +131,7 @@ export default function BattleScreen({ setup, initial, title }: Props) {
   }, [state, setup, run, speed]);
 
   const selected = mode.k === "idle" ? undefined : state.units.find((u) => u.id === mode.id);
-  const reach = useMemo(() => (selected && mode.k === "selected" ? reachable(setup.grid, setup.set, state.units, selected) : undefined), [selected, mode.k, setup, state.units]);
+  const reach = useMemo(() => (selected && mode.k === "selected" ? reachable(grid, setup.set, state.units, selected) : undefined), [selected, mode.k, grid, setup.set, state.units]);
   const standPos: Pos | undefined = mode.k === "moved" || mode.k === "target" || mode.k === "forecast" ? mode.to : undefined;
 
   const targetsFrom = useCallback(
@@ -103,27 +142,28 @@ export default function BattleScreen({ setup, initial, title }: Props) {
   const inspectUnit = inspect ? unitAt(inspect) : undefined;
   const enemyReach = useMemo(() => {
     if (!inspectUnit || inspectUnit.faction !== "enemy") return undefined;
-    const r = reachable(setup.grid, setup.set, state.units, inspectUnit);
-    const at = attackTiles(setup.grid, r, inspectUnit.weapon.range);
+    const r = reachable(grid, setup.set, state.units, inspectUnit);
+    const at = attackTiles(grid, r, inspectUnit.weapon.range);
     return { move: new Set(r.cost.keys()), attack: at };
-  }, [inspectUnit, setup, state.units]);
+  }, [inspectUnit, grid, setup.set, state.units]);
 
   const danger = useMemo(() => {
     if (!showDanger) return undefined;
     const out = new Set<number>();
     for (const e of alive(state, "enemy")) {
-      const r = reachable(setup.grid, setup.set, state.units, e);
-      for (const k of attackTiles(setup.grid, r, e.weapon.range)) out.add(k);
+      const r = reachable(grid, setup.set, state.units, e);
+      for (const k of attackTiles(grid, r, e.weapon.range)) out.add(k);
     }
     return out;
-  }, [showDanger, setup, state]);
+  }, [showDanger, grid, setup.set, state]);
 
   const view: StageView = useMemo(() => {
-    const v: StageView = { grid: setup.grid, units: state.units, dangerTiles: danger, cursor: inspect ?? undefined, phase: state.phase };
+    const items = (setup.items ?? []).filter((it) => !state.taken.includes(it.id)).map((it) => it.at);
+    const v: StageView = { grid, units: state.units, dangerTiles: danger, cursor: inspect ?? undefined, phase: state.phase, items };
     if (selected && reach) {
       v.selectedId = selected.id;
       v.moveTiles = new Set(reach.cost.keys());
-      const at = attackTiles(setup.grid, reach, selected.weapon.range);
+      const at = attackTiles(grid, reach, selected.weapon.range);
       for (const k of v.moveTiles) at.delete(k);
       v.attackTiles = at;
     } else if (selected && standPos) {
@@ -135,7 +175,7 @@ export default function BattleScreen({ setup, initial, title }: Props) {
       v.attackTiles = new Set([...enemyReach.attack, ...enemyReach.move]);
     }
     return v;
-  }, [setup.grid, state.units, state.phase, danger, inspect, selected, reach, standPos, mode.k, targetsFrom, enemyReach]);
+  }, [grid, setup.items, state.taken, state.units, state.phase, danger, inspect, selected, reach, standPos, mode.k, targetsFrom, enemyReach]);
 
   const fc: Forecast | undefined = useMemo(() => {
     if (mode.k !== "forecast" || !selected) return undefined;
@@ -161,7 +201,7 @@ export default function BattleScreen({ setup, initial, title }: Props) {
       const me = state.units.find((u) => u.id === mode.id)!;
 
       if (mode.k === "selected") {
-        const r = reachable(setup.grid, setup.set, state.units, me);
+        const r = reachable(grid, setup.set, state.units, me);
         if (r.cost.has(posKey(p))) return setMode({ k: "moved", id: me.id, to: p });
         if (who && who.faction === "enemy") {
           // Chạm thẳng vào địch: chọn ô đứng gần nhất đánh tới được.
@@ -181,13 +221,13 @@ export default function BattleScreen({ setup, initial, title }: Props) {
       }
       if (canHit) return setMode({ k: "forecast", id: me.id, to, targetId: who.id });
       if (mode.k === "moved") {
-        const r = reachable(setup.grid, setup.set, state.units, me);
+        const r = reachable(grid, setup.set, state.units, me);
         if (r.cost.has(posKey(p))) return setMode({ k: "moved", id: me.id, to: p });
         return setMode({ k: "selected", id: me.id });
       }
       setMode({ k: "moved", id: me.id, to });
     },
-    [playerTurn, unitAt, mode, state.units, setup, run],
+    [playerTurn, unitAt, mode, state.units, grid, setup.set, run],
   );
 
   const cancel = useCallback(() => {
@@ -217,15 +257,20 @@ export default function BattleScreen({ setup, initial, title }: Props) {
     setLog(["Lượt 1 · Phe ta"]);
   };
 
+  const objStatus = useMemo(() => (objectives ? objectiveList(objectives).map((x) => ({ ...x, done: evaluate(state, x.obj.condition) })) : []), [objectives, state]);
+  const result: BattleResult | undefined =
+    state.outcome === "ongoing" ? undefined : { outcome: state.outcome, turns: state.turn, achieved: state.outcome === "victory" ? objStatus.filter((x) => x.done).map((x) => x.obj.id) : [] };
+  const tideInfo = setup.environment && state.tide ? { tide: state.tide, next: turnsUntilChange(setup.environment, state.turn) } : undefined;
+
   const info = (selected && mode.k !== "idle" ? selected : inspectUnit) ?? undefined;
-  const tile = inspect ? terrainAt(setup.grid, setup.set, inspect[0], inspect[1]) : undefined;
+  const tile = inspect ? terrainAt(grid, setup.set, inspect[0], inspect[1]) : undefined;
   const targets = selected && standPos ? targetsFrom(selected, standPos) : [];
 
   return (
     <div className="flex min-h-dvh flex-col lg:h-dvh lg:flex-row">
       <section
         className="relative max-h-[70dvh] w-full flex-none aspect-(--board) lg:max-h-none lg:flex-1 lg:aspect-auto"
-        style={{ "--board": `${setup.grid.width} / ${setup.grid.height}` } as React.CSSProperties}
+        style={{ "--board": `${grid.width} / ${grid.height}` } as React.CSSProperties}
       >
         <BattleStage view={view} onTile={onTile} />
         {state.phase === "enemy" && state.outcome === "ongoing" && (
@@ -234,11 +279,16 @@ export default function BattleScreen({ setup, initial, title }: Props) {
       </section>
 
       <aside className="flex flex-col gap-3 border-t border-dam/30 bg-giay p-3 text-base lg:w-96 lg:overflow-y-auto lg:border-t-0 lg:border-l">
-        <header className="flex items-baseline justify-between gap-2">
-          <h1 className="text-lg font-bold text-son">{title}</h1>
-          <span data-testid="turn" className="text-sm">
+        <header className="flex flex-wrap items-center gap-x-3 gap-y-1">
+          <h1 className="flex-1 text-lg font-bold text-son">{title}</h1>
+          <span data-testid="turn" className="text-sm whitespace-nowrap">
             Lượt {state.turn} · {state.phase === "player" ? "Phe ta" : "Phe địch"}
           </span>
+          {onExit && (
+            <button className="btn-ghost text-sm whitespace-nowrap" onClick={onExit}>
+              Rời trận
+            </button>
+          )}
         </header>
 
         <dl className="grid grid-cols-3 gap-2 text-sm">
@@ -252,6 +302,28 @@ export default function BattleScreen({ setup, initial, title }: Props) {
             </dd>
           </div>
         </dl>
+
+        {tideInfo && (
+          <p className="rounded border border-dam/30 p-2 text-sm" data-testid="tide">
+            <b>{tideInfo.tide === "high" ? "Nước lên" : "Nước rút"}</b>
+            {tideInfo.tide === "high" ? ": cọc chìm, thuyền đi qua được." : ": bãi cọc lộ, thuyền lớn trên cọc bị mắc."}
+            <span className="text-dam"> Đổi con nước sau {tideInfo.next} lượt.</span>
+          </p>
+        )}
+
+        {objStatus.length > 0 && (
+          <section aria-label="Nhiệm vụ" className="rounded border border-dam/30 p-2 text-sm" data-testid="objectives">
+            <h2 className="mb-1 font-semibold">Nhiệm vụ</h2>
+            <ul className="flex flex-col gap-0.5">
+              {objStatus.map(({ tier, obj, done }) => (
+                <li key={obj.id} className={done ? "text-dam line-through decoration-son/60" : ""}>
+                  <span aria-hidden>{done ? "✓" : "○"}</span> <span className="text-xs text-dam">{tier}:</span> {obj.text}
+                  <span className="sr-only">{done ? " (đạt)" : " (chưa đạt)"}</span>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
 
         {mode.k === "moved" && selected && (
           <div className="flex flex-wrap gap-2" role="group" aria-label="Lệnh">
@@ -316,18 +388,39 @@ export default function BattleScreen({ setup, initial, title }: Props) {
         </ol>
       </aside>
 
-      {state.outcome !== "ongoing" && (
+      {result && (
         <div className="fixed inset-0 z-10 flex items-center justify-center bg-muc/50 p-6" role="dialog" aria-modal="true" aria-labelledby="ket-qua">
           <div className="w-full max-w-sm rounded bg-giay p-6 text-center shadow-lg">
             <h2 id="ket-qua" className="mb-2 text-2xl font-bold text-son">
-              {state.outcome === "victory" ? "Thắng trận" : "Thua trận"}
+              {result.outcome === "victory" ? "Thắng trận" : "Thua trận"}
             </h2>
-            <p className="mb-4">
+            <p className="mb-3">
               Sau {state.turn} lượt. Lương thảo đã dùng: {state.supplyUsed}.
             </p>
-            <button className="btn" onClick={restart} autoFocus>
-              Đánh lại
-            </button>
+            {result.outcome === "victory" && objStatus.length > 1 && (
+              <ul className="mb-4 text-left text-sm" data-testid="result-objectives">
+                {objStatus.map(({ tier, obj, done }) => (
+                  <li key={obj.id}>
+                    <span aria-hidden>{done ? "✓" : "✗"}</span> <span className="text-xs text-dam">{tier}:</span> {obj.text}
+                  </li>
+                ))}
+              </ul>
+            )}
+            <div className="flex flex-wrap justify-center gap-2">
+              {onFinish && result.outcome === "victory" ? (
+                <button className="btn" onClick={() => onFinish(result)} autoFocus>
+                  Tiếp tục
+                </button>
+              ) : null}
+              <button className={onFinish && result.outcome === "victory" ? "btn-ghost" : "btn"} onClick={restart} autoFocus={!(onFinish && result.outcome === "victory")}>
+                Đánh lại
+              </button>
+              {onExit && (
+                <button className="btn-ghost" onClick={onExit}>
+                  Về danh sách chương
+                </button>
+              )}
+            </div>
           </div>
         </div>
       )}
@@ -354,6 +447,7 @@ function UnitCard({ u }: { u: UnitState }) {
       <p className="font-semibold">
         {u.name} <span className="font-normal text-dam">({u.faction === "player" ? "ta" : "địch"})</span>
         {(u.isProtected || u.isBoss) && <span className="ml-1 text-son">★</span>}
+        {u.stuck && <span className="ml-1 text-son">(mắc cọc)</span>}
       </p>
       <p>
         HP {u.hp}/{s.hp} · Công {s.atk} · Thủ {s.def} · Khéo {s.dex} · Tốc {s.spd} · May {s.lck} · Đi {s.mov}

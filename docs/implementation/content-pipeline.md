@@ -34,6 +34,19 @@ Mỗi chương trong GDD đã có đủ 6 trường (Bối cảnh, Bản đồ &
 | Gợi ý xoay tua & Tài nguyên | `deployment.hints`, `startingSupply` | |
 | Ghi chú hội thoại / Support | `dialogues` | Liên kết tới `SupportConversation` mở trong chương |
 
+## Hội thoại cốt truyện (trước và sau trận)
+
+Viết ở `docs/design/chapter-dialogues/part-<n>.md`, rồi chạy `pnpm story:build` để sinh `content/dialogues/story/part-<n>.json`. `pnpm content:check` báo lỗi nếu JSON chưa khớp với Markdown. Định dạng:
+
+```
+## <id cảnh> — <tiêu đề>                      id dạng p1-ch06-pre / p1-ch06-post
+* **Bối cảnh:** <một câu>
+* **<Người nói>:** <lời thoại>
+* *(Ghi chú: <ghi chú lịch sử cho câu ngay trên>)*
+```
+
+Người nói `Quân sư` được thay bằng tên người chơi đặt.
+
 ## Từ kịch bản Support sang JSON
 
 Kịch bản có cấu trúc đều, có thể **chuyển tự động** bằng script:

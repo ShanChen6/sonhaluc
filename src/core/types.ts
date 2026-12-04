@@ -78,6 +78,10 @@ export interface UnitState {
   guardArea?: [number, number][];
   /** Đã kích hoạt (guard-area bị chạm, hoặc bị đánh). */
   triggered?: boolean;
+  /** Mắc kẹt (ví dụ thuyền lớn mắc cọc khi nước rút): không di chuyển được. */
+  stuck?: boolean;
+  /** Kỹ năng riêng, ví dụ "hieu-lenh-bach-dang". */
+  skills?: string[];
 }
 
 export interface Grid {

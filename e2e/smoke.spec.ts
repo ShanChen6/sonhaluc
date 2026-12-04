@@ -8,7 +8,7 @@ test("trang landing hiện tên game và đủ 7 phần", async ({ page }) => {
   await expect(page).toHaveTitle("Sơn Hà Lục");
   await expect(page.getByRole("heading", { level: 1, name: "Sơn Hà Lục" })).toBeVisible();
   await expect(page.getByRole("listitem")).toHaveCount(7);
-  await expect(page.getByRole("link", { name: "Vào trận thử" })).toHaveAttribute("href", "/game");
+  await expect(page.getByRole("link", { name: "Chơi thử" })).toHaveAttribute("href", "/game");
 
   // Không cuộn ngang trên điện thoại.
   const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);

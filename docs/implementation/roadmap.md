@@ -53,13 +53,15 @@ Chọn hai chương đối lập để kiểm chứng hệ thống:
 | **Ch.1 – Khởi nghĩa từ Ái Châu** | Hướng dẫn cơ bản: di chuyển theo địa hình, tầm đánh, EXP, nhiệm vụ 4 tầng, giới hạn lượt |
 | **Ch.6 – Đại thắng Bạch Đằng** | Cơ chế khó nhất: chu kỳ thủy triều theo lượt, bãi cọc ngầm ẩn/lộ, thuyền nhẹ vs lâu thuyền, kỹ năng **Hiệu lệnh Bạch Đằng** |
 
-- [ ] Nhập chỉ số cơ sở & Growth Rates **tạm** cho đội hình khởi đầu (cân bằng làm ở M6): Quân sư (nhân vật người chơi), Ngô Quyền, Dương Tam Kha, Đinh Công Trứ, Thủy tướng ven sông, Nghĩa binh Ái Châu (+ boss Kiều Công Tiễn, Lưu Hoằng Tháo).
-- [ ] Dữ liệu 2 chương theo [data-model.md](data-model.md).
-- [ ] Hình tạm bằng code (khối màu, ký hiệu binh chủng) vì thiết kế hình ảnh để sau.
-- [ ] Giao diện bàn cờ + thanh trạng thái (Sĩ khí, Lương thảo, Độ bền, Support), responsive cho máy tính, máy tính bảng và điện thoại.
-- [ ] Màn hình đặt tên quân sư; điều kiện thua khi quân sư gục.
-- [ ] Màn hình mục tiêu chương, kết quả trận, hội thoại mở đầu/kết màn.
+- [x] Nhập chỉ số cơ sở & Growth Rates **tạm** cho đội hình khởi đầu (cân bằng làm ở M6): Quân sư (nhân vật người chơi), Ngô Quyền, Dương Tam Kha, Đinh Công Trứ, Thủy tướng ven sông, Nghĩa binh Ái Châu (+ boss Lưu Hoằng Tháo; boss Ch.1 là chỉ huy canh gác không tên, vì Kiều Công Tiễn chết ở Đại La).
+- [x] Dữ liệu 2 chương theo [data-model.md](data-model.md).
+- [x] Hình tạm bằng code (khối màu, ký hiệu binh chủng) vì thiết kế hình ảnh để sau.
+- [ ] Giao diện bàn cờ + thanh trạng thái (Sĩ khí, Lương thảo, Độ bền, Support), responsive cho máy tính, máy tính bảng và điện thoại. *Đã có Sĩ khí, Lương thảo, Độ bền, con nước, nhiệm vụ; còn thiếu Support (M3) và kéo/phóng to bàn cờ: bản đồ 18 cột trên điện thoại còn nhỏ.*
+- [x] Màn hình đặt tên quân sư; điều kiện thua khi quân sư gục.
+- [x] Màn hình mục tiêu chương, kết quả trận, hội thoại mở đầu/kết màn.
 - [ ] Deploy bản web để chơi thử, kiểm tra trên điện thoại thật (iOS Safari, Android Chrome).
+
+**Trạng thái (05/12/2026):** `/game` chơi được từ màn tiêu đề → đặt tên → chọn Ch.1 hoặc Ch.6 → hội thoại → trận → kết quả → hội thoại sau trận, lưu tên và chương đã thắng trong localStorage. Trận thử cũ chuyển sang `/game/test`. EXP để M3. Còn chờ: thử trên điện thoại thật, kéo/phóng to bàn cờ.
 
 **Hoàn thành khi:** người chơi mới hoàn thành được cả 2 chương trên cả máy tính lẫn điện thoại mà không cần giải thích ngoài game; mọi nhiệm vụ phụ/thử thách đều có thể đạt được.
 

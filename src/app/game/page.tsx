@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
-import TestBattle from "@/components/battle/TestBattle";
+import GameFlow from "@/components/game/GameFlow";
 
 export const metadata: Metadata = {
-  title: "Trận thử · Sơn Hà Lục",
+  title: "Chơi · Sơn Hà Lục",
 };
 
 export default function GamePage() {
-  return <TestBattle />;
+  return <GameFlow />;
 }

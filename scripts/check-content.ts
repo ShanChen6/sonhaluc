@@ -1,12 +1,21 @@
 /**
- * Kiểm tra nội dung trong content/. Hiện mới kiểm mọi file .json đọc được và đúng cú pháp JSON.
- * Từ M2 sẽ thêm schema Zod và tham chiếu chéo (id đơn vị, vùng, hội thoại Support), xem docs/implementation/test-process.md.
+ * Kiểm tra nội dung trong content/:
+ *   1. mọi file .json đúng cú pháp;
+ *   2. đơn vị, chương, kịch bản qua schema Zod (src/data/schema.ts);
+ *   3. tham chiếu chéo: id đơn vị, vũ khí, địa hình, vùng, cảnh hội thoại, bản đồ;
+ *   4. JSON kịch bản khớp với docs/design/chapter-dialogues (pnpm story:build).
  * Chạy: pnpm content:check
  */
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
+import type { z } from "zod";
+import type { Condition } from "../src/core/objectives/objectives";
+import { chapterSchema, storyFileSchema, unitFileSchema, type ChapterDef } from "../src/data/schema";
+import { buildStory } from "./story";
 
 const ROOT = path.resolve("content");
+const errors: string[] = [];
+const rel = (f: string) => path.relative(process.cwd(), f);
 
 function walk(dir: string): string[] {
   return readdirSync(dir, { withFileTypes: true }).flatMap((e) => {
@@ -17,13 +26,108 @@ function walk(dir: string): string[] {
 }
 
 const files = existsSync(ROOT) ? walk(ROOT) : [];
-const errors: string[] = [];
+const parsed = new Map<string, unknown>();
 for (const f of files) {
   try {
-    JSON.parse(readFileSync(f, "utf8"));
+    parsed.set(f, JSON.parse(readFileSync(f, "utf8")));
   } catch (e) {
-    errors.push(`${path.relative(process.cwd(), f)}: ${(e as Error).message}`);
+    errors.push(`${rel(f)}: ${(e as Error).message}`);
   }
+}
+
+function validate<T>(f: string, schema: z.ZodType<T>): T | undefined {
+  const r = schema.safeParse(parsed.get(f));
+  if (r.success) return r.data;
+  for (const i of r.error.issues) errors.push(`${rel(f)}: ${i.path.join(".") || "(gốc)"}: ${i.message}`);
+  return undefined;
+}
+
+const under = (sub: string) => files.filter((f) => f.startsWith(path.join(ROOT, sub) + path.sep) && parsed.has(f));
+
+const terrainIds = new Set(((parsed.get(path.join(ROOT, "terrain/terrain.json")) as { terrain?: { id: string }[] })?.terrain ?? []).map((t) => t.id));
+const weaponIds = new Set(((parsed.get(path.join(ROOT, "weapons/weapons.json")) as { weapons?: { id: string }[] })?.weapons ?? []).map((w) => w.id));
+
+const unitIds = new Set<string>();
+for (const f of under("units")) {
+  const file = validate(f, unitFileSchema);
+  for (const u of file?.units ?? []) {
+    if (unitIds.has(u.id)) errors.push(`${rel(f)}: id đơn vị trùng: ${u.id}`);
+    unitIds.add(u.id);
+    if (!weaponIds.has(u.weaponId)) errors.push(`${rel(f)}: ${u.id}: không có vũ khí ${u.weaponId}`);
+  }
+}
+
+const sceneIds = new Set<string>();
+for (const f of under("dialogues/story")) for (const s of validate(f, storyFileSchema)?.scenes ?? []) sceneIds.add(s.id);
+
+function conditionRefs(c: Condition, out: { units: string[]; areas: string[] }): void {
+  if ("unitId" in c) out.units.push(c.unitId);
+  if ("area" in c) out.areas.push(c.area);
+  if (c.type === "all" || c.type === "any") for (const x of c.of) conditionRefs(x, out);
+}
+
+function checkChapter(f: string, c: ChapterDef): void {
+  const where = `${rel(f)}`;
+  const err = (m: string) => errors.push(`${where}: ${m}`);
+  if (path.basename(f, ".json") !== c.id) err(`tên file khác id ${c.id}`);
+  const { rows, legend, environment } = c.map;
+  const width = rows[0]?.length ?? 0;
+  rows.forEach((r, y) => {
+    if (r.length !== width) err(`hàng ${y} dài ${r.length}, cần ${width}`);
+    for (const ch of r) if (!(ch in legend)) err(`hàng ${y}: ký tự "${ch}" không có trong legend`);
+  });
+  const overrides = environment?.overrides ?? {};
+  for (const [ch, id] of Object.entries(legend)) if (!terrainIds.has(id) && !(id in overrides)) err(`legend "${ch}": không có địa hình ${id}`);
+  for (const [base, o] of Object.entries(overrides)) {
+    for (const id of [o.high, o.low]) if (!terrainIds.has(id)) err(`overrides.${base}: không có địa hình ${id}`);
+  }
+  if (environment && !(environment.trapTile in overrides)) err(`trapTile ${environment.trapTile} không có trong overrides`);
+
+  const inBounds = ([x, y]: readonly [number, number]) => x < width && y < rows.length;
+  for (const [name, a] of Object.entries(c.areas)) {
+    const pts: [number, number][] = "tiles" in a ? a.tiles : [[a.rect[0], a.rect[1]], [a.rect[2], a.rect[3]]];
+    if (!pts.every(inBounds)) err(`vùng ${name} ra ngoài bản đồ`);
+  }
+
+  const ids = new Set<string>();
+  const occupied = new Set<string>();
+  const all = [...c.player, ...c.enemies, ...c.reinforcements.flatMap((w) => w.units)];
+  for (const p of all) {
+    if (ids.has(p.id)) err(`id đặt quân trùng: ${p.id}`);
+    ids.add(p.id);
+    if (!unitIds.has(p.unitId)) err(`${p.id}: không có đơn vị ${p.unitId}`);
+    if (p.weaponId && !weaponIds.has(p.weaponId)) err(`${p.id}: không có vũ khí ${p.weaponId}`);
+    if (p.guardArea && !(p.guardArea in c.areas)) err(`${p.id}: không có vùng ${p.guardArea}`);
+    if (!inBounds(p.at)) err(`${p.id}: vị trí ${p.at.join(",")} ra ngoài bản đồ`);
+  }
+  for (const p of [...c.player, ...c.enemies]) {
+    const k = p.at.join(",");
+    if (occupied.has(k)) err(`${p.id}: ô ${k} đã có quân`);
+    occupied.add(k);
+  }
+  for (const it of c.items) if (!inBounds(it.at)) err(`vật phẩm ${it.id} ra ngoài bản đồ`);
+
+  const objs = [c.objectives.primary, ...c.objectives.secondary, ...c.objectives.character, ...c.objectives.mastery];
+  for (const o of objs) {
+    const refs = { units: [] as string[], areas: [] as string[] };
+    conditionRefs(o.condition, refs);
+    for (const u of refs.units) if (!ids.has(u)) err(`nhiệm vụ ${o.id}: không có quân ${u}`);
+    for (const a of refs.areas) if (!(a in c.areas)) err(`nhiệm vụ ${o.id}: không có vùng ${a}`);
+  }
+  for (const s of [c.dialogues.pre, c.dialogues.post]) if (s && !sceneIds.has(s)) err(`không có cảnh hội thoại ${s}`);
+}
+
+for (const f of under("chapters")) {
+  const c = validate(f, chapterSchema);
+  if (c) checkChapter(f, c);
+}
+
+try {
+  for (const [out, text] of buildStory()) {
+    if (!existsSync(out) || readFileSync(out, "utf8") !== text) errors.push(`${out}: chưa khớp với kịch bản Markdown, chạy pnpm story:build`);
+  }
+} catch (e) {
+  errors.push(`kịch bản: ${(e as Error).message}`);
 }
 
 if (errors.length > 0) {
@@ -31,4 +135,4 @@ if (errors.length > 0) {
   for (const e of errors) console.error(`  ${e}`);
   process.exit(1);
 }
-console.log(`content:check: ${files.length} file, không lỗi`);
+console.log(`content:check: ${files.length} file, ${unitIds.size} đơn vị, ${sceneIds.size} cảnh, không lỗi`);

@@ -1,0 +1,84 @@
+{
+  "id": "p1-ch01",
+  "part": 1,
+  "stage": 1,
+  "number": 1,
+  "title": "Khởi nghĩa từ Ái Châu & Lời hiệu triệu dựng cờ",
+  "context": "Năm 938, sau khi nha tướng Kiều Công Tiễn giết Tiết độ sứ Dương Đình Nghệ (937), Ngô Quyền (con rể Đình Nghệ, đang quản Ái Châu) cất quân từ Ái Châu ra đánh kẻ phản nghịch.",
+  "seed": 938,
+  "map": {
+    "legend": { ".": "plain", "=": "road", "f": "forest", "h": "hill", "M": "mountain", "w": "shallow-water", "v": "village", "F": "fort" },
+    "rows": [
+      "MMhh.vv..ff.hFF.",
+      "Mhh..vv..ff..FF.",
+      "hh....=======hh.",
+      "f..w..=..ff.....",
+      "ff.w..=..fhh..f.",
+      ".f.w..=...hh..f.",
+      "...ww.=......ff.",
+      ".h..w.=..ff.....",
+      "hhh.w=====......",
+      "h..===..w...ff.."
+    ]
+  },
+  "areas": {
+    "rally-point": { "rect": [5, 0, 6, 1] },
+    "mound": { "rect": [10, 4, 11, 5] },
+    "outpost": { "rect": [12, 0, 15, 2] }
+  },
+  "turnLimit": 15,
+  "startingSupply": 60,
+  "startingMorale": 60,
+  "player": [
+    { "id": "quan-su-p1", "unitId": "quan-su-p1", "at": [1, 9] },
+    { "id": "ngo-quyen", "unitId": "ngo-quyen", "at": [3, 9] },
+    { "id": "duong-tam-kha", "unitId": "duong-tam-kha", "at": [4, 9] },
+    { "id": "dinh-cong-tru", "unitId": "dinh-cong-tru", "at": [3, 8] },
+    { "id": "nghia-binh-1", "unitId": "nghia-binh-ai-chau", "at": [2, 9] },
+    { "id": "nghia-binh-2", "unitId": "nghia-binh-ai-chau", "at": [0, 7], "weaponId": "cung-go" }
+  ],
+  "enemies": [
+    { "id": "tien-tieu-1", "unitId": "linh-don", "at": [6, 6], "behavior": "charge" },
+    { "id": "tien-tieu-2", "unitId": "linh-dao-don", "at": [7, 5], "behavior": "charge" },
+    { "id": "tien-tieu-cung", "unitId": "cung-thu-don", "at": [9, 4], "behavior": "in-range" },
+    { "id": "gac-1", "unitId": "linh-don", "at": [12, 2], "behavior": "guard-area", "guardArea": "outpost" },
+    { "id": "gac-cung", "unitId": "cung-thu-don", "at": [13, 1], "behavior": "guard-area", "guardArea": "outpost" },
+    { "id": "p1-ch01-boss", "unitId": "chi-huy-canh-gac", "at": [14, 0], "behavior": "hold", "isBoss": true }
+  ],
+  "reinforcements": [
+    { "turn": 3, "units": [
+      { "id": "vien-1", "unitId": "linh-dao-don", "at": [15, 4], "behavior": "charge" },
+      { "id": "vien-2", "unitId": "linh-don", "at": [15, 5], "behavior": "charge" }
+    ] },
+    { "turn": 4, "units": [
+      { "id": "vien-3", "unitId": "cung-thu-don", "at": [15, 6], "behavior": "charge" }
+    ] }
+  ],
+  "items": [
+    { "id": "ruong-1", "tag": "supply-chest", "name": "Rương lương thảo", "at": [1, 1], "supply": 10 },
+    { "id": "ruong-2", "tag": "supply-chest", "name": "Rương vật liệu rèn", "at": [11, 4], "supply": 0 }
+  ],
+  "objectives": {
+    "primary": { "id": "main", "text": "Đưa Ngô Quyền tới điểm tập kết và hạ chỉ huy canh gác",
+      "condition": { "type": "all", "of": [
+        { "type": "reach-tile", "unitId": "ngo-quyen", "area": "rally-point" },
+        { "type": "defeat-unit", "unitId": "p1-ch01-boss" } ] } },
+    "secondary": [
+      { "id": "chests", "text": "Thu gom 2 rương tiếp tế trên đồi", "condition": { "type": "collect", "itemTag": "supply-chest", "count": 2 } }
+    ],
+    "character": [
+      { "id": "tam-kha-mound", "text": "Dương Tam Kha giữ gò đất ít nhất 2 lượt", "condition": { "type": "unit-action", "unitId": "duong-tam-kha", "action": "stand-on", "area": "mound", "turns": 2 } }
+    ],
+    "mastery": [
+      { "id": "fast", "text": "Xong trong 8 lượt, Sĩ khí từ 65 trở lên", "condition": { "type": "all", "of": [
+        { "type": "turns-at-most", "value": 8 },
+        { "type": "morale-at-least", "value": 65 } ] } }
+    ]
+  },
+  "hints": [
+    "Ưu tiên Vanguard và Flanker mở đường nhanh.",
+    "Đừng dồn mọi đòn nặng vào một vũ khí ngay đầu trận: Độ bền sẽ cạn."
+  ],
+  "dialogues": { "pre": "p1-ch01-pre", "post": "p1-ch01-post" },
+  "supportsUnlocked": ["quan-su-p1--ngo-quyen:C"]
+}

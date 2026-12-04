@@ -20,6 +20,8 @@ export interface StageView {
   cursor?: [number, number];
   /** Phe đang đi: chỉ làm mờ đơn vị đã hành động của phe này. */
   phase?: "player" | "enemy";
+  /** Ô có vật phẩm chưa nhặt. */
+  items?: [number, number][];
 }
 
 interface Props {
@@ -39,6 +41,9 @@ const TERRAIN_COLOR: Record<string, number> = {
   river: 0x6f9aa8,
   village: 0xd9b38c,
   fort: 0xa8876a,
+  "stake-hidden": 0x6f9aa8,
+  "stake-revealed": 0x8a8f86,
+  mudflat: 0xb9a888,
 };
 const INK = 0x1f1a14;
 const PLAYER = 0x2b4a6f;
@@ -129,6 +134,15 @@ export default function BattleStage({ view, onTile }: Props) {
               tiles.moveTo(cx - r, cy + r * 0.6).lineTo(cx, cy - r).lineTo(cx + r, cy + r * 0.6).stroke({ width: 1.5, color: INK, alpha: 0.45 });
             } else if (id === "fort" || id === "village") {
               tiles.rect(x * size + size * 0.25, y * size + size * 0.3, size * 0.5, size * 0.45).stroke({ width: 1.5, color: INK, alpha: 0.5 });
+            } else if (id === "stake-hidden" || id === "stake-revealed") {
+              // Cọc: phe ta biết chỗ đóng cọc nên luôn thấy dấu; nước lên thì nét mờ.
+              const a = id === "stake-revealed" ? 0.8 : 0.3;
+              for (const fx of [0.3, 0.5, 0.7]) {
+                const cx = x * size + size * fx;
+                tiles.moveTo(cx, y * size + size * 0.75).lineTo(cx, y * size + size * 0.3).stroke({ width: 2, color: INK, alpha: a });
+              }
+            } else if (id === "mudflat") {
+              tiles.circle(x * size + size * 0.35, y * size + size * 0.6, size * 0.05).circle(x * size + size * 0.65, y * size + size * 0.4, size * 0.05).fill({ color: INK, alpha: 0.3 });
             } else if (id === "river" || id === "shallow-water" || id === "swamp") {
               const yy = y * size + size * 0.55;
               tiles.moveTo(x * size + size * 0.2, yy).bezierCurveTo(x * size + size * 0.4, yy - size * 0.12, x * size + size * 0.6, yy + size * 0.12, x * size + size * 0.8, yy).stroke({ width: 1.2, color: INK, alpha: 0.35 });
@@ -151,6 +165,10 @@ export default function BattleStage({ view, onTile }: Props) {
         paint(v.dangerTiles, ENEMY, 0.16);
         paint(v.attackTiles, ENEMY, 0.32);
         paint(v.moveTiles, MOVE, 0.35);
+        for (const [ix, iy] of v.items ?? []) {
+          // Rương tạm: ô vuông vàng viền mực.
+          marks.rect(ix * size + size * 0.3, iy * size + size * 0.35, size * 0.4, size * 0.3).fill(GOLD).stroke({ width: 1.5, color: INK });
+        }
         if (v.cursor) marks.rect(v.cursor[0] * size + 2, v.cursor[1] * size + 2, size - 4, size - 4).stroke({ width: 3, color: INK });
 
         for (const child of units.removeChildren()) child.destroy({ children: true });
@@ -164,6 +182,7 @@ export default function BattleStage({ view, onTile }: Props) {
           const color = u.faction === "player" ? PLAYER : ENEMY;
           g.circle(0, 0, r).fill({ color, alpha: u.acted && u.faction === v.phase ? 0.45 : 1 });
           if (u.isProtected || u.isBoss) g.circle(0, 0, r + 3).stroke({ width: 3, color: GOLD });
+          if (u.stuck) g.moveTo(-r, -r).lineTo(r, r).moveTo(r, -r).lineTo(-r, r).stroke({ width: 2, color: INK, alpha: 0.7 });
           if (u.id === v.selectedId) g.circle(0, 0, r + 6).stroke({ width: 2, color: INK });
           if (v.targetIds?.has(u.id)) g.circle(0, 0, r + 6).stroke({ width: 3, color: ENEMY });
           // Thanh máu.

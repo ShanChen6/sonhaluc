@@ -1,0 +1,42 @@
+{
+  "$comment": "Nhân vật phe ta Phần I (GDD 4.1). Chỉ số và growth là số tạm, cân bằng ở M6.",
+  "units": [
+    {
+      "id": "quan-su-p1", "name": "Quân sư", "label": "QS", "part": 1, "isHistorical": false, "isAvatar": true, "isProtected": true,
+      "archetypes": ["tactician"], "moveType": "foot", "weaponId": "quat-lenh",
+      "stats": { "hp": 18, "atk": 4, "def": 3, "res": 6, "dex": 7, "spd": 7, "lck": 8, "mov": 5 },
+      "growthRates": { "hp": 50, "atk": 25, "def": 25, "res": 50, "dex": 50, "spd": 45, "lck": 55, "mov": 0 }
+    },
+    {
+      "id": "ngo-quyen", "name": "Ngô Quyền", "label": "Quyền", "part": 1, "isHistorical": true, "isProtected": true,
+      "archetypes": ["lord"], "moveType": "foot", "weaponId": "kiem-sat", "skills": ["hieu-lenh-bach-dang"],
+      "personalSkill": { "name": "Hiệu lệnh Bạch Đằng", "text": "Đồng minh trong phạm vi 2 ô nhận ít hơn 2 sát thương từ lâu thuyền. Mỗi lần con nước đổi, Sĩ khí phe ta +5." },
+      "stats": { "hp": 26, "atk": 8, "def": 6, "res": 3, "dex": 8, "spd": 8, "lck": 7, "mov": 5 },
+      "growthRates": { "hp": 70, "atk": 50, "def": 40, "res": 25, "dex": 50, "spd": 45, "lck": 40, "mov": 0 }
+    },
+    {
+      "id": "duong-tam-kha", "name": "Dương Tam Kha", "label": "Kha", "part": 1, "isHistorical": true,
+      "archetypes": ["wall"], "moveType": "foot", "weaponId": "dao-phu",
+      "stats": { "hp": 27, "atk": 8, "def": 8, "res": 1, "dex": 5, "spd": 4, "lck": 3, "mov": 4 },
+      "growthRates": { "hp": 80, "atk": 45, "def": 55, "res": 10, "dex": 35, "spd": 25, "lck": 20, "mov": 0 }
+    },
+    {
+      "id": "dinh-cong-tru", "name": "Đinh Công Trứ", "label": "Trứ", "part": 1, "isHistorical": true,
+      "archetypes": ["vanguard"], "moveType": "foot", "weaponId": "giao-sat",
+      "stats": { "hp": 23, "atk": 7, "def": 6, "res": 2, "dex": 6, "spd": 6, "lck": 4, "mov": 5 },
+      "growthRates": { "hp": 65, "atk": 50, "def": 40, "res": 15, "dex": 45, "spd": 40, "lck": 30, "mov": 0 }
+    },
+    {
+      "id": "thuy-tuong-ven-song", "name": "Thủy tướng ven sông", "label": "Thủy", "part": 1, "isHistorical": false,
+      "archetypes": ["flanker"], "moveType": "boat-light", "weaponId": "thuyen-nhe",
+      "stats": { "hp": 20, "atk": 6, "def": 4, "res": 2, "dex": 7, "spd": 8, "lck": 3, "mov": 6 },
+      "growthRates": { "hp": 55, "atk": 40, "def": 30, "res": 15, "dex": 50, "spd": 55, "lck": 30, "mov": 0 }
+    },
+    {
+      "id": "nghia-binh-ai-chau", "name": "Nghĩa binh Ái Châu", "label": "Binh", "part": 1, "isHistorical": false,
+      "archetypes": ["support", "flanker"], "moveType": "foot", "weaponId": "giao-sat",
+      "stats": { "hp": 19, "atk": 6, "def": 4, "res": 1, "dex": 5, "spd": 6, "lck": 3, "mov": 5 },
+      "growthRates": { "hp": 55, "atk": 40, "def": 30, "res": 15, "dex": 40, "spd": 40, "lck": 30, "mov": 0 }
+    }
+  ]
+}

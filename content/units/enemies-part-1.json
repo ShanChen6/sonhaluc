@@ -1,0 +1,181 @@
+{
+  "$comment": "Mẫu đơn vị địch Phần I. Chương không có tên trong sử thì dùng chức danh chung (character-review.md, câu 5). Số tạm.",
+  "units": [
+    {
+      "id": "linh-don",
+      "name": "Lính đồn",
+      "label": "Đồn",
+      "part": 1,
+      "isHistorical": false,
+      "archetypes": [
+        "vanguard"
+      ],
+      "moveType": "foot",
+      "weaponId": "giao-sat",
+      "stats": {
+        "hp": 17,
+        "atk": 6,
+        "def": 3,
+        "res": 0,
+        "dex": 4,
+        "spd": 4,
+        "lck": 1,
+        "mov": 5
+      }
+    },
+    {
+      "id": "linh-dao-don",
+      "name": "Lính đao",
+      "label": "Đao",
+      "part": 1,
+      "isHistorical": false,
+      "archetypes": [
+        "vanguard"
+      ],
+      "moveType": "foot",
+      "weaponId": "dao-phu",
+      "stats": {
+        "hp": 18,
+        "atk": 6,
+        "def": 3,
+        "res": 0,
+        "dex": 3,
+        "spd": 4,
+        "lck": 1,
+        "mov": 5
+      }
+    },
+    {
+      "id": "cung-thu-don",
+      "name": "Cung thủ đồn",
+      "label": "Cung",
+      "part": 1,
+      "isHistorical": false,
+      "archetypes": [
+        "ranged"
+      ],
+      "moveType": "foot",
+      "weaponId": "cung-go",
+      "stats": {
+        "hp": 15,
+        "atk": 5,
+        "def": 2,
+        "res": 1,
+        "dex": 6,
+        "spd": 5,
+        "lck": 1,
+        "mov": 5
+      }
+    },
+    {
+      "id": "chi-huy-canh-gac",
+      "name": "Chỉ huy canh gác",
+      "label": "Huy",
+      "part": 1,
+      "isHistorical": false,
+      "archetypes": [
+        "lord"
+      ],
+      "moveType": "foot",
+      "weaponId": "kiem-sat",
+      "stats": {
+        "hp": 25,
+        "atk": 8,
+        "def": 6,
+        "res": 2,
+        "dex": 6,
+        "spd": 5,
+        "lck": 3,
+        "mov": 4
+      }
+    },
+    {
+      "id": "lau-thuyen-nam-han",
+      "name": "Lâu thuyền Nam Hán",
+      "label": "Lâu",
+      "part": 1,
+      "isHistorical": false,
+      "archetypes": [
+        "vanguard"
+      ],
+      "moveType": "boat-heavy",
+      "weaponId": "lau-thuyen",
+      "stats": {
+        "hp": 26,
+        "atk": 7,
+        "def": 6,
+        "res": 1,
+        "dex": 4,
+        "spd": 3,
+        "lck": 1,
+        "mov": 4
+      }
+    },
+    {
+      "id": "thuyen-van-tai-nam-han",
+      "name": "Thuyền vận tải Nam Hán",
+      "label": "Tải",
+      "part": 1,
+      "isHistorical": false,
+      "archetypes": [
+        "support"
+      ],
+      "moveType": "boat-heavy",
+      "weaponId": "thuyen-van-tai",
+      "stats": {
+        "hp": 22,
+        "atk": 5,
+        "def": 5,
+        "res": 1,
+        "dex": 3,
+        "spd": 3,
+        "lck": 1,
+        "mov": 4
+      }
+    },
+    {
+      "id": "thuyen-nhe-nam-han",
+      "name": "Thuyền nhẹ Nam Hán",
+      "label": "Nhẹ",
+      "part": 1,
+      "isHistorical": false,
+      "archetypes": [
+        "flanker"
+      ],
+      "moveType": "boat-light",
+      "weaponId": "thuyen-nhe",
+      "stats": {
+        "hp": 18,
+        "atk": 6,
+        "def": 3,
+        "res": 1,
+        "dex": 6,
+        "spd": 7,
+        "lck": 2,
+        "mov": 6
+      }
+    },
+    {
+      "id": "luu-hoang-thao",
+      "name": "Lưu Hoằng Tháo",
+      "label": "Tháo",
+      "part": 1,
+      "isHistorical": true,
+      "archetypes": [
+        "lord"
+      ],
+      "moveType": "boat-heavy",
+      "weaponId": "lau-thuyen-chu",
+      "stats": {
+        "hp": 32,
+        "atk": 9,
+        "def": 7,
+        "res": 3,
+        "dex": 6,
+        "spd": 4,
+        "lck": 4,
+        "mov": 4
+      }
+    }
+  ]
+}

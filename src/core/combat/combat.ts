@@ -12,6 +12,8 @@ export interface CombatContext {
   morale: Record<Faction, number>;
   /** Mức phạt ATK/DEF do hết Lương thảo (0–3). */
   supplyPenalty: Record<Faction, number>;
+  /** Giảm sát thương do kỹ năng/hào quang (ví dụ Hiệu lệnh Bạch Đằng). */
+  reduction?: (attacker: UnitState, defender: UnitState, defenderPos: Pos) => number;
 }
 
 export function triangleClassOf(u: UnitState): TriangleClass | null {
@@ -104,7 +106,8 @@ export function strikeStats(ctx: CombatContext, me: Side, foe: Side, durability 
   );
   const special = effective ? r.effectiveMult : 1;
   const myMorale = ctx.morale[me.unit.faction];
-  const damage = Math.round(baseDmg * moraleMult(set, myMorale) * special);
+  const reduced = ctx.reduction?.(me.unit, foe.unit, foe.pos) ?? 0;
+  const damage = Math.max(0, Math.round(baseDmg * moraleMult(set, myMorale) * special) - reduced);
 
   // Cung/nỏ bị áp sát ở ô hẹp (rừng, đầm): −Hit và không phản đòn.
   const rangedCornered =

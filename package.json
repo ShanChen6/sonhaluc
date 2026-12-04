@@ -16,7 +16,8 @@
     "content:check": "tsx scripts/check-content.ts",
     "test": "node --import tsx --test \"tests/**/*.test.ts\"",
     "e2e": "playwright test",
-    "check": "pnpm lint && pnpm typecheck && pnpm knip && pnpm content:check && pnpm test"
+    "check": "pnpm lint && pnpm typecheck && pnpm knip && pnpm content:check && pnpm test",
+    "story:build": "tsx scripts/story.ts"
   },
   "pnpm": {
     "onlyBuiltDependencies": [
@@ -29,7 +30,8 @@
     "next": "16.4.6",
     "pixi.js": "8.5.2",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-dom": "19.3.1",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@playwright/test": "1.63.0",

@@ -37,12 +37,12 @@ export default function Home() {
 
       <div className="flex flex-wrap items-center gap-4">
         <Link href="/game" className="btn">
-          Vào trận thử
+          Chơi thử
         </Link>
-        <span className="text-sm text-dam">Bàn cờ thử lõi chiến đấu, chưa phải chương lịch sử.</span>
+        <span className="text-sm text-dam">Phần I: Chương 1 và trận Bạch Đằng (Chương 6).</span>
       </div>
 
-      <footer className="text-sm text-dam">Bản chơi thử đầu tiên: Phần I, Chương 1 và trận Bạch Đằng.</footer>
+      <footer className="text-sm text-dam">Hình ảnh hiện là hình tạm; số liệu cân bằng là số tạm.</footer>
     </main>
   );
 }

@@ -125,3 +125,10 @@ Những chỗ spec chưa nói rõ, code đang làm như sau (đều là lựa ch
 - **Dự báo** hiện HP sau trận theo giả định mọi đòn đều trúng.
 - **Cung/nỏ trên gò đồi** được `TerrainBonus = +1`.
 - **Nhóm khắc chế** suy ra từ đơn vị: kỵ binh (theo `moveType`) đứng trước, rồi tới loại vũ khí (giáo → `spear`, kiếm và đao → `blade`, thuyền theo loại thuyền).
+
+## Ghi chú triển khai (M2, 05/12/2026)
+
+- **Thủy triều Ch.6:** nước lên 3 lượt, rút 2 lượt, đổi ở đầu lượt ta. Khi nước rút, thuyền `boat-heavy` đang đứng trên bãi cọc mất **40%** HP tối đa và bị mắc (không di chuyển, vẫn đánh được) tới khi nước lên lại. Mỗi thuyền địch mắc cọc cộng bộ đếm `stake-trap`.
+- **Hiệu lệnh Bạch Đằng:** mỗi lần con nước đổi mà Ngô Quyền còn sống, Sĩ khí phe ta +5 (dùng mức `commandOrSupportRankUp`). Thuyền chiến (`boat-war`) đánh đồng minh đứng trong 2 ô quanh Ngô Quyền bị trừ 2 sát thương. Nếu lúc đổi nước có đồng minh trong 2 ô thì cộng bộ đếm cho nhiệm vụ Nhân vật.
+- **Chưa làm:** thuyền nhẹ mất lợi thế khi đứng trên cọc lộ; thuyền lớn +MOV khi nước lên.
+- **Kiểm tra độ khó (số tạm):** bot đơn giản thắng Ch.1 khoảng 16/30 ván; ở Ch.6 bot biết lùi qua bãi cọc khi nước lên thắng khoảng 6/30. Đứng yên chỉ bấm hết lượt thì thua cả hai chương.

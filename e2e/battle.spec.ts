@@ -14,7 +14,7 @@ async function tapper(page: Page) {
 test("trận thử: chọn quân, đi, chờ, hết lượt, địch đi, sang lượt 2", async ({ page }) => {
   const errors: string[] = [];
   page.on("pageerror", (e) => errors.push(e.message));
-  await page.goto("/game");
+  await page.goto("/game/test");
   const tap = await tapper(page);
 
   await tap(2, 8); // Chủ tướng
@@ -32,7 +32,7 @@ test("trận thử: chọn quân, đi, chờ, hết lượt, địch đi, sang l
 });
 
 test("trận thử: dự báo giao tranh rồi xác nhận đánh", async ({ page }) => {
-  await page.goto("/game");
+  await page.goto("/game/test");
   const tap = await tapper(page);
   await page.getByRole("button", { name: /Tốc độ địch/ }).click();
   await page.getByRole("button", { name: /Tốc độ địch/ }).click();

@@ -1,0 +1,130 @@
+{
+  "$comment": "Sinh từ docs/design/chapter-dialogues/part-1.md bằng pnpm story:build. Không sửa tay.",
+  "scenes": [
+    {
+      "id": "p1-ch01-pre",
+      "title": "Lời hiệu triệu ở Ái Châu",
+      "setting": "Năm 938, ở Ái Châu. Tin Kiều Công Tiễn giết Tiết độ sứ Dương Đình Nghệ đã truyền khắp các châu.",
+      "lines": [
+        {
+          "speaker": "Dương Tam Kha",
+          "text": "Công Tiễn giết chủ để đoạt chức. Nay hắn còn sai người sang Nam Hán xin quân."
+        },
+        {
+          "speaker": "Ngô Quyền",
+          "text": "Ông nhạc ta chết dưới tay kẻ dưới. Ta không ra quân thì còn ai ra?",
+          "note": "Toàn thư chép Ngô Quyền là con rể Dương Đình Nghệ, đang quản Ái Châu; Kiều Công Tiễn giết Đình Nghệ năm 937 và cầu viện Nam Hán."
+        },
+        {
+          "speaker": "Quân sư",
+          "text": "Đường ra Đại La phải qua mấy chốt canh. Bọn giữ chốt chưa biết quân ta đã đi."
+        },
+        {
+          "speaker": "Ngô Quyền",
+          "text": "Tiên sinh là người của nhà giữ sách, theo ta từ hôm nào mà đã biết đường như người bản xứ?"
+        },
+        {
+          "speaker": "Quân sư",
+          "text": "Nhà tôi chép chuyện đất này đã mấy đời. Biết đường là việc đầu tiên của người chép sử."
+        },
+        {
+          "speaker": "Đinh Công Trứ",
+          "text": "Quân Hoan Châu đã sẵn sàng. Tướng quân chỉ cần dựng cờ.",
+          "note": "Toàn thư chép Đinh Công Trứ là nha tướng của Dương Đình Nghệ, quyền thứ sử Hoan Châu, về sau theo Ngô Vương. Việc ông có mặt ở trận này là suy diễn."
+        },
+        {
+          "speaker": "Ngô Quyền",
+          "text": "Vậy thì đi. Trước hết lấy điểm tập kết ở làng phía bắc, rồi phá chốt canh. Tam Kha, giữ gò đất giữa đường cho ta."
+        },
+        {
+          "speaker": "Dương Tam Kha",
+          "text": "Gò ấy còn đứng thì đường của tướng quân còn mở."
+        }
+      ]
+    },
+    {
+      "id": "p1-ch01-post",
+      "title": "Cờ đã dựng",
+      "setting": "Chốt canh đã phá. Quân các làng quanh đó kéo đến xin theo.",
+      "lines": [
+        {
+          "speaker": "Đinh Công Trứ",
+          "text": "Mới qua một chốt mà người theo đã đông gấp đôi."
+        },
+        {
+          "speaker": "Ngô Quyền",
+          "text": "Người ta không theo ta. Người ta theo cái lẽ phải đòi nợ máu cho Dương công."
+        },
+        {
+          "speaker": "Quân sư",
+          "text": "Hôm nay tôi chép một dòng: năm Mậu Tuất, Ngô Quyền cất quân từ Ái Châu."
+        },
+        {
+          "speaker": "Ngô Quyền",
+          "text": "Chép ngắn thôi, tiên sinh. Đường tới Đại La còn dài."
+        }
+      ]
+    },
+    {
+      "id": "p1-ch06-pre",
+      "title": "Cọc dưới sông Bạch Đằng",
+      "setting": "Cuối năm 938. Kiều Công Tiễn đã bị giết ở Đại La; thuyền Nam Hán do Lưu Hoằng Tháo cầm đầu đang theo sông Bạch Đằng vào.",
+      "lines": [
+        {
+          "speaker": "Dương Tam Kha",
+          "text": "Thuyền chúng cao như nhà, trên có lầu. Thuyền ta đánh tay đôi không lại."
+        },
+        {
+          "speaker": "Ngô Quyền",
+          "text": "Vì thế mới cần cọc. Cọc đã đóng ngầm ở cửa biển, đầu vạt nhọn, bịt sắt. Nước lên thì cọc chìm, thuyền chúng không thấy.",
+          "note": "Toàn thư chép Ngô Quyền sai đóng cọc lớn vạt nhọn bịt sắt ở cửa biển, rồi nhân triều lên dùng thuyền nhẹ khiêu chiến, giả thua để dụ địch đuổi theo."
+        },
+        {
+          "speaker": "Quân sư",
+          "text": "Nước lên ba lượt rồi rút. Thuyền nhẹ phải nhử chúng vào đúng bãi cọc trước khi nước rút."
+        },
+        {
+          "speaker": "Ngô Quyền",
+          "text": "Hoằng Tháo còn trẻ, đem quân từ xa tới, quân đã mệt. Nội ứng là Công Tiễn thì đã chết. Hắn mất vía trước khi giao chiến rồi.",
+          "note": "phỏng theo lời Ngô Quyền bàn với các tướng, chép trong Toàn thư năm Mậu Tuất [938]."
+        },
+        {
+          "speaker": "Đinh Công Trứ",
+          "text": "Còn quân trên bờ?"
+        },
+        {
+          "speaker": "Ngô Quyền",
+          "text": "Giữ hai bờ. Khi nước rút, bãi bồi thành đất, các ông xuống đánh những thuyền mắc cọc."
+        }
+      ]
+    },
+    {
+      "id": "p1-ch06-post",
+      "title": "Nước rút",
+      "setting": "Triều đã rút hẳn. Thuyền lớn của Nam Hán mắc trên bãi cọc, nhiều chiếc lật úp.",
+      "lines": [
+        {
+          "speaker": "Dương Tam Kha",
+          "text": "Hoằng Tháo đã chết. Quân Nam Hán chết đuối quá nửa.",
+          "note": "Toàn thư chép quân Nam Hán thua to, bắt được Hoằng Tháo và giết đi; vua Nam Hán là Lưu Cung thương khóc, thu nhặt quân còn sót rồi rút về."
+        },
+        {
+          "speaker": "Đinh Công Trứ",
+          "text": "Từ nay chúng sẽ còn dám vào sông này nữa không?"
+        },
+        {
+          "speaker": "Ngô Quyền",
+          "text": "Chúng sẽ nhớ con nước ở đây. Chúng ta cũng phải nhớ."
+        },
+        {
+          "speaker": "Quân sư",
+          "text": "Tôi sẽ chép cả lịch con nước hôm nay vào sách. Đời sau có giặc theo đường này, người giữ nước sẽ biết phải làm gì."
+        },
+        {
+          "speaker": "Ngô Quyền",
+          "text": "Chép đi, tiên sinh. Chép cho kỹ."
+        }
+      ]
+    }
+  ]
+}

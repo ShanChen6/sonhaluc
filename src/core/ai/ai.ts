@@ -6,7 +6,7 @@ import { forecast, strikeStats, triangleSign, type CombatContext } from "../comb
 import { posKey, terrainAt, unKey, type Pos } from "../grid/grid";
 import { attackTiles, distanceField, inRange, reachable } from "../grid/pathfinding";
 import { createRng } from "../rng";
-import { alive, combatContext, type BattleSetup, type BattleState, type Command } from "../turn/battle";
+import { alive, boardOf, combatContext, type BattleSetup, type BattleState, type Command } from "../turn/battle";
 import type { UnitState } from "../types";
 
 interface Candidate {
@@ -45,8 +45,8 @@ function threatAt(ctx: CombatContext, s: BattleState, me: UnitState, threats: Ma
   return total;
 }
 
-function terrainScore(setup: BattleSetup, tile: Pos): number {
-  const t = terrainAt(setup.grid, setup.set, tile[0], tile[1]);
+function terrainScore(setup: BattleSetup, s: BattleState, tile: Pos): number {
+  const t = terrainAt(boardOf(setup, s), setup.set, tile[0], tile[1]);
   return t.avoid / 10 + t.defBonus;
 }
 
@@ -56,14 +56,15 @@ function candidatesFor(setup: BattleSetup, s: BattleState, me: UnitState, threat
   const behavior = me.behavior === "guard-area" ? (me.triggered ? "charge" : "hold") : (me.behavior ?? "charge");
   const riskW = me.isBoss || behavior === "hold" ? w.riskBoss : w.risk;
 
-  const reach = reachable(setup.grid, setup.set, s.units, me);
+  const board = boardOf(setup, s);
+  const reach = reachable(board, setup.set, s.units, me);
   const stands: Pos[] = behavior === "hold" ? [me.pos] : [...reach.cost.keys()].map(unKey);
   const foes = alive(s, "player");
 
   const out: Candidate[] = [];
   for (const to of stands) {
     const risk = threatAt(ctx, s, me, threats, to);
-    const terrain = terrainScore(setup, to);
+    const terrain = terrainScore(setup, s, to);
     for (const t of foes) {
       if (!inRange(to, t.pos, me.weapon.range)) continue;
       const fc = forecast(ctx, me, to, t);
@@ -81,12 +82,12 @@ function candidatesFor(setup: BattleSetup, s: BattleState, me: UnitState, threat
 
   // Không đánh được ai.
   if (behavior === "hold" || behavior === "in-range") return [{ to: me.pos, score: 0, canKill: false }];
-  const dist = distanceField(setup.grid, setup.set, me, foes.map((f) => f.pos));
+  const dist = distanceField(board, setup.set, me, foes.map((f) => f.pos));
   for (const to of stands) {
     const d = dist.get(posKey(to));
     if (d === undefined) continue;
     const risk = threatAt(ctx, s, me, threats, to);
-    out.push({ to, score: -w.goal * d - riskW * risk + w.terrain * terrainScore(setup, to), canKill: false });
+    out.push({ to, score: -w.goal * d - riskW * risk + w.terrain * terrainScore(setup, s, to), canKill: false });
   }
   return out.length > 0 ? out : [{ to: me.pos, score: 0, canKill: false }];
 }
@@ -106,8 +107,9 @@ export function nextEnemyCommand(setup: BattleSetup, s: BattleState): Command {
   // Vùng đe dọa của từng đơn vị ta, tính một lần theo vị trí hiện tại.
   const threats = new Map<string, Set<number>>();
   for (const p of alive(s, "player")) {
-    const r = reachable(setup.grid, setup.set, s.units, p);
-    const set = attackTiles(setup.grid, r, p.weapon.range);
+    const board = boardOf(setup, s);
+    const r = reachable(board, setup.set, s.units, p);
+    const set = attackTiles(board, r, p.weapon.range);
     for (const k of r.cost.keys()) set.add(k);
     threats.set(p.id, set);
   }

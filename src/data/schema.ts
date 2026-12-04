@@ -1,0 +1,129 @@
+// Schema Zod cho file nội dung (content/). `pnpm content:check` dùng các schema này để báo lỗi sớm.
+
+import { z } from "zod";
+import type { Condition } from "../core/objectives/objectives";
+
+const pos = z.tuple([z.number().int().nonnegative(), z.number().int().nonnegative()]);
+const statsShape = { hp: z.number(), atk: z.number(), def: z.number(), res: z.number(), dex: z.number(), spd: z.number(), lck: z.number(), mov: z.number() };
+const stats = z.object(statsShape).strict();
+const moveType = z.enum(["foot", "cavalry", "heavy", "boat-light", "boat-heavy", "amphibious"]);
+const archetype = z.enum(["lord", "vanguard", "flanker", "wall", "tactician", "support", "ranged", "siege"]);
+const behavior = z.enum(["charge", "hold", "guard-area", "in-range"]);
+
+export const unitDefSchema = z
+  .object({
+    id: z.string().regex(/^[a-z0-9-]+$/),
+    name: z.string().min(1),
+    label: z.string().min(1).max(6),
+    part: z.number().int().min(1).max(7),
+    isHistorical: z.boolean(),
+    isAvatar: z.boolean().optional(),
+    isProtected: z.boolean().optional(),
+    archetypes: z.array(archetype).min(1),
+    moveType,
+    weaponId: z.string(),
+    skills: z.array(z.string()).optional(),
+    personalSkill: z.object({ name: z.string(), text: z.string() }).optional(),
+    stats,
+    growthRates: stats.optional(),
+  })
+  .strict();
+
+export const unitFileSchema = z.object({ $comment: z.string().optional(), units: z.array(unitDefSchema) }).strict();
+
+export const conditionSchema: z.ZodType<Condition> = z.lazy(() =>
+  z.union([
+    z.object({ type: z.literal("defeat-unit"), unitId: z.string() }).strict(),
+    z.object({ type: z.literal("defeat-all") }).strict(),
+    z.object({ type: z.literal("reach-tile"), unitId: z.string(), area: z.string() }).strict(),
+    z.object({ type: z.literal("protect-unit"), unitId: z.string() }).strict(),
+    z.object({ type: z.literal("collect"), itemTag: z.string(), count: z.number().int().positive() }).strict(),
+    z.object({ type: z.literal("counter-at-least"), counter: z.string(), value: z.number().int() }).strict(),
+    z.object({ type: z.literal("morale-at-least"), value: z.number().int() }).strict(),
+    z.object({ type: z.literal("turns-at-most"), value: z.number().int().positive() }).strict(),
+    z.object({ type: z.literal("no-unit-lost") }).strict(),
+    z.object({ type: z.literal("unit-action"), unitId: z.string(), action: z.literal("stand-on"), area: z.string(), turns: z.number().int().positive() }).strict(),
+    z.object({ type: z.literal("all"), of: z.array(conditionSchema) }).strict(),
+    z.object({ type: z.literal("any"), of: z.array(conditionSchema) }).strict(),
+  ]),
+);
+
+const objective = z.object({ id: z.string(), text: z.string().min(1), condition: conditionSchema }).strict();
+
+const placement = z
+  .object({
+    id: z.string().regex(/^[a-z0-9-]+$/),
+    unitId: z.string(),
+    at: pos,
+    behavior: behavior.optional(),
+    guardArea: z.string().optional(),
+    isBoss: z.boolean().optional(),
+    moveType: moveType.optional(),
+    weaponId: z.string().optional(),
+  })
+  .strict();
+
+const tide = z.enum(["high", "low"]);
+
+export const chapterSchema = z
+  .object({
+    id: z.string().regex(/^p[1-7]-ch(0[1-9]|1[0-2])$/),
+    part: z.number().int().min(1).max(7),
+    stage: z.union([z.literal(1), z.literal(2), z.literal(3)]),
+    number: z.number().int().min(1).max(12),
+    title: z.string().min(1),
+    context: z.string().min(1),
+    seed: z.number().int(),
+    map: z
+      .object({
+        legend: z.record(z.string().length(1), z.string()),
+        rows: z.array(z.string().min(1)).min(1),
+        environment: z
+          .object({
+            kind: z.literal("tide"),
+            pattern: z.array(tide).min(2),
+            startTurn: z.number().int(),
+            overrides: z.record(z.string(), z.object({ high: z.string(), low: z.string() }).strict()),
+            trapTile: z.string(),
+            trapMoveTypes: z.array(moveType),
+            trapDamagePct: z.number().min(0).max(100),
+          })
+          .strict()
+          .optional(),
+      })
+      .strict(),
+    areas: z.record(z.string(), z.union([z.object({ rect: z.tuple([z.number(), z.number(), z.number(), z.number()]) }).strict(), z.object({ tiles: z.array(pos) }).strict()])),
+    turnLimit: z.number().int().positive(),
+    startingSupply: z.number().int().nonnegative(),
+    startingMorale: z.number().int().min(0).max(100),
+    player: z.array(placement).min(1),
+    enemies: z.array(placement).min(1),
+    reinforcements: z.array(z.object({ turn: z.number().int().positive(), units: z.array(placement) }).strict()),
+    items: z.array(z.object({ id: z.string(), tag: z.string(), name: z.string(), at: pos, supply: z.number().int().nonnegative().optional() }).strict()),
+    objectives: z.object({ primary: objective, secondary: z.array(objective), character: z.array(objective), mastery: z.array(objective) }).strict(),
+    hints: z.array(z.string()),
+    dialogues: z.object({ pre: z.string().optional(), post: z.string().optional() }).strict(),
+    supportsUnlocked: z.array(z.string()),
+  })
+  .strict();
+
+export type UnitDef = z.infer<typeof unitDefSchema>;
+export type ChapterDef = z.infer<typeof chapterSchema>;
+
+export const storyFileSchema = z
+  .object({
+    $comment: z.string().optional(),
+    scenes: z.array(
+      z
+        .object({
+          id: z.string(),
+          title: z.string(),
+          setting: z.string(),
+          lines: z.array(z.object({ speaker: z.string(), text: z.string(), note: z.string().optional() }).strict()).min(1),
+        })
+        .strict(),
+    ),
+  })
+  .strict();
+
+export type StoryScene = z.infer<typeof storyFileSchema>["scenes"][number];
