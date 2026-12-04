@@ -95,6 +95,17 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
 
 ## 4. Hệ thống nhân vật chi tiết & cơ chế xoay tua theo từng phần
 
+### 4.0. Nhân vật chính xuyên suốt: Người giữ *Sơn Hà Lục* *(đề xuất, chờ chốt)*
+
+* **Ý tưởng:** Một dòng họ không có trong sử sách, đời đời giữ cuốn sách *Sơn Hà Lục*, ghi lại những trận đánh giữ nước. Mỗi phần, người chơi điều khiển **một hậu duệ mới** của dòng họ này. Nhân vật đứng bên cạnh chủ tướng lịch sử của thời đó với vai **quân sư**. Vì 7 phần trải dài gần 850 năm (938–1789), mô hình dòng tộc giữ được tính liền mạch mà không cần nhân vật bất tử.
+* **Tên gọi:** Người chơi đặt tên ở Phần I; các đời sau mặc định mang cùng tên đệm của dòng họ, người chơi có thể đổi. Nhân vật lịch sử gọi là *tiên sinh* hoặc *quân sư*; nhân vật gọi chủ tướng là *chúa công*.
+* **Binh chủng:** *Chấp Bút* *(Tactician — Bút lệnh & Cung/Nỏ nhẹ)*. **Kỹ năng riêng – Ghi vào sử sách:** Một lần mỗi trận, đánh dấu một đồng minh. Nếu đồng minh đó hạ chỉ huy địch hoặc hoàn thành mục tiêu, toàn quân tăng *Sĩ khí* và mở một mục mới trong *Sơn Hà Lục*. Thăng cấp: *Chấp Bút* → *Sử Quân Sư*.
+* **Nguyên tắc với lịch sử:** Quân sư **không thay đổi kết cục lịch sử**. Các trận thắng, thua và biến cố lớn giữ nguyên. Lựa chọn của người chơi chỉ ảnh hưởng đến nhánh hội thoại, số người sống sót trong các nhân vật không định danh, và nội dung được ghi vào sách.
+* **Gục ngã:** Nếu quân sư gục, trận thua ngay (tương đương chủ tướng gục).
+* **Chuyển đời giữa các phần:** Cuối mỗi phần, quân sư viết chương kết vào *Sơn Hà Lục* và trao sách cho đời sau. Đầu phần mới, người chơi nhận lại một báu vật gia truyền mang theo một chỉ số nhỏ được thừa kế (ví dụ +1 chỉ số cao nhất của đời trước).
+* **Support:** Mỗi phần có thêm một trục **Quân sư ↔ chủ tướng** (ví dụ Ngô Quyền, Đinh Bộ Lĩnh / Lê Hoàn, Lý Công Uẩn / Lý Thường Kiệt, Trần Quốc Tuấn, Hồ Quý Ly, Lê Lợi, Nguyễn Huệ) và một trục với một nhân vật không định danh trong phần đó.
+* **Sơn Hà Lục trong game:** Đóng vai trò thư viện. Sau mỗi chương, sách mở thêm trang ghi chú lịch sử thật (lấy từ `docs/design/history-notes/`), và chỉ rõ chi tiết nào là truyền thuyết hoặc hư cấu.
+
 ### 4.1. Phần I: Nhà Ngô
 
 * **Ngô Quyền** *(Lord — Kiếm & Thủy chiến)*: **Hiệu lệnh Bạch Đằng** — Đồng minh trong phạm vi `2` ô tăng *Sĩ khí* và giảm sát thương thuyền lớn khi thủy triều đổi. Thăng cấp: *Nghĩa quân Thống lĩnh* → *Ngô Vương*.
