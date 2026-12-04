@@ -7,14 +7,14 @@ Tài liệu trong `docs/design/` là **nguồn gốc** của nội dung. Quy tr�
 | Phần | Triều đại | Chương | Nhân vật chính (GDD 4.x) | Trục Support | Hội thoại Support (C / B / A) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | I | Nhà Ngô | 12 | 8 (+ 2 không định danh) | 5 | 11 (5 / 5 / 1) |
-| II | Đinh – Tiền Lê | 12 | 7 | 5 | 11 (4 / 5 / 2) |
-| III | Lý | 12 | 6 (+ nhóm biên cương) | 4 | 8 (3 / 4 / 1) |
-| IV | Trần | 12 | 8 | 4 | 9 (3 / 4 / 2) |
-| V | Hồ | 12 | 7 | 4 | 8 (4 / 3 / 1) |
-| VI | Hậu Lê | 12 | 9 | 5 | 15 (5 / 5 / 5) |
-| VII | Tây Sơn | 12 | 10 | 5 | 14 (5 / 5 / 4) |
+| II | Đinh – Tiền Lê | 12 | 8 | 5 | 12 (5 / 5 / 2) |
+| III | Lý | 12 | 7 | 4 | 7 (4 / 2 / 1) |
+| IV | Trần | 12 | 14 | 6 | 11 (6 / 5 / 0) |
+| V | Hồ | 12 | 13 | 4 | 9 (4 / 3 / 2) |
+| VI | Hậu Lê | 12 | 8 | 5 | 15 (5 / 5 / 5) |
+| VII | Tây Sơn | 12 | 10 | 5 | 15 (5 / 5 / 5) |
 | Trục Quân sư | 7 phần | | 7 quân sư | 7 | 21 (7 / 7 / 7) |
-| **Tổng** | | **84** | | | **97** |
+| **Tổng** | | **84** | | | **101** |
 
 Mỗi chương trong GDD đã có đủ 6 trường (Bối cảnh, Bản đồ & Cơ chế, Nhiệm vụ, Luồng sự kiện, Xoay tua & Tài nguyên, Ghi chú hội thoại). Phần còn thiếu để dựng được chương:
 
@@ -51,7 +51,7 @@ Mục cuối file, `## Trục xuyên suốt: Quân sư ↔ Chủ tướng`, dùn
 
 Script `tools/parse-support.ts` (sẽ viết ở M3) sẽ:
 1. Đọc `docs/design/support-dialogues.md`.
-2. Ánh xạ tên nhân vật sang `UnitDef.id` qua bảng `content/units/aliases.json` (ví dụ “Nghĩa sĩ” ở Phần VI hay “Thủy tướng” ở Phần VII là nhân vật đại diện).
+2. Ánh xạ tên nhân vật sang `UnitDef.id` qua bảng `content/units/aliases.json` (ví dụ “Nghĩa sĩ Lam Sơn” ở Phần VI hay “Thủy tướng ven sông” ở Phần I là đơn vị không định danh).
 3. Báo lỗi nếu người nói không thuộc cặp, hoặc `chapterRange` nằm ngoài 1–12.
 4. Ghi `content/dialogues/support/part-<n>.json`.
 
@@ -63,7 +63,7 @@ Script `tools/parse-support.ts` (sẽ viết ở M3) sẽ:
 
 ## Nhân vật đại diện
 
-Một số phần dùng nhân vật không định danh lịch sử cụ thể (*Công binh trưởng*, *Chỉ huy tiền tuyến*, *Quan văn cải cách viên*, *Chủ tướng*, *Mưu sĩ chiến lược*, *Nghĩa sĩ / Dân binh*…). Trong dữ liệu đặt `isHistorical: false` và dùng `id` theo vai trò (`p5-cong-binh-truong`). 
+Một số phần dùng đơn vị không định danh (*Thủy tướng ven sông*, *Nghĩa sĩ Lam Sơn*, *Quân Thánh Dực*, *Nghĩa quân Tây Sơn*…). Theo rà soát nhân vật 05/12/2026, các đơn vị này không có Support. Trong dữ liệu đặt `isHistorical: false` và dùng `id` theo vai trò (`p6-nghia-si-lam-son`). 
 ## Tách Phần VI – Hậu Lê và Phần VII – Tây Sơn
 
 Đã chốt: Hậu Lê và Tây Sơn là **hai phần riêng**, mỗi phần 12 chương, nâng tổng số lên **7 phần / 84 chương**.
@@ -71,11 +71,11 @@ Một số phần dùng nhân vật không định danh lịch sử cụ thể (
 **Đã xong:** GDD mục 1, 4.6, 4.7, 5.6, 5.7 đã viết lại theo tiến trình lịch sử:
 
 - **Phần VI – Hậu Lê (khởi nghĩa Lam Sơn):** Lũng Nhai → Chí Linh → Lê Lai cứu chúa → hòa hoãn → Đa Căng → Khả Lưu – Bồ Ải → Tân Bình – Thuận Hóa → ba đạo ra Bắc → Tốt Động – Chúc Động → vây Đông Quan → Chi Lăng – Xương Giang → Hội thề Đông Quan.
-- **Phần VII – Tây Sơn:** Tây Sơn thượng đạo → mở kho chia lương → kế cũi tù hạ Quy Nhơn → giữ đất giữa hai gọng kìm → vượt biển vào Gia Định → Rạch Gầm – Xoài Mút → Phú Xuân → rạn nứt huynh đệ → lên ngôi ở núi Bân → thần tốc ra Tam Điệp → Hà Hồi – Ngọc Hồi → Đống Đa.
+- **Phần VII – Tây Sơn:** Tây Sơn thượng đạo → mở kho chia lương → kế cũi tù hạ Quy Nhơn → giữ đất giữa hai gọng kìm → cửa Cần Giờ → Rạch Gầm – Xoài Mút → Phú Xuân → rạn nứt huynh đệ → lên ngôi ở núi Bân → thần tốc ra Tam Điệp → Hà Hồi – Ngọc Hồi → Đống Đa.
 
 Cơ chế mới cần xây cho hai phần này: *Tâm công* (chiêu dụ thay vì đánh), màn hy sinh theo cốt truyện (Lê Lai), triển khai nhiều đội độc lập, chọn phe hòa hoãn, chia lương (đổi *Lương thảo* lấy *Sĩ khí*), gió mùa trên biển, dòng chảy sông, giao tranh không đổ máu, hành quân nhiều chặng với luân phiên võng cáng, mộc bản, voi chiến, kỳ binh.
 
-Kịch bản Support của Phần VI (15 hội thoại) và Phần VII (14 hội thoại) cũng đã viết lại theo 5 trục quan hệ của mỗi phần, khớp với các mốc *Support* mà GDD yêu cầu trong từng chương (ví dụ Lê Lợi ↔ Lê Lai bậc A ở Chương 3, Nguyễn Huệ ↔ Ngô Thì Nhậm bậc A ở Chương 10).
+Kịch bản Support của Phần VI và Phần VII (mỗi phần 15 hội thoại) cũng đã viết lại theo 5 trục quan hệ của mỗi phần, khớp với các mốc *Support* mà GDD yêu cầu trong từng chương (ví dụ Lê Lợi ↔ Lê Lai bậc A ở Chương 3, Nguyễn Huệ ↔ Ngô Thì Nhậm bậc A ở Chương 10).
 
 ## Kiểm tra lịch sử
 

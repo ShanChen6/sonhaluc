@@ -1,6 +1,6 @@
-# Rà soát tuyến nhân vật (bản đề xuất, chờ Shan chốt)
+# Rà soát tuyến nhân vật
 
-> Trạng thái: **bản đề xuất, chưa áp dụng vào GDD** (05/12/2026). Câu hỏi 1–2 đã chốt theo đề xuất (Shan, 05/12/2026). Yêu cầu của Shan: **nhân vật lịch sử không được hư cấu**. Tài liệu này liệt kê chỗ GDD đang lệch so với nguồn sử và đề xuất cách sửa, để trao đổi trước khi chốt.
+> Trạng thái: **đã áp dụng cho cả 7 phần** (05/12/2026): Phần I trước, Phần II–VII trong một lượt theo yêu cầu của Shan. Câu hỏi 1–5 đều áp dụng theo đề xuất. Kết quả từng phần ghi ở mục “Rà soát nhân vật” cuối mỗi file `history-notes/`. Yêu cầu của Shan: **nhân vật lịch sử không được hư cấu**. Tài liệu này liệt kê chỗ GDD từng lệch so với nguồn sử và cách đã sửa.
 >
 > Nguồn: *Toàn thư* (Phần I–VI), *Đại Nam thực lục* tập 1 và *Hoàng Lê nhất thống chí* (Phần VII). Chi tiết đối chiếu ở `history-notes/`.
 
@@ -32,7 +32,7 @@ Quân sư (nhân vật người chơi) là nhân vật hư cấu có chủ ý v�
 | Boss | Ch.10 “ba đợt truy bắt” | Vô danh | **Dương Cát Lợi, Đỗ Cảnh Thạc** ba lần đến nhà Phạm Lệnh Công | **Đặt tên** |
 | Boss | Ch.11–12 | “Cát cứ”, “thủ lĩnh đối địch” | 950 lật Tam Kha; 951 hai vương đánh Đinh Bộ Lĩnh ở Hoa Lư (chuyện Đinh Liễn); 965 Xương Văn tử trận ở thôn Đường, Nguyễn | Gắn Ch.11 với năm 950, Ch.12 với năm 965 |
 
-## Phần II – Đinh – Tiền Lê (951–981)
+## Phần II – Đinh – Tiền Lê (951–981) — **đã áp dụng 05/12/2026**
 
 | Vai trò | Nhân vật | Vấn đề | Đề xuất |
 | :--- | :--- | :--- | :--- |
@@ -42,7 +42,7 @@ Quân sư (nhân vật người chơi) là nhân vật hư cấu có chủ ý v�
 | Boss | Ch.8 | Vô danh | **Đinh Điền, Nguyễn Bặc** (979) |
 | Boss | Ch.11 | “Thủy tướng địch” | **Hầu Nhân Bảo** (981) |
 
-## Phần III – Lý (1009–1077)
+## Phần III – Lý (1009–1077) — **đã áp dụng 05/12/2026**
 
 | Vai trò | Nhân vật | Vấn đề | Đề xuất |
 | :--- | :--- | :--- | :--- |
@@ -55,7 +55,7 @@ Quân sư (nhân vật người chơi) là nhân vật hư cấu có chủ ý v�
 | Boss | Ch.7 | Vô danh | **Tô Giám** (Ung Châu) |
 | Boss | Ch.10 | Vô danh | **Quách Quỳ** (chủ tướng Tống) hoặc phó tướng sử chép |
 
-## Phần IV – Trần (1258–1288)
+## Phần IV – Trần (1258–1288) — **đã áp dụng 05/12/2026**
 
 | Vai trò | Nhân vật | Vấn đề | Đề xuất |
 | :--- | :--- | :--- | :--- |
@@ -64,7 +64,7 @@ Quân sư (nhân vật người chơi) là nhân vật hư cấu có chủ ý v�
 | Cấu trúc | 12 chương chưa gắn năm | Ch.7 đã có bãi cọc, Ch.11 lại là quyết chiến trên sông, thứ tự thời gian lẫn lộn | Gắn từng chương với một trận có năm: 1258 (Đông Bộ Đầu), 1285 (Hàm Tử, Chương Dương, Tây Kết), 1288 (Vân Đồn, Bạch Đằng) |
 | Boss | Toàn bộ vô danh | Sử có tên đủ | **Ngột Lương Hợp Thai** (1258), **Toa Đô** (Tây Kết 1285), **Thoát Hoan** (rút chạy), **Trương Văn Hổ** (Vân Đồn), **Ô Mã Nhi, Phàn Tiếp** (Bạch Đằng 1288) |
 
-## Phần V – Hồ (1400–1407)
+## Phần V – Hồ (1400–1407) — **đã áp dụng 05/12/2026**
 
 Phần này dùng nhiều đơn vị vô danh trong khi Toàn thư chép rất rõ tướng nhà Hồ.
 
@@ -78,7 +78,7 @@ Phần này dùng nhiều đơn vị vô danh trong khi Toàn thư chép rất r
 | Boss | Vô danh | **Trương Phụ**, **Mộc Thạnh** (Đa Bang, Hàm Tử, Kỳ La) | Toàn thư 1406–1407 |
 | Lưu ý | Ch.4 “nổi loạn nội bộ” | Sự kiện thật là năm 1399, **Trần Khát Chân** mưu giết Hồ Quý Ly. Đưa ông thành “boss” là nhạy cảm vì ông là anh hùng phá Chiêm | Đề xuất làm Ch.4 thành chương **không giao chiến** (hội thoại, lựa chọn ghi sử) |
 
-## Phần VI – Hậu Lê (1418–1428)
+## Phần VI – Hậu Lê (1418–1428) — **đã áp dụng 05/12/2026**
 
 | Vai trò | Nhân vật | Vấn đề | Đề xuất |
 | :--- | :--- | :--- | :--- |
@@ -86,7 +86,7 @@ Phần này dùng nhiều đơn vị vô danh trong khi Toàn thư chép rất r
 | Đồng minh | Nguyễn Trãi, Lê Sát, Đinh Lễ, Lưu Nhân Chú, Trần Nguyên Hãn, Nguyễn Chích | Khớp | Giữ |
 | Boss | Một số chương vô danh | Sử có tên | **Mã Kỳ**, **Phương Chính**, **Trần Trí** (giai đoạn đầu), **Nhậm Năng** (Ch.7), **Vương Thông, Trần Hiệp** (Tốt Động), **Liễu Thăng, Lương Minh** (Chi Lăng), **Mộc Thạnh** (Lê Hoa) |
 
-## Phần VII – Tây Sơn (1771–1789)
+## Phần VII – Tây Sơn (1771–1789) — **đã áp dụng 05/12/2026**
 
 Đây là phần lệch nhiều nhất.
 
@@ -104,7 +104,7 @@ Phần này dùng nhiều đơn vị vô danh trong khi Toàn thư chép rất r
 
 ---
 
-## Tổng hợp thay đổi nếu chốt theo đề xuất
+## Tổng hợp thay đổi (bản đề xuất ban đầu)
 
 | Loại | Số lượng |
 | :--- | :--- |
@@ -113,5 +113,5 @@ Phần này dùng nhiều đơn vị vô danh trong khi Toàn thư chép rất r
 | Nhân vật đổi phe hoặc đổi thời điểm | Đỗ Cảnh Thạc (Phần I) |
 | Nhân vật lịch sử thêm mới | Khoảng 12: Đinh Công Trứ, Nguyễn Tông Đỗ, Hồ Xạ, Trần Đĩnh, Đỗ Mãn, Hồ Đỗ, Võ Văn Nhậm, Nguyễn Hữu Chỉnh, Ngô Văn Sở, Phan Văn Lân, đô đốc Bảo… |
 | Boss được đặt tên thật | Khoảng 30 |
-| Hội thoại Support phải viết lại | Khoảng 20, gồm các trục có Đỗ Cảnh Thạc, Lã Xử Bình, Ỷ Lan, Dương Vân Nga, Bùi Thị Xuân, Trần Quang Diệu |
+| Hội thoại Support phải viết lại | Khoảng 20, gồm các trục có Đỗ Cảnh Thạc, Lã Xử Bình, Ỷ Lan, Dương Vân Nga, Bùi Thị Xuân, Trần Quang Diệu. Sau khi áp dụng, kịch bản có 101 hội thoại. |
 | Chương cần gắn lại năm | 12 chương Phần IV, một số chương Phần I–III |

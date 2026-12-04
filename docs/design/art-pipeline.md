@@ -116,7 +116,7 @@ bronze gold with one accent colour {accent}, at most three details, transparent 
 - [ ] Đúng nét: viền mực nâu, màu phẳng, không bóng 3D; đặt cạnh ảnh đã duyệt nhìn cùng một bộ.
 - [ ] Đọc được: quân cờ và biểu tượng nhận ra được ở 32px.
 - [ ] Không có chữ, chữ Hán giả, chữ ký hay watermark.
-- [ ] Nhân vật có chi tiết truyền thuyết (ví dụ Bùi Thị Xuân với voi chiến) được ghi rõ trong ghi chú lịch sử.
+- [ ] Nhân vật có chi tiết truyền thuyết (ví dụ Lê Lai mặc hoàng bào, Yết Kiêu lặn đục thuyền) được ghi rõ trong ghi chú lịch sử.
 - [ ] Đã lưu prompt cuối cùng vào file prompt tương ứng.
 
 ## 7. Lưu trữ

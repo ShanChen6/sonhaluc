@@ -24,3 +24,23 @@ Tiêu đề hội thoại Support B của trục Hồ Quý Ly ↔ Hồ Hán Thư
 ## Ghi chú
 - Cơ chế voi chiến bị hỏa tiễn làm hoảng loạn ở Ch.7 lấy trực tiếp từ ghi chép về trận Đa Bang.
 - **Công binh trưởng, Chỉ huy tiền tuyến, Quan văn cải cách viên** là nhân vật đại diện, không có danh tính lịch sử.
+
+## Rà soát nhân vật (05/12/2026)
+
+Áp dụng quy tắc “nhân vật lịch sử không hư cấu” (xem `../character-review.md`).
+
+### Đã sửa
+- **Bỏ nhân vật đại diện** (Công binh trưởng, Chỉ huy tiền tuyến, Quan văn cải cách viên, Tướng trấn giữ cửa ải). Thay bằng người thật Toàn thư chép đúng trận: Đỗ Mãn, Hồ Tùng, Đinh Đại Trung, Phạm Nguyên Khôi, Hồ Vấn, Hồ Xạ, Trần Đĩnh, Nguyễn Tông Đỗ, Hồ Đỗ, Ngô Thành.
+- **Giai đoạn 1** gắn với việc có thật: Tây Đô và hội thề Đốn Sơn 1397–1399 (Ch.1, **không giao chiến**; Trần Khát Chân không bị biến thành boss), đánh Chiêm 1400–1401 (Ch.2, Hồ Tùng gặp lũ), 1402 (Ch.3, Chiêm Động – Cổ Lũy), vây Chà Bản 1403 (Ch.4). Các màn “thử lửa công sự”, “phòng tuyến phía Nam”, “dẹp nổi loạn nội bộ” cũ không có trong sử đã bỏ.
+- **Ch.5**: ải Lãnh Kinh – Chi Lăng năm 1406 (Hoàng Trung, Trần Thiêm Bình).
+- **Ch.6–8**: Bạch Hạc – Thiên Mạc, Mộc Hoàn, Đa Bang (tháng 12/1406). Chương Mộc Hoàn và Đa Bang tách riêng.
+- **Ch.9–12**: cửa Muộn (2/1407, có Ngô Thành), Hàm Tử (3/1407), Lỗi Giang – Điển Canh (4/1407), Kỳ La (5/1407).
+- **Boss có tên**: Chế Tra Nan, Ba Đích Lại, Hoàng Trung, Trương Phụ, Mộc Thạnh, Thái Phúc, Trần Tuấn, Nguyễn Đại.
+- **Trục Support**: bỏ hai trục có nhân vật đại diện; thêm *Hồ Nguyên Trừng ↔ Hồ Vấn* và *Hồ Xạ ↔ Trần Đĩnh*.
+
+### Chi tiết khó, giữ đúng sử
+- Đỗ Mãn đầu hàng Minh trước Kỳ La; Nguyễn Hy Chu chửi giặc mà chết nhưng từng xui họ Hồ giết họ Trần (lời Phan Phu Tiên). Cả hai mặt đều được ghi.
+- Quân Hồ tan vì lòng người không theo (bảng gỗ của quân Minh, “không còn bụng dạ chiến đấu”). Game không giấu điều này.
+
+### Không định danh
+- Voi chiến, Quân Thánh Dực, tướng Minh ở Mộc Hoàn / Lỗi Giang / Điển Canh (Toàn thư không chép tên).

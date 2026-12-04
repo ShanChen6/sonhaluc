@@ -31,3 +31,15 @@ Tên trong Toàn thư khác với tên thường dùng, do nhiều tướng đư
 
 ## Ghi chú cho kịch bản
 - Về sau Lê Sát giết Lê Nhân Chú, trong cuộc tranh chấp quyền lực thời Thái Tông. Trục Support Lê Sát ↔ Lưu Nhân Chú chỉ nói về thời chiến, nhưng có thể thêm một dòng phần kết để tạo dư âm.
+
+## Rà soát nhân vật (05/12/2026)
+
+Phần VI đã đối chiếu kỹ từ trước, nên đợt này chỉ sửa ít.
+
+### Đã sửa
+- **Nguyễn Trãi** vào đội hình từ Ch.4 (hòa hoãn 1423). Năm ông về với Lê Lợi các sách chép khác nhau; trước đây GDD cho ông dùng *Tâm công* ngay ở Ch.1 (1418), nay bỏ.
+- **Lê Lễ (Đinh Lễ)** có mặt Ch.2 (Toàn thư chép ông là một trong năm người cùng Lê Lợi nương náu trên núi năm 1418), Ch.8–9, và tử trận ở My Động đầu năm 1427 (sự kiện ở Ch.10).
+- **Nghĩa sĩ Lam Sơn** là nhân vật không định danh nên không còn Support. Trục *Lê Lợi ↔ Nghĩa sĩ Lam Sơn* đã thay bằng *Lê Lợi ↔ Lê Lễ*, có câu nói thật của Lê Lợi “trăm trận đánh được cả trăm không phải là điều hay”.
+- **Boss có tên**: Mã Kỳ (Lạc Thủy, Kính Lộng, Tốt Động), Trần Trí và Phùng Quý (Kính Lộng), Sơn Thọ, Lương Nhữ Hốt (Đa Căng), Cầm Bành, Hoành Thành và Chu Kiệt (Khả Lưu), Nhậm Năng, Vương Thông, Trần Hiệp và Lý Lượng (Tốt Động), Liễu Thăng và Lương Minh (Mã Yên), Thôi Tụ và Hoàng Phúc (Xương Giang), Mộc Thạnh (Lê Hoa).
+- Thêm đơn vị sự kiện có tên ở Ch.1: Lê Thạch, Đinh Bồ, Lê Ngân (xông trận Lạc Thủy).
+- Support A Lê Lợi ↔ Lê Lai có thêm dòng ghi chú “truyền thuyết”.

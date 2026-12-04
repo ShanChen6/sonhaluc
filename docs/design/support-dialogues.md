@@ -135,420 +135,439 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 
 ### Giai đoạn 1: Chương 1–4 — Cờ lau & Dẹp 12 sứ quân
 
-#### 1. Trần Lãm ↔ Đinh Bộ Lĩnh *(Trục dìu dắt – tiếp tế & chí thống nhất giang sơn)*
+#### 1. Trần Lãm ↔ Đinh Bộ Lĩnh *(Trục nghĩa phụ – người có đức & người có khí lượng)*
 
-##### Support C — Chương 1–2: Bến đò & Bãi lau tập trận
-* **Bối cảnh:** Bên bờ sông vùng đầm lầy khi mới tập hợp đội ngũ địa phương.
-* **Trần Lãm:** Đầm lầy nhiều lạch nhỏ, quân quen địa hình mới đi không lỡ nhịp.
-* **Trần Lãm:** Cậu cầm cờ đi đầu khí thế lắm, nhưng lương thảo và thuyền nhẹ phải đi kèm mới bền.
-* **Đinh Bộ Lĩnh:** Thưa chú, địa hình này ta thuộc từng ngọn lau, từng con nước.
-* **Đinh Bộ Lĩnh:** Chỉ cần đủ người đồng lòng, dẫu qua bao vùng cát cứ tôi cũng không chùn bước.
-* **Trần Lãm:** Khí phách thì có thừa, nhưng giữ người mới khó hơn đánh một trận.
-* **Trần Lãm:** Đừng để anh em nóng vội mà hở sườn.
+##### Support C — Chương 2: Bến Bố Hải
+* **Bối cảnh:** Năm 967, Đinh Bộ Lĩnh dắt con là Liễn đến cửa sông Bố Hải xin nương nhờ Trần Minh Công.
+* **Trần Lãm:** Mười hai người xưng hùng, ai cũng muốn ta theo. Sao cậu lại đến đây theo ta?
+* **Đinh Bộ Lĩnh:** Người ta nói ông có đức. Kẻ có đức không bắt người theo, chỉ để người tự đến.
+* **Trần Lãm:** Còn cậu có gì?
+* **Đinh Bộ Lĩnh:** Một đám bạn cầm cờ lau ở Đào Áo, một đứa con trai, và cái chí không chịu để đất này chia mười hai mảnh.
+* **Trần Lãm:** Ta già rồi, lại không có con nối. Chí ấy, ta không có sức mang.
+* **Trần Lãm:** Nhưng ta có quân. Ở lại đây đi.
 
-##### Support B — Chương 3–4: Phân định vùng đất & Thu phục hào kiệt
-* **Bối cảnh:** Trên gò đất cao nhìn ra vùng châu thổ sau trận dẹp một thế lực cát cứ.
-* **Trần Lãm:** Mấy vùng ven sông đã quy phục, nhưng lòng người vẫn còn dò xét.
-* **Trần Lãm:** Cậu thu phục hào kiệt giỏi, song phải giữ công bằng thì mới giữ được lâu dài.
-* **Đinh Bộ Lĩnh:** Ai theo về chính nghĩa thì ta đãi ngộ sòng phẳng, ai ngoan cố thì buộc phải khuất phục.
-* **Đinh Bộ Lĩnh:** Giang sơn chia cắt mãi sẽ chỉ làm dân thêm khổ.
-* **Trần Lãm:** Nhìn cậu vững vàng thế này, ta yên tâm giao phần nền tảng phía sau.
-* **Trần Lãm:** Con đường thống nhất còn dài, giữ vững cái tâm ấy nhé.
+##### Support B — Chương 2: Ấn coi quân
+* **Bối cảnh:** Sau khi Phạm Phòng Át về hàng, Trần Minh Công gọi Đinh Bộ Lĩnh vào trại.
+* **Trần Lãm:** Phòng Át không chịu hàng ta suốt mấy năm. Cậu đánh một trận là hắn về.
+* **Đinh Bộ Lĩnh:** Con không giết người của ông ấy. Người hàng rồi thì là người mình.
+* **Trần Lãm:** Thế nên ta muốn nhận cậu làm con. Từ nay quân Bố Hải là quân của cậu.
+* **Đinh Bộ Lĩnh:** Cha nuôi con như con đẻ, con không dám để quân này thành quân riêng.
+* **Trần Lãm:** Đừng hứa với ta. Hứa với những người sẽ phải sống dưới tay cậu sau này.
+* **Đinh Bộ Lĩnh:** Con xin nhớ.
+
+#### 2. Đinh Bộ Lĩnh ↔ Đinh Liễn *(Trục cha con – cùng chịu gian khổ)*
+
+##### Support C — Chương 4: Lễ cưới ở Đường Lâm
+* **Bối cảnh:** Sau khi Ngô Nhật Khánh hàng, Đinh Bộ Lĩnh định gả em gái Nhật Khánh cho Liễn.
+* **Đinh Liễn:** Cha cưới mẹ hắn, con cưới em hắn, lại gả em gái con cho hắn. Một nhà mà ba lễ cưới.
+* **Đinh Bộ Lĩnh:** Hắn là cháu Ngô Vương. Không buộc bằng tình thân thì sớm muộn hắn cũng phản.
+* **Đinh Liễn:** Con theo cha từ Đào Áo đến giờ. Việc gì cha bảo, con làm.
+* **Đinh Bộ Lĩnh:** Ta biết. Con là người cùng ta chịu đói ở Bố Hải.
+* **Đinh Liễn:** Vậy sau này cha cũng đừng quên điều ấy.
+* **Đinh Bộ Lĩnh:** Ta không quên.
+
+#### 3. Đinh Bộ Lĩnh ↔ Lê Hoàn *(Trục niềm tin chiến lược – dựng nền & gánh sơn hà)*
+
+##### Support C — Chương 4: Người coi nghìn quân
+* **Bối cảnh:** Ở Đường Lâm, Đinh Bộ Lĩnh hỏi Đinh Liễn về viên tướng trẻ người Ái Châu đi theo cậu.
+* **Đinh Bộ Lĩnh:** Liễn khen ngươi nhiều lắm. Ngươi từ đâu đến?
+* **Lê Hoàn:** Thần người Ái Châu, mồ côi từ nhỏ, được một viên quan sát họ Lê nuôi.
+* **Đinh Bộ Lĩnh:** Ta cũng mồ côi cha từ bé. Người mồ côi thường hoặc rất liều, hoặc rất cẩn thận. Ngươi là loại nào?
+* **Lê Hoàn:** Thần liều khi đã tính kỹ.
+* **Đinh Bộ Lĩnh:** Câu trả lời khéo. Từ nay ngươi coi một nghìn quân. Ta muốn xem ngươi tính kỹ đến đâu.
 
 ---
 
 ### Giai đoạn 2: Chương 5–8 — Dựng Đại Cồ Việt & Biến cố Hoa Lư
 
-#### 1. Nguyễn Bặc ↔ Phạm Hạp *(Trục trụ cột triều chính – kỷ cương & thế thủ Hoa Lư)*
+#### 1. Đinh Bộ Lĩnh ↔ Lê Hoàn *(tiếp theo)*
 
-##### Support C — Chương 5–6: Núi đá vôi & Kỷ cương tân triều
-* **Bối cảnh:** Trong doanh trại sát vách núi đá vôi vùng Hoa Lư khi triều chính mới định hình.
-* **Nguyễn Bặc:** Núi cao đầm sâu, Hoa Lư là thế đất hiểm để giữ nền móng.
-* **Nguyễn Bặc:** Nhưng thành lũy tự nhiên không thay được luật lệ nghiêm minh.
-* **Phạm Hạp:** Quân dân mới quy tụ, phép nước phải rõ ràng thì trên dưới mới răm rắp.
-* **Phạm Hạp:** Tôi lo phần canh giữ và rèn quân, còn việc triều cương nhờ anh quán xuyến.
-* **Nguyễn Bặc:** Hai ta cùng gánh một vai, hễ thấy chỗ nào lỏng lẻo thì nhắc nhau ngay.
-* **Nguyễn Bặc:** Đừng để sự yên ả ban đầu làm nguội đi tinh thần cảnh giác.
-
-##### Support B — Chương 7–8: Sóng ngầm cung đình & Giữ vững trật tự
-* **Bối cảnh:** Bên hành lang đá tại Hoa Lư khi tin tức biến động bắt đầu dấy lên.
-* **Phạm Hạp:** Gió đổi chiều trong cung rồi, ánh mắt nhiều người không còn thẳng thắn như trước.
-* **Phạm Hạp:** Nếu trật tự gãy đổ từ bên trong, núi cao mấy cũng khó giữ.
-* **Nguyễn Bặc:** Ta thề giữ trọn kỷ cương và danh dự của triều đình, dẫu sóng gió có ập tới.
-* **Nguyễn Bặc:** Cậu giữ chắc binh quyền và các cửa ngõ, đừng để kẻ xấu lợi dụng lúc nhiễu nhương.
-* **Phạm Hạp:** Dù thế cuộc xoay vần thế nào, ngọn giáo này vẫn đứng về phía lẽ phải.
-* **Phạm Hạp:** Ta cùng giữ vững hàng ngũ đến cùng.
-
-#### 2. Lê Hoàn ↔ Dương Vân Nga *(Trục biến cố vương quyền – tỉnh táo giữa cơn bão lớn)*
-
-##### Support C — Chương 6–7: Áp lực triều chính & Nỗi niềm hậu phương
-* **Bối cảnh:** Trong gian phòng yên tĩnh tại Hoa Lư sau buổi nghị sự căng thẳng.
-* **Dương Vân Nga:** Ngoài kia tiếng bàn tán ngày một nhiều, lòng người trong kinh thành chẳng mấy ai thảnh thơi.
-* **Dương Vân Nga:** Tướng quân gánh trọng trách lớn, hẳn đêm dài cũng khó chợp mắt.
-* **Lê Hoàn:** Gánh nặng trên vai không chỉ là binh đao, mà là sự an nguy của cả giang sơn.
-* **Lê Hoàn:** Chỉ cần hậu phương còn giữ được sự sáng suốt, ta mới đủ bình tĩnh ứng phó.
-* **Dương Vân Nga:** Thiếp hiểu rõ cái giá của yên bình.
-* **Dương Vân Nga:** Dù có chuyện gì xảy ra, vẫn phải nghĩ cho sự sống còn của dân chúng.
-
-##### Support B — Chương 8–9: Ngã rẽ định mệnh & Trách nhiệm giữ nước
-* **Bối cảnh:** Bên hiên nhìn ra dãy núi Hoa Lư lúc sương sớm chưa tan.
-* **Lê Hoàn:** Đứng trước biến cố lớn, chọn sai một bước là cả cơ đồ sụp đổ.
-* **Lê Hoàn:** Ta không muốn tranh giành hư danh, chỉ muốn bờ cõi này không rơi vào tay ngoại bang.
-* **Dương Vân Nga:** Khi giang sơn cần một bàn tay đủ sức chèo chống, người gánh vác không thể do dự.
-* **Dương Vân Nga:** Hãy giữ vững sự điềm tĩnh và lòng thương dân—đó mới là gốc rễ bền lâu.
-* **Lê Hoàn:** Cảm ơn sự thấu hiểu của bà.
-* **Lê Hoàn:** Ta sẽ dốc toàn lực giữ yên bờ cõi này.
-
-#### 3. Đinh Bộ Lĩnh ↔ Lê Hoàn *(Trục niềm tin chiến lược – dựng nền & gánh sơn hà)*
-
-##### Support B — Chương 5–6: Ấn Thập đạo tướng quân
-* **Bối cảnh:** Năm 971, trong đại sảnh Hoa Lư, Đinh Tiên Hoàng trao cho Lê Hoàn chức Thập đạo tướng quân.
+##### Support B — Chương 6: Ấn Thập đạo tướng quân
+* **Bối cảnh:** Sau buổi diễn tập mười đạo quân dưới chân Hoa Lư, Đinh Tiên Hoàng nhắc lại việc trao chức Thập đạo tướng quân năm 971.
 * **Đinh Bộ Lĩnh:** Mười đạo quân của Đại Cồ Việt, từ nay ở trong tay khanh.
 * **Lê Hoàn:** Thần là người Ái Châu, không phải họ Đinh. Bệ hạ không sợ người ngoài cầm binh quyền sao?
 * **Đinh Bộ Lĩnh:** Ta dẹp mười hai sứ quân, đã thấy đủ người cùng họ phản nhau, người khác họ giữ nghĩa.
 * **Đinh Bộ Lĩnh:** Ta trao binh quyền cho người biết giữ nước, chứ không trao cho dòng họ.
 * **Lê Hoàn:** Vậy thần xin lấy kỷ luật mà giữ mười đạo quân, để không đạo nào trở thành quân riêng của ai.
 * **Đinh Bộ Lĩnh:** Tốt. Nước mới dựng, giặc ngoài chưa tới thì lòng người bên trong là thứ dễ vỡ nhất.
-* **Lê Hoàn:** Thần sẽ nhớ lời ấy.
 
-##### Support A — Chương 6–7: Lời dặn trước biến cố
-* **Bối cảnh:** Đêm yến ở Hoa Lư năm 979, ít lâu trước khi Đỗ Thích ra tay trong cung.
-* **Đinh Bộ Lĩnh:** Thái tử Liễn đã lớn, nhưng các con nhỏ của ta còn non dại lắm.
-* **Đinh Bộ Lĩnh:** Nếu một ngày ta không còn, khanh sẽ làm gì với mười đạo quân?
-* **Lê Hoàn:** Thần sẽ giữ cho bờ cõi không mất một tấc đất. Phương Bắc vẫn luôn rình rập.
+##### Support A — Chương 7 (trước trận): Đêm yến cuối cùng
+* **Bối cảnh:** Mùa đông năm 979, vài tháng sau khi thái tử Hạng Lang bị Đinh Liễn sai người giết. Đêm yến ở Hoa Lư, trước khi Đỗ Thích ra tay.
+* **Đinh Bộ Lĩnh:** Hạng Lang chết rồi. Liễn là con trưởng, cùng ta chịu khổ từ thuở hàn vi. Ta không nỡ xử nó.
+* **Đinh Bộ Lĩnh:** Ta lập con nhỏ, con lớn giết em. Lỗi ấy là của ta trước.
+* **Lê Hoàn:** Bệ hạ, việc nhà họ Đinh thần không dám bàn. Thần chỉ giữ cho bờ cõi không mất một tấc đất.
 * **Đinh Bộ Lĩnh:** Còn ngôi báu?
 * **Lê Hoàn:** Ngôi báu là của người giữ được nước. Thần chỉ biết giữ nước.
-* **Đinh Bộ Lĩnh:** Câu trả lời ấy, có người nghe sẽ cho là trung, có người sẽ cho là nguy hiểm.
+* **Đinh Bộ Lĩnh:** Câu ấy, có người nghe sẽ cho là trung, có người sẽ cho là nguy hiểm.
 * **Đinh Bộ Lĩnh:** Ta thì cho là thật lòng. Giữ lấy nó, dù sau này người ta nói gì về khanh.
-* **Lê Hoàn:** Thần xin khắc ghi.
+
+#### 2. Đinh Bộ Lĩnh ↔ Đinh Liễn *(tiếp theo)*
+
+##### Support B — Chương 6: Chiếu phong của nhà Tống
+* **Bối cảnh:** Năm 973, Đinh Liễn đi sứ Tống về, mang theo chiếu phong. Năm 978, Tiên Hoàng lập con nhỏ Hạng Lang làm thái tử.
+* **Đinh Liễn:** Nhà Tống phong con làm Tiết độ sứ, gọi con là người nối dõi họ Đinh. Từ nay sứ sang Tống đều lấy con làm chủ.
+* **Đinh Bộ Lĩnh:** Con làm tốt. Sứ đi về không mất lễ, không mất đất.
+* **Đinh Liễn:** Vậy sao cha lập Hạng Lang làm thái tử?
+* **Đinh Bộ Lĩnh:** Hạng Lang là con ta. Con cũng là con ta.
+* **Đinh Liễn:** Cha nói không quên người cùng chịu đói ở Bố Hải.
+* **Đinh Bộ Lĩnh:** Liễn, đừng để lòng con đi xa hơn lời con nói.
+* *(Ghi chú: mùa xuân năm 979, Đinh Liễn sai người giết Hạng Lang. Toàn thư chép việc này; lời thoại trên là viết thêm.)*
+
+#### 3. Nguyễn Bặc ↔ Phạm Hạp *(Trục trụ cột triều chính – kỷ cương & thế thủ Hoa Lư)*
+
+##### Support C — Chương 6: Núi đá vôi & Kỷ cương tân triều
+* **Bối cảnh:** Sau buổi diễn tập, Định quốc công Nguyễn Bặc tìm vệ úy Phạm Hạp bên vách đá Hoa Lư.
+* **Nguyễn Bặc:** Cậu giữ cửa ngõ khá lắm. Lê Hoàn phải mất trọn mười lượt mới vào được.
+* **Phạm Hạp:** Núi cao đầm sâu, Hoa Lư là thế đất hiểm. Nhưng thành lũy tự nhiên không thay được phép nước.
+* **Nguyễn Bặc:** Vạc dầu, chuồng hổ ở sân triều là để răn kẻ phạm phép. Ta mong không bao giờ phải dùng.
+* **Phạm Hạp:** Tôi lo phần canh giữ cung cấm, còn việc triều cương nhờ anh quán xuyến.
+* **Nguyễn Bặc:** Hai ta cùng gánh một vai, hễ thấy chỗ nào lỏng lẻo thì nhắc nhau ngay.
+
+##### Support B — Chương 7: Máng nước trong cung
+* **Bối cảnh:** Sau khi bắt được Đỗ Thích, hai người đứng ở sân cung nơi Tiên Hoàng bị hại.
+* **Phạm Hạp:** Tôi giữ cung cấm mà để một tên lại lẻn vào giết cả vua lẫn Nam Việt Vương.
+* **Nguyễn Bặc:** Lỗi ấy cả triều cùng gánh. Giờ việc của ta là giữ vua nhỏ.
+* **Phạm Hạp:** Vua mới sáu tuổi. Binh quyền cả nước nằm trong tay Thập đạo tướng quân.
+* **Nguyễn Bặc:** Lê Hoàn cùng ta rước Vệ Vương lên ngôi. Chưa có cớ gì để ngờ.
+* **Phạm Hạp:** Chưa có. Nhưng nếu có, anh sẽ làm gì?
+* **Nguyễn Bặc:** Thì ta sẽ làm điều một bề tôi họ Đinh phải làm, dù sống hay chết.
 
 ---
 
-### Giai đoạn 3: Chương 9–12 — Thập đạo tướng quân & Phá Tống bình Chiêm
+### Giai đoạn 3: Chương 9–12 — Phá Tống bình Chiêm
 
 #### 1. Lê Hoàn ↔ Phạm Cự Lạng *(Trục nghĩa lớn – danh phận & giữ vững cửa ngõ)*
 
-##### Support C — Chương 9–10: Giữ chốt cửa ngõ & Kỷ luật hành quân
-* **Bối cảnh:** Tại tiền đồn giáp ranh vùng sông nước trước khi đại quân triển khai.
-* **Phạm Cự Lạng:** Cửa ngõ này hẹp nhưng hiểm, giữ chặt thì địch khó vượt qua.
-* **Phạm Cự Lạng:** Chỉ sợ lệnh trên xuống gấp, anh em chưa kịp củng cố công sự.
-* **Lê Hoàn:** Thời cơ chiến trận không chờ ai, phải vừa đi vừa chỉnh đốn hàng ngũ.
-* **Lê Hoàn:** Cậu giữ vững điểm chốt này, làm lá chắn vững chắc cho cánh quân chủ lực.
-* **Phạm Cự Lạng:** Rõ.
-* **Phạm Cự Lạng:** Chốt này còn người thì còn giữ được đường tiến lui.
+##### Support C — Chương 9: Trước cửa nội phủ
+* **Bối cảnh:** Năm 980, sau khi Phạm Cự Lạng cùng các tướng mặc áo trận vào nội phủ xin tôn Thập đạo tướng quân lên ngôi.
+* **Lê Hoàn:** Khanh không sợ người đời gọi ta là kẻ cướp ngôi, gọi khanh là kẻ tiếp tay sao?
+* **Phạm Cự Lạng:** Chúa thượng còn nhỏ. Chúng thần liều chết đánh giặc, may có chút công, ai biết cho?
+* **Phạm Cự Lạng:** Giặc sắp vào cõi. Quân cần biết mình đánh vì ai.
+* **Lê Hoàn:** Thái hậu đã khoác áo cho ta. Từ hôm nay, mọi lời gièm pha đều đổ lên đầu ta, không phải khanh.
+* **Phạm Cự Lạng:** Thần không cần ai che. Thần chỉ cần ngài thắng.
+* *(Ghi chú: ý câu thứ hai của Phạm Cự Lạng theo lời ông được Toàn thư chép năm 980.)*
 
-##### Support B — Chương 11: Nghĩa lớn trên danh phận cá nhân
-* **Bối cảnh:** Sau trận giao tranh ác liệt bên bờ sông khi quân địch bắt đầu nao núng.
-* **Phạm Cự Lạng:** Công đầu trận này thuộc về sự điều binh kịp thời của tướng quân.
-* **Phạm Cự Lạng:** Còn phần tôi, chỉ mong làm tròn bổn phận của một võ tướng giữ đất.
-* **Lê Hoàn:** Trong lúc nước sôi lửa bỏng, không ai tính toán hơn thua công tư.
-* **Lê Hoàn:** Chính sự tận tụy của những người như cậu mới làm nên sức mạnh của toàn quân.
-* **Phạm Cự Lạng:** Nghĩa lớn trước mắt, danh phận cá nhân nào có đáng kể gì.
-* **Phạm Cự Lạng:** Cứ đánh tiếp cho tới khi bờ cõi hoàn toàn yên ổn.
+##### Support B — Chương 10–11: Sau đèo Lạng Sơn
+* **Bối cảnh:** Sau khi Hầu Nhân Bảo bị chém, trước khi quân ta xuống Bạch Đằng.
+* **Phạm Cự Lạng:** Kế trá hàng thắng gọn. Nhưng người lính giương cờ hàng suýt chết dưới giáo giặc.
+* **Lê Hoàn:** Ta biết. Tên người ấy phải được ghi trong sổ công.
+* **Phạm Cự Lạng:** Bệ hạ nhớ cả lính thường.
+* **Lê Hoàn:** Ta từng là đứa trẻ mồ côi úp cối mà ngủ. Không ai sinh ra đã là tướng.
+* **Phạm Cự Lạng:** Vậy cửa ngõ phía Bạch Đằng, xin để thần giữ.
 
 ##### Support A — Chương 11–12: Khúc ca giữ bờ cõi Đại Cồ Việt
-* **Bối cảnh:** Trên bờ sông lộng gió sau khi thế trận phương Bắc bị đẩy lùi.
+* **Bối cảnh:** Trên bờ sông sau khi Trần Khâm Tộ rút chạy, Quách Quân Biện và Triệu Phụng Huân bị giải về Hoa Lư.
 * **Lê Hoàn:** Sóng nước đã lắng lại, nhưng dấu vết chiến trận vẫn còn đó.
-* **Lê Hoàn:** Giữ được nước đã khó, giữ cho nước mãi mãi bình yên còn khó hơn gấp bội.
-* **Phạm Cự Lạng:** Hôm nay ta đứng đây giữ vững cửa ngõ, ngày mai con cháu sẽ tiếp bước giữ gìn.
-* **Phạm Cự Lạng:** Nền độc lập này đã được đánh đổi bằng mồ hôi và máu của bao thế hệ.
-* **Lê Hoàn:** Cùng nhau giữ vững lời thề ấy, Phạm Cự Lạng.
-* **Lê Hoàn:** Đại Cồ Việt sẽ không bao giờ khuất phục.
+* **Lê Hoàn:** Giữ được nước đã khó, giữ cho nước mãi yên còn khó hơn.
+* **Phạm Cự Lạng:** Hôm nay ta giữ cửa ngõ, ngày mai con cháu sẽ tiếp bước.
+* **Phạm Cự Lạng:** Năm xưa thần xin tôn ngài lên ngôi. Hôm nay thần không hối hận.
+* **Lê Hoàn:** Cùng nhau giữ lời thề ấy, Phạm Cự Lạng. Đại Cồ Việt sẽ không khuất phục.
 
 ---
 
 ## Phần III: Nhà Lý (Thế kỷ XI – đầu XIII)
 
-### Giai đoạn 1: Chương 1–4 — Dời đô Thăng Long & Củng cố nội trị
+### Giai đoạn 1: Chương 1–4 — Dời đô Thăng Long & Giữ ngôi nhà Lý
 
-#### 1. Lý Công Uẩn ↔ Đào Cam Mộc *(Trục tầm nhìn dựng đô – quy hoạch & nền móng triều chính)*
+#### 1. Lý Công Uẩn ↔ Lê Phụng Hiểu *(Trục người nhổ cây & người dựng đô)*
 
-##### Support C — Chương 1–2: Tầm nhìn dời đô & Quy hoạch trung tâm
-* **Bối cảnh:** Trên đồi cao nhìn xuống bãi bồi sông Hồng khi bàn về việc chọn đất lập kinh đô mới.
-* **Đào Cam Mộc:** Vùng đất này rộng mở, sông bao quanh mà thế đất vẫn vững chãi.
-* **Đào Cam Mộc:** Rời khỏi vùng núi hẹp để về trung tâm châu thổ, tầm nhìn quốc gia sẽ mở rộng hơn nhiều.
-* **Lý Công Uẩn:** Muốn dựng cơ nghiệp lâu dài, kinh đô phải là nơi giao hội của đường thủy lẫn đường bộ.
-* **Lý Công Uẩn:** Từ đây nhìn đi bốn phương đều thuận tiện để kết nối các vùng đất và lòng dân.
-* **Đào Cam Mộc:** Đất đã mở thì phép nước cũng phải chỉnh đốn cho ngay ngắn.
-* **Đào Cam Mộc:** Tôi sẽ cùng ngài sắp đặt lại trật tự triều chính để nền móng vững ngay từ đầu.
+##### Support C — Chương 2: Ruộng Cổ Bi
+* **Bối cảnh:** Trên đường đánh Cử Long, Thái Tổ hỏi viên tướng trẻ người Băng Sơn về lời đồn quanh ông.
+* **Lý Công Uẩn:** Người ta kể khanh nhổ cây mà đánh cả thôn Đàm Xá để đòi ruộng cho thôn Cổ Bi.
+* **Lê Phụng Hiểu:** Thần ăn của họ một bữa cơm, thì phải trả họ một trận.
+* **Lý Công Uẩn:** Sức ấy dùng để giành ruộng thì phí. Dùng để giữ nước thì vừa.
+* **Lê Phụng Hiểu:** Vậy xin bệ hạ chỉ cho thần chỗ cần đánh.
+* **Lý Công Uẩn:** Trước mặt là giặc Cử Long. Hai triều trước không dẹp nổi. Ta muốn xem sức khanh.
 
-##### Support B — Chương 3–4: Xây dựng quân đội chính quy & Ổn định các lộ
-* **Bối cảnh:** Trong doanh trại vùng châu thổ sau khi ban hành quy chế biên chế và kiểm kê đinh điền.
-* **Đào Cam Mộc:** Phân chia lại cấp bậc, biên chế rõ ràng rồi, hàng ngũ trông kỷ cương hơn hẳn.
-* **Đào Cam Mộc:** Nhưng các lộ xa trung tâm vẫn cần người coi giữ nghiêm để tránh nạn cát cứ nhỏ lẻ.
-* **Lý Công Uẩn:** Quân chính quy mạnh thì mới đủ sức bảo vệ công cuộc kiến thiết lâu dài.
-* **Lý Công Uẩn:** Cứ đi từng bước chắc chắn, vừa rèn binh vừa lo mùa màng cho dân.
-* **Đào Cam Mộc:** Khi lòng dân yên và binh lực vững, mọi kế hoạch lớn mới có chỗ dựa.
-* **Đào Cam Mộc:** Ngài cứ yên tâm, tôi sẽ giữ chặt phần nề nếp trong triều.
+##### Support B — Chương 3: Hai vương ở Vị Long
+* **Bối cảnh:** Sau khi bắt được Hà Án Tuấn, Lê Phụng Hiểu về Thăng Long tâu việc.
+* **Lê Phụng Hiểu:** Dực Thánh Vương và Vũ Đức Vương đánh giỏi. Quân phủ của hai vương rất mạnh.
+* **Lý Công Uẩn:** Khanh nói “rất mạnh” như người lo hơn là người khen.
+* **Lê Phụng Hiểu:** Thần là vũ vệ tướng quân. Việc của thần là thấy chỗ cần giữ.
+* **Lý Công Uẩn:** Ta có nhiều con. Ngôi chỉ có một. Khi ta không còn, khanh hãy giữ lấy người nối ngôi.
+* **Lê Phụng Hiểu:** Thần xin lấy thân mình mà giữ.
+* *(Ghi chú: lời dặn này là viết thêm; Toàn thư không chép Thái Tổ dặn riêng ông.)*
 
-#### 2. Lý Công Uẩn ↔ Lê Phụng Hiểu *(Trục xung kích giữ cương – kỷ luật & trấn an vùng biên)*
+#### 2. Lý Phật Mã ↔ Lê Phụng Hiểu *(Trục thái tử & thanh gươm)*
 
-##### Support C — Chương 2–3: Rèn binh trên sông & Lập trật tự vùng ven
-* **Bối cảnh:** Bên bến sông sau buổi duyệt đội thủy bộ đầu tiên của tân triều.
-* **Lê Phụng Hiểu:** Thuyền chiến đã vào guồng, mái chèo đều nhịp trên mặt nước rộng.
-* **Lê Phụng Hiểu:** Gặp vùng nào còn chần chừ chưa chịu theo phép nước, cứ để tôi đi trước mở đường.
-* **Lý Công Uẩn:** Đánh dẹp chỉ là bước cuối khi đã hết đường hòa giải.
-* **Lý Công Uẩn:** Giữ được người mà không làm náo loạn xóm làng mới là thượng sách.
-* **Lê Phụng Hiểu:** Rõ.
-* **Lê Phụng Hiểu:** Tôi sẽ giữ nghiêm kỷ luật trên đường hành quân, không để quân sĩ quấy nhiễu dân.
-
-##### Support B — Chương 4: Chuẩn bị lực lượng dài hơi
-* **Bối cảnh:** Trên bờ đê nhìn ra cánh đồng xanh sau khi các tuyến đường giao thông được khơi thông.
-* **Lê Phụng Hiểu:** Đường sá thông suốt, tiếp tế lương thảo về kinh cũng nhanh hơn trước nhiều.
-* **Lê Phụng Hiểu:** Lực lượng đã sẵn sàng, chỉ chờ lệnh khi biên cương có biến động.
-* **Lý Công Uẩn:** Có lực lượng dự bị vững vàng, ta mới đủ bình tĩnh đối phó mọi tình huống bất ngờ.
-* **Lý Công Uẩn:** Giữ vững tinh thần ấy nhé, Phụng Hiểu.
-* **Lê Phụng Hiểu:** Dù ở đâu, thanh gươm này vẫn luôn sẵn sàng bảo vệ bờ cõi.
+##### Support C — Chương 4: Trước linh cữu
+* **Bối cảnh:** Sau khi ba vương thua chạy, Lê Phụng Hiểu mặc áo trận vào báo tin thắng trận trước linh cữu Thái Tổ.
+* **Lý Phật Mã:** Ta muốn ba vương tự rút quân để giữ tình cốt nhục. Rốt cuộc vẫn phải có máu.
+* **Lê Phụng Hiểu:** Điện hạ nhân từ, nên phải có người làm việc không nhân từ thay điện hạ.
+* **Lý Phật Mã:** Ta từng đọc sử Đường, nghĩ đời sau không ai bằng Uất Trì Kính Đức. Hôm nay mới biết khanh hơn ông ấy.
+* **Lê Phụng Hiểu:** Đức của điện hạ cảm cả trời đất. Kẻ mưu đồ khác thì trời đất giết đi, thần có công gì.
+* *(Ghi chú: hai câu cuối theo ý lời đối đáp Toàn thư chép năm 1028.)*
 
 ---
 
-### Giai đoạn 2: Chương 5–8 — Thế thủ biên cương & Đòn đánh phủ đầu
+### Giai đoạn 2: Chương 5–8 — Bình Chiêm & Đánh phủ đầu
 
-#### 1. Lý Thường Kiệt ↔ Tông Đản *(Trục tiên phong biên thùy – trinh sát, phủ đầu & rút quân có tính toán)*
+#### 1. Lý Thánh Tông ↔ Lý Thường Kiệt *(Trục thiên tử & nghĩa đệ)*
 
-##### Support C — Chương 5–6: Trinh sát biên thùy & Đòn đánh phủ đầu
-* **Bối cảnh:** Bên bản đồ địa thế vùng biên giới phía Bắc trước giờ xuất quân chủ động.
-* **Tông Đản:** Đường núi qua cửa ải đã nắm rõ từng khe suối, chốt gác của địch cũng lộ sơ hở.
-* **Tông Đản:** Đánh trước khi chúng kịp tụ đủ đại quân sẽ bẻ gãy được thế vây ép từ sớm.
-* **Lý Thường Kiệt:** Tiên phát chế nhân là để giành chủ động, không phải đánh liều cho thỏa chí.
-* **Lý Thường Kiệt:** Cậu dẫn mũi tiến công gọn nhẹ, đánh trúng điểm yếu rồi rút đúng lúc.
-* **Tông Đản:** Đánh nhanh, gọn, không sa lầy—tôi nắm rõ ý của tướng quân.
-* **Tông Đản:** Chỉ cần hiệu lệnh phát ra, cánh quân tiên phong sẽ lập tức lên đường.
+##### Support C — Chương 5: Châu Cư Liên
+* **Bối cảnh:** Năm 1069, quân rút về đến Cư Liên sau những trận đánh thành Chiêm không thành.
+* **Lý Thánh Tông:** Khanh làm tiên phong, mà trẫm thì phải lui. Khanh có trách trẫm không?
+* **Lý Thường Kiệt:** Thần chỉ trách mình chưa mở được cửa thành.
+* **Lý Thánh Tông:** Người từ kinh đến báo, Nguyên phi giữ việc trong nước, dân yên, gọi bà là Quan Âm.
+* **Lý Thánh Tông:** Đàn bà còn làm được như thế. Trẫm là nam nhi lại chẳng được việc gì sao?
+* **Lý Thường Kiệt:** Vậy xin bệ hạ cho thần đi trước lần nữa.
+* **Lý Thánh Tông:** Đi đi. Lần này mang Chế Củ về.
 
-##### Support B — Chương 7–8: Hạ căn cứ tiền phương & Chuyển sang thế thủ
-* **Bối cảnh:** Trên triền đồi sau khi hoàn tất mục tiêu đánh phủ đầu và bắt đầu rút quân có trật tự.
-* **Tông Đản:** Căn cứ tiền phương đã phá, đường tiếp tế của địch cũng bị làm rối loạn.
-* **Tông Đản:** Nhưng nếu kéo dài thế công ở đất khách, quân ta sẽ bị căng sức.
-* **Lý Thường Kiệt:** Mục đích ban đầu đã đạt, giờ là lúc thu gọn đội hình về giữ thế chủ nhà.
-* **Lý Thường Kiệt:** Rút lui có tính toán mới giữ được sức cho trận quyết định trên sông núi nước mình.
-* **Tông Đản:** Rút êm, giữ nguyên quân số, không để địch bám đuôi—tôi lo trọn phần hậu cứ.
-* **Tông Đản:** Về tới phòng tuyến trong nước, chúng ta sẽ đón chúng bằng thế trận vững nhất.
+#### 2. Lý Thường Kiệt ↔ Tông Đản *(Trục tiên phong biên thùy)*
+
+##### Support C — Chương 6: Trước giờ vượt biên
+* **Bối cảnh:** Năm 1075, bên bản đồ biên giới, hai người chia nhau đường tiến.
+* **Tông Đản:** Tướng quân đánh Khâm, Liêm bằng đường biển. Tôi lên đường núi vây Ung.
+* **Lý Thường Kiệt:** Họ đóng thuyền, tập thủy chiến, cấm chợ với ta. Ngồi đợi họ sang thì đã muộn.
+* **Tông Đản:** Đánh trước để chặn mũi nhọn, tôi hiểu. Nhưng đánh vào đất người, đời sau sẽ nói gì?
+* **Lý Thường Kiệt:** Sẽ nói ta đánh để họ không đánh ta. Còn đánh xong mà ở lại thì mới là sai.
+* **Tông Đản:** Vậy hẹn gặp ở dưới thành Ung.
+
+##### Support B — Chương 8: Khói trên thành Ung
+* **Bối cảnh:** Sau khi thành Ung vỡ, Tô Giám và cả nhà tự thiêu.
+* **Tông Đản:** Bốn mươi ngày. Người trong thành không một ai hàng.
+* **Lý Thường Kiệt:** Tô Giám là kẻ địch đáng kính. Ta không vui vì cái chết ấy.
+* **Tông Đản:** Quân ta cũng mất nhiều. Đánh đến đây là đủ chưa?
+* **Lý Thường Kiệt:** Đủ rồi. Ta đến để phá thế chuẩn bị của họ, không phải để giữ đất này. Rút quân, đưa dân ba châu về.
+* **Tông Đản:** Họ sẽ sang báo thù.
+* **Lý Thường Kiệt:** Thì ta đón họ ở sông nhà mình.
 
 ---
 
-### Giai đoạn 3: Chương 9–12 — Giữ vững bờ cõi & Bản hùng ca Đại Việt
+### Giai đoạn 3: Chương 9–12 — Như Nguyệt & Giữ bờ cõi
 
-#### 1. Lý Thường Kiệt ↔ Ỷ Lan *(Trục tiền tuyến – hậu phương & bình định yên bình)*
+#### 1. Lý Thường Kiệt ↔ Tông Đản *(tiếp theo)*
 
-##### Support B — Chương 9–10: Phòng tuyến sông Như Nguyệt & Lương thảo hậu cần
-* **Bối cảnh:** Trong lều chỉ huy phía nam chiến tuyến khi hai cánh tiền – hậu phối hợp giữ nhịp.
-* **Ỷ Lan:** Lương thảo và binh lực dự bị từ hậu phương vẫn chuyển ra đều đặn, không để đứt đoạn.
-* **Ỷ Lan:** Ở trong triều, dân chúng cũng được trấn an để không hoang mang trước tin chiến sự.
-* **Lý Thường Kiệt:** Hậu phương vững vàng là chỗ dựa để tiền tuyến yên tâm giữ chặt chiến lũy.
-* **Lý Thường Kiệt:** Trên bờ sông, ta đã lập tuyến phòng thủ kiên cố, chờ thời cơ phản công.
-* **Ỷ Lan:** Chỉ mong tướng quân giữ gìn sức khỏe và tính toán thật chu toàn.
-* **Ỷ Lan:** Mọi việc phía sau, triều đình và hậu phương sẽ gánh vác trọn vẹn.
-
-##### Support A — Chương 11–12: Bình định biên cương & Bản hùng ca Đại Việt
-* **Bối cảnh:** Trên bờ sông lộng gió sau khi giặc ngoại xâm bị đẩy lùi và biên cương trở lại bình yên.
-* **Lý Thường Kiệt:** Chiến sự đã lắng xuống, nhưng dấu ấn của những ngày giữ sông giữ núi vẫn còn nguyên.
-* **Lý Thường Kiệt:** Thắng trận chưa phải là hết, giữ cho biên giới và vùng biển đảo mãi yên bình mới là công lớn.
-* **Ỷ Lan:** Từ ngày dựng đô Thăng Long đến lúc giữ trọn bờ cõi, Đại Việt đã chứng tỏ sức sống tự cường.
-* **Ỷ Lan:** Khúc hùng ca hôm nay sẽ là lời nhắc nhở cho muôn đời sau về lòng yêu nước.
-* **Lý Thường Kiệt:** Cùng nhau giữ gìn nền độc lập và sự bình yên này, thưa Hoàng thái hậu.
-* **Lý Thường Kiệt:** Giang sơn Đại Việt sẽ vững vàng qua bao mùa gió đổi.
+##### Support A — Chương 11: Bến Như Nguyệt
+* **Bối cảnh:** Sau khi Quách Quỳ lui quân, hai người đứng bên chiến lũy dọc sông.
+* **Tông Đản:** Giặc lui rồi, nhưng lại lấy mất Quảng Nguyên trên đường về.
+* **Lý Thường Kiệt:** Thắng ở sông, mất ở núi. Ta sẽ không giấu điều ấy.
+* **Tông Đản:** Đánh tiếp lên Quảng Nguyên?
+* **Lý Thường Kiệt:** Quân đã mỏi. Đất ấy, có khi phải lấy về bằng sứ chứ không bằng giáo.
+* **Tông Đản:** Tướng quân là người đánh phủ đầu, mà giờ lại nói chuyện sứ.
+* **Lý Thường Kiệt:** Biết lúc đánh, cũng phải biết lúc dừng. Đó mới là tiên phát chế nhân.
+* *(Ghi chú: Toàn thư không chép tên Tông Đản ở Như Nguyệt; sự có mặt của ông ở đây là suy diễn.)*
 
 ---
 
 ## Phần IV: Nhà Trần (Thế kỷ XIII – XIV)
 
-### Giai đoạn 1: Chương 1–4 — Thế thủ & Kế thanh dã
+### Giai đoạn 1: Chương 1–4 — Năm 1258 & Chuẩn bị năm 1285
 
-#### 1. Trần Quốc Tuấn ↔ Phạm Ngũ Lão *(Trục chí lớn – kỷ luật tuyến đầu & kế thanh dã)*
+#### 1. Trần Thái Tông ↔ Trần Thủ Độ *(Trục ông vua trẻ & người dựng ngôi)*
 
-##### Support C — Chương 1–2: Lệnh tản quân & Giữ vững ý chí tuyến đầu
-* **Bối cảnh:** Bên bờ sông trong đêm chuẩn bị rút lui tạm thời để bảo toàn lực lượng khi giặc tràn sang.
-* **Phạm Ngũ Lão:** Đại quân đang giữ thế cứng, nay đột ngột rút lui để tránh thế đầu sóng ngọn gió, e rằng nhiều người chưa thông.
-* **Phạm Ngũ Lão:** Ngọn giáo của tôi quen tiến thẳng, bảo lùi bước cũng thấy lòng chộn rộn.
-* **Trần Quốc Tuấn:** Lùi để giữ sức, không phải lùi vì sợ hãi.
-* **Trần Quốc Tuấn:** Thanh dã là để làm rỗng nguồn tiếp tế của địch, biến ưu thế quân số của chúng thành gánh nặng.
-* **Phạm Ngũ Lão:** Lệnh của tướng quân đã rõ, tôi sẽ giải thích và giữ chặt kỷ luật từng toán quân.
-* **Phạm Ngũ Lão:** Chỉ cần tới lúc phản công, anh em được xông lên đầu tiên thì không ai nề hà.
+##### Support C — Chương 2: Mạn thuyền Thiên Mạc
+* **Bối cảnh:** Năm 1258, vừa rời thuyền Trần Nhật Hiệu, Thái Tông sang thuyền Thái sư.
+* **Trần Thái Tông:** Nhật Hiệu bảo trẫm sang nhờ nhà Tống. Thái sư nghĩ sao?
+* **Trần Thủ Độ:** Đầu thần chưa rơi xuống đất, bệ hạ đừng lo gì khác.
+* **Trần Thái Tông:** Thái sư nói như thể đầu mình là bức tường thành.
+* **Trần Thủ Độ:** Thần đã đưa bệ hạ lên ngôi. Thần không để ai đưa bệ hạ đi ở nhờ nước khác.
+* **Trần Thái Tông:** Có những việc Thái sư làm năm xưa, trẫm vẫn chưa nguôi.
+* **Trần Thủ Độ:** Bệ hạ cứ giữ cái giận ấy. Nhưng hôm nay hãy giữ nước trước.
 
-##### Support B — Chương 3–4: Phục kích đầm lầy & Đồng lòng trước đại họa
-* **Bối cảnh:** Trong lùm lau sậy vùng đầm lầy trước khi tung đòn tập kích vào cánh quân trinh sát của địch.
-* **Phạm Ngũ Lão:** Đầm lầy rậm rạp, quân địch cồng kềnh đi vào dễ sa lầy và rối đội hình.
-* **Phạm Ngũ Lão:** Anh em đã nín thở chờ đợi đủ lâu, chỉ chờ tiếng hiệu là ùa ra.
-* **Trần Quốc Tuấn:** Đánh chỗ yếu, rút khi địch chưa kịp hoàn hồn—đó là nhịp điệu của cuộc trường kỳ kháng chiến.
-* **Trần Quốc Tuấn:** Cậu giữ vững nhịp độ ấy, đừng để sự hưng phấn làm lệch thế trận.
-* **Phạm Ngũ Lão:** Rõ.
-* **Phạm Ngũ Lão:** Chí lớn trượng phu là khi nước lâm nguy vẫn giữ được cái đầu tỉnh táo và lòng trung kiên.
+##### Support B — Chương 3: Lâu thuyền Đông Bộ Đầu
+* **Bối cảnh:** Đêm trước khi lâu thuyền tiến ra Đông Bộ Đầu.
+* **Trần Thái Tông:** Thái tử đi cùng trẫm. Nếu thua, nhà Trần mất cả hai đời vua.
+* **Trần Thủ Độ:** Nếu không đi, quân sẽ nghĩ nhà Trần chỉ biết lui.
+* **Trần Thái Tông:** Giặc lấy được Vân Nam rồi tràn xuống, cướp rồi đi. Chúng không có ý ở lâu.
+* **Trần Thủ Độ:** Vậy càng phải đánh lúc chúng mỏi. Đánh một trận cho chúng nhớ đường về.
+* **Trần Thái Tông:** Thái sư già rồi mà vẫn nói như người cầm giáo.
+* **Trần Thủ Độ:** Thần già, nhưng nước thì còn trẻ.
+
+#### 2. Trần Quốc Tuấn ↔ Yết Kiêu *(Trục chủ và gia nô – sáu trụ cánh)*
+
+##### Support C — Chương 4: Bến Bãi Tân
+* **Bối cảnh:** Cuối năm 1284, thủy quân tan cả; Hưng Đạo Vương đến Bãi Tân và thấy chỉ còn thuyền của Yết Kiêu.
+* **Trần Quốc Tuấn:** Cả thủy quân đã tan. Sao ngươi còn ở đây?
+* **Yết Kiêu:** Đại Vương chưa tới, tôi không dời thuyền.
+* **Trần Quốc Tuấn:** Dã Tượng cũng nói thế. Ta tưởng hắn nói cho ta yên lòng.
+* **Yết Kiêu:** Dã Tượng không biết nói dối. Tôi cũng không.
+* **Trần Quốc Tuấn:** Chim hồng hộc muốn bay cao phải nhờ sáu trụ cánh. Không có thì cũng chim thường thôi.
+* **Yết Kiêu:** Vậy xin Đại Vương lên thuyền. Kỵ binh giặc sắp tới.
 
 ---
 
-### Giai đoạn 2: Chương 5–8 — Phản công trên sông nước & Phá gọng kìm
+### Giai đoạn 2: Chương 5–8 — Kháng chiến năm 1285
 
-#### 1. Yết Kiêu ↔ Trần Khánh Dư *(Trục thủy kích – luồng lách & đánh úp hậu cần)*
+#### 1. Trần Nhật Duật ↔ Trần Quang Khải *(Trục Hàm Tử – Chương Dương)*
 
-##### Support C — Chương 5–6: Thủy kích luồng lách & Phục kích trên sông
-* **Bối cảnh:** Trên bãi bồi ven sông lúc chập choạng tối trước khi đội thủy kích xuất phát.
-* **Yết Kiêu:** Nước sông chỗ cạn chỗ sâu, thuyền địch lớn nhưng xoay trở chậm ở khúc ngoặt.
-* **Yết Kiêu:** Tôi thuộc từng luồng lách ngầm dưới nước, lặn áp sát rồi phá đáy thuyền chúng là gọn nhất.
-* **Trần Khánh Dư:** Thủy kích phối hợp với mũi phục kích mặt nước sẽ làm chúng rối loạn từ trong ra ngoài.
-* **Trần Khánh Dư:** Cậu lo phần ngầm cho chuẩn, cánh thuyền nhẹ của ta sẽ đón đầu ngay khi chúng chao đảo.
-* **Yết Kiêu:** Cứ yên tâm, dưới nước là sân nhà của tôi.
-* **Yết Kiêu:** Thuyền nào lọt vào tầm thì khó mà nguyên vẹn rời sông.
-
-##### Support B — Chương 7: Đánh úp đoàn thuyền lương
-* **Bối cảnh:** Trên mũi thuyền nhỏ giữa dòng nước tối, theo dõi đoàn thuyền tiếp tế của địch tiến vào.
-* **Trần Khánh Dư:** Đoàn thuyền lương kia đi chậm vì nặng tải, hộ tống lại rải rác.
-* **Trần Khánh Dư:** Đánh gãy nguồn lương thực này thì quân địch ở tiền tuyến sẽ tự suy yếu.
-* **Yết Kiêu:** Chỉ cần làm thủng vài chiếc dẫn đầu để chặn luồng, cả đoàn sẽ kẹt cứng lại.
-* **Yết Kiêu:** Tôi đi trước mở đường, hiệu lệnh đèn sáng là anh cho quân áp sát.
-* **Trần Khánh Dư:** Đẹp lắm.
-* **Trần Khánh Dư:** Một đòn đánh trúng yếu huyệt đáng giá hơn trăm trận giằng co.
-
-#### 2. Trần Nhật Duật ↔ Trần Quang Khải *(Trục Hàm Tử – Chương Dương: lòng trung tín giữa sóng phản công)*
-
-##### Support C — Chương 6–7: Người hiểu tiếng giặc
-* **Bối cảnh:** Năm 1285, trong doanh trại ven sông, trước khi hai cánh quân chia đường phản công.
+##### Support C — Chương 6: Người hiểu tiếng giặc
+* **Bối cảnh:** Tháng 4 năm 1285, trong doanh trại ven sông, trước khi hai cánh quân chia đường.
 * **Trần Quang Khải:** Nghe nói chú đọc được thư của giặc mà không cần thông ngôn.
-* **Trần Nhật Duật:** Hồi trấn thủ vùng biên, tôi sống cùng người Man, người Tống, học tiếng của họ.
+* **Trần Nhật Duật:** Người Tống chạy sang ta nhiều. Tôi thu nạp họ, học tiếng họ. Triệu Trung theo tôi làm gia tướng.
 * **Trần Nhật Duật:** Hiểu tiếng người thì đoán được lòng người, đánh hay hòa đều dễ hơn.
-* **Trần Quang Khải:** Giữa lúc này, hiểu lòng người là việc khó nhất. Có kẻ trong họ Trần đã ra hàng giặc.
+* **Trần Quang Khải:** Giữa lúc này, hiểu lòng người là việc khó nhất. Ích Tắc, Trần Lộng, Trần Kiện đã ra hàng giặc.
 * **Trần Nhật Duật:** Có người hàng thì cũng có người ở lại. Ta đánh cho thắng, kẻ dao động sẽ tự quay về.
-* **Trần Quang Khải:** Vậy chú đánh Hàm Tử, ta lo Chương Dương. Hai mũi cùng nổi, giặc không kịp xoay.
-* **Trần Nhật Duật:** Một lời đã định.
+* **Trần Quang Khải:** Vậy chú đánh Hàm Tử, ta lo Chương Dương.
 
-##### Support B — Chương 8: Tin từ Chương Dương
-* **Bối cảnh:** Sau thắng lợi ở Hàm Tử và Chương Dương, tin một số vương hầu đầu hàng giặc vẫn còn làm lòng quân xao động.
-* **Trần Nhật Duật:** Thắng hai trận lớn, vậy mà ngoài doanh vẫn có người bàn tán về những kẻ đã bỏ đi.
+##### Support B — Chương 8: Sau Tây Kết
+* **Bối cảnh:** Sau khi Toa Đô bị chém, tin các vương hầu đầu hàng vẫn còn làm lòng quân xao động.
+* **Trần Nhật Duật:** Thắng ba trận lớn, vậy mà ngoài doanh vẫn có người bàn về những kẻ đã bỏ đi.
 * **Trần Quang Khải:** Phản bội của người thân đau hơn mũi tên của giặc.
-* **Trần Quang Khải:** Nhưng nếu ta để nỗi đau ấy làm mềm tay, thì công của bao người đã chết hóa thành vô ích.
-* **Trần Nhật Duật:** Anh định xử thế nào với những người từng dao động mà nay quay về?
-* **Trần Quang Khải:** Ai quay về đánh giặc thì cho đánh giặc. Kỷ cương là để giữ nước, không phải để trả thù.
-* **Trần Nhật Duật:** Vậy ta giữ nhịp phản công, đừng cho giặc kịp thở.
-* **Trần Quang Khải:** Tốt. Giữ vững bản lĩnh ấy cho tới ngày toàn thắng.
+* **Trần Quang Khải:** Nhưng nếu để nỗi đau ấy làm mềm tay, thì công của bao người đã chết thành vô ích.
+* **Trần Nhật Duật:** Thượng hoàng cởi áo ngự đắp cho xác Toa Đô. Người ta bảo vua thương cả giặc.
+* **Trần Quang Khải:** Vua thương người biết chết vì chủ. Thứ đáng thương ấy, giặc có mà kẻ hàng giặc thì không.
+
+#### 2. Trần Quốc Toản ↔ Trần Quang Khải *(Trục cờ thêu sáu chữ)*
+
+##### Support C — Chương 7: Bến Chương Dương
+* **Bối cảnh:** Năm 1285, trước trận Chương Dương, Quang Khải nhìn lá cờ của Hoài Văn hầu.
+* **Trần Quang Khải:** “Phá cường địch, báo hoàng ân.” Cờ của cháu to hơn cờ của ta.
+* **Trần Quốc Toản:** Năm ở Bình Than, cháu nhỏ tuổi không được dự bàn. Cháu về nhà gọi gia nô, may lá cờ này.
+* **Trần Quang Khải:** Ta nghe nói cháu tức quá, bóp nát quả cam vua ban mà không biết.
+* **Trần Quốc Toản:** Chuyện ấy người ta kể nhiều hơn cháu nhớ.
+* **Trần Quang Khải:** Hôm nay không ai còn chê cháu nhỏ. Đánh xong Chương Dương, cháu dự bàn bên cạnh ta.
+* *(Ghi chú: Toàn thư chép Quốc Toản bóp nát quả cam vua ban ở Bình Than năm 1282.)*
 
 ---
 
-### Giai đoạn 3: Chương 9–12 — Tổng phản công & Hào khí Đông A
+### Giai đoạn 3: Chương 9–12 — Vạn Kiếp, Vân Đồn & Bạch Đằng
 
-#### 1. Trần Quốc Tuấn ↔ Phạm Ngũ Lão *(Trục đỉnh cao chiến hữu – tổng phản công & hào khí Đông A)*
+#### 1. Trần Quốc Tuấn ↔ Phạm Ngũ Lão *(Trục chủ tướng & môn khách)*
 
-##### Support A — Chương 9–12: Bãi cọc cửa sông & Hào khí Đông A
-* **Bối cảnh:** Trên bờ sông rộng nhìn ra bãi cọc và dòng nước cuộn sóng trong ngày tổng phản công quyết định.
-* **Phạm Ngũ Lão:** Từ những ngày rút lui giữ sức đến hôm nay đứng trước cửa sông quyết chiến, chặng đường ấy thật dài.
-* **Phạm Ngũ Lão:** Ngọn giáo này đã theo tướng quân qua bao trận mạc, hôm nay sẵn sàng xé toang vòng vây cuối cùng.
-* **Trần Quốc Tuấn:** Mưu lược, kỷ luật và lòng quả cảm của anh em đã kết tinh thành sức mạnh hôm nay.
-* **Trần Quốc Tuấn:** Khi thủy triều xuống và thế trận khép lại, hãy cho cả thiên hạ thấy hào khí Đông A.
-* **Phạm Ngũ Lão:** Dù ngã xuống trên chiến địa cũng cam lòng, miễn là giang sơn này được vẹn toàn.
-* **Phạm Ngũ Lão:** Tiến lên nào, anh em!
-* **Trần Quốc Tuấn:** Giữ vững đội hình, đón lấy khúc khải hoàn xứng đáng cho non sông Đại Việt.
+##### Support C — Chương 9: Đường lên Tư Minh
+* **Bối cảnh:** Năm 1285, khi quân ta đuổi theo ống đồng của Thoát Hoan.
+* **Phạm Ngũ Lão:** Thoát Hoan chui vào ống đồng mà chạy. Đường đường thái tử nước lớn.
+* **Trần Quốc Tuấn:** Đừng cười kẻ chạy. Năm trước ta cũng chạy về Bãi Tân.
+* **Phạm Ngũ Lão:** Đại Vương chạy để quay lại đánh. Hắn chạy để không bao giờ quay lại.
+* **Trần Quốc Tuấn:** Hắn sẽ quay lại. Vua Nguyên không chịu thua hai lần.
+* **Phạm Ngũ Lão:** Vậy lần sau tôi đứng ở đầu đường hắn chạy.
 
-#### 2. Trần Quốc Tuấn ↔ Trần Quang Khải *(Trục mưu lược tiết chế – nhịp sóng toàn thắng)*
+##### Support B — Chương 12: Trượng phu chí lớn
+* **Bối cảnh:** Năm 1288, trên đường núi về Tư Minh, quân Nguyên lại tháo chạy.
+* **Phạm Ngũ Lão:** Đại Vương nói đúng, hắn quay lại thật. Và lại chạy thật.
+* **Trần Quốc Tuấn:** Ta nói năm nay đánh giặc nhàn. Không nhàn lắm, nhưng xong rồi.
+* **Phạm Ngũ Lão:** Tôi chỉ là môn khách. Đại Vương cho tôi cầm giáo bên cạnh vương hầu.
+* **Trần Quốc Tuấn:** Ta không chọn người theo dòng họ. Quân quý ở tinh nhuệ, không quý ở số đông.
+* *(Ghi chú: hai câu “năm nay đánh giặc nhàn” và “quân quý ở tinh nhuệ” là lời Hưng Đạo Vương được Toàn thư chép năm 1287.)*
 
-##### Support B — Chương 9–10: Phối hợp các mũi phản công
-* **Bối cảnh:** Bên bản đồ chiến dịch khi các cánh quân chuẩn bị siết chặt vòng vây trên sông và bờ bãi.
-* **Trần Quang Khải:** Các cánh thủy bộ đã sẵn sàng theo đúng lịch trình đã định.
-* **Trần Quang Khải:** Chỉ cần mũi chủ lực phát động, các hướng hỗ trợ sẽ lập tức khóa chặt đường rút.
-* **Trần Quốc Tuấn:** Phối hợp nhịp nhàng là chìa khóa để không bỏ lọt thời cơ.
-* **Trần Quốc Tuấn:** Nhớ giữ liên lạc thông suốt giữa các cánh, tránh đánh rời rạc làm giảm sức ép.
-* **Trần Quang Khải:** Con đã sắp xếp đội truyền tin và lực lượng cơ động túc trực liên tục.
-* **Trần Quang Khải:** Lần này nhất định không để chúng kịp trở tay.
+#### 2. Trần Quốc Tuấn ↔ Trần Khánh Dư *(Trục người có tội & người tin dùng)*
 
-##### Support A — Chương 11–12: Khúc ca giữ trọn non sông
-* **Bối cảnh:** Trên bến sông lộng gió khi tiếng hò reo chiến thắng vang vọng khắp mặt nước.
-* **Trần Quốc Tuấn:** Trận địa đã định, sóng dữ cũng đã hóa thành khúc khải hoàn.
-* **Trần Quốc Tuấn:** Thắng lợi này thuộc về ý chí quật cường của cả dân tộc, không riêng một cá nhân nào.
-* **Trần Quang Khải:** Nhờ có sự dẫn dắt sáng suốt và lòng kiên định của quốc công, non sông mới vững vàng qua cơn bão tố.
-* **Trần Quang Khải:** Hào khí hôm nay sẽ còn vang vọng mãi trong lịch sử giữ nước.
-* **Trần Quốc Tuấn:** Hãy cùng giữ gìn sự bình yên này, và đừng bao giờ quên bài học cảnh giác.
-* **Trần Quốc Tuấn:** Đại Việt muôn đời vững bền.
+##### Support C — Chương 10: Xiềng ở Vân Đồn
+* **Bối cảnh:** Cuối năm 1287, trung sứ vừa đến xiềng Khánh Dư; Hưng Đạo Vương sai người đến hỏi.
+* **Trần Khánh Dư:** Đại Vương giao biên thùy cho tôi, tôi để giặc qua. Tội ấy tôi nhận.
+* **Trần Quốc Tuấn:** Ngươi xin khất hai ba ngày. Ngươi định làm gì?
+* **Trần Khánh Dư:** Chiến thuyền qua rồi, thuyền lương ắt theo sau. Chúng nặng, chậm, hộ tống thưa.
+* **Trần Quốc Tuấn:** Nếu ngươi sai?
+* **Trần Khánh Dư:** Thì tôi về chịu búa rìu, không oán ai.
+* **Trần Quốc Tuấn:** Đi đi. Ta không cần ngươi chết. Ta cần thuyền lương của giặc.
+
+##### Support B — Chương 11: Nón Ma Lôi
+* **Bối cảnh:** Trước trận Bạch Đằng, Hưng Đạo Vương nhắc chuyện Khánh Dư buôn nón ở Vân Đồn.
+* **Trần Quốc Tuấn:** Người ta kể ngươi ra lệnh quân đội nón Ma Lôi, mà thuyền nón của nhà ngươi đã đậu sẵn trong cảng.
+* **Trần Khánh Dư:** Lệnh ấy đúng. Quân đội nón phương Bắc thì lúc vội khó phân biệt ta với giặc.
+* **Trần Quốc Tuấn:** Lệnh đúng, lòng tham cũng thật. Cả hai, sử sẽ chép.
+* **Trần Khánh Dư:** Đại Vương vẫn dùng tôi.
+* **Trần Quốc Tuấn:** Vì ngươi biết đánh. Còn lòng tham của ngươi, ta để cho sử phán.
+
+#### 3. Trần Quốc Tuấn ↔ Yết Kiêu *(tiếp theo)*
+
+##### Support B — Chương 11: Dưới nước Bạch Đằng
+* **Bối cảnh:** Năm 1288, lúc triều bắt đầu xuống.
+* **Yết Kiêu:** Người ta đồn tôi lặn được cả ngày dưới nước, đục thủng thuyền giặc.
+* **Trần Quốc Tuấn:** Ngươi có làm được không?
+* **Yết Kiêu:** Tôi bơi giỏi. Còn chuyện cả ngày dưới nước thì để người đời kể.
+* **Trần Quốc Tuấn:** Ta không cần chuyện kể. Ta cần ngươi giữ thuyền cho chắc như ở Bãi Tân.
+* **Yết Kiêu:** Đại Vương chưa rời sông, tôi chưa rời thuyền.
+* *(Ghi chú: chuyện Yết Kiêu lặn đục thuyền là truyền thuyết; Toàn thư chỉ chép ông dự công dẹp Ô Mã Nhi, Toa Đô.)*
 
 ---
 
 ## Phần V: Nhà Hồ (Đầu thế kỷ XV)
 
-### Giai đoạn 1: Chương 1–4 — Cải cách & Xây thành lũy đá
+### Giai đoạn 1: Chương 1–4 — Thành đá & Những cuộc đánh Chiêm
 
-#### 1. Hồ Quý Ly ↔ Hồ Nguyên Trừng *(Trục cải cách – công sự đá & hỏa lực)*
+#### 1. Hồ Quý Ly ↔ Hồ Nguyên Trừng *(Trục cha con – thành đá & hỏa khí)*
 
-##### Support C — Chương 1–2: Cải cách táo bạo & Xây thành đá Tây Đô
-* **Bối cảnh:** Trên công trường thành đá Tây Đô khi những phiến đá lớn đang được ghép khít dần.
-* **Hồ Nguyên Trừng:** Từng khối đá nặng nề đặt xuống đất là một bước chuyển mình không thể quay đầu.
-* **Hồ Nguyên Trừng:** Cải cách đi nhanh quá khiến không ít người trong triều còn ngập ngừng, e ngại.
-* **Hồ Quý Ly:** Không đổi mới thì lấy gì trụ vững trước thế lực phương Bắc ngày một lớn mạnh.
-* **Hồ Quý Ly:** Thành đá có thể dựng cao, nhưng tư duy giữ nước cũng phải sắc bén và thực tế hơn.
-* **Hồ Nguyên Trừng:** Phần chế tác vũ khí, hỏa lực và công sự, tôi sẽ dốc sức hoàn thiện đến mức tối đa.
-* **Hồ Nguyên Trừng:** Chỉ cần có chỗ dựa vững vàng, công trình này sẽ đứng vững qua bao mùa mưa nắng.
+##### Support C — Chương 1: Công trường Tây Đô
+* **Bối cảnh:** Năm 1397, trên công trường Tây Đô, những phiến đá lớn đang được ghép khít.
+* **Hồ Nguyên Trừng:** Thành đá này nghìn năm còn đó. Nhưng trong triều nhiều người bảo cha dời đô để rời xa tôn thất họ Trần.
+* **Hồ Quý Ly:** Họ nói đúng một nửa. Nửa kia là thành Thăng Long không giữ nổi nếu giặc Bắc sang lần nữa.
+* **Hồ Nguyên Trừng:** Thành đá giữ được cổng. Còn lòng người, con không đúc được.
+* **Hồ Quý Ly:** Thì con đúc súng. Lòng người để cha lo.
+* **Hồ Nguyên Trừng:** Con sợ cha lo theo cách khiến lòng người càng xa.
 
-##### Support B — Chương 3–4: Gia cố tuyến phía Nam & Sóng ngầm triều chính
-* **Bối cảnh:** Bên bản vẽ công sự và báo cáo tình hình vùng ven khi triều chính bắt đầu xuất hiện những luồng ý kiến trái chiều.
-* **Hồ Nguyên Trừng:** Tuyến phòng thủ phía Nam đã được gia cố thêm điểm tựa, nhưng việc điều phối nhân lực gặp nhiều lực cản.
-* **Hồ Nguyên Trừng:** Sóng ngầm trong triều đang dâng lên đúng lúc ta cần tập trung nguồn lực nhất.
-* **Hồ Quý Ly:** Làm việc lớn chưa bao giờ dễ dàng, kẻ phản đối luôn xuất hiện khi lợi ích cũ bị chạm tới.
-* **Hồ Quý Ly:** Cứ giữ vững trọng tâm công sự và rèn quân, đừng để lời bàn ra tán vào làm chùn tay.
-* **Hồ Nguyên Trừng:** Rõ.
-* **Hồ Nguyên Trừng:** Dù gió ngược đến đâu, tôi vẫn sẽ giữ chặt nhịp tay cho tới khi hoàn thành.
-
----
-
-### Giai đoạn 2: Chương 5–8 — Giữ thành lũy & Áp lực lớn
-
-#### 1. Hồ Nguyên Trừng ↔ Công binh trưởng *(Trục công sự – ụ hỏa lực & đường tiếp tế)*
-
-##### Support C — Chương 5–6: Giữ ụ hỏa lực khi tiếp tế căng thẳng
-* **Bối cảnh:** Bên tường thành đá và các ụ hỏa lực khi nguồn cung lương thảo, thuốc phóng bắt đầu bị siết chặt.
-* **Công binh trưởng:** Thuốc phóng và vật liệu dự trữ chỉ còn đủ cho vài đợt khai hỏa có chọn lọc.
-* **Công binh trưởng:** Đường tiếp tế bên ngoài bị cắt nhiều đoạn, anh em bắt đầu lo lắng về sức chịu đựng của thành lũy.
-* **Hồ Nguyên Trừng:** Đã tính đến tình huống bị vây hãm thì từng viên đạn, từng thước tường đều phải dùng đúng chỗ.
-* **Hồ Nguyên Trừng:** Dừng bắn dàn trải, tập trung hỏa lực vào các điểm đột phá trọng yếu của địch.
-* **Công binh trưởng:** Tuân lệnh.
-* **Công binh trưởng:** Tôi sẽ siết lại kỷ luật phân phối vật tư và gia cố gấp các đoạn tường yếu.
-
-##### Support B — Chương 7–8: Vòng vây siết chặt & Giữ vững điểm tựa
-* **Bối cảnh:** Trên mặt thành nhìn ra vòng vây ngày càng khép kín của quân địch trong cơn mưa bụi.
-* **Công binh trưởng:** Vòng vây bên ngoài đã siết chặt, tiếng cuốc xẻng và công sự của địch tiến sát hơn rồi.
-* **Công binh trưởng:** Liệu bức thành đá này có giữ nổi trước sức ép dồn dập suốt ngày đêm không?
-* **Hồ Nguyên Trừng:** Đá có thể nứt, nhưng ý chí người giữ thành không được phép rạn vỡ trước giờ phút cuối.
-* **Hồ Nguyên Trừng:** Giữ chặt từng chốt canh, từng cửa mở, không để địch tạo được lỗ hổng lớn.
-* **Công binh trưởng:** Anh em trên tường thành vẫn bám trụ đủ người.
-* **Công binh trưởng:** Còn đứng trên mặt thành thì còn chiến đấu.
-
-#### 2. Chỉ huy tiền tuyến ↔ Quan văn cải cách viên *(Trục tiền tuyến – cải cách giữa áp lực)*
-
-##### Support C — Chương 6–8: Giữa chiến sự và cải cách
-* **Bối cảnh:** Trong lều tạm gần tuyến phòng thủ khi tin chiến sự dồn dập xen lẫn nỗi lo hậu phương.
-* **Quan văn cải cách viên:** Các chính sách cải cách ban hành liên tiếp, nhưng giữa lúc binh lửa, việc triển khai vấp phải nhiều trở ngại.
-* **Quan văn cải cách viên:** Nhiều người cho rằng lúc này nên ưu tiên mọi nguồn lực cho tiền tuyến trước tiên.
-* **Chỉ huy tiền tuyến:** Tiền tuyến cần tiếp tế, nhưng nếu hậu phương rối loạn thì tiền tuyến cũng mất gốc.
-* **Chỉ huy tiền tuyến:** Hãy giữ những điều thiết thực nhất để nuôi quân và ổn định lòng dân, gác lại những phần chưa cấp bách.
-* **Quan văn cải cách viên:** Tôi hiểu rồi.
-* **Quan văn cải cách viên:** Tôi sẽ điều chỉnh lại nhịp thực thi để hỗ trợ sát nhất cho mặt trận.
+##### Support B — Chương 4: Sau Chà Bản
+* **Bối cảnh:** Năm 1403, quân từ Chà Bản về; Hồ Quý Ly vừa quở Phạm Nguyên Khôi vì không giết hết thuyền Minh.
+* **Hồ Nguyên Trừng:** Nguyên Khôi gặp 9 thuyền Minh ngoài biển. Đánh thì có cớ cho nhà Minh sang.
+* **Hồ Quý Ly:** Không đánh thì họ cũng sẽ sang. Ta đã thấy điều đó từ khi họ hỏi về con cháu họ Trần.
+* **Hồ Nguyên Trừng:** Vậy cha muốn con làm gì?
+* **Hồ Quý Ly:** Làm súng nhiều hơn, thuyền lớn hơn. Và học cách thua mà không tan.
+* **Hồ Nguyên Trừng:** Cha nói như đã biết ta sẽ thua.
+* **Hồ Quý Ly:** Ta biết ta có thể thua. Người không biết điều ấy mới là người thua chắc.
 
 ---
 
-### Giai đoạn 3: Chương 9–12 — Phá vây, Sinh tồn & Dư âm vương triều
+### Giai đoạn 2: Chương 5–8 — Quân Minh sang
 
-#### 1. Hồ Quý Ly ↔ Hồ Hán Thương *(Trục kế tục – cơn bão lớn, phá vây & dư âm thành đá)*
+#### 1. Hồ Nguyên Trừng ↔ Hồ Vấn *(Trục người suýt bị vây & người đánh úp)*
 
-##### Support C — Chương 9: Gánh nặng kế tục giữa cơn bão lớn
-* **Bối cảnh:** Trong căn phòng thiếu ánh sáng khi thế trận ngày một ngặt nghèo và áp lực kế vị đè nặng.
-* **Hồ Hán Thương:** Giang sơn đang đứng trước cơn bão lớn, con e rằng sức mình khó gánh nổi trọng trách nặng nề này.
-* **Hồ Hán Thương:** Mỗi quyết định lúc này đều chạm tới sinh mệnh của biết bao tướng sĩ và dân chúng.
-* **Hồ Quý Ly:** Đã ngồi vào vị trí gánh vác thì không được phép nao núng trước phong ba.
-* **Hồ Quý Ly:** Hãy nhìn thẳng vào thực tại, giữ vững tâm trí và chọn con đường bảo toàn lực lượng nhiều nhất có thể.
-* **Hồ Hán Thương:** Con sẽ cố gắng giữ sự bình tĩnh để không làm phụ lòng kỳ vọng.
-* **Hồ Hán Thương:** Mong rằng còn kịp xoay chuyển thế cờ.
+##### Support C — Chương 5: Từ Vũ Cao
+* **Bối cảnh:** Năm 1406, sau khi Hồ Vấn đánh úp làm Hoàng Trung thua chạy.
+* **Hồ Nguyên Trừng:** Ta bỏ thuyền lên bờ, suýt bị vây. Có người dìu ta xuống thuyền mới thoát.
+* **Hồ Vấn:** Tướng quốc thấy quân họ ít nên coi thường.
+* **Hồ Nguyên Trừng:** Ngươi nói thẳng thật. Phạm Nguyên Khôi chết vì cái coi thường ấy.
+* **Hồ Vấn:** Tôi từ Vũ Cao xuống, thấy quân ta núng, chỉ kịp đánh vào sườn họ.
+* **Hồ Nguyên Trừng:** Một cái sườn đổi được cả trận. Lần sau, ta sẽ nhớ chừa lại một cánh như ngươi.
 
-##### Support B — Chương 10–11: Phá vây & Cuộc rút lui gian nan vào Nam
-* **Bối cảnh:** Trên đường núi hiểm trở, sương mù dày đặc sau khi lực lượng buộc phải phá vây rút lui.
-* **Hồ Hán Thương:** Đường núi gập ghềnh, lương cạn sức mòn, đoàn quân đi qua mỗi chặng đều thêm hao tổn.
-* **Hồ Hán Thương:** Có lúc con thấy mọi tính toán đều không theo kịp biến cố của thời cuộc.
-* **Hồ Quý Ly:** Khi thế cờ đã đảo chiều, giữ được người sống sót và phẩm giá vương triều là điều còn lại sau cùng.
-* **Hồ Quý Ly:** Bước chân có thể chậm lại, nhưng ý chí sinh tồn và lòng tự trọng không được đánh mất.
-* **Hồ Hán Thương:** Dù gian nan đến đâu, con vẫn đi cùng cha tới cùng của con đường này.
-* **Hồ Hán Thương:** Núi rừng này sẽ ghi nhớ những bước chân không chịu khuất phục.
+#### 2. Hồ Xạ ↔ Trần Đĩnh *(Trục hai tướng Thánh Dực)*
 
-##### Support A — Chương 11–12: Dư âm bi tráng của thành đá
-* **Bối cảnh:** Trên triền dốc lộng gió nhìn lại phương xa nơi bóng dáng thành đá Tây Đô mờ dần trong sương.
-* **Hồ Quý Ly:** Nhìn lại chặng đường cải cách và dựng lũy, bao tâm huyết đổ xuống nhưng kết cục lại đầy trắc trở.
-* **Hồ Quý Ly:** Lịch sử đôi khi khắc nghiệt với những kẻ đi trước thời đại, nhưng dấu ấn để lại vẫn còn đó.
-* **Hồ Hán Thương:** Thành đá có thể lùi xa sau màn sương, nhưng những nỗ lực và biến cố này sẽ không bị lãng quên.
-* **Hồ Hán Thương:** Dư âm của một triều đại ngắn ngủi nhưng đầy sóng gió vẫn vang vọng mãi trong lòng người.
-* **Hồ Quý Ly:** Giữ trọn khí tiết cho tới cuối con đường, con nhé.
-* **Hồ Quý Ly:** Dù vận mệnh thế nào, ta cũng đã dốc hết sức mình.
+##### Support C — Chương 5: Ải Chi Lăng
+* **Bối cảnh:** Năm 1406, Hoàng Trung sai người mang thư xin nộp Thiêm Bình để được đi qua.
+* **Trần Đĩnh:** Ta chặn ải từ trước. Họ không còn đường. Sao anh lại cho họ qua?
+* **Hồ Xạ:** Họ nộp Thiêm Bình. Đó là cái cớ để họ sang. Không có cớ thì nhà Minh khó nói với thiên hạ.
+* **Trần Đĩnh:** Nhưng họ còn quân. Quân ấy sẽ quay lại.
+* **Hồ Xạ:** Có thể. Tôi đã chọn, và tôi chịu thưởng ít đi một tư.
+* **Trần Đĩnh:** Thưởng ít không sao. Chỉ mong lần sau anh đừng tin lời giặc.
+
+##### Support B — Chương 6: Bãi Thiên Mạc
+* **Bối cảnh:** Đêm mồng 7 tháng 12 năm 1406, sau khi Trần Đĩnh đánh lui toán khiêng thuyền.
+* **Hồ Xạ:** Tôi mất bãi cọc Bạch Hạc. Anh giữ được Thiên Mạc.
+* **Trần Đĩnh:** Họ đông hơn ở Bạch Hạc. Không phải lỗi anh.
+* **Hồ Xạ:** Anh có thấy những tấm bảng gỗ trôi trên sông không? Quân mình đọc rồi im lặng.
+* **Trần Đĩnh:** Bảng nói họ Hồ hà khắc. Có chỗ đúng. Nhưng giặc viết thì không phải để cứu dân.
+* **Hồ Xạ:** Vậy anh đánh vì ai?
+* **Trần Đĩnh:** Vì cái bãi này. Bãi này là đất của dân, không phải của họ Hồ hay họ Minh.
+
+##### Support A — Chương 10: Trước cửa Hàm Tử
+* **Bối cảnh:** Ngày 13 tháng 3 năm 1407, Hồ Xạ vừa nhận lời trách của Hồ Đỗ.
+* **Hồ Xạ:** Tôi biết bờ kia có phục binh. Tôi đã nói. Họ bảo tôi sợ.
+* **Trần Đĩnh:** Tôi tin anh. Tôi cũng thấy cờ họ khuất sau lũy.
+* **Hồ Xạ:** Lần ở Chi Lăng tôi tin giặc, lần này tôi không tin giặc mà vẫn phải đi vào bẫy của giặc.
+* **Trần Đĩnh:** Thì ta đi cùng nhau. Anh bờ nam, tôi sát bên.
+* **Hồ Xạ:** Nếu tôi không về, hãy kể cho người chép sử rằng tôi đã nói trước.
+* *(Ghi chú: Toàn thư chép Hồ Xạ biết có phục binh, bị Hồ Đỗ trách mới tiến; lời bàn của Phan Phu Tiên chép Hồ Xạ chết trận.)*
+
+---
+
+### Giai đoạn 3: Chương 9–12 — Năm 1407
+
+#### 1. Hồ Quý Ly ↔ Hồ Hán Thương *(Trục người nhường ngôi & người nhận ngôi)*
+
+##### Support C — Chương 9: Lũy cửa Muộn
+* **Bối cảnh:** Năm 1407, hai cha con được đón từ Thanh Hóa đến Hoàng Giang.
+* **Hồ Hán Thương:** Năm 1400 cha nhường ngôi cho con, nhưng việc lớn vẫn do cha định. Nay nước sắp mất, người ta sẽ nói là lỗi của ai?
+* **Hồ Quý Ly:** Của ta. Con không phải lo điều đó.
+* **Hồ Hán Thương:** Con lo cho dân Kinh lộ. Họ bị giặc bắt đi, giờ lại tự đến xin đánh giặc.
+* **Hồ Quý Ly:** Họ đến vì ghét giặc, chưa chắc vì thương họ Hồ. Ta biết sự khác nhau ấy.
+* **Hồ Hán Thương:** Vậy ta có xứng với họ không?
+* **Hồ Quý Ly:** Không đủ. Nhưng hôm nay ta là người còn đứng giữa họ và giặc.
+
+##### Support B — Chương 11: Điển Canh
+* **Bối cảnh:** Năm 1407, sau khi quân tan ở Lỗi Giang và Điển Canh, Ngụy Thức vừa bị chém.
+* **Hồ Hán Thương:** Ngụy Thức xin cha con ta tự thiêu. Cha chém ông ấy.
+* **Hồ Quý Ly:** Ông ấy nói bậc vương giả không chết bởi tay người khác. Ta chưa muốn chết.
+* **Hồ Hán Thương:** Cha sợ chết, hay cha còn hy vọng?
+* **Hồ Quý Ly:** Ta còn muốn vào Tân Bình. Còn đất, còn người, thì còn đánh.
+* **Hồ Hán Thương:** Con đi với cha. Nhưng con không chắc mình còn tin.
+
+##### Support A — Chương 12: Núi Thiên Cầm
+* **Bối cảnh:** Ở Kỳ La, quân Minh đang áp sát; một phụ lão vừa bị chém vì khuyên đừng dừng ở đây.
+* **Hồ Quý Ly:** Ông già ấy nói đất này không lành. Ta không nghe. Ta chưa bao giờ nghe điềm gở.
+* **Hồ Hán Thương:** Cha cũng không nghe Khát Chân, không nghe những người can cha.
+* **Hồ Quý Ly:** Con trách ta?
+* **Hồ Hán Thương:** Con không trách. Con chỉ muốn cha nhìn thấy điều ấy trước khi họ bắt ta.
+* **Hồ Quý Ly:** Ta thấy rồi. Muộn, nhưng ta thấy. Hãy để người chép sử chép cả điều đó.
 
 ---
 
@@ -558,7 +577,7 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 
 #### 1. Lê Lợi ↔ Lê Lai *(Trục lời thề Lũng Nhai – chủ tướng & người cận vệ)*
 
-##### Support C — Chương 1–2: Lời thề Lũng Nhai
+##### Support C — Chương 1: Lời thề Lũng Nhai
 * **Bối cảnh:** Đêm sau hội thề, bên đống lửa nhỏ giữa rừng Lam Sơn.
 * **Lê Lai:** Rượu thề còn cay nơi đầu lưỡi, chủ tướng ạ.
 * **Lê Lai:** Tôi không biết nhiều chữ, chỉ biết đã thề thì sống chết cũng không đổi.
@@ -569,7 +588,7 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 * **Lê Lợi:** Ta không cần anh đỡ thay ta.
 * **Lê Lợi:** Ta cần anh sống, để cùng ta thấy ngày giặc rút khỏi đất này.
 
-##### Support B — Chương 2–3: Nắm cơm trên núi Chí Linh
+##### Support B — Chương 2: Nắm cơm trên núi Chí Linh
 * **Bối cảnh:** Trong hang đá trên núi Chí Linh, lương cạn, quân sĩ chia nhau từng nắm cơm.
 * **Lê Lợi:** Nắm cơm này anh ăn đi. Anh đứng gác từ chiều tới giờ.
 * **Lê Lai:** Chủ tướng chưa ăn, tôi sao nuốt được.
@@ -591,10 +610,11 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 * **Lê Lai:** Đi đi. Đừng ngoảnh lại, kẻo giặc nhận ra.
 * **Lê Lợi:** Ta thề với anh, ngọn cờ này sẽ không gãy.
 * **Lê Lợi:** Và chừng nào nước Nam còn, người đời còn nhớ tên Lê Lai.
+* *(Ghi chú: việc Lê Lai cứu chúa là **truyền thuyết**, Toàn thư không chép; Toàn thư chỉ xác nhận ông là công thần và có lời thề của Lê Lợi với con cháu ông.)*
 
 #### 2. Lê Lợi ↔ Nguyễn Trãi *(Trục mưu lược – lấy yếu chống mạnh)*
 
-##### Support C — Chương 2–4: Bản đồ vẽ trên đất
+##### Support C — Chương 4: Bản đồ vẽ trên đất
 * **Bối cảnh:** Trong những ngày hòa hoãn, hai người ngồi bên một tấm bản đồ vẽ bằng que trên nền đất.
 * **Nguyễn Trãi:** Giặc giữ các thành lớn, ta giữ núi rừng. Đánh thẳng vào thành lúc này là tự sát.
 * **Lê Lợi:** Ta biết. Nhưng quân sĩ đã quá mệt với việc lùi.
@@ -605,18 +625,16 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 * **Nguyễn Trãi:** Tôi chỉ thấy một điều: giặc mạnh vì binh khí, ta mạnh vì lòng người.
 * **Lê Lợi:** Vậy hãy giúp ta giữ lấy lòng người ấy.
 
-#### 3. Lê Lợi ↔ Nghĩa sĩ Lam Sơn *(Trục gốc rễ lòng dân – từ nương rẫy ra trận)*
+#### 3. Lê Lợi ↔ Lê Lễ *(Trục chủ tướng & viên tướng quen thắng)*
 
-##### Support C — Chương 1–4: Người cầm giáo đầu tiên
-* **Bối cảnh:** Một nghĩa sĩ trẻ vừa từ nương rẫy theo về, tay còn cầm giáo tre.
-* **Nghĩa sĩ:** Tôi chưa từng đánh trận, chỉ biết cày ruộng, đốt nương.
-* **Nghĩa sĩ:** Nhưng giặc bắt cha tôi đi phu, tôi không ngồi yên được nữa.
-* **Lê Lợi:** Người cầm cày cũng là người giữ đất. Đất này nuôi ta, ta giữ đất này.
-* **Lê Lợi:** Ngươi biết đường rừng quanh đây chứ?
-* **Nghĩa sĩ:** Từng khe suối, từng lối mòn, tôi đều thuộc như lòng bàn tay.
-* **Lê Lợi:** Vậy đó là thứ binh khí quý nhất mà giặc không có.
-* **Nghĩa sĩ:** Tôi sẽ dẫn đường cho nghĩa quân, đi đâu cũng được.
-
+##### Support C — Chương 2: Năm người trên núi
+* **Bối cảnh:** Năm 1418, sau khi tên phản bội Ái dẫn giặc đánh úp, bắt mất gia thuộc của Lê Lợi. Trên núi Chí Linh chỉ còn vài người theo.
+* **Lê Lễ:** Quân sĩ bỏ đi gần hết. Gia quyến của chúa công cũng bị bắt.
+* **Lê Lợi:** Còn ngươi, Lê Náo, Lê Bí, Lê Xí, Lê Đạp. Năm người là đủ để giữ một ngọn lửa.
+* **Lê Lễ:** Lửa nhỏ quá thì gió thổi tắt.
+* **Lê Lợi:** Thì ta che gió. Ngươi đi tìm củi.
+* **Lê Lễ:** Tôi sẽ không bỏ núi này chừng nào chúa công còn ở đây.
+* *(Ghi chú: năm cái tên theo Toàn thư năm 1418.)*
 ---
 
 ### Giai đoạn 2: Chương 5–8 — Tiến vào Nghệ An & Mở rộng vùng giải phóng
@@ -672,19 +690,15 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 * **Nguyễn Trãi:** Chỉ xin tướng quân để nó đứng đó, cho quân trong thành nhìn thấy, trong khi họ đọc thư.
 * **Trần Nguyên Hãn:** ...Được. Hai ngày. Sang ngày thứ ba, ta phá cổng.
 
-#### 4. Lê Lợi ↔ Nghĩa sĩ Lam Sơn *(Trục gốc rễ lòng dân – làng quê đón quân)*
+#### 4. Lê Lợi ↔ Lê Lễ *(tiếp theo)*
 
-##### Support B — Chương 6–8: Bát nước chè xanh
-* **Bối cảnh:** Trên đường ra Bắc, dân một làng mang nước chè và cơm nắm ra đón nghĩa quân.
-* **Nghĩa sĩ:** Chủ tướng xem kìa. Hồi ở Chí Linh, ta phải ăn rau rừng. Giờ dân mang cơm ra tận đường.
-* **Lê Lợi:** Đó là thứ ta không đánh được bằng gươm giáo.
-* **Lê Lợi:** Ngươi còn nhớ ngày đầu theo về, tay cầm giáo tre chứ?
-* **Nghĩa sĩ:** Nhớ chứ. Giờ tôi đã dạy được mười người trong làng cầm giáo.
-* **Nghĩa sĩ:** Họ bảo: theo nghĩa quân thì không ai cướp lúa của họ nữa.
-* **Lê Lợi:** Vậy thì nhớ lấy. Quân ta đi qua làng nào, không được lấy của dân một hạt thóc.
-* **Nghĩa sĩ:** Tôi sẽ truyền lệnh ấy cho từng người.
-* **Lê Lợi:** Giữ được lòng dân, ta mới giữ được nước.
-
+##### Support B — Chương 8: Tinh binh theo sau
+* **Bối cảnh:** Tháng 8 năm 1426, Lê Lễ và Lê Xí được giao đem tinh binh theo sau hai đạo quân ra Bắc.
+* **Lê Lễ:** Hai đạo đi trước được đánh. Tôi đi sau, chỉ được nhìn.
+* **Lê Lợi:** Đạo đi sau là đạo cứu những đạo đi trước khi họ vấp. Ta giao nó cho người ta tin nhất.
+* **Lê Lễ:** Chúa công khen tôi để tôi chịu đi sau.
+* **Lê Lợi:** Ta khen để ngươi biết ngươi giỏi. Còn ngươi chịu đi sau là để ngươi biết ngươi chưa thắng hết thiên hạ.
+* **Lê Lễ:** Tôi nhớ lời ấy.
 ---
 
 ### Giai đoạn 3: Chương 9–12 — Tốt Động, Chi Lăng & Bình Ngô
@@ -740,28 +754,48 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 * **Nguyễn Trãi:** Vậy xin chủ tướng cho tôi soạn một bài cáo, để đời sau biết vì sao ta đánh và vì sao ta dừng.
 * **Lê Lợi:** Hãy viết đi. Và nhớ viết tên những người đã ngã xuống.
 
-#### 4. Lê Lợi ↔ Nghĩa sĩ Lam Sơn *(Trục gốc rễ lòng dân – trở về làng)*
+#### 4. Lê Lợi ↔ Lê Lễ *(tiếp theo)*
 
-##### Support A — Chương 12: Ngày cởi giáp
-* **Bối cảnh:** Sau Hội thề Đông Quan, người nghĩa sĩ năm xưa đến chào Lê Lợi trước khi về quê.
-* **Nghĩa sĩ:** Chủ tướng, tôi xin về làng. Mùa cày đến rồi, ruộng không thể để hoang.
-* **Lê Lợi:** Ngươi theo ta mười năm, từ giáo tre tới lúc chỉ huy cả một toán quân.
-* **Lê Lợi:** Ở lại, ta sẽ phong cho ngươi chức tước.
-* **Nghĩa sĩ:** Tôi theo nghĩa quân không phải vì chức tước.
-* **Nghĩa sĩ:** Tôi theo để cha tôi không phải đi phu, để làng tôi được cày cấy yên ổn.
-* **Nghĩa sĩ:** Giờ điều đó đã thành, tôi muốn về cầm lại cái cày.
-* **Lê Lợi:** Vậy thì đi đi. Nhưng nếu đất nước lại cần, ta biết phải tìm ai.
-* **Nghĩa sĩ:** Chỉ cần một tiếng trống, cả làng tôi sẽ lại cầm giáo.
-
+##### Support A — Chương 9: Sau Tốt Động
+* **Bối cảnh:** Cuối năm 1426, sau trận Tốt Động – Chúc Động, cả doanh trại khen Lê Lễ.
+* **Lê Lễ:** Trần Hiệp, Lý Lượng đều bị chém. Năm vạn quân giặc. Chúa công thấy chưa?
+* **Lê Lợi:** Ta thấy. Ta cũng thấy ngươi bắt đầu tin mình không thể thua.
+* **Lê Lễ:** Tôi đã thắng mỗi trận ra quân.
+* **Lê Lợi:** Trăm trận đánh được cả trăm không phải điều hay cả đâu. Kẻ quen thắng sẽ có ngày khinh địch.
+* **Lê Lễ:** Tôi sẽ nhớ. Nhưng hôm nay cho tôi vui một chút.
+* **Lê Lợi:** Vui đi. Rồi ngày mai lại sợ như ngày trên núi.
+* *(Ghi chú: câu “trăm trận đánh được cả trăm không phải là điều hay” theo lời Lê Lợi được Toàn thư chép khi kể cái chết của Lê Lễ ở My Động, đầu năm 1427.)*
 ---
 
 ## Phần VII: Nhà Tây Sơn (Cuối thế kỷ XVIII)
 
 ### Giai đoạn 1: Chương 1–4 — Dựng cờ Tây Sơn & Hạ thành Quy Nhơn
 
-#### 1. Nguyễn Huệ ↔ Nguyễn Nhạc *(Trục huynh đệ – chí lớn & lối đi riêng)*
+#### 1. Nguyễn Huệ ↔ Nguyễn Lữ *(Trục ba anh em – người đứng giữa)*
 
-##### Support C — Chương 2–3: Kho lương chia cho ai
+##### Support C — Chương 1: Lửa trại trên Tây Sơn thượng đạo
+* **Bối cảnh:** Đêm đầu tiên trên núi, Nguyễn Lữ ngồi đếm số gạo còn lại, Nguyễn Huệ mang củi tới.
+* **Nguyễn Huệ:** Anh Hai đếm mấy lần rồi. Gạo không tự nhiều thêm đâu.
+* **Nguyễn Lữ:** Anh Cả lo cờ, em lo đánh. Thì phải có người lo nồi cơm.
+* **Nguyễn Huệ:** Anh nói như thể anh không cầm giáo.
+* **Nguyễn Lữ:** Cầm chứ. Nhưng lúc nào anh cũng đứng giữa: bên này anh Cả, bên kia em.
+* **Nguyễn Huệ:** Đứng giữa thì mệt.
+* **Nguyễn Lữ:** Mệt cũng được. Miễn là ba anh em còn ngồi chung một đống lửa.
+
+##### Support B — Chương 3: Sau đêm mở cổng Quy Nhơn
+* **Bối cảnh:** Thành Quy Nhơn vừa vào tay nghĩa quân; anh Cả đang được mọi người tung hô ở sân phủ.
+* **Nguyễn Lữ:** Người ta chỉ nhắc anh Cả nằm cũi vào thành. Không ai nhắc người khiêng cũi.
+* **Nguyễn Huệ:** Anh muốn người ta nhắc à?
+* **Nguyễn Lữ:** Không. Anh chỉ sợ em muốn.
+* **Nguyễn Huệ:** Em chỉ muốn lần sau được đi đầu.
+* **Nguyễn Lữ:** Thì đi đầu. Anh sẽ đi sau, giữ đường về cho em.
+* *(Ghi chú: chuyện nằm cũi vào thành là truyền thuyết; game ghi rõ điều này.)*
+
+---
+
+#### 2. Nguyễn Huệ ↔ Nguyễn Nhạc *(Trục huynh đệ – chí lớn & lối đi riêng)*
+
+##### Support C — Chương 2: Kho lương chia cho ai
 * **Bối cảnh:** Sau khi phá kho lương của cường hào, hai anh em đứng nhìn dân làng xếp hàng nhận thóc.
 * **Nguyễn Nhạc:** Chia hết thế này thì mùa sau quân ta ăn gì?
 * **Nguyễn Huệ:** Mùa sau, những người hôm nay nhận thóc sẽ mang con em đến theo ta.
@@ -770,83 +804,56 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 * **Nguyễn Huệ:** Thế thì anh giữ lại một phần, em chia một phần. Ta cùng tính.
 * **Nguyễn Nhạc:** Được. Nhưng nhớ, anh là người cầm cờ. Có việc lớn, em phải hỏi anh trước.
 * **Nguyễn Huệ:** Em biết. Anh em mình dựng cờ cùng nhau, thì việc gì cũng cùng nhau.
-
-#### 2. Nguyễn Huệ ↔ Bùi Thị Xuân *(Trục chủ tướng & nữ tướng – võ nghệ & lòng tin)*
-
-##### Support C — Chương 3–4: Người phụ nữ cầm song kiếm
-* **Bối cảnh:** Sau trận hạ thành Quy Nhơn, Bùi Thị Xuân đến xin gia nhập nghĩa quân.
-* **Bùi Thị Xuân:** Tôi đến xin theo Tây Sơn. Không phải để nấu cơm cho quân.
-* **Nguyễn Huệ:** Ta có thấy cô đánh ở cổng thành đêm qua. Đôi kiếm ấy không phải để nấu cơm.
-* **Bùi Thị Xuân:** Nhiều người bảo đàn bà ra trận chỉ thêm vướng víu.
-* **Nguyễn Huệ:** Ở quân ta, ai đánh giỏi thì đứng hàng đầu. Đàn ông hay đàn bà cũng vậy.
-* **Bùi Thị Xuân:** Vậy hãy cho tôi một toán quân. Tôi sẽ chứng minh bằng trận sau.
-* **Nguyễn Huệ:** Không cần chứng minh với ta. Hãy chứng minh với giặc.
-
-#### 3. Bùi Thị Xuân ↔ Trần Quang Diệu *(Trục song kiếm & thành đồng – từ chiến hữu tới bạn đời)*
-
-##### Support C — Chương 4: Trên mặt thành Quy Nhơn
-* **Bối cảnh:** Thành bị kẹp giữa hai mặt trận; hai người cùng trực đêm trên mặt thành phía Bắc.
-* **Trần Quang Diệu:** Cô lại đứng gác thay ca của người khác à?
-* **Bùi Thị Xuân:** Anh ta bị thương ở tay. Tôi không ngủ được nên đứng thay.
-* **Trần Quang Diệu:** Giặc phía Bắc đã đóng trại cách thành mười dặm. Đêm nay chắc chưa động.
-* **Bùi Thị Xuân:** Sao anh biết?
-* **Trần Quang Diệu:** Lửa trại của chúng cháy đều, không có ánh đuốc di chuyển. Quân chuẩn bị đánh đêm không đốt lửa như thế.
-* **Bùi Thị Xuân:** Anh quan sát kỹ thật. Tôi chỉ quen nhìn kẻ địch khi chúng đã ở trước mũi kiếm.
-* **Trần Quang Diệu:** Thế thì ta chia việc: tôi nhìn xa, cô đánh gần.
-* **Bùi Thị Xuân:** Nghe cũng được. Ca trực còn dài, anh kể thêm cách đọc lửa trại đi.
+* *(Ghi chú: việc chia kho cho dân theo truyền thống dân gian; sử nhà Nguyễn chép khác.)*
 
 ---
 
 ### Giai đoạn 2: Chương 5–8 — Nam chinh & Bắc tiến
 
-#### 1. Võ Văn Dũng ↔ Thủy tướng Tây Sơn *(Trục kỵ binh & thủy quân – trên bờ và dưới nước)*
+#### 1. Nguyễn Huệ ↔ Nguyễn Lữ *(Trục ba anh em – thủy quân vào cửa Thuận An)*
 
-##### Support C — Chương 5: Lần đầu ra biển
-* **Bối cảnh:** Trên thuyền vượt biển vào Gia Định, Võ Văn Dũng say sóng nằm dưới khoang.
-* **Thủy tướng:** Tướng quân cưỡi ngựa cả ngày không mệt, mà mới nửa ngày sóng đã nằm bẹp.
-* **Võ Văn Dũng:** Ngựa thì ta điều khiển được. Con thuyền này lắc theo ý nó.
-* **Thủy tướng:** Thuyền lắc theo gió và sóng. Đọc được gió thì cũng như cầm cương ngựa.
-* **Võ Văn Dũng:** Ông dạy ta đọc gió đi, coi như trả công ta dạy quân ông cưỡi ngựa sau này.
-* **Thủy tướng:** Một lời đã định. Trước tiên, nhìn lên lá buồm kia.
-* **Võ Văn Dũng:** Nhìn lên thì ta còn chịu được, nhìn xuống nước là không xong.
-* **Thủy tướng:** Vậy cứ nhìn lên. Đổ bộ xong, đất liền là của tướng quân.
+##### Support A — Chương 7: Trên thuyền trước cửa Thuận An
+* **Bối cảnh:** Năm 1786, Nguyễn Lữ đốc thủy quân, Nguyễn Huệ sang thuyền anh trước giờ vào cửa biển.
+* **Nguyễn Huệ:** Mười năm trước anh vào Gia Định, em còn đi theo sau anh.
+* **Nguyễn Lữ:** Bây giờ thì anh đi theo em. Anh Cả bảo thế, anh cũng thấy thế là phải.
+* **Nguyễn Huệ:** Anh không thấy thiệt sao?
+* **Nguyễn Lữ:** Thiệt gì. Em đánh giỏi hơn anh, anh biết từ hồi ở trên núi.
+* **Nguyễn Lữ:** Anh chỉ xin một điều: ra Bắc rồi, đừng quên đường về Quy Nhơn.
+* **Nguyễn Huệ:** Em không quên. Có anh đứng giữa, thì đường ấy còn.
+* **Nguyễn Lữ:** Thế thì vào cửa thôi. Nước đang lên.
 
-##### Support B — Chương 6: Rạch Gầm – Xoài Mút
-* **Bối cảnh:** Trong rạch nhỏ dưới tán cây, đội thuyền mai phục chờ hiệu lệnh.
-* **Võ Văn Dũng:** Thuyền địch to gấp ba thuyền ta. Ở trên bờ, thấy chúng mà ta còn ngại.
-* **Thủy tướng:** To thì nặng, nặng thì chậm quay đầu. Dòng sông này chảy xuôi, chúng đi vào thì dễ, ra thì khó.
-* **Võ Văn Dũng:** Còn quân ta trên bờ thì sao?
-* **Thủy tướng:** Pháo trên bờ khóa hai đầu khúc sông. Tướng quân giữ bờ, đừng để chúng đổ bộ chạy trốn.
-* **Võ Văn Dũng:** Ở Gia Định, ông dạy ta đọc gió. Hôm nay, ta thấy ông đọc cả dòng nước.
-* **Thủy tướng:** Đọc dòng nước là việc của ta. Hiệu lệnh là việc của Long Nhương tướng quân.
-* **Võ Văn Dũng:** Nghe kìa, tiếng trống. Đi thôi!
+#### 2. Nguyễn Huệ ↔ Võ Văn Nhậm *(Trục chủ tướng & con rể anh Cả – lòng tin có giới hạn)*
 
-#### 2. Bùi Thị Xuân ↔ Trần Quang Diệu *(Trục song kiếm & thành đồng – lời hứa trước trận)*
+##### Support C — Chương 7: Tả quân
+* **Bối cảnh:** Trước khi tiến đánh Phú Xuân, Nguyễn Huệ giao cánh tả quân cho Võ Văn Nhậm.
+* **Võ Văn Nhậm:** Thưa tướng quân, cánh tả có cả đội bộ binh mạnh nhất. Ngài tin giao cho tôi?
+* **Nguyễn Huệ:** Ông là con rể anh Cả. Anh Cả tin ông, thì ta cũng tin.
+* **Võ Văn Nhậm:** Còn nếu một ngày tướng quân và vua anh không cùng ý?
+* **Nguyễn Huệ:** Ông hỏi thẳng quá.
+* **Võ Văn Nhậm:** Tôi là người nhà cả hai bên. Không hỏi bây giờ thì sau này khó hỏi.
+* **Nguyễn Huệ:** Ngày đó chưa tới. Hôm nay, chỉ cần ông giữ được cánh tả.
 
-##### Support B — Chương 6–7: Voi chiến trước cổng Phú Xuân
-* **Bối cảnh:** Trước trận Phú Xuân, Bùi Thị Xuân đang chăm đàn voi chiến; Trần Quang Diệu đến tìm.
-* **Trần Quang Diệu:** Nghe nói cô sẽ dẫn voi phá cổng chính. Đó là chỗ tên đạn dày nhất.
-* **Bùi Thị Xuân:** Vì thế mới cần voi. Và cần người không sợ.
-* **Trần Quang Diệu:** Tôi không nói cô sợ. Tôi chỉ nói... tôi sẽ đánh vào cổng phụ, cách cô không xa.
-* **Bùi Thị Xuân:** Anh định đỡ cho tôi à?
-* **Trần Quang Diệu:** Tôi định đánh thật nhanh để quân giữ cổng chính phải chia ra.
-* **Bùi Thị Xuân:** Giống hồi ở Quy Nhơn: anh nhìn xa, tôi đánh gần.
-* **Trần Quang Diệu:** Xong trận Phú Xuân, tôi có một chuyện muốn nói với cô.
-* **Bùi Thị Xuân:** Vậy anh nhớ sống mà nói cho hết.
+##### Support B — Chương 7: Sau khi Phú Xuân hạ
+* **Bối cảnh:** Thành Phú Xuân vừa mất, quân Tây Sơn bàn chuyện có nên ra Bắc Hà hay không.
+* **Võ Văn Nhậm:** Nguyễn Hữu Chỉnh nói đường ra Bắc đã mở, chỉ cần đi là được.
+* **Nguyễn Huệ:** Chỉnh biết đường. Nhưng ta chưa biết lòng Chỉnh.
+* **Võ Văn Nhậm:** Tướng quân nghi cả người đã mở đường cho mình?
+* **Nguyễn Huệ:** Người bỏ một chủ để theo ta, thì cũng có thể bỏ ta để theo chủ khác.
+* **Võ Văn Nhậm:** Câu ấy... cũng có thể nói về bất cứ ai trong quân này.
+* **Nguyễn Huệ:** Phải. Nên ta mới cần những người dám hỏi thẳng như ông.
 
-#### 3. Nguyễn Huệ ↔ Bùi Thị Xuân *(Trục chủ tướng & nữ tướng – trận đầu ra Bắc)*
+##### Support A — Chương 8: Lệnh ra Bắc
+* **Bối cảnh:** Sau khi giảng hòa với anh Cả, Nguyễn Huệ gọi Võ Văn Nhậm vào trướng. Nhậm không ra trận ở Chương 8; cảnh này xảy ra sau trận.
+* **Nguyễn Huệ:** Chỉnh đã quay về với vua Lê, cầm quyền ở Bắc Hà, gọi không về. Ta muốn ông đem quân ra.
+* **Võ Văn Nhậm:** Tôi vừa đứng giữa hai anh em ngài ở Quy Nhơn. Giờ ngài lại tin giao trọng binh cho tôi?
+* **Nguyễn Huệ:** Ta giao. Và ta cũng cho Ngô Văn Sở, Phan Văn Lân đi cùng làm tham tán.
+* **Võ Văn Nhậm:** Để giúp tôi, hay để trông tôi?
+* **Nguyễn Huệ:** Cả hai. Ông đã hỏi thẳng, ta cũng trả lời thẳng.
+* **Võ Văn Nhậm:** Vậy tôi sẽ làm sao cho họ không có gì để viết về tôi.
+* **Nguyễn Huệ:** Đi đi. Giữ được Bắc Hà, ông sẽ không cần ai bênh vực.
+* *(Ghi chú: Hoàng Lê nhất thống chí chép Huệ sai Sở, Lân làm tham tán để chia bớt quyền của Nhậm. Năm 1788, Sở mật báo Nhậm làm phản, Huệ ra Bắc giết Nhậm. Lời thoại trong trướng là viết thêm, không có trong sử.)*
 
-##### Support B — Chương 7: Tin từ cổng thành
-* **Bối cảnh:** Thành Phú Xuân vừa hạ, Nguyễn Huệ đi kiểm tra cổng chính đã bị voi chiến phá.
-* **Nguyễn Huệ:** Cổng này dày gần một gang tay. Cô phá được bằng mấy con voi?
-* **Bùi Thị Xuân:** Ba con. Một con bị thương, tôi đã cho người chữa.
-* **Nguyễn Huệ:** Ngày ở Quy Nhơn, cô xin ta một toán quân. Hôm nay, cô dẫn cả cánh tiên phong.
-* **Bùi Thị Xuân:** Vì ngài đã giữ lời: ai đánh giỏi thì đứng hàng đầu.
-* **Nguyễn Huệ:** Từ đây ra Bắc còn xa. Ta cần những người có thể đi nhanh và đánh mạnh.
-* **Bùi Thị Xuân:** Tôi và đàn voi luôn sẵn sàng. Chỉ cần ngài nói đi đâu.
-* **Nguyễn Huệ:** Ta sẽ nói. Nhưng trước tiên, đi nghỉ đi. Ta cần cô còn sức cho trận sau.
-
-#### 4. Nguyễn Huệ ↔ Nguyễn Nhạc *(Trục huynh đệ – rạn nứt & giảng hòa)*
+#### 3. Nguyễn Huệ ↔ Nguyễn Nhạc *(Trục huynh đệ – rạn nứt & giảng hòa)*
 
 ##### Support B — Chương 8: Tiếng gọi từ mặt thành
 * **Bối cảnh:** Giữa trận đối đầu quanh Quy Nhơn, Nguyễn Nhạc đứng trên mặt thành gọi xuống.
@@ -866,7 +873,7 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 * **Nguyễn Nhạc:** Anh già rồi, Huệ ạ. Anh muốn giữ những gì đã có.
 * **Nguyễn Nhạc:** Còn em thì vẫn nhìn ra phía Bắc, nhìn xa hơn anh rất nhiều.
 * **Nguyễn Huệ:** Em chỉ sợ, nếu anh em mình chia rẽ, người ngoài sẽ thừa cơ.
-* **Nguyễn Nhạc:** Thế thì ta chia đường, nhưng không chia lòng. Anh giữ Quy Nhơn, em giữ phía Bắc.
+* **Nguyễn Nhạc:** Thế thì ta chia đường, nhưng không chia lòng. Anh giữ Quy Nhơn, em giữ từ Thăng Hoa, Điện Bàn trở ra.
 * **Nguyễn Huệ:** Nếu phía Bắc có giặc, anh có gửi quân cho em không?
 * **Nguyễn Nhạc:** Nếu có giặc ngoài, anh em mình vẫn là một nhà.
 
@@ -907,31 +914,34 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 * **Ngô Thì Nhậm:** Thần xin nâng bát rượu này, chúc mùng 7 vào Thăng Long.
 * **Nguyễn Huệ:** Không. Ta chúc sớm hơn thế.
 
-#### 2. Bùi Thị Xuân ↔ Trần Quang Diệu *(Trục song kiếm & thành đồng – trước giờ công kích)*
+#### 2. Ngô Văn Sở ↔ Phan Văn Lân *(Trục hai tướng giữ Bắc Hà – lui quân & rửa nhục)*
 
-##### Support A — Chương 11: Trước đồn Ngọc Hồi
-* **Bối cảnh:** Rạng sáng mùng 5 Tết, trước hàng mộc bản phủ rơm ướt, hai vợ chồng đứng cạnh nhau.
-* **Trần Quang Diệu:** Đồn Ngọc Hồi có hỏa khí, chông sắt, hào sâu. Đây là đồn mạnh nhất của giặc.
-* **Bùi Thị Xuân:** Và voi của em sẽ là thứ đầu tiên chạm vào nó.
-* **Trần Quang Diệu:** Ngày ở Phú Xuân, anh nói có chuyện muốn nói với em sau trận. Anh đã nói, và em đã nhận lời.
-* **Trần Quang Diệu:** Hôm nay, anh chỉ muốn nói thêm một câu: anh sẽ ở ngay sau hàng mộc bản của em.
-* **Bùi Thị Xuân:** Anh nhìn xa, em đánh gần. Từ Quy Nhơn tới đây vẫn vậy.
-* **Bùi Thị Xuân:** Hôm nay, em muốn anh nhìn thấy em phá cổng Ngọc Hồi.
-* **Trần Quang Diệu:** Anh sẽ nhìn. Và anh sẽ đi theo em vào trong.
-* **Bùi Thị Xuân:** Vậy thì đi thôi. Trống đã nổi rồi.
+##### Support C — Chương 10: Gươm sau lưng
+* **Bối cảnh:** Ở Tam Điệp, trước khi vào trình diện Quang Trung, hai người buộc gươm sau lưng để xin chịu tội.
+* **Phan Văn Lân:** Nếu bệ hạ chém, xin chém tôi trước. Trận Như Nguyệt là lỗi của tôi.
+* **Ngô Văn Sở:** Ông đem một nghìn quân lội sông giữa trời rét. Tôi là người cho ông đi.
+* **Phan Văn Lân:** Tôi không chịu nổi cảnh chưa đánh đã lui. Thế mà rốt cuộc chỉ còn một mình một ngựa chạy về.
+* **Ngô Văn Sở:** Tôi giấu việc thua ấy, rồi rút cả quân. Nhục của ông, tôi cũng mang một nửa.
+* **Phan Văn Lân:** Vậy thì vào thôi. Hai người cùng mang thì nhẹ hơn.
 
-#### 3. Nguyễn Huệ ↔ Bùi Thị Xuân *(Trục chủ tướng & nữ tướng – mùa xuân khải hoàn)*
+##### Support B — Chương 11: Trước đồn Ngọc Hồi
+* **Bối cảnh:** Rạng sáng mùng 5 Tết, Phan Văn Lân đứng ở hàng tiền quân sau những tấm ván phủ rơm ướt; Ngô Văn Sở đi từ trung quân lên.
+* **Ngô Văn Sở:** Bệ hạ cho ông đi tiên phong. Ông biết vì sao không?
+* **Phan Văn Lân:** Vì tôi đã thua một lần, nên phải thắng lần này.
+* **Ngô Văn Sở:** Không. Vì ông là người duy nhất trong chúng ta đã dám đánh khi ai cũng lui.
+* **Phan Văn Lân:** Lần ấy tôi đánh vì giận. Lần này tôi đánh vì đã biết sợ.
+* **Ngô Văn Sở:** Biết sợ mà vẫn đứng hàng đầu. Thế là đủ.
+* **Phan Văn Lân:** Ông giữ trung quân cho chắc. Khi ván đổ xuống, tôi không muốn quay đầu nhìn lại.
 
-##### Support A — Chương 12: Hoa đào ở Thăng Long
-* **Bối cảnh:** Chiều mùng 5 Tết, đại quân vào Thăng Long; chiến bào của Nguyễn Huệ đen khói súng.
-* **Bùi Thị Xuân:** Bệ hạ, đây là lần đầu tôi thấy hoa đào nở ở Thăng Long.
-* **Nguyễn Huệ:** Ta cũng vậy. Ta còn tưởng phải tới mùng 7 mới thấy.
-* **Bùi Thị Xuân:** Từ Quy Nhơn tới đây, tôi đã xin ngài một toán quân, rồi một cánh tiên phong, rồi cả đàn voi.
-* **Bùi Thị Xuân:** Lần này, tôi không xin gì nữa.
-* **Nguyễn Huệ:** Vì sao?
-* **Bùi Thị Xuân:** Vì thứ tôi muốn nhất, ngài đã cho rồi: một ngày Tết không có giặc.
-* **Nguyễn Huệ:** Không phải ta cho. Là cô, là Diệu, là những người khiêng võng suốt đêm, cùng làm nên.
-* **Nguyễn Huệ:** Đi thôi. Dân Thăng Long đang chờ đón mọi người.
+##### Support A — Chương 12: Thăng Long buổi trưa
+* **Bối cảnh:** Giữa trưa mùng 5, quân vào Thăng Long. Hai người đứng ở chỗ năm trước họ đã bỏ thành mà đi.
+* **Phan Văn Lân:** Năm trước ta lui qua đây, giữa trưa, người ta mới biết là quân mình rút.
+* **Ngô Văn Sở:** Hôm nay cũng giữa trưa. Người ta biết là quân mình về.
+* **Phan Văn Lân:** Ông giữ được Bắc Hà một năm, rồi lui đúng lúc. Tôi chỉ biết lội sông.
+* **Ngô Văn Sở:** Có những việc tôi làm ở Bắc Hà, tôi không muốn ai chép lại.
+* **Phan Văn Lân:** Chuyện Võ Văn Nhậm?
+* **Ngô Văn Sở:** ...Hôm nay là Tết. Để chuyện ấy cho người đời sau phán xét.
+* *(Ghi chú: Hoàng Lê nhất thống chí chép trận Như Nguyệt của Phan Văn Lân và việc Sở giấu tin bại trận khi rút quân. Đại Nam thực lục chép Sở mật báo Nhậm làm phản. Lời thoại là viết thêm.)*
 
 ---
 
@@ -1000,7 +1010,7 @@ Mỗi phần có 3 hội thoại (C/B/A), tổng cộng 21. *Quân sư* là nhâ
 * **Lê Hoàn:** Ta chỉ biết nếu triều đình còn chia rẽ, giặc phương Bắc sẽ tràn sang.
 * **Quân sư:** Vậy thì việc của ngài là chứng minh bằng cách giữ được nước. Việc của tôi là chép cho thật.
 
-##### Support A — Chương 11–12: Bản tin thắng trận
+##### Support A — Chương 10: Bản tin thắng trận
 * **Bối cảnh:** Sau khi Hầu Nhân Bảo bị chém và quân Tống rút, Lê Hoàn tìm quân sư bên doanh trại.
 * **Lê Hoàn:** Trận này, tiên sinh chép rồi chứ?
 * **Quân sư:** Chép rồi. Cả kế trá hàng, cả những người lính đã đóng cọc dưới sông lạnh.
@@ -1018,7 +1028,7 @@ Mỗi phần có 3 hội thoại (C/B/A), tổng cộng 21. *Quân sư* là nhâ
 
 *Ghi chú: Phần III kéo dài từ năm 1009 đến 1077. Ở Giai đoạn 1 (thời Lý Công Uẩn), người chơi điều khiển ông nội của quân sư đời này. Từ Chương 5, người cháu kế nghiệp và nhận sách; trục Support dưới đây bắt đầu từ đó.*
 
-##### Support C — Chương 5–6: Những trang về Lý Thái Tổ
+##### Support C — Chương 6: Những trang về Lý Thái Tổ
 * **Bối cảnh:** Trước chiến dịch đánh phủ đầu, Lý Thường Kiệt mượn đọc *Sơn Hà Lục*.
 * **Lý Thường Kiệt:** Ông nội tiên sinh chép chuyện dời đô kỹ thật. Đến cả lời bàn của Đào Cam Mộc cũng có.
 * **Quân sư:** Ông tôi bảo: chép việc dựng nước thì phải chép cả người đứng sau việc ấy.
@@ -1027,7 +1037,7 @@ Mỗi phần có 3 hội thoại (C/B/A), tổng cộng 21. *Quân sư* là nhâ
 * **Lý Thường Kiệt:** Ngồi yên đợi giặc đến, chi bằng đem quân ra trước để chặn mũi nhọn của giặc.
 * **Quân sư:** Câu ấy, tôi sẽ chép nguyên văn.
 
-##### Support B — Chương 7–8: Thành Ung Châu
+##### Support B — Chương 8: Thành Ung Châu
 * **Bối cảnh:** Sau hơn 40 ngày vây, thành Ung Châu bị hạ; quân sư nhìn khói từ nơi Tô Giám tự thiêu.
 * **Quân sư:** Tô Giám không chịu hàng, cả nhà ông ta tự thiêu. Người trong thành cũng không ai chịu hàng.
 * **Lý Thường Kiệt:** Ông ta là kẻ địch đáng kính. Ta không vui vì cái chết ấy.
@@ -1036,7 +1046,7 @@ Mỗi phần có 3 hội thoại (C/B/A), tổng cộng 21. *Quân sư* là nhâ
 * **Quân sư:** Chép thật về kẻ địch thì người đời mới tin phần chép về ta.
 * **Lý Thường Kiệt:** Được. Giờ hãy giúp ta vẽ bản đồ đường rút. Thắng rồi phải biết dừng.
 
-##### Support A — Chương 9–10: Đêm bên sông Như Nguyệt
+##### Support A — Chương 10: Đêm bên sông Như Nguyệt
 * **Bối cảnh:** Đêm trước trận quyết chiến, từ phía đền thờ ven sông vang lên tiếng ngâm thơ.
 * **Lý Thường Kiệt:** Tiên sinh có nghe không? Quân sĩ đồn đó là thần sông đọc thơ.
 * **Quân sư:** “Sông núi nước Nam, vua Nam ở.” Dù ai đọc, câu ấy đã làm quân ta đứng thẳng lưng.
@@ -1070,7 +1080,7 @@ Mỗi phần có 3 hội thoại (C/B/A), tổng cộng 21. *Quân sư* là nhâ
 * **Trần Quốc Tuấn:** Nếu ta thua, bài hịch này sẽ thành lời khoác lác.
 * **Quân sư:** Thì tôi vẫn chép nó, kèm theo việc ngài đã đánh đến cùng. Nhưng tôi tin sẽ không phải chép trang ấy.
 
-##### Support A — Chương 11–12: Bãi cọc lần thứ ba
+##### Support A — Chương 11: Bãi cọc lần thứ ba
 * **Bối cảnh:** Năm 1288, trên bờ Bạch Đằng, nước triều bắt đầu rút, cọc gỗ nhô dần lên mặt sông.
 * **Trần Quốc Tuấn:** Tiên sinh có thấy không? Cùng một dòng sông, cùng một kế bãi cọc.
 * **Quân sư:** Ngô Vương làm năm 938, Đại Hành hoàng đế dùng cọc năm 981. Hôm nay là lần thứ ba trong sách nhà tôi.
@@ -1085,7 +1095,7 @@ Mỗi phần có 3 hội thoại (C/B/A), tổng cộng 21. *Quân sư* là nhâ
 
 #### 1. Quân sư ↔ Hồ Quý Ly *(Trục canh tân & sự thật)*
 
-##### Support C — Chương 1–2: Thành đá Tây Đô
+##### Support C — Chương 1: Thành đá Tây Đô
 * **Bối cảnh:** Trên công trường Tây Đô, Hồ Quý Ly chỉ cho quân sư những khối đá lớn.
 * **Hồ Quý Ly:** Thành đất thì mưa lũ làm lở, thành đá thì nghìn năm còn đó. Sách nhà khanh có thành nào như thế chưa?
 * **Quân sư:** Chưa có. Nhưng sách có chép những trận thắng không cần thành, nhờ dân đồng lòng.
@@ -1094,7 +1104,7 @@ Mỗi phần có 3 hội thoại (C/B/A), tổng cộng 21. *Quân sư* là nhâ
 * **Hồ Quý Ly:** Khanh to gan. Nhưng ta cần người to gan hơn là người khen.
 * **Quân sư:** Vậy xin để tôi chép cả những điều ngài làm đúng lẫn điều ngài làm vội.
 
-##### Support B — Chương 4: Ngai vàng và cuốn sách
+##### Support B — Chương 2: Ngai vàng và cuốn sách
 * **Bối cảnh:** Sau khi họ Hồ thay họ Trần, Hồ Quý Ly gọi quân sư đến và hỏi về trang sách mới nhất.
 * **Hồ Quý Ly:** Khanh chép việc ta lên ngôi thế nào?
 * **Quân sư:** Chép đúng như đã xảy ra: nhà Trần mất ngôi, họ Hồ lên thay, và nhiều người trong triều không phục.
@@ -1103,7 +1113,7 @@ Mỗi phần có 3 hội thoại (C/B/A), tổng cộng 21. *Quân sư* là nhâ
 * **Hồ Quý Ly:** ...Thôi được. Không sửa. Nhưng hãy chép cả những cải cách của ta, đừng chỉ chép chuyện ngai vàng.
 * **Quân sư:** Tôi sẽ chép đủ. Tiền giấy, phép hạn điền, thành đá, cả súng mới của Hồ Nguyên Trừng.
 
-##### Support A — Chương 11–12: Trang cuối ở Kỳ La
+##### Support A — Chương 12: Trang cuối ở Kỳ La
 * **Bối cảnh:** Ở cửa biển Kỳ La, quân Minh đang áp sát, Hồ Quý Ly đưa cho quân sư một bọc vải.
 * **Hồ Quý Ly:** Đây là bản chép các cải cách của ta. Khanh đem đi, đừng để chúng bị đốt.
 * **Quân sư:** Tôi không bỏ ngài lại một mình.

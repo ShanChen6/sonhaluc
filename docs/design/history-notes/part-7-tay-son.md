@@ -49,3 +49,35 @@ Nguồn: **ĐNTL** (*Đại Nam thực lục*, tập 1: Tiền biên quyển XI�
 ## Chưa đối chiếu
 - Ch.2 (mở kho), Ch.5 trận đầu vào Gia Định năm 1776–1777 chỉ đối chiếu sơ lược.
 - Nguồn phía Tây Sơn hoặc trung lập (ví dụ *Tây Sơn thuật lược*, *Cương mục*) để cân lại góc nhìn của ĐNTL.
+
+## Rà soát nhân vật (05/12/2026)
+
+Áp dụng `character-review.md` cho Phần VII. Nguồn: *Đại Nam thực lục* tập 1 (OCR bản quét trên máy Shan) và *Hoàng Lê nhất thống chí* (HLNTC).
+
+### Rút khỏi đội hình
+- **Bùi Thị Xuân, Trần Quang Diệu**: không có trong các trận 1771–1789. Chỉ nhắc ở đoạn kết Chương 12, không ra trận. Truyền thuyết Bùi Thị Xuân cưỡi voi ở Ngọc Hồi không dùng: HLNTC chép Quang Trung cưỡi voi đốc chiến, quân voi do đại đô đốc Bảo đem từ Đại Áng.
+- **Võ Văn Dũng**: ĐNTL chép giữ Bắc Thành (sau 1789). Chỉ nhắc ở đoạn kết Chương 12.
+- **Thủy tướng Tây Sơn** (vô danh): thay bằng **Nguyễn Lữ**. ĐNTL chép Nguyễn Văn Lữ đốc thủy quân đánh Phú Xuân năm 1786.
+
+### Thêm vào đội hình
+- **Võ Văn Nhậm** (Ch.7): ĐNTL chép làm tả quân năm 1786 (bản dịch viết Vũ Văn Sĩ, tránh húy Tự Đức). HLNTC chép Huệ sai Ngô Văn Sở, Phan Văn Lân làm tham tán để chia bớt quyền của Nhậm, vì Nhậm là con rể Nguyễn Nhạc. ĐNTL năm 1788: Sở có hiềm khích, mật báo Nhậm làm phản; Huệ giết Nhậm (“Mày thiệt không có tội, nhưng làm ta sợ là có tội rồi”).
+- **Nguyễn Hữu Chỉnh** (Ch.7): hữu quân năm 1786, dẫn đường ra Bắc; sau trở về với vua Lê, bị quân Nhậm bắt giết.
+- **Ngô Văn Sở, Phan Văn Lân** (Ch.10–12): HLNTC chép Lân đem 1.000 quân vượt sông Như Nguyệt giữa trời rét, thua, một mình chạy về; Sở giấu tin thua rồi rút quân, giữa trưa qua Phú Xuyên người ta mới biết. Năm 1789: “đại tư mã Sở” trung quân, “nội hầu Lân” tiền quân.
+- **Đô đốc Bảo, đô đốc Long** (Ch.10, 12): HLNTC chép đại đô đốc Bảo, đô đốc Long đốc hữu quân gồm voi và kỵ; Long đánh trại Khương Thượng, Bảo đem voi ra Đại Áng.
+
+### Boss đặt tên thật
+| Chương | Boss | Nguồn |
+| :--- | :--- | :--- |
+| 3 | Nguyễn Khắc Tuyên | Ghi chú đối chiếu ở trên |
+| 4 | Tống Phước Hiệp; Hoàng Ngũ Phúc (không thể hạ) | ĐNTL |
+| 5 | Tống Phước Thiêm; Mạn Hòe | ĐNTL (Ngã Bảy, tàu Tây) |
+| 6 | Chiêu Tăng, Chiêu Sương | ĐNTL |
+| 7 | Hoàng Đình Thể; Phạm Ngô Cầu | ĐNTL |
+| 8 | Đặng Văn Trấn | ĐNTL |
+| 11 | Hứa Thế Hanh | *Cương mục* (dẫn trong chú thích HLNTC) và sử nhà Thanh; HLNTC không chép tên tướng giữ Ngọc Hồi |
+| 12 | Sầm Nghi Đống; Tôn Sĩ Nghị (không thể hạ) | HLNTC, *Cương mục* |
+
+Ch.1, 2, 9 dùng chức danh chung vì sử không chép tên.
+
+### Support
+Bỏ ba trục Huệ ↔ Bùi Thị Xuân, Bùi Thị Xuân ↔ Trần Quang Diệu, Võ Văn Dũng ↔ Thủy tướng (8 hội thoại). Thay bằng Huệ ↔ Nguyễn Lữ (3), Huệ ↔ Võ Văn Nhậm (3), Ngô Văn Sở ↔ Phan Văn Lân (3). Phần VII nay có 15 hội thoại.

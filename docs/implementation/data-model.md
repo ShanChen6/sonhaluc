@@ -45,7 +45,7 @@ interface UnitDef {
   personalSkill: SkillRef;            // "Hiệu lệnh Bạch Đằng"
   rotationGroup?: string;             // nhân vật cùng nhóm có thể xoay tua, ví dụ "p1-flanker-water"
   supports: string[];                 // id của SupportPair
-  isHistorical: boolean;              // false cho nhân vật đại diện (Công binh trưởng, Dân binh…)
+  isHistorical: boolean;              // false cho đơn vị không định danh (Nghĩa sĩ Lam Sơn, Dân binh…)
   isAvatar?: boolean;                 // true cho quân sư do người chơi điều khiển
 }
 ```
