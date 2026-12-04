@@ -1,6 +1,8 @@
 # Đặc tả cơ chế chiến đấu
 
-Chuyển công thức trong [GDD mục 2](../design/game-design-document.md#2-cơ-chế-chiến-đấu-công-thức--tài-nguyên-cốt-lõi) thành quy tắc có thể lập trình. Các **hằng số mặc định** dưới đây là giá trị khởi điểm cho prototype và sẽ được điều chỉnh qua playtest; tất cả nằm trong `content/rules/constants.json`.
+Chuyển công thức trong [GDD mục 2](../design/game-design-document.md#2-cơ-chế-chiến-đấu-công-thức--tài-nguyên-cốt-lõi) thành quy tắc có thể lập trình. > **Hằng số cân bằng chưa chốt.** Mọi con số dưới đây (hệ số chí mạng, thưởng khắc chế, mức tăng giảm Sĩ khí, upkeep Lương thảo, thưởng Support, EXP…) chỉ là **giá trị tạm** để prototype chạy được. Việc cân bằng sẽ làm ở giai đoạn sau. Code luôn đọc các giá trị này từ `content/rules/constants.json`, không viết cứng, để đổi số không cần sửa code.
+
+Công thức và thứ tự giải quyết thì bám đúng GDD và coi như đã chốt.
 
 ## Thứ tự giải quyết một lượt giao tranh
 
@@ -21,7 +23,7 @@ CritChance= clamp(BaseCrit + SkillCrit + SupportCrit - EnemyCritAvoid, 0, 100)
 FollowUp  = (SPD - EnemySPD >= 4) && !heavyTerrain && !moraleBroken
 ```
 
-| Biến | Nguồn | Mặc định |
+| Biến | Nguồn | Giá trị tạm |
 | :--- | :--- | :--- |
 | `DefOrRes` | `def` với đòn vật lý, `res` với hỏa công/mưu lược | — |
 | `BaseHit` | `weapon.hit` | — |
@@ -55,7 +57,7 @@ Bên bất lợi nhận giá trị âm tương ứng.
 
 Mỗi phe có một chỉ số Sĩ khí chung.
 
-| Sự kiện | Thay đổi mặc định |
+| Sự kiện | Thay đổi (tạm) |
 | :--- | :--- |
 | Hạ chỉ huy địch | `+10` |
 | Chiếm mục tiêu then chốt | `+8` |
@@ -75,7 +77,7 @@ Mỗi phe có một chỉ số Sĩ khí chung.
 ## Lương thảo (Supply)
 
 - Đầu mỗi lượt của phe: `cost = Σ unit.upkeep × terrain.supplyCostMult`.
-- `upkeep` mặc định: bộ binh `1`, kỵ / bộ binh nặng `2`, thủy quân `2`, công binh/pháo `3`.
+- `upkeep` (tạm): bộ binh `1`, kỵ / bộ binh nặng `2`, thủy quân `2`, công binh/pháo `3`.
 - `supplyCostMult`: đường thường `1`, đèo dốc / đường dài `1.5`, vùng tiêu thổ `2`.
 - Khi `supply = 0`: mỗi lượt toàn quân `-1` ATK/DEF (cộng dồn tối đa `-3`) và Sĩ khí `-5`, cho tới khi tiếp tế hoặc chiếm kho / bến đò.
 - Thử thách “tiêu hao ít hơn N Lương thảo” đọc từ `supplyUsed`.
@@ -96,13 +98,13 @@ Hiệu ứng khi hai nhân vật có liên kết đứng trong phạm vi `≤ 2`
 | B | `+10` | `+10` | `+5` | `0` |
 | A | `+15` | `+15` | `+10` | `-1` |
 
-Điểm Support: `+1` mỗi lượt kết thúc đứng kề nhau, `+2` khi cùng tham gia một giao tranh (tấn công cùng mục tiêu hoặc hỗ trợ), `+3` khi cùng hoàn thành chương. Ngưỡng mặc định: C = `10`, B = `25`, A = `45`.
+Điểm Support: `+1` mỗi lượt kết thúc đứng kề nhau, `+2` khi cùng tham gia một giao tranh (tấn công cùng mục tiêu hoặc hỗ trợ), `+3` khi cùng hoàn thành chương. Ngưỡng (tạm): C = `10`, B = `25`, A = `45`.
 
 ## Lên cấp & thăng cấp
 
 - `100 EXP` → `+1 Level`. Mỗi chỉ số tăng 1 với xác suất `growthRate%`.
-- EXP mặc định: đánh trúng `10 + Δlevel`, hạ gục `30 + 2×Δlevel`, hồi phục/sửa chữa `12`, hoàn thành nhiệm vụ chương `20` cho đơn vị tham chiến (giới hạn `1–100`).
-- Thăng cấp khi đạt `minLevel` của `ClassDef.promotesTo` (mặc định `Lv.10`) và thỏa điều kiện cốt truyện / vật phẩm; nhận chênh lệch chỉ số nền giữa hai binh chủng.
+- EXP (tạm): đánh trúng `10 + Δlevel`, hạ gục `30 + 2×Δlevel`, hồi phục/sửa chữa `12`, hoàn thành nhiệm vụ chương `20` cho đơn vị tham chiến (giới hạn `1–100`).
+- Thăng cấp khi đạt `minLevel` của `ClassDef.promotesTo` (theo GDD: `Lv.10`) và thỏa điều kiện cốt truyện / vật phẩm; nhận chênh lệch chỉ số nền giữa hai binh chủng.
 
 ## Ca kiểm thử bắt buộc
 

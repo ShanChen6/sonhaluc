@@ -14,7 +14,7 @@
 | Lớp | Đề xuất | Lý do |
 | :--- | :--- | :--- |
 | Ngôn ngữ | **TypeScript** | GDD đã định hướng TypeScript/JSON cho dữ liệu mẫu |
-| Nền tảng đích | **Web (trình duyệt)** trước, desktop đóng gói sau | Dễ chia sẻ bản chơi thử |
+| Nền tảng đích | **Web (trình duyệt), responsive** | Đã chốt: chỉ làm web, chạy được trên máy tính, máy tính bảng và điện thoại |
 | Render 2D | **Phaser** (hoặc PixiJS) | Có sẵn tilemap, input, tween, scene |
 | Build | **Vite** | Nhanh, cấu hình ít |
 | Test | **Vitest** | Cùng hệ sinh thái Vite |
@@ -25,7 +25,6 @@
 ### Cần chốt
 
 - Engine: Phaser, PixiJS, hay engine khác (Godot, Unity)? Nếu chọn engine không dùng TypeScript, module logic sẽ được viết lại theo ngôn ngữ đó nhưng các nguyên tắc ở trên giữ nguyên.
-- Nền tảng phát hành cuối: web, desktop (Steam), hay mobile?
 - Phong cách đồ họa: pixel art, vẽ tay 2D, hay isometric? Ảnh hưởng tới kích thước ô và pipeline tài nguyên.
 
 ## Cấu trúc thư mục dự kiến
@@ -88,10 +87,10 @@ ChapterEnd
 
 | Cơ chế | Phần sử dụng | Mô tả kỹ thuật |
 | :--- | :--- | :--- |
-| Thủy triều | I, II, IV, VI | Chu kỳ theo lượt; thay đổi chi phí di chuyển, hiển thị cọc ngầm, chỉ số thuyền lớn |
+| Thủy triều | I, II, IV, VII | Chu kỳ theo lượt; thay đổi chi phí di chuyển, hiển thị cọc ngầm, chỉ số thuyền lớn |
 | Cọc ngầm | I, II, IV | Ô ẩn khi nước lên, gây sát thương/mắc kẹt cho thuyền lớn khi nước rút |
-| Thời tiết | II, IV, VI | Sương mù/mưa: giảm tầm nhìn, Hit, tầm bắn |
-| Công sự | I, III, V, VI | Tường/cổng/ụ có HP, bị đòn phá công sự gây thêm sát thương |
+| Thời tiết | II, IV, VI, VII | Sương mù/mưa: giảm tầm nhìn, Hit, tầm bắn |
+| Công sự | I, III, V, VI, VII | Tường/cổng/ụ có HP, bị đòn phá công sự gây thêm sát thương |
 | Tiêu thổ | IV | Kho lương bị phá → mất nguồn tiếp tế của cả hai phe |
 | Tuyến tiếp tế | IV, V | Bị cắt → phạt Lương thảo mỗi lượt |
 
@@ -106,6 +105,27 @@ interface EnvironmentRule {
   isTileVisible?(tile: Tile, state: BattleState): boolean;
 }
 ```
+
+## Responsive & điều khiển
+
+Game chỉ phát hành trên web, nên giao diện phải dùng được ở mọi kích thước màn hình.
+
+| Nhóm thiết bị | Bố cục |
+| :--- | :--- |
+| Máy tính (≥ 1024px) | Bàn cờ ở giữa, thanh trạng thái (Sĩ khí, Lương thảo, Độ bền, Support) cố định một bên, bảng dự báo giao tranh nổi cạnh con trỏ |
+| Máy tính bảng (600–1023px) | Bàn cờ toàn màn hình, thanh trạng thái thu gọn ở cạnh trên, bảng thông tin đơn vị trượt từ cạnh dưới |
+| Điện thoại (< 600px, cả dọc và ngang) | Bàn cờ toàn màn hình, HUD tối giản, menu lệnh dạng nút lớn ở cạnh dưới |
+
+Nguyên tắc:
+
+- **Canvas co giãn** theo khung nhìn, giữ tỉ lệ ô; camera kéo/zoom được khi bản đồ lớn hơn màn hình.
+- **HUD và menu dựng bằng HTML/CSS** đè lên canvas để tận dụng responsive của trình duyệt và chữ tiếng Việt sắc nét; canvas chỉ vẽ bàn cờ và hiệu ứng.
+- **Điều khiển thống nhất** chuột, cảm ứng và bàn phím qua một lớp `InputAdapter`:
+  - Chạm 1 lần chọn đơn vị/ô, chạm lần 2 xác nhận (thay cho hover trên máy tính).
+  - Kéo một ngón di chuyển camera, chụm hai ngón để zoom.
+  - Nhấn giữ để xem thông tin đơn vị hoặc địa hình.
+- Vùng chạm tối thiểu 44×44px; chữ hội thoại tối thiểu 16px trên điện thoại.
+- Kiểm thử trên Chrome, Safari (iOS) và Firefox, cả hướng dọc lẫn ngang.
 
 ## Lưu tiến trình
 

@@ -36,7 +36,7 @@ interface ClassDef {
 interface UnitDef {
   id: string;                         // "ngo-quyen"
   name: string;                       // "Ngô Quyền"
-  part: 1 | 2 | 3 | 4 | 5 | 6;
+  part: 1 | 2 | 3 | 4 | 5 | 6 | 7;   // VI = Hậu Lê, VII = Tây Sơn
   archetypes: Archetype[];            // ["lord"]
   classId: string;
   level: number;

@@ -61,7 +61,7 @@ Dùng [SemVer](https://semver.org/) với tag trên `main`:
 - `0.1.0` — MVP Phần I (Chương 1 & 6)
 - `0.2.0` — Hệ thống tiến trình
 - `0.3.0` — Trọn Phần I
-- `0.4.0` … `0.8.0` — Lần lượt Phần II … VI
+- `0.4.0` … `0.9.0` — Lần lượt Phần II … VII
 - `1.0.0` — Bản hoàn thiện
 
 ## Phát hành

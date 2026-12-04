@@ -1,6 +1,10 @@
 # Sơn Hà Lục
 
-Series game **chiến thuật theo lượt (tactical RPG)** lấy bối cảnh lịch sử Việt Nam qua **6 triều đại**: Ngô, Đinh – Tiền Lê, Lý, Trần, Hồ, Hậu Lê / Tây Sơn. Mỗi phần gồm **12 chương** chia 3 giai đoạn, tổng cộng **72 chương**.
+Series game **chiến thuật theo lượt (tactical RPG)** lấy bối cảnh lịch sử Việt Nam qua **7 phần triều đại**: Ngô, Đinh – Tiền Lê, Lý, Trần, Hồ, Hậu Lê, Tây Sơn. Mỗi phần gồm **12 chương** chia 3 giai đoạn, tổng cộng **84 chương**.
+
+Nền tảng phát hành: **web, responsive** (máy tính, máy tính bảng, điện thoại).
+
+> GDD hiện đặc tả 6 phần (72 chương), trong đó Hậu Lê và Tây Sơn còn gộp chung ở Phần VI. Hai triều đại này sẽ được tách thành **Phần VI – Hậu Lê** và **Phần VII – Tây Sơn** (xem [content-pipeline.md](docs/implementation/content-pipeline.md#tách-phần-vi-hậu-lê-và-phần-vii-tây-sơn)).
 
 Điểm nhấn gameplay: vòng khắc chế binh chủng & thủy quân, địa hình – thời tiết – thủy triều, **Sĩ khí**, **Lương thảo**, **Độ bền vũ khí**, lên cấp / thăng cấp binh chủng, hệ thống **Support (C → B → A)** và xoay tua nhân vật cùng chức năng.
 
@@ -10,17 +14,17 @@ Series game **chiến thuật theo lượt (tactical RPG)** lấy bối cảnh l
 
 | Tài liệu | Nội dung |
 | :--- | :--- |
-| [Game Design Document](docs/design/game-design-document.md) | Kiến trúc 6 phần, công thức chiến đấu, tài nguyên, nhân vật, đặc tả 72 chương |
+| [Game Design Document](docs/design/game-design-document.md) | Kiến trúc 6 phần (bản gốc), công thức chiến đấu, tài nguyên, nhân vật, đặc tả 72 chương |
 | [Kịch bản hội thoại Support](docs/design/support-dialogues.md) | 53 đoạn hội thoại Support C/B/A theo từng phần và giai đoạn |
 
 ### Triển khai
 
 | Tài liệu | Nội dung |
 | :--- | :--- |
-| [Lộ trình triển khai](docs/implementation/roadmap.md) | Các mốc từ MVP (Phần I) tới bản đầy đủ 6 phần |
+| [Lộ trình triển khai](docs/implementation/roadmap.md) | Các mốc từ MVP (Phần I) tới bản đầy đủ 7 phần |
 | [Kiến trúc kỹ thuật](docs/implementation/architecture.md) | Công nghệ đề xuất, cấu trúc module, vòng lặp lượt |
 | [Mô hình dữ liệu](docs/implementation/data-model.md) | Schema TypeScript/JSON cho đơn vị, vũ khí, địa hình, chương, nhiệm vụ, Support |
-| [Đặc tả cơ chế chiến đấu](docs/implementation/combat-spec.md) | Công thức, hằng số mặc định, quy tắc Sĩ khí / Lương thảo / Độ bền |
+| [Đặc tả cơ chế chiến đấu](docs/implementation/combat-spec.md) | Công thức, hằng số tạm tính, quy tắc Sĩ khí / Lương thảo / Độ bền |
 | [Quy trình nội dung](docs/implementation/content-pipeline.md) | Chuyển GDD & kịch bản thành dữ liệu game, kiểm kê nội dung |
 | [Quy trình Git & phát hành](docs/implementation/git-workflow.md) | Nhánh `main` / `develop`, quy ước commit, build & deploy |
 
