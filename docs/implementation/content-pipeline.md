@@ -76,4 +76,4 @@ Kịch bản Support của Phần VI (15 hội thoại) và Phần VII (14 hội
 
 ## Kiểm tra lịch sử
 
-Mỗi chương nên có ghi chú nguồn tham khảo trong `docs/design/history-notes/` (tạo khi bắt đầu dựng từng phần), đặc biệt với các biến cố cung đình và nhân vật có tranh luận sử học.
+Kết quả đối chiếu cả 7 phần với *Đại Việt sử ký toàn thư* (Phần I–VI) và *Hoàng Lê nhất thống chí* (Phần VII) nằm trong [`docs/design/history-notes/`](../design/history-notes/README.md). Khi sửa cốt truyện hoặc hội thoại, cập nhật ghi chú của phần tương ứng. Mọi chi tiết hư cấu có chủ ý phải được ghi rõ ở đó và trong GDD.

@@ -14,6 +14,7 @@ Nền tảng phát hành: **web, responsive** (máy tính, máy tính bảng, đ
 | :--- | :--- |
 | [Game Design Document](docs/design/game-design-document.md) | Kiến trúc 7 phần, công thức chiến đấu, tài nguyên, nhân vật, đặc tả 84 chương |
 | [Kịch bản hội thoại Support](docs/design/support-dialogues.md) | 73 đoạn hội thoại Support C/B/A theo từng phần và giai đoạn |
+| [Ghi chú đối chiếu lịch sử](docs/design/history-notes/README.md) | Đối chiếu từng phần với Toàn thư và Hoàng Lê nhất thống chí |
 
 ### Triển khai
 
