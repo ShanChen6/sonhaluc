@@ -11,9 +11,9 @@ Tài liệu trong `docs/design/` là **nguồn gốc** của nội dung. Quy tr�
 | III | Lý | 12 | 6 (+ nhóm biên cương) | 4 | 8 (3 / 4 / 1) |
 | IV | Trần | 12 | 8 | 4 | 9 (3 / 4 / 2) |
 | V | Hồ | 12 | 7 | 4 | 8 (4 / 3 / 1) |
-| VI | Hậu Lê | 12 | 9 | 5 | 9 bản cũ (dùng vai trò chung, cần viết lại) |
-| VII | Tây Sơn | 12 | 10 | 5 | chưa có |
-| **Tổng** | | **84** | | | **53** (44 dùng được ngay) |
+| VI | Hậu Lê | 12 | 9 | 5 | 15 (5 / 5 / 5) |
+| VII | Tây Sơn | 12 | 10 | 5 | 14 (5 / 5 / 4) |
+| **Tổng** | | **84** | | | **73** |
 
 Mỗi chương trong GDD đã có đủ 6 trường (Bối cảnh, Bản đồ & Cơ chế, Nhiệm vụ, Luồng sự kiện, Xoay tua & Tài nguyên, Ghi chú hội thoại). Phần còn thiếu để dựng được chương:
 
@@ -48,7 +48,7 @@ Kịch bản có cấu trúc đều, có thể **chuyển tự động** bằng 
 
 Script `tools/parse-support.ts` (sẽ viết ở M3) sẽ:
 1. Đọc `docs/design/support-dialogues.md`.
-2. Ánh xạ tên nhân vật sang `UnitDef.id` qua bảng `content/units/aliases.json` (ví dụ “Chủ tướng” ở Phần VI bản gốc sẽ thành Lê Lợi hoặc Nguyễn Huệ tùy phần).
+2. Ánh xạ tên nhân vật sang `UnitDef.id` qua bảng `content/units/aliases.json` (ví dụ “Nghĩa sĩ” ở Phần VI hay “Thủy tướng” ở Phần VII là nhân vật đại diện).
 3. Báo lỗi nếu người nói không thuộc cặp, hoặc `chapterRange` nằm ngoài 1–12.
 4. Ghi `content/dialogues/support/part-<n>.json`.
 
@@ -72,7 +72,7 @@ Một số phần dùng nhân vật không định danh lịch sử cụ thể (
 
 Cơ chế mới cần xây cho hai phần này: *Tâm công* (chiêu dụ thay vì đánh), màn hy sinh theo cốt truyện (Lê Lai), triển khai nhiều đội độc lập, chọn phe hòa hoãn, chia lương (đổi *Lương thảo* lấy *Sĩ khí*), gió mùa trên biển, dòng chảy sông, giao tranh không đổ máu, hành quân nhiều chặng với luân phiên võng cáng, mộc bản, voi chiến, kỳ binh.
 
-**Còn lại:** viết lại kịch bản Support Phần VI theo 5 trục mới trong GDD 4.6 (bản cũ dùng vai trò chung như *Chủ tướng*, *Mưu sĩ*) và viết mới kịch bản Support Phần VII theo 5 trục trong GDD 4.7.
+Kịch bản Support của Phần VI (15 hội thoại) và Phần VII (14 hội thoại) cũng đã viết lại theo 5 trục quan hệ của mỗi phần, khớp với các mốc *Support* mà GDD yêu cầu trong từng chương (ví dụ Lê Lợi ↔ Lê Lai bậc A ở Chương 3, Nguyễn Huệ ↔ Ngô Thì Nhậm bậc A ở Chương 10).
 
 ## Kiểm tra lịch sử
 

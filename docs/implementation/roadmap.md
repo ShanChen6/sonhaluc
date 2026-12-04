@@ -84,7 +84,7 @@ Mỗi phần là một bản phát hành nhỏ, cơ chế mới đi kèm:
 | VI – Hậu Lê | Khởi nghĩa từ rừng núi, phục kích đường đèo, vây thành, chặn viện binh |
 | VII – Tây Sơn | Hành quân thần tốc nhiều chặng, thủy chiến cửa sông, hỏa công, thành lũy liên hoàn |
 
-GDD đã tách xong Phần VI và VII; kịch bản Support của hai phần này còn phải viết lại, xem [content-pipeline.md](content-pipeline.md#tách-phần-vi-hậu-lê-và-phần-vii-tây-sơn).
+GDD và kịch bản Support đã tách xong Phần VI và VII, xem [content-pipeline.md](content-pipeline.md#tách-phần-vi-hậu-lê-và-phần-vii-tây-sơn).
 
 ## M6 — Hoàn thiện
 
