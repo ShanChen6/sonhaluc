@@ -6,6 +6,7 @@ Ngày theo giờ Việt Nam (UTC+7).
 
 | Ngày | Quyết định | Chi tiết |
 | :--- | :--- | :--- |
+| 05/12/2026 | Nhân vật lịch sử **không hư cấu**: đúng thời, đúng phe, đúng trận; giữ truyền thuyết phổ biến (Lê Lai, Yết Kiêu) có ghi chú “theo truyền thuyết”; lời thoại riêng được viết thêm nếu không mâu thuẫn với sử | [character-review.md](../design/character-review.md) |
 | 05/12/2026 | Thiết kế hình ảnh chi tiết **tạm hoãn**, Shan làm sau; M1–M4 dùng hình tạm vẽ bằng code | [art-direction.md](../design/art-direction.md) |
 | 05/12/2026 | Hình ảnh làm bằng **vẽ tay kết hợp prompt tạo ảnh** theo một khối phong cách chung; ảnh tạo bằng prompt luôn được chỉnh tay | [art-pipeline.md](../design/art-pipeline.md) |
 | 05/12/2026 | Phong cách đồ họa: 2D nhìn từ trên xuống, **“trang sách Sơn Hà Lục”** (nét mực, giấy dó, màu phẳng kiểu khắc gỗ) | [art-direction.md](../design/art-direction.md) |

@@ -1,6 +1,6 @@
 # Rà soát tuyến nhân vật (bản đề xuất, chờ Shan chốt)
 
-> Trạng thái: **bản đề xuất, chưa áp dụng vào GDD** (05/12/2026). Yêu cầu của Shan: **nhân vật lịch sử không được hư cấu**. Tài liệu này liệt kê chỗ GDD đang lệch so với nguồn sử và đề xuất cách sửa, để trao đổi trước khi chốt.
+> Trạng thái: **bản đề xuất, chưa áp dụng vào GDD** (05/12/2026). Câu hỏi 1–2 đã chốt theo đề xuất (Shan, 05/12/2026). Yêu cầu của Shan: **nhân vật lịch sử không được hư cấu**. Tài liệu này liệt kê chỗ GDD đang lệch so với nguồn sử và đề xuất cách sửa, để trao đổi trước khi chốt.
 >
 > Nguồn: *Toàn thư* (Phần I–VI), *Đại Nam thực lục* tập 1 và *Hoàng Lê nhất thống chí* (Phần VII). Chi tiết đối chiếu ở `history-notes/`.
 
