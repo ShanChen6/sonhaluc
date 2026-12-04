@@ -1112,7 +1112,7 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
 #### Giai đoạn 1 — Dựng cờ Tây Sơn & Hạ thành Quy Nhơn (Chương 1–4)
 
 ##### Chương 1: Tây Sơn thượng đạo — Lời thề ba anh em
-* **Bối cảnh & Thời điểm:** Ba anh em **Nguyễn Nhạc**, **Nguyễn Huệ**, **Nguyễn Lữ** dựng cờ ở vùng Tây Sơn thượng đạo, quy tụ dân nghèo và đồng bào miền núi.
+* **Bối cảnh & Thời điểm:** Khoảng năm 1771. **Nguyễn Nhạc**, vốn là biện lại thu thuế, làm thất thoát tiền thuế, cùng hai em **Nguyễn Lữ** và **Nguyễn Huệ** vào vùng núi Tây Sơn thượng đạo dựa thế hiểm, quy tụ dân nghèo và đồng bào miền núi.
 * **Bản đồ & Cơ chế đặc thù:** Cao nguyên An Khê, rừng thưa, đèo dốc và buôn làng; giới thiệu cơ chế **Thần tốc** của Nguyễn Huệ (`+1 Move` cho đồng minh quanh mình).
 * **Hệ thống nhiệm vụ:**
   * *Chính:* Đánh bại toán quân thu thuế và hạ chỉ huy đồn.
@@ -1121,7 +1121,7 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
   * *Thử thách:* Hoàn thành trong `<= 8` lượt.
 * **Luồng sự kiện & Nhịp lượt:** Lượt 1–2 phá trạm thu thuế; Lượt 4 đồn chính phái lính tới; hạ chỉ huy kết thúc màn.
 * **Gợi ý xoay tua & Tài nguyên:** Dùng **Nguyễn Lữ** giữ làng, **Nguyễn Huệ** và **Võ Văn Dũng** mở đường.
-* **Ghi chú hội thoại / Support:** Lời thề “lấy của nhà giàu chia cho dân nghèo”.
+* **Ghi chú hội thoại / Support:** Khẩu hiệu “lấy của nhà giàu chia cho dân nghèo” và lời thề ba anh em là truyền thống dân gian, *Đại Nam thực lục* không chép; *Sơn Hà Lục* ghi rõ điều này.
 
 ##### Chương 2: Mở kho chia lương
 * **Bối cảnh & Thời điểm:** Nghĩa quân xuống đồng bằng, phá kho lương của cường hào để chia cho dân, thanh thế lan rộng.
@@ -1133,10 +1133,10 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
   * *Thử thách:* Chia toàn bộ kho cho dân mà vẫn không cạn *Lương thảo*.
 * **Luồng sự kiện & Nhịp lượt:** Lượt 3 cường hào ra lệnh đốt kho phụ; Lượt 5 lính đồn kéo tới; chiếm kho trung tâm kết thúc màn.
 * **Gợi ý xoay tua & Tài nguyên:** Cân nhắc giữa *Lương thảo* và *Sĩ khí* — lựa chọn ảnh hưởng tới các chương sau.
-* **Ghi chú hội thoại / Support:** Khác biệt đầu tiên giữa hai anh em: Nhạc tính đường dài, Huệ trọng lòng dân trước mắt.
+* **Ghi chú hội thoại / Support:** Khác biệt đầu tiên giữa hai anh em: Nhạc tính đường dài, Huệ trọng lòng dân trước mắt. *(Việc chia kho cho dân theo truyền thống dân gian; sử nhà Nguyễn chỉ chép là “cướp bóc”.)*
 
-##### Chương 3: Kế cũi tù hạ thành Quy Nhơn
-* **Bối cảnh & Thời điểm:** **Nguyễn Nhạc** vờ bị bắt, để quân sĩ khiêng cũi vào thành Quy Nhơn; đêm đến phá cũi mở cổng đón quân ngoài vào.
+##### Chương 3: Đánh úp phủ Quy Nhơn — Kế cũi tù
+* **Bối cảnh & Thời điểm:** Năm 1773, nghĩa quân đánh úp phủ Quy Nhơn; tuần phủ **Nguyễn Khắc Tuyên** bỏ thành chạy. Theo truyền thuyết, **Nguyễn Nhạc** vờ bị bắt, để quân sĩ khiêng cũi vào thành rồi đêm đến phá cũi mở cổng. Vào thành, nghĩa quân mở ngục thả tù, dựng cờ hiệu Tây Sơn.
 * **Bản đồ & Cơ chế đặc thù:** Thành Quy Nhơn với cổng chính, cổng phụ và trại lính; **Kế cũi tù**: Nguyễn Nhạc bắt đầu trong thành, không bị địch tấn công tới lượt `3`; đêm tối giảm tầm nhìn.
 * **Hệ thống nhiệm vụ:**
   * *Chính:* Mở cổng chính và chiếm chốt chỉ huy thành.
@@ -1145,11 +1145,11 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
   * *Thử thách:* Chiếm thành trong `<= 7` lượt.
 * **Luồng sự kiện & Nhịp lượt:** Lượt 1–2 Nguyễn Nhạc di chuyển trong thành; Lượt 3 phá cũi; quân ngoài thành tràn vào khi cổng mở.
 * **Gợi ý xoay tua & Tài nguyên:** Đặt *Flanker* nhanh sát cổng để tràn vào ngay khi cổng mở.
-* **Ghi chú hội thoại / Support:** Nghĩa quân có căn cứ vững chắc đầu tiên.
+* **Ghi chú hội thoại / Support:** Nghĩa quân có căn cứ vững chắc đầu tiên. *(Đại Nam thực lục chỉ chép “đánh úp phủ Quy Nhơn”; chi tiết cũi tù là truyền thuyết.)*
 
 ##### Chương 4: Giữ đất giữa hai gọng kìm
-* **Bối cảnh & Thời điểm:** Quy Nhơn bị kẹp giữa quân chúa Trịnh từ phía Bắc và quân chúa Nguyễn từ phía Nam; nghĩa quân phải tạm hòa một phía để dồn sức đánh phía kia.
-* **Bản đồ & Cơ chế đặc thù:** Bản đồ hai mặt trận Bắc – Nam; **chọn phe hòa hoãn** ở lượt `1`: phía được hòa sẽ chỉ quan sát nhưng tấn công nếu *Sĩ khí* ta `< 40`.
+* **Bối cảnh & Thời điểm:** Năm 1774–1775, quân Trịnh do **Hoàng Ngũ Phúc** vượt Hải Vân đánh vào; phía Nam, quân chúa Nguyễn của **Tống Phước Hiệp** chiếm Phú Yên. Thua ở Cẩm Sa, **Nguyễn Nhạc** xin hàng họ Trịnh để rảnh tay; rồi cũng sai người giả hàng Tống Phước Hiệp, để **Nguyễn Huệ** đánh úp Phú Yên.
+* **Bản đồ & Cơ chế đặc thù:** Bản đồ hai mặt trận Bắc – Nam; **chọn phe hòa hoãn** ở lượt `1` (mặc định theo sử là quân Trịnh): phía được hòa sẽ chỉ quan sát nhưng tấn công nếu *Sĩ khí* ta `< 40`. Quân Nguyễn phía Nam ở trạng thái *chủ quan* `2` lượt đầu (tin lời giả hàng): giảm *Avoid*.
 * **Hệ thống nhiệm vụ:**
   * *Chính:* Đánh lui cánh quân phía chưa hòa hoãn.
   * *Phụ:* Giữ *Sĩ khí* `>= 40` suốt trận để phía hòa hoãn không trở mặt.
@@ -1157,55 +1157,55 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
   * *Thử thách:* Không mất ô thành nào.
 * **Luồng sự kiện & Nhịp lượt:** Lượt 1 chọn hướng; Lượt 3–6 tổng tấn công từ phía còn lại; Lượt 7 phía hòa hoãn dò xét.
 * **Gợi ý xoay tua & Tài nguyên:** Dồn đơn vị nặng về một mặt, để *Wall* giữ mặt còn lại.
-* **Ghi chú hội thoại / Support:** **Bùi Thị Xuân** và **Trần Quang Diệu** gặp nhau lần đầu trên mặt thành.
+* **Ghi chú hội thoại / Support:** Sau trận, Hoàng Ngũ Phúc phong Nguyễn Huệ làm *Tây Sơn hiệu tiền phong tướng quân*. **Bùi Thị Xuân** và **Trần Quang Diệu** gặp nhau lần đầu trên mặt thành *(hư cấu)*.
 
 #### Giai đoạn 2 — Nam chinh & Bắc tiến (Chương 5–8)
 
-##### Chương 5: Vượt biển vào Gia Định
-* **Bối cảnh & Thời điểm:** Thủy quân Tây Sơn theo gió mùa vượt biển vào Gia Định, đánh vào căn cứ phía Nam.
+##### Chương 5: Cửa Cần Giờ — Vượt biển vào Gia Định
+* **Bối cảnh & Thời điểm:** Tháng 3 năm 1782, **Nguyễn Nhạc** và **Nguyễn Huệ** đem vài trăm chiến thuyền vào cửa Cần Giờ. Quân chúa Nguyễn bày thủy trận ở Ngã Bảy; quân Tây Sơn nhân gió mạnh xông thẳng tới. (Trước đó, năm 1776–1777, Nguyễn Lữ và Nguyễn Huệ đã nhiều lần vào Gia Định.)
 * **Bản đồ & Cơ chế đặc thù:** Biển ven bờ, cửa sông và bến cảng; **gió mùa**: hướng gió đổi mỗi `3` lượt, thuyền đi xuôi gió `+2 Move`, ngược gió `-1 Move`.
 * **Hệ thống nhiệm vụ:**
-  * *Chính:* Đổ bộ và chiếm bến cảng chính.
+  * *Chính:* Phá thủy trận Ngã Bảy và chiếm bến Sài Gòn.
   * *Phụ:* Đốt `3` chiến thuyền đang neo bằng hỏa công.
   * *Nhân vật/Support:* **Thủy tướng Tây Sơn** và **Võ Văn Dũng** cùng tham gia một giao tranh.
   * *Thử thách:* Không mất thuyền nào.
-* **Luồng sự kiện & Nhịp lượt:** Lượt 1–3 xuôi gió áp sát; Lượt 4 gió đổi, thuyền địch phản công; đổ bộ chiếm bến.
+* **Luồng sự kiện & Nhịp lượt:** Lượt 1–3 xuôi gió áp sát; Lượt 4 gió đổi, thuyền địch phản công; tàu Tây do **Mạn Hòe** chỉ huy chống cự lâu nhất, phải vây bốn mặt và đốt bằng hỏa khí; đổ bộ chiếm bến.
 * **Gợi ý xoay tua & Tài nguyên:** Theo dõi lượt đổi gió; giữ *Độ bền* của vũ khí hỏa công.
 * **Ghi chú hội thoại / Support:** Lần đầu thủy quân Tây Sơn tung hoành trên biển.
 
 ##### Chương 6: Rạch Gầm – Xoài Mút
-* **Bối cảnh & Thời điểm:** Thủy quân ngoại bang kéo vào miền Tây; **Nguyễn Huệ** bày trận mai phục trên đoạn sông Tiền giữa Rạch Gầm và Xoài Mút.
+* **Bối cảnh & Thời điểm:** Cuối năm 1784 – đầu năm 1785, quân Xiêm kéo vào miền Tây theo lời cầu viện của Nguyễn Ánh. **Nguyễn Huệ** đem binh thuyền vào cứu Sài Gòn, đánh mấy trận chưa thắng, rồi bày trận mai phục thủy bộ ở Rạch Gầm và sông Xoài Mút (Định Tường).
 * **Bản đồ & Cơ chế đặc thù:** Khúc sông dài có cù lao, rạch nhỏ và bờ cây rậm; **dòng chảy** đẩy thuyền xuôi `1` ô mỗi lượt; thuyền mai phục trong rạch bị ẩn tới khi tấn công.
 * **Hệ thống nhiệm vụ:**
   * *Chính:* Dụ hạm đội địch vào đoạn sông mai phục và đánh tan đội hình chủ lực.
   * *Phụ:* Không để quá `2` thuyền địch thoát khỏi mép dưới bản đồ.
-  * *Nhân vật/Support:* **Nguyễn Huệ** hạ thủy tướng địch.
+  * *Nhân vật/Support:* **Nguyễn Huệ** hạ tướng Xiêm *(Chiêu Tăng / Chiêu Sương)*.
   * *Thử thách:* Mọi thuyền mai phục đều tấn công trong cùng một lượt.
 * **Luồng sự kiện & Nhịp lượt:** Lượt 1–3 thuyền nhỏ dụ địch; Lượt 4 tín hiệu phục kích; Lượt 6 địch cố quay đầu ngược dòng.
 * **Gợi ý xoay tua & Tài nguyên:** Kết hợp thuyền nhẹ, pháo trên bờ và **Thủy tướng Tây Sơn**.
-* **Ghi chú hội thoại / Support:** Chiến thắng vang dội trên sông nước, uy danh Nguyễn Huệ vang khắp.
+* **Ghi chú hội thoại / Support:** Đại Nam thực lục chép quân Xiêm chỉ còn vài nghìn người chạy về theo đường núi Chân Lạp. Sử nhà Nguyễn cũng chép kế mai phục do một người hàng là Lê Xuân Giác bày ra.
 
 ##### Chương 7: Tiến ra Phú Xuân
-* **Bối cảnh & Thời điểm:** Nghĩa quân tiến ra Bắc, đánh thành Phú Xuân bằng cả thủy lẫn bộ.
+* **Bối cảnh & Thời điểm:** Tháng 5 năm 1786, **Nguyễn Huệ** đánh Phú Xuân, có **Nguyễn Hữu Chỉnh** (hữu quân), **Võ Văn Nhậm** (tả quân), **Nguyễn Lữ** đốc thủy quân. Trấn thủ họ Trịnh **Phạm Ngô Cầu** nhút nhát, có ý hàng; phó tướng **Hoàng Đình Thể** ra ngoài thành chống cự nhưng không được tiếp đạn dược.
 * **Bản đồ & Cơ chế đặc thù:** Thành lũy kiên cố bên sông Hương, cửa Thuận An; **mưa lớn**: giảm *Hit* tầm xa và che giấu đơn vị di chuyển trong `2` lượt đầu.
 * **Hệ thống nhiệm vụ:**
   * *Chính:* Chiếm thành Phú Xuân.
   * *Phụ:* Chặn đường rút ra cửa biển của quân giữ thành.
   * *Nhân vật/Support:* **Bùi Thị Xuân** dùng voi chiến phá cổng gỗ.
   * *Thử thách:* Hoàn thành trong `<= 10` lượt.
-* **Luồng sự kiện & Nhịp lượt:** Lượt 1–2 mưa che bước tiến; Lượt 3 thủy quân vào cửa Thuận An; Lượt 6 đột phá cổng chính.
+* **Luồng sự kiện & Nhịp lượt:** Lượt 1–2 mưa che bước tiến; Lượt 3 thủy quân vào cửa Thuận An; Lượt 4 Hoàng Đình Thể ra ngoài thành nghênh chiến (boss, không được tiếp tế: *Độ bền* vũ khí giảm gấp đôi); Lượt 6 nếu Hoàng Đình Thể đã gục, Phạm Ngô Cầu kéo cờ trắng trên thành, cổng chính tự mở.
 * **Gợi ý xoay tua & Tài nguyên:** Phối hợp hai mũi thủy – bộ; giữ voi chiến cho cổng thành.
-* **Ghi chú hội thoại / Support:** Ngã rẽ từ cuộc khởi nghĩa địa phương thành lực lượng làm chủ nửa đất nước.
+* **Ghi chú hội thoại / Support:** Ngã rẽ từ cuộc khởi nghĩa địa phương thành lực lượng làm chủ nửa đất nước. *(Bùi Thị Xuân phá cổng bằng voi và cơn mưa là hư cấu; sử chép Hoàng Đình Thể và hai con tử trận, Phạm Ngô Cầu ra hàng rồi bị giết.)*
 
 ##### Chương 8: Rạn nứt huynh đệ
-* **Bối cảnh & Thời điểm:** Mâu thuẫn giữa **Nguyễn Nhạc** và **Nguyễn Huệ** bùng lên thành cuộc đối đầu quân sự quanh thành Quy Nhơn trước khi hai bên giảng hòa.
+* **Bối cảnh & Thời điểm:** Năm 1786, sau khi Huệ ra Bắc Hà, **Nguyễn Nhạc** nghi em phản mình. **Nguyễn Huệ** kể tội Nhạc, đem quân vây thành Quy Nhơn; viện binh từ Gia Định của **Đặng Văn Trấn** bị chặn bắt ở Phú Yên. Hai bên đánh nhau, thương vong nhiều, rồi giảng hòa: Huệ giữ từ Thăng Hoa, Điện Bàn trở ra Bắc.
 * **Bản đồ & Cơ chế đặc thù:** Thành Quy Nhơn và vùng ven; **giao tranh không đổ máu**: hạ HP đơn vị phe Nhạc về `0` chỉ khiến họ *rút lui* chứ không tử trận, nhưng mỗi lần như vậy giảm *Sĩ khí* cả hai phe.
 * **Hệ thống nhiệm vụ:**
   * *Chính:* Áp sát chốt chỉ huy và giữ trong `2` lượt để buộc hai bên đàm phán.
   * *Phụ:* Khiến ít hơn `4` đơn vị phe đối diện rút lui.
   * *Nhân vật/Support:* Mở hội thoại *Support* B **Nguyễn Huệ ↔ Nguyễn Nhạc** trên chiến trường.
   * *Thử thách:* *Sĩ khí* kết trận `>= 60`.
-* **Luồng sự kiện & Nhịp lượt:** Lượt 1–4 tiến dần; Lượt 5 có tiếng kêu từ mặt thành; chiếm chốt dẫn tới cảnh giảng hòa.
+* **Luồng sự kiện & Nhịp lượt:** Lượt 1–4 tiến dần; Lượt 3 viện binh Đặng Văn Trấn xuất hiện ở mép Nam, phải chặn trước khi tới thành; Lượt 5 có tiếng kêu từ mặt thành; chiếm chốt dẫn tới cảnh giảng hòa.
 * **Gợi ý xoay tua & Tài nguyên:** Ưu tiên đơn vị đẩy lùi/khống chế hơn đơn vị sát thương cao.
 * **Ghi chú hội thoại / Support:** Nguyễn Nhạc rời đội hình sau chương này; cuộc chia ly anh em bi thương.
 

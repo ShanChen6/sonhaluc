@@ -8,8 +8,9 @@ Mỗi file ghi lại kết quả đối chiếu một phần của [GDD](../game
 | :--- | :--- | :--- |
 | **Toàn thư** | *Đại Việt sử ký toàn thư* (bản dịch tiếng Việt) | Phần I–VI |
 | **HLNTC** | *Hoàng Lê nhất thống chí*, Ngô gia văn phái | Phần VII (giai đoạn 1786–1789) |
+| **ĐNTL** | *Đại Nam thực lục*, tập 1 (bản dịch Viện Sử học) | Phần VII (giai đoạn 1771–1786) |
 
-Trích dẫn ghi theo năm can chi của Toàn thư hoặc hồi của HLNTC; chỉ trích đoạn ngắn. Bản dịch còn bản quyền nên **không đưa toàn văn vào repo**.
+Trích dẫn ghi theo năm can chi của Toàn thư hoặc ĐNTL hoặc hồi của HLNTC; chỉ trích đoạn ngắn. Bản dịch còn bản quyền nên **không đưa toàn văn vào repo**.
 
 HLNTC là tiểu thuyết lịch sử chương hồi, không phải chính sử. Chi tiết chỉ có trong HLNTC nên coi là “theo HLNTC”, không phải sự kiện đã kiểm chứng.
 
@@ -32,6 +33,6 @@ HLNTC là tiểu thuyết lịch sử chương hồi, không phải chính sử.
 
 ## Tư liệu nên bổ sung
 
-- *Đại Nam thực lục* hoặc *Khâm định Việt sử thông giám cương mục*: giai đoạn Tây Sơn 1771–1785 (Quy Nhơn, Gia Định, Rạch Gầm – Xoài Mút), các nhân vật Bùi Thị Xuân, Trần Quang Diệu, Võ Văn Dũng.
+- *Khâm định Việt sử thông giám cương mục* hoặc *Tây Sơn thuật lược*: góc nhìn ngoài nhà Nguyễn cho giai đoạn Tây Sơn 1771–1786; tiểu sử Bùi Thị Xuân, Trần Quang Diệu.
 - *Việt sử lược*: các nhân vật Lã Xử Bình (Phần I), Hoàng Kim Mãn, Lưu Kỷ (Phần III).
 - *Lam Sơn thực lục*: chuyện Lê Lai cứu chúa, kế sách của Nguyễn Chích (Phần VI).
