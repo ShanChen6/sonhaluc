@@ -1,6 +1,6 @@
 # Quy trình hình ảnh: vẽ tay + prompt tạo ảnh
 
-> Trạng thái: **đã chốt hướng** (Shan, 05/12/2026). Khối phong cách và thông số còn **bản nháp**; sẽ chỉnh sau lần thử đầu ở màn mẫu Bạch Đằng (M2).
+> Trạng thái: **bản nháp, tạm hoãn** (Shan, 05/12/2026: phần hình ảnh sẽ thiết kế sau). Hướng chung đã chốt là kết hợp vẽ tay và prompt; khối phong cách và thông số dưới đây chỉ là điểm xuất phát.
 
 Hình ảnh của game được làm theo hai đường: **vẽ tay** và **prompt tạo ảnh**, cả hai theo cùng [định hướng đồ họa](art-direction.md). Khối phong cách ở mục 3 là thứ giữ cho hai đường cùng một nét. Cách làm dựa theo bộ prompt của Cờ Lau (`docs/06-art/prompts/` trong repo Reed-Banner).
 

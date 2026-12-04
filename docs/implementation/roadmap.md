@@ -51,6 +51,7 @@ Chọn hai chương đối lập để kiểm chứng hệ thống:
 
 - [ ] Nhập chỉ số cơ sở & Growth Rates **tạm** cho đội hình khởi đầu (cân bằng làm ở M6): Quân sư (nhân vật người chơi), Ngô Quyền, Đỗ Cảnh Thạc, Lã Xử Bình, Dương Tam Kha (+ Kiều Công Tiễn, Thủy tướng ven sông).
 - [ ] Dữ liệu 2 chương theo [data-model.md](data-model.md).
+- [ ] Hình tạm bằng code (khối màu, ký hiệu binh chủng) vì thiết kế hình ảnh để sau.
 - [ ] Giao diện bàn cờ + thanh trạng thái (Sĩ khí, Lương thảo, Độ bền, Support), responsive cho máy tính, máy tính bảng và điện thoại.
 - [ ] Màn hình đặt tên quân sư; điều kiện thua khi quân sư gục.
 - [ ] Màn hình mục tiêu chương, kết quả trận, hội thoại mở đầu/kết màn.

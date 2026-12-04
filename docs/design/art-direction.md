@@ -1,6 +1,6 @@
 # Định hướng đồ họa: “Trang sách Sơn Hà Lục”
 
-> Trạng thái: **đã chốt hướng** (Shan đồng ý 05/12/2026). Kích thước ô, bảng màu chi tiết và quy trình làm tranh sẽ chốt ở M2, sau màn mẫu.
+> Trạng thái: **đã chốt hướng** (Shan đồng ý 05/12/2026). Thiết kế hình ảnh chi tiết **tạm hoãn**, Shan sẽ làm sau. Trong lúc đó, các mốc M1–M4 dùng hình tạm (khối màu, ký hiệu đơn giản vẽ bằng code).
 
 ## Ý tưởng
 
