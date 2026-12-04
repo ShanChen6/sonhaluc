@@ -1,0 +1,252 @@
+# Mô hình dữ liệu
+
+Schema TypeScript cho dữ liệu nội dung (file JSON trong `content/`) và trạng thái trận đấu. Tên trường dùng tiếng Anh; tên hiển thị tiếng Việt nằm trong trường `name` / `text`.
+
+## Quy ước chung
+
+- `id`: chuỗi `kebab-case` không dấu, duy nhất trong loại của nó. Ví dụ: `ngo-quyen`, `p1-ch06`, `spear`.
+- Tham chiếu chéo dùng `id`, được kiểm tra khi build.
+- Số phần trăm lưu dạng số nguyên `0–100`.
+
+## Chỉ số & binh chủng
+
+```ts
+type StatKey = "hp" | "atk" | "def" | "res" | "dex" | "spd" | "lck" | "mov";
+type Stats = Record<StatKey, number>;
+
+type Archetype = "lord" | "vanguard" | "flanker" | "wall" | "tactician" | "support" | "ranged" | "siege";
+
+type MoveType = "foot" | "cavalry" | "heavy" | "boat-light" | "boat-heavy" | "amphibious";
+
+interface ClassDef {
+  id: string;                 // "nghia-quan-thong-linh"
+  name: string;               // "Nghĩa quân Thống lĩnh"
+  tier: 1 | 2;
+  moveType: MoveType;
+  weaponTypes: WeaponType[];
+  baseStats: Stats;
+  maxStats: Stats;
+  promotesTo?: { classId: string; minLevel: number; requires?: string /* itemId | flag */ }[];
+}
+```
+
+## Nhân vật
+
+```ts
+interface UnitDef {
+  id: string;                         // "ngo-quyen"
+  name: string;                       // "Ngô Quyền"
+  part: 1 | 2 | 3 | 4 | 5 | 6 | 7;   // VI = Hậu Lê, VII = Tây Sơn
+  archetypes: Archetype[];            // ["lord"]
+  classId: string;
+  level: number;
+  baseStats: Stats;
+  growthRates: Stats;                 // % tăng mỗi cấp
+  personalSkill: SkillRef;            // "Hiệu lệnh Bạch Đằng"
+  rotationGroup?: string;             // nhân vật cùng nhóm có thể xoay tua, ví dụ "p1-flanker-water"
+  supports: string[];                 // id của SupportPair
+  isHistorical: boolean;              // false cho đơn vị không định danh (Nghĩa sĩ Lam Sơn, Dân binh…)
+  isAvatar?: boolean;                 // true cho quân sư do người chơi điều khiển
+}
+```
+
+**Quân sư (avatar):** mỗi phần có một `UnitDef` riêng với `isAvatar: true`, `isHistorical: false`, id dạng `quan-su-p1` … `quan-su-p7`. Tên hiển thị lấy từ save, không lấy từ `name`. Trong kịch bản Support, tên nhân vật ghi là **Quân sư** và được thay khi hiển thị.
+
+```ts
+interface AvatarState {               // lưu trong save, đi qua các phần
+  playerName: string;                 // tên người chơi đặt ở Phần I, có thể đổi mỗi phần
+  heirloomId: string;                 // báu vật gia truyền
+  inheritedBonus: Partial<Stats>;     // ví dụ +1 chỉ số cao nhất của đời trước
+  bookEntries: string[];              // các trang Sơn Hà Lục đã mở (id ghi chú lịch sử)
+}
+```
+
+Điều kiện thua mặc định của mọi chương gồm `{ type: "protect-unit", unitId: "quan-su-pN" }` bên cạnh điều kiện bảo vệ chủ tướng.
+
+**Xoay tua (Prep Phase):** các nhân vật chung `rotationGroup` thay thế được cho nhau. Ví dụ Phần I: `thuy-tuong-ven-song` ↔ `nghia-binh-ai-chau` (hai đơn vị không định danh).
+
+## Vũ khí & khắc chế
+
+```ts
+type WeaponType =
+  | "sword" | "spear" | "axe" | "bow" | "crossbow"   // bộ binh
+  | "boat-light" | "boat-war" | "boat-transport"    // thủy quân
+  | "siege" | "firearm" | "staff";                  // công sự, hỏa khí, hỗ trợ
+
+interface WeaponDef {
+  id: string;
+  name: string;
+  type: WeaponType;
+  might: number;
+  hit: number;
+  crit: number;
+  range: [min: number, max: number];
+  durability: number;                 // 0 = gãy
+  durabilityCostPerUse: number;       // vũ khí nặng / hỏa khí > 1
+  effectiveAgainst?: ("fortification" | "boat-heavy" | "cavalry")[];
+}
+```
+
+Vòng khắc chế (xem [combat-spec.md](combat-spec.md)) được khai báo trong `content/rules/triangle.json` để chỉnh mà không sửa code.
+
+## Địa hình
+
+```ts
+interface TerrainDef {
+  id: string;                          // "shallow-water", "stake-field", "stone-wall"
+  name: string;
+  moveCost: Partial<Record<MoveType, number | null>>;   // null = không đi được
+  avoid: number;
+  defBonus: number;                    // CoverBonus
+  heal?: number;
+  supplyCostMult?: number;             // đèo dốc tiêu hao Lương thảo nhiều hơn
+  hp?: number;                         // công sự phá được
+  tags: ("water" | "high-ground" | "fortification" | "hidden" | "village" | "depot")[];
+}
+```
+
+## Môi trường theo lượt
+
+```ts
+interface TideCycle {
+  kind: "tide";
+  pattern: ("high" | "low")[];         // lặp theo lượt, ví dụ ["high","high","high","low","low"]
+  startTurn: number;
+  effects: {
+    high: TerrainOverride[];           // cọc ngầm ẩn, thuyền lớn +MOV
+    low: TerrainOverride[];            // cọc lộ, bãi bồi thành đất cạn
+  };
+}
+
+interface WeatherRule {
+  kind: "weather";
+  type: "fog" | "rain" | "wind";
+  turns: number[];
+  visionRange?: number;
+  hitPenalty?: number;
+}
+```
+
+## Chương
+
+Bám đúng 6 trường đặc tả trong GDD mục 3.2:
+
+```ts
+interface ChapterDef {
+  id: string;                          // "p1-ch06"
+  part: number;
+  stage: 1 | 2 | 3;                    // giai đoạn
+  number: number;                      // 1–12
+  title: string;
+  context: string;                     // Bối cảnh & Thời điểm
+  map: { file: string; environment: (TideCycle | WeatherRule)[] };   // Bản đồ & Cơ chế
+  objectives: Objectives;              // Hệ thống nhiệm vụ
+  events: ChapterEvent[];              // Luồng sự kiện & Nhịp lượt
+  deployment: {                        // Gợi ý xoay tua & Tài nguyên
+    maxUnits: number;
+    forced: string[];
+    startingSupply: number;
+    hints: string[];
+  };
+  dialogues: { pre?: string; post?: string; supportsUnlocked: string[] };  // Ghi chú hội thoại / Support
+  turnLimit?: number;
+  enemies: EnemyPlacement[];           // vị trí, cấp, hành vi AI (xem ai-spec.md)
+  reinforcements: { turn: number; units: EnemyPlacement[] }[];
+}
+```
+
+## Nhiệm vụ 4 tầng
+
+```ts
+type Condition =
+  | { type: "defeat-unit"; unitId: string }
+  | { type: "defeat-all" }
+  | { type: "reach-tile"; unitId: string; area: Area }
+  | { type: "hold-tile"; area: Area; turns: number }
+  | { type: "survive-turns"; turns: number }
+  | { type: "protect-unit"; unitId: string }
+  | { type: "collect"; itemTag: string; count: number }
+  | { type: "destroy"; targetTag: string; count: number }
+  | { type: "morale-at-least"; value: number; when: "end" | "always" }
+  | { type: "supply-used-at-most"; value: number }
+  | { type: "turns-at-most"; value: number }
+  | { type: "no-unit-lost"; group?: string }
+  | { type: "unit-action"; unitId: string; action: "initiate-combat" | "follow-up" | "stand-on"; detail?: string }
+  | { type: "all"; of: Condition[] }
+  | { type: "any"; of: Condition[] };
+
+interface Objective { id: string; text: string; condition: Condition; reward?: Reward }
+
+interface Objectives {
+  primary: Objective;                  // Chính — bắt buộc
+  defeat: Condition[];                 // điều kiện thua (lord gục, hết lượt…)
+  secondary: Objective[];              // Phụ chiến thuật
+  character: Objective[];              // Nhân vật / Support
+  mastery: Objective[];                // Thử thách
+}
+```
+
+Ví dụ Chương 1, Phần I (rút gọn):
+
+```json
+{
+  "id": "p1-ch01",
+  "part": 1, "stage": 1, "number": 1,
+  "title": "Khởi nghĩa từ Ái Châu & Lời hiệu triệu dựng cờ",
+  "objectives": {
+    "primary": { "id": "main", "text": "Đưa Ngô Quyền tới điểm tập kết và hạ chỉ huy canh gác",
+      "condition": { "type": "all", "of": [
+        { "type": "reach-tile", "unitId": "ngo-quyen", "area": "rally-point" },
+        { "type": "defeat-unit", "unitId": "p1-ch01-boss" } ] } },
+    "defeat": [{ "type": "defeat-unit", "unitId": "ngo-quyen" }],
+    "secondary": [{ "id": "chests", "text": "Thu gom 2 rương tiếp tế", "condition": { "type": "collect", "itemTag": "supply-chest", "count": 2 } }],
+    "character": [{ "id": "dtk-hold", "text": "Dương Tam Kha giữ ô gò đất 2 lượt",
+      "condition": { "type": "unit-action", "unitId": "duong-tam-kha", "action": "stand-on", "detail": "mound:2" } }],
+    "mastery": [{ "id": "fast", "text": "≤ 8 lượt, Sĩ khí ≥ 65",
+      "condition": { "type": "all", "of": [
+        { "type": "turns-at-most", "value": 8 },
+        { "type": "morale-at-least", "value": 65, "when": "end" } ] } }]
+  }
+}
+```
+
+## Support
+
+```ts
+interface SupportPair {
+  id: string;                          // "ngo-quyen--dinh-cong-tru"
+  units: [string, string];
+  axis: string;                        // "Trục xung phong – mở đường & giữ nhịp đội hình"
+  pointsPerRank: { C: number; B: number; A: number };
+  conversations: SupportConversation[];
+}
+
+interface SupportConversation {
+  rank: "C" | "B" | "A";
+  part: number;
+  chapterRange: [number, number];      // chỉ mở trong khoảng chương này
+  title: string;
+  setting: string;                     // "Bối cảnh"
+  lines: { speaker: string; text: string }[];
+}
+```
+
+Một cặp có thể có hội thoại ở nhiều giai đoạn khác nhau (ví dụ *Ngô Quyền ↔ Đinh Công Trứ*: C, B ở Giai đoạn 1 và A ở Giai đoạn 2), nên `conversations` là mảng, không phải map theo bậc.
+
+## Trạng thái trận đấu (runtime)
+
+```ts
+interface BattleState {
+  chapterId: string;
+  turn: number;
+  phase: "player" | "enemy" | "other";
+  rngSeed: number;
+  units: UnitState[];
+  tiles: TileState[];                  // HP công sự, ô ẩn/lộ
+  morale: Record<Faction, number>;     // 0–100
+  supply: Record<Faction, number>;
+  supplyUsed: number;
+  objectiveProgress: Record<string, unknown>;
+  log: Command[];
+}
+```

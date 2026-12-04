@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+/* Màu tạm theo định hướng "trang sách Sơn Hà Lục" (giấy dó, nét mực). Bảng màu chính thức Shan chốt sau. */
+@theme {
+  --color-giay: #f3ead7;
+  --color-muc: #1f1a14;
+  --color-son: #9b2d20;
+  --color-dam: #6b5d4b;
+}
+
+html {
+  background: var(--color-giay);
+  color: var(--color-muc);
+}
+
+body {
+  font-family: "Noto Serif", "Times New Roman", serif;
+}

@@ -1,0 +1,25 @@
+# Nhật ký quyết định
+
+> Trạng thái: **đang dùng**. Mỗi quyết định Shan đã chốt ghi một dòng, mới nhất ở trên. Chi tiết nằm ở tài liệu được dẫn; file này chỉ để tra nhanh. Việc chưa chốt ở [open-questions.md](open-questions.md).
+
+Ngày theo giờ Việt Nam (UTC+7).
+
+| Ngày | Quyết định | Chi tiết |
+| :--- | :--- | :--- |
+| 05/12/2026 | Bỏ trục Support phụ giữa quân sư và nhân vật không định danh (trái quy tắc đơn vị không định danh không có Support) | [character-review.md](../design/character-review.md) |
+| 05/12/2026 | Bắt đầu M0: dựng khung Next.js theo cấu hình Cờ Lau, CI GitHub Actions | [roadmap.md](roadmap.md#m0--nền-móng) |
+| 05/12/2026 | Áp dụng rà soát nhân vật cho **cả 7 phần** (Phần I trước, Phần II–VII sửa xong hết rồi commit một lượt); kịch bản Support còn 101 hội thoại | [character-review.md](../design/character-review.md), [history-notes/](../design/history-notes/README.md) |
+| 05/12/2026 | Nhân vật lịch sử **không hư cấu**: đúng thời, đúng phe, đúng trận; giữ truyền thuyết phổ biến (Lê Lai, Yết Kiêu) có ghi chú “theo truyền thuyết”; lời thoại riêng được viết thêm nếu không mâu thuẫn với sử | [character-review.md](../design/character-review.md) |
+| 05/12/2026 | Thiết kế hình ảnh chi tiết **tạm hoãn**, Shan làm sau; M1–M4 dùng hình tạm vẽ bằng code | [art-direction.md](../design/art-direction.md) |
+| 05/12/2026 | Hình ảnh làm bằng **vẽ tay kết hợp prompt tạo ảnh** theo một khối phong cách chung; ảnh tạo bằng prompt luôn được chỉnh tay | [art-pipeline.md](../design/art-pipeline.md) |
+| 05/12/2026 | Phong cách đồ họa: 2D nhìn từ trên xuống, **“trang sách Sơn Hà Lục”** (nét mực, giấy dó, màu phẳng kiểu khắc gỗ) | [art-direction.md](../design/art-direction.md) |
+| 05/12/2026 | **Tài khoản riêng** của Sơn Hà Lục, database riêng; sau này chuyển sang tài khoản chung ShanVerse. Bản đầu lưu trên máy | [architecture.md](architecture.md#đã-chốt-thêm-05122026) |
+| 05/12/2026 | Công nghệ: **giống Cờ Lau**, gồm Next.js 16, React 19, Tailwind 4, PixiJS 8, TypeScript, pnpm, Vercel | [architecture.md](architecture.md#công-nghệ-shan-chốt-05122026) |
+| 05/12/2026 | Phần VII Ch.1–8 đối chiếu với *Đại Nam thực lục* tập 1 | [part-7-tay-son.md](../design/history-notes/part-7-tay-son.md) |
+| 04/12/2026 | Nhân vật chính xuyên suốt: **quân sư** do người chơi đặt tên, thuộc dòng họ giữ sách *Sơn Hà Lục*, mỗi phần một hậu duệ; không đổi kết cục lịch sử | GDD mục 4.0 |
+| 04/12/2026 | Đối chiếu cả 7 phần với nguồn sử; sửa các chỗ sai niên đại | [history-notes/](../design/history-notes/README.md) |
+| 04/12/2026 | Tách Hậu Lê và Tây Sơn thành **Phần VI và VII** → 7 phần, 84 chương | GDD mục 1 |
+| 04/12/2026 | Hằng số cân bằng **để sau** (M6); số hiện tại là số tạm | [combat-spec.md](combat-spec.md) |
+| 04/12/2026 | Nền tảng: **chỉ web, responsive** (máy tính, máy tính bảng, điện thoại) | [architecture.md](architecture.md) |
+| 04/12/2026 | Nhánh `main` và `develop`; commit thẳng trên `develop` bằng tên Shan, message tiếng Anh, không có dòng ghi công AI | [git-workflow.md](git-workflow.md), [AGENTS.md](../../AGENTS.md) |
+| 04/12/2026 | Tài liệu viết bằng tiếng Việt, giữ thuật ngữ kỹ thuật tiếng Anh | |

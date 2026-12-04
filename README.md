@@ -1,0 +1,53 @@
+# Sơn Hà Lục
+
+Series game **chiến thuật theo lượt (tactical RPG)** lấy bối cảnh lịch sử Việt Nam qua **7 phần triều đại**: Ngô, Đinh – Tiền Lê, Lý, Trần, Hồ, Hậu Lê, Tây Sơn. Mỗi phần gồm **12 chương** chia 3 giai đoạn, tổng cộng **84 chương**.
+
+Nền tảng phát hành: **web, responsive** (máy tính, máy tính bảng, điện thoại).
+
+Điểm nhấn gameplay: vòng khắc chế binh chủng & thủy quân, địa hình – thời tiết – thủy triều, **Sĩ khí**, **Lương thảo**, **Độ bền vũ khí**, lên cấp / thăng cấp binh chủng, hệ thống **Support (C → B → A)** và xoay tua nhân vật cùng chức năng.
+
+## Tài liệu
+
+### Thiết kế (nguồn gốc nội dung)
+
+| Tài liệu | Nội dung |
+| :--- | :--- |
+| [Game Design Document](docs/design/game-design-document.md) | Kiến trúc 7 phần, công thức chiến đấu, tài nguyên, nhân vật, đặc tả 84 chương |
+| [Kịch bản hội thoại Support](docs/design/support-dialogues.md) | 101 đoạn hội thoại Support C/B/A theo từng phần và giai đoạn, gồm 21 đoạn của trục Quân sư ↔ chủ tướng |
+| [Ghi chú đối chiếu lịch sử](docs/design/history-notes/README.md) | Đối chiếu từng phần với Toàn thư, Hoàng Lê nhất thống chí và Đại Nam thực lục |
+| [Định hướng đồ họa](docs/design/art-direction.md) | Phong cách “trang sách Sơn Hà Lục”: nét mực, giấy dó, màu phẳng |
+| [Quy trình hình ảnh](docs/design/art-pipeline.md) | Vẽ tay + prompt tạo ảnh: chia việc, khối phong cách chung, mẫu prompt, bước kiểm tra |
+
+### Triển khai
+
+| Tài liệu | Nội dung |
+| :--- | :--- |
+| [Lộ trình triển khai](docs/implementation/roadmap.md) | Các mốc từ MVP (Phần I) tới bản đầy đủ 7 phần |
+| [Kiến trúc kỹ thuật](docs/implementation/architecture.md) | Công nghệ (Next.js + React + PixiJS, giống Cờ Lau), cấu trúc module, vòng lặp lượt |
+| [Mô hình dữ liệu](docs/implementation/data-model.md) | Schema TypeScript/JSON cho đơn vị, vũ khí, địa hình, chương, nhiệm vụ, Support |
+| [Đặc tả cơ chế chiến đấu](docs/implementation/combat-spec.md) | Công thức, hằng số tạm tính, quy tắc Sĩ khí / Lương thảo / Độ bền |
+| [Quy trình nội dung](docs/implementation/content-pipeline.md) | Chuyển GDD & kịch bản thành dữ liệu game, kiểm kê nội dung |
+| [Quy trình Git & phát hành](docs/implementation/git-workflow.md) | Nhánh `main` / `develop`, quy ước commit, build & deploy |
+| [Đặc tả AI địch](docs/implementation/ai-spec.md) | Hành vi, chấm điểm nước đi, độ khó, cách AI hiểu thủy triều và mai phục |
+| [UI/UX & luồng màn hình](docs/implementation/ui-ux.md) | Bản đồ màn hình, luồng một lượt, dự báo giao tranh, hội thoại, cài đặt, tiếp cận |
+| [Quy trình test](docs/implementation/test-process.md) | Ba tầng kiểm tra, nơi đặt test, test cho mỗi chương, smoke test trình duyệt |
+| [Nhật ký quyết định](docs/implementation/decisions.md) | Những gì Shan đã chốt, mới nhất ở trên |
+| [Câu hỏi còn mở](docs/implementation/open-questions.md) | Việc chưa chốt và đề xuất hiện tại |
+
+Hướng dẫn cho AI làm việc trong repo: [AGENTS.md](AGENTS.md).
+
+## Trạng thái
+
+Dự án đang ở **M0 (Nền móng)**: tài liệu thiết kế đã có, khung project Next.js đã dựng. Mốc tiếp theo là lõi chiến đấu (M1), rồi bản chơi thử **Phần I – Nhà Ngô** (Chương 1 & Chương 6).
+
+## Chạy trên máy
+
+Cần Node 24 và pnpm 10.
+
+```bash
+pnpm install
+pnpm dev      # http://localhost:3000
+pnpm check    # lint, typecheck, knip, content:check, test
+pnpm build
+pnpm e2e      # smoke test Playwright (tự build bản production)
+```

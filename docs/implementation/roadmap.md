@@ -1,0 +1,106 @@
+# Lộ trình triển khai
+
+Lộ trình chia theo mốc (milestone). Mỗi mốc có **đầu ra kiểm chứng được** và **tiêu chí hoàn thành**. Thứ tự bám theo mục 6 của [GDD](../design/game-design-document.md#6-lộ-trình-triển-khai-tiếp-theo).
+
+## Tổng quan
+
+| Mốc | Tên | Phạm vi | Đầu ra chính |
+| :--- | :--- | :--- | :--- |
+| **M0** | Nền móng | Repo, tài liệu, khung dự án | Tài liệu triển khai, khung project chạy được, CI build |
+| **M1** | Lõi chiến đấu | Bàn cờ, di chuyển, giao tranh, công thức | Trận đấu thử trên bản đồ test, unit test công thức |
+| **M2** | MVP Phần I | Chương 1 & Chương 6 (Bạch Đằng) | Bản chơi thử 2 chương hoàn chỉnh, deploy web |
+| **M3** | Hệ thống tiến trình | EXP, Level Up, thăng cấp, Support, Prep Phase | Lưu/tải, hội thoại Support, xoay tua nhân vật |
+| **M4** | Trọn Phần I | 12 chương Nhà Ngô | Phần I chơi được từ đầu đến cuối |
+| **M5** | Mở rộng Phần II–VII | 72 chương còn lại | Mỗi phần là một bản phát hành nhỏ |
+| **M6** | Hoàn thiện | Cân bằng hằng số, âm thanh, đồ họa | Bản phát hành 1.0 |
+
+## M0 — Nền móng
+
+- [x] Tạo nhánh `main` và `develop`, quy ước commit (xem [git-workflow.md](git-workflow.md)).
+- [x] Đưa GDD và kịch bản Support vào `docs/design/`.
+- [x] Viết bộ tài liệu triển khai (`docs/implementation/`).
+- [x] Chốt nền tảng: **chỉ web, responsive**.
+- [x] Chốt công nghệ: **Next.js + React + Tailwind + PixiJS 8**, giống Cờ Lau (xem [architecture.md](architecture.md)).
+- [x] Khởi tạo project Next.js 16 + pnpm, theo cấu hình của Cờ Lau (ESLint chặn import vào `src/core`, knip, `node:test` qua tsx, Playwright). RNG có seed ở `src/core/rng.ts`.
+- [x] CI: `pnpm check` + build + smoke test trên mỗi push vào `develop`/`main` và mỗi PR (`.github/workflows/ci.yml`).
+- [ ] Nối Vercel (preview cho `develop`, production cho `main`): Shan làm trên tài khoản Vercel, region `sin1` đã đặt trong `vercel.json`.
+
+**Hoàn thành khi:** `pnpm check` và `pnpm build` chạy xanh trên CI, trang landing deploy được lên Vercel.
+
+## M1 — Lõi chiến đấu
+
+- [ ] Canvas co giãn theo màn hình, camera kéo/zoom, `InputAdapter` cho chuột/cảm ứng/bàn phím.
+- [ ] Lưới ô vuông, loại địa hình, chi phí di chuyển theo nhóm di chuyển (bộ, kỵ, thủy, bay/đặc biệt).
+- [ ] Tìm đường & vùng di chuyển (BFS/Dijkstra theo chi phí), vùng tấn công.
+- [ ] Vòng lặp lượt: Lượt ta → Lượt địch → (Lượt bên thứ ba) → sự kiện đầu lượt.
+- [ ] Giao tranh: Hit / Crit / BaseDmg / FinalDmg / Follow-up theo [combat-spec.md](combat-spec.md).
+- [ ] Vòng khắc chế (bộ binh, thủy quân, công sự).
+- [ ] Sĩ khí, Lương thảo, Độ bền vũ khí ở mức cơ bản.
+- [ ] AI địch cơ bản: tấn công mục tiêu tốt nhất trong tầm, giữ chốt, đứng yên chờ kích hoạt.
+- [x] Bộ RNG có seed để tái lập trận đấu và viết test (làm sớm ở M0).
+
+**Hoàn thành khi:** chơi được một trận test thắng/thua; công thức có unit test bao phủ các ca biên (clamp 5–100, Follow-up ngưỡng 4, Sĩ khí < 30 / ≥ 70).
+
+## M2 — MVP Phần I (Chương 1 & Chương 6)
+
+Chọn hai chương đối lập để kiểm chứng hệ thống:
+
+| Chương | Kiểm chứng |
+| :--- | :--- |
+| **Ch.1 – Khởi nghĩa từ Ái Châu** | Hướng dẫn cơ bản: di chuyển theo địa hình, tầm đánh, EXP, nhiệm vụ 4 tầng, giới hạn lượt |
+| **Ch.6 – Đại thắng Bạch Đằng** | Cơ chế khó nhất: chu kỳ thủy triều theo lượt, bãi cọc ngầm ẩn/lộ, thuyền nhẹ vs lâu thuyền, kỹ năng **Hiệu lệnh Bạch Đằng** |
+
+- [ ] Nhập chỉ số cơ sở & Growth Rates **tạm** cho đội hình khởi đầu (cân bằng làm ở M6): Quân sư (nhân vật người chơi), Ngô Quyền, Dương Tam Kha, Đinh Công Trứ, Thủy tướng ven sông, Nghĩa binh Ái Châu (+ boss Kiều Công Tiễn, Lưu Hoằng Tháo).
+- [ ] Dữ liệu 2 chương theo [data-model.md](data-model.md).
+- [ ] Hình tạm bằng code (khối màu, ký hiệu binh chủng) vì thiết kế hình ảnh để sau.
+- [ ] Giao diện bàn cờ + thanh trạng thái (Sĩ khí, Lương thảo, Độ bền, Support), responsive cho máy tính, máy tính bảng và điện thoại.
+- [ ] Màn hình đặt tên quân sư; điều kiện thua khi quân sư gục.
+- [ ] Màn hình mục tiêu chương, kết quả trận, hội thoại mở đầu/kết màn.
+- [ ] Deploy bản web để chơi thử, kiểm tra trên điện thoại thật (iOS Safari, Android Chrome).
+
+**Hoàn thành khi:** người chơi mới hoàn thành được cả 2 chương trên cả máy tính lẫn điện thoại mà không cần giải thích ngoài game; mọi nhiệm vụ phụ/thử thách đều có thể đạt được.
+
+## M3 — Hệ thống tiến trình
+
+- [ ] EXP (100 EXP = 1 cấp), Growth Rates, màn hình tăng chỉ số.
+- [ ] Thăng cấp binh chủng (mốc Lv.10 + điều kiện cốt truyện/vật phẩm).
+- [ ] Điểm Support, bậc C/B/A, hiệu ứng chỉ số khi đứng kề, mở hội thoại theo chương.
+- [ ] Prep Phase: chọn đội hình, xoay tua nhân vật cùng Archetype, trang bị, sửa vũ khí.
+- [ ] Lưu/tải tiến trình (giữa chương và giữa các phần), gồm báu vật gia truyền của quân sư chuyển sang phần sau.
+- [ ] Thư viện *Sơn Hà Lục*: mở trang ghi chú lịch sử sau mỗi chương.
+- [ ] Định dạng bản lưu JSON có `version`, tách khỏi tài khoản (để sau này chuyển lên server riêng, rồi sang tài khoản chung ShanVerse).
+
+## M4 — Trọn Phần I
+
+- [ ] Dữ liệu 12 chương + 14 đoạn hội thoại Support Phần I (11 + 3 của trục Quân sư ↔ Ngô Quyền).
+- [ ] Biến cố Cổ Loa: Tam Kha cướp ngôi, Trà Hương, quay giáo Từ Liêm, Hoa Lư năm 951 (chương 9–12); đổi phe theo chương (Tam Kha, Dương Cát Lợi, Đỗ Cảnh Thạc).
+- [ ] Cân bằng độ khó, playtest toàn phần.
+
+## Sau M4 — Tài khoản riêng & lưu đám mây
+
+- [ ] Tài khoản riêng của Sơn Hà Lục (khách bằng cookie đã ký, OAuth Google/GitHub, tên đăng nhập + mật khẩu), dựa theo cách làm của Cờ Lau, database Neon riêng.
+- [ ] Lưu bản lưu lên server; gắn bản lưu trên máy vào tài khoản khi đăng nhập lần đầu.
+- [ ] Ghi chú cho giai đoạn sau: chuyển sang tài khoản chung ShanVerse khi có.
+
+## M5 — Phần II đến VII
+
+Mỗi phần là một bản phát hành nhỏ, cơ chế mới đi kèm:
+
+| Phần | Cơ chế mới cần xây |
+| :--- | :--- |
+| II – Đinh – Tiền Lê | Sương mù / mưa (giảm tầm nhìn), núi đá vôi Hoa Lư, tuyển mộ sứ quân |
+| III – Lý | Đánh phủ đầu nhiều mặt trận, hải đảo ven bờ, phòng tuyến sông Như Nguyệt |
+| IV – Trần | Tiêu thổ (kế thanh dã) làm mất kho, cầu phao, đại bản doanh nhiều mũi |
+| V – Hồ | Công sự đá có HP, pháo/hỏa khí, tuyến tiếp tế bị chia cắt, màn rút lui |
+| VI – Hậu Lê | Khởi nghĩa từ rừng núi, phục kích đường đèo, vây thành, chặn viện binh |
+| VII – Tây Sơn | Hành quân thần tốc nhiều chặng, thủy chiến cửa sông, hỏa công, thành lũy liên hoàn |
+
+GDD và kịch bản Support đã tách xong Phần VI và VII, xem [content-pipeline.md](content-pipeline.md#tách-phần-vi-hậu-lê-và-phần-vii-tây-sơn).
+
+## M6 — Hoàn thiện
+
+- [ ] Chốt hằng số cân bằng (thay toàn bộ giá trị tạm trong [combat-spec.md](combat-spec.md)), các mức độ khó.
+- [ ] Âm thanh, nhạc, hiệu ứng, minh họa nhân vật.
+- [ ] Kiểm tra độ chính xác lịch sử & ghi chú nguồn.
+- [ ] Tối ưu hiệu năng trên điện thoại tầm trung (tải lần đầu, FPS, pin).
+- [ ] Bản địa hóa (tiếng Việt là ngôn ngữ gốc).
