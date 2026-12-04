@@ -6,7 +6,7 @@ Tài liệu trong `docs/design/` là **nguồn gốc** của nội dung. Quy tr�
 
 | Phần | Triều đại | Chương | Nhân vật chính (GDD 4.x) | Trục Support | Hội thoại Support (C / B / A) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| I | Nhà Ngô | 12 | 8 | 4 | 8 (3 / 3 / 2) |
+| I | Nhà Ngô | 12 | 8 (+ 2 không định danh) | 5 | 11 (5 / 5 / 1) |
 | II | Đinh – Tiền Lê | 12 | 7 | 5 | 11 (4 / 5 / 2) |
 | III | Lý | 12 | 6 (+ nhóm biên cương) | 4 | 8 (3 / 4 / 1) |
 | IV | Trần | 12 | 8 | 4 | 9 (3 / 4 / 2) |
@@ -14,7 +14,7 @@ Tài liệu trong `docs/design/` là **nguồn gốc** của nội dung. Quy tr�
 | VI | Hậu Lê | 12 | 9 | 5 | 15 (5 / 5 / 5) |
 | VII | Tây Sơn | 12 | 10 | 5 | 14 (5 / 5 / 4) |
 | Trục Quân sư | 7 phần | | 7 quân sư | 7 | 21 (7 / 7 / 7) |
-| **Tổng** | | **84** | | | **94** |
+| **Tổng** | | **84** | | | **97** |
 
 Mỗi chương trong GDD đã có đủ 6 trường (Bối cảnh, Bản đồ & Cơ chế, Nhiệm vụ, Luồng sự kiện, Xoay tua & Tài nguyên, Ghi chú hội thoại). Phần còn thiếu để dựng được chương:
 

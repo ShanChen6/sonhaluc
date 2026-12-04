@@ -17,10 +17,20 @@ Nguồn: Toàn thư, Ngoại kỷ, các năm Đinh Dậu [937] – Bính Dần [
   - 965: Xương Văn trúng tên mà chết, mở ra thời 12 sứ quân.
 - Thêm nhân vật **Phạm Lệnh Công** thay chỗ Kiều Công Tiễn trong đội hình.
 
-## Hư cấu có chủ ý
-- **Đỗ Cảnh Thạc** làm tiên phong cho Ngô Quyền từ năm 938. Toàn thư chỉ chép ông là chỉ huy sứ dưới quyền Dương Tam Kha, rồi thành sứ quân chiếm Đỗ Động Giang.
-- **Dương Tam Kha** là đồng minh ở Ch.1–8. Toàn thư gọi ông là gia thần của Ngô Quyền nên điều này hợp lý, nhưng vai trò cụ thể trong các trận là hư cấu.
+- **Rà soát nhân vật (05/12/2026, theo quy tắc “không hư cấu nhân vật lịch sử”):**
+  - **Đỗ Cảnh Thạc** không còn là tiên phong của Ngô Quyền năm 938. Ông trở về đúng vai: chỉ huy sứ của Dương Tam Kha, boss Ch.10 (cùng **Dương Cát Lợi**), theo Ngô Xương Văn quay quân ở Từ Liêm (Ch.11).
+  - **Lã Xử Bình** bị bỏ khỏi Phần I (Toàn thư không chép; sử liệu khác chỉ nhắc ông sau năm 965).
+  - Thêm **Đinh Công Trứ**: Toàn thư chép ông là nha tướng của Dương Đình Nghệ, quyền thứ sử Hoan Châu, theo về Ngô Vương và được giữ chức cũ, là cha Đinh Bộ Lĩnh.
+  - Boss Ch.6 mang tên **Lưu Hoằng Tháo**.
+  - **Ch.12** gắn với cuộc đánh Hoa Lư năm 951 (chuyện Đinh Liễn bị treo trên ngọn sào, hai vương đánh hơn một tháng không được rồi rút). Mục tiêu là giữ vây rồi rút quân, khớp với kết cục trong sử.
+  - **Ch.11** khớp lời Xương Văn ở Từ Liêm và việc tha chết cho Tam Kha (giáng làm Chương Dương Công).
+  - Kịch bản Support Phần I viết lại: Ngô Quyền ↔ Đinh Công Trứ, Ngô Quyền ↔ Dương Tam Kha (thêm bậc B về di chúc), Phạm Lệnh Công ↔ Ngô Xương Ngập, Ngô Xương Văn ↔ Đỗ Cảnh Thạc, Ngô Xương Văn ↔ Ngô Xương Ngập (xưng hô đúng: Xương Ngập là anh).
 
-## Chưa đối chiếu
-- **Lã Xử Bình** và **Thủy tướng ven sông** không có trong Toàn thư.
-- Chi tiết “vượt đèo” (Ch.2) và “bến sông” (Ch.3) trên đường ra Đại La không được ghi chép.
+## Suy diễn còn lại (ghi rõ trong GDD)
+- **Đinh Công Trứ** dự các trận năm 938: Toàn thư chỉ chép ông theo về Ngô Vương, không chép trận nào. Việc ông rời đội hình sau Ch.8 để về giữ Hoan Châu khớp với “vẫn được giữ chức cũ”.
+- **Dương Tam Kha** trong từng trận năm 938: Toàn thư chỉ gọi ông là gia thần; vai trò cụ thể là suy diễn.
+- Lời thoại riêng trong Support là viết thêm, không tạo sự kiện mới.
+
+## Không định danh
+- **Thủy tướng ven sông**, **Nghĩa binh Ái Châu**: lính thường, không có Support.
+- Ch.1–3 và Ch.7: đối thủ là chỉ huy đồn, bến vô danh, vì Toàn thư không chép các trận này.

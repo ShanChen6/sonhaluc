@@ -16,7 +16,7 @@ Quân sư (nhân vật người chơi) là nhân vật hư cấu có chủ ý v�
 
 ---
 
-## Phần I – Ngô (938–965)
+## Phần I – Ngô (938–965) — **đã áp dụng 05/12/2026**
 
 | Vai trò | Nhân vật | Hiện trạng GDD | Nguồn nói gì | Đề xuất |
 | :--- | :--- | :--- | :--- | :--- |

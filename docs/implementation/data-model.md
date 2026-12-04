@@ -63,7 +63,7 @@ interface AvatarState {               // lưu trong save, đi qua các phần
 
 Điều kiện thua mặc định của mọi chương gồm `{ type: "protect-unit", unitId: "quan-su-pN" }` bên cạnh điều kiện bảo vệ chủ tướng.
 
-**Xoay tua (Prep Phase):** các nhân vật chung `rotationGroup` thay thế được cho nhau. Ví dụ Phần I: `la-xu-binh` ↔ `thuy-tuong-ven-song`.
+**Xoay tua (Prep Phase):** các nhân vật chung `rotationGroup` thay thế được cho nhau. Ví dụ Phần I: `thuy-tuong-ven-song` ↔ `nghia-binh-ai-chau` (hai đơn vị không định danh).
 
 ## Vũ khí & khắc chế
 
@@ -200,8 +200,8 @@ Ví dụ Chương 1, Phần I (rút gọn):
         { "type": "defeat-unit", "unitId": "p1-ch01-boss" } ] } },
     "defeat": [{ "type": "defeat-unit", "unitId": "ngo-quyen" }],
     "secondary": [{ "id": "chests", "text": "Thu gom 2 rương tiếp tế", "condition": { "type": "collect", "itemTag": "supply-chest", "count": 2 } }],
-    "character": [{ "id": "dct-first", "text": "Đỗ Cảnh Thạc mở giao tranh ở lượt 1",
-      "condition": { "type": "unit-action", "unitId": "do-canh-thac", "action": "initiate-combat", "detail": "turn:1" } }],
+    "character": [{ "id": "dtk-hold", "text": "Dương Tam Kha giữ ô gò đất 2 lượt",
+      "condition": { "type": "unit-action", "unitId": "duong-tam-kha", "action": "stand-on", "detail": "mound:2" } }],
     "mastery": [{ "id": "fast", "text": "≤ 8 lượt, Sĩ khí ≥ 65",
       "condition": { "type": "all", "of": [
         { "type": "turns-at-most", "value": 8 },
@@ -214,7 +214,7 @@ Ví dụ Chương 1, Phần I (rút gọn):
 
 ```ts
 interface SupportPair {
-  id: string;                          // "ngo-quyen--do-canh-thac"
+  id: string;                          // "ngo-quyen--dinh-cong-tru"
   units: [string, string];
   axis: string;                        // "Trục xung phong – mở đường & giữ nhịp đội hình"
   pointsPerRank: { C: number; B: number; A: number };
@@ -231,7 +231,7 @@ interface SupportConversation {
 }
 ```
 
-Một cặp có thể có hội thoại ở nhiều giai đoạn khác nhau (ví dụ *Ngô Quyền ↔ Đỗ Cảnh Thạc*: C, B ở Giai đoạn 1 và B, A ở Giai đoạn 2), nên `conversations` là mảng, không phải map theo bậc.
+Một cặp có thể có hội thoại ở nhiều giai đoạn khác nhau (ví dụ *Ngô Quyền ↔ Đinh Công Trứ*: C, B ở Giai đoạn 1 và A ở Giai đoạn 2), nên `conversations` là mảng, không phải map theo bậc.
 
 ## Trạng thái trận đấu (runtime)
 

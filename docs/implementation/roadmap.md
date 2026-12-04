@@ -49,7 +49,7 @@ Chọn hai chương đối lập để kiểm chứng hệ thống:
 | **Ch.1 – Khởi nghĩa từ Ái Châu** | Hướng dẫn cơ bản: di chuyển theo địa hình, tầm đánh, EXP, nhiệm vụ 4 tầng, giới hạn lượt |
 | **Ch.6 – Đại thắng Bạch Đằng** | Cơ chế khó nhất: chu kỳ thủy triều theo lượt, bãi cọc ngầm ẩn/lộ, thuyền nhẹ vs lâu thuyền, kỹ năng **Hiệu lệnh Bạch Đằng** |
 
-- [ ] Nhập chỉ số cơ sở & Growth Rates **tạm** cho đội hình khởi đầu (cân bằng làm ở M6): Quân sư (nhân vật người chơi), Ngô Quyền, Đỗ Cảnh Thạc, Lã Xử Bình, Dương Tam Kha (+ Kiều Công Tiễn, Thủy tướng ven sông).
+- [ ] Nhập chỉ số cơ sở & Growth Rates **tạm** cho đội hình khởi đầu (cân bằng làm ở M6): Quân sư (nhân vật người chơi), Ngô Quyền, Dương Tam Kha, Đinh Công Trứ, Thủy tướng ven sông, Nghĩa binh Ái Châu (+ boss Kiều Công Tiễn, Lưu Hoằng Tháo).
 - [ ] Dữ liệu 2 chương theo [data-model.md](data-model.md).
 - [ ] Hình tạm bằng code (khối màu, ký hiệu binh chủng) vì thiết kế hình ảnh để sau.
 - [ ] Giao diện bàn cờ + thanh trạng thái (Sĩ khí, Lương thảo, Độ bền, Support), responsive cho máy tính, máy tính bảng và điện thoại.
@@ -71,8 +71,8 @@ Chọn hai chương đối lập để kiểm chứng hệ thống:
 
 ## M4 — Trọn Phần I
 
-- [ ] Dữ liệu 12 chương + 11 đoạn hội thoại Support Phần I (8 + 3 của trục Quân sư ↔ Ngô Quyền).
-- [ ] Biến cố Cổ Loa & lựa chọn lập trường Ngô Xương Văn / Ngô Xương Ngập (chương 9–12).
+- [ ] Dữ liệu 12 chương + 14 đoạn hội thoại Support Phần I (11 + 3 của trục Quân sư ↔ Ngô Quyền).
+- [ ] Biến cố Cổ Loa: Tam Kha cướp ngôi, Trà Hương, quay giáo Từ Liêm, Hoa Lư năm 951 (chương 9–12); đổi phe theo chương (Tam Kha, Dương Cát Lợi, Đỗ Cảnh Thạc).
 - [ ] Cân bằng độ khó, playtest toàn phần.
 
 ## Sau M4 — Tài khoản riêng & lưu đám mây

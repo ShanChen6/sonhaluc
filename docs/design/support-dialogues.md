@@ -8,29 +8,24 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 
 ### Giai đoạn 1: Chương 1–4 — Tập hợp & Hạ thành Đại La
 
-#### 1. Ngô Quyền ↔ Đỗ Cảnh Thạc *(Trục xung phong – mở đường & giữ nhịp đội hình)*
+#### 1. Ngô Quyền ↔ Đinh Công Trứ *(Trục hai nha tướng cũ của Dương Đình Nghệ)*
 
-##### Support C — Chương 1–2: Khởi nghĩa từ Ái Châu & Vượt đèo
-* **Bối cảnh:** Bên bếp lửa trại vùng đèo dốc trên đường tập hợp nghĩa quân.
-* **Đỗ Cảnh Thạc:** Ngọn giáo của ta đã rỉ sương từ đầu đèo.
-* **Đỗ Cảnh Thạc:** Nếu cứ dò đường từng bước thế này, e rằng chưa tới Đại La thì quân đã mỏi chân.
-* **Ngô Quyền:** Đường đèo trơn trượt, một bước hụt là gãy đội hình.
-* **Ngô Quyền:** Cậu xung phong đi đầu là tốt, nhưng phải giữ nhịp để hậu quân và lương thảo theo kịp.
-* **Đỗ Cảnh Thạc:** Hậu quân chậm thì ta mở đường trước, dọn sạch chốt gác rồi cắm cờ chờ.
-* **Đỗ Cảnh Thạc:** Chỉ cần lệnh của anh rõ ràng, tôi không ngại đi đầu.
-* **Ngô Quyền:** Tốt.
-* **Ngô Quyền:** Nhớ giữ sức cho trận lớn phía trước—đường còn dài.
+##### Support C — Chương 1–2: Người từ Hoan Châu
+* **Bối cảnh:** Đinh Công Trứ, quyền thứ sử Hoan Châu, đem quân ra hội với Ngô Quyền trên đường từ Ái Châu ra Bắc.
+* **Đinh Công Trứ:** Ta với ông cùng làm nha tướng dưới trướng Dương công. Công Tiễn cũng vậy. Một người trong ba ta đã giết chủ.
+* **Ngô Quyền:** Vì thế ta phải là người đòi lại món nợ ấy. Ông chịu theo ta chứ?
+* **Đinh Công Trứ:** Ta theo vì Dương công. Nhưng ông cũng nên biết: Hoan Châu còn trống, ta không thể ở lại lâu.
+* **Ngô Quyền:** Ta chỉ cần ông đến lúc vào được Đại La. Sau đó, Hoan Châu vẫn là của ông giữ.
+* **Đinh Công Trứ:** Một lời hứa rõ ràng. Tốt, ta không ưa người hứa mập mờ.
 
-##### Support B — Chương 3–4: Bến sông & Công hạ thành Đại La
-* **Bối cảnh:** Sau giao tranh ở bến sông, toàn quân chuẩn bị áp sát vòng lũy thành Đại La.
-* **Đỗ Cảnh Thạc:** Bến sông vừa qua nước xiết, thuyền nhẹ lách rất gọn.
-* **Đỗ Cảnh Thạc:** Nhưng trước thành Đại La, chỉ dựa vào tốc độ thì chưa đủ phá lũy.
-* **Ngô Quyền:** Thành cao hào sâu, đánh vội sẽ hao binh.
-* **Ngô Quyền:** Ta cần mồi nhử và sức ép đồng loạt để phá thế thủ của chúng.
-* **Đỗ Cảnh Thạc:** Vậy giao mũi đột kích mở cửa cho tôi.
-* **Đỗ Cảnh Thạc:** Anh giữ nhịp trung quân và cánh thủy bộ, đừng để địch kịp trở tay.
-* **Ngô Quyền:** Đồng ý.
-* **Ngô Quyền:** Khi hiệu lệnh nổi lên, tiến thẳng không do dự.
+##### Support B — Chương 3–4: Đứa con ở nhà
+* **Bối cảnh:** Đêm trước trận Đại La, Đinh Công Trứ ngồi khắc một con trâu gỗ nhỏ bên lửa trại.
+* **Ngô Quyền:** Ông khắc cho ai vậy?
+* **Đinh Công Trứ:** Cho thằng con ở nhà, tên là Bộ Lĩnh. Nó chưa lớn, suốt ngày theo lũ trẻ chăn trâu, cầm bông lau làm cờ.
+* **Ngô Quyền:** Cờ lau à? Đứa trẻ ấy có chí đấy.
+* **Đinh Công Trứ:** Có chí thì cũng phải sống đến lúc lớn đã. Ông đánh trận này cho nhanh, để ta còn về kịp nhìn nó lớn.
+* **Ngô Quyền:** Ta hứa sẽ không để ông chết ở Đại La.
+* **Đinh Công Trứ:** Đừng hứa điều ông không giữ được. Chỉ cần ông đánh đúng.
 
 #### 2. Ngô Quyền ↔ Dương Tam Kha *(Trục gia thần – lòng tin & mầm tham vọng)*
 
@@ -49,56 +44,90 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 
 ### Giai đoạn 2: Chương 5–8 — Bạch Đằng & Dựng triều Ngô
 
-#### 1. Ngô Quyền ↔ Đỗ Cảnh Thạc *(Trục chiến hữu – từ trận thủy chiến đến nền tự chủ)*
+#### 1. Ngô Quyền ↔ Đinh Công Trứ *(Trục hai nha tướng cũ của Dương Đình Nghệ)*
 
-##### Support B — Chương 5: Chuẩn bị thế trận cửa sông
-* **Bối cảnh:** Ven cửa sông trước khi bước vào trận quyết chiến trên mặt nước.
-* **Ngô Quyền:** Thủy triều lên xuống có lúc, thế trận cũng phải tính theo từng con nước.
-* **Ngô Quyền:** Cậu dẫn mũi tiên phong, nhớ dụ đúng luồng, đừng ham đuổi sâu khi nước chưa đổi chiều.
-* **Đỗ Cảnh Thạc:** Ngọn giáo này đã quen đánh trực diện, nhưng nghe anh dặn thì tôi sẽ kiềm nhịp.
-* **Đỗ Cảnh Thạc:** Chỉ cần địch lọt vào tầm vây, tôi sẽ là người đầu tiên xé đội hình chúng.
-* **Ngô Quyền:** Giữ vững đội ngũ, chờ hiệu lệnh đồng loạt.
+##### Support A — Chương 6–8: Lời từ biệt ở Loa Thành
+* **Bối cảnh:** Sau lễ xưng vương ở Loa Thành, Đinh Công Trứ vào chào Ngô Vương để về lại Hoan Châu.
+* **Ngô Quyền:** Ông không ở lại triều sao? Ta cần người như ông.
+* **Đinh Công Trứ:** Ngài đã giữ lời: Hoan Châu vẫn do ta giữ. Giờ đến lượt ta giữ lời với Hoan Châu.
+* **Ngô Quyền:** Vậy hãy giữ chức cũ, coi đất phía Nam cho ta.
+* **Đinh Công Trứ:** Xin vâng. Còn một việc: nếu một ngày ta không còn, mong ngài để mắt tới thằng Bộ Lĩnh.
+* **Ngô Quyền:** Đứa cầm cờ lau? Ta nhớ. Nếu nó có chí, đất này sẽ có chỗ cho nó.
+* **Đinh Công Trứ:** Có chí thì nó tự tìm chỗ. Ta chỉ mong nó đừng đứng nhầm phía.
 
-##### Support A — Chương 6–8: Thủy triều Bạch Đằng & Dựng nền tự chủ
-* **Bối cảnh:** Trên bờ sông Bạch Đằng sau khi thủy triều rút, nhìn ra bãi cọc và mặt nước lặng dần.
-* **Đỗ Cảnh Thạc:** Nước rút rồi, cọc gỗ đứng giữa bãi bùn như hàng rào sắt.
-* **Đỗ Cảnh Thạc:** Lúc thuyền lớn mắc cạn, tiếng hò reo vang khắp mặt sông—tôi chưa từng thấy trận nào dồn dập đến thế.
-* **Ngô Quyền:** Thắng được một trận trên sông mới là giữ được một nửa bờ cõi.
-* **Ngô Quyền:** Dựng triều ở Cổ Loa rồi, gánh nặng quản trị và giữ yên lòng dân còn nặng hơn cầm giáo xông pha.
-* **Đỗ Cảnh Thạc:** Dù đổi từ bến sông sang thành quách, cây giáo này vẫn đứng ở tuyến đầu cho anh.
-* **Đỗ Cảnh Thạc:** Chỉ cần còn người giữ kỷ cương, bờ cõi này sẽ không dễ lung lay.
-* **Ngô Quyền:** Có cậu kề vai từ ngày dựng cờ đến lúc dựng nước, ta yên tâm hơn nhiều.
-* **Ngô Quyền:** Giữ vững mũi nhọn ấy nhé, Cảnh Thạc.
+#### 2. Ngô Quyền ↔ Dương Tam Kha *(Trục gia thần – lòng tin & mầm tham vọng)*
+
+##### Support B — Chương 8: Lời gửi gắm
+* **Bối cảnh:** Ở Loa Thành, Ngô Vương đã lập Dương thị làm hoàng hậu; Dương Tam Kha được gọi vào hậu điện.
+* **Ngô Quyền:** Các con ta còn non. Nếu ta có mệnh hệ gì, ngươi sẽ là người đứng cạnh chúng.
+* **Dương Tam Kha:** Ngài còn khỏe, sao nói chuyện ấy?
+* **Ngô Quyền:** Người cầm quân phải tính trước ngày mình không cầm được nữa. Ta tin nhà họ Dương.
+* **Dương Tam Kha:** ...Tôi sẽ đứng cạnh các cậu ấy.
+* **Ngô Quyền:** Đứng cạnh, Tam Kha. Không phải đứng trước.
+* **Dương Tam Kha:** Tôi nhớ rồi.
 
 ---
 
 ### Giai đoạn 3: Chương 9–12 — Biến cố Cổ Loa & Khởi đầu phân tranh
 
-#### 1. Ngô Xương Văn ↔ Ngô Xương Ngập *(Trục huynh đệ nhà Ngô – rạn nứt, cát cứ & lời thề giữ dân)*
+#### 1. Phạm Lệnh Công ↔ Ngô Xương Ngập *(Trục người che giấu – dòng chính nhà Ngô)*
 
-##### Support C — Chương 9: Dư âm triều chính sau biến cố
-* **Bối cảnh:** Trong hành lang vắng của thành Cổ Loa khi tin tức biến động bắt đầu lan rộng.
-* **Ngô Xương Ngập:** Thành Cổ Loa tường cao hào rộng, nhưng lòng người dường như không còn yên như trước.
-* **Ngô Xương Văn:** Càng lúc gió đổi chiều, ta càng phải giữ cái đầu lạnh.
-* **Ngô Xương Ngập:** Anh nghĩ lời bàn ngoài triều kia có thật không, hay chỉ là lời đồn thổi?
-* **Ngô Xương Văn:** Dù thật hay giả, người đứng đầu không thể để hoài nghi làm loạn hàng ngũ.
+##### Support C — Chương 9–10: Khách lạ ở Trà Hương
+* **Bối cảnh:** Ngô Xương Ngập chạy về Nam Sách, gõ cửa nhà Phạm Lệnh Công ở Trà Hương lúc nửa đêm.
+* **Ngô Xương Ngập:** Ta là con trưởng của Ngô Vương. Bình Vương đã cướp ngôi, đang cho người tìm ta.
+* **Phạm Lệnh Công:** Tôi biết mặt cậu. Vào đi, đừng đứng ngoài sáng.
+* **Ngô Xương Ngập:** Ông không sợ sao? Che giấu ta là chống lại người đang ngồi trên ngai.
+* **Phạm Lệnh Công:** Người đang ngồi trên ngai là gia thần của cha cậu. Tôi chỉ biết một Ngô Vương.
+* **Ngô Xương Ngập:** Nếu họ đến thì sao?
+* **Phạm Lệnh Công:** Thì họ phải tìm được cậu trước đã.
 
-##### Support B — Chương 9–10: Sóng ngầm & Thế cờ đảo chiều
-* **Bối cảnh:** Trên vọng lâu nhìn ra mặt thành Cổ Loa lúc chiều xuống.
-* **Ngô Xương Ngập:** Thành Cổ Loa rộng lớn, nhưng lòng người trong triều dường như đang chia làm hai ngả.
-* **Ngô Xương Văn:** Càng lúc biến động, anh em càng không thể rời mắt khỏi nhau.
-* **Ngô Xương Văn:** Một bước lệch nhịp là cả cơ nghiệp chao đảo.
-* **Ngô Xương Ngập:** Nhưng nếu đường đi của hai ta không còn chung một hướng thì sao?
-* **Ngô Xương Văn:** Dù đứng ở đâu, hãy nhớ ta cùng mang dòng máu nhà Ngô.
-* **Ngô Xương Văn:** Đừng để thế cờ ngoài kia làm mờ lý trí.
+##### Support B — Chương 10: Động núi
+* **Bối cảnh:** Sau lần truy bắt thứ ba, Phạm Lệnh Công đưa Xương Ngập vào một động núi sau làng.
+* **Ngô Xương Ngập:** Ba lần rồi. Lần nào họ cũng đến sát cửa.
+* **Phạm Lệnh Công:** Và lần nào cũng về tay không. Lần này họ sẽ không tìm được lối vào đây.
+* **Ngô Xương Ngập:** Ông đã liều cả nhà vì ta. Ta lấy gì đền đáp?
+* **Phạm Lệnh Công:** Đừng đền tôi. Ngày nào cậu ra khỏi động này, hãy làm một người con xứng với cha.
+* **Ngô Xương Ngập:** Ta hứa.
+* **Phạm Lệnh Công:** Hứa thì dễ. Ngồi trên ngai rồi mới khó.
 
-##### Support A — Chương 11–12: Cát cứ & Khúc vĩ thanh
-* **Bối cảnh:** Bên bến thành trước khi mỗi người bước vào ngã rẽ của thời cuộc cát cứ.
-* **Ngô Xương Ngập:** Sau bao biến cố, mỗi người một phương, tiếng trống trận xưa nghe xa xôi quá.
-* **Ngô Xương Văn:** Đất nước vẫn cần những người biết giữ gìn nền tự chủ mà cha ông đã đổ máu gây dựng.
-* **Ngô Xương Ngập:** Vậy ta giữ lời hẹn này: dù thế sự đổi thay, vẫn bảo vệ những người dân vô tội dưới cờ.
-* **Ngô Xương Văn:** Đồng ý.
-* **Ngô Xương Văn:** Đây là lời thề cuối cùng của hai anh em giữa cơn sóng lớn.
+#### 2. Ngô Xương Văn ↔ Đỗ Cảnh Thạc *(Trục quay giáo ở Từ Liêm)*
+
+##### Support C — Chương 11: Đến Từ Liêm
+* **Bối cảnh:** Năm 950, đạo quân Bình Vương sai đi đánh hai thôn Đường, Nguyễn dừng chân ở Từ Liêm. Xương Văn gọi riêng hai sứ họ Dương, họ Đỗ.
+* **Ngô Xương Văn:** Ông từng ba lần đi bắt anh ta ở Trà Hương. Giờ lại đi đánh những thôn không có tội. Ông thấy việc ấy có đúng không?
+* **Đỗ Cảnh Thạc:** Tôi là chỉ huy sứ. Có lệnh thì đi.
+* **Ngô Xương Văn:** Đức của tiên vương ta thấm khắp lòng dân. Bình Vương cướp ngôi của anh em ta, nay lại bắt các ông đánh dân. Nếu họ không phục thì sao?
+* **Đỗ Cảnh Thạc:** ...Thì quân ta mỏi, dân thì oán.
+* **Ngô Xương Văn:** Ta muốn quay quân về đánh úp Bình Vương, khôi phục cơ nghiệp của cha. Có nên chăng?
+* **Đỗ Cảnh Thạc:** Nên lắm. Lần này, tôi theo lệnh của ông.
+
+##### Support B — Chương 12: Hào trưởng các nơi
+* **Bối cảnh:** Năm 954, Thiên Sách Vương mất, Nam Tấn Vương một mình giữ ngôi. Đỗ Cảnh Thạc vào bẩm việc quân.
+* **Ngô Xương Văn:** Anh ta mất rồi. Từ nay mọi việc đều đổ lên vai ta.
+* **Đỗ Cảnh Thạc:** Các hào trưởng ở các nơi đều đang nhìn xem ngài giữ nổi không.
+* **Ngô Xương Văn:** Năm ấy ở Từ Liêm, ông đã quay giáo vì ta. Bây giờ ông cũng đang nhìn sao?
+* **Đỗ Cảnh Thạc:** Năm ấy tôi quay giáo vì thấy đúng. Ngài cứ làm điều đúng, tôi không cần nhìn.
+* **Ngô Xương Văn:** Ông trả lời khéo quá.
+* **Đỗ Cảnh Thạc:** Thời này, người không khéo thì không giữ được đầu.
+
+#### 3. Ngô Xương Văn ↔ Ngô Xương Ngập *(Trục hai vương cùng trị)*
+
+##### Support C — Chương 12: Đón anh về Kinh sư
+* **Bối cảnh:** Năm 951, sau khi truất Dương Tam Kha, Xương Văn sai người đón anh từ Trà Hương về Loa Thành.
+* **Ngô Xương Văn:** Anh về rồi. Ngai này vốn là của anh, em chỉ giữ hộ.
+* **Ngô Xương Ngập:** Em đã đánh đổ Tam Kha. Anh thì chỉ trốn trong động núi.
+* **Ngô Xương Văn:** Anh là con trưởng. Ta cùng trông coi việc nước.
+* **Ngô Xương Ngập:** Vậy anh cũng xưng vương. Em là Nam Tấn Vương, anh là Thiên Sách Vương.
+* **Ngô Xương Văn:** ...Được. Miễn là anh em mình chung một lòng.
+
+##### Support B — Chương 12: Đứa trẻ trên ngọn sào
+* **Bối cảnh:** Sau hơn một tháng đánh Hoa Lư không nổi, hai vương rút quân, mang theo Đinh Liễn, con tin của Đinh Bộ Lĩnh.
+* **Ngô Xương Ngập:** Treo con nó lên mà nó vẫn sai người bắn. Thằng Bộ Lĩnh không phải người thường.
+* **Ngô Xương Văn:** Ta đã bảo đừng treo đứa trẻ. Đánh nhau là việc của người lớn.
+* **Ngô Xương Ngập:** Em mềm lòng quá. Từ nay việc triều chính để anh lo.
+* **Ngô Xương Văn:** Anh lo hết thì em còn làm vua làm gì?
+* **Ngô Xương Ngập:** Làm em của anh.
+* **Ngô Xương Văn:** ...Vậy đừng giết đứa trẻ. Giữ nó lại, nuôi cho tử tế. Ít nhất việc ấy, để em quyết.
 
 ---
 
