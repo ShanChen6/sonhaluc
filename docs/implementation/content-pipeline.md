@@ -1,0 +1,66 @@
+# Quy trình nội dung
+
+Tài liệu trong `docs/design/` là **nguồn gốc** của nội dung. Quy trình dưới đây chuyển chúng thành dữ liệu game trong `content/` theo [data-model.md](data-model.md).
+
+## Kiểm kê nội dung
+
+| Phần | Triều đại | Chương | Nhân vật chính (GDD 4.x) | Trục Support | Hội thoại Support (C / B / A) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| I | Nhà Ngô | 12 | 8 | 4 | 8 (3 / 3 / 2) |
+| II | Đinh – Tiền Lê | 12 | 7 | 5 | 11 (4 / 5 / 2) |
+| III | Lý | 12 | 6 (+ nhóm biên cương) | 4 | 8 (3 / 4 / 1) |
+| IV | Trần | 12 | 8 | 4 | 9 (3 / 4 / 2) |
+| V | Hồ | 12 | 7 | 4 | 8 (4 / 3 / 1) |
+| VI | Hậu Lê / Tây Sơn | 12 | 6 | 4 | 9 (3 / 4 / 2) |
+| **Tổng** | | **72** | | | **53** |
+
+Mỗi chương trong GDD đã có đủ 6 trường (Bối cảnh, Bản đồ & Cơ chế, Nhiệm vụ, Luồng sự kiện, Xoay tua & Tài nguyên, Ghi chú hội thoại). Phần còn thiếu để dựng được chương:
+
+- Bản đồ (lưới ô, vị trí địa hình, điểm triển khai, vị trí địch).
+- Chỉ số và trang bị của địch, hành vi AI.
+- Lượt xuất hiện viện binh cụ thể (GDD đôi khi chỉ ghi “giữa trận”).
+- Hội thoại cốt truyện mở đầu/kết màn (GDD chỉ ghi điểm nhấn).
+
+## Từ GDD sang JSON chương
+
+| Trường GDD | Trường dữ liệu | Ghi chú |
+| :--- | :--- | :--- |
+| Bối cảnh & Thời điểm | `context` | Giữ nguyên văn |
+| Bản đồ & Cơ chế đặc thù | `map.file`, `map.environment` | Vẽ bản đồ trên Tiled; cơ chế thành `TideCycle` / `WeatherRule` |
+| Nhiệm vụ *Chính / Phụ / Nhân vật / Thử thách* | `objectives.primary / secondary / character / mastery` | Mỗi câu chuyển thành một `Condition` |
+| Luồng sự kiện & Nhịp lượt | `events[]` | “Lượt 3–4 xuất hiện viện binh” → `{ turn: 3, type: "reinforce", … }` |
+| Gợi ý xoay tua & Tài nguyên | `deployment.hints`, `startingSupply` | |
+| Ghi chú hội thoại / Support | `dialogues` | Liên kết tới `SupportConversation` mở trong chương |
+
+## Từ kịch bản Support sang JSON
+
+Kịch bản có cấu trúc đều, có thể **chuyển tự động** bằng script:
+
+```
+## Phần <số La Mã>: <triều đại>                    → part
+### Giai đoạn <n>: Chương a–b — <tên>               → stage
+#### <k>. <Nhân vật A> ↔ <Nhân vật B> *(<trục>)*    → SupportPair.units, axis
+##### Support <C|B|A> — Chương x–y: <tiêu đề>       → SupportConversation.rank, chapterRange, title
+* **Bối cảnh:** …                                    → setting
+* **<Tên>:** <lời thoại>                             → lines[]
+```
+
+Script `tools/parse-support.ts` (sẽ viết ở M3) sẽ:
+1. Đọc `docs/design/support-dialogues.md`.
+2. Ánh xạ tên nhân vật sang `UnitDef.id` qua bảng `content/units/aliases.json` (ví dụ “Chủ tướng” ở Phần VI là nhân vật đại diện).
+3. Báo lỗi nếu người nói không thuộc cặp, hoặc `chapterRange` nằm ngoài 1–12.
+4. Ghi `content/dialogues/support/part-<n>.json`.
+
+## Quy tắc chỉnh sửa
+
+- Sửa **thiết kế** (luật, nhân vật, cốt truyện): sửa file trong `docs/design/` trước, sau đó cập nhật dữ liệu.
+- Sửa **cân bằng** (chỉ số, hằng số): sửa trực tiếp `content/`, ghi lý do trong commit.
+- Hội thoại Support: sửa trong `docs/design/support-dialogues.md` rồi chạy lại script, không sửa tay file JSON sinh ra.
+
+## Nhân vật đại diện
+
+Một số phần dùng nhân vật không định danh lịch sử cụ thể (*Công binh trưởng*, *Chỉ huy tiền tuyến*, *Quan văn cải cách viên*, *Chủ tướng*, *Mưu sĩ chiến lược*, *Nghĩa sĩ / Dân binh*…). Trong dữ liệu đặt `isHistorical: false` và dùng `id` theo vai trò (`p5-cong-binh-truong`). Phần VI liệt kê nhiều tên lịch sử khả dĩ cho cùng một vai (Lê Lợi / Nguyễn Huệ…), cần chốt hướng đi trước khi dựng Phần VI.
+
+## Kiểm tra lịch sử
+
+Mỗi chương nên có ghi chú nguồn tham khảo trong `docs/design/history-notes/` (tạo khi bắt đầu dựng từng phần), đặc biệt với các biến cố cung đình và nhân vật có tranh luận sử học.

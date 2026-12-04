@@ -1,0 +1,114 @@
+# Đặc tả cơ chế chiến đấu
+
+Chuyển công thức trong [GDD mục 2](../design/game-design-document.md#2-cơ-chế-chiến-đấu-công-thức--tài-nguyên-cốt-lõi) thành quy tắc có thể lập trình. Các **hằng số mặc định** dưới đây là giá trị khởi điểm cho prototype và sẽ được điều chỉnh qua playtest; tất cả nằm trong `content/rules/constants.json`.
+
+## Thứ tự giải quyết một lượt giao tranh
+
+1. Tính dự báo (forecast) cho cả hai bên: Hit, Crit, FinalDmg, số đòn.
+2. Bên tấn công đánh đòn 1.
+3. Bên phòng thủ phản đòn nếu còn sống và mục tiêu trong tầm.
+4. Follow-up của bên có `SPD - EnemySPD >= 4` (tối đa 1 đòn thêm mỗi bên).
+5. Trừ Độ bền vũ khí cho mỗi đòn **đã ra tay** (kể cả trượt).
+6. Cập nhật EXP, Sĩ khí, điểm Support, kiểm tra nhiệm vụ.
+
+## Công thức
+
+```
+BaseDmg   = max(0, (ATK + WeaponMight + TerrainBonus + TriangleBonus) - (DefOrRes + CoverBonus))
+FinalDmg  = round(BaseDmg × MoraleMult × CritMult × SpecialMult)
+HitChance = clamp(BaseHit + DEX×2 + SupportHit - (EnemyAvoid + TerrainAvoid + SupportAvoid), 5, 100)
+CritChance= clamp(BaseCrit + SkillCrit + SupportCrit - EnemyCritAvoid, 0, 100)
+FollowUp  = (SPD - EnemySPD >= 4) && !heavyTerrain && !moraleBroken
+```
+
+| Biến | Nguồn | Mặc định |
+| :--- | :--- | :--- |
+| `DefOrRes` | `def` với đòn vật lý, `res` với hỏa công/mưu lược | — |
+| `BaseHit` | `weapon.hit` | — |
+| `EnemyAvoid` | `SPD × 2 + LCK` | — |
+| `EnemyCritAvoid` | `LCK` | — |
+| `CritMult` | 1 nếu không chí mạng | `3` khi chí mạng |
+| `SpecialMult` | Kỹ năng, `effectiveAgainst` | `1`; hiệu quả đặc biệt `1.5` |
+| `round` | Làm tròn | Làm tròn nửa lên (`Math.round`) |
+
+## Vòng khắc chế
+
+`TriangleBonus` áp dụng cho sát thương; đồng thời cộng/trừ Hit.
+
+| Bên lợi thế | Bên bất lợi | Sát thương | Hit |
+| :--- | :--- | :--- | :--- |
+| Trường giáo / Thương | Kỵ binh / Xung kích nhanh | `+1` | `+15` |
+| Kỵ binh / Xung kích nhanh | Đao / Phủ việt / Cận vệ nặng | `+1` | `+15` |
+| Đao / Phủ việt | Trường giáo / Thương | `+1` | `+15` |
+| Thuyền nhẹ / Thủy kích | Thuyền vận tải | `+1` | `+15` |
+| Thuyền vận tải | Chiến thuyền lớn / Pháo thuyền | `+1` | `+15` |
+| Chiến thuyền lớn | Thuyền nhẹ | `+1` | `+15` |
+
+Bên bất lợi nhận giá trị âm tương ứng.
+
+**Ngoại lệ:**
+- Cung/Nỏ ngoài vòng: không có khắc chế nhưng chịu `-20 Hit` và không phản đòn khi bị áp sát ở ô `forest` / `swamp` / đường hẹp.
+- Thuyền nhẹ **mất** lợi thế trước Chiến thuyền lớn khi đứng trên ô cọc ngầm bị lộ hoặc trúng hỏa công (đúng ghi chú “khi bị bắt bài” trong GDD).
+- Đòn công sự (`siege`, `firearm`) nhân `SpecialMult = 1.5` lên ô `fortification`, đổi lại `durabilityCostPerUse = 2`.
+
+## Sĩ khí (Morale, 0–100)
+
+Mỗi phe có một chỉ số Sĩ khí chung.
+
+| Sự kiện | Thay đổi mặc định |
+| :--- | :--- |
+| Hạ chỉ huy địch | `+10` |
+| Chiếm mục tiêu then chốt | `+8` |
+| Kích hoạt hiệu lệnh / lên bậc Support | `+5` |
+| Hạ một đơn vị địch thường | `+2` |
+| Đơn vị chủ chốt (lord, nhân vật lịch sử) gục | `-15` |
+| Mất kho / tuyến tiếp tế | `-10` |
+| Công sự trọng yếu bị phá | `-8` |
+| Đơn vị thường gục | `-4` |
+
+| Ngưỡng | Hiệu ứng | `MoraleMult` |
+| :--- | :--- | :--- |
+| `< 30` | Suy kiệt: `-10 Hit`, không Follow-up, có nguy cơ vỡ trận (đơn vị thường tự rút) | `0.9` |
+| `30–69` | Bình thường | `1.0` |
+| `>= 70` | Hưng phấn: mở đòn phối hợp | `1.1` |
+
+## Lương thảo (Supply)
+
+- Đầu mỗi lượt của phe: `cost = Σ unit.upkeep × terrain.supplyCostMult`.
+- `upkeep` mặc định: bộ binh `1`, kỵ / bộ binh nặng `2`, thủy quân `2`, công binh/pháo `3`.
+- `supplyCostMult`: đường thường `1`, đèo dốc / đường dài `1.5`, vùng tiêu thổ `2`.
+- Khi `supply = 0`: mỗi lượt toàn quân `-1` ATK/DEF (cộng dồn tối đa `-3`) và Sĩ khí `-5`, cho tới khi tiếp tế hoặc chiếm kho / bến đò.
+- Thử thách “tiêu hao ít hơn N Lương thảo” đọc từ `supplyUsed`.
+
+## Độ bền vũ khí
+
+- Mỗi đòn đã ra tay: `durability -= durabilityCostPerUse`.
+- Khi `durability = 0`: vũ khí **gãy** — `might` và `hit` giảm 50%, không thể Crit, cho tới khi sửa (Prep Phase, vật liệu rèn) hoặc đổi vũ khí dự phòng.
+- Sửa vũ khí tiêu tốn *Vật liệu rèn* thu được từ nhiệm vụ phụ.
+
+## Support trên chiến trường
+
+Hiệu ứng khi hai nhân vật có liên kết đứng trong phạm vi `≤ 2` ô (cộng dồn tối đa 3 cặp):
+
+| Bậc | Hit | Avoid | Crit | Giảm sát thương nhận |
+| :--- | :--- | :--- | :--- | :--- |
+| C | `+5` | `+5` | `0` | `0` |
+| B | `+10` | `+10` | `+5` | `0` |
+| A | `+15` | `+15` | `+10` | `-1` |
+
+Điểm Support: `+1` mỗi lượt kết thúc đứng kề nhau, `+2` khi cùng tham gia một giao tranh (tấn công cùng mục tiêu hoặc hỗ trợ), `+3` khi cùng hoàn thành chương. Ngưỡng mặc định: C = `10`, B = `25`, A = `45`.
+
+## Lên cấp & thăng cấp
+
+- `100 EXP` → `+1 Level`. Mỗi chỉ số tăng 1 với xác suất `growthRate%`.
+- EXP mặc định: đánh trúng `10 + Δlevel`, hạ gục `30 + 2×Δlevel`, hồi phục/sửa chữa `12`, hoàn thành nhiệm vụ chương `20` cho đơn vị tham chiến (giới hạn `1–100`).
+- Thăng cấp khi đạt `minLevel` của `ClassDef.promotesTo` (mặc định `Lv.10`) và thỏa điều kiện cốt truyện / vật phẩm; nhận chênh lệch chỉ số nền giữa hai binh chủng.
+
+## Ca kiểm thử bắt buộc
+
+- `HitChance` không dưới `5` và không vượt `100`.
+- `BaseDmg` không âm.
+- Follow-up đúng ở `ΔSPD = 3` (không) và `ΔSPD = 4` (có).
+- Sĩ khí đúng ranh giới `29 / 30` và `69 / 70`.
+- Vũ khí ở `durability = 1` đánh xong thì gãy ở đòn tiếp theo.
+- Cùng seed RNG cho cùng kết quả giao tranh.

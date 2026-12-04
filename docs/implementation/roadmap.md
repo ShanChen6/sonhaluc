@@ -1,0 +1,89 @@
+# Lộ trình triển khai
+
+Lộ trình chia theo mốc (milestone). Mỗi mốc có **đầu ra kiểm chứng được** và **tiêu chí hoàn thành**. Thứ tự bám theo mục 6 của [GDD](../design/game-design-document.md#6-lộ-trình-triển-khai-tiếp-theo).
+
+## Tổng quan
+
+| Mốc | Tên | Phạm vi | Đầu ra chính |
+| :--- | :--- | :--- | :--- |
+| **M0** | Nền móng | Repo, tài liệu, khung dự án | Tài liệu triển khai, khung project chạy được, CI build |
+| **M1** | Lõi chiến đấu | Bàn cờ, di chuyển, giao tranh, công thức | Trận đấu thử trên bản đồ test, unit test công thức |
+| **M2** | MVP Phần I | Chương 1 & Chương 6 (Bạch Đằng) | Bản chơi thử 2 chương hoàn chỉnh, deploy web |
+| **M3** | Hệ thống tiến trình | EXP, Level Up, thăng cấp, Support, Prep Phase | Lưu/tải, hội thoại Support, xoay tua nhân vật |
+| **M4** | Trọn Phần I | 12 chương Nhà Ngô | Phần I chơi được từ đầu đến cuối |
+| **M5** | Mở rộng Phần II–VI | 60 chương còn lại | Mỗi phần là một bản phát hành nhỏ |
+| **M6** | Hoàn thiện | Cân bằng, âm thanh, đồ họa, bản địa hóa | Bản phát hành 1.0 |
+
+## M0 — Nền móng
+
+- [x] Tạo nhánh `main` và `develop`, quy ước commit (xem [git-workflow.md](git-workflow.md)).
+- [x] Đưa GDD và kịch bản Support vào `docs/design/`.
+- [x] Viết bộ tài liệu triển khai (`docs/implementation/`).
+- [ ] Chốt công nghệ (xem [architecture.md](architecture.md) — mục *Quyết định cần chốt*).
+- [ ] Khởi tạo project (TypeScript, lint, format, test runner).
+- [ ] CI: build + test trên mỗi push vào `develop` và mỗi PR.
+
+**Hoàn thành khi:** `npm run build` và `npm test` chạy xanh trên CI.
+
+## M1 — Lõi chiến đấu
+
+- [ ] Lưới ô vuông, loại địa hình, chi phí di chuyển theo nhóm di chuyển (bộ, kỵ, thủy, bay/đặc biệt).
+- [ ] Tìm đường & vùng di chuyển (BFS/Dijkstra theo chi phí), vùng tấn công.
+- [ ] Vòng lặp lượt: Lượt ta → Lượt địch → (Lượt bên thứ ba) → sự kiện đầu lượt.
+- [ ] Giao tranh: Hit / Crit / BaseDmg / FinalDmg / Follow-up theo [combat-spec.md](combat-spec.md).
+- [ ] Vòng khắc chế (bộ binh, thủy quân, công sự).
+- [ ] Sĩ khí, Lương thảo, Độ bền vũ khí ở mức cơ bản.
+- [ ] AI địch cơ bản: tấn công mục tiêu tốt nhất trong tầm, giữ chốt, đứng yên chờ kích hoạt.
+- [ ] Bộ RNG có seed để tái lập trận đấu và viết test.
+
+**Hoàn thành khi:** chơi được một trận test thắng/thua; công thức có unit test bao phủ các ca biên (clamp 5–100, Follow-up ngưỡng 4, Sĩ khí < 30 / ≥ 70).
+
+## M2 — MVP Phần I (Chương 1 & Chương 6)
+
+Chọn hai chương đối lập để kiểm chứng hệ thống:
+
+| Chương | Kiểm chứng |
+| :--- | :--- |
+| **Ch.1 – Khởi nghĩa từ Ái Châu** | Hướng dẫn cơ bản: di chuyển theo địa hình, tầm đánh, EXP, nhiệm vụ 4 tầng, giới hạn lượt |
+| **Ch.6 – Đại thắng Bạch Đằng** | Cơ chế khó nhất: chu kỳ thủy triều theo lượt, bãi cọc ngầm ẩn/lộ, thuyền nhẹ vs lâu thuyền, kỹ năng **Hiệu lệnh Bạch Đằng** |
+
+- [ ] Chốt chỉ số cơ sở & Growth Rates cho đội hình khởi đầu: Ngô Quyền, Đỗ Cảnh Thạc, Lã Xử Bình, Dương Tam Kha (+ Kiều Công Tiễn, Thủy tướng ven sông).
+- [ ] Dữ liệu 2 chương theo [data-model.md](data-model.md).
+- [ ] Giao diện bàn cờ + thanh trạng thái (Sĩ khí, Lương thảo, Độ bền, Support).
+- [ ] Màn hình mục tiêu chương, kết quả trận, hội thoại mở đầu/kết màn.
+- [ ] Deploy bản web để chơi thử.
+
+**Hoàn thành khi:** người chơi mới hoàn thành được cả 2 chương mà không cần giải thích ngoài game; mọi nhiệm vụ phụ/thử thách đều có thể đạt được.
+
+## M3 — Hệ thống tiến trình
+
+- [ ] EXP (100 EXP = 1 cấp), Growth Rates, màn hình tăng chỉ số.
+- [ ] Thăng cấp binh chủng (mốc Lv.10 + điều kiện cốt truyện/vật phẩm).
+- [ ] Điểm Support, bậc C/B/A, hiệu ứng chỉ số khi đứng kề, mở hội thoại theo chương.
+- [ ] Prep Phase: chọn đội hình, xoay tua nhân vật cùng Archetype, trang bị, sửa vũ khí.
+- [ ] Lưu/tải tiến trình (giữa chương và giữa các phần).
+
+## M4 — Trọn Phần I
+
+- [ ] Dữ liệu 12 chương + 8 đoạn hội thoại Support Phần I.
+- [ ] Biến cố Cổ Loa & lựa chọn lập trường Ngô Xương Văn / Ngô Xương Ngập (chương 9–12).
+- [ ] Cân bằng độ khó, playtest toàn phần.
+
+## M5 — Phần II đến VI
+
+Mỗi phần là một bản phát hành nhỏ, cơ chế mới đi kèm:
+
+| Phần | Cơ chế mới cần xây |
+| :--- | :--- |
+| II – Đinh – Tiền Lê | Sương mù / mưa (giảm tầm nhìn), núi đá vôi Hoa Lư, tuyển mộ sứ quân |
+| III – Lý | Đánh phủ đầu nhiều mặt trận, hải đảo ven bờ, phòng tuyến sông Như Nguyệt |
+| IV – Trần | Tiêu thổ (kế thanh dã) làm mất kho, cầu phao, đại bản doanh nhiều mũi |
+| V – Hồ | Công sự đá có HP, pháo/hỏa khí, tuyến tiếp tế bị chia cắt, màn rút lui |
+| VI – Hậu Lê / Tây Sơn | Hành quân thần tốc nhiều chặng, thành lũy liên hoàn, hỏa công |
+
+## M6 — Hoàn thiện
+
+- [ ] Cân bằng toàn series, các mức độ khó.
+- [ ] Âm thanh, nhạc, hiệu ứng, minh họa nhân vật.
+- [ ] Kiểm tra độ chính xác lịch sử & ghi chú nguồn.
+- [ ] Bản địa hóa (tiếng Việt là ngôn ngữ gốc).

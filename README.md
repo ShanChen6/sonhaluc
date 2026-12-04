@@ -1,0 +1,29 @@
+# Sơn Hà Lục
+
+Series game **chiến thuật theo lượt (tactical RPG)** lấy bối cảnh lịch sử Việt Nam qua **6 triều đại**: Ngô, Đinh – Tiền Lê, Lý, Trần, Hồ, Hậu Lê / Tây Sơn. Mỗi phần gồm **12 chương** chia 3 giai đoạn, tổng cộng **72 chương**.
+
+Điểm nhấn gameplay: vòng khắc chế binh chủng & thủy quân, địa hình – thời tiết – thủy triều, **Sĩ khí**, **Lương thảo**, **Độ bền vũ khí**, lên cấp / thăng cấp binh chủng, hệ thống **Support (C → B → A)** và xoay tua nhân vật cùng chức năng.
+
+## Tài liệu
+
+### Thiết kế (nguồn gốc nội dung)
+
+| Tài liệu | Nội dung |
+| :--- | :--- |
+| [Game Design Document](docs/design/game-design-document.md) | Kiến trúc 6 phần, công thức chiến đấu, tài nguyên, nhân vật, đặc tả 72 chương |
+| [Kịch bản hội thoại Support](docs/design/support-dialogues.md) | 53 đoạn hội thoại Support C/B/A theo từng phần và giai đoạn |
+
+### Triển khai
+
+| Tài liệu | Nội dung |
+| :--- | :--- |
+| [Lộ trình triển khai](docs/implementation/roadmap.md) | Các mốc từ MVP (Phần I) tới bản đầy đủ 6 phần |
+| [Kiến trúc kỹ thuật](docs/implementation/architecture.md) | Công nghệ đề xuất, cấu trúc module, vòng lặp lượt |
+| [Mô hình dữ liệu](docs/implementation/data-model.md) | Schema TypeScript/JSON cho đơn vị, vũ khí, địa hình, chương, nhiệm vụ, Support |
+| [Đặc tả cơ chế chiến đấu](docs/implementation/combat-spec.md) | Công thức, hằng số mặc định, quy tắc Sĩ khí / Lương thảo / Độ bền |
+| [Quy trình nội dung](docs/implementation/content-pipeline.md) | Chuyển GDD & kịch bản thành dữ liệu game, kiểm kê nội dung |
+| [Quy trình Git & phát hành](docs/implementation/git-workflow.md) | Nhánh `main` / `develop`, quy ước commit, build & deploy |
+
+## Trạng thái
+
+Dự án đang ở giai đoạn **tiền sản xuất**: tài liệu thiết kế đã có, đang chuẩn bị dựng prototype cho **Phần I – Nhà Ngô** (Chương 1 & Chương 6).
