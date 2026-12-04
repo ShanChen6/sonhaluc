@@ -27,7 +27,7 @@ Người chơi vào vai người chép sử (GDD mục 4.0), nên mỗi trận �
 
 ## Sản xuất
 
-- Ô địa hình và khung giao diện vẽ bằng SVG hoặc vẽ tay rồi xuất `webp`. Có thể dùng AI hỗ trợ, nhưng phải qua bước chỉnh tay cho đồng nét.
+- Kết hợp **vẽ tay và prompt tạo ảnh** theo một khối phong cách chung. Chi tiết chia việc, khối prompt và bước kiểm tra ở [art-pipeline.md](art-pipeline.md).
 - Bản đồ dựng bằng Tiled theo bộ ô chung; mỗi phần chỉ thêm ô đặc thù (cọc ngầm, thành đá, voi chiến…).
 - Không sao chép tranh hay asset của game khác (nguyên tắc clean-room như Cờ Lau).
 
