@@ -79,6 +79,5 @@
     "Ưu tiên Vanguard và Flanker mở đường nhanh.",
     "Đừng dồn mọi đòn nặng vào một vũ khí ngay đầu trận: Độ bền sẽ cạn."
   ],
-  "dialogues": { "pre": "p1-ch01-pre", "post": "p1-ch01-post" },
-  "supportsUnlocked": ["quan-su-p1--ngo-quyen:C"]
+  "dialogues": { "pre": "p1-ch01-pre", "post": "p1-ch01-post" }
 }

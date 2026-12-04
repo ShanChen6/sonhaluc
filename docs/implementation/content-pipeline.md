@@ -62,11 +62,16 @@ Kịch bản có cấu trúc đều, có thể **chuyển tự động** bằng 
 
 Mục cuối file, `## Trục xuyên suốt: Quân sư ↔ Chủ tướng`, dùng `### Phần <số La Mã>: <triều đại>` thay cho giai đoạn; script gán các hội thoại này vào đúng `part` theo tiêu đề đó. Tên **Quân sư** trong lời thoại được thay bằng tên người chơi khi hiển thị.
 
-Script `tools/parse-support.ts` (sẽ viết ở M3) sẽ:
-1. Đọc `docs/design/support-dialogues.md`.
-2. Ánh xạ tên nhân vật sang `UnitDef.id` qua bảng `content/units/aliases.json` (ví dụ “Nghĩa sĩ Lam Sơn” ở Phần VI hay “Thủy tướng ven sông” ở Phần I là đơn vị không định danh).
-3. Báo lỗi nếu người nói không thuộc cặp, hoặc `chapterRange` nằm ngoài 1–12.
-4. Ghi `content/dialogues/support/part-<n>.json`.
+`pnpm story:build` (`scripts/story.ts`, từ M3) làm việc này:
+1. Đọc `docs/design/support-dialogues.md`, gộp một cặp xuất hiện ở nhiều giai đoạn thành một `SupportPair`.
+2. Tên nhân vật đổi thành id bằng cách bỏ dấu (“Đinh Công Trứ” → `dinh-cong-tru`); **Quân sư** thành `quan-su-p<phần>`. Id cặp là hai id xếp theo bảng chữ cái, nối bằng `--`.
+3. Ghi `content/dialogues/support/part-<n>.json`. `pnpm content:check` báo lỗi nếu JSON chưa khớp kịch bản, bậc không theo thứ tự C → B → A, khoảng chương ngoài 1–12, hoặc cặp mở trước Chương 9 của Phần I trỏ tới đơn vị chưa có.
+
+Hội thoại xem được ở màn chuẩn bị trận hoặc màn tổng kết của chương `N` khi: là bậc kế tiếp của cặp, đủ điểm, và `N` nằm trong khoảng chương của hội thoại. Bỏ lỡ khoảng chương thì không xem lại được bậc đó.
+
+## Thư viện Sơn Hà Lục
+
+Viết ở `docs/design/library/part-<n>.md`, mỗi chương một trang `## <id chương> — <tiêu đề>` gồm các đoạn văn, dòng `* **Nguồn:**` và `* **Trong game:**` (nói rõ phần hư cấu). `pnpm story:build` sinh `content/library/part-<n>.json`; trang mở khi người chơi thắng chương đó. Lời văn là tóm tắt của dự án, không chép bản dịch.
 
 ## Quy tắc chỉnh sửa
 

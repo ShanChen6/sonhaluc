@@ -78,6 +78,7 @@
       ],
       "moveType": "foot",
       "weaponId": "kiem-sat",
+      "level": 2,
       "stats": {
         "hp": 25,
         "atk": 8,
@@ -100,6 +101,7 @@
       ],
       "moveType": "boat-heavy",
       "weaponId": "lau-thuyen",
+      "level": 3,
       "stats": {
         "hp": 26,
         "atk": 7,
@@ -122,6 +124,7 @@
       ],
       "moveType": "boat-heavy",
       "weaponId": "thuyen-van-tai",
+      "level": 2,
       "stats": {
         "hp": 22,
         "atk": 5,
@@ -144,6 +147,7 @@
       ],
       "moveType": "boat-light",
       "weaponId": "thuyen-nhe",
+      "level": 2,
       "stats": {
         "hp": 18,
         "atk": 6,
@@ -166,6 +170,7 @@
       ],
       "moveType": "boat-heavy",
       "weaponId": "lau-thuyen-chu",
+      "level": 5,
       "stats": {
         "hp": 32,
         "atk": 9,

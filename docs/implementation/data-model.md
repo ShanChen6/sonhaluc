@@ -268,6 +268,26 @@ interface SupportConversation {
 
 Một cặp có thể có hội thoại ở nhiều giai đoạn khác nhau (ví dụ *Ngô Quyền ↔ Đinh Công Trứ*: C, B ở Giai đoạn 1 và A ở Giai đoạn 2), nên `conversations` là mảng, không phải map theo bậc.
 
+### Bản triển khai M3
+
+- JSON sinh ra: `content/dialogues/support/part-<n>.json` = `{ part, pairs: { id, units, names, axis, conversations: { rank, chapterRange, title, setting, lines } [] } [] }`. Không có `pointsPerRank` riêng từng cặp: ngưỡng chung ở `support.thresholds` trong `constants.json`.
+- Tiến trình người chơi (`src/core/progress/campaign.ts`) nằm trong bản lưu:
+
+```ts
+interface SaveData {               // localStorage "sonhaluc.save", version 2
+  version: 2;
+  playerName: string;
+  cleared: Record<string, { bestTurns: number; achieved: string[] }>;
+  difficulty: Record<string, "easy" | "normal" | "hard">;   // theo số phần
+  progress: {
+    roster: Record<string, { level: number; exp: number; stats: Stats }>;
+    supports: Record<string, { points: number; rank: "C" | "B" | "A" | null }>;
+  };
+}
+```
+
+Bản lưu v1 (M2) tự nâng lên v2 khi đọc. Trang Thư viện mở theo `cleared`, không lưu riêng.
+
 ## Trạng thái trận đấu (runtime)
 
 ```ts

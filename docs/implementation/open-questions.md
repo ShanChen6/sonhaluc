@@ -6,7 +6,7 @@
 | :--- | :--- | :--- | :--- |
 | 1 | Bảng màu, kích thước ô và font cụ thể | M2 (màn mẫu Bạch Đằng) | Theo [art-direction.md](../design/art-direction.md); Shan thiết kế sau |
 | 2 | Mốc làm tài khoản riêng và lưu đám mây | Sau M4 | Sau khi Phần I chơi trọn |
-| 3 | Có độ khó và chế độ “người ngã thì mất hẳn” (*permadeath*) không, hay luôn hồi phục sau trận | M3 | Ba độ khó (Dễ, Thường, Khó); permadeath là tùy chọn, mặc định tắt |
+| 3 | Độ khó có được đổi chỉ số địch/ta (ví dụ Dễ: địch −10% HP) không, hay chỉ đổi trọng số AI như ai-spec; và tùy chọn *permadeath* | M6 | Mô phỏng M3 cho thấy chỉ đổi trọng số tạo khác biệt yếu ([ai-spec.md](ai-spec.md) mục 3). Permadeath là tùy chọn, mặc định tắt; trước đó đơn vị gục luôn hồi phục (đã chốt 05/12/2026) |
 | 4 | Âm thanh: nhạc nền và hiệu ứng lấy từ đâu | M6 | Để cùng đợt với hình ảnh |
 | 5 | Có bản tiếng Anh không | Trước M5 | Chỉ tiếng Việt; nếu có tiếng Anh thì tách chuỗi giao diện từ M2 |
 | 7 | Tên miền và đường dẫn trong ShanVerse (nhúng iframe như Cờ Lau?) | Trước bản chơi thử công khai (M2) | Deploy riêng trên Vercel, ShanVerse nhúng màn chơi thử |

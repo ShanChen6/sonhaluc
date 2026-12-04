@@ -24,6 +24,7 @@ export const unitDefSchema = z
     weaponId: z.string(),
     skills: z.array(z.string()).optional(),
     personalSkill: z.object({ name: z.string(), text: z.string() }).optional(),
+    level: z.number().int().min(1).max(20).optional(),
     stats,
     growthRates: stats.optional(),
   })
@@ -58,6 +59,7 @@ const placement = z
     behavior: behavior.optional(),
     guardArea: z.string().optional(),
     isBoss: z.boolean().optional(),
+    level: z.number().int().min(1).max(20).optional(),
     moveType: moveType.optional(),
     weaponId: z.string().optional(),
   })
@@ -103,7 +105,6 @@ export const chapterSchema = z
     objectives: z.object({ primary: objective, secondary: z.array(objective), character: z.array(objective), mastery: z.array(objective) }).strict(),
     hints: z.array(z.string()),
     dialogues: z.object({ pre: z.string().optional(), post: z.string().optional() }).strict(),
-    supportsUnlocked: z.array(z.string()),
   })
   .strict();
 
@@ -125,5 +126,50 @@ export const storyFileSchema = z
     ),
   })
   .strict();
+
+const dialogueLine = z.object({ speaker: z.string(), text: z.string(), note: z.string().optional() }).strict();
+
+export const supportFileSchema = z
+  .object({
+    $comment: z.string().optional(),
+    part: z.number().int().min(1).max(7),
+    pairs: z.array(
+      z
+        .object({
+          id: z.string().regex(/^[a-z0-9-]+--[a-z0-9-]+$/),
+          units: z.tuple([z.string(), z.string()]),
+          names: z.tuple([z.string(), z.string()]),
+          axis: z.string(),
+          conversations: z
+            .array(
+              z
+                .object({
+                  rank: z.enum(["C", "B", "A"]),
+                  chapterRange: z.tuple([z.number().int().min(1).max(12), z.number().int().min(1).max(12)]),
+                  title: z.string(),
+                  setting: z.string().min(1),
+                  lines: z.array(dialogueLine).min(1),
+                })
+                .strict(),
+            )
+            .min(1),
+        })
+        .strict(),
+    ),
+  })
+  .strict();
+
+export type SupportPairDef = z.infer<typeof supportFileSchema>["pairs"][number];
+
+export const libraryFileSchema = z
+  .object({
+    $comment: z.string().optional(),
+    pages: z.array(
+      z.object({ chapterId: z.string(), title: z.string(), paragraphs: z.array(z.string()).min(1), source: z.string().min(1), inGame: z.string().min(1) }).strict(),
+    ),
+  })
+  .strict();
+
+export type LibraryPage = z.infer<typeof libraryFileSchema>["pages"][number];
 
 export type StoryScene = z.infer<typeof storyFileSchema>["scenes"][number];

@@ -82,6 +82,11 @@ export interface UnitState {
   stuck?: boolean;
   /** Kỹ năng riêng, ví dụ "hieu-lenh-bach-dang". */
   skills?: string[];
+  /** Cấp và EXP (mặc định cấp 1, 0 EXP). */
+  level?: number;
+  exp?: number;
+  /** Tỉ lệ tăng chỉ số mỗi lần lên cấp (%), chỉ phe ta. */
+  growth?: Stats;
 }
 
 export interface Grid {
@@ -113,7 +118,50 @@ export interface Rules {
     outOfSupplyPenaltyPerTurn: number;
     outOfSupplyPenaltyMax: number;
   };
-  ai: { damage: number; kill: number; priority: number; risk: number; riskBoss: number; terrain: number; goal: number };
+  ai: AiWeights;
+  aiDifficulty: Record<Difficulty, Partial<AiWeights>>;
+  progress: {
+    expPerLevel: number;
+    maxLevel: number;
+    expHit: number;
+    expKill: number;
+    expKillLevelMult: number;
+    expMiss: number;
+    expChapterClear: number;
+    expMin: number;
+    expMax: number;
+  };
+  support: {
+    range: number;
+    maxPairs: number;
+    thresholds: Record<SupportRank, number>;
+    pointsAdjacentEndTurn: number;
+    pointsSameTarget: number;
+    pointsChapterClear: number;
+    bonus: Record<SupportRank, SupportBonus>;
+  };
+}
+
+export interface AiWeights {
+  damage: number;
+  kill: number;
+  priority: number;
+  risk: number;
+  riskBoss: number;
+  terrain: number;
+  goal: number;
+}
+
+/** Độ khó chọn khi bắt đầu mỗi phần (Shan chốt 05/12/2026). */
+export type Difficulty = "easy" | "normal" | "hard";
+
+export type SupportRank = "C" | "B" | "A";
+
+export interface SupportBonus {
+  hit: number;
+  avoid: number;
+  crit: number;
+  reduce: number;
 }
 
 export type MoraleEvent =

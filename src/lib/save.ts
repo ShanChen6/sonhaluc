@@ -1,8 +1,12 @@
 // Bản lưu trong localStorage: một khối JSON có số phiên bản (decisions.md: lưu localStorage trước,
-// sau này đồng bộ tài khoản bằng chính khối này). Đọc lỗi hay sai phiên bản thì coi như chưa có.
+// sau này đồng bộ tài khoản bằng chính khối này). Bản cũ được nâng phiên bản; đọc lỗi thì coi như chưa có.
+
+import { emptyProgress, type Progress } from "@/core/progress/campaign";
+import type { Difficulty } from "@/core/types";
 
 export const SAVE_KEY = "sonhaluc.save";
-export const SAVE_VERSION = 1;
+/** v1 (M2): tên + chương đã thắng. v2 (M3): thêm độ khó từng phần và tiến trình đội hình/Support. */
+export const SAVE_VERSION = 2;
 
 export interface ChapterRecord {
   /** Số lượt ít nhất khi thắng. */
@@ -15,7 +19,12 @@ export interface SaveData {
   version: typeof SAVE_VERSION;
   playerName: string;
   cleared: Record<string, ChapterRecord>;
+  /** Độ khó chọn khi bắt đầu mỗi phần, theo số phần. */
+  difficulty: Record<string, Difficulty>;
+  progress: Progress;
 }
+
+const DIFFICULTIES: readonly Difficulty[] = ["easy", "normal", "hard"];
 
 export const NAME_MAX = 16;
 
@@ -29,16 +38,25 @@ export function cleanName(raw: string): string | null {
 export function parseSave(text: string | null): SaveData | null {
   if (!text) return null;
   try {
-    const d = JSON.parse(text) as Partial<SaveData>;
-    if (d.version !== SAVE_VERSION || typeof d.playerName !== "string" || typeof d.cleared !== "object" || d.cleared === null) return null;
-    return { version: SAVE_VERSION, playerName: d.playerName, cleared: d.cleared };
+    const d = JSON.parse(text) as Record<string, unknown>;
+    if (typeof d.playerName !== "string" || typeof d.cleared !== "object" || d.cleared === null) return null;
+    const base = { version: SAVE_VERSION as typeof SAVE_VERSION, playerName: d.playerName, cleared: d.cleared as SaveData["cleared"] };
+    if (d.version === 1) return { ...base, difficulty: {}, progress: emptyProgress() };
+    if (d.version !== SAVE_VERSION) return null;
+    const diff = (typeof d.difficulty === "object" && d.difficulty ? d.difficulty : {}) as Record<string, unknown>;
+    const progress = d.progress as Partial<Progress> | undefined;
+    return {
+      ...base,
+      difficulty: Object.fromEntries(Object.entries(diff).filter((e): e is [string, Difficulty] => DIFFICULTIES.includes(e[1] as Difficulty))),
+      progress: { roster: progress?.roster ?? {}, supports: progress?.supports ?? {} },
+    };
   } catch {
     return null;
   }
 }
 
 export function newSave(playerName: string): SaveData {
-  return { version: SAVE_VERSION, playerName, cleared: {} };
+  return { version: SAVE_VERSION, playerName, cleared: {}, difficulty: {}, progress: emptyProgress() };
 }
 
 /** Ghi nhận một lần thắng chương. */

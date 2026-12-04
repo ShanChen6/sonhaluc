@@ -13,6 +13,7 @@ import { turnsUntilChange } from "@/core/environment/tide";
 import { evaluate, type Objective, type Objectives } from "@/core/objectives/objectives";
 import { alive, applyCommand, boardOf, combatContext, type BattleEvent, type BattleSetup, type BattleState, type Command } from "@/core/turn/battle";
 import type { UnitState } from "@/core/types";
+import { STAT_LABEL } from "@/components/labels";
 import type { StageView } from "@/app/game/stage/BattleStage";
 
 const BattleStage = dynamic(() => import("@/app/game/stage/BattleStage"), {
@@ -32,6 +33,8 @@ export interface BattleResult {
   turns: number;
   /** id các nhiệm vụ đã đạt (chỉ tính khi thắng). */
   achieved: string[];
+  /** Trạng thái cuối trận, để chốt EXP và Support. */
+  state: BattleState;
 }
 
 interface Props {
@@ -93,6 +96,14 @@ function describe(e: BattleEvent, s: BattleState): string | null {
       return `Viện binh địch kéo tới (${e.unitIds.length} đơn vị)`;
     case "item":
       return `${name(e.unitId)} nhặt được vật phẩm`;
+    case "exp": {
+      const ups = e.levelUps.map((g) => {
+        const parts = Object.entries(g).map(([k, v]) => `${STAT_LABEL[k as keyof typeof STAT_LABEL]} +${v}`);
+        return parts.length ? parts.join(", ") : "không tăng chỉ số";
+      });
+      const lv = s.units.find((u) => u.id === e.unitId)?.level ?? 1;
+      return `${name(e.unitId)} +${e.amount} EXP${ups.length ? ` · lên cấp ${lv} (${ups.join("; ")})` : ""}`;
+    }
     case "outcome":
       return e.outcome === "victory" ? "Thắng trận" : e.outcome === "defeat" ? "Thua trận" : null;
     default:
@@ -259,7 +270,9 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
 
   const objStatus = useMemo(() => (objectives ? objectiveList(objectives).map((x) => ({ ...x, done: evaluate(state, x.obj.condition) })) : []), [objectives, state]);
   const result: BattleResult | undefined =
-    state.outcome === "ongoing" ? undefined : { outcome: state.outcome, turns: state.turn, achieved: state.outcome === "victory" ? objStatus.filter((x) => x.done).map((x) => x.obj.id) : [] };
+    state.outcome === "ongoing"
+      ? undefined
+      : { outcome: state.outcome, turns: state.turn, achieved: state.outcome === "victory" ? objStatus.filter((x) => x.done).map((x) => x.obj.id) : [], state };
   const tideInfo = setup.environment && state.tide ? { tide: state.tide, next: turnsUntilChange(setup.environment, state.turn) } : undefined;
 
   const info = (selected && mode.k !== "idle" ? selected : inspectUnit) ?? undefined;
@@ -449,6 +462,11 @@ function UnitCard({ u }: { u: UnitState }) {
         {(u.isProtected || u.isBoss) && <span className="ml-1 text-son">★</span>}
         {u.stuck && <span className="ml-1 text-son">(mắc cọc)</span>}
       </p>
+      {u.faction === "player" && u.level !== undefined && (
+        <p>
+          Cấp {u.level} · EXP {u.exp ?? 0}/100
+        </p>
+      )}
       <p>
         HP {u.hp}/{s.hp} · Công {s.atk} · Thủ {s.def} · Khéo {s.dex} · Tốc {s.spd} · May {s.lck} · Đi {s.mov}
       </p>

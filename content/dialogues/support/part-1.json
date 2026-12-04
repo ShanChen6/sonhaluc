@@ -1,0 +1,596 @@
+{
+  "$comment": "Sinh từ docs/design/support-dialogues.md bằng pnpm story:build. Không sửa tay.",
+  "part": 1,
+  "pairs": [
+    {
+      "id": "dinh-cong-tru--ngo-quyen",
+      "units": [
+        "ngo-quyen",
+        "dinh-cong-tru"
+      ],
+      "names": [
+        "Ngô Quyền",
+        "Đinh Công Trứ"
+      ],
+      "axis": "Trục hai nha tướng cũ của Dương Đình Nghệ",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            1,
+            2
+          ],
+          "title": "Người từ Hoan Châu",
+          "setting": "Đinh Công Trứ, quyền thứ sử Hoan Châu, đem quân ra hội với Ngô Quyền trên đường từ Ái Châu ra Bắc.",
+          "lines": [
+            {
+              "speaker": "Đinh Công Trứ",
+              "text": "Ta với ông cùng làm nha tướng dưới trướng Dương công. Công Tiễn cũng vậy. Một người trong ba ta đã giết chủ."
+            },
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Vì thế ta phải là người đòi lại món nợ ấy. Ông chịu theo ta chứ?"
+            },
+            {
+              "speaker": "Đinh Công Trứ",
+              "text": "Ta theo vì Dương công. Nhưng ông cũng nên biết: Hoan Châu còn trống, ta không thể ở lại lâu."
+            },
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Ta chỉ cần ông đến lúc vào được Đại La. Sau đó, Hoan Châu vẫn là của ông giữ."
+            },
+            {
+              "speaker": "Đinh Công Trứ",
+              "text": "Một lời hứa rõ ràng. Tốt, ta không ưa người hứa mập mờ."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            3,
+            4
+          ],
+          "title": "Đứa con ở nhà",
+          "setting": "Đêm trước trận Đại La, Đinh Công Trứ ngồi khắc một con trâu gỗ nhỏ bên lửa trại.",
+          "lines": [
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Ông khắc cho ai vậy?"
+            },
+            {
+              "speaker": "Đinh Công Trứ",
+              "text": "Cho thằng con ở nhà, tên là Bộ Lĩnh. Nó chưa lớn, suốt ngày theo lũ trẻ chăn trâu, cầm bông lau làm cờ."
+            },
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Cờ lau à? Đứa trẻ ấy có chí đấy."
+            },
+            {
+              "speaker": "Đinh Công Trứ",
+              "text": "Có chí thì cũng phải sống đến lúc lớn đã. Ông đánh trận này cho nhanh, để ta còn về kịp nhìn nó lớn."
+            },
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Ta hứa sẽ không để ông chết ở Đại La."
+            },
+            {
+              "speaker": "Đinh Công Trứ",
+              "text": "Đừng hứa điều ông không giữ được. Chỉ cần ông đánh đúng."
+            }
+          ]
+        },
+        {
+          "rank": "A",
+          "chapterRange": [
+            6,
+            8
+          ],
+          "title": "Lời từ biệt ở Loa Thành",
+          "setting": "Sau lễ xưng vương ở Loa Thành, Đinh Công Trứ vào chào Ngô Vương để về lại Hoan Châu.",
+          "lines": [
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Ông không ở lại triều sao? Ta cần người như ông."
+            },
+            {
+              "speaker": "Đinh Công Trứ",
+              "text": "Ngài đã giữ lời: Hoan Châu vẫn do ta giữ. Giờ đến lượt ta giữ lời với Hoan Châu."
+            },
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Vậy hãy giữ chức cũ, coi đất phía Nam cho ta."
+            },
+            {
+              "speaker": "Đinh Công Trứ",
+              "text": "Xin vâng. Còn một việc: nếu một ngày ta không còn, mong ngài để mắt tới thằng Bộ Lĩnh."
+            },
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Đứa cầm cờ lau? Ta nhớ. Nếu nó có chí, đất này sẽ có chỗ cho nó."
+            },
+            {
+              "speaker": "Đinh Công Trứ",
+              "text": "Có chí thì nó tự tìm chỗ. Ta chỉ mong nó đừng đứng nhầm phía."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "duong-tam-kha--ngo-quyen",
+      "units": [
+        "ngo-quyen",
+        "duong-tam-kha"
+      ],
+      "names": [
+        "Ngô Quyền",
+        "Dương Tam Kha"
+      ],
+      "axis": "Trục gia thần – lòng tin & mầm tham vọng",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            2,
+            4
+          ],
+          "title": "Trước cổng Đại La",
+          "setting": "Đêm trước trận đánh Đại La, nơi Kiều Công Tiễn, kẻ đã giết Dương Đình Nghệ, đang cố thủ chờ viện binh Nam Hán.",
+          "lines": [
+            {
+              "speaker": "Dương Tam Kha",
+              "text": "Kiều Công Tiễn giết cha vợ của ngài, cũng là người nhà họ Dương ta. Món nợ ấy, ta muốn tự tay đòi."
+            },
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Ta hiểu. Nhưng đánh Đại La không phải để báo thù riêng."
+            },
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Công Tiễn đã sai sứ cầu cứu Nam Hán. Nếu ta chậm, chiến thuyền phương Bắc sẽ theo hắn mà vào."
+            },
+            {
+              "speaker": "Dương Tam Kha",
+              "text": "Vậy càng phải đánh nhanh. Giao cổng thành cho ta, ta giữ chặt, không để một tên nào chạy thoát."
+            },
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Ngươi giữ cổng thì ta yên tâm. Nhà họ Dương với ta là một nhà."
+            },
+            {
+              "speaker": "Dương Tam Kha",
+              "text": "Một nhà... Vậy sau khi thành hạ, ai sẽ ngồi ở Đại La?"
+            },
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Người giữ được đất này trước sóng gió phía trước. Bây giờ, chỉ cần giữ cổng."
+            },
+            {
+              "speaker": "Dương Tam Kha",
+              "text": "...Tôi hiểu rồi. Cổng thành, tôi giữ."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            8,
+            8
+          ],
+          "title": "Lời gửi gắm",
+          "setting": "Ở Loa Thành, Ngô Vương đã lập Dương thị làm hoàng hậu; Dương Tam Kha được gọi vào hậu điện.",
+          "lines": [
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Các con ta còn non. Nếu ta có mệnh hệ gì, ngươi sẽ là người đứng cạnh chúng."
+            },
+            {
+              "speaker": "Dương Tam Kha",
+              "text": "Ngài còn khỏe, sao nói chuyện ấy?"
+            },
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Người cầm quân phải tính trước ngày mình không cầm được nữa. Ta tin nhà họ Dương."
+            },
+            {
+              "speaker": "Dương Tam Kha",
+              "text": "...Tôi sẽ đứng cạnh các cậu ấy."
+            },
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Đứng cạnh, Tam Kha. Không phải đứng trước."
+            },
+            {
+              "speaker": "Dương Tam Kha",
+              "text": "Tôi nhớ rồi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ngo-xuong-ngap--pham-lenh-cong",
+      "units": [
+        "pham-lenh-cong",
+        "ngo-xuong-ngap"
+      ],
+      "names": [
+        "Phạm Lệnh Công",
+        "Ngô Xương Ngập"
+      ],
+      "axis": "Trục người che giấu – dòng chính nhà Ngô",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            9,
+            10
+          ],
+          "title": "Khách lạ ở Trà Hương",
+          "setting": "Ngô Xương Ngập chạy về Nam Sách, gõ cửa nhà Phạm Lệnh Công ở Trà Hương lúc nửa đêm.",
+          "lines": [
+            {
+              "speaker": "Ngô Xương Ngập",
+              "text": "Ta là con trưởng của Ngô Vương. Bình Vương đã cướp ngôi, đang cho người tìm ta."
+            },
+            {
+              "speaker": "Phạm Lệnh Công",
+              "text": "Tôi biết mặt cậu. Vào đi, đừng đứng ngoài sáng."
+            },
+            {
+              "speaker": "Ngô Xương Ngập",
+              "text": "Ông không sợ sao? Che giấu ta là chống lại người đang ngồi trên ngai."
+            },
+            {
+              "speaker": "Phạm Lệnh Công",
+              "text": "Người đang ngồi trên ngai là gia thần của cha cậu. Tôi chỉ biết một Ngô Vương."
+            },
+            {
+              "speaker": "Ngô Xương Ngập",
+              "text": "Nếu họ đến thì sao?"
+            },
+            {
+              "speaker": "Phạm Lệnh Công",
+              "text": "Thì họ phải tìm được cậu trước đã."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            10,
+            10
+          ],
+          "title": "Động núi",
+          "setting": "Sau lần truy bắt thứ ba, Phạm Lệnh Công đưa Xương Ngập vào một động núi sau làng.",
+          "lines": [
+            {
+              "speaker": "Ngô Xương Ngập",
+              "text": "Ba lần rồi. Lần nào họ cũng đến sát cửa."
+            },
+            {
+              "speaker": "Phạm Lệnh Công",
+              "text": "Và lần nào cũng về tay không. Lần này họ sẽ không tìm được lối vào đây."
+            },
+            {
+              "speaker": "Ngô Xương Ngập",
+              "text": "Ông đã liều cả nhà vì ta. Ta lấy gì đền đáp?"
+            },
+            {
+              "speaker": "Phạm Lệnh Công",
+              "text": "Đừng đền tôi. Ngày nào cậu ra khỏi động này, hãy làm một người con xứng với cha."
+            },
+            {
+              "speaker": "Ngô Xương Ngập",
+              "text": "Ta hứa."
+            },
+            {
+              "speaker": "Phạm Lệnh Công",
+              "text": "Hứa thì dễ. Ngồi trên ngai rồi mới khó."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "do-canh-thac--ngo-xuong-van",
+      "units": [
+        "ngo-xuong-van",
+        "do-canh-thac"
+      ],
+      "names": [
+        "Ngô Xương Văn",
+        "Đỗ Cảnh Thạc"
+      ],
+      "axis": "Trục quay giáo ở Từ Liêm",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            11,
+            11
+          ],
+          "title": "Đến Từ Liêm",
+          "setting": "Năm 950, đạo quân Bình Vương sai đi đánh hai thôn Đường, Nguyễn dừng chân ở Từ Liêm. Xương Văn gọi riêng hai sứ họ Dương, họ Đỗ.",
+          "lines": [
+            {
+              "speaker": "Ngô Xương Văn",
+              "text": "Ông từng ba lần đi bắt anh ta ở Trà Hương. Giờ lại đi đánh những thôn không có tội. Ông thấy việc ấy có đúng không?"
+            },
+            {
+              "speaker": "Đỗ Cảnh Thạc",
+              "text": "Tôi là chỉ huy sứ. Có lệnh thì đi."
+            },
+            {
+              "speaker": "Ngô Xương Văn",
+              "text": "Đức của tiên vương ta thấm khắp lòng dân. Bình Vương cướp ngôi của anh em ta, nay lại bắt các ông đánh dân. Nếu họ không phục thì sao?"
+            },
+            {
+              "speaker": "Đỗ Cảnh Thạc",
+              "text": "...Thì quân ta mỏi, dân thì oán."
+            },
+            {
+              "speaker": "Ngô Xương Văn",
+              "text": "Ta muốn quay quân về đánh úp Bình Vương, khôi phục cơ nghiệp của cha. Có nên chăng?"
+            },
+            {
+              "speaker": "Đỗ Cảnh Thạc",
+              "text": "Nên lắm. Lần này, tôi theo lệnh của ông."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            12,
+            12
+          ],
+          "title": "Hào trưởng các nơi",
+          "setting": "Năm 954, Thiên Sách Vương mất, Nam Tấn Vương một mình giữ ngôi. Đỗ Cảnh Thạc vào bẩm việc quân.",
+          "lines": [
+            {
+              "speaker": "Ngô Xương Văn",
+              "text": "Anh ta mất rồi. Từ nay mọi việc đều đổ lên vai ta."
+            },
+            {
+              "speaker": "Đỗ Cảnh Thạc",
+              "text": "Các hào trưởng ở các nơi đều đang nhìn xem ngài giữ nổi không."
+            },
+            {
+              "speaker": "Ngô Xương Văn",
+              "text": "Năm ấy ở Từ Liêm, ông đã quay giáo vì ta. Bây giờ ông cũng đang nhìn sao?"
+            },
+            {
+              "speaker": "Đỗ Cảnh Thạc",
+              "text": "Năm ấy tôi quay giáo vì thấy đúng. Ngài cứ làm điều đúng, tôi không cần nhìn."
+            },
+            {
+              "speaker": "Ngô Xương Văn",
+              "text": "Ông trả lời khéo quá."
+            },
+            {
+              "speaker": "Đỗ Cảnh Thạc",
+              "text": "Thời này, người không khéo thì không giữ được đầu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ngo-xuong-ngap--ngo-xuong-van",
+      "units": [
+        "ngo-xuong-van",
+        "ngo-xuong-ngap"
+      ],
+      "names": [
+        "Ngô Xương Văn",
+        "Ngô Xương Ngập"
+      ],
+      "axis": "Trục hai vương cùng trị",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            12,
+            12
+          ],
+          "title": "Đón anh về Kinh sư",
+          "setting": "Năm 951, sau khi truất Dương Tam Kha, Xương Văn sai người đón anh từ Trà Hương về Loa Thành.",
+          "lines": [
+            {
+              "speaker": "Ngô Xương Văn",
+              "text": "Anh về rồi. Ngai này vốn là của anh, em chỉ giữ hộ."
+            },
+            {
+              "speaker": "Ngô Xương Ngập",
+              "text": "Em đã đánh đổ Tam Kha. Anh thì chỉ trốn trong động núi."
+            },
+            {
+              "speaker": "Ngô Xương Văn",
+              "text": "Anh là con trưởng. Ta cùng trông coi việc nước."
+            },
+            {
+              "speaker": "Ngô Xương Ngập",
+              "text": "Vậy anh cũng xưng vương. Em là Nam Tấn Vương, anh là Thiên Sách Vương."
+            },
+            {
+              "speaker": "Ngô Xương Văn",
+              "text": "...Được. Miễn là anh em mình chung một lòng."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            12,
+            12
+          ],
+          "title": "Đứa trẻ trên ngọn sào",
+          "setting": "Sau hơn một tháng đánh Hoa Lư không nổi, hai vương rút quân, mang theo Đinh Liễn, con tin của Đinh Bộ Lĩnh.",
+          "lines": [
+            {
+              "speaker": "Ngô Xương Ngập",
+              "text": "Treo con nó lên mà nó vẫn sai người bắn. Thằng Bộ Lĩnh không phải người thường."
+            },
+            {
+              "speaker": "Ngô Xương Văn",
+              "text": "Ta đã bảo đừng treo đứa trẻ. Đánh nhau là việc của người lớn."
+            },
+            {
+              "speaker": "Ngô Xương Ngập",
+              "text": "Em mềm lòng quá. Từ nay việc triều chính để anh lo."
+            },
+            {
+              "speaker": "Ngô Xương Văn",
+              "text": "Anh lo hết thì em còn làm vua làm gì?"
+            },
+            {
+              "speaker": "Ngô Xương Ngập",
+              "text": "Làm em của anh."
+            },
+            {
+              "speaker": "Ngô Xương Văn",
+              "text": "...Vậy đừng giết đứa trẻ. Giữ nó lại, nuôi cho tử tế. Ít nhất việc ấy, để em quyết."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ngo-quyen--quan-su-p1",
+      "units": [
+        "quan-su-p1",
+        "ngo-quyen"
+      ],
+      "names": [
+        "Quân sư",
+        "Ngô Quyền"
+      ],
+      "axis": "Trục người cầm bút & người cầm gươm",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            1,
+            2
+          ],
+          "title": "Cuốn sách trắng",
+          "setting": "Đêm đầu tiên sau khi rời Ái Châu, Ngô Quyền thấy quân sư ngồi viết bên đống lửa.",
+          "lines": [
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Quân đang mỏi mệt mà tiên sinh còn ngồi viết. Viết gì vậy?"
+            },
+            {
+              "speaker": "Quân sư",
+              "text": "Tên những người đã theo ngài từ Ái Châu, và lý do họ theo."
+            },
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Chép những thứ ấy để làm gì? Trận còn chưa đánh."
+            },
+            {
+              "speaker": "Quân sư",
+              "text": "Người thắng thì sử sách tự chép. Còn người ngã xuống trước ngày thắng, nếu không ai chép thì sẽ không ai nhớ."
+            },
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Cuốn sách ấy có tên chưa?"
+            },
+            {
+              "speaker": "Quân sư",
+              "text": "Chưa. Tôi đợi xem nó sẽ chép những gì."
+            },
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Vậy thì hãy chép cho đầy. Ta không muốn ai theo ta mà bị quên."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            5,
+            5
+          ],
+          "title": "Bãi cọc trong đêm",
+          "setting": "Ven sông Bạch Đằng, quân sĩ đang cắm cọc vạt nhọn bịt sắt trong bóng tối.",
+          "lines": [
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Tiên sinh đã tính giờ nước lên, nước xuống mấy lần rồi?"
+            },
+            {
+              "speaker": "Quân sư",
+              "text": "Bảy đêm liền. Triều rút nhanh nhất là sau giờ Ngọ ba khắc."
+            },
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Chỉ cần lệch nửa canh giờ, thuyền nhẹ của ta sẽ mắc cọc trước thuyền giặc."
+            },
+            {
+              "speaker": "Quân sư",
+              "text": "Vì thế tôi đã viết giờ triều lên tay áo của từng người lái thuyền dẫn dụ."
+            },
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Ha! Người cầm bút mà tính chuyện đánh thủy còn kỹ hơn tướng cầm quân."
+            },
+            {
+              "speaker": "Quân sư",
+              "text": "Bút chỉ chép lại được những gì đã tính đúng. Tính sai thì chẳng còn ai để chép."
+            },
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Sau trận này, hãy đặt tên cho cuốn sách của tiên sinh."
+            }
+          ]
+        },
+        {
+          "rank": "A",
+          "chapterRange": [
+            8,
+            8
+          ],
+          "title": "Sơn Hà Lục",
+          "setting": "Năm 939 ở Loa Thành, sau lễ xưng vương, Ngô Quyền tìm gặp quân sư ở góc thư phòng.",
+          "lines": [
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Tiên sinh đã đặt tên cho cuốn sách chưa?"
+            },
+            {
+              "speaker": "Quân sư",
+              "text": "Rồi. *Sơn Hà Lục*, sách chép chuyện giữ núi sông."
+            },
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Cái tên hay. Nhưng một đời người chép được bao nhiêu trang?"
+            },
+            {
+              "speaker": "Quân sư",
+              "text": "Đời tôi chép phần của ngài. Con cháu tôi sẽ chép phần của những người đến sau."
+            },
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Ta có linh cảm mình không giữ ngai này được lâu. Triều đình còn nhiều lòng, các tướng chưa hẳn phục nhau."
+            },
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Nếu sau này có biến, tiên sinh hãy chép cho thật. Đừng vì ai mà sửa một chữ."
+            },
+            {
+              "speaker": "Quân sư",
+              "text": "Tôi xin hứa. Đó cũng là lời thề đầu tiên của dòng họ tôi."
+            },
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Vậy là núi sông này đã có người giữ trí nhớ cho nó."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

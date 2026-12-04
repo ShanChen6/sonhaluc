@@ -67,13 +67,18 @@ Chọn hai chương đối lập để kiểm chứng hệ thống:
 
 ## M3 — Hệ thống tiến trình
 
-- [ ] EXP (100 EXP = 1 cấp), Growth Rates, màn hình tăng chỉ số.
+- [x] EXP (100 EXP = 1 cấp), Growth Rates, màn hình tăng chỉ số (nhật ký trận và màn tổng kết chương).
 - [ ] Thăng cấp binh chủng (mốc Lv.10 + điều kiện cốt truyện/vật phẩm).
-- [ ] Điểm Support, bậc C/B/A, hiệu ứng chỉ số khi đứng kề, mở hội thoại theo chương.
-- [ ] Prep Phase: chọn đội hình, xoay tua nhân vật cùng Archetype, trang bị, sửa vũ khí.
+- [x] Điểm Support, bậc C/B/A, hiệu ứng chỉ số khi đứng kề, mở hội thoại theo chương.
+- [ ] Prep Phase: chọn đội hình, xoay tua nhân vật cùng Archetype, trang bị, sửa vũ khí. *Đã có màn chuẩn bị trận (xem đội hình, cấp, chỉ số, Support); chưa có chọn quân, trang bị, sửa vũ khí vì Ch.1 và Ch.6 có đội hình cố định.*
 - [ ] Lưu/tải tiến trình (giữa chương và giữa các phần), gồm báu vật gia truyền của quân sư chuyển sang phần sau.
-- [ ] Thư viện *Sơn Hà Lục*: mở trang ghi chú lịch sử sau mỗi chương.
-- [ ] Định dạng bản lưu JSON có `version`, tách khỏi tài khoản (để sau này chuyển lên server riêng, rồi sang tài khoản chung ShanVerse).
+- [x] Thư viện *Sơn Hà Lục*: mở trang ghi chú lịch sử sau mỗi chương (đã có trang Ch.1 và Ch.6).
+- [x] Định dạng bản lưu JSON có `version`, tách khỏi tài khoản (để sau này chuyển lên server riêng, rồi sang tài khoản chung ShanVerse).
+
+- [x] Chọn độ khó Dễ / Bình thường / Khó trước khi vào mỗi phần (Shan thêm 05/12/2026).
+- [x] Kéo và phóng to bàn cờ (việc còn thiếu của M2).
+
+**Trạng thái (05/12/2026):** xong EXP, lên cấp, Support, độ khó, bản lưu v2 (tự nâng từ v1), Thư viện. Còn: thăng cấp binh chủng (cần dữ liệu `ClassDef`, chưa tới Lv.10 trong hai chương thử), chọn quân, trang bị, sửa vũ khí, báu vật gia truyền, lưu giữa chương.
 
 ## M4 — Trọn Phần I
 

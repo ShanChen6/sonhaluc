@@ -131,4 +131,14 @@ Những chỗ spec chưa nói rõ, code đang làm như sau (đều là lựa ch
 - **Thủy triều Ch.6:** nước lên 3 lượt, rút 2 lượt, đổi ở đầu lượt ta. Khi nước rút, thuyền `boat-heavy` đang đứng trên bãi cọc mất **40%** HP tối đa và bị mắc (không di chuyển, vẫn đánh được) tới khi nước lên lại. Mỗi thuyền địch mắc cọc cộng bộ đếm `stake-trap`.
 - **Hiệu lệnh Bạch Đằng:** mỗi lần con nước đổi mà Ngô Quyền còn sống, Sĩ khí phe ta +5 (dùng mức `commandOrSupportRankUp`). Thuyền chiến (`boat-war`) đánh đồng minh đứng trong 2 ô quanh Ngô Quyền bị trừ 2 sát thương. Nếu lúc đổi nước có đồng minh trong 2 ô thì cộng bộ đếm cho nhiệm vụ Nhân vật.
 - **Chưa làm:** thuyền nhẹ mất lợi thế khi đứng trên cọc lộ; thuyền lớn +MOV khi nước lên.
-- **Kiểm tra độ khó (số tạm):** bot đơn giản thắng Ch.1 khoảng 16/30 ván; ở Ch.6 bot biết lùi qua bãi cọc khi nước lên thắng khoảng 6/30. Đứng yên chỉ bấm hết lượt thì thua cả hai chương.
+- **Kiểm tra độ khó M2 (số tạm):** bot đơn giản thắng Ch.1 khoảng 16/30 ván; ở Ch.6 bot biết lùi qua bãi cọc khi nước lên thắng khoảng 6/30. Đứng yên chỉ bấm hết lượt thì thua cả hai chương.
+
+## Ghi chú triển khai (M3, 05/12/2026)
+
+- **EXP** chỉ cho phe ta, cả khi đánh lẫn khi bị đánh mà còn sống: trúng ít nhất một đòn `10 + Δcấp`, hạ gục `30 + 2×Δcấp`, không trúng `1`; kẹp `1–100`. Hoàn thành chương: `+20` cho mọi đơn vị ta tham chiến, kể cả đơn vị đã gục. Cấp tối đa tạm là 20; MOV không tăng theo cấp. Số nằm ở `progress` trong `constants.json`.
+- **Lên cấp** quay RNG của trận (tất định theo seed); thưởng cuối chương dùng RNG suy ra từ trạng thái cuối trận.
+- **Đơn vị gục** quay lại ở chương sau với HP đầy, giữ cấp và chỉ số (Shan chốt 05/12/2026).
+- **Đội hình** lưu theo id đặt quân của phe ta (`ngo-quyen`, `nghia-binh-1`…), nên lính không định danh cùng id ở hai chương là cùng một người.
+- **Support:** điểm “đứng kề” tính khi hai đơn vị cách nhau đúng 1 ô lúc hết lượt ta; “cùng giao tranh” là cùng đánh một mục tiêu trong một lượt ta (`+2` mỗi lần đơn vị thứ hai ra đòn). Hiệu ứng bậc tính khi bạn đồng hành đứng trong `2` ô quanh đơn vị (cả khi đánh lẫn khi bị đánh), tối đa 3 cặp, ưu tiên bậc cao. Bậc chỉ lên khi xem hội thoại; điểm trong trận chỉ được cộng khi thắng.
+- **Chưa làm:** điểm Support khi “hỗ trợ” (chưa có lệnh hồi máu/hỗ trợ), Sĩ khí `commandOrSupportRankUp` khi lên bậc giữa trận (bậc chỉ lên ngoài trận).
+

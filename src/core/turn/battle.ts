@@ -6,9 +6,11 @@ import { tideAt, tilesFor, type Tide, type TideRule } from "../environment/tide"
 import { manhattan, posKey, terrainAt, type Pos } from "../grid/grid";
 import { inRange, pathTo, reachable } from "../grid/pathfinding";
 import { evaluate, inArea, type Condition } from "../objectives/objectives";
+import { combatExp, gainExp, type StatGains } from "../progress/exp";
+import { pairId, supportBonus, type SupportLink } from "../progress/support";
 import { applyMorale, supplyCost, tickSupply } from "../resources/resources";
 import { createRng } from "../rng";
-import type { Faction, Grid, MoraleEvent, RuleSet, UnitState } from "../types";
+import type { Difficulty, Faction, Grid, MoraleEvent, RuleSet, UnitState } from "../types";
 
 export interface Item {
   id: string;
@@ -30,6 +32,10 @@ export interface BattleSetup {
   environment?: TideRule;
   reinforcements?: { turn: number; units: UnitState[] }[];
   items?: Item[];
+  /** Độ khó của phần đang chơi; chỉ đổi trọng số AI. */
+  difficulty?: Difficulty;
+  /** Các cặp Support của phe ta (bậc lấy từ tiến trình). */
+  supports?: SupportLink[];
 }
 
 export type Outcome = "ongoing" | "victory" | "defeat";
@@ -54,6 +60,10 @@ export interface BattleState {
   collected: Record<string, number>;
   /** id vật phẩm đã nhặt. */
   taken: string[];
+  /** Điểm Support kiếm được trong trận, theo id cặp. */
+  supportPoints: Record<string, number>;
+  /** Trong lượt ta hiện tại: id mục tiêu → các đơn vị ta đã đánh nó (để cộng điểm "cùng đánh một mục tiêu"). */
+  attackedBy: Record<string, string[]>;
   log: Command[];
 }
 
@@ -77,6 +87,7 @@ export type BattleEvent =
   | { type: "skill"; unitId: string; skill: string }
   | { type: "reinforce"; unitIds: string[] }
   | { type: "item"; unitId: string; itemId: string }
+  | { type: "exp"; unitId: string; amount: number; levelUps: StatGains[] }
   | { type: "outcome"; outcome: Outcome };
 
 export class CommandError extends Error {}
@@ -104,6 +115,8 @@ export function createBattle(
     holdStreak: {},
     collected: {},
     taken: [],
+    supportPoints: {},
+    attackedBy: {},
     log: [],
   };
   if (setup?.environment) {
@@ -141,6 +154,7 @@ export function combatContext(setup: BattleSetup, s: BattleState): CombatContext
             ? HIEU_LENH.reduceVsBoatWar
             : 0
       : undefined,
+    support: setup.supports?.length ? (u, pos) => supportBonus(setup.set.rules, setup.supports!, s.units, u, pos) : undefined,
   };
 }
 
@@ -159,6 +173,8 @@ function cloneState(s: BattleState): BattleState {
     holdStreak: { ...s.holdStreak },
     collected: { ...s.collected },
     taken: [...s.taken],
+    supportPoints: { ...s.supportPoints },
+    attackedBy: Object.fromEntries(Object.entries(s.attackedBy).map(([k, v]) => [k, [...v]])),
     log: [...s.log],
   };
 }
@@ -246,6 +262,7 @@ function freeTileNear(setup: BattleSetup, s: BattleState, u: UnitState): Pos | n
 
 function startTurn(setup: BattleSetup, s: BattleState, f: Faction, events: BattleEvent[]): void {
   s.phase = f;
+  s.attackedBy = {};
   for (const u of s.units) if (u.faction === f) u.acted = false;
   events.push({ type: "turn-start", faction: f, turn: s.turn });
   if (f === "player") applyEnvironment(setup, s, events);
@@ -303,6 +320,31 @@ function updateHoldStreaks(setup: BattleSetup, s: BattleState): void {
   }
 }
 
+function addSupport(s: BattleState, a: string, b: string, pts: number): void {
+  const id = pairId(a, b);
+  s.supportPoints[id] = (s.supportPoints[id] ?? 0) + pts;
+}
+
+/** Hết lượt ta: mỗi cặp Support còn sống đứng kề nhau được điểm. */
+function awardAdjacency(setup: BattleSetup, s: BattleState): void {
+  for (const l of setup.supports ?? []) {
+    const a = s.units.find((u) => u.id === l.a && u.hp > 0);
+    const b = s.units.find((u) => u.id === l.b && u.hp > 0);
+    if (a && b && manhattan(a.pos, b.pos) === 1) addSupport(s, l.a, l.b, setup.set.rules.support.pointsAdjacentEndTurn);
+  }
+}
+
+/** Hai đơn vị của một cặp Support cùng đánh một mục tiêu trong lượt ta. */
+function awardSameTarget(setup: BattleSetup, s: BattleState, u: UnitState, target: UnitState): void {
+  if (u.faction !== "player") return;
+  const before = s.attackedBy[target.id] ?? [];
+  for (const l of setup.supports ?? []) {
+    const partner = l.a === u.id ? l.b : l.b === u.id ? l.a : null;
+    if (partner && before.includes(partner)) addSupport(s, l.a, l.b, setup.set.rules.support.pointsSameTarget);
+  }
+  if (!before.includes(u.id)) s.attackedBy[target.id] = [...before, u.id];
+}
+
 /** Áp một lệnh. Lệnh sai luật ném `CommandError` và không đổi trạng thái. */
 export function applyCommand(setup: BattleSetup, prev: BattleState, cmd: Command): { state: BattleState; events: BattleEvent[] } {
   if (prev.outcome !== "ongoing") throw new CommandError("Trận đã kết thúc");
@@ -312,6 +354,7 @@ export function applyCommand(setup: BattleSetup, prev: BattleState, cmd: Command
   if (cmd.type === "end-turn") {
     if (s.phase === "player") {
       updateHoldStreaks(setup, s);
+      awardAdjacency(setup, s);
       startTurn(setup, s, "enemy", events);
     } else {
       s.turn += 1;
@@ -369,6 +412,19 @@ export function applyCommand(setup: BattleSetup, prev: BattleState, cmd: Command
       events.push({ type: "combat", attackerId: u.id, defenderId: target.id, result });
       if (target.hp <= 0) onDefeated(setup, s, target, events);
       if (u.hp <= 0) onDefeated(setup, s, u, events);
+      awardSameTarget(setup, s, u, target);
+      for (const [me, foe, by] of [
+        [u, target, "attacker"],
+        [target, u, "defender"],
+      ] as const) {
+        if (me.faction !== "player" || me.hp <= 0) continue;
+        const hit = result.strikes.some((st) => st.by === by && st.hit);
+        const amount = combatExp(setup.set.rules, me, foe, { hit, killed: foe.hp <= 0 });
+        const r = gainExp(setup.set.rules, me, amount, rng);
+        s.rngState = rng.state();
+        Object.assign(me, { level: r.unit.level, exp: r.unit.exp, stats: r.unit.stats, hp: r.unit.hp });
+        events.push({ type: "exp", unitId: me.id, amount, levelUps: r.levelUps });
+      }
     }
   }
 

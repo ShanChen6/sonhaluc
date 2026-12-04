@@ -10,13 +10,27 @@ import unitsP1 from "../../content/units/part-1.json";
 import ch01 from "../../content/chapters/part-1/p1-ch01.json";
 import ch06 from "../../content/chapters/part-1/p1-ch06.json";
 import storyP1 from "../../content/dialogues/story/part-1.json";
+import supportP1 from "../../content/dialogues/support/part-1.json";
+import libraryP1 from "../../content/library/part-1.json";
+import { applyRoster, emptyProgress, linksFor, type Progress } from "../core/progress/campaign";
+import type { Difficulty } from "../core/types";
 import { RULESET, weapon } from "./rules";
-import { chapterSchema, storyFileSchema, unitFileSchema, type ChapterDef, type StoryScene, type UnitDef } from "./schema";
+import { chapterSchema, libraryFileSchema, storyFileSchema, supportFileSchema, unitFileSchema, type ChapterDef, type LibraryPage, type StoryScene, type SupportPairDef, type UnitDef } from "./schema";
 
 // Parse bằng Zod khi nạp: JSON nhập vào không mang kiểu tuple, và lỗi nội dung lộ ra ngay.
 export const UNIT_DEFS: UnitDef[] = [unitsP1, enemiesP1].flatMap((f) => unitFileSchema.parse(f).units);
 export const CHAPTERS: ChapterDef[] = [ch01, ch06].map((c) => chapterSchema.parse(c));
 export const STORY: StoryScene[] = storyFileSchema.parse(storyP1).scenes;
+/** Cặp Support theo phần (hiện mới nạp Phần I). */
+export const SUPPORTS: Record<number, SupportPairDef[]> = { 1: supportFileSchema.parse(supportP1).pairs };
+
+export const LIBRARY: LibraryPage[] = libraryFileSchema.parse(libraryP1).pages;
+
+export function supportPair(id: string): SupportPairDef | undefined {
+  return Object.values(SUPPORTS)
+    .flat()
+    .find((p) => p.id === id);
+}
 
 export function chapterById(id: string): ChapterDef {
   const c = CHAPTERS.find((x) => x.id === id);
@@ -61,6 +75,9 @@ function instantiate(p: Placement, faction: "player" | "enemy", areas: Record<st
     behavior: p.behavior,
     guardArea: p.guardArea ? areas[p.guardArea] : undefined,
     skills: def.skills,
+    level: p.level ?? def.level ?? 1,
+    exp: 0,
+    growth: faction === "player" ? def.growthRates : undefined,
   };
 }
 
@@ -71,7 +88,14 @@ export interface LoadedChapter {
   initial: () => BattleState;
 }
 
-export function loadChapter(id: string, playerName?: string): LoadedChapter {
+export interface LoadOptions {
+  playerName?: string;
+  progress?: Progress;
+  difficulty?: Difficulty;
+}
+
+export function loadChapter(id: string, opts: LoadOptions = {}): LoadedChapter {
+  const { playerName, progress = emptyProgress(), difficulty = "normal" } = opts;
   const def = chapterById(id);
   const areas = Object.fromEntries(Object.entries(def.areas).map(([k, v]) => [k, areaTiles(v)]));
   const setup: BattleSetup = {
@@ -83,8 +107,14 @@ export function loadChapter(id: string, playerName?: string): LoadedChapter {
     environment: def.map.environment as TideRule | undefined,
     reinforcements: def.reinforcements.map((w) => ({ turn: w.turn, units: w.units.map((p) => instantiate(p, "enemy", areas)) })),
     items: def.items.map((it) => ({ ...it, at: [it.at[0], it.at[1]] as Pos })),
+    difficulty,
   };
-  const units = [...def.player.map((p) => instantiate(p, "player", areas, playerName)), ...def.enemies.map((p) => instantiate(p, "enemy", areas))];
+  const players = applyRoster(
+    def.player.map((p) => instantiate(p, "player", areas, playerName)),
+    progress.roster,
+  );
+  setup.supports = linksFor(SUPPORTS[def.part] ?? [], progress, players.map((u) => u.id));
+  const units = [...players, ...def.enemies.map((p) => instantiate(p, "enemy", areas))];
   return {
     def,
     setup,

@@ -22,3 +22,19 @@ test("recordClear giữ số lượt ít nhất và hợp các nhiệm vụ đã
   s = recordClear(s, "p1-ch01", 12, ["mastery-1"]);
   assert.deepEqual(s.cleared["p1-ch01"], { bestTurns: 10, achieved: ["mastery-1", "primary", "secondary-1"] });
 });
+
+test("bản lưu v1 (M2) được nâng lên v2, giữ tên và chương đã thắng", () => {
+  const v1 = { version: 1, playerName: "An", cleared: { "p1-ch01": { bestTurns: 9, achieved: ["main"] } } };
+  const s = parseSave(JSON.stringify(v1));
+  assert.ok(s);
+  assert.equal(s.version, SAVE_VERSION);
+  assert.equal(s.playerName, "An");
+  assert.deepEqual(s.cleared, v1.cleared);
+  assert.deepEqual(s.difficulty, {});
+  assert.deepEqual(s.progress, { roster: {}, supports: {} });
+});
+
+test("parseSave bỏ độ khó không hợp lệ", () => {
+  const s = parseSave(JSON.stringify({ ...newSave("An"), difficulty: { "1": "hard", "2": "rat-kho" } }));
+  assert.deepEqual(s?.difficulty, { "1": "hard" });
+});

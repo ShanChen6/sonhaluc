@@ -4,7 +4,7 @@
 
 import { manhattan, terrainAt, type Pos } from "../grid/grid";
 import type { Rng } from "../rng";
-import type { Faction, Grid, RuleSet, TriangleClass, UnitState } from "../types";
+import type { Faction, Grid, RuleSet, SupportBonus, TriangleClass, UnitState } from "../types";
 
 export interface CombatContext {
   grid: Grid;
@@ -14,6 +14,8 @@ export interface CombatContext {
   supplyPenalty: Record<Faction, number>;
   /** Giảm sát thương do kỹ năng/hào quang (ví dụ Hiệu lệnh Bạch Đằng). */
   reduction?: (attacker: UnitState, defender: UnitState, defenderPos: Pos) => number;
+  /** Hiệu ứng Support của đơn vị khi đứng ở `pos` (Hit, Avoid, Crit, giảm sát thương nhận). */
+  support?: (unit: UnitState, pos: Pos) => SupportBonus;
 }
 
 export function triangleClassOf(u: UnitState): TriangleClass | null {
@@ -106,7 +108,9 @@ export function strikeStats(ctx: CombatContext, me: Side, foe: Side, durability 
   );
   const special = effective ? r.effectiveMult : 1;
   const myMorale = ctx.morale[me.unit.faction];
-  const reduced = ctx.reduction?.(me.unit, foe.unit, foe.pos) ?? 0;
+  const mySup = ctx.support?.(me.unit, me.pos);
+  const foeSup = ctx.support?.(foe.unit, foe.pos);
+  const reduced = (ctx.reduction?.(me.unit, foe.unit, foe.pos) ?? 0) + (foeSup?.reduce ?? 0);
   const damage = Math.max(0, Math.round(baseDmg * moraleMult(set, myMorale) * special) - reduced);
 
   // Cung/nỏ bị áp sát ở ô hẹp (rừng, đầm): −Hit và không phản đòn.
@@ -114,16 +118,17 @@ export function strikeStats(ctx: CombatContext, me: Side, foe: Side, durability 
     (w.type === "bow" || w.type === "crossbow") && dist === 1 && r.rangedPenalty.narrowTerrainTags.some((t) => myTile.tags.includes(t));
 
   const lowMorale = moraleTier(set, myMorale) === "low";
-  const avoid = foe.unit.stats.spd * r.hit.avoidSpdMult + foe.unit.stats.lck + foeTile.avoid;
+  const avoid = foe.unit.stats.spd * r.hit.avoidSpdMult + foe.unit.stats.lck + foeTile.avoid + (foeSup?.avoid ?? 0);
   const hitRaw =
     baseHitW +
     me.unit.stats.dex * r.hit.dexMult +
-    tri * r.triangle.hit -
+    tri * r.triangle.hit +
+    (mySup?.hit ?? 0) -
     avoid -
     (rangedCornered ? r.rangedPenalty.hit : 0) -
     (lowMorale ? r.morale.lowHitPenalty : 0);
   const hit = clamp(hitRaw, r.hit.min, r.hit.max);
-  const crit = broken ? 0 : clamp(w.crit - foe.unit.stats.lck, 0, 100);
+  const crit = broken ? 0 : clamp(w.crit + (mySup?.crit ?? 0) - foe.unit.stats.lck, 0, 100);
 
   const heavyTerrain = myTile.tags.includes("heavy-terrain");
   const followUp = me.unit.stats.spd - foe.unit.stats.spd >= r.followUpSpdGap && !heavyTerrain && !lowMorale;

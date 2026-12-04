@@ -1,0 +1,613 @@
+{
+  "$comment": "Sinh từ docs/design/support-dialogues.md bằng pnpm story:build. Không sửa tay.",
+  "part": 2,
+  "pairs": [
+    {
+      "id": "dinh-bo-linh--tran-lam",
+      "units": [
+        "tran-lam",
+        "dinh-bo-linh"
+      ],
+      "names": [
+        "Trần Lãm",
+        "Đinh Bộ Lĩnh"
+      ],
+      "axis": "Trục nghĩa phụ – người có đức & người có khí lượng",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            2,
+            2
+          ],
+          "title": "Bến Bố Hải",
+          "setting": "Năm 967, Đinh Bộ Lĩnh dắt con là Liễn đến cửa sông Bố Hải xin nương nhờ Trần Minh Công.",
+          "lines": [
+            {
+              "speaker": "Trần Lãm",
+              "text": "Mười hai người xưng hùng, ai cũng muốn ta theo. Sao cậu lại đến đây theo ta?"
+            },
+            {
+              "speaker": "Đinh Bộ Lĩnh",
+              "text": "Người ta nói ông có đức. Kẻ có đức không bắt người theo, chỉ để người tự đến."
+            },
+            {
+              "speaker": "Trần Lãm",
+              "text": "Còn cậu có gì?"
+            },
+            {
+              "speaker": "Đinh Bộ Lĩnh",
+              "text": "Một đám bạn cầm cờ lau ở Đào Áo, một đứa con trai, và cái chí không chịu để đất này chia mười hai mảnh."
+            },
+            {
+              "speaker": "Trần Lãm",
+              "text": "Ta già rồi, lại không có con nối. Chí ấy, ta không có sức mang."
+            },
+            {
+              "speaker": "Trần Lãm",
+              "text": "Nhưng ta có quân. Ở lại đây đi."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            2,
+            2
+          ],
+          "title": "Ấn coi quân",
+          "setting": "Sau khi Phạm Phòng Át về hàng, Trần Minh Công gọi Đinh Bộ Lĩnh vào trại.",
+          "lines": [
+            {
+              "speaker": "Trần Lãm",
+              "text": "Phòng Át không chịu hàng ta suốt mấy năm. Cậu đánh một trận là hắn về."
+            },
+            {
+              "speaker": "Đinh Bộ Lĩnh",
+              "text": "Con không giết người của ông ấy. Người hàng rồi thì là người mình."
+            },
+            {
+              "speaker": "Trần Lãm",
+              "text": "Thế nên ta muốn nhận cậu làm con. Từ nay quân Bố Hải là quân của cậu."
+            },
+            {
+              "speaker": "Đinh Bộ Lĩnh",
+              "text": "Cha nuôi con như con đẻ, con không dám để quân này thành quân riêng."
+            },
+            {
+              "speaker": "Trần Lãm",
+              "text": "Đừng hứa với ta. Hứa với những người sẽ phải sống dưới tay cậu sau này."
+            },
+            {
+              "speaker": "Đinh Bộ Lĩnh",
+              "text": "Con xin nhớ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dinh-bo-linh--dinh-lien",
+      "units": [
+        "dinh-bo-linh",
+        "dinh-lien"
+      ],
+      "names": [
+        "Đinh Bộ Lĩnh",
+        "Đinh Liễn"
+      ],
+      "axis": "Trục cha con – cùng chịu gian khổ",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            4,
+            4
+          ],
+          "title": "Lễ cưới ở Đường Lâm",
+          "setting": "Sau khi Ngô Nhật Khánh hàng, Đinh Bộ Lĩnh định gả em gái Nhật Khánh cho Liễn.",
+          "lines": [
+            {
+              "speaker": "Đinh Liễn",
+              "text": "Cha cưới mẹ hắn, con cưới em hắn, lại gả em gái con cho hắn. Một nhà mà ba lễ cưới."
+            },
+            {
+              "speaker": "Đinh Bộ Lĩnh",
+              "text": "Hắn là cháu Ngô Vương. Không buộc bằng tình thân thì sớm muộn hắn cũng phản."
+            },
+            {
+              "speaker": "Đinh Liễn",
+              "text": "Con theo cha từ Đào Áo đến giờ. Việc gì cha bảo, con làm."
+            },
+            {
+              "speaker": "Đinh Bộ Lĩnh",
+              "text": "Ta biết. Con là người cùng ta chịu đói ở Bố Hải."
+            },
+            {
+              "speaker": "Đinh Liễn",
+              "text": "Vậy sau này cha cũng đừng quên điều ấy."
+            },
+            {
+              "speaker": "Đinh Bộ Lĩnh",
+              "text": "Ta không quên."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            6,
+            6
+          ],
+          "title": "Chiếu phong của nhà Tống",
+          "setting": "Năm 973, Đinh Liễn đi sứ Tống về, mang theo chiếu phong. Năm 978, Tiên Hoàng lập con nhỏ Hạng Lang làm thái tử.",
+          "lines": [
+            {
+              "speaker": "Đinh Liễn",
+              "text": "Nhà Tống phong con làm Tiết độ sứ, gọi con là người nối dõi họ Đinh. Từ nay sứ sang Tống đều lấy con làm chủ."
+            },
+            {
+              "speaker": "Đinh Bộ Lĩnh",
+              "text": "Con làm tốt. Sứ đi về không mất lễ, không mất đất."
+            },
+            {
+              "speaker": "Đinh Liễn",
+              "text": "Vậy sao cha lập Hạng Lang làm thái tử?"
+            },
+            {
+              "speaker": "Đinh Bộ Lĩnh",
+              "text": "Hạng Lang là con ta. Con cũng là con ta."
+            },
+            {
+              "speaker": "Đinh Liễn",
+              "text": "Cha nói không quên người cùng chịu đói ở Bố Hải."
+            },
+            {
+              "speaker": "Đinh Bộ Lĩnh",
+              "text": "Liễn, đừng để lòng con đi xa hơn lời con nói.",
+              "note": "mùa xuân năm 979, Đinh Liễn sai người giết Hạng Lang. Toàn thư chép việc này; lời thoại trên là viết thêm."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dinh-bo-linh--le-hoan",
+      "units": [
+        "dinh-bo-linh",
+        "le-hoan"
+      ],
+      "names": [
+        "Đinh Bộ Lĩnh",
+        "Lê Hoàn"
+      ],
+      "axis": "Trục niềm tin chiến lược – dựng nền & gánh sơn hà",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            4,
+            4
+          ],
+          "title": "Người coi nghìn quân",
+          "setting": "Ở Đường Lâm, Đinh Bộ Lĩnh hỏi Đinh Liễn về viên tướng trẻ người Ái Châu đi theo cậu.",
+          "lines": [
+            {
+              "speaker": "Đinh Bộ Lĩnh",
+              "text": "Liễn khen ngươi nhiều lắm. Ngươi từ đâu đến?"
+            },
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Thần người Ái Châu, mồ côi từ nhỏ, được một viên quan sát họ Lê nuôi."
+            },
+            {
+              "speaker": "Đinh Bộ Lĩnh",
+              "text": "Ta cũng mồ côi cha từ bé. Người mồ côi thường hoặc rất liều, hoặc rất cẩn thận. Ngươi là loại nào?"
+            },
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Thần liều khi đã tính kỹ."
+            },
+            {
+              "speaker": "Đinh Bộ Lĩnh",
+              "text": "Câu trả lời khéo. Từ nay ngươi coi một nghìn quân. Ta muốn xem ngươi tính kỹ đến đâu."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            6,
+            6
+          ],
+          "title": "Ấn Thập đạo tướng quân",
+          "setting": "Sau buổi diễn tập mười đạo quân dưới chân Hoa Lư, Đinh Tiên Hoàng nhắc lại việc trao chức Thập đạo tướng quân năm 971.",
+          "lines": [
+            {
+              "speaker": "Đinh Bộ Lĩnh",
+              "text": "Mười đạo quân của Đại Cồ Việt, từ nay ở trong tay khanh."
+            },
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Thần là người Ái Châu, không phải họ Đinh. Bệ hạ không sợ người ngoài cầm binh quyền sao?"
+            },
+            {
+              "speaker": "Đinh Bộ Lĩnh",
+              "text": "Ta dẹp mười hai sứ quân, đã thấy đủ người cùng họ phản nhau, người khác họ giữ nghĩa."
+            },
+            {
+              "speaker": "Đinh Bộ Lĩnh",
+              "text": "Ta trao binh quyền cho người biết giữ nước, chứ không trao cho dòng họ."
+            },
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Vậy thần xin lấy kỷ luật mà giữ mười đạo quân, để không đạo nào trở thành quân riêng của ai."
+            },
+            {
+              "speaker": "Đinh Bộ Lĩnh",
+              "text": "Tốt. Nước mới dựng, giặc ngoài chưa tới thì lòng người bên trong là thứ dễ vỡ nhất."
+            }
+          ]
+        },
+        {
+          "rank": "A",
+          "chapterRange": [
+            7,
+            7
+          ],
+          "title": "Đêm yến cuối cùng",
+          "setting": "Mùa đông năm 979, vài tháng sau khi thái tử Hạng Lang bị Đinh Liễn sai người giết. Đêm yến ở Hoa Lư, trước khi Đỗ Thích ra tay.",
+          "lines": [
+            {
+              "speaker": "Đinh Bộ Lĩnh",
+              "text": "Hạng Lang chết rồi. Liễn là con trưởng, cùng ta chịu khổ từ thuở hàn vi. Ta không nỡ xử nó."
+            },
+            {
+              "speaker": "Đinh Bộ Lĩnh",
+              "text": "Ta lập con nhỏ, con lớn giết em. Lỗi ấy là của ta trước."
+            },
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Bệ hạ, việc nhà họ Đinh thần không dám bàn. Thần chỉ giữ cho bờ cõi không mất một tấc đất."
+            },
+            {
+              "speaker": "Đinh Bộ Lĩnh",
+              "text": "Còn ngôi báu?"
+            },
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Ngôi báu là của người giữ được nước. Thần chỉ biết giữ nước."
+            },
+            {
+              "speaker": "Đinh Bộ Lĩnh",
+              "text": "Câu ấy, có người nghe sẽ cho là trung, có người sẽ cho là nguy hiểm."
+            },
+            {
+              "speaker": "Đinh Bộ Lĩnh",
+              "text": "Ta thì cho là thật lòng. Giữ lấy nó, dù sau này người ta nói gì về khanh."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nguyen-bac--pham-hap",
+      "units": [
+        "nguyen-bac",
+        "pham-hap"
+      ],
+      "names": [
+        "Nguyễn Bặc",
+        "Phạm Hạp"
+      ],
+      "axis": "Trục trụ cột triều chính – kỷ cương & thế thủ Hoa Lư",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            6,
+            6
+          ],
+          "title": "Núi đá vôi & Kỷ cương tân triều",
+          "setting": "Sau buổi diễn tập, Định quốc công Nguyễn Bặc tìm vệ úy Phạm Hạp bên vách đá Hoa Lư.",
+          "lines": [
+            {
+              "speaker": "Nguyễn Bặc",
+              "text": "Cậu giữ cửa ngõ khá lắm. Lê Hoàn phải mất trọn mười lượt mới vào được."
+            },
+            {
+              "speaker": "Phạm Hạp",
+              "text": "Núi cao đầm sâu, Hoa Lư là thế đất hiểm. Nhưng thành lũy tự nhiên không thay được phép nước."
+            },
+            {
+              "speaker": "Nguyễn Bặc",
+              "text": "Vạc dầu, chuồng hổ ở sân triều là để răn kẻ phạm phép. Ta mong không bao giờ phải dùng."
+            },
+            {
+              "speaker": "Phạm Hạp",
+              "text": "Tôi lo phần canh giữ cung cấm, còn việc triều cương nhờ anh quán xuyến."
+            },
+            {
+              "speaker": "Nguyễn Bặc",
+              "text": "Hai ta cùng gánh một vai, hễ thấy chỗ nào lỏng lẻo thì nhắc nhau ngay."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            7,
+            7
+          ],
+          "title": "Máng nước trong cung",
+          "setting": "Sau khi bắt được Đỗ Thích, hai người đứng ở sân cung nơi Tiên Hoàng bị hại.",
+          "lines": [
+            {
+              "speaker": "Phạm Hạp",
+              "text": "Tôi giữ cung cấm mà để một tên lại lẻn vào giết cả vua lẫn Nam Việt Vương."
+            },
+            {
+              "speaker": "Nguyễn Bặc",
+              "text": "Lỗi ấy cả triều cùng gánh. Giờ việc của ta là giữ vua nhỏ."
+            },
+            {
+              "speaker": "Phạm Hạp",
+              "text": "Vua mới sáu tuổi. Binh quyền cả nước nằm trong tay Thập đạo tướng quân."
+            },
+            {
+              "speaker": "Nguyễn Bặc",
+              "text": "Lê Hoàn cùng ta rước Vệ Vương lên ngôi. Chưa có cớ gì để ngờ."
+            },
+            {
+              "speaker": "Phạm Hạp",
+              "text": "Chưa có. Nhưng nếu có, anh sẽ làm gì?"
+            },
+            {
+              "speaker": "Nguyễn Bặc",
+              "text": "Thì ta sẽ làm điều một bề tôi họ Đinh phải làm, dù sống hay chết."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "le-hoan--pham-cu-lang",
+      "units": [
+        "le-hoan",
+        "pham-cu-lang"
+      ],
+      "names": [
+        "Lê Hoàn",
+        "Phạm Cự Lạng"
+      ],
+      "axis": "Trục nghĩa lớn – danh phận & giữ vững cửa ngõ",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            9,
+            9
+          ],
+          "title": "Trước cửa nội phủ",
+          "setting": "Năm 980, sau khi Phạm Cự Lạng cùng các tướng mặc áo trận vào nội phủ xin tôn Thập đạo tướng quân lên ngôi.",
+          "lines": [
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Khanh không sợ người đời gọi ta là kẻ cướp ngôi, gọi khanh là kẻ tiếp tay sao?"
+            },
+            {
+              "speaker": "Phạm Cự Lạng",
+              "text": "Chúa thượng còn nhỏ. Chúng thần liều chết đánh giặc, may có chút công, ai biết cho?"
+            },
+            {
+              "speaker": "Phạm Cự Lạng",
+              "text": "Giặc sắp vào cõi. Quân cần biết mình đánh vì ai."
+            },
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Thái hậu đã khoác áo cho ta. Từ hôm nay, mọi lời gièm pha đều đổ lên đầu ta, không phải khanh."
+            },
+            {
+              "speaker": "Phạm Cự Lạng",
+              "text": "Thần không cần ai che. Thần chỉ cần ngài thắng.",
+              "note": "ý câu thứ hai của Phạm Cự Lạng theo lời ông được Toàn thư chép năm 980."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            10,
+            11
+          ],
+          "title": "Sau đèo Lạng Sơn",
+          "setting": "Sau khi Hầu Nhân Bảo bị chém, trước khi quân ta xuống Bạch Đằng.",
+          "lines": [
+            {
+              "speaker": "Phạm Cự Lạng",
+              "text": "Kế trá hàng thắng gọn. Nhưng người lính giương cờ hàng suýt chết dưới giáo giặc."
+            },
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Ta biết. Tên người ấy phải được ghi trong sổ công."
+            },
+            {
+              "speaker": "Phạm Cự Lạng",
+              "text": "Bệ hạ nhớ cả lính thường."
+            },
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Ta từng là đứa trẻ mồ côi úp cối mà ngủ. Không ai sinh ra đã là tướng."
+            },
+            {
+              "speaker": "Phạm Cự Lạng",
+              "text": "Vậy cửa ngõ phía Bạch Đằng, xin để thần giữ."
+            }
+          ]
+        },
+        {
+          "rank": "A",
+          "chapterRange": [
+            11,
+            12
+          ],
+          "title": "Khúc ca giữ bờ cõi Đại Cồ Việt",
+          "setting": "Trên bờ sông sau khi Trần Khâm Tộ rút chạy, Quách Quân Biện và Triệu Phụng Huân bị giải về Hoa Lư.",
+          "lines": [
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Sóng nước đã lắng lại, nhưng dấu vết chiến trận vẫn còn đó."
+            },
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Giữ được nước đã khó, giữ cho nước mãi yên còn khó hơn."
+            },
+            {
+              "speaker": "Phạm Cự Lạng",
+              "text": "Hôm nay ta giữ cửa ngõ, ngày mai con cháu sẽ tiếp bước."
+            },
+            {
+              "speaker": "Phạm Cự Lạng",
+              "text": "Năm xưa thần xin tôn ngài lên ngôi. Hôm nay thần không hối hận."
+            },
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Cùng nhau giữ lời thề ấy, Phạm Cự Lạng. Đại Cồ Việt sẽ không khuất phục."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "le-hoan--quan-su-p2",
+      "units": [
+        "quan-su-p2",
+        "le-hoan"
+      ],
+      "names": [
+        "Quân sư",
+        "Lê Hoàn"
+      ],
+      "axis": "Trục người giữ sách & người gánh sơn hà",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            5,
+            6
+          ],
+          "title": "Người Ái Châu",
+          "setting": "Ở Hoa Lư, quân sư đến trình diện Thập đạo tướng quân với cuốn *Sơn Hà Lục* trên tay.",
+          "lines": [
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Nghe nói nhà tiên sinh giữ một cuốn sách từ thời Tiền Ngô Vương."
+            },
+            {
+              "speaker": "Quân sư",
+              "text": "Ông nội tôi theo Ngô Vương ra từ Ái Châu. Tướng quân cũng là người Ái Châu."
+            },
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Vậy trong sách có chép gì về đất ấy?"
+            },
+            {
+              "speaker": "Quân sư",
+              "text": "Chép rằng từ Ái Châu từng có người ra giữ nước. Và chép cả việc sau đó triều Ngô tan vì lòng người chia rẽ."
+            },
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Sách nhà tiên sinh không chỉ chép chuyện vui."
+            },
+            {
+              "speaker": "Quân sư",
+              "text": "Chỉ chép chuyện vui thì đời sau không biết tránh chỗ sai."
+            },
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Tốt. Ta cần một người dám nói chỗ sai."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            8,
+            8
+          ],
+          "title": "Lửa trên mặt sông",
+          "setting": "Sau trận đốt thuyền của Đinh Điền và Nguyễn Bặc, Lê Hoàn đứng nhìn khói còn bốc trên sông.",
+          "lines": [
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Tiên sinh sẽ chép trận hôm nay thế nào? Là ta dẹp loạn, hay ta giết trung thần nhà Đinh?"
+            },
+            {
+              "speaker": "Quân sư",
+              "text": "Tôi sẽ chép điều đã xảy ra: họ khởi binh vì ngờ ngài cướp ngôi, và họ đã thua."
+            },
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Còn họ đúng hay sai?"
+            },
+            {
+              "speaker": "Quân sư",
+              "text": "Phần đó để người đời sau phán xét. Tôi chỉ hứa không chép bớt, không chép thêm."
+            },
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Có lúc ta cũng không biết mình đúng hay sai."
+            },
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Ta chỉ biết nếu triều đình còn chia rẽ, giặc phương Bắc sẽ tràn sang."
+            },
+            {
+              "speaker": "Quân sư",
+              "text": "Vậy thì việc của ngài là chứng minh bằng cách giữ được nước. Việc của tôi là chép cho thật."
+            }
+          ]
+        },
+        {
+          "rank": "A",
+          "chapterRange": [
+            10,
+            10
+          ],
+          "title": "Bản tin thắng trận",
+          "setting": "Sau khi Hầu Nhân Bảo bị chém và quân Tống rút, Lê Hoàn tìm quân sư bên doanh trại.",
+          "lines": [
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Trận này, tiên sinh chép rồi chứ?"
+            },
+            {
+              "speaker": "Quân sư",
+              "text": "Chép rồi. Cả kế trá hàng, cả những người lính đã đóng cọc dưới sông lạnh."
+            },
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Ngày tiên sinh hỏi ta có dám nghe chỗ sai, ta không ngờ sẽ có ngày cần sách ấy đến thế."
+            },
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Có người gọi ta là kẻ cướp ngôi. Có người gọi ta là người giữ nước. Ta muốn đời sau đọc cả hai."
+            },
+            {
+              "speaker": "Quân sư",
+              "text": "Sách nhà tôi sẽ giữ cả hai. Và giữ cả trận hôm nay."
+            },
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Nếu một ngày tiên sinh không chép được nữa thì sao?"
+            },
+            {
+              "speaker": "Quân sư",
+              "text": "Thì con tôi sẽ chép. Lời thề của dòng họ không dừng ở một đời người."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

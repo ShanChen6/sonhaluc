@@ -10,8 +10,8 @@ import { existsSync, readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import type { z } from "zod";
 import type { Condition } from "../src/core/objectives/objectives";
-import { chapterSchema, storyFileSchema, unitFileSchema, type ChapterDef } from "../src/data/schema";
-import { buildStory } from "./story";
+import { chapterSchema, libraryFileSchema, storyFileSchema, supportFileSchema, unitFileSchema, type ChapterDef } from "../src/data/schema";
+import { buildAll } from "./story";
 
 const ROOT = path.resolve("content");
 const errors: string[] = [];
@@ -59,6 +59,23 @@ for (const f of under("units")) {
 
 const sceneIds = new Set<string>();
 for (const f of under("dialogues/story")) for (const s of validate(f, storyFileSchema)?.scenes ?? []) sceneIds.add(s.id);
+
+let conversations = 0;
+for (const f of under("dialogues/support")) {
+  const file = validate(f, supportFileSchema);
+  for (const p of file?.pairs ?? []) {
+    if ([...p.units].sort().join("--") !== p.id) errors.push(`${rel(f)}: id cặp ${p.id} không khớp units`);
+    // Bậc phải lên dần C → B → A, không trùng; chương mở không lùi.
+    const order = p.conversations.map((c) => "CBA".indexOf(c.rank));
+    if (order.some((r, i) => r !== i)) errors.push(`${rel(f)}: ${p.id}: bậc phải theo thứ tự C, B, A`);
+    for (const c of p.conversations) {
+      conversations++;
+      if (c.chapterRange[0] > c.chapterRange[1]) errors.push(`${rel(f)}: ${p.id} ${c.rank}: khoảng chương ngược`);
+    }
+    // Phần I đã có dữ liệu đơn vị tới giai đoạn 2: cặp mở trước Chương 9 phải trỏ tới đơn vị có thật.
+    if (file && file.part === 1) for (const u of p.units) if (!unitIds.has(u) && p.conversations.some((c) => c.chapterRange[0] <= 8)) errors.push(`${rel(f)}: ${p.id}: không có đơn vị ${u}`);
+  }
+}
 
 function conditionRefs(c: Condition, out: { units: string[]; areas: string[] }): void {
   if ("unitId" in c) out.units.push(c.unitId);
@@ -117,13 +134,18 @@ function checkChapter(f: string, c: ChapterDef): void {
   for (const s of [c.dialogues.pre, c.dialogues.post]) if (s && !sceneIds.has(s)) err(`không có cảnh hội thoại ${s}`);
 }
 
+const chapterIds = new Set(under("chapters").map((f) => path.basename(f, ".json")));
+for (const f of under("library")) {
+  for (const p of validate(f, libraryFileSchema)?.pages ?? []) if (!chapterIds.has(p.chapterId)) errors.push(`${rel(f)}: không có chương ${p.chapterId}`);
+}
+
 for (const f of under("chapters")) {
   const c = validate(f, chapterSchema);
   if (c) checkChapter(f, c);
 }
 
 try {
-  for (const [out, text] of buildStory()) {
+  for (const [out, text] of buildAll()) {
     if (!existsSync(out) || readFileSync(out, "utf8") !== text) errors.push(`${out}: chưa khớp với kịch bản Markdown, chạy pnpm story:build`);
   }
 } catch (e) {
@@ -135,4 +157,4 @@ if (errors.length > 0) {
   for (const e of errors) console.error(`  ${e}`);
   process.exit(1);
 }
-console.log(`content:check: ${files.length} file, ${unitIds.size} đơn vị, ${sceneIds.size} cảnh, không lỗi`);
+console.log(`content:check: ${files.length} file, ${unitIds.size} đơn vị, ${sceneIds.size} cảnh, ${conversations} hội thoại Support, không lỗi`);

@@ -73,9 +73,13 @@ score = W_damage   × sát thương dự kiến (đã nhân Hit)
 
 | Độ khó | Thay đổi |
 | :--- | :--- |
-| Dễ | `W_kill` 20, `W_priority` 0. Không phối hợp (mục 5). |
+| Dễ | `W_kill` 20, `W_priority` 0, `W_risk` 0.1 (boss 0.05), `W_terrain` 0. Không phối hợp (mục 5). |
 | Thường | Như bảng trên. |
-| Khó | `W_risk` 0.8. Bật phối hợp và tránh đứng vào vùng tấn công của nhiều đơn vị ta. |
+| Khó | `W_kill` 60, `W_priority` 15, `W_risk` 0.3 (boss 0.2). Phối hợp (mục 5) chưa làm. |
+
+Người chơi chọn độ khó khi bắt đầu mỗi phần (Shan chốt 05/12/2026); số nằm ở `aiDifficulty` trong `content/rules/constants.json`.
+
+*Ghi chú M3 (05/12/2026):* bản đầu theo đặc tả cũ (Khó chỉ tăng `W_risk` lên 0.8) làm địch **dè dặt hơn nên dễ hơn**: bot thử thắng Ch.1 nhiều hơn ở Khó so với Dễ. Bộ số mới cho thứ tự đúng ở Ch.1 (bot thắng 32/29/26 trên 40 ván ở Dễ/Thường/Khó) và Khó rõ khó hơn ở Ch.6 (15 → 8), nhưng Dễ ở Ch.6 chưa dễ hơn Thường (11/40), vì địch liều lĩnh thì ít lao vào bãi cọc theo nhịp người chơi muốn. Chỉ đổi trọng số AI có thể không đủ để tạo khác biệt rõ; xem câu hỏi mở về độ khó.
 
 ## 4. Thứ tự đi trong lượt địch
 

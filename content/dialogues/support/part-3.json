@@ -1,0 +1,413 @@
+{
+  "$comment": "Sinh từ docs/design/support-dialogues.md bằng pnpm story:build. Không sửa tay.",
+  "part": 3,
+  "pairs": [
+    {
+      "id": "le-phung-hieu--ly-cong-uan",
+      "units": [
+        "ly-cong-uan",
+        "le-phung-hieu"
+      ],
+      "names": [
+        "Lý Công Uẩn",
+        "Lê Phụng Hiểu"
+      ],
+      "axis": "Trục người nhổ cây & người dựng đô",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            2,
+            2
+          ],
+          "title": "Ruộng Cổ Bi",
+          "setting": "Trên đường đánh Cử Long, Thái Tổ hỏi viên tướng trẻ người Băng Sơn về lời đồn quanh ông.",
+          "lines": [
+            {
+              "speaker": "Lý Công Uẩn",
+              "text": "Người ta kể khanh nhổ cây mà đánh cả thôn Đàm Xá để đòi ruộng cho thôn Cổ Bi."
+            },
+            {
+              "speaker": "Lê Phụng Hiểu",
+              "text": "Thần ăn của họ một bữa cơm, thì phải trả họ một trận."
+            },
+            {
+              "speaker": "Lý Công Uẩn",
+              "text": "Sức ấy dùng để giành ruộng thì phí. Dùng để giữ nước thì vừa."
+            },
+            {
+              "speaker": "Lê Phụng Hiểu",
+              "text": "Vậy xin bệ hạ chỉ cho thần chỗ cần đánh."
+            },
+            {
+              "speaker": "Lý Công Uẩn",
+              "text": "Trước mặt là giặc Cử Long. Hai triều trước không dẹp nổi. Ta muốn xem sức khanh."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            3,
+            3
+          ],
+          "title": "Hai vương ở Vị Long",
+          "setting": "Sau khi bắt được Hà Án Tuấn, Lê Phụng Hiểu về Thăng Long tâu việc.",
+          "lines": [
+            {
+              "speaker": "Lê Phụng Hiểu",
+              "text": "Dực Thánh Vương và Vũ Đức Vương đánh giỏi. Quân phủ của hai vương rất mạnh."
+            },
+            {
+              "speaker": "Lý Công Uẩn",
+              "text": "Khanh nói “rất mạnh” như người lo hơn là người khen."
+            },
+            {
+              "speaker": "Lê Phụng Hiểu",
+              "text": "Thần là vũ vệ tướng quân. Việc của thần là thấy chỗ cần giữ."
+            },
+            {
+              "speaker": "Lý Công Uẩn",
+              "text": "Ta có nhiều con. Ngôi chỉ có một. Khi ta không còn, khanh hãy giữ lấy người nối ngôi."
+            },
+            {
+              "speaker": "Lê Phụng Hiểu",
+              "text": "Thần xin lấy thân mình mà giữ.",
+              "note": "lời dặn này là viết thêm; Toàn thư không chép Thái Tổ dặn riêng ông."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "le-phung-hieu--ly-phat-ma",
+      "units": [
+        "ly-phat-ma",
+        "le-phung-hieu"
+      ],
+      "names": [
+        "Lý Phật Mã",
+        "Lê Phụng Hiểu"
+      ],
+      "axis": "Trục thái tử & thanh gươm",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            4,
+            4
+          ],
+          "title": "Trước linh cữu",
+          "setting": "Sau khi ba vương thua chạy, Lê Phụng Hiểu mặc áo trận vào báo tin thắng trận trước linh cữu Thái Tổ.",
+          "lines": [
+            {
+              "speaker": "Lý Phật Mã",
+              "text": "Ta muốn ba vương tự rút quân để giữ tình cốt nhục. Rốt cuộc vẫn phải có máu."
+            },
+            {
+              "speaker": "Lê Phụng Hiểu",
+              "text": "Điện hạ nhân từ, nên phải có người làm việc không nhân từ thay điện hạ."
+            },
+            {
+              "speaker": "Lý Phật Mã",
+              "text": "Ta từng đọc sử Đường, nghĩ đời sau không ai bằng Uất Trì Kính Đức. Hôm nay mới biết khanh hơn ông ấy."
+            },
+            {
+              "speaker": "Lê Phụng Hiểu",
+              "text": "Đức của điện hạ cảm cả trời đất. Kẻ mưu đồ khác thì trời đất giết đi, thần có công gì.",
+              "note": "hai câu cuối theo ý lời đối đáp Toàn thư chép năm 1028."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ly-thanh-tong--ly-thuong-kiet",
+      "units": [
+        "ly-thanh-tong",
+        "ly-thuong-kiet"
+      ],
+      "names": [
+        "Lý Thánh Tông",
+        "Lý Thường Kiệt"
+      ],
+      "axis": "Trục thiên tử & nghĩa đệ",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            5,
+            5
+          ],
+          "title": "Châu Cư Liên",
+          "setting": "Năm 1069, quân rút về đến Cư Liên sau những trận đánh thành Chiêm không thành.",
+          "lines": [
+            {
+              "speaker": "Lý Thánh Tông",
+              "text": "Khanh làm tiên phong, mà trẫm thì phải lui. Khanh có trách trẫm không?"
+            },
+            {
+              "speaker": "Lý Thường Kiệt",
+              "text": "Thần chỉ trách mình chưa mở được cửa thành."
+            },
+            {
+              "speaker": "Lý Thánh Tông",
+              "text": "Người từ kinh đến báo, Nguyên phi giữ việc trong nước, dân yên, gọi bà là Quan Âm."
+            },
+            {
+              "speaker": "Lý Thánh Tông",
+              "text": "Đàn bà còn làm được như thế. Trẫm là nam nhi lại chẳng được việc gì sao?"
+            },
+            {
+              "speaker": "Lý Thường Kiệt",
+              "text": "Vậy xin bệ hạ cho thần đi trước lần nữa."
+            },
+            {
+              "speaker": "Lý Thánh Tông",
+              "text": "Đi đi. Lần này mang Chế Củ về."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ly-thuong-kiet--tong-dan",
+      "units": [
+        "ly-thuong-kiet",
+        "tong-dan"
+      ],
+      "names": [
+        "Lý Thường Kiệt",
+        "Tông Đản"
+      ],
+      "axis": "Trục tiên phong biên thùy",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            6,
+            6
+          ],
+          "title": "Trước giờ vượt biên",
+          "setting": "Năm 1075, bên bản đồ biên giới, hai người chia nhau đường tiến.",
+          "lines": [
+            {
+              "speaker": "Tông Đản",
+              "text": "Tướng quân đánh Khâm, Liêm bằng đường biển. Tôi lên đường núi vây Ung."
+            },
+            {
+              "speaker": "Lý Thường Kiệt",
+              "text": "Họ đóng thuyền, tập thủy chiến, cấm chợ với ta. Ngồi đợi họ sang thì đã muộn."
+            },
+            {
+              "speaker": "Tông Đản",
+              "text": "Đánh trước để chặn mũi nhọn, tôi hiểu. Nhưng đánh vào đất người, đời sau sẽ nói gì?"
+            },
+            {
+              "speaker": "Lý Thường Kiệt",
+              "text": "Sẽ nói ta đánh để họ không đánh ta. Còn đánh xong mà ở lại thì mới là sai."
+            },
+            {
+              "speaker": "Tông Đản",
+              "text": "Vậy hẹn gặp ở dưới thành Ung."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            8,
+            8
+          ],
+          "title": "Khói trên thành Ung",
+          "setting": "Sau khi thành Ung vỡ, Tô Giám và cả nhà tự thiêu.",
+          "lines": [
+            {
+              "speaker": "Tông Đản",
+              "text": "Bốn mươi ngày. Người trong thành không một ai hàng."
+            },
+            {
+              "speaker": "Lý Thường Kiệt",
+              "text": "Tô Giám là kẻ địch đáng kính. Ta không vui vì cái chết ấy."
+            },
+            {
+              "speaker": "Tông Đản",
+              "text": "Quân ta cũng mất nhiều. Đánh đến đây là đủ chưa?"
+            },
+            {
+              "speaker": "Lý Thường Kiệt",
+              "text": "Đủ rồi. Ta đến để phá thế chuẩn bị của họ, không phải để giữ đất này. Rút quân, đưa dân ba châu về."
+            },
+            {
+              "speaker": "Tông Đản",
+              "text": "Họ sẽ sang báo thù."
+            },
+            {
+              "speaker": "Lý Thường Kiệt",
+              "text": "Thì ta đón họ ở sông nhà mình."
+            }
+          ]
+        },
+        {
+          "rank": "A",
+          "chapterRange": [
+            11,
+            11
+          ],
+          "title": "Bến Như Nguyệt",
+          "setting": "Sau khi Quách Quỳ lui quân, hai người đứng bên chiến lũy dọc sông.",
+          "lines": [
+            {
+              "speaker": "Tông Đản",
+              "text": "Giặc lui rồi, nhưng lại lấy mất Quảng Nguyên trên đường về."
+            },
+            {
+              "speaker": "Lý Thường Kiệt",
+              "text": "Thắng ở sông, mất ở núi. Ta sẽ không giấu điều ấy."
+            },
+            {
+              "speaker": "Tông Đản",
+              "text": "Đánh tiếp lên Quảng Nguyên?"
+            },
+            {
+              "speaker": "Lý Thường Kiệt",
+              "text": "Quân đã mỏi. Đất ấy, có khi phải lấy về bằng sứ chứ không bằng giáo."
+            },
+            {
+              "speaker": "Tông Đản",
+              "text": "Tướng quân là người đánh phủ đầu, mà giờ lại nói chuyện sứ."
+            },
+            {
+              "speaker": "Lý Thường Kiệt",
+              "text": "Biết lúc đánh, cũng phải biết lúc dừng. Đó mới là tiên phát chế nhân.",
+              "note": "Toàn thư không chép tên Tông Đản ở Như Nguyệt; sự có mặt của ông ở đây là suy diễn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ly-thuong-kiet--quan-su-p3",
+      "units": [
+        "quan-su-p3",
+        "ly-thuong-kiet"
+      ],
+      "names": [
+        "Quân sư",
+        "Lý Thường Kiệt"
+      ],
+      "axis": "Trục bản đồ & mũi giáo",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            6,
+            6
+          ],
+          "title": "Những trang về Lý Thái Tổ",
+          "setting": "Trước chiến dịch đánh phủ đầu, Lý Thường Kiệt mượn đọc *Sơn Hà Lục*.",
+          "lines": [
+            {
+              "speaker": "Lý Thường Kiệt",
+              "text": "Ông nội tiên sinh chép chuyện dời đô kỹ thật. Đến cả lời bàn của Đào Cam Mộc cũng có."
+            },
+            {
+              "speaker": "Quân sư",
+              "text": "Ông tôi bảo: chép việc dựng nước thì phải chép cả người đứng sau việc ấy."
+            },
+            {
+              "speaker": "Lý Thường Kiệt",
+              "text": "Vậy lần này tiên sinh định chép ta thế nào? Đem quân đánh sang đất người, đời sau có trách không?"
+            },
+            {
+              "speaker": "Quân sư",
+              "text": "Tôi sẽ chép lý do ngài đi: giặc đang tích quân, đóng thuyền, cấm chợ để sang đánh ta."
+            },
+            {
+              "speaker": "Lý Thường Kiệt",
+              "text": "Ngồi yên đợi giặc đến, chi bằng đem quân ra trước để chặn mũi nhọn của giặc."
+            },
+            {
+              "speaker": "Quân sư",
+              "text": "Câu ấy, tôi sẽ chép nguyên văn."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            8,
+            8
+          ],
+          "title": "Thành Ung Châu",
+          "setting": "Sau hơn 40 ngày vây, thành Ung Châu bị hạ; quân sư nhìn khói từ nơi Tô Giám tự thiêu.",
+          "lines": [
+            {
+              "speaker": "Quân sư",
+              "text": "Tô Giám không chịu hàng, cả nhà ông ta tự thiêu. Người trong thành cũng không ai chịu hàng."
+            },
+            {
+              "speaker": "Lý Thường Kiệt",
+              "text": "Ông ta là kẻ địch đáng kính. Ta không vui vì cái chết ấy."
+            },
+            {
+              "speaker": "Quân sư",
+              "text": "Tôi sẽ chép cả lòng trung của Tô Giám. Sách nhà tôi không chỉ chép người phe mình."
+            },
+            {
+              "speaker": "Lý Thường Kiệt",
+              "text": "Tiên sinh không sợ người đời nói sách thiên vị giặc sao?"
+            },
+            {
+              "speaker": "Quân sư",
+              "text": "Chép thật về kẻ địch thì người đời mới tin phần chép về ta."
+            },
+            {
+              "speaker": "Lý Thường Kiệt",
+              "text": "Được. Giờ hãy giúp ta vẽ bản đồ đường rút. Thắng rồi phải biết dừng."
+            }
+          ]
+        },
+        {
+          "rank": "A",
+          "chapterRange": [
+            10,
+            10
+          ],
+          "title": "Đêm bên sông Như Nguyệt",
+          "setting": "Đêm trước trận quyết chiến, từ phía đền thờ ven sông vang lên tiếng ngâm thơ.",
+          "lines": [
+            {
+              "speaker": "Lý Thường Kiệt",
+              "text": "Tiên sinh có nghe không? Quân sĩ đồn đó là thần sông đọc thơ."
+            },
+            {
+              "speaker": "Quân sư",
+              "text": "“Sông núi nước Nam, vua Nam ở.” Dù ai đọc, câu ấy đã làm quân ta đứng thẳng lưng."
+            },
+            {
+              "speaker": "Lý Thường Kiệt",
+              "text": "Tiên sinh sẽ chép đó là thần hay là người?"
+            },
+            {
+              "speaker": "Quân sư",
+              "text": "Tôi sẽ chép rằng người đời truyền như thế. Còn bốn câu thơ, tôi chép không sót một chữ."
+            },
+            {
+              "speaker": "Lý Thường Kiệt",
+              "text": "Thật thà quá. Nhưng chính vì thế mà sách nhà tiên sinh đáng giữ."
+            },
+            {
+              "speaker": "Quân sư",
+              "text": "Ngày mai, xin ngài cho tôi đứng trên chiến lũy. Có những trang phải tận mắt nhìn mới chép được."
+            },
+            {
+              "speaker": "Lý Thường Kiệt",
+              "text": "Đứng sau lưng ta. Ta muốn trang ấy có kết thúc đẹp."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

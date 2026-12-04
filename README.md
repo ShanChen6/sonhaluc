@@ -16,6 +16,7 @@ Nền tảng phát hành: **web, responsive** (máy tính, máy tính bảng, đ
 | [Kịch bản hội thoại Support](docs/design/support-dialogues.md) | 101 đoạn hội thoại Support C/B/A theo từng phần và giai đoạn, gồm 21 đoạn của trục Quân sư ↔ chủ tướng |
 | [Ghi chú đối chiếu lịch sử](docs/design/history-notes/README.md) | Đối chiếu từng phần với Toàn thư, Hoàng Lê nhất thống chí và Đại Nam thực lục |
 | [Hội thoại cốt truyện](docs/design/chapter-dialogues/part-1.md) | Hội thoại trước và sau trận theo chương (hiện có Phần I Ch.1 và Ch.6) |
+| [Thư viện Sơn Hà Lục](docs/design/library/part-1.md) | Trang ghi chép lịch sử mở sau mỗi chương (hiện có Phần I Ch.1 và Ch.6) |
 | [Định hướng đồ họa](docs/design/art-direction.md) | Phong cách “trang sách Sơn Hà Lục”: nét mực, giấy dó, màu phẳng |
 | [Quy trình hình ảnh](docs/design/art-pipeline.md) | Vẽ tay + prompt tạo ảnh: chia việc, khối phong cách chung, mẫu prompt, bước kiểm tra |
 
@@ -39,7 +40,7 @@ Hướng dẫn cho AI làm việc trong repo: [AGENTS.md](AGENTS.md).
 
 ## Trạng thái
 
-Dự án đang ở **M2 (bản chơi thử Phần I)**: `/game` chơi được Chương 1 và Chương 6 (Bạch Đằng) kèm đặt tên quân sư, hội thoại và nhiệm vụ 4 tầng; trận thử lõi ở `/game/test`. Mốc tiếp theo là **M3 (tiến trình: EXP, Support, Prep)**.
+Dự án đang ở **M3 (tiến trình)**: `/game` chơi được Chương 1 và Chương 6 (Bạch Đằng) với chọn độ khó, đặt tên quân sư, hội thoại, nhiệm vụ 4 tầng, EXP và lên cấp, Support (xem hội thoại khi đủ điểm) và Thư viện *Sơn Hà Lục*; trận thử lõi ở `/game/test`. Còn lại của M3: thăng cấp binh chủng, chọn quân và trang bị.
 
 ## Chạy trên máy
 

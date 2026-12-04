@@ -60,8 +60,15 @@ export function shortName(name: string): string {
     .join("");
 }
 
+const MAX_ZOOM = 3;
+/** Ngưỡng (px) phân biệt chạm với kéo. */
+const DRAG_SLOP = 8;
+
 export default function BattleStage({ view, onTile }: Props) {
   const hostRef = useRef<HTMLDivElement>(null);
+  // Camera: zoom ≥ 1 nhân với cỡ ô vừa khung; pan là độ lệch (px) của bàn cờ so với vị trí căn giữa.
+  const camRef = useRef({ zoom: 1, panX: 0, panY: 0 });
+  const zoomByRef = useRef<(factor: number, cx?: number, cy?: number) => void>(() => {});
   const appRef = useRef<Application | null>(null);
   const viewRef = useRef(view);
   const onTileRef = useRef(onTile);
@@ -98,23 +105,119 @@ export default function BattleStage({ view, onTile }: Props) {
       board.addChild(tiles, marks, units);
       app.stage.addChild(board);
 
+      const fit = () => {
+        const v = viewRef.current;
+        return Math.max(8, Math.floor(Math.min(app.screen.width / v.grid.width, app.screen.height / v.grid.height)));
+      };
+      /** Giữ bàn cờ không trôi khỏi khung: khi to hơn khung thì mép bàn không lọt vào trong. */
+      const clampPan = () => {
+        const v = viewRef.current;
+        const cam = camRef.current;
+        const size = Math.floor(fit() * cam.zoom);
+        const limX = Math.max(0, (size * v.grid.width - app.screen.width) / 2);
+        const limY = Math.max(0, (size * v.grid.height - app.screen.height) / 2);
+        cam.panX = Math.max(-limX, Math.min(limX, cam.panX));
+        cam.panY = Math.max(-limY, Math.min(limY, cam.panY));
+      };
       const layout = () => {
         const v = viewRef.current;
-        const size = Math.floor(Math.min(app.screen.width / v.grid.width, app.screen.height / v.grid.height));
-        const ox = Math.floor((app.screen.width - size * v.grid.width) / 2);
-        const oy = Math.floor((app.screen.height - size * v.grid.height) / 2);
-        return { size: Math.max(8, size), ox, oy };
+        clampPan();
+        const cam = camRef.current;
+        const size = Math.floor(fit() * cam.zoom);
+        const ox = Math.floor((app.screen.width - size * v.grid.width) / 2 + cam.panX);
+        const oy = Math.floor((app.screen.height - size * v.grid.height) / 2 + cam.panY);
+        return { size, ox, oy };
       };
-
-      app.stage.eventMode = "static";
-      app.stage.hitArea = app.screen;
-      app.stage.on("pointertap", (e) => {
+      const tileAt = (px: number, py: number) => {
         const { size, ox, oy } = layout();
         const v = viewRef.current;
-        const x = Math.floor((e.global.x - ox) / size);
-        const y = Math.floor((e.global.y - oy) / size);
-        if (x >= 0 && y >= 0 && x < v.grid.width && y < v.grid.height) onTileRef.current(x, y);
+        const x = Math.floor((px - ox) / size);
+        const y = Math.floor((py - oy) / size);
+        return x >= 0 && y >= 0 && x < v.grid.width && y < v.grid.height ? ([x, y] as const) : null;
+      };
+      /** Phóng to/thu nhỏ quanh điểm (cx, cy) trên canvas, mặc định là tâm khung. */
+      const zoomBy = (factor: number, cx = app.screen.width / 2, cy = app.screen.height / 2) => {
+        const cam = camRef.current;
+        const next = Math.max(1, Math.min(MAX_ZOOM, cam.zoom * factor));
+        const k = next / cam.zoom;
+        // Điểm dưới con trỏ đứng yên: tâm khung + pan dịch theo tỉ lệ.
+        const mx = cx - app.screen.width / 2;
+        const my = cy - app.screen.height / 2;
+        cam.panX = mx - (mx - cam.panX) * k;
+        cam.panY = my - (my - cam.panY) * k;
+        cam.zoom = next;
+        draw();
+      };
+      zoomByRef.current = zoomBy;
+
+      // Chạm, kéo, chụm hai ngón bằng Pointer Events trên canvas (một bộ cho chuột, bút, cảm ứng).
+      const canvas = app.canvas;
+      canvas.style.touchAction = "none";
+      const pts = new Map<number, { x: number; y: number }>();
+      let gesture: { startX: number; startY: number; panX: number; panY: number; moved: boolean; pinch?: { dist: number; zoom: number } } | null = null;
+      const local = (e: MouseEvent) => {
+        const r = canvas.getBoundingClientRect();
+        return { x: e.clientX - r.left, y: e.clientY - r.top };
+      };
+      const dist = () => {
+        const [a, b] = [...pts.values()];
+        return a && b ? Math.hypot(a.x - b.x, a.y - b.y) : 0;
+      };
+      canvas.addEventListener("pointerdown", (e) => {
+        canvas.setPointerCapture(e.pointerId);
+        pts.set(e.pointerId, local(e));
+        const p = local(e);
+        const cam = camRef.current;
+        if (pts.size === 1) gesture = { startX: p.x, startY: p.y, panX: cam.panX, panY: cam.panY, moved: false };
+        else if (pts.size === 2 && gesture) gesture = { ...gesture, moved: true, pinch: { dist: dist(), zoom: cam.zoom } };
       });
+      canvas.addEventListener("pointermove", (e) => {
+        if (!pts.has(e.pointerId) || !gesture) return;
+        pts.set(e.pointerId, local(e));
+        const cam = camRef.current;
+        if (gesture.pinch && pts.size >= 2) {
+          const [a, b] = [...pts.values()];
+          const d = dist();
+          if (d > 0 && gesture.pinch.dist > 0) zoomBy((gesture.pinch.zoom * d) / gesture.pinch.dist / cam.zoom, (a!.x + b!.x) / 2, (a!.y + b!.y) / 2);
+          return;
+        }
+        const p = local(e);
+        const dx = p.x - gesture.startX;
+        const dy = p.y - gesture.startY;
+        if (!gesture.moved && Math.hypot(dx, dy) < DRAG_SLOP) return;
+        gesture.moved = true;
+        cam.panX = gesture.panX + dx;
+        cam.panY = gesture.panY + dy;
+        draw();
+      });
+      const end = (e: PointerEvent, cancelled: boolean) => {
+        if (!pts.has(e.pointerId)) return;
+        const p = local(e);
+        pts.delete(e.pointerId);
+        if (pts.size > 0) {
+          // Nhấc một ngón khi đang chụm: ngón còn lại tiếp tục kéo từ vị trí hiện tại.
+          const [rest] = [...pts.values()];
+          const cam = camRef.current;
+          if (rest && gesture) gesture = { startX: rest.x, startY: rest.y, panX: cam.panX, panY: cam.panY, moved: true };
+          return;
+        }
+        if (!cancelled && gesture && !gesture.moved) {
+          const t = tileAt(p.x, p.y);
+          if (t) onTileRef.current(t[0], t[1]);
+        }
+        gesture = null;
+      };
+      canvas.addEventListener("pointerup", (e) => end(e, false));
+      canvas.addEventListener("pointercancel", (e) => end(e, true));
+      canvas.addEventListener(
+        "wheel",
+        (e) => {
+          e.preventDefault();
+          const p = local(e);
+          zoomBy(e.deltaY < 0 ? 1.15 : 1 / 1.15, p.x, p.y);
+        },
+        { passive: false },
+      );
 
       const draw = () => {
         const v = viewRef.current;
@@ -203,7 +306,6 @@ export default function BattleStage({ view, onTile }: Props) {
       draw();
       ro = new ResizeObserver(() => {
         app.resize();
-        app.stage.hitArea = app.screen;
         draw();
       });
       ro.observe(host);
@@ -213,10 +315,34 @@ export default function BattleStage({ view, onTile }: Props) {
       cancelled = true;
       ro?.disconnect();
       drawRef.current = () => {};
+      zoomByRef.current = () => {};
       appRef.current?.destroy(true, { children: true });
       appRef.current = null;
     };
   }, []);
 
-  return <div ref={hostRef} className="h-full w-full touch-manipulation" data-testid="battle-stage" />;
+  return (
+    <div className="relative h-full w-full">
+      <div ref={hostRef} className="h-full w-full overflow-hidden" data-testid="battle-stage" />
+      <div className="absolute right-2 bottom-2 flex flex-col gap-1" role="group" aria-label="Thu phóng bàn cờ">
+        <button type="button" className="zoom-btn" aria-label="Phóng to" onClick={() => zoomByRef.current(1.4)}>
+          +
+        </button>
+        <button type="button" className="zoom-btn" aria-label="Thu nhỏ" onClick={() => zoomByRef.current(1 / 1.4)}>
+          −
+        </button>
+        <button
+          type="button"
+          className="zoom-btn text-xs"
+          aria-label="Vừa khung"
+          onClick={() => {
+            camRef.current = { zoom: 1, panX: 0, panY: 0 };
+            drawRef.current();
+          }}
+        >
+          ⤢
+        </button>
+      </div>
+    </div>
+  );
 }

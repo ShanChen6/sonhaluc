@@ -6,7 +6,7 @@ import { CHAPTERS, loadChapter, sceneById } from "../../src/data/chapters";
 
 test("mỗi chương nạp được, quân sư mang tên người chơi", () => {
   for (const c of CHAPTERS) {
-    const { initial, setup } = loadChapter(c.id, "Lục Văn");
+    const { initial, setup } = loadChapter(c.id, { playerName: "Lục Văn" });
     const s = initial();
     const avatar = s.units.find((u) => u.isAvatar);
     assert.ok(avatar, `${c.id}: có quân sư`);
@@ -27,9 +27,10 @@ test("Ch.6 bắt đầu khi nước lên: bãi cọc là cọc ẩn", () => {
 });
 
 // Người chơi chỉ bấm hết lượt; AI địch phải luôn ra lệnh hợp lệ tới khi trận kết thúc.
-for (const c of CHAPTERS) {
-  test(`${c.id}: AI địch luôn ra lệnh hợp lệ tới hết trận`, () => {
-    const { initial, setup } = loadChapter(c.id);
+for (const c of CHAPTERS) for (const difficulty of ["easy", "normal", "hard"] as const) {
+  test(`${c.id} (${difficulty}): AI địch luôn ra lệnh hợp lệ tới hết trận`, () => {
+    const { initial, setup } = loadChapter(c.id, { difficulty });
+    assert.equal(setup.difficulty, difficulty);
     let s: BattleState = initial();
     let steps = 0;
     while (s.outcome === "ongoing" && steps < 2000) {
@@ -41,3 +42,16 @@ for (const c of CHAPTERS) {
     assert.notEqual(s.outcome, "victory", "đứng yên thì không thể thắng");
   });
 }
+
+test("tiến trình đã lưu được áp vào đơn vị và cặp Support khi nạp chương", () => {
+  const stats = { hp: 40, atk: 12, def: 9, res: 4, dex: 10, spd: 10, lck: 8, mov: 5 };
+  const progress = { roster: { "ngo-quyen": { level: 4, exp: 30, stats } }, supports: { "dinh-cong-tru--ngo-quyen": { points: 12, rank: "C" as const } } };
+  const { initial, setup } = loadChapter("p1-ch01", { progress });
+  const nq = initial().units.find((u) => u.id === "ngo-quyen")!;
+  assert.equal(nq.level, 4);
+  assert.equal(nq.hp, 40);
+  assert.deepEqual(nq.stats, stats);
+  const link = setup.supports?.find((l) => l.id === "dinh-cong-tru--ngo-quyen");
+  assert.equal(link?.rank, "C");
+  assert.ok(setup.supports?.some((l) => l.id === "ngo-quyen--quan-su-p1"));
+});

@@ -52,7 +52,7 @@ function terrainScore(setup: BattleSetup, s: BattleState, tile: Pos): number {
 
 function candidatesFor(setup: BattleSetup, s: BattleState, me: UnitState, threats: Map<string, Set<number>>): Candidate[] {
   const ctx = combatContext(setup, s);
-  const w = setup.set.rules.ai;
+  const w = { ...setup.set.rules.ai, ...setup.set.rules.aiDifficulty[setup.difficulty ?? "normal"] };
   const behavior = me.behavior === "guard-area" ? (me.triggered ? "charge" : "hold") : (me.behavior ?? "charge");
   const riskW = me.isBoss || behavior === "hold" ? w.riskBoss : w.risk;
 
