@@ -6,13 +6,14 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import BattleScreen, { type BattleResult } from "@/components/battle/BattleScreen";
-import { DifficultySelect, Library, Prep, Report, type RosterRow } from "@/components/game/Camp";
+import { DifficultySelect, Library, Prep, Report, type RosterRow, type SlotRow } from "@/components/game/Camp";
 import { DIFFICULTY_LABEL } from "@/components/labels";
 import Dialogue from "@/components/story/Dialogue";
-import { availableConversations, rankUp, settleVictory, type ConversationRef, type VictoryReport } from "@/core/progress/campaign";
+import { applyPromotion, availableConversations, equip, rankUp, repair, settleVictory, type ConversationRef, type Progress, type RosterEntry, type VictoryReport } from "@/core/progress/campaign";
+import { promotedStats, promotionTarget } from "@/core/progress/classes";
 import type { Difficulty } from "@/core/types";
-import { CHAPTERS, LIBRARY, loadChapter, sceneById, supportPair, SUPPORTS } from "@/data/chapters";
-import { RULESET } from "@/data/rules";
+import { benchFor, canStandAt, CHAPTERS, classById, fixedWeaponIds, LIBRARY, loadChapter, openSlots, rewardsFor, sceneById, supportPair, SUPPORTS, unitDef } from "@/data/chapters";
+import { RULESET, weapon } from "@/data/rules";
 import type { StoryScene } from "@/data/schema";
 import { clearSave, cleanName, loadSave, NAME_MAX, newSave, recordClear, writeSave, type SaveData } from "@/lib/save";
 
@@ -46,6 +47,7 @@ function supportScene(ref: ConversationRef): StoryScene | undefined {
 export default function GameFlow() {
   const [save, setSave] = useState<SaveData | null>(null);
   const [screen, setScreen] = useState<Screen>({ k: "loading" });
+  const [deploy, setDeploy] = useState<Record<string, string>>({});
 
   useEffect(() => {
     // localStorage chỉ có ở trình duyệt nên đọc sau khi gắn.
@@ -64,6 +66,7 @@ export default function GameFlow() {
   const toPart = (s: SaveData | null) => setScreen(s?.difficulty[String(PART)] ? { k: "chapters" } : { k: "difficulty" });
 
   const startChapter = (id: string) => {
+    setDeploy({});
     const pre = chapter(id).dialogues.pre;
     setScreen(pre && sceneById(pre) ? { k: "pre", id } : { k: "prep", id });
   };
@@ -121,21 +124,98 @@ export default function GameFlow() {
       return <Dialogue key={scene.id} scene={scene} playerName={save!.playerName} onDone={done} />;
     }
     case "prep": {
-      const loaded = loadChapter(screen.id, { playerName: save!.playerName, progress: save!.progress, difficulty });
-      const roster: RosterRow[] = loaded
-        .initial()
-        .units.filter((u) => u.faction === "player")
-        .map((u) => ({ id: u.id, name: u.name, level: u.level ?? 1, exp: u.exp ?? 0, stats: u.stats }));
+      const def = chapter(screen.id);
+      const progress = save!.progress;
+      const loaded = loadChapter(screen.id, { playerName: save!.playerName, progress, difficulty, deploy });
+      const players = loaded.initial().units.filter((u) => u.faction === "player");
+      const fixed = fixedWeaponIds(def);
+      const cleared = new Set(Object.keys(save!.cleared));
+      const unitIdOf = (id: string) => progress.roster[id]?.unitId ?? def.player.find((p) => p.id === id)?.unitId;
+      /** Bảo đảm đơn vị có mục trong đội hình đã lưu trước khi đổi đồ, sửa, thăng cấp. */
+      const withEntry = (pr: Progress, id: string): Progress => {
+        if (pr.roster[id]) return pr;
+        const u = players.find((x) => x.id === id)!;
+        const ud = unitDef(unitIdOf(id))!;
+        const w = fixed.has(id) ? weapon(ud.weaponId) : u.weapon;
+        const entry: RosterEntry = { unitId: ud.id, level: u.level ?? 1, exp: u.exp ?? 0, stats: { ...u.stats }, weapon: { weaponId: w.id, durability: fixed.has(id) ? w.durability : u.durability } };
+        return { ...pr, roster: { ...pr.roster, [id]: entry } };
+      };
+      const setProgress = (pr: Progress) => update({ ...save!, progress: pr });
+      const rows: RosterRow[] = players.map((u) => {
+        const ud = unitDef(unitIdOf(u.id));
+        const cls = classById(progress.roster[u.id]?.classId ?? ud?.classId);
+        const target = classById(promotionTarget(cls, u.level ?? 1, cleared) ?? undefined);
+        const isFixed = fixed.has(u.id);
+        return {
+          id: u.id,
+          name: u.name,
+          level: u.level ?? 1,
+          exp: u.exp ?? 0,
+          stats: u.stats,
+          className: cls?.name ?? "—",
+          weaponName: u.weapon.name,
+          durability: u.durability,
+          maxDurability: u.weapon.durability,
+          fixedWeapon: isFixed,
+          promoteTo: target?.name,
+          canRepair: !isFixed && u.durability < u.weapon.durability && progress.inventory.materials >= RULESET.rules.progress.repairCost,
+          equipOptions: isFixed
+            ? []
+            : progress.inventory.convoy
+                .map((it, index) => ({ it, index }))
+                .filter(({ it }) => cls?.weaponTypes.includes(weapon(it.weaponId).type) ?? false)
+                .map(({ it, index }) => ({ index, label: `${weapon(it.weaponId).name} (bền ${it.durability}/${weapon(it.weaponId).durability})` })),
+        };
+      });
+      const bench = benchFor(def, progress);
+      const slots: SlotRow[] = openSlots(def).map((slot) => {
+        const current = deploy[slot.id] ?? slot.id;
+        const label = (id: string, uid: string | undefined) => {
+          const ud = unitDef(uid);
+          const r = progress.roster[id];
+          return `${ud?.name ?? id} · Cấp ${r?.level ?? 1}`;
+        };
+        const taken = new Set(Object.entries(deploy).filter(([k]) => k !== slot.id).map(([, v]) => v));
+        return {
+          slotId: slot.id,
+          current,
+          options: [
+            { id: slot.id, label: `${label(slot.id, slot.unitId)} (mặc định)` },
+            ...bench.filter((b) => !taken.has(b.id) && canStandAt(def, slot, b.unitId)).map((b) => ({ id: b.id, label: label(b.id, b.unitId) })),
+          ],
+        };
+      });
       return (
         <Prep
           title={shortTitle(screen.id)}
           difficulty={difficulty}
-          roster={roster}
+          roster={rows}
+          slots={slots.filter((sl) => sl.options.length > 1)}
+          materials={progress.inventory.materials}
+          convoy={progress.inventory.convoy.map((it) => `${weapon(it.weaponId).name} (${it.durability})`)}
+          repairCost={RULESET.rules.progress.repairCost}
           pairIds={(loaded.setup.supports ?? []).map((l) => l.id)}
-          progress={save!.progress}
-          available={available(chapter(screen.id).number)}
+          progress={progress}
+          available={available(def.number)}
           playerName={save!.playerName}
           onView={(ref) => setScreen({ k: "support", ref, back: screen })}
+          onPromote={(id) => {
+            const pr = withEntry(progress, id);
+            const entry = pr.roster[id]!;
+            const cls = classById(entry.classId ?? unitDef(unitIdOf(id))?.classId);
+            const to = classById(promotionTarget(cls, entry.level, cleared) ?? undefined);
+            if (to) setProgress(applyPromotion(pr, id, to.id, promotedStats(entry.stats, to)));
+          }}
+          onRepair={(id) => {
+            const pr = withEntry(progress, id);
+            const w = pr.roster[id]!.weapon!;
+            setProgress(repair(pr, id, w, weapon(w.weaponId).durability, RULESET.rules.progress.repairCost));
+          }}
+          onEquip={(id, index) => {
+            const pr = withEntry(progress, id);
+            setProgress(equip(pr, id, index, pr.roster[id]!.weapon!));
+          }}
+          onDeploy={(slotId, unitId) => setDeploy((d) => (unitId === slotId ? Object.fromEntries(Object.entries(d).filter(([k]) => k !== slotId)) : { ...d, [slotId]: unitId }))}
           onStart={() => setScreen({ k: "battle", id: screen.id })}
           onBack={() => setScreen({ k: "chapters" })}
         />
@@ -148,6 +228,7 @@ export default function GameFlow() {
           id={screen.id}
           save={save!}
           difficulty={difficulty}
+          deploy={deploy}
           onExit={() => setScreen({ k: "chapters" })}
           onFinish={(r, report) => {
             if (r.outcome !== "victory" || !report) return;
@@ -177,17 +258,19 @@ function ChapterBattle({
   id,
   save,
   difficulty,
+  deploy,
   onFinish,
   onExit,
 }: {
   id: string;
   save: SaveData;
   difficulty: Difficulty;
+  deploy: Record<string, string>;
   onFinish: (r: BattleResult, report?: VictoryReport) => void;
   onExit: () => void;
 }) {
   // Nạp một lần khi vào trận; tiến trình đổi sau khi thắng không làm dựng lại trận đang mở.
-  const [loaded] = useState(() => loadChapter(id, { playerName: save.playerName, progress: save.progress, difficulty }));
+  const [loaded] = useState(() => loadChapter(id, { playerName: save.playerName, progress: save.progress, difficulty, deploy }));
   const startProgress = useMemo(() => save.progress, [loaded]); // eslint-disable-line react-hooks/exhaustive-deps
   return (
     <BattleScreen
@@ -196,7 +279,19 @@ function ChapterBattle({
       title={`Ch.${loaded.def.number} · ${loaded.def.title.split(" — ")[0]}`}
       objectives={loaded.objectives}
       hints={loaded.def.hints}
-      onFinish={(r) => onFinish(r, r.outcome === "victory" ? settleVictory(RULESET.rules, startProgress, loaded.setup, loaded.initial(), r.state) : undefined)}
+      onFinish={(r) =>
+        onFinish(
+          r,
+          r.outcome === "victory"
+            ? settleVictory(RULESET.rules, startProgress, loaded.setup, loaded.initial(), r.state, {
+                fixedWeapon: fixedWeaponIds(loaded.def),
+                unitIdOf: (uid) => startProgress.roster[uid]?.unitId ?? loaded.def.player.find((p) => p.id === uid)?.unitId,
+                rewards: rewardsFor(loaded.def, r.achieved),
+                weaponOf: weapon,
+              })
+            : undefined,
+        )
+      }
       onExit={onExit}
     />
   );

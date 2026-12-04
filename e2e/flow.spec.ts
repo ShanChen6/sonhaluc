@@ -108,3 +108,43 @@ test("bàn cờ phóng to bằng nút, vẫn chạm chọn quân được", asyn
   await tap(3, 9);
   await expect(page.getByTestId("unit-card")).toContainText("Ngô Quyền");
 });
+
+test("chuẩn bị trận: sửa vũ khí, đổi vũ khí từ kho, thăng cấp quân sư", async ({ page }) => {
+  const stats = { hp: 24, atk: 7, def: 5, res: 9, dex: 10, spd: 9, lck: 10, mov: 5 };
+  const save = {
+    version: 2,
+    playerName: "Minh",
+    cleared: {},
+    difficulty: { "1": "normal" },
+    progress: {
+      roster: {
+        "quan-su-p1": { unitId: "quan-su-p1", level: 10, exp: 0, stats, weapon: { weaponId: "quat-lenh", durability: 30 } },
+        "ngo-quyen": { unitId: "ngo-quyen", level: 2, exp: 0, stats, weapon: { weaponId: "kiem-sat", durability: 5 } },
+      },
+      supports: {},
+      inventory: { convoy: [{ weaponId: "giao-ky", durability: 20 }], materials: 2 },
+    },
+  };
+  await page.addInitScript((s) => window.localStorage.setItem("sonhaluc.save", s), JSON.stringify(save));
+  await page.goto("/game");
+  await page.getByRole("button", { name: "Tiếp tục (Minh)" }).click();
+  await page.getByRole("button", { name: /Chương 1:/ }).click();
+  await page.getByRole("button", { name: "Bỏ qua" }).click();
+  await expect(page.getByTestId("inventory")).toContainText("Vật liệu rèn: 2");
+
+  const nq = page.getByTestId("unit-ngo-quyen");
+  await expect(nq).toContainText("Bền 5/");
+  await nq.getByRole("button", { name: /Sửa vũ khí/ }).click();
+  await expect(nq).not.toContainText("Bền 5/");
+  await expect(page.getByTestId("inventory")).toContainText("Vật liệu rèn: 1");
+
+  const ct = page.getByTestId("unit-dinh-cong-tru");
+  await ct.getByRole("combobox", { name: /Đổi vũ khí/ }).selectOption({ index: 1 });
+  await expect(ct).toContainText("Bền 20/");
+  await expect(page.getByTestId("inventory")).toContainText("Giáo sắt");
+
+  const qs = page.getByTestId("unit-quan-su-p1");
+  await qs.getByRole("button", { name: "Thăng cấp: Sử Quân Sư" }).click();
+  await expect(qs).toContainText("Sử Quân Sư");
+  await expect(qs).toContainText("Đi 6");
+});

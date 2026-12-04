@@ -6,6 +6,7 @@ Ngày theo giờ Việt Nam (UTC+7).
 
 | Ngày | Quyết định | Chi tiết |
 | :--- | :--- | :--- |
+| 05/12/2026 | **Làm lối chơi trước, cân bằng sau**: không chỉnh số liệu tới khi đủ lối chơi | [roadmap.md](roadmap.md) |
 | 05/12/2026 | Có **chọn độ khó Dễ / Bình thường / Khó** trước khi vào mỗi phần | [ai-spec.md](ai-spec.md) mục 3 |
 | 05/12/2026 | Đơn vị ta gục trong trận **luôn hồi phục** ở chương sau; permadeath và độ khó để M6 (thành tùy chọn) | [open-questions.md](open-questions.md) |
 | 05/12/2026 | M2: bản đồ chương viết thẳng trong JSON (`rows` + `legend`), chưa dùng Tiled; hội thoại cốt truyện viết ở `docs/design/chapter-dialogues/` rồi sinh JSON bằng `pnpm story:build` | [data-model.md](data-model.md#file-chương-ở-m2), [content-pipeline.md](content-pipeline.md) |

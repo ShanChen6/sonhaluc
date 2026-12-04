@@ -21,6 +21,7 @@ export const unitDefSchema = z
     isProtected: z.boolean().optional(),
     archetypes: z.array(archetype).min(1),
     moveType,
+    classId: z.string().optional(),
     weaponId: z.string(),
     skills: z.array(z.string()).optional(),
     personalSkill: z.object({ name: z.string(), text: z.string() }).optional(),
@@ -49,7 +50,9 @@ export const conditionSchema: z.ZodType<Condition> = z.lazy(() =>
   ]),
 );
 
-const objective = z.object({ id: z.string(), text: z.string().min(1), condition: conditionSchema }).strict();
+const reward = z.object({ materials: z.number().int().positive().optional(), weapons: z.array(z.string()).optional() }).strict();
+
+const objective = z.object({ id: z.string(), text: z.string().min(1), condition: conditionSchema, reward: reward.optional() }).strict();
 
 const placement = z
   .object({
@@ -104,11 +107,35 @@ export const chapterSchema = z
     items: z.array(z.object({ id: z.string(), tag: z.string(), name: z.string(), at: pos, supply: z.number().int().nonnegative().optional() }).strict()),
     objectives: z.object({ primary: objective, secondary: z.array(objective), character: z.array(objective), mastery: z.array(objective) }).strict(),
     hints: z.array(z.string()),
+    /** Thưởng khi thắng chương (ngoài thưởng từng nhiệm vụ). */
+    rewards: reward.optional(),
+    /** id đặt quân bắt buộc xuất trận; các ô còn lại người chơi đổi quân được ở màn chuẩn bị. */
+    deployment: z.object({ forced: z.array(z.string()) }).strict(),
     dialogues: z.object({ pre: z.string().optional(), post: z.string().optional() }).strict(),
   })
   .strict();
 
 export type UnitDef = z.infer<typeof unitDefSchema>;
+
+const weaponType = z.enum(["sword", "spear", "axe", "bow", "crossbow", "boat-light", "boat-war", "boat-transport", "siege", "firearm", "staff"]);
+
+export const classFileSchema = z
+  .object({
+    $comment: z.string().optional(),
+    classes: z.array(
+      z
+        .object({
+          id: z.string().regex(/^[a-z0-9-]+$/),
+          name: z.string().min(1),
+          tier: z.union([z.literal(1), z.literal(2)]),
+          weaponTypes: z.array(weaponType).min(1),
+          promotesTo: z.object({ classId: z.string(), minLevel: z.number().int().min(1), requires: z.string().regex(/^cleared:p[1-7]-ch\d{2}$/).optional() }).strict().optional(),
+          promotionBonus: z.object(Object.fromEntries(Object.keys(statsShape).map((k) => [k, z.number().int().optional()]))).strict().optional(),
+        })
+        .strict(),
+    ),
+  })
+  .strict();
 export type ChapterDef = z.infer<typeof chapterSchema>;
 
 export const storyFileSchema = z

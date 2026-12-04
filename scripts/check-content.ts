@@ -10,7 +10,7 @@ import { existsSync, readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import type { z } from "zod";
 import type { Condition } from "../src/core/objectives/objectives";
-import { chapterSchema, libraryFileSchema, storyFileSchema, supportFileSchema, unitFileSchema, type ChapterDef } from "../src/data/schema";
+import { chapterSchema, classFileSchema, libraryFileSchema, storyFileSchema, supportFileSchema, unitFileSchema, type ChapterDef } from "../src/data/schema";
 import { buildAll } from "./story";
 
 const ROOT = path.resolve("content");
@@ -47,13 +47,23 @@ const under = (sub: string) => files.filter((f) => f.startsWith(path.join(ROOT, 
 const terrainIds = new Set(((parsed.get(path.join(ROOT, "terrain/terrain.json")) as { terrain?: { id: string }[] })?.terrain ?? []).map((t) => t.id));
 const weaponIds = new Set(((parsed.get(path.join(ROOT, "weapons/weapons.json")) as { weapons?: { id: string }[] })?.weapons ?? []).map((w) => w.id));
 
+const classIds = new Set<string>();
+for (const f of under("classes")) {
+  const file = validate(f, classFileSchema);
+  for (const c of file?.classes ?? []) classIds.add(c.id);
+  for (const c of file?.classes ?? []) if (c.promotesTo && !file!.classes.some((x) => x.id === c.promotesTo!.classId)) errors.push(`${rel(f)}: ${c.id}: không có binh chủng ${c.promotesTo.classId}`);
+}
+
 const unitIds = new Set<string>();
+const protectedUnits = new Set<string>();
 for (const f of under("units")) {
   const file = validate(f, unitFileSchema);
   for (const u of file?.units ?? []) {
     if (unitIds.has(u.id)) errors.push(`${rel(f)}: id đơn vị trùng: ${u.id}`);
     unitIds.add(u.id);
     if (!weaponIds.has(u.weaponId)) errors.push(`${rel(f)}: ${u.id}: không có vũ khí ${u.weaponId}`);
+    if (u.isProtected) protectedUnits.add(u.id);
+    if (u.classId && !classIds.has(u.classId)) errors.push(`${rel(f)}: ${u.id}: không có binh chủng ${u.classId}`);
   }
 }
 
@@ -132,6 +142,17 @@ function checkChapter(f: string, c: ChapterDef): void {
     for (const a of refs.areas) if (!(a in c.areas)) err(`nhiệm vụ ${o.id}: không có vùng ${a}`);
   }
   for (const s of [c.dialogues.pre, c.dialogues.post]) if (s && !sceneIds.has(s)) err(`không có cảnh hội thoại ${s}`);
+
+  // Chọn quân: ô bắt buộc phải có thật; quân được nhiệm vụ nhắc tên hoặc cần bảo vệ thì phải là ô bắt buộc.
+  const playerIds = new Set(c.player.map((p) => p.id));
+  for (const id of c.deployment.forced) if (!playerIds.has(id)) err(`deployment.forced: không có quân ${id}`);
+  for (const p of c.player) if (protectedUnits.has(p.unitId) && !c.deployment.forced.includes(p.id)) err(`${p.id} cần bảo vệ nên phải nằm trong deployment.forced`);
+  for (const o of objs) {
+    const refs = { units: [] as string[], areas: [] as string[] };
+    conditionRefs(o.condition, refs);
+    for (const u of refs.units) if (playerIds.has(u) && !c.deployment.forced.includes(u)) err(`nhiệm vụ ${o.id} nhắc ${u} nên ${u} phải nằm trong deployment.forced`);
+  }
+  for (const rw of [c.rewards, ...objs.map((o) => o.reward)]) for (const w of rw?.weapons ?? []) if (!weaponIds.has(w)) err(`phần thưởng: không có vũ khí ${w}`);
 }
 
 const chapterIds = new Set(under("chapters").map((f) => path.basename(f, ".json")));

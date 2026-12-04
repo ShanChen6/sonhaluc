@@ -9,7 +9,9 @@ import { STAT_KEYS } from "@/core/progress/exp";
 import type { Difficulty, Stats, SupportRank } from "@/core/types";
 import { supportPair } from "@/data/chapters";
 import type { LibraryPage } from "@/data/schema";
-import { RULESET } from "@/data/rules";
+import { RULESET, weapon } from "@/data/rules";
+
+const weaponName = (id: string) => weapon(id).name;
 
 const RANKS: SupportRank[] = ["C", "B", "A"];
 
@@ -43,6 +45,23 @@ export interface RosterRow {
   level: number;
   exp: number;
   stats: Stats;
+  className: string;
+  weaponName: string;
+  durability: number;
+  maxDurability: number;
+  /** Vũ khí do chương cấp sẵn (ví dụ thuyền): không đổi, không sửa. */
+  fixedWeapon: boolean;
+  /** Tên binh chủng thăng lên được ngay, nếu có. */
+  promoteTo?: string;
+  canRepair: boolean;
+  equipOptions: { index: number; label: string }[];
+}
+
+export interface SlotRow {
+  slotId: string;
+  /** id đơn vị đang đứng ở ô này. */
+  current: string;
+  options: { id: string; label: string }[];
 }
 
 function StatLine({ stats }: { stats: Stats }) {
@@ -105,22 +124,38 @@ export function Prep({
   title,
   difficulty,
   roster,
+  slots,
+  materials,
+  convoy,
+  repairCost,
   pairIds,
   progress,
   available,
   playerName,
   onView,
+  onPromote,
+  onRepair,
+  onEquip,
+  onDeploy,
   onStart,
   onBack,
 }: {
   title: string;
   difficulty: Difficulty;
   roster: RosterRow[];
+  slots: SlotRow[];
+  materials: number;
+  convoy: string[];
+  repairCost: number;
   pairIds: string[];
   progress: Progress;
   available: ConversationRef[];
   playerName: string;
   onView: (r: ConversationRef) => void;
+  onPromote: (unitId: string) => void;
+  onRepair: (unitId: string) => void;
+  onEquip: (unitId: string, index: number) => void;
+  onDeploy: (slotId: string, unitId: string) => void;
   onStart: () => void;
   onBack: () => void;
 }) {
@@ -130,21 +165,85 @@ export function Prep({
         <p className="text-sm text-dam">Chuẩn bị trận · Độ khó {DIFFICULTY_LABEL[difficulty].name}</p>
         <h1 className="text-2xl font-bold text-son">{title}</h1>
       </header>
+
+      {slots.length > 0 && (
+        <section aria-labelledby="xuat-tran" className="flex flex-col gap-2">
+          <h2 id="xuat-tran" className="text-xl font-semibold">
+            Xuất trận
+          </h2>
+          <p className="text-sm text-dam">Chủ tướng, quân sư và người có nhiệm vụ riêng luôn xuất trận. Các ô dưới đây đổi được người từ đội hình dự bị.</p>
+          <ul className="flex flex-col gap-2">
+            {slots.map((sl, i) => (
+              <li key={sl.slotId} className="flex flex-wrap items-center gap-2">
+                <label htmlFor={`slot-${sl.slotId}`} className="w-16 text-sm text-dam">
+                  Ô {i + 1}
+                </label>
+                <select id={`slot-${sl.slotId}`} className="min-h-11 flex-1 rounded border border-dam/50 bg-white/60 px-2" value={sl.current} onChange={(e) => onDeploy(sl.slotId, e.target.value)}>
+                  {sl.options.map((o) => (
+                    <option key={o.id} value={o.id}>
+                      {o.label}
+                    </option>
+                  ))}
+                </select>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
       <section aria-labelledby="doi-hinh" className="flex flex-col gap-2">
         <h2 id="doi-hinh" className="text-xl font-semibold">
           Đội hình
         </h2>
+        <p className="text-sm text-dam" data-testid="inventory">
+          Vật liệu rèn: {materials}
+          {convoy.length > 0 ? ` · Kho: ${convoy.join(", ")}` : " · Kho trống"}
+        </p>
         <ul className="flex flex-col gap-2">
           {roster.map((u) => (
-            <li key={u.id} className="flex flex-col rounded border border-dam/30 p-3">
+            <li key={u.id} className="flex flex-col gap-1 rounded border border-dam/30 p-3" data-testid={`unit-${u.id}`}>
               <span className="font-semibold">
-                {u.name} <span className="font-normal text-dam">· Cấp {u.level} · EXP {u.exp}/100</span>
+                {u.name}{" "}
+                <span className="font-normal text-dam">
+                  · {u.className} · Cấp {u.level} · EXP {u.exp}/100
+                </span>
               </span>
               <StatLine stats={u.stats} />
+              <span className="text-sm">
+                {u.weaponName} · Bền {u.durability}/{u.maxDurability}
+                {u.durability === 0 && <span className="text-son"> (gãy)</span>}
+                {u.fixedWeapon && <span className="text-dam"> · chương cấp sẵn</span>}
+              </span>
+              <span className="flex flex-wrap gap-2">
+                {u.promoteTo && (
+                  <button className="btn" onClick={() => onPromote(u.id)}>
+                    Thăng cấp: {u.promoteTo}
+                  </button>
+                )}
+                {u.canRepair && (
+                  <button className="btn-ghost" onClick={() => onRepair(u.id)}>
+                    Sửa vũ khí ({repairCost} vật liệu)
+                  </button>
+                )}
+                {u.equipOptions.length > 0 && (
+                  <select
+                    aria-label={`Đổi vũ khí cho ${u.name}`}
+                    className="min-h-11 rounded border border-dam/50 bg-white/60 px-2"
+                    value=""
+                    onChange={(e) => e.target.value !== "" && onEquip(u.id, Number(e.target.value))}
+                  >
+                    <option value="">Đổi vũ khí…</option>
+                    {u.equipOptions.map((o) => (
+                      <option key={o.index} value={o.index}>
+                        {o.label}
+                      </option>
+                    ))}
+                  </select>
+                )}
+              </span>
             </li>
           ))}
         </ul>
-        <p className="text-xs text-dam">Đội hình của chương này là cố định. Chọn quân xuất trận sẽ có ở các chương có nhiều tướng hơn.</p>
       </section>
       <SupportList pairIds={pairIds} progress={progress} available={available} playerName={playerName} onView={onView} />
       <div className="flex flex-wrap gap-2">
@@ -212,6 +311,12 @@ export function Report({
           onView={onView}
         />
       )}
+      {(report.rewards.materials || report.rewards.weapons?.length) ? (
+        <p className="rounded border border-dam/30 p-3 text-sm" data-testid="rewards">
+          Phần thưởng:{" "}
+          {[report.rewards.materials ? `${report.rewards.materials} vật liệu rèn` : null, ...(report.rewards.weapons ?? []).map(weaponName)].filter(Boolean).join(", ")}
+        </p>
+      ) : null}
       {newPage && (
         <p className="rounded border-l-4 border-son bg-giay p-3 text-sm">
           Thư viện <em>Sơn Hà Lục</em> có trang mới: <b>{newPage.title}</b>.

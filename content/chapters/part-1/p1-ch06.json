@@ -229,6 +229,9 @@
           "type": "counter-at-least",
           "counter": "stake-trap",
           "value": 3
+        },
+        "reward": {
+          "materials": 2
         }
       }
     ],
@@ -240,6 +243,9 @@
           "type": "counter-at-least",
           "counter": "hieu-lenh-bach-dang",
           "value": 1
+        },
+        "reward": {
+          "materials": 1
         }
       }
     ],
@@ -250,6 +256,11 @@
         "condition": {
           "type": "morale-at-least",
           "value": 75
+        },
+        "reward": {
+          "weapons": [
+            "kiem-sat"
+          ]
         }
       }
     ]
@@ -262,5 +273,17 @@
   "dialogues": {
     "pre": "p1-ch06-pre",
     "post": "p1-ch06-post"
+  },
+  "rewards": {
+    "materials": 1,
+    "weapons": [
+      "no-cung"
+    ]
+  },
+  "deployment": {
+    "forced": [
+      "quan-su-p1",
+      "ngo-quyen"
+    ]
   }
 }

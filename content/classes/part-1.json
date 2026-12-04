@@ -1,0 +1,181 @@
+{
+  "$comment": "Binh chủng Phần I (GDD mục 3.3). Số tạm, cân bằng sau.",
+  "classes": [
+    {
+      "id": "chap-but",
+      "name": "Chấp Bút",
+      "tier": 1,
+      "weaponTypes": [
+        "staff",
+        "bow"
+      ],
+      "promotesTo": {
+        "classId": "su-quan-su",
+        "minLevel": 10
+      }
+    },
+    {
+      "id": "su-quan-su",
+      "name": "Sử Quân Sư",
+      "tier": 2,
+      "weaponTypes": [
+        "staff",
+        "bow",
+        "crossbow"
+      ],
+      "promotionBonus": {
+        "hp": 3,
+        "atk": 2,
+        "def": 1,
+        "res": 2,
+        "dex": 2,
+        "spd": 1,
+        "mov": 1
+      }
+    },
+    {
+      "id": "nha-tuong-ai-chau",
+      "name": "Nha tướng Ái Châu",
+      "tier": 1,
+      "weaponTypes": [
+        "sword"
+      ],
+      "promotesTo": {
+        "classId": "ngo-vuong",
+        "minLevel": 1,
+        "requires": "cleared:p1-ch08"
+      }
+    },
+    {
+      "id": "ngo-vuong",
+      "name": "Ngô Vương",
+      "tier": 2,
+      "weaponTypes": [
+        "sword",
+        "spear"
+      ],
+      "promotionBonus": {
+        "hp": 4,
+        "atk": 2,
+        "def": 2,
+        "res": 1,
+        "dex": 1,
+        "spd": 1,
+        "mov": 1
+      }
+    },
+    {
+      "id": "phu-viet",
+      "name": "Phủ việt",
+      "tier": 1,
+      "weaponTypes": [
+        "axe"
+      ],
+      "promotesTo": {
+        "classId": "tran-thu",
+        "minLevel": 10
+      }
+    },
+    {
+      "id": "tran-thu",
+      "name": "Trấn thủ",
+      "tier": 2,
+      "weaponTypes": [
+        "axe",
+        "spear"
+      ],
+      "promotionBonus": {
+        "hp": 5,
+        "atk": 2,
+        "def": 3,
+        "res": 1
+      }
+    },
+    {
+      "id": "giao-binh",
+      "name": "Giáo binh",
+      "tier": 1,
+      "weaponTypes": [
+        "spear"
+      ],
+      "promotesTo": {
+        "classId": "giao-tuong",
+        "minLevel": 10
+      }
+    },
+    {
+      "id": "giao-tuong",
+      "name": "Giáo tướng",
+      "tier": 2,
+      "weaponTypes": [
+        "spear",
+        "sword"
+      ],
+      "promotionBonus": {
+        "hp": 4,
+        "atk": 2,
+        "def": 2,
+        "dex": 1,
+        "spd": 1
+      }
+    },
+    {
+      "id": "thuy-binh",
+      "name": "Thủy binh",
+      "tier": 1,
+      "weaponTypes": [
+        "boat-light"
+      ],
+      "promotesTo": {
+        "classId": "thuy-quan-doi-truong",
+        "minLevel": 10
+      }
+    },
+    {
+      "id": "thuy-quan-doi-truong",
+      "name": "Thủy quân đội trưởng",
+      "tier": 2,
+      "weaponTypes": [
+        "boat-light",
+        "bow"
+      ],
+      "promotionBonus": {
+        "hp": 3,
+        "atk": 2,
+        "def": 1,
+        "dex": 2,
+        "spd": 2
+      }
+    },
+    {
+      "id": "nghia-binh",
+      "name": "Nghĩa binh",
+      "tier": 1,
+      "weaponTypes": [
+        "spear",
+        "bow"
+      ],
+      "promotesTo": {
+        "classId": "nghia-quan-thong-linh",
+        "minLevel": 10
+      }
+    },
+    {
+      "id": "nghia-quan-thong-linh",
+      "name": "Nghĩa quân Thống lĩnh",
+      "tier": 2,
+      "weaponTypes": [
+        "spear",
+        "bow",
+        "sword"
+      ],
+      "promotionBonus": {
+        "hp": 3,
+        "atk": 2,
+        "def": 2,
+        "dex": 1,
+        "spd": 1
+      }
+    }
+  ]
+}

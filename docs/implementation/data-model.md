@@ -286,6 +286,8 @@ interface SaveData {               // localStorage "sonhaluc.save", version 2
 }
 ```
 
+`progress` còn có `inventory: { convoy: { weaponId, durability }[]; materials: number }`, và mỗi mục `roster` có thêm `unitId`, `classId?` (binh chủng sau thăng cấp), `weapon?: { weaponId, durability }`. Binh chủng nằm ở `content/classes/part-<n>.json` theo `ClassDef` ở trên (`promotesTo` chỉ một đích, `promotionBonus` là chỉ số cộng thêm; chưa có `baseStats`/`maxStats`). File chương có thêm `deployment: { forced: string[] }`, `rewards?` và `reward?` cho từng nhiệm vụ (`{ materials?, weapons? }`).
+
 Bản lưu v1 (M2) tự nâng lên v2 khi đọc. Trang Thư viện mở theo `cleared`, không lưu riêng.
 
 ## Trạng thái trận đấu (runtime)

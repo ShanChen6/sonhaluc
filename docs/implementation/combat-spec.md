@@ -141,4 +141,6 @@ Những chỗ spec chưa nói rõ, code đang làm như sau (đều là lựa ch
 - **Đội hình** lưu theo id đặt quân của phe ta (`ngo-quyen`, `nghia-binh-1`…), nên lính không định danh cùng id ở hai chương là cùng một người.
 - **Support:** điểm “đứng kề” tính khi hai đơn vị cách nhau đúng 1 ô lúc hết lượt ta; “cùng giao tranh” là cùng đánh một mục tiêu trong một lượt ta (`+2` mỗi lần đơn vị thứ hai ra đòn). Hiệu ứng bậc tính khi bạn đồng hành đứng trong `2` ô quanh đơn vị (cả khi đánh lẫn khi bị đánh), tối đa 3 cặp, ưu tiên bậc cao. Bậc chỉ lên khi xem hội thoại; điểm trong trận chỉ được cộng khi thắng.
 - **Chưa làm:** điểm Support khi “hỗ trợ” (chưa có lệnh hồi máu/hỗ trợ), Sĩ khí `commandOrSupportRankUp` khi lên bậc giữa trận (bậc chỉ lên ngoài trận).
+- **Độ bền giữa các chương:** vũ khí đang cầm giữ Độ bền sau trận. Sửa ở màn chuẩn bị tốn `1` vật liệu rèn (`progress.repairCost`), về Độ bền tối đa. Vật liệu rèn và vũ khí dự phòng đến từ thưởng chương và thưởng nhiệm vụ. Vũ khí/phương tiện chương cấp sẵn (thuyền ở Bạch Đằng) không tính vào kho.
+- **Thăng cấp** giữ nguyên cấp và EXP, cộng `promotionBonus` của binh chủng mới, mở thêm loại vũ khí.
 

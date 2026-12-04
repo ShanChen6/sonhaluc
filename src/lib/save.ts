@@ -48,7 +48,11 @@ export function parseSave(text: string | null): SaveData | null {
     return {
       ...base,
       difficulty: Object.fromEntries(Object.entries(diff).filter((e): e is [string, Difficulty] => DIFFICULTIES.includes(e[1] as Difficulty))),
-      progress: { roster: progress?.roster ?? {}, supports: progress?.supports ?? {} },
+      progress: {
+        roster: progress?.roster ?? {},
+        supports: progress?.supports ?? {},
+        inventory: { convoy: progress?.inventory?.convoy ?? [], materials: progress?.inventory?.materials ?? 0 },
+      },
     };
   } catch {
     return null;

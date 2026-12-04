@@ -86,6 +86,18 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
 
 * Đơn vị nhận **EXP** khi tấn công gây sát thương, hạ gục kẻ địch, hỗ trợ/hồi phục/sửa chữa, hoặc hoàn thành mục tiêu chương. Đạt `100 EXP` sẽ tăng `1 cấp` (`Level +1`) theo **Growth Rates**.
 * Khi đạt mốc cấp độ quy định (ví dụ `Lv.10` ở bậc cơ sở) và điều kiện cốt truyện/vật phẩm, đơn vị thăng lên **Bậc cao hơn**, mở khóa vũ khí phụ, tăng chỉ số nền và nhận kỹ năng mới.
+* **Binh chủng Phần I** *(bản tạm cho M3, số liệu cân bằng sau)*: thăng cấp làm ở màn chuẩn bị trận.
+
+  | Binh chủng (bậc 1) | Ai dùng | Thăng lên (bậc 2) | Điều kiện | Mở thêm vũ khí |
+  | :--- | :--- | :--- | :--- | :--- |
+  | *Chấp Bút* (quạt lệnh, cung) | Quân sư | *Sử Quân Sư* | `Lv.10` | Nỏ |
+  | *Nha tướng Ái Châu* | Ngô Quyền | *Ngô Vương* | Sự kiện cốt truyện: thắng Chương 8 (xưng vương ở Cổ Loa, năm 939) | Giáo |
+  | *Phủ việt* | Dương Tam Kha | *Trấn thủ* | `Lv.10` | Giáo |
+  | *Giáo binh* | Đinh Công Trứ | *Giáo tướng* | `Lv.10` | Kiếm |
+  | *Thủy binh* | Thủy tướng ven sông | *Thủy quân đội trưởng* | `Lv.10` | Cung |
+  | *Nghĩa binh* (giáo, cung) | Nghĩa binh Ái Châu | *Nghĩa quân Thống lĩnh* | `Lv.10` | Kiếm |
+
+  Tên binh chủng là tên chức năng do game đặt, không phải chức tước trong sử, trừ *Ngô Vương* (Toàn thư chép Ngô Quyền xưng vương năm 939).
 
 ### 3.4. Hệ thống Support (C → B → A) & Xoay tua nhân vật
 

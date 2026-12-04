@@ -93,7 +93,8 @@
     "expMiss": 1,
     "expChapterClear": 20,
     "expMin": 1,
-    "expMax": 100
+    "expMax": 100,
+    "repairCost": 1
   },
   "support": {
     "$comment": "combat-spec.md mục Support. Số tạm.",

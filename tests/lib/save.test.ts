@@ -31,7 +31,7 @@ test("bản lưu v1 (M2) được nâng lên v2, giữ tên và chương đã th
   assert.equal(s.playerName, "An");
   assert.deepEqual(s.cleared, v1.cleared);
   assert.deepEqual(s.difficulty, {});
-  assert.deepEqual(s.progress, { roster: {}, supports: {} });
+  assert.deepEqual(s.progress, { roster: {}, supports: {}, inventory: { convoy: [], materials: 0 } });
 });
 
 test("parseSave bỏ độ khó không hợp lệ", () => {

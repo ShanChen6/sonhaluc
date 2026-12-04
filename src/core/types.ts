@@ -130,6 +130,8 @@ export interface Rules {
     expChapterClear: number;
     expMin: number;
     expMax: number;
+    /** Vật liệu rèn để sửa một vũ khí về Độ bền tối đa. */
+    repairCost: number;
   };
   support: {
     range: number;
