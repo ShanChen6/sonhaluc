@@ -66,12 +66,19 @@ Chọn hai chương đối lập để kiểm chứng hệ thống:
 - [ ] Prep Phase: chọn đội hình, xoay tua nhân vật cùng Archetype, trang bị, sửa vũ khí.
 - [ ] Lưu/tải tiến trình (giữa chương và giữa các phần), gồm báu vật gia truyền của quân sư chuyển sang phần sau.
 - [ ] Thư viện *Sơn Hà Lục*: mở trang ghi chú lịch sử sau mỗi chương.
+- [ ] Định dạng bản lưu JSON có `version`, tách khỏi tài khoản (để sau này chuyển lên server riêng, rồi sang tài khoản chung ShanVerse).
 
 ## M4 — Trọn Phần I
 
 - [ ] Dữ liệu 12 chương + 11 đoạn hội thoại Support Phần I (8 + 3 của trục Quân sư ↔ Ngô Quyền).
 - [ ] Biến cố Cổ Loa & lựa chọn lập trường Ngô Xương Văn / Ngô Xương Ngập (chương 9–12).
 - [ ] Cân bằng độ khó, playtest toàn phần.
+
+## Sau M4 — Tài khoản riêng & lưu đám mây
+
+- [ ] Tài khoản riêng của Sơn Hà Lục (khách bằng cookie đã ký, OAuth Google/GitHub, tên đăng nhập + mật khẩu), dựa theo cách làm của Cờ Lau, database Neon riêng.
+- [ ] Lưu bản lưu lên server; gắn bản lưu trên máy vào tài khoản khi đăng nhập lần đầu.
+- [ ] Ghi chú cho giai đoạn sau: chuyển sang tài khoản chung ShanVerse khi có.
 
 ## M5 — Phần II đến VII
 

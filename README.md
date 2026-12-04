@@ -14,7 +14,8 @@ Nền tảng phát hành: **web, responsive** (máy tính, máy tính bảng, đ
 | :--- | :--- |
 | [Game Design Document](docs/design/game-design-document.md) | Kiến trúc 7 phần, công thức chiến đấu, tài nguyên, nhân vật, đặc tả 84 chương |
 | [Kịch bản hội thoại Support](docs/design/support-dialogues.md) | 94 đoạn hội thoại Support C/B/A theo từng phần và giai đoạn, gồm 21 đoạn của trục Quân sư ↔ chủ tướng |
-| [Ghi chú đối chiếu lịch sử](docs/design/history-notes/README.md) | Đối chiếu từng phần với Toàn thư và Hoàng Lê nhất thống chí |
+| [Ghi chú đối chiếu lịch sử](docs/design/history-notes/README.md) | Đối chiếu từng phần với Toàn thư, Hoàng Lê nhất thống chí và Đại Nam thực lục |
+| [Định hướng đồ họa](docs/design/art-direction.md) | Phong cách “trang sách Sơn Hà Lục”: nét mực, giấy dó, màu phẳng |
 
 ### Triển khai
 

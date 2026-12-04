@@ -27,13 +27,19 @@ Dùng **cùng bộ công nghệ với Cờ Lau** ([ShanChen6/Reed-Banner](https:
 | Mô phỏng cân bằng | Script **tsx** (`pnpm sim`) | AI đấu AI hàng nghìn trận trên logic thuần (phục vụ M6) |
 | Kiểm tra code | ESLint, `tsc --noEmit`, knip | Gộp trong `pnpm check` |
 | Quản lý gói | **pnpm 10**, Node 24 | Như Cờ Lau |
-| Lưu tiến trình | `localStorage` (bản đầu) | Không cần server để chơi |
+| Lưu tiến trình | `localStorage` trước, sau đó lưu lên server của chính Sơn Hà Lục | Không cần server để chơi bản đầu |
+| Tài khoản | **Riêng của Sơn Hà Lục** (Postgres trên Neon + Drizzle, database riêng) | Shan chốt 05/12/2026: chưa dùng chung với Cờ Lau/ShanVerse; code đăng nhập có thể dựa theo Cờ Lau |
 | Deploy | **Vercel** | `main` là bản chính thức, `develop` là bản xem trước |
 
 ### Cần chốt
 
-- Tài khoản và lưu đám mây: có dùng chung tài khoản ShanVerse/Cờ Lau (Postgres trên Neon + Drizzle) không, và từ mốc nào. Bản đầu chỉ lưu trên máy.
-- Phong cách đồ họa: pixel art, vẽ tay 2D, hay isometric? Ảnh hưởng tới kích thước ô và pipeline tài nguyên.
+- Mốc làm tài khoản và lưu đám mây (đề xuất: sau M4, khi Phần I chơi được trọn).
+- Kích thước ô và bảng màu chi tiết: chốt ở M2 sau màn mẫu.
+
+### Đã chốt thêm (05/12/2026)
+
+- **Tài khoản:** tách riêng cho Sơn Hà Lục, không dùng chung. Về sau Shan sẽ làm tài khoản chung cho mọi game trong ShanVerse; khi đó Sơn Hà Lục chuyển sang dùng tài khoản chung. Vì vậy dữ liệu lưu thiết kế thành một khối JSON có `version`, không phụ thuộc vào bảng tài khoản, để chuyển được nguyên khối.
+- **Phong cách đồ họa:** 2D nhìn từ trên xuống, “trang sách *Sơn Hà Lục*”: nét mực trên giấy dó, màu phẳng kiểu khắc gỗ. Xem [art-direction.md](../design/art-direction.md).
 
 ### Phân chia React và PixiJS
 
@@ -149,4 +155,5 @@ Nguyên tắc:
 ## Lưu tiến trình
 
 - Lưu cục bộ (`localStorage` / IndexedDB trên web) dạng JSON có `version` để migrate.
+- Khi có tài khoản riêng: cùng khối JSON đó được đẩy lên server (một bản ghi cho mỗi tài khoản và slot). Người chơi khách đăng nhập lần đầu thì bản lưu trên máy được gắn vào tài khoản.
 - Hai loại: **campaign save** (giữa các chương) và **suspend save** (giữa trận, một slot).
