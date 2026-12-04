@@ -21,7 +21,7 @@ Nền tảng phát hành: **web, responsive** (máy tính, máy tính bảng, đ
 | Tài liệu | Nội dung |
 | :--- | :--- |
 | [Lộ trình triển khai](docs/implementation/roadmap.md) | Các mốc từ MVP (Phần I) tới bản đầy đủ 7 phần |
-| [Kiến trúc kỹ thuật](docs/implementation/architecture.md) | Công nghệ đề xuất, cấu trúc module, vòng lặp lượt |
+| [Kiến trúc kỹ thuật](docs/implementation/architecture.md) | Công nghệ (Next.js + React + PixiJS, giống Cờ Lau), cấu trúc module, vòng lặp lượt |
 | [Mô hình dữ liệu](docs/implementation/data-model.md) | Schema TypeScript/JSON cho đơn vị, vũ khí, địa hình, chương, nhiệm vụ, Support |
 | [Đặc tả cơ chế chiến đấu](docs/implementation/combat-spec.md) | Công thức, hằng số tạm tính, quy tắc Sĩ khí / Lương thảo / Độ bền |
 | [Quy trình nội dung](docs/implementation/content-pipeline.md) | Chuyển GDD & kịch bản thành dữ liệu game, kiểm kê nội dung |

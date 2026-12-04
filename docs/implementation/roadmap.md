@@ -20,11 +20,11 @@ Lộ trình chia theo mốc (milestone). Mỗi mốc có **đầu ra kiểm ch�
 - [x] Đưa GDD và kịch bản Support vào `docs/design/`.
 - [x] Viết bộ tài liệu triển khai (`docs/implementation/`).
 - [x] Chốt nền tảng: **chỉ web, responsive**.
-- [ ] Chốt engine render (đề xuất Phaser, xem [architecture.md](architecture.md) — mục *Cần chốt*).
-- [ ] Khởi tạo project (TypeScript, lint, format, test runner).
-- [ ] CI: build + test trên mỗi push vào `develop` và mỗi PR.
+- [x] Chốt công nghệ: **Next.js + React + Tailwind + PixiJS 8**, giống Cờ Lau (xem [architecture.md](architecture.md)).
+- [ ] Khởi tạo project Next.js 16 + pnpm, theo cấu hình của Cờ Lau (ESLint chặn import vào `src/core`, knip, `node:test` qua tsx, Playwright).
+- [ ] CI: `pnpm check` + build trên mỗi push vào `develop` và mỗi PR; nối Vercel (preview cho `develop`, production cho `main`).
 
-**Hoàn thành khi:** `npm run build` và `npm test` chạy xanh trên CI.
+**Hoàn thành khi:** `pnpm check` và `pnpm build` chạy xanh trên CI, trang landing deploy được lên Vercel.
 
 ## M1 — Lõi chiến đấu
 

@@ -76,6 +76,6 @@ Dùng [SemVer](https://semver.org/) với tag trên `main`:
 | Sự kiện | Việc chạy |
 | :--- | :--- |
 | Push vào `develop` | Lint, type-check, test, build |
-| Push / tag trên `main` | Như trên + deploy lên GitHub Pages |
+| Push / tag trên `main` | Như trên + deploy production lên Vercel |
 
 Workflow đặt ở `.github/workflows/`. Bản build `develop` có thể deploy sang môi trường xem trước riêng nếu cần playtest liên tục.

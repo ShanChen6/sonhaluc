@@ -1,31 +1,45 @@
 # Kiến trúc kỹ thuật
 
-> Trạng thái: **đề xuất**. Các mục đánh dấu *Cần chốt* sẽ được cập nhật khi có quyết định.
+> Trạng thái: **đã chốt công nghệ** (05/12/2026). Các mục đánh dấu *Cần chốt* sẽ được cập nhật khi có quyết định.
 
 ## Nguyên tắc
 
-1. **Tách logic khỏi hiển thị.** Toàn bộ luật chơi (di chuyển, giao tranh, lượt, nhiệm vụ) nằm trong một module thuần TypeScript, không phụ thuộc engine đồ họa. Nhờ vậy có thể unit test, chạy mô phỏng cân bằng và đổi engine nếu cần.
+1. **Tách logic khỏi hiển thị.** Toàn bộ luật chơi (di chuyển, giao tranh, lượt, nhiệm vụ) nằm trong một module thuần TypeScript, không phụ thuộc React hay PixiJS. Nhờ vậy có thể unit test, chạy mô phỏng cân bằng và đổi lớp hiển thị nếu cần.
 2. **Dữ liệu điều khiển nội dung.** Chương, đơn vị, vũ khí, địa hình, hội thoại là file JSON được kiểm tra schema. Thêm chương mới không cần sửa code.
 3. **Tất định (deterministic).** Mọi phép ngẫu nhiên đi qua RNG có seed. Cùng seed + cùng chuỗi lệnh → cùng kết quả (phục vụ test, replay, debug).
 4. **Trạng thái bất biến theo lệnh.** Trạng thái trận đấu chỉ thay đổi qua `Command` (Move, Attack, Wait, UseItem, Trade…) → dễ hoàn tác (undo) và ghi log.
 
-## Công nghệ đề xuất
+## Công nghệ (Shan chốt 05/12/2026)
 
-| Lớp | Đề xuất | Lý do |
+Dùng **cùng bộ công nghệ với Cờ Lau** ([ShanChen6/Reed-Banner](https://github.com/ShanChen6/Reed-Banner)), để dùng lại quy ước, công cụ test, script mô phỏng cân bằng và cách nhúng vào ShanVerse.
+
+| Lớp | Công nghệ | Ghi chú |
 | :--- | :--- | :--- |
-| Ngôn ngữ | **TypeScript** | GDD đã định hướng TypeScript/JSON cho dữ liệu mẫu |
-| Nền tảng đích | **Web (trình duyệt), responsive** | Đã chốt: chỉ làm web, chạy được trên máy tính, máy tính bảng và điện thoại |
-| Render 2D | **Phaser** (hoặc PixiJS) | Có sẵn tilemap, input, tween, scene |
-| Build | **Vite** | Nhanh, cấu hình ít |
-| Test | **Vitest** | Cùng hệ sinh thái Vite |
-| Schema dữ liệu | **Zod** (hoặc JSON Schema) | Kiểm tra dữ liệu chương/đơn vị khi build |
-| Bản đồ | **Tiled** (`.tmj`) | Vẽ bản đồ trực quan, xuất JSON |
-| Deploy | **GitHub Pages** qua GitHub Actions | Miễn phí, gắn với nhánh `main` |
+| Ngôn ngữ | **TypeScript** (strict) | Một ngôn ngữ cho client, script và test |
+| Nền tảng đích | **Web (trình duyệt), responsive** | Máy tính, máy tính bảng, điện thoại |
+| Framework | **Next.js 16** (App Router) + **React 19** | Đồng bộ phiên bản với Cờ Lau và ShanVerse |
+| Giao diện ngoài bàn cờ | **React + Tailwind CSS 4** | Menu, HUD, Prep Phase, hội thoại cốt truyện & Support, *Sơn Hà Lục* (thư viện) |
+| Render bàn cờ | **PixiJS 8** | Bản đồ lưới ô, đơn vị, vùng di chuyển/tấn công, camera kéo/thu phóng, hiệu ứng. Khác Cờ Lau: ở đây PixiJS vẽ cả bản đồ chứ không chỉ hiệu ứng |
+| Logic trận | **TypeScript thuần** trong `src/core/` | ESLint chặn import React/Next/PixiJS, `Math.random()`, `Date.now()` và API trình duyệt (như Cờ Lau) |
+| Schema dữ liệu | **Zod** (hoặc kiểm tra tự viết) | Kiểm tra dữ liệu chương/đơn vị khi build và khi test |
+| Bản đồ | **Tiled** (`.tmj`) | Vẽ bản đồ trực quan, xuất JSON; loader tự viết đọc vào `src/core/grid` |
+| Test | `node:test` qua **tsx**; **Playwright** cho e2e | Theo quy ước Cờ Lau |
+| Mô phỏng cân bằng | Script **tsx** (`pnpm sim`) | AI đấu AI hàng nghìn trận trên logic thuần (phục vụ M6) |
+| Kiểm tra code | ESLint, `tsc --noEmit`, knip | Gộp trong `pnpm check` |
+| Quản lý gói | **pnpm 10**, Node 24 | Như Cờ Lau |
+| Lưu tiến trình | `localStorage` (bản đầu) | Không cần server để chơi |
+| Deploy | **Vercel** | `main` là bản chính thức, `develop` là bản xem trước |
 
 ### Cần chốt
 
-- Engine: Phaser, PixiJS, hay engine khác (Godot, Unity)? Nếu chọn engine không dùng TypeScript, module logic sẽ được viết lại theo ngôn ngữ đó nhưng các nguyên tắc ở trên giữ nguyên.
+- Tài khoản và lưu đám mây: có dùng chung tài khoản ShanVerse/Cờ Lau (Postgres trên Neon + Drizzle) không, và từ mốc nào. Bản đầu chỉ lưu trên máy.
 - Phong cách đồ họa: pixel art, vẽ tay 2D, hay isometric? Ảnh hưởng tới kích thước ô và pipeline tài nguyên.
+
+### Phân chia React và PixiJS
+
+- Một component React `BattleStage` giữ canvas PixiJS; PixiJS chỉ **đọc** `BattleState` và phát sự kiện nhập liệu (chọn ô, kéo camera).
+- Sự kiện nhập liệu đi qua `InputAdapter` thành `Command`, áp vào `src/core`, rồi trạng thái mới được đẩy lại cho cả PixiJS lẫn HUD React.
+- Hội thoại, menu lệnh và bảng dự báo giao tranh là React đè lên canvas, nên chữ tiếng Việt dùng font web và responsive bằng Tailwind.
 
 ## Cấu trúc thư mục dự kiến
 
@@ -35,29 +49,34 @@ sonhaluc/
 │   ├── design/                 # GDD, kịch bản (nguồn nội dung)
 │   └── implementation/         # Tài liệu triển khai
 ├── src/
-│   ├── core/                   # Luật chơi thuần TS, không phụ thuộc engine
+│   ├── app/                    # Next.js App Router
+│   │   ├── page.tsx            # Landing
+│   │   └── game/               # Màn chơi: Title, Prep, Battle, Dialogue, Result, Thư viện
+│   │       └── stage/          # BattleStage (canvas PixiJS), lớp vẽ bản đồ/đơn vị/hiệu ứng
+│   ├── components/             # React: HUD, menu lệnh, dự báo giao tranh, hộp hội thoại
+│   ├── core/                   # Luật chơi thuần TS, không import React/Next/PixiJS
 │   │   ├── grid/               # Lưới, địa hình, tìm đường, vùng tấn công
 │   │   ├── combat/             # Công thức, khắc chế, dự báo giao tranh
 │   │   ├── turn/               # Vòng lặp lượt, phase, sự kiện đầu/cuối lượt
 │   │   ├── resources/          # Sĩ khí, Lương thảo, Độ bền
 │   │   ├── objectives/         # Nhiệm vụ 4 tầng, điều kiện thắng/thua
-│   │   ├── progression/        # EXP, Level Up, thăng cấp, Support
+│   │   ├── progression/        # EXP, Level Up, thăng cấp, Support, quân sư
 │   │   ├── environment/        # Thủy triều, thời tiết, cọc ngầm, công sự
 │   │   ├── ai/                 # Hành vi địch
-│   │   └── rng.ts              # RNG có seed
-│   ├── data/                   # Schema + loader
-│   ├── scenes/                 # Màn hình engine: Title, Prep, Battle, Dialogue, Result
-│   ├── ui/                     # HUD, thanh trạng thái, menu, dự báo giao tranh
-│   └── main.ts
+│   │   └── rng.ts              # RNG có seed (ví dụ mulberry32)
+│   ├── data/                   # Schema Zod + loader
+│   └── lib/                    # Lưu tiến trình, tiện ích phía trình duyệt
 ├── content/
 │   ├── units/                  # Nhân vật, chỉ số, growth
 │   ├── classes/                # Binh chủng & cây thăng cấp
 │   ├── weapons/
 │   ├── terrain/
-│   ├── chapters/part-1/…       # Mỗi chương: map + JSON
+│   ├── chapters/part-1/…       # Mỗi chương: map Tiled + JSON
 │   └── dialogues/              # Hội thoại cốt truyện & Support
-├── assets/                     # Hình, âm thanh
-└── tests/
+├── public/                     # Hình, âm thanh, font
+├── scripts/                    # parse-support.ts, sim cân bằng, kiểm tra tài liệu
+├── tests/                      # node:test
+└── e2e/                        # Playwright
 ```
 
 ## Vòng lặp lượt
