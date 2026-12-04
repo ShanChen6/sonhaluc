@@ -13,7 +13,8 @@ Tài liệu trong `docs/design/` là **nguồn gốc** của nội dung. Quy tr�
 | V | Hồ | 12 | 7 | 4 | 8 (4 / 3 / 1) |
 | VI | Hậu Lê | 12 | 9 | 5 | 15 (5 / 5 / 5) |
 | VII | Tây Sơn | 12 | 10 | 5 | 14 (5 / 5 / 4) |
-| **Tổng** | | **84** | | | **73** |
+| Trục Quân sư | 7 phần | | 7 quân sư | 7 | 21 (7 / 7 / 7) |
+| **Tổng** | | **84** | | | **94** |
 
 Mỗi chương trong GDD đã có đủ 6 trường (Bối cảnh, Bản đồ & Cơ chế, Nhiệm vụ, Luồng sự kiện, Xoay tua & Tài nguyên, Ghi chú hội thoại). Phần còn thiếu để dựng được chương:
 
@@ -45,6 +46,8 @@ Kịch bản có cấu trúc đều, có thể **chuyển tự động** bằng 
 * **Bối cảnh:** …                                    → setting
 * **<Tên>:** <lời thoại>                             → lines[]
 ```
+
+Mục cuối file, `## Trục xuyên suốt: Quân sư ↔ Chủ tướng`, dùng `### Phần <số La Mã>: <triều đại>` thay cho giai đoạn; script gán các hội thoại này vào đúng `part` theo tiêu đề đó. Tên **Quân sư** trong lời thoại được thay bằng tên người chơi khi hiển thị.
 
 Script `tools/parse-support.ts` (sẽ viết ở M3) sẽ:
 1. Đọc `docs/design/support-dialogues.md`.

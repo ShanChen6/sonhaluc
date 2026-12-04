@@ -46,8 +46,22 @@ interface UnitDef {
   rotationGroup?: string;             // nhân vật cùng nhóm có thể xoay tua, ví dụ "p1-flanker-water"
   supports: string[];                 // id của SupportPair
   isHistorical: boolean;              // false cho nhân vật đại diện (Công binh trưởng, Dân binh…)
+  isAvatar?: boolean;                 // true cho quân sư do người chơi điều khiển
 }
 ```
+
+**Quân sư (avatar):** mỗi phần có một `UnitDef` riêng với `isAvatar: true`, `isHistorical: false`, id dạng `quan-su-p1` … `quan-su-p7`. Tên hiển thị lấy từ save, không lấy từ `name`. Trong kịch bản Support, tên nhân vật ghi là **Quân sư** và được thay khi hiển thị.
+
+```ts
+interface AvatarState {               // lưu trong save, đi qua các phần
+  playerName: string;                 // tên người chơi đặt ở Phần I, có thể đổi mỗi phần
+  heirloomId: string;                 // báu vật gia truyền
+  inheritedBonus: Partial<Stats>;     // ví dụ +1 chỉ số cao nhất của đời trước
+  bookEntries: string[];              // các trang Sơn Hà Lục đã mở (id ghi chú lịch sử)
+}
+```
+
+Điều kiện thua mặc định của mọi chương gồm `{ type: "protect-unit", unitId: "quan-su-pN" }` bên cạnh điều kiện bảo vệ chủ tướng.
 
 **Xoay tua (Prep Phase):** các nhân vật chung `rotationGroup` thay thế được cho nhau. Ví dụ Phần I: `la-xu-binh` ↔ `thuy-tuong-ven-song`.
 

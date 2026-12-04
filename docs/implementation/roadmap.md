@@ -49,9 +49,10 @@ Chọn hai chương đối lập để kiểm chứng hệ thống:
 | **Ch.1 – Khởi nghĩa từ Ái Châu** | Hướng dẫn cơ bản: di chuyển theo địa hình, tầm đánh, EXP, nhiệm vụ 4 tầng, giới hạn lượt |
 | **Ch.6 – Đại thắng Bạch Đằng** | Cơ chế khó nhất: chu kỳ thủy triều theo lượt, bãi cọc ngầm ẩn/lộ, thuyền nhẹ vs lâu thuyền, kỹ năng **Hiệu lệnh Bạch Đằng** |
 
-- [ ] Nhập chỉ số cơ sở & Growth Rates **tạm** cho đội hình khởi đầu (cân bằng làm ở M6): Ngô Quyền, Đỗ Cảnh Thạc, Lã Xử Bình, Dương Tam Kha (+ Kiều Công Tiễn, Thủy tướng ven sông).
+- [ ] Nhập chỉ số cơ sở & Growth Rates **tạm** cho đội hình khởi đầu (cân bằng làm ở M6): Quân sư (nhân vật người chơi), Ngô Quyền, Đỗ Cảnh Thạc, Lã Xử Bình, Dương Tam Kha (+ Kiều Công Tiễn, Thủy tướng ven sông).
 - [ ] Dữ liệu 2 chương theo [data-model.md](data-model.md).
 - [ ] Giao diện bàn cờ + thanh trạng thái (Sĩ khí, Lương thảo, Độ bền, Support), responsive cho máy tính, máy tính bảng và điện thoại.
+- [ ] Màn hình đặt tên quân sư; điều kiện thua khi quân sư gục.
 - [ ] Màn hình mục tiêu chương, kết quả trận, hội thoại mở đầu/kết màn.
 - [ ] Deploy bản web để chơi thử, kiểm tra trên điện thoại thật (iOS Safari, Android Chrome).
 
@@ -63,11 +64,12 @@ Chọn hai chương đối lập để kiểm chứng hệ thống:
 - [ ] Thăng cấp binh chủng (mốc Lv.10 + điều kiện cốt truyện/vật phẩm).
 - [ ] Điểm Support, bậc C/B/A, hiệu ứng chỉ số khi đứng kề, mở hội thoại theo chương.
 - [ ] Prep Phase: chọn đội hình, xoay tua nhân vật cùng Archetype, trang bị, sửa vũ khí.
-- [ ] Lưu/tải tiến trình (giữa chương và giữa các phần).
+- [ ] Lưu/tải tiến trình (giữa chương và giữa các phần), gồm báu vật gia truyền của quân sư chuyển sang phần sau.
+- [ ] Thư viện *Sơn Hà Lục*: mở trang ghi chú lịch sử sau mỗi chương.
 
 ## M4 — Trọn Phần I
 
-- [ ] Dữ liệu 12 chương + 8 đoạn hội thoại Support Phần I.
+- [ ] Dữ liệu 12 chương + 11 đoạn hội thoại Support Phần I (8 + 3 của trục Quân sư ↔ Ngô Quyền).
 - [ ] Biến cố Cổ Loa & lựa chọn lập trường Ngô Xương Văn / Ngô Xương Ngập (chương 9–12).
 - [ ] Cân bằng độ khó, playtest toàn phần.
 

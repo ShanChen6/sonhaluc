@@ -95,7 +95,7 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
 
 ## 4. Hệ thống nhân vật chi tiết & cơ chế xoay tua theo từng phần
 
-### 4.0. Nhân vật chính xuyên suốt: Người giữ *Sơn Hà Lục* *(đề xuất, chờ chốt)*
+### 4.0. Nhân vật chính xuyên suốt: Người giữ *Sơn Hà Lục*
 
 * **Ý tưởng:** Một dòng họ không có trong sử sách, đời đời giữ cuốn sách *Sơn Hà Lục*, ghi lại những trận đánh giữ nước. Mỗi phần, người chơi điều khiển **một hậu duệ mới** của dòng họ này. Nhân vật đứng bên cạnh chủ tướng lịch sử của thời đó với vai **quân sư**. Vì 7 phần trải dài gần 850 năm (938–1789), mô hình dòng tộc giữ được tính liền mạch mà không cần nhân vật bất tử.
 * **Tên gọi:** Người chơi đặt tên ở Phần I; các đời sau mặc định mang cùng tên đệm của dòng họ, người chơi có thể đổi. Nhân vật lịch sử gọi là *tiên sinh* hoặc *quân sư*; nhân vật gọi chủ tướng là *chúa công*.
@@ -103,7 +103,8 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
 * **Nguyên tắc với lịch sử:** Quân sư **không thay đổi kết cục lịch sử**. Các trận thắng, thua và biến cố lớn giữ nguyên. Lựa chọn của người chơi chỉ ảnh hưởng đến nhánh hội thoại, số người sống sót trong các nhân vật không định danh, và nội dung được ghi vào sách.
 * **Gục ngã:** Nếu quân sư gục, trận thua ngay (tương đương chủ tướng gục).
 * **Chuyển đời giữa các phần:** Cuối mỗi phần, quân sư viết chương kết vào *Sơn Hà Lục* và trao sách cho đời sau. Đầu phần mới, người chơi nhận lại một báu vật gia truyền mang theo một chỉ số nhỏ được thừa kế (ví dụ +1 chỉ số cao nhất của đời trước).
-* **Support:** Mỗi phần có thêm một trục **Quân sư ↔ chủ tướng** (ví dụ Ngô Quyền, Đinh Bộ Lĩnh / Lê Hoàn, Lý Công Uẩn / Lý Thường Kiệt, Trần Quốc Tuấn, Hồ Quý Ly, Lê Lợi, Nguyễn Huệ) và một trục với một nhân vật không định danh trong phần đó.
+* **Support:** Mỗi phần có thêm một trục **Quân sư ↔ chủ tướng**: Ngô Quyền (I), Lê Hoàn (II), Lý Thường Kiệt (III), Trần Quốc Tuấn (IV), Hồ Quý Ly (V), Lê Lợi (VI), Nguyễn Huệ (VII). Kịch bản đủ C/B/A cho cả 7 phần nằm ở mục *Trục xuyên suốt* cuối file kịch bản Support. Trục phụ với một nhân vật không định danh sẽ viết sau.
+* **Phần III (1009–1077):** Vì phần này dài gần 70 năm, ở Giai đoạn 1 người chơi điều khiển ông nội của quân sư; từ Chương 5 người cháu kế nghiệp và nhận sách.
 * **Sơn Hà Lục trong game:** Đóng vai trò thư viện. Sau mỗi chương, sách mở thêm trang ghi chú lịch sử thật (lấy từ `docs/design/history-notes/`), và chỉ rõ chi tiết nào là truyền thuyết hoặc hư cấu.
 
 ### 4.1. Phần I: Nhà Ngô
@@ -116,7 +117,7 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
 * **Phạm Lệnh Công** *(Support / Tactician — Hào trưởng Trà Hương)* *(Gia nhập Chương 9)*: **Che chở dòng chính** — Đơn vị đồng minh đứng kề được ẩn khỏi tầm nhắm của địch `1` lượt; giảm sụt *Sĩ khí* khi rút lui qua địa hình núi/hang động.
 * **Kiều Công Tiễn** *(Đối thủ — Chương 1–4)*: Nha tướng đã giết Dương Đình Nghệ (937) để đoạt chức, cầu viện Nam Hán; là chủ tướng địch trấn giữ Đại La ở Chương 4. **Không phải nhân vật phe ta.**
 * **Ngô Xương Văn & Ngô Xương Ngập** *(Vanguard / Support — Song hành hậu kỳ)*: Gắn với biến cố Cổ Loa và phân tranh; tăng *Sĩ khí* khi kề nhau nhưng tạo xung đột/lựa chọn lập trường ở cuối phần.
-* **Trục Support Phần I:** *Ngô Quyền ↔ Đỗ Cảnh Thạc*, *Ngô Quyền ↔ Dương Tam Kha*, *Đỗ Cảnh Thạc ↔ Lã Xử Bình / Thủy tướng cơ động*, *Ngô Xương Văn ↔ Ngô Xương Ngập*.
+* **Trục Support Phần I:** *Quân sư ↔ Ngô Quyền*, *Ngô Quyền ↔ Đỗ Cảnh Thạc*, *Ngô Quyền ↔ Dương Tam Kha*, *Đỗ Cảnh Thạc ↔ Lã Xử Bình / Thủy tướng cơ động*, *Ngô Xương Văn ↔ Ngô Xương Ngập*.
 * **Ghi chú lịch sử Phần I:** *Đỗ Cảnh Thạc* trong Toàn thư xuất hiện là chỉ huy sứ dưới quyền Dương Tam Kha (945–950) rồi thành một trong 12 sứ quân; vai trò tiên phong của ông bên Ngô Quyền năm 938 là hư cấu dựa theo truyền ngôn. *Lã Xử Bình* không có trong Toàn thư. Xem `docs/design/history-notes/part-1-ngo.md`.
 
 ### 4.2. Phần II: Nhà Đinh – Tiền Lê
@@ -128,7 +129,7 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
 * **Trần Lãm (Trần Minh Công)** *(Support / Tactician — Điều phối & Hậu thuẫn)*: **Nghĩa tình đầm trũng** — Tăng khả năng hồi phục/ổn định *Sĩ khí* cho các đơn vị khởi đầu và hỗ trợ thu phục lực lượng địa phương.
 * **Phạm Cự Lạng** *(Vanguard / Support — Phủ việt & Cận vệ)*: **Nghĩa lớn trước danh phận** — Tăng sát thương/phòng thủ khi chiến đấu bảo vệ chủ tướng hoặc giữ cửa ngõ trọng yếu lúc nguy cấp.
 * **Dương Vân Nga** *(Support / Tactician — Điều phối & Hậu phương)*: **Điềm tĩnh giữa sóng gió** — Giảm mức sụt *Sĩ khí* khi có đồng minh bị thương nặng hoặc rút lui trong cùng lượt.
-* **Trục Support Phần II:** *Đinh Bộ Lĩnh ↔ Lê Hoàn* (Giai đoạn 2), *Trần Lãm ↔ Đinh Bộ Lĩnh*, *Nguyễn Bặc ↔ Phạm Hạp*, *Lê Hoàn ↔ Phạm Cự Lạng*, *Lê Hoàn ↔ Dương Vân Nga*.
+* **Trục Support Phần II:** *Quân sư ↔ Lê Hoàn*, *Đinh Bộ Lĩnh ↔ Lê Hoàn* (Giai đoạn 2), *Trần Lãm ↔ Đinh Bộ Lĩnh*, *Nguyễn Bặc ↔ Phạm Hạp*, *Lê Hoàn ↔ Phạm Cự Lạng*, *Lê Hoàn ↔ Dương Vân Nga*.
 * **Ghi chú lịch sử Phần II:** Đinh Tiên Hoàng bị Đỗ Thích giết năm 979, trước cuộc chiến chống Tống (981), nên trục Đinh Bộ Lĩnh ↔ Lê Hoàn khép lại trong Giai đoạn 2. Sau biến cố, Nguyễn Bặc, Đinh Điền, Phạm Hạp khởi binh chống Lê Hoàn và bị dẹp; hai nhân vật này rời đội hình và trở thành đối thủ ở Chương 8. Xem `docs/design/history-notes/part-2-dinh-tien-le.md`.
 
 ### 4.3. Phần III: Nhà Lý
@@ -140,7 +141,7 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
 * **Ỷ Lan (Nguyên phi, sau là Linh Nhân hoàng thái hậu)** *(Support / Tactician — Điều phối & Hậu cần)*: **Bàn tay giữ nước** — Tối ưu tiêu hao *Lương thảo* và hỗ trợ hồi phục/giữ *Sĩ khí* cho lực lượng trấn giữ.
 * **Đào Cam Mộc** *(Tactician / Support — Mưu lược triều chính)*: **Dẫn đường dựng nghiệp** — Tăng *Hit* và khả năng phối hợp cho đồng minh xung quanh ở giai đoạn đầu/giữa phần.
 * **Lê Văn Thịnh & Tướng biên cương/hải đảo (Hoàng Kim Mãn / Lưu Kỷ)** *(Ranged / Flanker — Trí lược & Ven bờ/Biên ải)*: Hỗ trợ kiểm soát tầm xa, địa hình biên giới/ven biển và mở rộng lựa chọn xoay tua ở nửa sau phần.
-* **Trục Support Phần III:** *Lý Công Uẩn ↔ Đào Cam Mộc*, *Lý Công Uẩn ↔ Lê Phụng Hiểu*, *Lý Thường Kiệt ↔ Tông Đản*, *Lý Thường Kiệt ↔ Ỷ Lan*.
+* **Trục Support Phần III:** *Quân sư ↔ Lý Thường Kiệt*, *Lý Công Uẩn ↔ Đào Cam Mộc*, *Lý Công Uẩn ↔ Lê Phụng Hiểu*, *Lý Thường Kiệt ↔ Tông Đản*, *Lý Thường Kiệt ↔ Ỷ Lan*.
 * **Ghi chú lịch sử Phần III:** Toàn thư không chép Hoàng Kim Mãn và Lưu Kỷ (có trong sử liệu khác về vùng biên Quảng Nguyên). Bài *Nam quốc sơn hà* được Toàn thư ghi là “người đời truyền rằng”. Xem `docs/design/history-notes/part-3-ly.md`.
 
 ### 4.4. Phần IV: Nhà Trần
@@ -152,7 +153,7 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
 * **Trần Khánh Dư** *(Flanker / Vanguard — Thủy quân & Phục kích)* *(Xoay tua cùng Yết Kiêu ở mặt trận sông nước)*: **Chờ thời xoay thế** — Tăng *Crit* và thu thêm tiếp tế/chiến lợi phẩm khi đánh úp sườn/hậu cần hoặc lật thế trận.
 * **Trần Thủ Độ** *(Wall / Tactician — Kỷ cương & Trấn thủ)* *(Chỉ có mặt Giai đoạn 1)*: **Nền móng vương triều** — Tăng phòng thủ và ổn định *Sĩ khí* đồng minh khi giữ khu vực trọng yếu/hậu phương. Mất năm 1264, nên chỉ xuất hiện trong cuộc kháng chiến lần thứ nhất (1258) với câu nói “Đầu thần chưa rơi xuống đất, bệ hạ đừng lo”.
 * **Trần Bình Trọng & Trần Nhật Duật** *(Vanguard / Support — Khí phách & Gắn kết vùng biên)* *(Trần Nhật Duật thay vai Trần Thủ Độ từ Giai đoạn 2)*: Tăng *Sĩ khí* khi đứng trước thế áp đảo (Trần Bình Trọng) hoặc tăng khả năng cơ động/liên kết ở vùng đồi núi/biên giới (Trần Nhật Duật).
-* **Trục Support Phần IV:** *Trần Quốc Tuấn ↔ Phạm Ngũ Lão*, *Trần Quốc Tuấn ↔ Trần Quang Khải*, *Yết Kiêu ↔ Trần Khánh Dư*, *Trần Nhật Duật ↔ Trần Quang Khải*.
+* **Trục Support Phần IV:** *Quân sư ↔ Trần Quốc Tuấn*, *Trần Quốc Tuấn ↔ Phạm Ngũ Lão*, *Trần Quốc Tuấn ↔ Trần Quang Khải*, *Yết Kiêu ↔ Trần Khánh Dư*, *Trần Nhật Duật ↔ Trần Quang Khải*.
 * **Ghi chú lịch sử Phần IV:** Phần này gộp ba cuộc kháng chiến chống Nguyên – Mông (1258, 1285, 1287–1288) thành một mạch truyện. Trần Thủ Độ mất năm 1264 nên không có mặt ở các trận năm 1285 và 1288. Yết Kiêu là gia nô của Hưng Đạo Vương, giữ thuyền ở Bãi Tân; tài lặn đục thuyền là truyền thuyết. Xem `docs/design/history-notes/part-4-tran.md`.
 
 ### 4.5. Phần V: Nhà Hồ
@@ -164,7 +165,7 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
 * **Hồ Hán Thương** *(Lord / Support — Chỉ huy & Gánh nặng kế tục)*: **Giữ nhịp giữa bão tố** — Tăng khả năng hồi phục/ổn định *Sĩ khí* cho các đơn vị xung quanh trong các màn phòng thủ/rút lui.
 * **Quan văn / Cải cách viên** *(Support — Điều phối & Hậu cần)*: **Cân đong sổ sách** — Giảm hao hụt *Lương thảo* khi hành quân dài hoặc rút lui có tổ chức.
 * **Tướng trấn giữ cửa ải / Thủy bộ** *(Ranged / Flanker — Phòng thủ & Phá vây)*: Hỗ trợ kiểm soát đường sông/đèo núi và xoay tua ở giai đoạn công phá/phá vây.
-* **Trục Support Phần V:** *Hồ Quý Ly ↔ Hồ Nguyên Trừng*, *Hồ Nguyên Trừng ↔ Công binh trưởng*, *Hồ Quý Ly ↔ Hồ Hán Thương*, *Chỉ huy tiền tuyến ↔ Quan văn cải cách viên*.
+* **Trục Support Phần V:** *Quân sư ↔ Hồ Quý Ly*, *Hồ Quý Ly ↔ Hồ Nguyên Trừng*, *Hồ Nguyên Trừng ↔ Công binh trưởng*, *Hồ Quý Ly ↔ Hồ Hán Thương*, *Chỉ huy tiền tuyến ↔ Quan văn cải cách viên*.
 
 ### 4.6. Phần VI: Nhà Hậu Lê (Khởi nghĩa Lam Sơn)
 
@@ -177,7 +178,7 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
 * **Trần Nguyên Hãn** *(Siege / Ranged — Công thành & Thủy bộ)*: **Hạ thành không đổ máu** — Tăng sát thương lên công sự/tường thành; giảm tiêu hao *Độ bền* khi đánh công sự nếu đã có đồng minh vây kín cổng.
 * **Nguyễn Chích** *(Tactician / Flanker — Trinh sát & Mở đường)* *(Xoay tua cùng Nguyễn Trãi ở giai đoạn 2)*: **Kế vào Nghệ An** — Tiết lộ một phần bản đồ bị sương mù che, giảm phạt *Lương thảo* khi hành quân đường dài.
 * **Nghĩa sĩ Lam Sơn** *(Support / Flanker — Giáo nhẹ & Trinh sát)*: **Gốc rễ lòng dân** — Tăng thu thập *Lương thảo*/vật phẩm trên bản đồ và tăng *Sĩ khí* gần làng mạc/dân cư.
-* **Trục Support Phần VI:** *Lê Lợi ↔ Nguyễn Trãi*, *Lê Lợi ↔ Lê Lai*, *Lê Sát ↔ Lưu Nhân Chú*, *Trần Nguyên Hãn ↔ Nguyễn Trãi*, *Lê Lợi ↔ Nghĩa sĩ Lam Sơn*.
+* **Trục Support Phần VI:** *Quân sư ↔ Lê Lợi*, *Lê Lợi ↔ Nguyễn Trãi*, *Lê Lợi ↔ Lê Lai*, *Lê Sát ↔ Lưu Nhân Chú*, *Trần Nguyên Hãn ↔ Nguyễn Trãi*, *Lê Lợi ↔ Nghĩa sĩ Lam Sơn*.
 
 ### 4.7. Phần VII: Nhà Tây Sơn
 
@@ -190,7 +191,7 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
 * **Trần Quang Diệu** *(Wall / Siege — Trấn thủ & Công thành)*: **Thành đồng phía Nam** — Tăng phòng thủ khi giữ thành/cổng; tăng sát thương khi vây thành nhiều lượt liên tiếp.
 * **Đô đốc Long** *(Flanker / Vanguard — Kỵ & Kỳ binh)*: **Kỳ binh Đống Đa** — Xuất hiện từ cạnh bản đồ ở lượt đã định, tăng sát thương khi đánh vào sườn/hậu doanh địch chưa bị phát hiện.
 * **Thủy tướng Tây Sơn** *(Flanker / Ranged — Thủy chiến & Hỏa công)*: **Làm chủ luồng nước** — Tăng sát thương và *Hit* trên/gần mặt nước hoặc khi dùng hỏa công.
-* **Trục Support Phần VII:** *Nguyễn Huệ ↔ Nguyễn Nhạc*, *Nguyễn Huệ ↔ Ngô Thì Nhậm*, *Bùi Thị Xuân ↔ Trần Quang Diệu*, *Nguyễn Huệ ↔ Bùi Thị Xuân*, *Võ Văn Dũng ↔ Thủy tướng Tây Sơn*.
+* **Trục Support Phần VII:** *Quân sư ↔ Nguyễn Huệ*, *Nguyễn Huệ ↔ Nguyễn Nhạc*, *Nguyễn Huệ ↔ Ngô Thì Nhậm*, *Bùi Thị Xuân ↔ Trần Quang Diệu*, *Nguyễn Huệ ↔ Bùi Thị Xuân*, *Võ Văn Dũng ↔ Thủy tướng Tây Sơn*.
 
 ## 5. Chi tiết 84 chương (7 phần × 12 chương) & hệ thống nhiệm vụ
 
