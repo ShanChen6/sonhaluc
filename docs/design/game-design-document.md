@@ -1,10 +1,10 @@
-# Tài liệu Thiết kế Game (GDD) — Series Chiến Thuật Theo Lượt Lịch Sử Việt Nam (6 Triều Đại)
+# Tài liệu Thiết kế Game (GDD) — Series Chiến Thuật Theo Lượt Lịch Sử Việt Nam (7 Phần Triều Đại)
 
-**Cảm hứng cốt lõi:** Dòng *tactical RPG* chiến thuật theo lượt kiểu *Hỏa Ấn* (*Fire Emblem*), kết hợp bối cảnh lịch sử, địa hình, thủy văn, binh khí và tinh thần văn hóa Việt Nam xuyên suốt 6 triều đại.
+**Cảm hứng cốt lõi:** Dòng *tactical RPG* chiến thuật theo lượt kiểu *Hỏa Ấn* (*Fire Emblem*), kết hợp bối cảnh lịch sử, địa hình, thủy văn, binh khí và tinh thần văn hóa Việt Nam xuyên suốt 7 phần triều đại.
 
-**Cấu trúc tổng thể:** 6 Phần triều đại, mỗi phần **12 chương** (tổng 72 chương) chia thành 3 giai đoạn (4 chương/giai đoạn), tích hợp hệ thống nhiệm vụ 4 tầng, cơ chế khắc chế binh chủng/thủy quân, địa hình & thời tiết, **Sĩ khí**, **Lương thảo**, **Độ bền vũ khí**, hệ thống lên cấp/thăng cấp binh chủng, **Support**, và **xoay tua nhân vật cùng chức năng**.
+**Cấu trúc tổng thể:** 7 Phần triều đại, mỗi phần **12 chương** (tổng 84 chương) chia thành 3 giai đoạn (4 chương/giai đoạn), tích hợp hệ thống nhiệm vụ 4 tầng, cơ chế khắc chế binh chủng/thủy quân, địa hình & thời tiết, **Sĩ khí**, **Lương thảo**, **Độ bền vũ khí**, hệ thống lên cấp/thăng cấp binh chủng, **Support**, và **xoay tua nhân vật cùng chức năng**.
 
-## 1. Kiến trúc tổng thể 6 phần triều đại
+## 1. Kiến trúc tổng thể 7 phần triều đại
 
 | Phần | Triều đại / Giai đoạn | Số chương & Nhịp 3 giai đoạn | Trọng tâm cốt truyện | Địa hình & Cơ chế bàn cờ nổi bật |
 | :--- | :--- | :--- | :--- | :--- |
@@ -13,7 +13,8 @@
 | **Phần III** | **Nhà Lý** *(Thế kỷ XI – đầu XIII)* | **12 chương** *(Dời đô Thăng Long & Củng cố nội trị → Thế thủ biên cương & Đòn đánh phủ đầu → Giữ vững bờ cõi & Bản hùng ca Đại Việt)* | Dời đô về Thăng Long, xây dựng quân đội chính quy, phòng thủ bờ sông/biên ải, đánh phủ đầu tiên phát chế nhân và giữ vững lãnh thổ | Sông Hồng – các ngã sông lớn, đầm trũng/lũy đất vùng ven, thành lũy tiền tiêu, hải đảo ven bờ, đèo núi biên cương |
 | **Phần IV** | **Nhà Trần** *(Thế kỷ XIII – XIV)* | **12 chương** *(Thế thủ trước cơn bão lớn & Kế thanh dã → Phản công trên sông nước & Phá gọng kìm → Tổng phản công & Hào khí Đông A)* | Rút lui bảo toàn lực lượng trước đạo quân xâm lược mạnh, kế "thanh dã", tinh thần đồng lòng toàn dân, phản công trên sông và giữ vững non sông | Làng mạc/kho lương tiêu thổ, đầm lầy/bãi lau phục kích, ngã ba sông & cầu phao, bãi cọc trên sông lớn, đại bản doanh nhiều mũi |
 | **Phần V** | **Nhà Hồ** *(Đầu thế kỷ XV)* | **12 chương** *(Cải cách táo bạo & Xây thành lũy đá → Giữ thành lũy & Đối đầu áp lực lớn → Phá vây, Thử thách sinh tồn & Dư âm vương triều)* | Canh tân mạnh mẽ, xây dựng thành đá Tây Đô, phát triển hỏa lực/công sự, đối đầu áp lực quân sự lớn và biến động nội bộ đầy bi tráng | Thành lũy đá kiên cố, ụ hỏa lực/pháo binh sơ khai, hào lũy & đường tiếp tế bị chia cắt, đường núi rút lui gian nan |
-| **Phần VI** | **Nhà Hậu Lê / Tây Sơn** | **12 chương** *(Khởi nghĩa từ vùng xa & Tập hợp lực lượng → Hành quân thần tốc / Phá thế gọng kìm → Tổng tiến công & Quyết chiến định cục)* | Khởi nghĩa gian khổ từ vùng xa hoặc hành quân thần tốc lật đổ thế lực cát cứ, phá vòng vây và quyết chiến định cục | Rừng núi/đèo dốc hiểm trở, làng quê lũy tre, bến đò vượt sông, thành lũy liên hoàn, cửa sông & trận địa tổng lực |
+| **Phần VI** | **Nhà Hậu Lê** *(Đầu thế kỷ XV)* | **12 chương** *(Dựng cờ Lam Sơn & Những năm gian khổ → Tiến vào Nghệ An & Mở rộng vùng giải phóng → Tốt Động, Chi Lăng & Bình Ngô)* | Khởi nghĩa Lam Sơn 10 năm: từ những ngày bị vây ở núi Chí Linh, Lê Lai cứu chúa, chuyển hướng vào Nghệ An, tới Tốt Động – Chúc Động, vây Đông Quan, Chi Lăng – Xương Giang và Hội thề Đông Quan | Rừng núi thượng du, vòng vây & cạn lương, đánh úp ban đêm, nghi binh bên sông, ruộng lầy phục kích, vây thành & *Tâm công*, ải hẹp chặn đầu khóa đuôi |
+| **Phần VII** | **Nhà Tây Sơn** *(Cuối thế kỷ XVIII)* | **12 chương** *(Dựng cờ Tây Sơn & Hạ thành Quy Nhơn → Nam chinh & Bắc tiến → Thần tốc ra Bắc & Đại phá Ngọc Hồi – Đống Đa)* | Ba anh em dựng cờ ở Tây Sơn thượng đạo, hạ thành Quy Nhơn, thắng Rạch Gầm – Xoài Mút, tiến ra Phú Xuân, rạn nứt huynh đệ, Quang Trung lên ngôi và hành quân thần tốc đại phá quân xâm lược dịp Tết Kỷ Dậu | Cao nguyên & làng quê, kho lương chia cho dân, gió mùa trên biển, dòng chảy sông & mai phục trong rạch, hành quân nhiều chặng, đồn lũy liên hoàn, mộc bản & voi chiến, kỳ binh |
 
 ## 2. Cơ chế chiến đấu, công thức & tài nguyên cốt lõi
 
@@ -149,17 +150,33 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
 * **Tướng trấn giữ cửa ải / Thủy bộ** *(Ranged / Flanker — Phòng thủ & Phá vây)*: Hỗ trợ kiểm soát đường sông/đèo núi và xoay tua ở giai đoạn công phá/phá vây.
 * **Trục Support Phần V:** *Hồ Quý Ly ↔ Hồ Nguyên Trừng*, *Hồ Nguyên Trừng ↔ Công binh trưởng*, *Hồ Quý Ly ↔ Hồ Hán Thương*, *Chỉ huy tiền tuyến ↔ Quan văn cải cách viên*.
 
-### 4.6. Phần VI: Nhà Hậu Lê / Tây Sơn
+### 4.6. Phần VI: Nhà Hậu Lê (Khởi nghĩa Lam Sơn)
 
-* **Chủ tướng khởi nghĩa / Hành quân (Lê Lợi / Nguyễn Huệ)** *(Lord — Kiếm/Đao & Chỉ huy)*: **Ngọn cờ quy tụ** — Hạ địch hoặc chiếm mục tiêu tăng *Sĩ khí* cho các đơn vị cấp thấp hơn để thúc đẩy trưởng thành. Thăng cấp: *Thủ lĩnh Nghĩa quân* → *Thống soái / Hoàng đế*.
-* **Mưu sĩ / Quân sư chiến lược (Nguyễn Trãi / Cố vấn)** *(Tactician / Support — Cung/Nỏ & Điều phối)*: **Nhìn thấu thế trận** — Tăng *Hit* cho đồng minh lân cận và phát hiện bẫy/phục kích trong phạm vi.
-* **Tướng xung kích bộ/kỵ (Lê Sát / Bùi Thị Xuân / Võ Văn Dũng)** *(Vanguard / Flanker — Đao & Tốc chiến)*: **Tốc chiến phá vây** — Tăng *Move* ở lượt đầu mở giao tranh và tăng sát thương khi đánh mục tiêu ở địa hình thấp/đường mòn.
-* **Tướng thủy quân / Cửa sông (Trần Quang Diệu / Thủy tướng)** *(Flanker / Ranged — Thủy chiến & Hỏa công)* *(Xoay tua cùng Tướng xung kích)*: **Làm chủ luồng nước** — Tăng sát thương và *Hit* trên/gần mặt nước hoặc khi dùng hỏa công/tầm xa.
-* **Tướng giữ chốt / Phục kích (Lưu Nhân Chú / Trần Nguyên Hãn)** *(Wall / Flanker — Trường giáo & Đánh chặn)*: **Chặn đầu khóa đuôi** — Mạnh khi giữ đường hẹp/đèo núi hoặc đánh chặn đoàn tiếp tế/viện quân địch.
-* **Nghĩa sĩ / Dân binh hậu phương** *(Support / Flanker — Giáo nhẹ & Trinh sát)*: **Gốc rễ lòng dân** — Tăng khả năng thu thập *Lương thảo*/vật phẩm trên bản đồ và tăng *Sĩ khí* gần làng mạc/dân cư.
-* **Trục Support Phần VI:** *Chủ tướng ↔ Mưu sĩ chiến lược*, *Tướng xung kích ↔ Tướng thủy quân*, *Tướng giữ chốt ↔ Mưu sĩ chiến lược*, *Chủ tướng ↔ Nghĩa sĩ/Dân binh*.
+* **Lê Lợi** *(Lord — Kiếm & Chỉ huy)*: **Ngọn cờ Lam Sơn** — Hạ địch hoặc chiếm mục tiêu tăng *Sĩ khí* cho đồng minh cấp thấp hơn trong phạm vi `2` ô; khi *Sĩ khí* toàn quân `< 30`, giảm một nửa mức sụt *Sĩ khí* trong lượt. Thăng cấp: *Bình Định Vương* → *Lê Thái Tổ*.
+* **Nguyễn Trãi** *(Tactician / Support — Mưu lược & Tâm công)*: **Tâm công** — Thay vì tấn công, có thể *Chiêu dụ* một đơn vị/thành địch đứng kề: giảm *Sĩ khí* phe địch và có tỉ lệ khiến đơn vị thường rời trận; tăng *Hit* cho đồng minh lân cận và phát hiện phục kích trong phạm vi `3` ô.
+* **Lê Lai** *(Wall / Vanguard — Giáo & Cận vệ)* *(Chỉ có mặt Chương 1–3)*: **Liều thân cứu chúa** — Tăng phòng thủ khi đứng kề **Lê Lợi**; có thể khoác *Hoàng bào* để thu hút toàn bộ đơn vị địch trong tầm nhắm vào mình.
+* **Lê Sát** *(Vanguard — Đao & Xung kích)*: **Tiên phong Lam Sơn** — Tăng sát thương và *Move* ở lượt mở giao tranh; tăng *Crit* khi đánh địch ở đường mòn/địa hình thấp.
+* **Đinh Lễ** *(Flanker — Kỵ & Tốc chiến)* *(Xoay tua cùng Lê Sát)*: **Đột kích đồng lầy** — Không chịu phạt di chuyển ở ruộng lầy/bãi lau, tăng sát thương khi đánh tạt sườn đội hình đang hành quân.
+* **Lưu Nhân Chú** *(Wall — Trường giáo & Giữ ải)*: **Khóa chặt ải hẹp** — Chống đẩy lùi, tăng phòng thủ và phản đòn ở ô đèo/ải/đường hẹp.
+* **Trần Nguyên Hãn** *(Siege / Ranged — Công thành & Thủy bộ)*: **Hạ thành không đổ máu** — Tăng sát thương lên công sự/tường thành; giảm tiêu hao *Độ bền* khi đánh công sự nếu đã có đồng minh vây kín cổng.
+* **Nguyễn Chích** *(Tactician / Flanker — Trinh sát & Mở đường)* *(Xoay tua cùng Nguyễn Trãi ở giai đoạn 2)*: **Kế vào Nghệ An** — Tiết lộ một phần bản đồ bị sương mù che, giảm phạt *Lương thảo* khi hành quân đường dài.
+* **Nghĩa sĩ Lam Sơn** *(Support / Flanker — Giáo nhẹ & Trinh sát)*: **Gốc rễ lòng dân** — Tăng thu thập *Lương thảo*/vật phẩm trên bản đồ và tăng *Sĩ khí* gần làng mạc/dân cư.
+* **Trục Support Phần VI:** *Lê Lợi ↔ Nguyễn Trãi*, *Lê Lợi ↔ Lê Lai*, *Lê Sát ↔ Lưu Nhân Chú*, *Trần Nguyên Hãn ↔ Nguyễn Trãi*, *Lê Lợi ↔ Nghĩa sĩ Lam Sơn*.
 
-## 5. Chi tiết 72 chương (6 phần × 12 chương) & hệ thống nhiệm vụ
+### 4.7. Phần VII: Nhà Tây Sơn
+
+* **Nguyễn Huệ (Quang Trung)** *(Lord — Đao & Thần tốc)*: **Thần tốc** — Đồng minh bắt đầu lượt trong phạm vi `2` ô được `+1` *Move*; ở các màn hành quân, giảm tiêu hao *Lương thảo* theo chặng. Thăng cấp: *Long Nhương Tướng quân* → *Hoàng đế Quang Trung*.
+* **Nguyễn Nhạc** *(Lord / Tactician — Chỉ huy & Mưu kế)* *(Chỉ có mặt Chương 1–8)*: **Kế cũi tù** — Có thể vào ô thành địch ở trạng thái “bị bắt”, mở cổng từ bên trong ở lượt quy định.
+* **Nguyễn Lữ** *(Support — Hậu cần & Giữ đất)*: **Giữ hậu phương** — Tăng hồi phục và giảm sụt *Sĩ khí* cho đơn vị đứng trên ô làng/kho lương.
+* **Ngô Thì Nhậm** *(Tactician — Mưu sĩ & Ngoại giao)*: **Kế lui giữ Tam Điệp** — Rút lui có tổ chức không làm giảm *Sĩ khí*; tăng *Avoid* cho đồng minh trên ô núi/đồn lũy.
+* **Bùi Thị Xuân** *(Vanguard — Song kiếm & Tượng binh)*: **Nữ tướng phá trận** — Tăng sát thương và *Crit* khi tấn công đơn vị có *Sĩ khí* cao; điều khiển voi chiến phá công sự gỗ.
+* **Võ Văn Dũng** *(Flanker — Kỵ & Đột kích)* *(Xoay tua cùng Bùi Thị Xuân)*: **Ngựa không nghỉ** — Sau khi tấn công vẫn có thể di chuyển nốt số ô còn lại (*Canto*).
+* **Trần Quang Diệu** *(Wall / Siege — Trấn thủ & Công thành)*: **Thành đồng phía Nam** — Tăng phòng thủ khi giữ thành/cổng; tăng sát thương khi vây thành nhiều lượt liên tiếp.
+* **Đô đốc Long** *(Flanker / Vanguard — Kỵ & Kỳ binh)*: **Kỳ binh Đống Đa** — Xuất hiện từ cạnh bản đồ ở lượt đã định, tăng sát thương khi đánh vào sườn/hậu doanh địch chưa bị phát hiện.
+* **Thủy tướng Tây Sơn** *(Flanker / Ranged — Thủy chiến & Hỏa công)*: **Làm chủ luồng nước** — Tăng sát thương và *Hit* trên/gần mặt nước hoặc khi dùng hỏa công.
+* **Trục Support Phần VII:** *Nguyễn Huệ ↔ Nguyễn Nhạc*, *Nguyễn Huệ ↔ Ngô Thì Nhậm*, *Bùi Thị Xuân ↔ Trần Quang Diệu*, *Nguyễn Huệ ↔ Bùi Thị Xuân*, *Võ Văn Dũng ↔ Thủy tướng Tây Sơn*.
+
+## 5. Chi tiết 84 chương (7 phần × 12 chương) & hệ thống nhiệm vụ
 
 ### 5.1. Phần I: Nhà Ngô (12 Chương)
 
@@ -921,157 +938,309 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
 * **Gợi ý xoay tua & Tài nguyên:** Cân bằng giữa hỏa lực sát thương lớn và khả năng giữ vững đội hình/tài nguyên.
 * **Ghi chú hội thoại / Support:** Khép lại Phần V bằng dư âm trầm hùng về khát vọng cải cách, công trình thành đá và bài học lịch sử.
 
-### 5.6. Phần VI: Nhà Hậu Lê / Tây Sơn (12 Chương)
+### 5.6. Phần VI: Nhà Hậu Lê — Khởi nghĩa Lam Sơn (12 Chương)
 
-#### Giai đoạn 1 — Khởi nghĩa từ vùng xa & Tập hợp lực lượng (Chương 1–4)
+#### Giai đoạn 1 — Dựng cờ Lam Sơn & Những năm gian khổ (Chương 1–4)
 
-##### Chương 1: Lời thề nơi rừng núi / Cờ nghĩa vùng cao
-* **Bối cảnh & Thời điểm:** Dựng cờ khởi nghĩa từ vùng rừng núi hoặc miền đất xa trung tâm quyền lực giữa bao thiếu thốn.
-* **Bản đồ & Cơ chế đặc thù:** Rừng cây rậm, đường mòn hẹp, khe suối và gò cao; ẩn nấp/phục kích rừng núi, giữ *Sĩ khí* khi quân ít và quản lý *Lương thảo*.
+##### Chương 1: Hội thề Lũng Nhai & Dựng cờ Lam Sơn
+* **Bối cảnh & Thời điểm:** Đất nước dưới ách đô hộ; **Lê Lợi** cùng các hào kiệt thề kết nghĩa ở Lũng Nhai rồi dựng cờ khởi nghĩa tại Lam Sơn (Thanh Hóa).
+* **Bản đồ & Cơ chế đặc thù:** Rừng núi thượng du, suối nhỏ, nương rẫy và làng bản; giới thiệu cơ chế **Tâm công** của **Nguyễn Trãi** và di chuyển trong rừng rậm (cung/nỏ bị phạt khi bị áp sát).
 * **Hệ thống nhiệm vụ:**
-  * *Chính:* Đưa đoàn nghĩa quân vượt qua vùng kiểm soát của toán quân địa phương và hạ chỉ huy canh gác.
-  * *Phụ:* Thu thập *Lương thảo*/vật liệu rèn giấu trong rừng và giữ toàn bộ tân binh sống sót.
-  * *Nhân vật/Support:* Kích hoạt *Personal Trait* **Ngọn cờ quy tụ** của **Chủ tướng** hỗ trợ đơn vị cấp thấp.
-  * *Thử thách:* Hoàn thành trong `<= 8` lượt và giữ *Sĩ khí* `>= 70`.
-* **Luồng sự kiện & Nhịp lượt:** Di chuyển qua rừng rậm ở đầu trận; Lượt 4 đụng độ toán quân canh gác; phục kích bẻ gãy và hạ chỉ huy.
-* **Gợi ý xoay tua & Tài nguyên:** Tận dụng rừng cây để che chắn và giảm thiệt hại khi lực lượng còn mỏng.
-* **Ghi chú hội thoại / Support:** Hội thoại mở đầu khắc họa lời thề dựng cờ và tinh thần kiên định giữa gian khó.
+  * *Chính:* Đẩy lui toán quân càn quét và hạ chỉ huy đồn tiền tiêu.
+  * *Phụ:* Bảo vệ 2 làng bản khỏi bị đốt phá (mỗi làng còn nguyên thưởng *Lương thảo*).
+  * *Nhân vật/Support:* Dùng **Tâm công** của **Nguyễn Trãi** khiến ít nhất 1 đơn vị địch rời trận.
+  * *Thử thách:* Hoàn thành trong `<= 9` lượt, không đơn vị nào gục.
+* **Luồng sự kiện & Nhịp lượt:** Lượt 1–2 dân bản báo tin quân càn quét; Lượt 4 địch phóng hỏa một làng nếu không bị chặn; hạ chỉ huy đồn kết thúc màn.
+* **Gợi ý xoay tua & Tài nguyên:** **Lê Lai** đứng kề **Lê Lợi** làm lá chắn; **Nghĩa sĩ Lam Sơn** đi trước thu vật phẩm.
+* **Ghi chú hội thoại / Support:** Lời thề Lũng Nhai giữa **Lê Lợi**, **Lê Lai** và các nghĩa sĩ.
 
-##### Chương 2: Làng quê và những người giữ đất
-* **Bối cảnh & Thời điểm:** Nghĩa quân gắn kết với làng mạc, dân cư địa phương và thu nạp thêm sức mạnh từ lòng dân.
-* **Bản đồ & Cơ chế đặc thù:** Đồng ruộng, lũy tre, đường làng, bến đò nhỏ và cụm nhà dân; lũy tre tăng phòng thủ/che chắn, cần tránh gây tổn hại không cần thiết cho dân làng.
+##### Chương 2: Núi Chí Linh — Vòng vây và nạn đói
+* **Bối cảnh & Thời điểm:** Nghĩa quân bị vây ép, phải rút lên núi Chí Linh; lương cạn, quân mỏi, nhiều lần phải giết voi ngựa để cầm cự.
+* **Bản đồ & Cơ chế đặc thù:** Núi cao, hang đá, vách dốc; *Lương thảo* khởi đầu rất thấp và **không tự hồi**, chỉ có thể kiếm từ rương/ô hái lượm trong rừng. Địch siết vòng vây mỗi `3` lượt.
 * **Hệ thống nhiệm vụ:**
-  * *Chính:* Đẩy lùi toán quân cướp bóc/truy kích và bảo vệ các cụm dân cư/điểm tập kết.
-  * *Phụ:* Chiêu mộ thêm nhân vật/đơn vị hỗ trợ địa phương trước khi địch rút lui.
-  * *Nhân vật/Support:* Cho **Nghĩa sĩ / Dân binh hậu phương** đứng gần làng mạc/dân cư để tăng *Sĩ khí* và thu tiếp tế.
-  * *Thử thách:* Không để bất kỳ cụm dân cư nào bị phá hủy.
-* **Luồng sự kiện & Nhịp lượt:** Đẩy lùi toán cướp bóc ở nửa đầu màn; giữa trận xuất hiện nhóm hỗ trợ/tân binh; dứt điểm lực lượng địch.
-* **Gợi ý xoay tua & Tài nguyên:** Dùng **Nghĩa sĩ / Dân binh hậu phương** thu gom tiếp tế và giữ nhịp tinh thần.
-* **Ghi chú hội thoại / Support:** Làm nổi bật sự gắn bó giữa nghĩa quân và người dân bình dị, đặt nền móng cho sức mạnh bền vững.
+  * *Chính:* Cầm cự `10` lượt cho tới khi vòng vây có kẽ hở.
+  * *Phụ:* Thu đủ `4` ô hái lượm/rương lương trong rừng.
+  * *Nhân vật/Support:* Cho **Lê Lợi** và **Nguyễn Trãi** đứng kề nhau ít nhất `3` lượt.
+  * *Thử thách:* Kết thúc với *Lương thảo* `> 0`.
+* **Luồng sự kiện & Nhịp lượt:** Lượt 1–3 dò đường lấy lương; Lượt 4, 7, 10 vòng vây siết lại; cuối trận lộ ra lối thoát qua khe núi.
+* **Gợi ý xoay tua & Tài nguyên:** Triển khai ít đơn vị nặng để giảm tiêu hao; ưu tiên **Nghĩa sĩ** và *Flanker* đi lấy lương.
+* **Ghi chú hội thoại / Support:** Những ngày gian khổ nhất: chia nhau nắm cơm, giữ niềm tin cho quân sĩ.
 
-##### Chương 3: Đèo dốc và đường tiếp tế hiểm trở
-* **Bối cảnh & Thời điểm:** Đánh chặn đoàn tiếp tế/viện quân của đối phương trên cung đường đèo dốc hiểm trở để nuôi quân.
-* **Bản đồ & Cơ chế đặc thù:** Đèo núi quanh co, vách đá, cầu gỗ hẹp và trạm gác; tầm bắn cung/nỏ từ độ cao, chặn đầu – khóa đuôi và tiêu hao *Lương thảo* khi leo dốc.
+##### Chương 3: Lê Lai cứu chúa
+* **Bối cảnh & Thời điểm:** Vòng vây khép kín; **Lê Lai** khoác hoàng bào, dẫn một toán quân xông ra nhận là Lê Lợi để địch dồn đuổi, mở đường cho chủ tướng thoát.
+* **Bản đồ & Cơ chế đặc thù:** Thung lũng hẹp hai lối ra; **Lê Lai** dùng *Hoàng bào* thu hút toàn bộ địch trong tầm. Đây là màn **hy sinh theo cốt truyện**: Lê Lai không thể sống sót, nhưng càng cầm chân lâu thì phần thưởng và đoạn kết càng trọn vẹn.
 * **Hệ thống nhiệm vụ:**
-  * *Chính:* Chặn đứng đoàn tiếp tế/viện quân của địch tại cửa đèo và chiếm giữ chốt kiểm soát.
-  * *Phụ:* Thu gom thành công *Lương thảo* và binh khí của địch mà không làm hư hại quá nhiều *Độ bền vũ khí*.
-  * *Nhân vật/Support:* Cho **Tướng giữ chốt / Phục kích** khóa đầu/đuôi đường đèo.
-  * *Thử thách:* Thu toàn bộ gói tiếp tế của địch trước khi hết lượt.
-* **Luồng sự kiện & Nhịp lượt:** Bố trí phục kích hai đầu đèo ở đầu trận; Lượt 4 đoàn tiếp tế tiến vào; chặn đứng và chiếm chốt.
-* **Gợi ý xoay tua & Tài nguyên:** Kết hợp cung/nỏ trên cao và đơn vị đánh chặn ở đường hẹp.
-* **Ghi chú hội thoại / Support:** Hội thoại giữa **Chủ tướng** và **Mưu sĩ chiến lược** về bài toán hậu cần trong khởi nghĩa.
+  * *Chính:* Đưa **Lê Lợi** cùng ít nhất `4` đơn vị thoát khỏi lối ra phía Tây.
+  * *Phụ:* **Lê Lai** cầm chân địch ít nhất `5` lượt.
+  * *Nhân vật/Support:* Mở hội thoại cuối giữa **Lê Lợi ↔ Lê Lai** trước khi tách đoàn.
+  * *Thử thách:* Toàn bộ đơn vị còn lại thoát trong `<= 8` lượt.
+* **Luồng sự kiện & Nhịp lượt:** Lượt 1 Lê Lai xông ra cửa Đông; địch đổi hướng truy đuổi; Lượt 5 viện binh địch phát hiện cánh Tây; thoát hết đội hình kết thúc màn.
+* **Gợi ý xoay tua & Tài nguyên:** Trang bị cho Lê Lai vũ khí bền nhất; trả lại vật phẩm quý cho kho trước khi vào trận.
+* **Ghi chú hội thoại / Support:** Đoạn chia biệt Lê Lai — đánh dấu cái giá đầu tiên của cuộc khởi nghĩa.
 
-##### Chương 4: Đồn lũy đầu tiên bên sông
-* **Bối cảnh & Thời điểm:** Tấn công và chiếm giữ đồn lũy đầu tiên bên sông, mở đường tiến xuống vùng đồng bằng rộng mở hơn.
-* **Bản đồ & Cơ chế đặc thù:** Bờ sông, bến thuyền, đồn lũy đất và hào cạn; tấn công hai hướng (bộ và sông/ven bờ), phá chướng ngại và dồn sát thương.
+##### Chương 4: Hòa hoãn và tích lực
+* **Bối cảnh & Thời điểm:** Nghĩa quân tạm hòa hoãn để có thời gian củng cố, nhưng các toán quân địch vẫn quấy phá và tìm cách phá thỏa thuận.
+* **Bản đồ & Cơ chế đặc thù:** Căn cứ Lam Sơn với ruộng, kho, xưởng rèn; màn **phòng thủ căn cứ**: mỗi lượt giữ được kho và xưởng thì nhận thêm *Lương thảo* và *Vật liệu rèn*.
 * **Hệ thống nhiệm vụ:**
-  * *Chính:* Hạ tướng trấn giữ đồn lũy và chiếm giữ bến sông nối liền vùng khởi nghĩa với đồng bằng.
-  * *Phụ:* Giải cứu nhóm nghĩa sĩ/tù binh bị giam giữ trong đồn trước khi hết lượt giới hạn.
-  * *Nhân vật/Support:* Cho **Tướng xung kích** mở đường đánh vào đồn hoặc cổng.
+  * *Chính:* Giữ căn cứ qua `8` lượt và đánh bại toán quân phá thỏa ước.
+  * *Phụ:* Không để mất kho lương nào.
+  * *Nhân vật/Support:* **Lê Sát** và **Lưu Nhân Chú** cùng giữ cổng căn cứ ít nhất `2` lượt.
+  * *Thử thách:* Kết thúc với *Sĩ khí* `>= 70`.
+* **Luồng sự kiện & Nhịp lượt:** Lượt 1–3 chuẩn bị (có thể đặt rào chắn); Lượt 4 địch tràn tới từ hai hướng; Lượt 8 thủ lĩnh địch xuất hiện.
+* **Gợi ý xoay tua & Tài nguyên:** Sửa vũ khí sau màn sinh tồn; xoay tua **Lê Sát / Đinh Lễ** tùy hướng địch.
+* **Ghi chú hội thoại / Support:** **Nguyễn Trãi** bàn kế lâu dài: “lấy yếu chống mạnh, lấy ít địch nhiều”.
+
+#### Giai đoạn 2 — Tiến vào Nghệ An & Mở rộng vùng giải phóng (Chương 5–8)
+
+##### Chương 5: Kế vào Nghệ An — Phá thành Đa Căng
+* **Bối cảnh & Thời điểm:** Theo kế của **Nguyễn Chích**, nghĩa quân rời Thanh Hóa, đánh úp đồn Đa Căng mở đường vào Nghệ An đất rộng người đông.
+* **Bản đồ & Cơ chế đặc thù:** Đồn gỗ trên gò, ruộng lúa và mương nước; **đánh úp ban đêm**: tầm nhìn địch giảm, các đơn vị địch đang ngủ không phản đòn ở lượt đầu tiên bị tấn công.
+* **Hệ thống nhiệm vụ:**
+  * *Chính:* Chiếm đồn Đa Căng.
+  * *Phụ:* Hạ trạm canh trước khi trống báo động vang (trong `2` lượt).
+  * *Nhân vật/Support:* **Nguyễn Chích** dẫn đường mở `2` ô sương mù.
+  * *Thử thách:* Không để quân địch nào thoát khỏi bản đồ.
+* **Luồng sự kiện & Nhịp lượt:** Lượt 1–2 âm thầm áp sát; nếu báo động vang, địch thức dậy toàn bộ; chiếm đồn kết thúc màn.
+* **Gợi ý xoay tua & Tài nguyên:** Dùng *Flanker* tốc độ cao; xoay **Nguyễn Chích** thay **Nguyễn Trãi** cho chương này.
+* **Ghi chú hội thoại / Support:** Lần đầu nghĩa quân chủ động tiến ra khỏi núi rừng.
+
+##### Chương 6: Khả Lưu – Bồ Ải — Kế nghi binh bên sông
+* **Bối cảnh & Thời điểm:** Hai bên dàn quân cách sông Lam; nghĩa quân giả rút lui, đốt lửa doanh trại trống để đánh lừa, rồi vượt sông đánh úp.
+* **Bản đồ & Cơ chế đặc thù:** Hai bờ sông, bến đò và bãi bồi; cơ chế **nghi binh**: các ô *lửa trại giả* khiến AI địch đánh giá sai vị trí quân ta trong `3` lượt.
+* **Hệ thống nhiệm vụ:**
+  * *Chính:* Vượt sông và hạ tướng giữ doanh trại Khả Lưu.
+  * *Phụ:* Đặt `3` lửa trại giả trước khi vượt sông.
+  * *Nhân vật/Support:* **Lê Sát** hạ ít nhất `2` đơn vị ở bãi bồi.
+  * *Thử thách:* Không đơn vị nào bị đánh khi đang ở trên thuyền.
+* **Luồng sự kiện & Nhịp lượt:** Lượt 1–3 nghi binh; Lượt 4 vượt sông dưới màn đêm; Lượt 6 viện binh địch kéo tới bờ Bắc.
+* **Gợi ý xoay tua & Tài nguyên:** Cần ít nhất `2` đơn vị biết lái thuyền; giữ *Lương thảo* cho các màn hành quân dài sắp tới.
+* **Ghi chú hội thoại / Support:** Tài dùng binh “hư hư thực thực” của Lê Lợi.
+
+##### Chương 7: Giải phóng Tân Bình – Thuận Hóa
+* **Bối cảnh & Thời điểm:** Một cánh quân thủy bộ của **Trần Nguyên Hãn** tiến xuống phía Nam, vây hãm các thành dọc duyên hải.
+* **Bản đồ & Cơ chế đặc thù:** Dải ven biển với đầm phá, cửa biển và thành đất; kết hợp thuyền chiến và quân bộ; **thủy triều** ở cửa biển đổi theo chu kỳ `4` lượt.
+* **Hệ thống nhiệm vụ:**
+  * *Chính:* Chiếm thành Thuận Hóa.
+  * *Phụ:* Chặn `2` thuyền tiếp tế của địch trước khi chúng vào cửa biển.
+  * *Nhân vật/Support:* **Trần Nguyên Hãn** đánh sập cổng thành.
+  * *Thử thách:* Dùng **Tâm công** chiêu hàng thành phụ thay vì đánh.
+* **Luồng sự kiện & Nhịp lượt:** Lượt 1–4 khóa cửa biển; Lượt 5 triều lên cho thuyền áp sát thành; dứt điểm tướng thủ thành.
+* **Gợi ý xoay tua & Tài nguyên:** Mang theo vũ khí công thành dự phòng.
+* **Ghi chú hội thoại / Support:** Hậu phương phía Nam vững vàng, mở đường cho bước ngoặt ra Bắc.
+
+##### Chương 8: Ba đạo quân tiến ra Bắc
+* **Bối cảnh & Thời điểm:** Nghĩa quân chia nhiều đạo tiến ra Bắc, cắt đứt liên lạc giữa các thành địch và đón dân chúng hưởng ứng.
+* **Bản đồ & Cơ chế đặc thù:** Bản đồ lớn chia `3` khu vực; **triển khai ba đội** độc lập, mỗi đội có *Lương thảo* riêng; đội nào hoàn thành mục tiêu trước có thể chi viện đội khác.
+* **Hệ thống nhiệm vụ:**
+  * *Chính:* Cả ba đội chiếm được chốt mục tiêu của mình.
+  * *Phụ:* Giải cứu `3` làng bị cướp bóc (mỗi làng thêm *Nghĩa sĩ* gia nhập).
+  * *Nhân vật/Support:* **Lưu Nhân Chú** giữ đèo không để đội địch nào vượt qua.
+  * *Thử thách:* Không đội nào cạn *Lương thảo*.
+* **Luồng sự kiện & Nhịp lượt:** Lượt 1–4 ba mũi tiến song song; Lượt 5 một đội gặp phản kích mạnh; hội quân ở trung tâm.
+* **Gợi ý xoay tua & Tài nguyên:** Phân đều *Support*: mỗi đội nên có ít nhất một cặp có quan hệ.
+* **Ghi chú hội thoại / Support:** Thế cờ đảo chiều: từ bị vây sang chủ động vây địch.
+
+#### Giai đoạn 3 — Tốt Động, Chi Lăng & Bình Ngô (Chương 9–12)
+
+##### Chương 9: Tốt Động – Chúc Động — Phục kích đồng lầy
+* **Bối cảnh & Thời điểm:** Một đạo quân địch lớn kéo ra từ Đông Quan; nghĩa quân bày trận phục kích ở vùng đồng lầy Tốt Động – Chúc Động.
+* **Bản đồ & Cơ chế đặc thù:** Ruộng lầy, bãi lau, cầu tre và đường đê hẹp; kỵ/bộ binh nặng của địch chịu phạt lớn ở ruộng lầy; **phục kích**: đơn vị đứng trong bãi lau bị ẩn tới khi tấn công.
+* **Hệ thống nhiệm vụ:**
+  * *Chính:* Đánh tan cánh quân chủ lực và hạ chủ tướng địch.
+  * *Phụ:* Phá `2` cầu tre để chia cắt đội hình địch.
+  * *Nhân vật/Support:* **Đinh Lễ** tạt sườn đánh trúng đơn vị đang trên đường đê.
+  * *Thử thách:* Mọi đòn đầu tiên của từng đơn vị ta đều là đòn phục kích.
+* **Luồng sự kiện & Nhịp lượt:** Lượt 1–3 địch dàn quân trên đê; Lượt 4 tín hiệu phục kích; Lượt 6 tàn quân tìm đường rút về thành.
+* **Gợi ý xoay tua & Tài nguyên:** Ưu tiên **Đinh Lễ** hơn **Lê Sát** ở chương này.
+* **Ghi chú hội thoại / Support:** Thắng lợi lớn đầu tiên trên đồng bằng, mở ra thế vây Đông Quan.
+
+##### Chương 10: Vây thành Đông Quan — Thư dụ hàng
+* **Bối cảnh & Thời điểm:** Nghĩa quân vây chặt thành Đông Quan; **Nguyễn Trãi** gửi thư dụ hàng các thành, đánh vào lòng người hơn đánh vào tường thành.
+* **Bản đồ & Cơ chế đặc thù:** Thành lớn nhiều cổng, hào nước và các thành vệ tinh; **Tâm công** mở rộng: có thể nhắm vào cả thành vệ tinh, mỗi thành hàng làm giảm *Sĩ khí* thành chính.
+* **Hệ thống nhiệm vụ:**
+  * *Chính:* Giữ thế vây `12` lượt, chặn mọi đợt phá vây.
+  * *Phụ:* Chiêu hàng ít nhất `2` thành vệ tinh.
+  * *Nhân vật/Support:* **Trần Nguyên Hãn** và **Nguyễn Trãi** cùng nhắm một thành vệ tinh (đòn công thành + Tâm công).
+  * *Thử thách:* *Sĩ khí* phe địch về `< 30` trước lượt `10`.
+* **Luồng sự kiện & Nhịp lượt:** Lượt 3, 6, 9 quân trong thành mở cổng phá vây; Lượt 11 tin viện binh lớn đang tới từ biên giới.
+* **Gợi ý xoay tua & Tài nguyên:** Đặt **Wall** ở các cổng; giữ *Lương thảo* vì màn vây kéo dài.
+* **Ghi chú hội thoại / Support:** “Đánh thành là hạ sách, đánh vào lòng người là thượng sách”.
+
+##### Chương 11: Chi Lăng – Xương Giang — Chặn viện binh
+* **Bối cảnh & Thời điểm:** Viện binh lớn của địch tràn qua biên giới; nghĩa quân phục kích ở ải Chi Lăng rồi truy kích, vây diệt ở Xương Giang.
+* **Bản đồ & Cơ chế đặc thù:** Ải hẹp kẹp giữa núi đá, đầm lầy Mã Yên; bản đồ kéo dài, địch tiến theo hàng dọc; **chặn đầu khóa đuôi**: đánh sập ô đường hẹp ở đầu và cuối đoàn quân làm địch mất *Move*.
+* **Hệ thống nhiệm vụ:**
+  * *Chính:* Hạ chủ tướng viện binh trong ải Chi Lăng.
+  * *Phụ:* Đốt `3` xe lương của đoàn viện binh trước khi chúng tới Xương Giang.
+  * *Nhân vật/Support:* **Lưu Nhân Chú** chặn đầu ải ít nhất `3` lượt.
+  * *Thử thách:* Hoàn thành trong `<= 12` lượt với *Sĩ khí* `>= 75`.
+* **Luồng sự kiện & Nhịp lượt:** Lượt 1–3 dụ địch vào ải; Lượt 4 chặn đầu khóa đuôi; Lượt 8 tàn quân dồn về Xương Giang, màn chuyển sang vây diệt.
+* **Gợi ý xoay tua & Tài nguyên:** Mang đủ cung/nỏ cho vách núi; phân công rõ đội chặn đầu và đội khóa đuôi.
+* **Ghi chú hội thoại / Support:** Cao trào chiến dịch, *Support* A giữa **Lê Sát ↔ Lưu Nhân Chú**.
+
+##### Chương 12: Hội thề Đông Quan & Bình Ngô đại cáo
+* **Bối cảnh & Thời điểm:** Viện binh tan vỡ; một đạo quân khác từ phía Tây Bắc còn tiến vào ải Lê Hoa. Nghĩa quân phải chặn đạo quân này, rồi cho quân trong thành Đông Quan rút về nước theo hội thề, khép lại 10 năm kháng chiến.
+* **Bản đồ & Cơ chế đặc thù:** Hai giai đoạn trong một màn: (1) chặn đạo quân ở ải Lê Hoa; (2) hộ tống đoàn quân đầu hàng rời thành, không để các toán quân mất kiểm soát phá hội thề.
+* **Hệ thống nhiệm vụ:**
+  * *Chính:* Đẩy lui đạo quân ải Lê Hoa và hoàn thành hội thề.
+  * *Phụ:* Không đơn vị ta nào tấn công đoàn quân đã đầu hàng.
+  * *Nhân vật/Support:* Toàn bộ trục *Support* của **Lê Lợi** đạt bậc B trở lên.
+  * *Thử thách:* Mọi nhân vật chủ chốt sống sót.
+* **Luồng sự kiện & Nhịp lượt:** Lượt 1–6 chặn ải; Lượt 7 chuyển cảnh Đông Quan; Lượt 8–12 giữ trật tự đoàn rút quân.
+* **Gợi ý xoay tua & Tài nguyên:** Giữ *Sĩ khí* cao để các đơn vị không tự ý tấn công.
+* **Ghi chú hội thoại / Support:** **Nguyễn Trãi** soạn *Bình Ngô đại cáo*; dư âm về giá trị nhân nghĩa và hòa bình.
+
+### 5.7. Phần VII: Nhà Tây Sơn (12 Chương)
+
+#### Giai đoạn 1 — Dựng cờ Tây Sơn & Hạ thành Quy Nhơn (Chương 1–4)
+
+##### Chương 1: Tây Sơn thượng đạo — Lời thề ba anh em
+* **Bối cảnh & Thời điểm:** Ba anh em **Nguyễn Nhạc**, **Nguyễn Huệ**, **Nguyễn Lữ** dựng cờ ở vùng Tây Sơn thượng đạo, quy tụ dân nghèo và đồng bào miền núi.
+* **Bản đồ & Cơ chế đặc thù:** Cao nguyên An Khê, rừng thưa, đèo dốc và buôn làng; giới thiệu cơ chế **Thần tốc** của Nguyễn Huệ (`+1 Move` cho đồng minh quanh mình).
+* **Hệ thống nhiệm vụ:**
+  * *Chính:* Đánh bại toán quân thu thuế và hạ chỉ huy đồn.
+  * *Phụ:* Kết thân `2` buôn làng (đưa đơn vị tới ô làng) để nhận thêm dân binh.
+  * *Nhân vật/Support:* **Nguyễn Huệ** dùng Thần tốc giúp đồng minh tấn công ngay trong lượt đầu.
+  * *Thử thách:* Hoàn thành trong `<= 8` lượt.
+* **Luồng sự kiện & Nhịp lượt:** Lượt 1–2 phá trạm thu thuế; Lượt 4 đồn chính phái lính tới; hạ chỉ huy kết thúc màn.
+* **Gợi ý xoay tua & Tài nguyên:** Dùng **Nguyễn Lữ** giữ làng, **Nguyễn Huệ** và **Võ Văn Dũng** mở đường.
+* **Ghi chú hội thoại / Support:** Lời thề “lấy của nhà giàu chia cho dân nghèo”.
+
+##### Chương 2: Mở kho chia lương
+* **Bối cảnh & Thời điểm:** Nghĩa quân xuống đồng bằng, phá kho lương của cường hào để chia cho dân, thanh thế lan rộng.
+* **Bản đồ & Cơ chế đặc thù:** Làng quê lũy tre, kho lương có tường rào; **chia lương**: mỗi kho chiếm được có thể *giữ lại* (tăng *Lương thảo*) hoặc *chia cho dân* (tăng *Sĩ khí* và chiêu mộ dân binh).
+* **Hệ thống nhiệm vụ:**
+  * *Chính:* Chiếm kho lương trung tâm.
+  * *Phụ:* Chiếm thêm `2` kho phụ trước khi cường hào đốt kho.
+  * *Nhân vật/Support:* **Nguyễn Nhạc** và **Nguyễn Huệ** đứng kề nhau khi chiếm kho trung tâm.
+  * *Thử thách:* Chia toàn bộ kho cho dân mà vẫn không cạn *Lương thảo*.
+* **Luồng sự kiện & Nhịp lượt:** Lượt 3 cường hào ra lệnh đốt kho phụ; Lượt 5 lính đồn kéo tới; chiếm kho trung tâm kết thúc màn.
+* **Gợi ý xoay tua & Tài nguyên:** Cân nhắc giữa *Lương thảo* và *Sĩ khí* — lựa chọn ảnh hưởng tới các chương sau.
+* **Ghi chú hội thoại / Support:** Khác biệt đầu tiên giữa hai anh em: Nhạc tính đường dài, Huệ trọng lòng dân trước mắt.
+
+##### Chương 3: Kế cũi tù hạ thành Quy Nhơn
+* **Bối cảnh & Thời điểm:** **Nguyễn Nhạc** vờ bị bắt, để quân sĩ khiêng cũi vào thành Quy Nhơn; đêm đến phá cũi mở cổng đón quân ngoài vào.
+* **Bản đồ & Cơ chế đặc thù:** Thành Quy Nhơn với cổng chính, cổng phụ và trại lính; **Kế cũi tù**: Nguyễn Nhạc bắt đầu trong thành, không bị địch tấn công tới lượt `3`; đêm tối giảm tầm nhìn.
+* **Hệ thống nhiệm vụ:**
+  * *Chính:* Mở cổng chính và chiếm chốt chỉ huy thành.
+  * *Phụ:* Hạ trạm trống báo động trước khi trại lính thức dậy.
+  * *Nhân vật/Support:* **Nguyễn Nhạc** tự tay mở cổng chính.
+  * *Thử thách:* Chiếm thành trong `<= 7` lượt.
+* **Luồng sự kiện & Nhịp lượt:** Lượt 1–2 Nguyễn Nhạc di chuyển trong thành; Lượt 3 phá cũi; quân ngoài thành tràn vào khi cổng mở.
+* **Gợi ý xoay tua & Tài nguyên:** Đặt *Flanker* nhanh sát cổng để tràn vào ngay khi cổng mở.
+* **Ghi chú hội thoại / Support:** Nghĩa quân có căn cứ vững chắc đầu tiên.
+
+##### Chương 4: Giữ đất giữa hai gọng kìm
+* **Bối cảnh & Thời điểm:** Quy Nhơn bị kẹp giữa quân chúa Trịnh từ phía Bắc và quân chúa Nguyễn từ phía Nam; nghĩa quân phải tạm hòa một phía để dồn sức đánh phía kia.
+* **Bản đồ & Cơ chế đặc thù:** Bản đồ hai mặt trận Bắc – Nam; **chọn phe hòa hoãn** ở lượt `1`: phía được hòa sẽ chỉ quan sát nhưng tấn công nếu *Sĩ khí* ta `< 40`.
+* **Hệ thống nhiệm vụ:**
+  * *Chính:* Đánh lui cánh quân phía chưa hòa hoãn.
+  * *Phụ:* Giữ *Sĩ khí* `>= 40` suốt trận để phía hòa hoãn không trở mặt.
+  * *Nhân vật/Support:* **Trần Quang Diệu** giữ cổng thành ít nhất `3` lượt.
+  * *Thử thách:* Không mất ô thành nào.
+* **Luồng sự kiện & Nhịp lượt:** Lượt 1 chọn hướng; Lượt 3–6 tổng tấn công từ phía còn lại; Lượt 7 phía hòa hoãn dò xét.
+* **Gợi ý xoay tua & Tài nguyên:** Dồn đơn vị nặng về một mặt, để *Wall* giữ mặt còn lại.
+* **Ghi chú hội thoại / Support:** **Bùi Thị Xuân** và **Trần Quang Diệu** gặp nhau lần đầu trên mặt thành.
+
+#### Giai đoạn 2 — Nam chinh & Bắc tiến (Chương 5–8)
+
+##### Chương 5: Vượt biển vào Gia Định
+* **Bối cảnh & Thời điểm:** Thủy quân Tây Sơn theo gió mùa vượt biển vào Gia Định, đánh vào căn cứ phía Nam.
+* **Bản đồ & Cơ chế đặc thù:** Biển ven bờ, cửa sông và bến cảng; **gió mùa**: hướng gió đổi mỗi `3` lượt, thuyền đi xuôi gió `+2 Move`, ngược gió `-1 Move`.
+* **Hệ thống nhiệm vụ:**
+  * *Chính:* Đổ bộ và chiếm bến cảng chính.
+  * *Phụ:* Đốt `3` chiến thuyền đang neo bằng hỏa công.
+  * *Nhân vật/Support:* **Thủy tướng Tây Sơn** và **Võ Văn Dũng** cùng tham gia một giao tranh.
+  * *Thử thách:* Không mất thuyền nào.
+* **Luồng sự kiện & Nhịp lượt:** Lượt 1–3 xuôi gió áp sát; Lượt 4 gió đổi, thuyền địch phản công; đổ bộ chiếm bến.
+* **Gợi ý xoay tua & Tài nguyên:** Theo dõi lượt đổi gió; giữ *Độ bền* của vũ khí hỏa công.
+* **Ghi chú hội thoại / Support:** Lần đầu thủy quân Tây Sơn tung hoành trên biển.
+
+##### Chương 6: Rạch Gầm – Xoài Mút
+* **Bối cảnh & Thời điểm:** Thủy quân ngoại bang kéo vào miền Tây; **Nguyễn Huệ** bày trận mai phục trên đoạn sông Tiền giữa Rạch Gầm và Xoài Mút.
+* **Bản đồ & Cơ chế đặc thù:** Khúc sông dài có cù lao, rạch nhỏ và bờ cây rậm; **dòng chảy** đẩy thuyền xuôi `1` ô mỗi lượt; thuyền mai phục trong rạch bị ẩn tới khi tấn công.
+* **Hệ thống nhiệm vụ:**
+  * *Chính:* Dụ hạm đội địch vào đoạn sông mai phục và đánh tan đội hình chủ lực.
+  * *Phụ:* Không để quá `2` thuyền địch thoát khỏi mép dưới bản đồ.
+  * *Nhân vật/Support:* **Nguyễn Huệ** hạ thủy tướng địch.
+  * *Thử thách:* Mọi thuyền mai phục đều tấn công trong cùng một lượt.
+* **Luồng sự kiện & Nhịp lượt:** Lượt 1–3 thuyền nhỏ dụ địch; Lượt 4 tín hiệu phục kích; Lượt 6 địch cố quay đầu ngược dòng.
+* **Gợi ý xoay tua & Tài nguyên:** Kết hợp thuyền nhẹ, pháo trên bờ và **Thủy tướng Tây Sơn**.
+* **Ghi chú hội thoại / Support:** Chiến thắng vang dội trên sông nước, uy danh Nguyễn Huệ vang khắp.
+
+##### Chương 7: Tiến ra Phú Xuân
+* **Bối cảnh & Thời điểm:** Nghĩa quân tiến ra Bắc, đánh thành Phú Xuân bằng cả thủy lẫn bộ.
+* **Bản đồ & Cơ chế đặc thù:** Thành lũy kiên cố bên sông Hương, cửa Thuận An; **mưa lớn**: giảm *Hit* tầm xa và che giấu đơn vị di chuyển trong `2` lượt đầu.
+* **Hệ thống nhiệm vụ:**
+  * *Chính:* Chiếm thành Phú Xuân.
+  * *Phụ:* Chặn đường rút ra cửa biển của quân giữ thành.
+  * *Nhân vật/Support:* **Bùi Thị Xuân** dùng voi chiến phá cổng gỗ.
   * *Thử thách:* Hoàn thành trong `<= 10` lượt.
-* **Luồng sự kiện & Nhịp lượt:** Tiếp cận đồn lũy ở Lượt 1–3; Lượt 4–6 phá tuyến phòng thủ và giải cứu tù binh; hạ tướng và chiếm bến sông.
-* **Gợi ý xoay tua & Tài nguyên:** Chuẩn bị *Độ bền vũ khí* và *Lương thảo* cho chặng hành quân mở rộng tiếp theo.
-* **Ghi chú hội thoại / Support:** Dấu mốc trưởng thành của nghĩa quân khi có căn cứ đầu tiên bên sông.
+* **Luồng sự kiện & Nhịp lượt:** Lượt 1–2 mưa che bước tiến; Lượt 3 thủy quân vào cửa Thuận An; Lượt 6 đột phá cổng chính.
+* **Gợi ý xoay tua & Tài nguyên:** Phối hợp hai mũi thủy – bộ; giữ voi chiến cho cổng thành.
+* **Ghi chú hội thoại / Support:** Ngã rẽ từ cuộc khởi nghĩa địa phương thành lực lượng làm chủ nửa đất nước.
 
-#### Giai đoạn 2 — Hành quân thần tốc / Phá thế gọng kìm (Chương 5–8)
-
-##### Chương 5: Vượt sông lớn trong đêm gió
-* **Bối cảnh & Thời điểm:** Hành quân vượt sông lớn trong đêm gió để tạo yếu tố bất ngờ và phá vỡ thế phòng thủ của đối phương.
-* **Bản đồ & Cơ chế đặc thù:** Lòng sông rộng, bãi bồi, bến đỗ và luồng nước có gió/dòng chảy biến đổi theo lượt; điều phối thuyền chiến, bảo vệ đội hình vượt sông và giữ tầm nhìn.
+##### Chương 8: Rạn nứt huynh đệ
+* **Bối cảnh & Thời điểm:** Mâu thuẫn giữa **Nguyễn Nhạc** và **Nguyễn Huệ** bùng lên thành cuộc đối đầu quân sự quanh thành Quy Nhơn trước khi hai bên giảng hòa.
+* **Bản đồ & Cơ chế đặc thù:** Thành Quy Nhơn và vùng ven; **giao tranh không đổ máu**: hạ HP đơn vị phe Nhạc về `0` chỉ khiến họ *rút lui* chứ không tử trận, nhưng mỗi lần như vậy giảm *Sĩ khí* cả hai phe.
 * **Hệ thống nhiệm vụ:**
-  * *Chính:* Đưa lực lượng chủ lực vượt sông an toàn và đánh bật toán quân canh giữ bờ đối diện.
-  * *Phụ:* Không để mất quá 1 thuyền chở quân/tiếp tế trong lúc vượt sông.
-  * *Nhân vật/Support:* Cho **Tướng thủy quân / Cửa sông** dẫn đầu hoặc hỗ trợ vượt luồng nước.
-  * *Thử thách:* Hoàn thành trong `<= 9` lượt.
-* **Luồng sự kiện & Nhịp lượt:** Triển khai vượt sông trong đêm gió ở đầu trận; giữa trận đối phó lực lượng giữ bờ; đổ bộ và đánh bật địch.
-* **Gợi ý xoay tua & Tài nguyên:** Xoay tua giữa **Tướng xung kích** và **Tướng thủy quân** tùy theo mặt nước và bờ đổ bộ.
-* **Ghi chú hội thoại / Support:** Thể hiện sự ăn ý, tin tưởng giữa các tướng lĩnh khi hành quân thần tốc qua sông lớn.
+  * *Chính:* Áp sát chốt chỉ huy và giữ trong `2` lượt để buộc hai bên đàm phán.
+  * *Phụ:* Khiến ít hơn `4` đơn vị phe đối diện rút lui.
+  * *Nhân vật/Support:* Mở hội thoại *Support* B **Nguyễn Huệ ↔ Nguyễn Nhạc** trên chiến trường.
+  * *Thử thách:* *Sĩ khí* kết trận `>= 60`.
+* **Luồng sự kiện & Nhịp lượt:** Lượt 1–4 tiến dần; Lượt 5 có tiếng kêu từ mặt thành; chiếm chốt dẫn tới cảnh giảng hòa.
+* **Gợi ý xoay tua & Tài nguyên:** Ưu tiên đơn vị đẩy lùi/khống chế hơn đơn vị sát thương cao.
+* **Ghi chú hội thoại / Support:** Nguyễn Nhạc rời đội hình sau chương này; cuộc chia ly anh em bi thương.
 
-##### Chương 6: Thành lũy và thế trận hai mặt
-* **Bối cảnh & Thời điểm:** Công phá thành lũy trong lúc phải đối phó với cánh quân địch đánh tạt sườn/từ phía sau, tạo thế trận hai mặt.
-* **Bản đồ & Cơ chế đặc thù:** Thành trì có tường bao, cổng chính, cổng phụ và khu vực bên ngoài; vừa công phá mục tiêu chính vừa ứng phó cánh quân đánh vào phía sau.
+#### Giai đoạn 3 — Thần tốc ra Bắc & Đại phá Ngọc Hồi – Đống Đa (Chương 9–12)
+
+##### Chương 9: Lên ngôi ở núi Bân & Tuyển quân Nghệ An
+* **Bối cảnh & Thời điểm:** Tin hàng chục vạn quân ngoại bang đã chiếm Thăng Long; **Nguyễn Huệ** lên ngôi **Quang Trung** ở núi Bân, rồi tiến ra Nghệ An tuyển thêm quân.
+* **Bản đồ & Cơ chế đặc thù:** Vùng đồng bằng Nghệ An với nhiều làng; **tuyển quân**: mỗi làng giữ được `2` lượt thêm một đơn vị dân binh vào đội hình cho các chương sau; toán quân địch và thổ phỉ quấy phá.
 * **Hệ thống nhiệm vụ:**
-  * *Chính:* Hạ thủ lĩnh trấn giữ thành hoặc chiếm giữ chốt chỉ huy trung tâm.
-  * *Phụ:* Đẩy lùi cánh quân địch đánh vào phía sau trước khi chúng làm sụt *Sĩ khí* toàn quân.
-  * *Nhân vật/Support:* Cho **Mưu sĩ chiến lược** hỗ trợ *Hit* và phát hiện bẫy/phục kích.
-  * *Thử thách:* Giữ *Sĩ khí* toàn quân `>= 75`.
-* **Luồng sự kiện & Nhịp lượt:** Chia lực lượng công thành ở đầu trận; Lượt 4 cánh quân địch xuất hiện ở phía sau; điều phối hai mũi để giữ nhịp.
-* **Gợi ý xoay tua & Tài nguyên:** Không dồn toàn quân vào một hướng để tránh hở sườn; quản lý chặt *Độ bền vũ khí*.
-* **Ghi chú hội thoại / Support:** Làm nổi bật bản lĩnh điều binh khi bị đặt vào thế trận giằng co hai mặt.
+  * *Chính:* Dẹp các toán quấy phá và giữ đại doanh `8` lượt.
+  * *Phụ:* Tuyển quân ở ít nhất `4` làng.
+  * *Nhân vật/Support:* **Nguyễn Huệ** thăng cấp lên *Hoàng đế Quang Trung* (sự kiện cốt truyện).
+  * *Thử thách:* Không làng nào bị đốt phá.
+* **Luồng sự kiện & Nhịp lượt:** Lượt 1 lễ lên ngôi; Lượt 2–5 tuyển quân; Lượt 6 thổ phỉ đánh vào đại doanh.
+* **Gợi ý xoay tua & Tài nguyên:** Phân tán *Flanker* ra các làng; giữ *Wall* ở đại doanh.
+* **Ghi chú hội thoại / Support:** Lời dụ quân sĩ ở Nghệ An, khí thế ra quân.
 
-##### Chương 7: Đầm lầy và trận địa phục kích
-* **Bối cảnh & Thời điểm:** Dẫn dụ và đánh bại cánh quân chủ lực/tiên phong của địch trên vùng đầm lầy quen thuộc với quân bản địa.
-* **Bản đồ & Cơ chế đặc thù:** Đầm nước, cỏ lau/bụi rậm, đường đê hẹp và gò thấp; làm chậm kỵ/quân nặng của địch, tạo lợi thế phục kích và cơ động nhanh.
+##### Chương 10: Hành quân thần tốc & Phòng tuyến Tam Điệp
+* **Bối cảnh & Thời điểm:** Đại quân hành quân thần tốc ra Bắc, hội với cánh quân của **Ngô Thì Nhậm** đang lui giữ phòng tuyến Tam Điệp – Biện Sơn.
+* **Bản đồ & Cơ chế đặc thù:** Màn **hành quân nhiều chặng** (`3` chặng nối tiếp); **luân phiên võng cáng**: đơn vị không tham chiến ở một chặng thì hồi phục và không tốn *Lương thảo*; đèo Tam Điệp có tầm nhìn xa.
 * **Hệ thống nhiệm vụ:**
-  * *Chính:* Đánh bại cánh quân chủ lực/tiên phong của địch đang hành quân qua vùng đầm lầy.
-  * *Phụ:* Hạ chỉ huy địch mà không để mục tiêu nào thoát về báo tin cho đại bản doanh.
-  * *Nhân vật/Support:* Cho **Tướng giữ chốt / Phục kích** khóa đường thoát của địch.
-  * *Thử thách:* Không để đơn vị địch nào thoát khỏi mép bản đồ.
-* **Luồng sự kiện & Nhịp lượt:** Địch tiến vào vùng đầm ở đầu trận; giữa trận kích hoạt thế trận bao vây/phục kích; khóa đường thoát và dứt điểm.
-* **Gợi ý xoay tua & Tài nguyên:** Ưu tiên đơn vị đánh nhanh, sát thương cao để dứt điểm trước khi địch kịp thoát.
-* **Ghi chú hội thoại / Support:** Khắc họa sự sắc sảo của **Mưu sĩ chiến lược** và sức càn quét của các mũi xung kích.
+  * *Chính:* Tới Tam Điệp và đẩy lui toán tiền quân địch đang truy kích.
+  * *Phụ:* Hoàn thành cả `3` chặng mà không đơn vị nào hành quân `2` chặng liền nhau.
+  * *Nhân vật/Support:* **Nguyễn Huệ ↔ Ngô Thì Nhậm** đạt *Support* A.
+  * *Thử thách:* Tổng số lượt của ba chặng `<= 18`.
+* **Luồng sự kiện & Nhịp lượt:** Chặng 1 đường đồng bằng; Chặng 2 vượt sông; Chặng 3 lên đèo Tam Điệp; đẩy lui tiền quân địch.
+* **Gợi ý xoay tua & Tài nguyên:** Lập kế hoạch xoay tua trước khi vào màn; đây là bài kiểm tra quản lý quân số.
+* **Ghi chú hội thoại / Support:** Lời hẹn “mùng 7 vào Thăng Long ăn Tết”.
 
-##### Chương 8: Biến cố nội bộ và ngã rẽ lập trường
-* **Bối cảnh & Thời điểm:** Khi lực lượng lớn mạnh, những khác biệt về phương pháp, cách xử lý tù binh/đồng minh cũ hoặc lập trường nảy sinh.
-* **Bản đồ & Cơ chế đặc thù:** Căn cứ/hành lang/trại chỉ huy có nhiều lối chia nhánh; xung đột lập trường tác động trực tiếp đến *Sĩ khí* và nhánh hội thoại *Support*.
+##### Chương 11: Vây Hà Hồi & Trận Ngọc Hồi
+* **Bối cảnh & Thời điểm:** Đêm mùng 3 Tết, quân Tây Sơn bí mật vây đồn Hà Hồi; rạng sáng mùng 5 Tết tổng công kích đồn Ngọc Hồi kiên cố.
+* **Bản đồ & Cơ chế đặc thù:** Chuỗi đồn lũy liên hoàn, chông sắt và hào sâu; **mộc bản**: đơn vị cầm khiên gỗ phủ rơm ướt giảm `50%` sát thương tầm xa/hỏa khí nhưng `-1 Move`; voi chiến phá tường gỗ.
 * **Hệ thống nhiệm vụ:**
-  * *Chính:* Dẹp yên sự chia rẽ/nổi loạn trong nội bộ và giữ vững quyền chỉ huy của lực lượng chính.
-  * *Phụ:* Không hạ gục một số nhân vật nhất định bằng đòn chí mạng để giữ cơ hội hòa giải hoặc mở kết cục/hội thoại đặc biệt.
-  * *Nhân vật/Support:* Mở hoặc nâng bậc *Support* liên quan tới **Chủ tướng** và **Mưu sĩ chiến lược** (hoặc các tướng liên quan).
-  * *Thử thách:* Giữ *Sĩ khí* không rơi xuống mức nguy hiểm.
-* **Luồng sự kiện & Nhịp lượt:** Bất đồng bùng phát ở nửa đầu màn; giữa trận các hướng tách/hợp; xử lý để giữ vững ngọn cờ chung.
-* **Gợi ý xoay tua & Tài nguyên:** Chú ý giữ *Sĩ khí* thông qua các nhân vật có khả năng ổn định tinh thần.
-* **Ghi chú hội thoại / Support:** Nút thắt tư tưởng sâu sắc, buộc người chơi suy ngẫm về mục đích ban đầu của cuộc chiến.
+  * *Chính:* Hạ đồn Hà Hồi (không giao tranh nếu vây đủ `4` mặt) rồi phá đồn Ngọc Hồi.
+  * *Phụ:* Chiêu hàng đồn Hà Hồi mà không đánh.
+  * *Nhân vật/Support:* **Bùi Thị Xuân** dẫn voi chiến phá cổng Ngọc Hồi.
+  * *Thử thách:* Không đơn vị nào gục trước hỏa lực của đồn.
+* **Luồng sự kiện & Nhịp lượt:** Lượt 1–3 vây Hà Hồi trong đêm; Lượt 4 chuyển cảnh rạng sáng mùng 5; Lượt 5–10 công phá Ngọc Hồi.
+* **Gợi ý xoay tua & Tài nguyên:** Mang đủ mộc bản cho hàng đầu; *Độ bền* vũ khí sẽ bị thử thách nặng.
+* **Ghi chú hội thoại / Support:** *Support* A **Bùi Thị Xuân ↔ Trần Quang Diệu** trước giờ công kích.
 
-#### Giai đoạn 3 — Tổng tiến công & Quyết chiến định cục (Chương 9–12)
-
-##### Chương 9: Phá vỡ tuyến phòng thủ liên hoàn
-* **Bối cảnh & Thời điểm:** Mở màn giai đoạn tổng tiến công bằng việc chọc thủng chuỗi đồn lũy và phòng tuyến liên hoàn của đối phương.
-* **Bản đồ & Cơ chế đặc thù:** Chuỗi đồn lũy, hào nước, cầu qua hào và tháp canh nối tiếp; quản lý chặt *Độ bền vũ khí*, sửa chữa/xoay tua hợp lý và đánh dứt điểm từng chốt.
+##### Chương 12: Đống Đa & Khúc khải hoàn
+* **Bối cảnh & Thời điểm:** Cùng lúc, cánh quân của **Đô đốc Long** đánh úp đồn Khương Thượng – Đống Đa; quân địch tan vỡ, tháo chạy qua sông Nhị Hà. Trưa mùng 5 Tết, đại quân tiến vào Thăng Long — trận cuối của Phần VII và của toàn bộ series.
+* **Bản đồ & Cơ chế đặc thù:** Bản đồ lớn gồm cánh đồng, gò Đống Đa, cầu phao và bờ sông; **Kỳ binh**: Đô đốc Long xuất hiện từ cạnh bản đồ ở lượt `3`; cầu phao sập khi quá tải làm địch mất đường rút.
 * **Hệ thống nhiệm vụ:**
-  * *Chính:* Chọc thủng tuyến phòng thủ liên hoàn và chiếm giữ chốt chỉ huy tiền tuyến.
-  * *Phụ:* Phá hủy các công trình/trạm hiệu lệnh của địch để làm suy yếu *Sĩ khí* toàn tuyến phòng ngự.
-  * *Nhân vật/Support:* Cho **Tướng xung kích** (hoặc **Tướng thủy quân**) dẫn đầu mũi phá chốt.
-  * *Thử thách:* Hoàn thành trong `<= 10` lượt.
-* **Luồng sự kiện & Nhịp lượt:** Phá đồn thứ nhất ở Lượt 1–3; Lượt 4–6 vượt hào và đánh chiếm chốt thứ hai; dứt điểm chốt tiền tuyến.
-* **Gợi ý xoay tua & Tài nguyên:** Không dàn trải quá mỏng; tập trung hỏa lực bẻ gãy từng chốt rồi tiến tiếp.
-* **Ghi chú hội thoại / Support:** Khí thế tổng tiến công bùng lên mạnh mẽ qua từng chiến thắng liên tiếp.
-
-##### Chương 10: Cửa sông và trận thủy chiến quyết liệt
-* **Bối cảnh & Thời điểm:** Làm chủ tuyến cửa sông/ven biển để cắt đứt đường tiếp tế và rút lui của đối phương trước trận quyết chiến lớn.
-* **Bản đồ & Cơ chế đặc thù:** Cửa sông/ven biển có luồng nước, bãi cạn, bến neo và hỏa lực tầm xa; kết hợp thuyền chiến, cung/nỏ/hỏa công và kiểm soát nhịp di chuyển trên mặt nước.
-* **Hệ thống nhiệm vụ:**
-  * *Chính:* Đánh tan lực lượng thủy quân/hạm đội trấn giữ cửa sông và hạ thủy tướng chỉ huy.
-  * *Phụ:* Làm cháy hoặc vô hiệu hóa các chiến thuyền/tàu tiếp tế của địch trong giới hạn lượt.
-  * *Nhân vật/Support:* Cho **Tướng thủy quân / Cửa sông** phát huy tối đa sát thương và *Hit* trên mặt nước/hỏa công.
-  * *Thử thách:* Hoàn thành mà không mất đơn vị thuyền đồng minh nào.
-* **Luồng sự kiện & Nhịp lượt:** Đụng độ hạm đội canh cửa sông ở đầu trận; giữa trận địch điều tàu tiếp tế/viện trợ; đánh tan đội hình và hạ thủy tướng.
-* **Gợi ý xoay tua & Tài nguyên:** Theo dõi *Độ bền vũ khí* của các đòn tầm xa/hỏa công và giữ *Lương thảo* ổn định.
-* **Ghi chú hội thoại / Support:** Làm nổi bật vai trò của mặt trận sông nước trong việc khóa chặt cục diện.
-
-##### Chương 11: Thành lũy trung tâm và trận đánh tổng lực
-* **Bối cảnh & Thời điểm:** Tiến công vào thành lũy trung tâm với nhiều lớp phòng thủ, diễn ra trận đánh tổng lực khốc liệt trước hồi kết.
-* **Bản đồ & Cơ chế đặc thù:** Thành trì lớn nhiều lớp phòng thủ, cổng chính, chốt chỉ huy và các cánh quân bố trí theo tầng; thử thách toàn diện *Lương thảo*, *Độ bền vũ khí*, *Sĩ khí* và *Support*.
-* **Hệ thống nhiệm vụ:**
-  * *Chính:* Hạ chủ tướng trấn giữ tại thành lũy trung tâm và làm tan rã lực lượng phòng thủ chủ lực.
-  * *Phụ:* Giữ toàn bộ nhân vật chủ chốt sống sót và hoàn thành với mức *Sĩ khí* `>= 75`.
-  * *Nhân vật/Support:* Kích hoạt hỗ trợ *Support* cấp A giữa các cặp nhân vật chủ chốt.
-  * *Thử thách:* Thắng mà không có đơn vị chủ chốt nào gục ngã.
-* **Luồng sự kiện & Nhịp lượt:** Phá lớp phòng thủ ngoài ở Lượt 1–4; Lượt 5–7 tiến vào khu vực trung tâm và đối phó đợt phản kích mạnh; hạ chủ tướng.
-* **Gợi ý xoay tua & Tài nguyên:** Tận dụng toàn bộ nhân sự, *Support* và tài nguyên đã tích lũy suốt chiến dịch.
-* **Ghi chú hội thoại / Support:** Khép lại nhiều nút thắt quan hệ qua các đoạn hội thoại *Support* cấp cao đầy cảm xúc.
-
-##### Chương 12: Khúc khải hoàn – Khép lại thiên sử thi
-* **Bối cảnh & Thời điểm:** Trận đánh cuối cùng của Phần VI và của toàn bộ series, đẩy lùi đợt phản công cuối và mở ra nền thái bình.
-* **Bản đồ & Cơ chế đặc thù:** Bản đồ quy mô lớn gồm nhiều khu vực địa hình (đồng bằng, đầm/sông, đồi/thành lũy) với các đợt phản công cuối; yêu cầu điều phối tổng thể đến lượt cuối.
-* **Hệ thống nhiệm vụ:**
-  * *Chính:* Đánh bại lực lượng phản công cuối cùng và giữ vững toàn vẹn thành quả chiến thắng.
-  * *Phụ:* Hoàn thành trong giới hạn lượt tối ưu và đạt điều kiện *Support*/mục tiêu phụ để mở khóa đoạn kết đặc biệt.
-  * *Nhân vật/Support:* Hoàn thành với toàn bộ nhân vật chủ chốt sống sót để mở khóa tư liệu tổng kết của series.
-  * *Thử thách:* Thắng với *Sĩ khí* `>= 80` và tối ưu tài nguyên.
-* **Luồng sự kiện & Nhịp lượt:** Ứng phó các đợt phản công cuối cùng trên các vùng địa hình; dứt điểm lực lượng đối địch và khép lại thiên sử thi 6 phần.
-* **Gợi ý xoay tua & Tài nguyên:** Kiểm soát nhịp đánh và giữ *Sĩ khí* cao từ đầu đến cuối trận.
-* **Ghi chú hội thoại / Support:** Khép lại hành trình xuyên suốt 6 triều đại bằng dư âm hào hùng, lắng đọng về sự đánh đổi, lòng kiên định và khát vọng giữ gìn đất nước.
+  * *Chính:* Hạ đồn Đống Đa và đẩy lui chủ lực địch khỏi kinh thành.
+  * *Phụ:* Giải phóng các phường trong kinh thành không để dân bị hại.
+  * *Nhân vật/Support:* Toàn bộ nhân vật chủ chốt sống sót để mở khóa tư liệu tổng kết series.
+  * *Thử thách:* Vào Thăng Long trong `<= 12` lượt với *Sĩ khí* `>= 80`.
+* **Luồng sự kiện & Nhịp lượt:** Lượt 1–2 áp sát Đống Đa; Lượt 3 Kỳ binh xuất hiện; Lượt 6 địch tháo chạy, cầu phao sập; vào kinh thành kết thúc màn.
+* **Gợi ý xoay tua & Tài nguyên:** Dồn mọi *Support* bậc A vào trận cuối.
+* **Ghi chú hội thoại / Support:** Khép lại hành trình 7 phần bằng hình ảnh mùa xuân khải hoàn, lắng đọng về sự đánh đổi, lòng kiên định và khát vọng giữ gìn đất nước.
 
 ## 6. Lộ trình triển khai tiếp theo
 

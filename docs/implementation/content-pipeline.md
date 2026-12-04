@@ -11,9 +11,9 @@ Tài liệu trong `docs/design/` là **nguồn gốc** của nội dung. Quy tr�
 | III | Lý | 12 | 6 (+ nhóm biên cương) | 4 | 8 (3 / 4 / 1) |
 | IV | Trần | 12 | 8 | 4 | 9 (3 / 4 / 2) |
 | V | Hồ | 12 | 7 | 4 | 8 (4 / 3 / 1) |
-| VI | Hậu Lê | 12 | cần tách | cần tách | 9 hiện gộp chung VI/VII |
-| VII | Tây Sơn | 12 | cần tách | cần tách | (xem trên) |
-| **Tổng** | | **84** (72 đã đặc tả) | | | **53** |
+| VI | Hậu Lê | 12 | 9 | 5 | 9 bản cũ (dùng vai trò chung, cần viết lại) |
+| VII | Tây Sơn | 12 | 10 | 5 | chưa có |
+| **Tổng** | | **84** | | | **53** (44 dùng được ngay) |
 
 Mỗi chương trong GDD đã có đủ 6 trường (Bối cảnh, Bản đồ & Cơ chế, Nhiệm vụ, Luồng sự kiện, Xoay tua & Tài nguyên, Ghi chú hội thoại). Phần còn thiếu để dựng được chương:
 
@@ -65,22 +65,14 @@ Một số phần dùng nhân vật không định danh lịch sử cụ thể (
 
 Đã chốt: Hậu Lê và Tây Sơn là **hai phần riêng**, mỗi phần 12 chương, nâng tổng số lên **7 phần / 84 chương**.
 
-GDD bản gốc (mục 4.6, 5.6) và kịch bản Support (Phần VI) đang viết chung, dùng vai trò chung với nhiều tên lịch sử khả dĩ. Đề xuất phân bổ nhân vật theo đúng tên đã có trong GDD:
+**Đã xong:** GDD mục 1, 4.6, 4.7, 5.6, 5.7 đã viết lại theo tiến trình lịch sử:
 
-| Vai trò (GDD gốc) | Phần VI – Hậu Lê | Phần VII – Tây Sơn |
-| :--- | :--- | :--- |
-| Chủ tướng (Lord) | Lê Lợi | Nguyễn Huệ |
-| Mưu sĩ chiến lược | Nguyễn Trãi | Cần chọn (cố vấn Tây Sơn) |
-| Tướng xung kích | Lê Sát | Bùi Thị Xuân, Võ Văn Dũng |
-| Tướng thủy quân | Cần chọn | Trần Quang Diệu / Thủy tướng |
-| Tướng giữ chốt / Phục kích | Lưu Nhân Chú, Trần Nguyên Hãn | Cần chọn |
-| Nghĩa sĩ / Dân binh | Nghĩa sĩ Lam Sơn | Dân binh Tây Sơn |
+- **Phần VI – Hậu Lê (khởi nghĩa Lam Sơn):** Lũng Nhai → Chí Linh → Lê Lai cứu chúa → hòa hoãn → Đa Căng → Khả Lưu – Bồ Ải → Tân Bình – Thuận Hóa → ba đạo ra Bắc → Tốt Động – Chúc Động → vây Đông Quan → Chi Lăng – Xương Giang → Hội thề Đông Quan.
+- **Phần VII – Tây Sơn:** Tây Sơn thượng đạo → mở kho chia lương → kế cũi tù hạ Quy Nhơn → giữ đất giữa hai gọng kìm → vượt biển vào Gia Định → Rạch Gầm – Xoài Mút → Phú Xuân → rạn nứt huynh đệ → lên ngôi ở núi Bân → thần tốc ra Tam Điệp → Hà Hồi – Ngọc Hồi → Đống Đa.
 
-Việc cần làm trước khi dựng hai phần này:
+Cơ chế mới cần xây cho hai phần này: *Tâm công* (chiêu dụ thay vì đánh), màn hy sinh theo cốt truyện (Lê Lai), triển khai nhiều đội độc lập, chọn phe hòa hoãn, chia lương (đổi *Lương thảo* lấy *Sĩ khí*), gió mùa trên biển, dòng chảy sông, giao tranh không đổ máu, hành quân nhiều chặng với luân phiên võng cáng, mộc bản, voi chiến, kỳ binh.
 
-1. Cập nhật `docs/design/game-design-document.md`: tách mục 1 (bảng kiến trúc), 4.6 và 5.6 thành Phần VI và Phần VII, mỗi phần 12 chương với cốt truyện, bản đồ và nhiệm vụ riêng.
-2. Phân 12 chương gốc của Phần VI cho phần phù hợp nhất làm khung, rồi viết thêm 12 chương cho phần còn lại.
-3. Tách 9 hội thoại Support Phần VI trong `docs/design/support-dialogues.md` theo cặp nhân vật cụ thể, và viết bổ sung cho phần còn thiếu.
+**Còn lại:** viết lại kịch bản Support Phần VI theo 5 trục mới trong GDD 4.6 (bản cũ dùng vai trò chung như *Chủ tướng*, *Mưu sĩ*) và viết mới kịch bản Support Phần VII theo 5 trục trong GDD 4.7.
 
 ## Kiểm tra lịch sử
 

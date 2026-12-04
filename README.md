@@ -4,8 +4,6 @@ Series game **chiến thuật theo lượt (tactical RPG)** lấy bối cảnh l
 
 Nền tảng phát hành: **web, responsive** (máy tính, máy tính bảng, điện thoại).
 
-> GDD hiện đặc tả 6 phần (72 chương), trong đó Hậu Lê và Tây Sơn còn gộp chung ở Phần VI. Hai triều đại này sẽ được tách thành **Phần VI – Hậu Lê** và **Phần VII – Tây Sơn** (xem [content-pipeline.md](docs/implementation/content-pipeline.md#tách-phần-vi-hậu-lê-và-phần-vii-tây-sơn)).
-
 Điểm nhấn gameplay: vòng khắc chế binh chủng & thủy quân, địa hình – thời tiết – thủy triều, **Sĩ khí**, **Lương thảo**, **Độ bền vũ khí**, lên cấp / thăng cấp binh chủng, hệ thống **Support (C → B → A)** và xoay tua nhân vật cùng chức năng.
 
 ## Tài liệu
@@ -14,8 +12,8 @@ Nền tảng phát hành: **web, responsive** (máy tính, máy tính bảng, đ
 
 | Tài liệu | Nội dung |
 | :--- | :--- |
-| [Game Design Document](docs/design/game-design-document.md) | Kiến trúc 6 phần (bản gốc), công thức chiến đấu, tài nguyên, nhân vật, đặc tả 72 chương |
-| [Kịch bản hội thoại Support](docs/design/support-dialogues.md) | 53 đoạn hội thoại Support C/B/A theo từng phần và giai đoạn |
+| [Game Design Document](docs/design/game-design-document.md) | Kiến trúc 7 phần, công thức chiến đấu, tài nguyên, nhân vật, đặc tả 84 chương |
+| [Kịch bản hội thoại Support](docs/design/support-dialogues.md) | 53 đoạn hội thoại Support C/B/A (Phần VII chưa có, Phần VI cần viết lại theo nhân vật mới) |
 
 ### Triển khai
 
