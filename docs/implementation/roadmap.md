@@ -21,8 +21,9 @@ Lộ trình chia theo mốc (milestone). Mỗi mốc có **đầu ra kiểm ch�
 - [x] Viết bộ tài liệu triển khai (`docs/implementation/`).
 - [x] Chốt nền tảng: **chỉ web, responsive**.
 - [x] Chốt công nghệ: **Next.js + React + Tailwind + PixiJS 8**, giống Cờ Lau (xem [architecture.md](architecture.md)).
-- [ ] Khởi tạo project Next.js 16 + pnpm, theo cấu hình của Cờ Lau (ESLint chặn import vào `src/core`, knip, `node:test` qua tsx, Playwright).
-- [ ] CI: `pnpm check` + build trên mỗi push vào `develop` và mỗi PR; nối Vercel (preview cho `develop`, production cho `main`).
+- [x] Khởi tạo project Next.js 16 + pnpm, theo cấu hình của Cờ Lau (ESLint chặn import vào `src/core`, knip, `node:test` qua tsx, Playwright). RNG có seed ở `src/core/rng.ts`.
+- [x] CI: `pnpm check` + build + smoke test trên mỗi push vào `develop`/`main` và mỗi PR (`.github/workflows/ci.yml`).
+- [ ] Nối Vercel (preview cho `develop`, production cho `main`): Shan làm trên tài khoản Vercel, region `sin1` đã đặt trong `vercel.json`.
 
 **Hoàn thành khi:** `pnpm check` và `pnpm build` chạy xanh trên CI, trang landing deploy được lên Vercel.
 
@@ -36,7 +37,7 @@ Lộ trình chia theo mốc (milestone). Mỗi mốc có **đầu ra kiểm ch�
 - [ ] Vòng khắc chế (bộ binh, thủy quân, công sự).
 - [ ] Sĩ khí, Lương thảo, Độ bền vũ khí ở mức cơ bản.
 - [ ] AI địch cơ bản: tấn công mục tiêu tốt nhất trong tầm, giữ chốt, đứng yên chờ kích hoạt.
-- [ ] Bộ RNG có seed để tái lập trận đấu và viết test.
+- [x] Bộ RNG có seed để tái lập trận đấu và viết test (làm sớm ở M0).
 
 **Hoàn thành khi:** chơi được một trận test thắng/thua; công thức có unit test bao phủ các ca biên (clamp 5–100, Follow-up ngưỡng 4, Sĩ khí < 30 / ≥ 70).
 

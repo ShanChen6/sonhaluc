@@ -1,11 +1,36 @@
+# Dependencies
 node_modules/
-dist/
+.pnpm-store/
+
+# Next.js / build
+.next/
+out/
+build/
+next-env.d.ts
+*.tsbuildinfo
+
+# Test
 coverage/
-.vite/
-*.log
-.DS_Store
-Thumbs.db
+test-results/
+playwright-report/
+blob-report/
+
+# Biến môi trường (không bao giờ commit)
 .env
 .env.*
+!.env.example
+
+# Vercel
+.vercel/
+
+# Kết quả mô phỏng cân bằng
+balance-output/
+dist/
+.vite/
+*.log
+
+# Hệ điều hành / trình soạn thảo
+.DS_Store
+Thumbs.db
 .vscode/
 .idea/

@@ -6,6 +6,8 @@ Ngày theo giờ Việt Nam (UTC+7).
 
 | Ngày | Quyết định | Chi tiết |
 | :--- | :--- | :--- |
+| 05/12/2026 | Bỏ trục Support phụ giữa quân sư và nhân vật không định danh (trái quy tắc đơn vị không định danh không có Support) | [character-review.md](../design/character-review.md) |
+| 05/12/2026 | Bắt đầu M0: dựng khung Next.js theo cấu hình Cờ Lau, CI GitHub Actions | [roadmap.md](roadmap.md#m0--nền-móng) |
 | 05/12/2026 | Áp dụng rà soát nhân vật cho **cả 7 phần** (Phần I trước, Phần II–VII sửa xong hết rồi commit một lượt); kịch bản Support còn 101 hội thoại | [character-review.md](../design/character-review.md), [history-notes/](../design/history-notes/README.md) |
 | 05/12/2026 | Nhân vật lịch sử **không hư cấu**: đúng thời, đúng phe, đúng trận; giữ truyền thuyết phổ biến (Lê Lai, Yết Kiêu) có ghi chú “theo truyền thuyết”; lời thoại riêng được viết thêm nếu không mâu thuẫn với sử | [character-review.md](../design/character-review.md) |
 | 05/12/2026 | Thiết kế hình ảnh chi tiết **tạm hoãn**, Shan làm sau; M1–M4 dùng hình tạm vẽ bằng code | [art-direction.md](../design/art-direction.md) |

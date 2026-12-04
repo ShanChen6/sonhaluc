@@ -38,4 +38,16 @@ Hướng dẫn cho AI làm việc trong repo: [AGENTS.md](AGENTS.md).
 
 ## Trạng thái
 
-Dự án đang ở giai đoạn **tiền sản xuất**: tài liệu thiết kế đã có, đang chuẩn bị dựng prototype cho **Phần I – Nhà Ngô** (Chương 1 & Chương 6).
+Dự án đang ở **M0 (Nền móng)**: tài liệu thiết kế đã có, khung project Next.js đã dựng. Mốc tiếp theo là lõi chiến đấu (M1), rồi bản chơi thử **Phần I – Nhà Ngô** (Chương 1 & Chương 6).
+
+## Chạy trên máy
+
+Cần Node 24 và pnpm 10.
+
+```bash
+pnpm install
+pnpm dev      # http://localhost:3000
+pnpm check    # lint, typecheck, knip, content:check, test
+pnpm build
+pnpm e2e      # smoke test Playwright (tự build bản production)
+```

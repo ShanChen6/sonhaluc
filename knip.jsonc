@@ -1,0 +1,9 @@
+{
+  "$schema": "https://unpkg.com/knip@5/schema.json",
+  // Điểm vào ngoài Next.js (plugin Next tự nhận app/ và config): script, test, smoke test.
+  "entry": ["scripts/*.ts", "tests/**/*.test.ts", "e2e/**/*.spec.ts"],
+  "project": ["src/**/*.{ts,tsx}", "scripts/**/*.ts", "tests/**/*.ts", "e2e/**/*.ts"],
+  "ignoreExportsUsedInFile": true,
+  // tailwindcss nạp qua `@import "tailwindcss"` trong CSS; postcss do @tailwindcss/postcss và Next.js mang theo.
+  "ignoreDependencies": ["tailwindcss", "postcss"]
+}

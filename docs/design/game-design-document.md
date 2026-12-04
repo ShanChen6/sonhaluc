@@ -103,7 +103,7 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
 * **Nguyên tắc với lịch sử:** Quân sư **không thay đổi kết cục lịch sử**. Các trận thắng, thua và biến cố lớn giữ nguyên. Lựa chọn của người chơi chỉ ảnh hưởng đến nhánh hội thoại, số người sống sót trong các nhân vật không định danh, và nội dung được ghi vào sách.
 * **Gục ngã:** Nếu quân sư gục, trận thua ngay (tương đương chủ tướng gục).
 * **Chuyển đời giữa các phần:** Cuối mỗi phần, quân sư viết chương kết vào *Sơn Hà Lục* và trao sách cho đời sau. Đầu phần mới, người chơi nhận lại một báu vật gia truyền mang theo một chỉ số nhỏ được thừa kế (ví dụ +1 chỉ số cao nhất của đời trước).
-* **Support:** Mỗi phần có thêm một trục **Quân sư ↔ chủ tướng**: Ngô Quyền (I), Lê Hoàn (II), Lý Thường Kiệt (III), Trần Quốc Tuấn (IV), Hồ Quý Ly (V), Lê Lợi (VI), Nguyễn Huệ (VII). Kịch bản đủ C/B/A cho cả 7 phần nằm ở mục *Trục xuyên suốt* cuối file kịch bản Support. Trục phụ với một nhân vật không định danh sẽ viết sau.
+* **Support:** Mỗi phần có thêm một trục **Quân sư ↔ chủ tướng**: Ngô Quyền (I), Lê Hoàn (II), Lý Thường Kiệt (III), Trần Quốc Tuấn (IV), Hồ Quý Ly (V), Lê Lợi (VI), Nguyễn Huệ (VII). Kịch bản đủ C/B/A cho cả 7 phần nằm ở mục *Trục xuyên suốt* cuối file kịch bản Support. Không có trục phụ với nhân vật không định danh (Shan, 05/12/2026).
 * **Phần III (1009–1077):** Vì phần này dài gần 70 năm, ở Giai đoạn 1 người chơi điều khiển ông nội của quân sư; từ Chương 5 người cháu kế nghiệp và nhận sách.
 * **Sơn Hà Lục trong game:** Đóng vai trò thư viện. Sau mỗi chương, sách mở thêm trang ghi chú lịch sử thật (lấy từ `docs/design/history-notes/`), và chỉ rõ chi tiết nào là truyền thuyết hoặc hư cấu.
 

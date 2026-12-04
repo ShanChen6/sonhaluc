@@ -15,7 +15,7 @@ Game chiến thuật theo lượt về lịch sử Việt Nam, 7 phần / 84 ch�
 - Mọi thay đổi cốt truyện phải khớp `docs/design/history-notes/`. Chi tiết truyền thuyết hoặc hư cấu phải được ghi rõ là truyền thuyết/hư cấu.
 - Quân sư (nhân vật người chơi) không bao giờ thay đổi kết cục lịch sử.
 
-## Code (khi đã có)
+## Code
 
 - Công nghệ: Next.js 16 + React 19 + Tailwind 4 + PixiJS 8, TypeScript strict, pnpm, Node 24 (như Cờ Lau). Đọc [architecture.md](docs/implementation/architecture.md).
 - `src/core/` là TypeScript thuần: **không** import React, Next, PixiJS hay API trình duyệt, **không** dùng `Math.random()` hay `Date.now()`; mọi ngẫu nhiên qua RNG có seed.
