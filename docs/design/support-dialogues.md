@@ -405,6 +405,16 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 * **Lê Hoàn:** Nếu ta nhận, ông sẽ đứng ở đâu?
 * **Hồng Hiến:** Ở chỗ cũ, cạnh tấm bản đồ. Chỉ có cái tên chức là đổi.
 
+##### Support A — Chương 6–7: Thư hàng
+* **Bối cảnh:** Năm 981, sau khi Hầu Nhân Bảo bị chém ở Chi Lăng, Hồng Hiến đọc lại bản nháp thư trá hàng.
+* **Lê Hoàn:** Chữ trong thư này là của ông. Hầu Nhân Bảo tin, vì nó viết như người Bắc triều viết.
+* **Hồng Hiến:** Tôi viết bằng chữ của nước tôi, cho người nước tôi đọc. Rồi đem quân nước tôi ra chém.
+* *(Ghi chú: Toàn thư chép Lê Hoàn sai quân trá hàng để dụ Hầu Nhân Bảo rồi chém ở Chi Lăng. Việc Hồng Hiến viết thư là **hư cấu**.)*
+* **Lê Hoàn:** Ông có hối không?
+* **Hồng Hiến:** Không. Tôi đọc sử cả đời, chưa thấy chính sử nào khen kẻ đem quân sang đất người. Tôi đã chọn ở lại đây từ lâu.
+* **Lê Hoàn:** Vậy ở lại lâu nữa, Thái sư. Đánh xong giặc rồi còn phải dựng nước.
+* *(Ghi chú: Toàn thư chép năm 988 Thái sư Hồng Hiến mất.)*
+
 #### 4. Ngô Tử Canh ↔ Từ Mục *(Trục hai sứ giả – lời nước & gậy tre)*
 
 ##### Support C — Chương 8: Trong ngục

@@ -62,7 +62,7 @@
 * *(Ghi chú: phỏng theo lời Phạm Cự Lạng trong Toàn thư, năm Canh Thìn [980]. Toàn thư chép quân sĩ đều hô vạn tuế, Thái hậu lấy áo long cổn khoác lên người Lê Hoàn, mời lên ngôi.)*
 * **Dương Thái hậu:** Ý quân sĩ đã vậy. Thập đạo tướng quân, khanh nhận áo này.
 * **Lê Hoàn:** Thần nhận áo, cũng nhận cả việc giữ nước. Vệ Vương sẽ được đối đãi tử tế.
-* *(Ghi chú: Toàn thư chép Lê Hoàn lên ngôi, đổi niên hiệu Thiên Phúc, giáng Đinh Toàn làm Vệ Vương. Game mở thăng cấp Lê Đại Hành Hoàng Đế sau chương này. Cũng năm 980 Hồng Hiến được phong Thái sư; game cho ông rời đội sau chương này (Toàn thư chép ông mất năm 988).)*
+* *(Ghi chú: Toàn thư chép Lê Hoàn lên ngôi, đổi niên hiệu Thiên Phúc, giáng Đinh Toàn làm Vệ Vương. Game mở thăng cấp Lê Đại Hành Hoàng Đế sau chương này. Cũng năm 980 Hồng Hiến được phong Thái sư; ông tiếp tục theo quân đánh Tống (Toàn thư chép ông mất năm 988).)*
 * **Hồng Hiến:** Tôi già rồi. Việc đánh Tống, xin bệ hạ nghe Phạm tướng quân.
 
 ## p3-ch04-pre — Bạch Đằng lần thứ hai

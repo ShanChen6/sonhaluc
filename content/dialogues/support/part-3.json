@@ -280,6 +280,39 @@
               "text": "Ở chỗ cũ, cạnh tấm bản đồ. Chỉ có cái tên chức là đổi."
             }
           ]
+        },
+        {
+          "rank": "A",
+          "chapterRange": [
+            6,
+            7
+          ],
+          "title": "Thư hàng",
+          "setting": "Năm 981, sau khi Hầu Nhân Bảo bị chém ở Chi Lăng, Hồng Hiến đọc lại bản nháp thư trá hàng.",
+          "lines": [
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Chữ trong thư này là của ông. Hầu Nhân Bảo tin, vì nó viết như người Bắc triều viết."
+            },
+            {
+              "speaker": "Hồng Hiến",
+              "text": "Tôi viết bằng chữ của nước tôi, cho người nước tôi đọc. Rồi đem quân nước tôi ra chém.",
+              "note": "Toàn thư chép Lê Hoàn sai quân trá hàng để dụ Hầu Nhân Bảo rồi chém ở Chi Lăng. Việc Hồng Hiến viết thư là **hư cấu**."
+            },
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Ông có hối không?"
+            },
+            {
+              "speaker": "Hồng Hiến",
+              "text": "Không. Tôi đọc sử cả đời, chưa thấy chính sử nào khen kẻ đem quân sang đất người. Tôi đã chọn ở lại đây từ lâu."
+            },
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Vậy ở lại lâu nữa, Thái sư. Đánh xong giặc rồi còn phải dựng nước.",
+              "note": "Toàn thư chép năm 988 Thái sư Hồng Hiến mất."
+            }
+          ]
         }
       ]
     },
