@@ -36,7 +36,7 @@ Cũng năm 979, Ngô Nhật Khánh dẫn hơn nghìn chiến thuyền Chiêm Th�
 Năm Canh Thìn (980), nghe tin nhà Tống sắp đem quân sang, Đại tướng quân Phạm Cự Lạng cùng các tướng xin tôn Thập đạo tướng quân làm Thiên tử trước khi ra quân. Thái hậu lấy áo long cổn khoác cho Lê Hoàn. Lê Hoàn lên ngôi, đổi niên hiệu Thiên Phúc, giáng Đinh Toàn làm Vệ Vương.
 
 * **Nguồn:** *Đại Việt sử ký toàn thư*, Bản kỷ, Kỷ nhà Đinh và Kỷ nhà Lê, các năm 979–980.
-* **Trong game:** Trận chặn cửa biển, các đảo đá và hai cơn bão nhỏ là diễn giải của game; sử chỉ chép bão đánh đắm thuyền Chiêm. Theo GDD, Quốc sư Hồng Hiến mất năm 980 (cần đối chiếu).
+* **Trong game:** Trận chặn cửa biển, các đảo đá và hai cơn bão nhỏ là diễn giải của game; sử chỉ chép bão đánh đắm thuyền Chiêm. Thái sư Hồng Hiến rời đội sau Ch.3 là lựa chọn đội hình của game; năm mất của ông cần đối chiếu Toàn thư.
 
 ## p3-ch04 — Cọc trên sông
 

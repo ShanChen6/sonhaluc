@@ -21,7 +21,7 @@
 | Lê Hoàn (Lord) | 1 | 11 | Đơn vị riêng `le-hoan-p3` (`legacyOf: le-hoan`), Thập đạo tướng quân → Nhiếp chính Phó vương (sau Ch.1) → Lê Đại Hành Hoàng đế (sau Ch.3) |
 | Phạm Cự Lạng | 1 | 11 | Đại tướng quân |
 | Dương Vân Nga | 1 | 11 | Thái hậu, An Dân (hồi máu); tên theo truyền thống, Toàn thư gọi Dương Thị |
-| Hồng Hiến | 1 | 3 | Quốc sư; theo GDD mất năm 980 *(cần đối chiếu)* |
+| Hồng Hiến | 1 | 3 | Người Bắc triều, quân sư của Lê Hoàn; khuyên lên ngôi, năm 980 làm Thái sư (Toàn thư) |
 | Ngô Tử Canh, Từ Mục | 8 | 11 | Sứ giả bị Chiêm giữ năm 982 |
 | Lý Công Uẩn | 11 | 11 | Cấm quân trẻ; theo Lê Hoàn đánh Cử Long là suy diễn (ông sinh 974) |
 | Quân thập đạo (bộ, cung, kỵ), thủy quân | 1 | 11 | Không tên |

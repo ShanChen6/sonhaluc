@@ -214,7 +214,7 @@
         "Lê Hoàn",
         "Hồng Hiến"
       ],
-      "axis": "Trục quốc sư & phó vương – xem trời, xem người",
+      "axis": "Trục quân sư & chủ tướng – mưu nước, lòng người",
       "conversations": [
         {
           "rank": "C",
@@ -223,20 +223,20 @@
             1
           ],
           "title": "Người phương Bắc",
-          "setting": "Năm 979, trong trại của Lê Hoàn trước trận Tây Đô.",
+          "setting": "Năm 979, trong trại của Lê Hoàn trước trận Tây Đô. Hồng Hiến trải sách sử ra bàn, bên cạnh tấm bản đồ.",
           "lines": [
             {
               "speaker": "Hồng Hiến",
-              "text": "Tôi là người phương Bắc mà ở lại đất này. Người ta hỏi ông vì sao tin tôi."
+              "text": "Tôi là người Bắc triều mà ở lại đất này. Tướng quân không ngại người ta bàn tán sao?"
             },
             {
               "speaker": "Lê Hoàn",
-              "text": "Ông xem trời đúng ba lần. Lần thứ tư sai thì ta mới thôi tin.",
-              "note": "Hồng Hiến là Quốc sư theo GDD; game cho ông kỹ năng xem gió. Thân thế và lời thoại là viết thêm, cần đối chiếu Toàn thư."
+              "text": "Ông đọc sử nhiều hơn mọi người trong trại này cộng lại. Ta ngại thiếu người như ông hơn.",
+              "note": "Hồng Hiến là người Bắc triều (Tống), thông hiểu kinh sử, thường theo Lê Hoàn đi đánh dẹp, hiến kế và bàn việc nước. Lời thoại là viết thêm."
             },
             {
               "speaker": "Hồng Hiến",
-              "text": "Trời thì dễ xem. Lòng người mới khó."
+              "text": "Sử chép nhiều người thắng trận rồi mất nước. Thắng trận dễ, giữ lòng người mới khó."
             },
             {
               "speaker": "Lê Hoàn",
@@ -250,8 +250,8 @@
             2,
             3
           ],
-          "title": "Gió",
-          "setting": "Năm 979, sau trận lửa trên sông.",
+          "title": "Lời khuyên lên ngôi",
+          "setting": "Năm 979–980, sau trận lửa trên sông, khi tin quân Tống sắp sang đã về tới Hoa Lư.",
           "lines": [
             {
               "speaker": "Lê Hoàn",
@@ -259,16 +259,25 @@
             },
             {
               "speaker": "Hồng Hiến",
-              "text": "Gió đổi theo mùa, không theo ai. Tôi chỉ đọc được trước nó một chút."
+              "text": "Gió đổi theo mùa, không theo ai. Còn một việc không đợi mùa được: vua nhỏ, giặc lớn.",
+              "note": "kỹ năng báo hướng gió là cơ chế của game, không phải sử chép."
             },
             {
               "speaker": "Lê Hoàn",
-              "text": "Đọc trước một chút là đủ để thắng."
+              "text": "Ông cũng muốn ta lên ngôi như Phạm Cự Lạng?"
             },
             {
               "speaker": "Hồng Hiến",
-              "text": "Cũng đủ để người ta nói ông được trời giúp. Ông đừng tin lời ấy. Trời không giúp ai.",
-              "note": "theo GDD, Hồng Hiến mất năm 980 (cần đối chiếu Toàn thư)."
+              "text": "Sử nước tôi chép đủ những triều có vua thơ ấu mà giặc đến cửa. Quân phải biết mình đánh vì ai.",
+              "note": "Toàn thư chép Hồng Hiến cùng khuyên Lê Hoàn lên ngôi; ông được vua tin dùng như tâm phúc. Năm 980, khi đặt quan chức đầu triều, Hồng Hiến được phong Thái sư."
+            },
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Nếu ta nhận, ông sẽ đứng ở đâu?"
+            },
+            {
+              "speaker": "Hồng Hiến",
+              "text": "Ở chỗ cũ, cạnh tấm bản đồ. Chỉ có cái tên chức là đổi."
             }
           ]
         }

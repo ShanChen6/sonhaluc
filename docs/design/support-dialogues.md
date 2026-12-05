@@ -384,23 +384,26 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 * *(Ghi chú: Dương Thị là hoàng hậu của Đinh Tiên Hoàng, rồi được Lê Hoàn lập làm hoàng hậu (Toàn thư). Việc bà theo quân là chi tiết lối chơi.)*
 * **Lê Hoàn:** Thần sẽ giữ. Đánh xong Chiêm thì về giữ.
 
-#### 3. Lê Hoàn ↔ Hồng Hiến *(Trục quốc sư & phó vương – xem trời, xem người)*
+#### 3. Lê Hoàn ↔ Hồng Hiến *(Trục quân sư & chủ tướng – mưu nước, lòng người)*
 
 ##### Support C — Chương 1: Người phương Bắc
-* **Bối cảnh:** Năm 979, trong trại của Lê Hoàn trước trận Tây Đô.
-* **Hồng Hiến:** Tôi là người phương Bắc mà ở lại đất này. Người ta hỏi ông vì sao tin tôi.
-* **Lê Hoàn:** Ông xem trời đúng ba lần. Lần thứ tư sai thì ta mới thôi tin.
-* *(Ghi chú: Hồng Hiến là Quốc sư theo GDD; game cho ông kỹ năng xem gió. Thân thế và lời thoại là viết thêm, cần đối chiếu Toàn thư.)*
-* **Hồng Hiến:** Trời thì dễ xem. Lòng người mới khó.
+* **Bối cảnh:** Năm 979, trong trại của Lê Hoàn trước trận Tây Đô. Hồng Hiến trải sách sử ra bàn, bên cạnh tấm bản đồ.
+* **Hồng Hiến:** Tôi là người Bắc triều mà ở lại đất này. Tướng quân không ngại người ta bàn tán sao?
+* **Lê Hoàn:** Ông đọc sử nhiều hơn mọi người trong trại này cộng lại. Ta ngại thiếu người như ông hơn.
+* *(Ghi chú: Hồng Hiến là người Bắc triều (Tống), thông hiểu kinh sử, thường theo Lê Hoàn đi đánh dẹp, hiến kế và bàn việc nước. Lời thoại là viết thêm.)*
+* **Hồng Hiến:** Sử chép nhiều người thắng trận rồi mất nước. Thắng trận dễ, giữ lòng người mới khó.
 * **Lê Hoàn:** Thế nên ta cần ông đứng cạnh. Một mình ta chỉ thấy được nửa.
 
-##### Support B — Chương 2–3: Gió
-* **Bối cảnh:** Năm 979, sau trận lửa trên sông.
+##### Support B — Chương 2–3: Lời khuyên lên ngôi
+* **Bối cảnh:** Năm 979–980, sau trận lửa trên sông, khi tin quân Tống sắp sang đã về tới Hoa Lư.
 * **Lê Hoàn:** Gió đổi đúng lúc ông nói. Nhờ thế lửa mới lan.
-* **Hồng Hiến:** Gió đổi theo mùa, không theo ai. Tôi chỉ đọc được trước nó một chút.
-* **Lê Hoàn:** Đọc trước một chút là đủ để thắng.
-* **Hồng Hiến:** Cũng đủ để người ta nói ông được trời giúp. Ông đừng tin lời ấy. Trời không giúp ai.
-* *(Ghi chú: theo GDD, Hồng Hiến mất năm 980 (cần đối chiếu Toàn thư).)*
+* **Hồng Hiến:** Gió đổi theo mùa, không theo ai. Còn một việc không đợi mùa được: vua nhỏ, giặc lớn.
+* *(Ghi chú: kỹ năng báo hướng gió là cơ chế của game, không phải sử chép.)*
+* **Lê Hoàn:** Ông cũng muốn ta lên ngôi như Phạm Cự Lạng?
+* **Hồng Hiến:** Sử nước tôi chép đủ những triều có vua thơ ấu mà giặc đến cửa. Quân phải biết mình đánh vì ai.
+* *(Ghi chú: Toàn thư chép Hồng Hiến cùng khuyên Lê Hoàn lên ngôi; ông được vua tin dùng như tâm phúc. Năm 980, khi đặt quan chức đầu triều, Hồng Hiến được phong Thái sư.)*
+* **Lê Hoàn:** Nếu ta nhận, ông sẽ đứng ở đâu?
+* **Hồng Hiến:** Ở chỗ cũ, cạnh tấm bản đồ. Chỉ có cái tên chức là đổi.
 
 #### 4. Ngô Tử Canh ↔ Từ Mục *(Trục hai sứ giả – lời nước & gậy tre)*
 
