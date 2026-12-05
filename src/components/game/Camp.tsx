@@ -15,12 +15,30 @@ const weaponName = (id: string) => weapon(id).name;
 
 const RANKS: SupportRank[] = ["C", "B", "A"];
 
-export function DifficultySelect({ part, partName, onPick, onBack }: { part: number; partName: string; onPick: (d: Difficulty) => void; onBack: () => void }) {
+export function DifficultySelect({
+  part,
+  partName,
+  note,
+  onPick,
+  onBack,
+}: {
+  part: number;
+  partName: string;
+  /** Lời dẫn khi sang phần mới (trao sách, báu vật gia truyền). */
+  note?: string;
+  onPick: (d: Difficulty) => void;
+  onBack: () => void;
+}) {
   return (
     <main className="mx-auto flex min-h-dvh max-w-xl flex-col justify-center gap-6 px-6 py-12">
       <h1 className="text-3xl font-bold text-son">
         Phần {["", "I", "II", "III", "IV", "V", "VI", "VII"][part]} · {partName}
       </h1>
+      {note && (
+        <p className="rounded border border-son/40 bg-white/40 p-3 leading-relaxed" data-testid="heirloom">
+          {note}
+        </p>
+      )}
       <p>Chọn độ khó cho phần này. Độ khó chỉ đổi cách địch tính nước đi, không đổi chỉ số của địch, và giữ nguyên tới hết phần.</p>
       <ul className="flex flex-col gap-3" aria-label="Độ khó">
         {(["easy", "normal", "hard"] as const).map((d) => (

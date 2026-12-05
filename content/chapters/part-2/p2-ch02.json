@@ -1,0 +1,299 @@
+{
+  "id": "p2-ch02",
+  "part": 2,
+  "stage": 1,
+  "number": 2,
+  "title": "Nương nhờ Trần Minh Công — Phạm Phòng Át về hàng",
+  "context": "Năm 967, mười hai sứ quân tranh nhau làm trưởng. Đinh Bộ Lĩnh cùng con là Liễn đến nương Trần Minh Công ở Bố Hải Khẩu và được giao coi quân. Ở Đằng Châu, Phạm Phòng Át giữ trại.",
+  "seed": 2202,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "=": "road",
+      "d": "dike",
+      "w": "shallow-water",
+      "R": "river",
+      "s": "swamp",
+      "F": "fort",
+      "v": "village",
+      "f": "forest",
+      "h": "hill",
+      "x": "ferry"
+    },
+    "rows": [
+      "f.v..swwwwwws..f..",
+      ".vv..wRRRRRRw...h.",
+      "..=..wRRRRRRw.FFF.",
+      "..=ddddddddddd=FF.",
+      "..=..wRRRRRRw..F..",
+      "..=..wRRRRRRw.....",
+      ".s=..xRRRRRRx..f..",
+      "..=..wRRRRRRw.h...",
+      "sss..wRRRRRRw..ss.",
+      "..s..swwwwwws....."
+    ]
+  },
+  "areas": {
+    "trai": {
+      "rect": [
+        14,
+        1,
+        16,
+        4
+      ]
+    },
+    "de": {
+      "rect": [
+        3,
+        3,
+        13,
+        3
+      ]
+    }
+  },
+  "turnLimit": 18,
+  "startingSupply": 50,
+  "startingMorale": 55,
+  "player": [
+    {
+      "id": "quan-su-p2",
+      "unitId": "quan-su-p2",
+      "at": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": "dinh-bo-linh",
+      "unitId": "dinh-bo-linh",
+      "at": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "tran-lam",
+      "unitId": "tran-lam",
+      "at": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "dinh-lien",
+      "unitId": "dinh-lien",
+      "at": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "nguyen-bac",
+      "unitId": "nguyen-bac",
+      "at": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "su-gia-p2c2",
+      "unitId": "su-gia-minh-cong",
+      "at": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": "dan-1",
+      "unitId": "dan-binh",
+      "at": [
+        1,
+        5
+      ]
+    },
+    {
+      "id": "dan-2",
+      "unitId": "dan-binh",
+      "at": [
+        0,
+        5
+      ],
+      "weaponId": "cung-go"
+    }
+  ],
+  "enemies": [
+    {
+      "id": "dang-1",
+      "unitId": "quan-dang-chau",
+      "at": [
+        7,
+        3
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "dang-2",
+      "unitId": "quan-dang-chau",
+      "at": [
+        11,
+        3
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "dang-3",
+      "unitId": "quan-dang-chau",
+      "at": [
+        14,
+        3
+      ],
+      "behavior": "guard-area",
+      "guardArea": "trai"
+    },
+    {
+      "id": "dang-cung-1",
+      "unitId": "cung-dang-chau",
+      "at": [
+        15,
+        2
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "dang-cung-2",
+      "unitId": "cung-dang-chau",
+      "at": [
+        13,
+        5
+      ],
+      "behavior": "in-range"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "phong-at",
+      "trigger": {
+        "turn": 5,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p2-ch02-t5"
+        },
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "phong-at",
+              "unitId": "pham-phong-at-su-quan",
+              "at": [
+                16,
+                2
+              ],
+              "behavior": "charge",
+              "isBoss": true,
+              "onZeroHp": "surrender"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dang-chau-hang",
+      "trigger": {
+        "defeated": "phong-at"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Phạm Phòng Át chịu hàng. Quân Đằng Châu hạ giáo theo chủ tướng."
+        },
+        {
+          "type": "set-faction",
+          "units": [
+            "dang-1",
+            "dang-2",
+            "dang-3",
+            "dang-cung-1",
+            "dang-cung-2"
+          ],
+          "faction": "player"
+        }
+      ]
+    }
+  ],
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Đưa Phạm Phòng Át (ra trận từ lượt 5) về 0 HP để ông chịu hàng",
+      "condition": {
+        "type": "defeat-unit",
+        "unitId": "phong-at"
+      }
+    },
+    "secondary": [
+      {
+        "id": "su-gia",
+        "text": "Đưa sứ giả của Trần Minh Công tới trại Đằng Châu",
+        "condition": {
+          "type": "reach-tile",
+          "unitId": "su-gia-p2c2",
+          "area": "trai"
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "nghia-phu",
+        "text": "Trần Lãm và Đinh Bộ Lĩnh đứng kề nhau khi hết lượt ít nhất 2 lượt",
+        "condition": {
+          "type": "adjacent-turns",
+          "a": "tran-lam",
+          "b": "dinh-bo-linh",
+          "turns": 2
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không mất đơn vị nào",
+        "condition": {
+          "type": "no-unit-lost"
+        },
+        "reward": {
+          "weapons": [
+            "giao-sat"
+          ]
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Đường đê hẹp: đi hàng dọc thì dễ bị chặn đầu. Lội nước nông chậm nhưng mở được hướng khác.",
+    "Phạm Phòng Át về 0 HP thì chịu hàng; quân Đằng Châu theo ông về phe ta.",
+    "Trần Lãm giữ Sĩ khí khi quân ta còn dưới mức khởi đầu."
+  ],
+  "deployment": {
+    "forced": [
+      "quan-su-p2",
+      "dinh-bo-linh",
+      "tran-lam",
+      "su-gia-p2c2"
+    ]
+  },
+  "dialogues": {
+    "pre": "p2-ch02-pre",
+    "post": "p2-ch02-post"
+  }
+}

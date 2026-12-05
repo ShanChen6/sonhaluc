@@ -398,6 +398,41 @@
       "tags": [
         "fortification"
       ]
+    },
+    {
+      "id": "reeds",
+      "name": "Bãi lau",
+      "moveCost": {
+        "foot": 2,
+        "cavalry": 3,
+        "heavy": 3,
+        "boat-light": 2,
+        "boat-heavy": null,
+        "amphibious": 1
+      },
+      "avoid": 15,
+      "defBonus": 0,
+      "tags": [
+        "conceal",
+        "narrow"
+      ]
+    },
+    {
+      "id": "bridge",
+      "name": "Cầu tre",
+      "moveCost": {
+        "foot": 1,
+        "cavalry": 2,
+        "heavy": 2,
+        "boat-light": 1,
+        "boat-heavy": null,
+        "amphibious": 1
+      },
+      "avoid": 0,
+      "defBonus": 0,
+      "tags": [
+        "narrow"
+      ]
     }
   ]
 }

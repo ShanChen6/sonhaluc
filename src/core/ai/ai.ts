@@ -6,7 +6,7 @@ import { forecast, strikeStats, triangleSign, type CombatContext } from "../comb
 import { posKey, terrainAt, unKey, type Pos } from "../grid/grid";
 import { attackTiles, distanceField, inRange, reachable } from "../grid/pathfinding";
 import { createRng } from "../rng";
-import { alive, boardOf, combatContext, type BattleSetup, type BattleState, type Command } from "../turn/battle";
+import { alive, boardOf, combatContext, hiddenFrom, type BattleSetup, type BattleState, type Command } from "../turn/battle";
 import { isShielded } from "../skills/skills";
 import type { UnitState } from "../types";
 
@@ -62,7 +62,8 @@ function candidatesFor(setup: BattleSetup, s: BattleState, me: UnitState, threat
   const stands: Pos[] = behavior === "hold" || me.structure ? [me.pos] : [...reach.cost.keys()].map(unKey);
 
   // Chạy trốn: không đánh, chỉ đi gần vùng đích nhất (tới nơi thì rời bản đồ).
-  if (behavior === "flee" && me.goalArea?.length) {
+  // Hành quân (`march`): cũng chỉ đi về vùng đích, không đánh, tới nơi thì đứng đó (ví dụ tướng địch tới nhận hàng).
+  if ((behavior === "flee" || behavior === "march") && me.goalArea?.length) {
     const dist = distanceField(board, setup.set, me, me.goalArea);
     const out: Candidate[] = [];
     for (const to of stands) {
@@ -83,7 +84,7 @@ function candidatesFor(setup: BattleSetup, s: BattleState, me: UnitState, threat
     const risk = threatAt(ctx, s, me, threats, to);
     const terrain = terrainScore(setup, s, to);
     for (const t of targets) {
-      if (!inRange(to, t.pos, me.weapon.range)) continue;
+      if (!inRange(to, t.pos, me.weapon.range) || hiddenFrom(setup, s, to, t)) continue;
       const fc = forecast(ctx, me, to, t);
       if (!fc.attacker.canStrike) continue;
       const a = fc.attacker;

@@ -6,6 +6,7 @@ Ngày theo giờ Việt Nam (UTC+7).
 
 | Ngày | Quyết định | Chi tiết |
 | :--- | :--- | :--- |
+| 05/12/2026 | Giữ **Lương thảo** (GDD 2.3) dù game cùng thể loại thường không có: Lương thảo và Sĩ khí làm áp lực thời gian mềm thay cho chỉ dựa vào giới hạn lượt | [combat-spec.md](combat-spec.md) |
 | 05/12/2026 | **Làm lối chơi trước, cân bằng sau**: không chỉnh số liệu tới khi đủ lối chơi | [roadmap.md](roadmap.md) |
 | 05/12/2026 | Có **chọn độ khó Dễ / Bình thường / Khó** trước khi vào mỗi phần | [ai-spec.md](ai-spec.md) mục 3 |
 | 05/12/2026 | Đơn vị ta gục trong trận **luôn hồi phục** ở chương sau; permadeath và độ khó để M6 (thành tùy chọn) | [open-questions.md](open-questions.md) |

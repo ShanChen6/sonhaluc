@@ -47,9 +47,39 @@ export interface Progress {
   /** Theo id cặp "a--b". */
   supports: Record<string, SupportProgress>;
   inventory: Inventory;
+  /** Báu vật gia truyền (GDD 4.0): mỗi lần sang phần mới, quân sư đời sau nhận +1 vào chỉ số cao nhất của đời trước. */
+  heirlooms?: Heirloom[];
+}
+
+export interface Heirloom {
+  /** Phần mà đời quân sư nhận báu vật bắt đầu. */
+  part: number;
+  stat: keyof Stats;
+  /** id quân sư đời trước. */
+  from: string;
 }
 
 export const emptyProgress = (): Progress => ({ roster: {}, supports: {}, inventory: { convoy: [], materials: 0 } });
+
+/** Chỉ số thừa kế: chỉ số cao nhất của quân sư đời trước (không tính HP và MOV); hòa thì theo thứ tự cố định. */
+export function heirloomStat(stats: Stats): keyof Stats {
+  const keys: (keyof Stats)[] = ["atk", "def", "res", "dex", "spd", "lck"];
+  return keys.reduce((best, k) => (stats[k] > stats[best] ? k : best), keys[0]!);
+}
+
+/** Ghi báu vật khi bắt đầu phần `part`, lấy từ quân sư `fromId` của phần trước. Đã có hoặc đời trước chưa ra trận thì giữ nguyên. */
+export function inheritHeirloom(progress: Progress, part: number, fromId: string): Progress {
+  const prev = progress.roster[fromId];
+  if (!prev || progress.heirlooms?.some((h) => h.part === part)) return progress;
+  return { ...progress, heirlooms: [...(progress.heirlooms ?? []), { part, stat: heirloomStat(prev.stats), from: fromId }] };
+}
+
+/** Cộng mọi báu vật đã nhận vào chỉ số khởi đầu của quân sư đời mới (chỉ dùng khi đời này chưa có trong đội hình). */
+export function withHeirlooms(stats: Stats, heirlooms: readonly Heirloom[] = []): Stats {
+  const out = { ...stats };
+  for (const h of heirlooms) out[h.stat] += 1;
+  return out;
+}
 
 /**
  * Áp cấp, EXP, chỉ số và vũ khí đã lưu lên đơn vị phe ta; vào trận với HP đầy.

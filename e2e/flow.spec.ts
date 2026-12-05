@@ -79,6 +79,27 @@ test("Ch.1: quân sư dùng Ghi vào sử sách lên Ngô Quyền, kỹ năng ch
   await expect(page.getByTestId("skill-mark")).toHaveCount(0);
 });
 
+test("thắng hết Phần I thì mở Phần II: nhận báu vật gia truyền, chọn độ khó, vào Chương 1 có bãi lau", async ({ page }) => {
+  const cleared = Object.fromEntries(Array.from({ length: 12 }, (_, i) => [`p1-ch${String(i + 1).padStart(2, "0")}`, { bestTurns: 9, achieved: ["main"] }]));
+  const roster = { "quan-su-p1": { unitId: "quan-su-p1", level: 12, exp: 0, stats: { hp: 30, atk: 9, def: 8, res: 14, dex: 12, spd: 11, lck: 13, mov: 5 } } };
+  const save = { version: 2, playerName: "Minh", cleared, difficulty: { "1": "normal" }, progress: { roster, supports: {}, inventory: { convoy: [], materials: 0 } } };
+  await page.addInitScript((s) => window.localStorage.setItem("sonhaluc.save", s), JSON.stringify(save));
+  await page.goto("/game");
+  await page.getByRole("button", { name: "Tiếp tục (Minh)" }).click();
+  await expect(page.getByRole("heading", { name: "Phần II · Nhà Đinh – Tiền Lê" })).toBeVisible();
+  await expect(page.getByTestId("heirloom")).toContainText("+1 Kháng");
+  await page.getByRole("button", { name: /^Khó/ }).click();
+  await expect(page.getByTestId("part-1")).toBeVisible();
+  await expect(page.getByTestId("chapter-p2-ch01")).toBeEnabled();
+  await expect(page.getByTestId("chapter-p2-ch02")).toBeDisabled();
+  await page.getByTestId("chapter-p2-ch01").click();
+  await skipToBattle(page);
+  await expect(page.getByTestId("objectives")).toContainText("người chú giữ sách Bông");
+  const tap = await tapper(page, 16, 10);
+  await tap(11, 3);
+  await expect(page.getByTestId("unit-card")).toContainText("Minh");
+});
+
 test("chương mở lần lượt: chơi mới chỉ mở Chương 1", async ({ page }) => {
   await newGame(page, "An");
   await expect(page.getByTestId("chapter-p1-ch01")).toBeEnabled();

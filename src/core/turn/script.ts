@@ -10,7 +10,7 @@ export type Trigger =
   | { turn: number; phase?: Faction; every?: number }
   /** Đơn vị gục, rút lui, bị bắt hoặc trốn thoát. */
   | { defeated: string }
-  /** Một đơn vị ta (hoặc đúng `unitId`) bước vào vùng. */
+  /** Một đơn vị ta (hoặc đúng `unitId`, phe nào cũng được) bước vào vùng. */
   | { reached: string; unitId?: string }
   | { counter: string; atLeast: number };
 
@@ -27,7 +27,13 @@ export type Effect =
   | { type: "supply"; value: number }
   | { type: "morale"; faction: Faction; value: number }
   | { type: "counter"; name: string; add: number }
-  | { type: "remove-items"; ids: string[] };
+  | { type: "remove-items"; ids: string[] }
+  /** Đổi tầm nhìn trận đêm (null = thấy hết). */
+  | { type: "set-vision"; value: number | null }
+  /** Cho các đơn vị luôn hiện dù ngoài tầm nhìn. */
+  | { type: "reveal"; units: string[] }
+  /** Cho đơn vị rời bàn cờ ngay (ví dụ thuyền đắm vì bão), kèm dòng nhật ký. */
+  | { type: "remove"; units: string[]; text?: string };
 
 export interface ScriptEvent {
   id: string;

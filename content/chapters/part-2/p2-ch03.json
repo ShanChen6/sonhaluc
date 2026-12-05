@@ -1,0 +1,381 @@
+{
+  "id": "p2-ch03",
+  "part": 2,
+  "stage": 1,
+  "number": 3,
+  "title": "Ô Man và Đỗ Động Giang",
+  "context": "Năm 967, Trần Minh Công mất. Con em họ Ngô ở Đỗ Động đem quân đánh tới đất Ô Man, bị người làng là Ngô Phó sứ đánh lui. Đinh Bộ Lĩnh nhân đó tiến đánh vùng sông và động của sứ quân Đỗ Cảnh Thạc.",
+  "seed": 2303,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "=": "road",
+      "L": "rampart",
+      "G": "gate",
+      "v": "village",
+      "R": "river",
+      "w": "shallow-water",
+      "f": "forest",
+      "h": "hill",
+      "M": "mountain",
+      "c": "cave",
+      "P": "palace",
+      "s": "swamp"
+    },
+    "rows": [
+      "LLLLLL.f...h..wR..MM",
+      "Lv..vL......f.wR.McM",
+      "L....L..h.....wR..h.",
+      "L.v..G====....wR....",
+      "L....L...=....ww=.PM",
+      "Lv...L.f.=...hwR..MM",
+      "LLLLLL...=....wR.h..",
+      "......f..===..wR....",
+      ".s...h.......fwR..f.",
+      "..s......f....wR...."
+    ]
+  },
+  "areas": {
+    "o-man": {
+      "rect": [
+        1,
+        1,
+        4,
+        5
+      ]
+    },
+    "cong": {
+      "tiles": [
+        [
+          5,
+          3
+        ]
+      ]
+    },
+    "chot": {
+      "tiles": [
+        [
+          18,
+          4
+        ]
+      ]
+    },
+    "bac": {
+      "rect": [
+        6,
+        0,
+        10,
+        1
+      ]
+    }
+  },
+  "turnLimit": 14,
+  "startingSupply": 55,
+  "startingMorale": 50,
+  "player": [
+    {
+      "id": "quan-su-p2",
+      "unitId": "quan-su-p2",
+      "at": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "dinh-bo-linh",
+      "unitId": "dinh-bo-linh",
+      "at": [
+        3,
+        2
+      ]
+    },
+    {
+      "id": "le-hoan",
+      "unitId": "le-hoan",
+      "at": [
+        4,
+        3
+      ]
+    },
+    {
+      "id": "dinh-lien",
+      "unitId": "dinh-lien",
+      "at": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "pham-phong-at",
+      "unitId": "pham-phong-at",
+      "at": [
+        4,
+        2
+      ]
+    },
+    {
+      "id": "nguyen-bac",
+      "unitId": "nguyen-bac",
+      "at": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "dan-1",
+      "unitId": "dan-binh",
+      "at": [
+        2,
+        5
+      ],
+      "weaponId": "cung-go"
+    },
+    {
+      "id": "dan-2",
+      "unitId": "dan-binh",
+      "at": [
+        1,
+        2
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "do-1",
+      "unitId": "quan-do-dong",
+      "at": [
+        8,
+        3
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "do-2",
+      "unitId": "quan-do-dong",
+      "at": [
+        9,
+        5
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "do-cung-1",
+      "unitId": "cung-do-dong",
+      "at": [
+        10,
+        4
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "do-ky-1",
+      "unitId": "ky-do-dong",
+      "at": [
+        11,
+        8
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "do-4",
+      "unitId": "quan-do-dong",
+      "at": [
+        16,
+        3
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "do-cung-2",
+      "unitId": "cung-do-dong",
+      "at": [
+        17,
+        5
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "canh-thac",
+      "unitId": "do-canh-thac-su-quan",
+      "at": [
+        18,
+        4
+      ],
+      "behavior": "hold",
+      "isBoss": true,
+      "onZeroHp": "retreat"
+    },
+    {
+      "id": "kho",
+      "unitId": "kho-luong-su-quan",
+      "at": [
+        18,
+        8
+      ],
+      "tag": "kho"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 2,
+      "units": [
+        {
+          "id": "do-5",
+          "unitId": "quan-do-dong",
+          "at": [
+            9,
+            0
+          ],
+          "behavior": "charge"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "pho-su",
+      "trigger": {
+        "turn": 4
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p2-ch03-t4"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "ngo-pho-su",
+              "unitId": "ngo-pho-su",
+              "at": [
+                7,
+                0
+              ]
+            },
+            {
+              "id": "dan-o-man-1",
+              "unitId": "dan-binh",
+              "at": [
+                6,
+                0
+              ]
+            },
+            {
+              "id": "dan-o-man-2",
+              "unitId": "dan-binh",
+              "at": [
+                8,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "canh-thac-ra",
+      "trigger": {
+        "turn": 7,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Đỗ Cảnh Thạc rời động, xuống giữ bờ sông."
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "canh-thac",
+            "do-4",
+            "do-cung-2"
+          ],
+          "behavior": "charge"
+        }
+      ]
+    }
+  ],
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Giữ Ô Man tới khi Ngô Phó sứ phản công (lượt 4), rồi đẩy Đỗ Cảnh Thạc khỏi chốt chỉ huy Đỗ Động",
+      "condition": {
+        "type": "all",
+        "of": [
+          {
+            "type": "defeat-unit",
+            "unitId": "canh-thac"
+          },
+          {
+            "type": "area-reached",
+            "area": "chot"
+          }
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "kho",
+        "text": "Phá kho lương của sứ quân ở bờ nam",
+        "condition": {
+          "type": "defeat-unit",
+          "unitId": "kho"
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "cong-lang",
+        "text": "Phạm Phòng Át đứng giữ cổng làng ít nhất 2 lượt",
+        "condition": {
+          "type": "unit-action",
+          "unitId": "pham-phong-at",
+          "action": "stand-on",
+          "area": "cong",
+          "turns": 2
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "nhanh",
+        "text": "Thắng trong 10 lượt",
+        "condition": {
+          "type": "turns-at-most",
+          "value": 10
+        },
+        "reward": {
+          "weapons": [
+            "dai-dao"
+          ]
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Lũy tre và cổng làng giúp phòng thủ; ba lượt đầu quân Đỗ Động dồn vào Ô Man.",
+    "Lượt 4 Ngô Phó sứ đem người làng đánh từ phía bắc.",
+    "Đỗ Cảnh Thạc về 0 HP thì rút lui; phải có người bước vào chốt chỉ huy trong động."
+  ],
+  "deployment": {
+    "forced": [
+      "quan-su-p2",
+      "dinh-bo-linh",
+      "le-hoan",
+      "pham-phong-at"
+    ]
+  },
+  "dialogues": {
+    "pre": "p2-ch03-pre",
+    "post": "p2-ch03-post"
+  }
+}

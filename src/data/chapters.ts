@@ -8,6 +8,8 @@ import type { Effect, ScriptEvent } from "../core/turn/script";
 import type { UnitState } from "../core/types";
 import enemiesP1 from "../../content/units/enemies-part-1.json";
 import unitsP1 from "../../content/units/part-1.json";
+import enemiesP2 from "../../content/units/enemies-part-2.json";
+import unitsP2 from "../../content/units/part-2.json";
 import ch01 from "../../content/chapters/part-1/p1-ch01.json";
 import ch02 from "../../content/chapters/part-1/p1-ch02.json";
 import ch03 from "../../content/chapters/part-1/p1-ch03.json";
@@ -20,19 +22,53 @@ import ch09 from "../../content/chapters/part-1/p1-ch09.json";
 import ch10 from "../../content/chapters/part-1/p1-ch10.json";
 import ch11 from "../../content/chapters/part-1/p1-ch11.json";
 import ch12 from "../../content/chapters/part-1/p1-ch12.json";
+import p2ch01 from "../../content/chapters/part-2/p2-ch01.json";
+import p2ch02 from "../../content/chapters/part-2/p2-ch02.json";
+import p2ch03 from "../../content/chapters/part-2/p2-ch03.json";
+import p2ch04 from "../../content/chapters/part-2/p2-ch04.json";
 import storyP1 from "../../content/dialogues/story/part-1.json";
+import storyP2 from "../../content/dialogues/story/part-2.json";
 import supportP1 from "../../content/dialogues/support/part-1.json";
+import supportP2 from "../../content/dialogues/support/part-2.json";
 import libraryP1 from "../../content/library/part-1.json";
+import libraryP2 from "../../content/library/part-2.json";
 import classesP1 from "../../content/classes/part-1.json";
+import classesP2 from "../../content/classes/part-2.json";
 import type { ClassDef } from "../core/progress/classes";
-import { applyRoster, emptyProgress, linksFor, type Progress } from "../core/progress/campaign";
+import { applyRoster, emptyProgress, linksFor, withHeirlooms, type Progress } from "../core/progress/campaign";
 import type { Difficulty } from "../core/types";
 import { RULESET, weapon } from "./rules";
 import { chapterSchema, classFileSchema, libraryFileSchema, storyFileSchema, supportFileSchema, unitFileSchema, type ChapterDef, type LibraryPage, type StoryScene, type SupportPairDef, type UnitDef } from "./schema";
 
 // Parse bằng Zod khi nạp: JSON nhập vào không mang kiểu tuple, và lỗi nội dung lộ ra ngay.
-export const UNIT_DEFS: UnitDef[] = [unitsP1, enemiesP1].flatMap((f) => unitFileSchema.parse(f).units);
-export const CHAPTERS: ChapterDef[] = [ch01, ch02, ch03, ch04, ch05, ch06, ch07, ch08, ch09, ch10, ch11, ch12].map((c) => chapterSchema.parse(c));
+export const UNIT_DEFS: UnitDef[] = [unitsP1, enemiesP1, unitsP2, enemiesP2].flatMap((f) => unitFileSchema.parse(f).units);
+/** Mọi chương đã có, theo thứ tự chơi (hết Phần I sang Phần II). */
+export const CHAPTERS: ChapterDef[] = [ch01, ch02, ch03, ch04, ch05, ch06, ch07, ch08, ch09, ch10, ch11, ch12, p2ch01, p2ch02, p2ch03, p2ch04].map((c) => chapterSchema.parse(c));
+
+export interface PartInfo {
+  part: number;
+  roman: string;
+  name: string;
+  years: string;
+  /** id quân sư của đời này. */
+  avatar: string;
+}
+
+/** Các phần đã có chương chơi được. */
+export const PARTS: PartInfo[] = [
+  { part: 1, roman: "I", name: "Nhà Ngô", years: "938–951", avatar: "quan-su-p1" },
+  { part: 2, roman: "II", name: "Nhà Đinh – Tiền Lê", years: "966–982", avatar: "quan-su-p2" },
+];
+
+export const partInfo = (part: number): PartInfo => PARTS.find((p) => p.part === part)!;
+export const chaptersOf = (part: number): ChapterDef[] => CHAPTERS.filter((c) => c.part === part);
+
+/** Phần mở khi đã thắng chương cuối đã có của phần trước (Phần I luôn mở). */
+export function partUnlocked(part: number, cleared: Readonly<Record<string, unknown>>): boolean {
+  if (part === 1) return true;
+  const prev = chaptersOf(part - 1);
+  return prev.length > 0 && chaptersOf(part).length > 0 && prev.at(-1)!.id in cleared;
+}
 
 /** Chương mở theo thứ tự: chương đầu luôn mở; chương khác mở khi chương liền trước đã thắng (hoặc chính nó đã thắng). */
 export function chapterUnlocked(id: string, cleared: Readonly<Record<string, unknown>>): boolean {
@@ -40,12 +76,12 @@ export function chapterUnlocked(id: string, cleared: Readonly<Record<string, unk
   if (i < 0) return false;
   return i === 0 || id in cleared || CHAPTERS[i - 1]!.id in cleared;
 }
-export const STORY: StoryScene[] = storyFileSchema.parse(storyP1).scenes;
-/** Cặp Support theo phần (hiện mới nạp Phần I). */
-export const SUPPORTS: Record<number, SupportPairDef[]> = { 1: supportFileSchema.parse(supportP1).pairs };
+export const STORY: StoryScene[] = [storyP1, storyP2].flatMap((f) => storyFileSchema.parse(f).scenes);
+/** Cặp Support theo phần. */
+export const SUPPORTS: Record<number, SupportPairDef[]> = { 1: supportFileSchema.parse(supportP1).pairs, 2: supportFileSchema.parse(supportP2).pairs };
 
-export const LIBRARY: LibraryPage[] = libraryFileSchema.parse(libraryP1).pages;
-export const CLASSES: ClassDef[] = classFileSchema.parse(classesP1).classes as ClassDef[];
+export const LIBRARY: LibraryPage[] = [libraryP1, libraryP2].flatMap((f) => libraryFileSchema.parse(f).pages);
+export const CLASSES: ClassDef[] = [classesP1, classesP2].flatMap((f) => classFileSchema.parse(f).classes as ClassDef[]);
 
 export const classById = (id: string | undefined): ClassDef | undefined => CLASSES.find((c) => c.id === id);
 export const unitDef = (id: string | undefined): UnitDef | undefined => UNIT_DEFS.find((d) => d.id === id);
@@ -87,7 +123,7 @@ export function placementUnitId(def: ChapterDef, id: string): string | undefined
   return allPlacements(def).find((p) => p.id === id)?.unitId;
 }
 
-function instantiate(p: Placement, faction: "player" | "enemy", areas: Record<string, Pos[]>, playerName?: string): UnitState {
+function instantiate(p: Placement, faction: "player" | "enemy", areas: Record<string, Pos[]>, playerName?: string, practice?: boolean): UnitState {
   const def = UNIT_DEFS.find((d) => d.id === p.unitId);
   if (!def) throw new Error(`Không có đơn vị ${p.unitId}`);
   const w = weapon(p.weaponId ?? def.weaponId);
@@ -116,16 +152,16 @@ function instantiate(p: Placement, faction: "player" | "enemy", areas: Record<st
     ...(def.structure ? { structure: true } : {}),
     ...(def.passive ? { passive: true } : {}),
     ...(def.transient ? { transient: true } : {}),
-    ...(p.onZeroHp ? { onZeroHp: p.onZeroHp } : {}),
+    ...(p.onZeroHp ? { onZeroHp: p.onZeroHp } : practice && !def.structure ? { onZeroHp: "retreat" as const } : {}),
     ...(p.goalArea ? { goalArea: areas[p.goalArea] } : {}),
     ...(p.tag ? { tag: p.tag } : {}),
   };
 }
 
-function toEffect(e: NonNullable<ChapterDef["events"]>[number]["effects"][number], areas: Record<string, Pos[]>): Effect {
+function toEffect(e: NonNullable<ChapterDef["events"]>[number]["effects"][number], areas: Record<string, Pos[]>, practice?: boolean): Effect {
   switch (e.type) {
     case "spawn":
-      return { type: "spawn", units: e.units.map((p) => instantiate(p, e.faction, areas)), ...(e.exact ? { exact: true } : {}) };
+      return { type: "spawn", units: e.units.map((p) => instantiate(p, e.faction, areas, undefined, practice)), ...(e.exact ? { exact: true } : {}) };
     case "set-tiles":
       return { type: "set-tiles", tiles: areas[e.area] ?? [], terrain: e.terrain };
     case "set-behavior":
@@ -161,7 +197,7 @@ export function benchFor(def: ChapterDef, progress: Progress): { id: string; uni
   return Object.entries(progress.roster)
     .filter(([id, r]) => {
       const d = unitDef(r.unitId);
-      return !here.has(id) && d && !d.isAvatar && !d.transient && (!d.chapters || d.chapters.includes(def.number));
+      return !here.has(id) && d && d.part === def.part && !d.isAvatar && !d.transient && (!d.chapters || d.chapters.includes(def.number));
     })
     .map(([id, r]) => ({ id, unitId: r.unitId! }));
 }
@@ -199,11 +235,13 @@ export function loadChapter(id: string, opts: LoadOptions = {}): LoadedChapter {
     turnLimit: def.turnLimit,
     areas,
     environment: def.map.environment as TideRule | undefined,
-    reinforcements: def.reinforcements.map((w) => ({ turn: w.turn, units: w.units.map((p) => instantiate(p, "enemy", areas)) })),
+    reinforcements: def.reinforcements.map((w) => ({ turn: w.turn, units: w.units.map((p) => instantiate(p, "enemy", areas, undefined, def.practice)) })),
     items: def.items.map((it) => ({ ...it, at: [it.at[0], it.at[1]] as Pos })),
     difficulty,
-    script: (def.events ?? []).map((e): ScriptEvent => ({ id: e.id, trigger: e.trigger, ...(e.if ? { if: e.if } : {}), effects: e.effects.map((x) => toEffect(x, areas)) })),
+    script: (def.events ?? []).map((e): ScriptEvent => ({ id: e.id, trigger: e.trigger, ...(e.if ? { if: e.if } : {}), effects: e.effects.map((x) => toEffect(x, areas, def.practice)) })),
     ...(def.vision ? { vision: def.vision } : {}),
+    ...(def.practice ? { practice: true } : {}),
+    ...(def.fire ? { fire: def.fire } : {}),
   };
   const placements = def.player.map((p) => {
     const key = opts.deploy?.[p.id];
@@ -211,14 +249,23 @@ export function loadChapter(id: string, opts: LoadOptions = {}): LoadedChapter {
     if (!key || !r?.unitId || def.deployment.forced.includes(p.id) || !canStandAt(def, p, r.unitId)) return p;
     return { id: key, unitId: r.unitId, at: p.at };
   });
+  const heirlooms = (progress.heirlooms ?? []).filter((h) => h.part <= def.part);
   const players = applyRoster(
-    placements.map((p) => instantiate(p, "player", areas, playerName)),
+    placements.map((p) => {
+      const u = instantiate(p, "player", areas, playerName, def.practice);
+      // Quân sư đời mới chưa có trong đội hình: cộng báu vật gia truyền vào chỉ số khởi đầu.
+      if (u.isAvatar && !progress.roster[u.id] && heirlooms.length) {
+        u.stats = withHeirlooms(u.stats, heirlooms);
+        u.hp = u.stats.hp;
+      }
+      return u;
+    }),
     progress.roster,
     weapon,
     fixedWeaponIds(def),
   );
   setup.supports = linksFor(SUPPORTS[def.part] ?? [], progress, players.map((u) => u.id));
-  const units = [...players, ...def.enemies.map((p) => instantiate(p, "enemy", areas))];
+  const units = [...players, ...def.enemies.map((p) => instantiate(p, "enemy", areas, undefined, def.practice))];
   return {
     def,
     setup,

@@ -23,7 +23,7 @@ export type WeaponType =
 /** Nhóm trong vòng khắc chế (content/rules/triangle.json). */
 export type TriangleClass = "spear" | "cavalry" | "blade" | "boat-light" | "boat-transport" | "boat-war";
 
-export type TerrainTag = "water" | "high-ground" | "fortification" | "hidden" | "village" | "depot" | "narrow" | "heavy-terrain";
+export type TerrainTag = "water" | "high-ground" | "fortification" | "hidden" | "village" | "depot" | "narrow" | "heavy-terrain" | "conceal";
 
 export interface TerrainDef {
   id: string;
@@ -52,7 +52,7 @@ export interface WeaponDef {
 export type Faction = "player" | "enemy";
 
 /** `flee`: chạy về `goalArea` rồi rời bản đồ. `raid`: nhắm công trình phe kia (làng, tháp, cọc). */
-export type Behavior = "charge" | "hold" | "guard-area" | "in-range" | "flee" | "raid";
+export type Behavior = "charge" | "hold" | "guard-area" | "in-range" | "flee" | "raid" | "march";
 
 export interface UnitState {
   id: string;
@@ -95,7 +95,11 @@ export interface UnitState {
   /** Không ghi vào đội hình sau trận (dân thường, công trình). */
   transient?: boolean;
   /** Về 0 HP thì rút khỏi trận hoặc bị bắt sống thay vì gục. */
-  onZeroHp?: "retreat" | "capture";
+  onZeroHp?: "retreat" | "capture" | "surrender";
+  /** Đã chịu hàng ở 0 HP (`onZeroHp: "surrender"`): sang phe ta, tính như đã hạ. */
+  surrendered?: boolean;
+  /** Luôn hiện trong trận đêm (ví dụ bị lộ vị trí khi trời mưa). */
+  revealed?: boolean;
   /** Đã rời bàn cờ: trốn thoát, rút lui hoặc bị bắt. */
   gone?: "escaped" | "retreated" | "captured";
   /** Nhãn nhóm cho bộ đếm nhiệm vụ: gục thì tăng "down:<tag>", trốn thoát thì "escaped:<tag>". */

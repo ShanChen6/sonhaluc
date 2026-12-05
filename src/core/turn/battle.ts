@@ -8,7 +8,7 @@ import { inRange, pathTo, reachable } from "../grid/pathfinding";
 import { evaluate, inArea, type Condition } from "../objectives/objectives";
 import { combatExp, gainExp, type StatGains } from "../progress/exp";
 import { pairId, supportBonus, type SupportLink } from "../progress/support";
-import { has, isShielded, SKILL, SKILL_NUM, skillDamageBonus, skillReduction, supplyRelief } from "../skills/skills";
+import { has, isShielded, SKILL, SKILL_NUM, skillDamageBonus, skillReduction, supplyRelief, turnStartMorale, type SkillView } from "../skills/skills";
 import { applyMorale, supplyCost, tickSupply, upkeepOf } from "../resources/resources";
 import { createRng } from "../rng";
 import type { Difficulty, Faction, Grid, MoraleEvent, RuleSet, UnitState } from "../types";
@@ -42,6 +42,25 @@ export interface BattleSetup {
   script?: ScriptEvent[];
   /** Trận đêm: chỉ thấy quân địch trong bán kính này quanh quân ta (giao diện ẩn phần còn lại). */
   vision?: number;
+  /** Trận diễn tập: vũ khí gỗ, không mất Độ bền. */
+  practice?: boolean;
+  /** Hỏa công: cung nỏ đốt thuyền, lửa lan sang thuyền kề theo chiều gió (đổi theo lượt). */
+  fire?: FireRule;
+}
+
+export type Wind = "n" | "s" | "e" | "w";
+export interface FireRule {
+  damage: number;
+  /** Chiều gió theo lượt, lặp vòng: lượt 1 dùng phần tử đầu. Gió "e" thổi về phía đông (x tăng). */
+  winds: Wind[];
+}
+
+const WIND_STEP: Record<Wind, Pos> = { n: [0, -1], s: [0, 1], e: [1, 0], w: [-1, 0] };
+
+/** Chiều gió ở lượt hiện tại (không có hỏa công thì undefined). */
+export function windAt(setup: BattleSetup, s: BattleState): Wind | undefined {
+  const w = setup.fire?.winds;
+  return w?.length ? w[(s.turn - 1) % w.length] : undefined;
 }
 
 export type Outcome = "ongoing" | "victory" | "defeat";
@@ -82,11 +101,13 @@ export interface BattleState {
   present: Record<string, string[]>;
   /** Đồng minh được quân sư ghi tên (Ghi vào sử sách). */
   marked?: string;
+  /** Tầm nhìn do kịch bản đổi (null = thấy hết); undefined = theo `setup.vision`. */
+  vision?: number | null;
   log: Command[];
 }
 
-/** `skill`: kỹ năng chủ động. `recruit` = Chiêu dụ (Ngô Xương Văn), `mark` = Ghi vào sử sách (quân sư). */
-export type SkillAction = "recruit" | "mark";
+/** `skill`: kỹ năng chủ động. `recruit` = Chiêu dụ (Ngô Xương Văn), `mark` = Ghi vào sử sách (quân sư), `fire` = Hỏa công. */
+export type SkillAction = "recruit" | "mark" | "fire";
 export type Action = { kind: "wait" } | { kind: "attack"; targetId: string } | { kind: "skill"; skill: SkillAction; targetId: string };
 
 export type Command =
@@ -98,7 +119,7 @@ export type BattleEvent =
   | { type: "turn-start"; faction: Faction; turn: number }
   | { type: "move"; unitId: string; path: Pos[] }
   | { type: "combat"; attackerId: string; defenderId: string; result: CombatResult }
-  | { type: "defeated"; unitId: string; how?: "retreated" | "captured" }
+  | { type: "defeated"; unitId: string; how?: "retreated" | "captured" | "surrendered" }
   | { type: "escaped"; unitId: string }
   | { type: "scene"; id: string }
   | { type: "notice"; text: string }
@@ -109,6 +130,7 @@ export type BattleEvent =
   | { type: "tide"; tide: Tide }
   | { type: "trapped"; unitId: string; damage: number }
   | { type: "skill"; unitId: string; skill: string }
+  | { type: "fire"; unitId: string; burned: string[]; wind: Wind }
   | { type: "reinforce"; unitIds: string[] }
   | { type: "item"; unitId: string; itemId: string }
   | { type: "exp"; unitId: string; amount: number; levelUps: StatGains[] }
@@ -176,10 +198,21 @@ function refreshTiles(setup: BattleSetup, s: BattleState): void {
 }
 
 /** id quân địch phe ta đang nhìn thấy (trận đêm); null = thấy hết. */
+/** Đơn vị đứng trên ô ẩn nấp (thẻ `conceal`, ví dụ bãi lau) chỉ bị đánh từ ô kề. */
+export function hiddenFrom(setup: BattleSetup, s: BattleState, from: Pos, target: UnitState): boolean {
+  return manhattan(from, target.pos) > 1 && terrainAt(boardOf(setup, s), setup.set, target.pos[0], target.pos[1]).tags.includes("conceal");
+}
+
+/** Tầm nhìn đang có hiệu lực (undefined = thấy hết). */
+export function visionOf(setup: BattleSetup, s: BattleState): number | undefined {
+  return s.vision === undefined ? setup.vision : (s.vision ?? undefined);
+}
+
 export function visibleEnemies(setup: BattleSetup, s: BattleState): Set<string> | null {
-  if (setup.vision === undefined) return null;
+  const v = visionOf(setup, s);
+  if (v === undefined) return null;
   const eyes = alive(s, "player");
-  return new Set(alive(s, "enemy").filter((e) => eyes.some((p) => manhattan(p.pos, e.pos) <= setup.vision!)).map((e) => e.id));
+  return new Set(alive(s, "enemy").filter((e) => e.revealed || eyes.some((p) => manhattan(p.pos, e.pos) <= v)).map((e) => e.id));
 }
 
 /** Lưới địa hình đang có hiệu lực (đã áp thủy triều). */
@@ -198,6 +231,7 @@ export function unitById(s: BattleState, id: string): UnitState {
 export function combatContext(setup: BattleSetup, s: BattleState): CombatContext {
   const commanders = alive(s).filter((u) => u.skills?.includes(HIEU_LENH.id));
   const grid = boardOf(setup, s);
+  const view: SkillView = { grid, set: setup.set, units: s.units, morale: s.morale, supplyPenalty: s.supplyPenalty };
   return {
     grid,
     set: setup.set,
@@ -206,8 +240,8 @@ export function combatContext(setup: BattleSetup, s: BattleState): CombatContext
     reduction: (attacker, defender, defPos) =>
       (attacker.weapon.type === "boat-war" && commanders.some((c) => c.faction === defender.faction && manhattan(c.pos, defPos) <= HIEU_LENH.radius)
         ? HIEU_LENH.reduceVsBoatWar
-        : 0) + skillReduction(grid, setup.set, s.units, defender, defPos),
-    bonus: (me, myPos, foe, initiating) => skillDamageBonus(grid, setup.set, me, myPos, foe, initiating),
+        : 0) + skillReduction(view, defender, defPos),
+    bonus: (me, myPos, foe, initiating) => skillDamageBonus(view, me, myPos, foe, initiating),
     support: setup.supports?.length ? (u, pos) => supportBonus(setup.set.rules, setup.supports!, s.units, u, pos) : undefined,
   };
 }
@@ -248,6 +282,19 @@ function bump(s: BattleState, name: string, by = 1): void {
 }
 
 function onDefeated(setup: BattleSetup, s: BattleState, dead: UnitState, events: BattleEvent[], killer?: UnitState): void {
+  // Ai hạ ai: "down-by:<id người hạ>:<id bị hạ>" (cho nhiệm vụ kiểu "Nguyễn Bặc bắt Đỗ Thích").
+  if (killer) bump(s, `down-by:${killer.id}:${dead.id}`);
+  if (dead.onZeroHp === "surrender" && dead.faction === "enemy") {
+    // Chịu hàng: hồi nửa máu, sang phe ta đến hết trận, tính như đã hạ.
+    Object.assign(dead, { hp: Math.ceil(dead.stats.hp / 2), surrendered: true, faction: "player", acted: true, transient: true, triggered: true, behavior: undefined, guardArea: undefined, onZeroHp: undefined });
+    events.push({ type: "defeated", unitId: dead.id, how: "surrendered" });
+    events.push({ type: "switch", unitIds: [dead.id], faction: "player" });
+    if (dead.tag) bump(s, `down:${dead.tag}`);
+    bump(s, `surrender:${dead.id}`);
+    shiftMorale(setup, s, "player", isKey(dead) ? "defeatCommander" : "defeatUnit", events);
+    shiftMorale(setup, s, "enemy", isKey(dead) ? "keyUnitLost" : "unitLost", events);
+    return;
+  }
   const how = dead.onZeroHp === "retreat" ? "retreated" : dead.onZeroHp === "capture" ? "captured" : undefined;
   if (how) {
     dead.gone = how;
@@ -266,6 +313,12 @@ function onDefeated(setup: BattleSetup, s: BattleState, dead: UnitState, events:
   }
   shiftMorale(setup, s, other(dead.faction), isKey(dead) ? "defeatCommander" : "defeatUnit", events);
   shiftMorale(setup, s, dead.faction, isKey(dead) ? "keyUnitLost" : "unitLost", events);
+  if (killer && killer.faction === "player" && dead.faction === "enemy" && has(killer, SKILL.vanThang)) {
+    // Vạn thắng vương: mỗi lần hạ địch, Sĩ khí phe ta tăng thêm một lần.
+    shiftMorale(setup, s, "player", "defeatUnit", events);
+    events.push({ type: "skill", unitId: killer.id, skill: SKILL.vanThang });
+    bump(s, SKILL.vanThang);
+  }
   if (dead.isBoss && killer && killer.id === s.marked && killer.faction === "player") {
     // Được ghi vào sử sách: Sĩ khí tăng thêm một lần như hạ chỉ huy.
     shiftMorale(setup, s, "player", "defeatCommander", events);
@@ -275,11 +328,23 @@ function onDefeated(setup: BattleSetup, s: BattleState, dead: UnitState, events:
 }
 
 /** Kiểm tra kỹ năng chủ động. `to`: ô người dùng đứng sau khi đi. */
-function checkSkill(s: BattleState, u: UnitState, to: Pos, skill: SkillAction, target: UnitState): void {
-  const id = skill === "recruit" ? SKILL.quayGiao : SKILL.ghiSu;
-  if (!has(u, id)) throw new CommandError(`${u.name} không có kỹ năng này`);
-  if (s.counters[`used:${id}`]) throw new CommandError("Kỹ năng này đã dùng trong trận");
+const SKILL_OF: Record<SkillAction, string> = { recruit: SKILL.quayGiao, mark: SKILL.ghiSu, fire: SKILL.hoaCong };
+const usedKey = (u: UnitState, skill: SkillAction) => (skill === "fire" ? `used:${SKILL.hoaCong}:${u.id}` : `used:${SKILL_OF[skill]}`);
+const isBoat = (u: UnitState) => u.moveType === "boat-light" || u.moveType === "boat-heavy";
+
+function checkSkill(setup: BattleSetup, s: BattleState, u: UnitState, to: Pos, skill: SkillAction, target: UnitState): void {
+  if (s.counters[usedKey(u, skill)]) throw new CommandError("Kỹ năng này đã dùng trong trận");
   if (target.hp <= 0 || target.gone) throw new CommandError("Mục tiêu không hợp lệ");
+  if (skill === "fire") {
+    // Hỏa công: chương có luật lửa, người bắn cầm cung/nỏ, mục tiêu là thuyền địch trong tầm. Mỗi người một lần mỗi trận.
+    if (!setup.fire) throw new CommandError("Chương này không dùng hỏa công");
+    if (u.weapon.type !== "bow" && u.weapon.type !== "crossbow") throw new CommandError("Chỉ cung, nỏ mới bắn tên lửa");
+    if (target.faction === u.faction || !isBoat(target)) throw new CommandError("Chỉ đốt được thuyền địch");
+    if (!inRange(to, target.pos, u.weapon.range)) throw new CommandError("Mục tiêu ngoài tầm");
+    return;
+  }
+  const id = SKILL_OF[skill];
+  if (!has(u, id)) throw new CommandError(`${u.name} không có kỹ năng này`);
   if (skill === "recruit") {
     if (target.faction === u.faction || target.isBoss || target.isProtected || target.structure || target.passive)
       throw new CommandError("Không chiêu dụ được mục tiêu này");
@@ -291,10 +356,10 @@ function checkSkill(s: BattleState, u: UnitState, to: Pos, skill: SkillAction, t
 }
 
 /** Mục tiêu hợp lệ của kỹ năng chủ động nếu `u` đứng ở `to` (rỗng nếu không có kỹ năng hoặc đã dùng). */
-export function skillTargets(s: BattleState, u: UnitState, to: Pos, skill: SkillAction): UnitState[] {
+export function skillTargets(setup: BattleSetup, s: BattleState, u: UnitState, to: Pos, skill: SkillAction): UnitState[] {
   return alive(s).filter((t) => {
     try {
-      checkSkill(s, u, to, skill, t);
+      checkSkill(setup, s, u, to, skill, t);
       return true;
     } catch {
       return false;
@@ -302,9 +367,30 @@ export function skillTargets(s: BattleState, u: UnitState, to: Pos, skill: Skill
   });
 }
 
-function runSkill(s: BattleState, u: UnitState, skill: SkillAction, target: UnitState, events: BattleEvent[]): void {
-  const id = skill === "recruit" ? SKILL.quayGiao : SKILL.ghiSu;
-  bump(s, `used:${id}`);
+function runSkill(setup: BattleSetup, s: BattleState, u: UnitState, skill: SkillAction, target: UnitState, events: BattleEvent[]): void {
+  const id = SKILL_OF[skill];
+  bump(s, usedKey(u, skill));
+  if (skill === "fire") {
+    // Lửa bén thuyền trúng tên rồi lan sang thuyền địch đứng ngay xuôi chiều gió, nối tiếp nhau.
+    const wind = windAt(setup, s)!;
+    const [dx, dy] = WIND_STEP[wind];
+    const burned: UnitState[] = [target];
+    for (let b = target; ; ) {
+      const next = alive(s, target.faction).find((x) => isBoat(x) && !burned.includes(x) && x.pos[0] === b.pos[0] + dx && x.pos[1] === b.pos[1] + dy);
+      if (!next) break;
+      burned.push(next);
+      b = next;
+    }
+    events.push({ type: "fire", unitId: u.id, burned: burned.map((x) => x.id), wind });
+    bump(s, "burned", burned.length);
+    s.counters["fire-max"] = Math.max(s.counters["fire-max"] ?? 0, burned.length);
+    for (const b of burned) {
+      b.hp = Math.max(0, b.hp - setup.fire!.damage);
+      b.triggered = true;
+      if (b.hp <= 0) onDefeated(setup, s, b, events, u);
+    }
+    return;
+  }
   events.push({ type: "skill", unitId: u.id, skill: id });
   if (skill === "recruit") {
     Object.assign(target, { faction: u.faction, acted: true, transient: true, triggered: true, behavior: undefined, guardArea: undefined });
@@ -323,6 +409,11 @@ function markReached(setup: BattleSetup, s: BattleState): void {
     present[name] = here.map((u) => u.id);
     for (const u of here) {
       for (const k of [`${u.id}@${name}`, `*@${name}`]) if (!s.reached.includes(k)) s.reached.push(k);
+    }
+    // Đơn vị địch chỉ ghi theo id (cho sự kiện kiểu "tướng địch tới thung lũng"), không tính vào "*".
+    for (const u of alive(s, "enemy").filter((x) => !x.structure && inArea(area, x.pos))) {
+      const k = `${u.id}@${name}`;
+      if (!s.reached.includes(k)) s.reached.push(k);
     }
   }
   s.present = present;
@@ -344,7 +435,7 @@ function triggerReady(s: BattleState, ev: ScriptEvent, turnStart: Faction | null
   if (s.fired.includes(ev.id)) return null;
   if ("defeated" in t) {
     const u = s.units.find((x) => x.id === t.defeated);
-    return u && (u.hp <= 0 || u.gone) ? ev.id : null;
+    return u && (u.hp <= 0 || u.gone || u.surrendered) ? ev.id : null;
   }
   if ("reached" in t) return s.reached.includes(`${t.unitId ?? "*"}@${t.reached}`) ? ev.id : null;
   return (s.counters[t.counter] ?? 0) >= t.atLeast ? ev.id : null;
@@ -416,6 +507,20 @@ function applyEffect(setup: BattleSetup, s: BattleState, e: Effect, events: Batt
       return;
     case "remove-items":
       for (const id of e.ids) if (!s.taken.includes(id)) s.taken.push(id);
+      return;
+    case "set-vision":
+      s.vision = e.value;
+      return;
+    case "reveal":
+      for (const u of alive(s).filter((x) => e.units.includes(x.id))) u.revealed = true;
+      return;
+    case "remove":
+      if (e.text) events.push({ type: "notice", text: e.text });
+      for (const u of alive(s).filter((x) => e.units.includes(x.id))) {
+        u.gone = "retreated";
+        u.hp = 0;
+        events.push({ type: "defeated", unitId: u.id, how: "retreated" });
+      }
       return;
   }
 }
@@ -529,6 +634,13 @@ function startTurn(setup: BattleSetup, s: BattleState, f: Faction, events: Battl
     }
   }
 
+  // Kỹ năng cộng Sĩ khí đầu lượt (Trụ cột triều cương, Nghĩa phụ).
+  for (const [unitId, skill, add] of turnStartMorale(s.units, f, s.morale[f], setup.set.rules.morale.start)) {
+    s.morale[f] = Math.min(100, s.morale[f] + add);
+    events.push({ type: "skill", unitId, skill });
+    events.push({ type: "morale", faction: f, value: s.morale[f], reason: "commandOrSupportRankUp" });
+  }
+
   const supply = s.supply[f];
   if (supply !== null) {
     const relief = supplyRelief(s.units, f);
@@ -629,9 +741,10 @@ export function applyCommand(setup: BattleSetup, prev: BattleState, cmd: Command
       if (target.hp <= 0 || target.gone || target.faction === u.faction) throw new CommandError("Mục tiêu không hợp lệ");
       if (!inRange(cmd.to, target.pos, u.weapon.range)) throw new CommandError("Mục tiêu ngoài tầm");
       if (isShielded(s.units, target)) throw new CommandError(`${target.name} đang được che chở`);
+      if (hiddenFrom(setup, s, cmd.to, target)) throw new CommandError(`${target.name} nấp trong lau, phải đứng kề mới đánh được`);
     }
     const skillTarget = cmd.action.kind === "skill" ? unitById(s, cmd.action.targetId) : undefined;
-    if (cmd.action.kind === "skill") checkSkill(s, u, cmd.to, cmd.action.skill, skillTarget!);
+    if (cmd.action.kind === "skill") checkSkill(setup, s, u, cmd.to, cmd.action.skill, skillTarget!);
 
     if (path.length > 1) events.push({ type: "move", unitId: u.id, path });
     u.pos = [cmd.to[0], cmd.to[1]];
@@ -663,7 +776,7 @@ export function applyCommand(setup: BattleSetup, prev: BattleState, cmd: Command
       events.push({ type: "escaped", unitId: u.id });
     }
 
-    if (cmd.action.kind === "skill") runSkill(s, u, cmd.action.skill, skillTarget!, events);
+    if (cmd.action.kind === "skill") runSkill(setup, s, u, cmd.action.skill, skillTarget!, events);
 
     if (target) {
       const rng = createRng(s.rngState);
@@ -675,6 +788,11 @@ export function applyCommand(setup: BattleSetup, prev: BattleState, cmd: Command
       u.durability = result.attackerDurability;
       target.hp = result.defenderHp;
       target.durability = result.defenderDurability;
+      if (setup.practice) {
+        // Diễn tập bằng binh khí gỗ: không mất Độ bền.
+        u.durability = durBefore[u.id]!;
+        target.durability = durBefore[target.id]!;
+      }
       target.triggered = true;
       events.push({ type: "combat", attackerId: u.id, defenderId: target.id, result });
       for (const [me, foe, by] of [
@@ -694,6 +812,7 @@ export function applyCommand(setup: BattleSetup, prev: BattleState, cmd: Command
         if (by === "attacker") feat("attack");
         if (foe.hp <= 0) feat("kill");
       }
+      const downed = new Set([u, target].filter((x) => x.hp <= 0).map((x) => x.id));
       if (target.hp <= 0) onDefeated(setup, s, target, events, u);
       if (u.hp <= 0) onDefeated(setup, s, u, events, target);
       awardSameTarget(setup, s, u, target);
@@ -701,9 +820,9 @@ export function applyCommand(setup: BattleSetup, prev: BattleState, cmd: Command
         [u, target, "attacker"],
         [target, u, "defender"],
       ] as const) {
-        if (me.faction !== "player" || me.hp <= 0) continue;
+        if (me.faction !== "player" || me.hp <= 0 || me.surrendered) continue;
         const hit = result.strikes.some((st) => st.by === by && st.hit);
-        const amount = combatExp(setup.set.rules, me, foe, { hit, killed: foe.hp <= 0 });
+        const amount = combatExp(setup.set.rules, me, foe, { hit, killed: downed.has(foe.id) });
         const r = gainExp(setup.set.rules, me, amount, rng);
         s.rngState = rng.state();
         Object.assign(me, { level: r.unit.level, exp: r.unit.exp, stats: r.unit.stats, hp: r.unit.hp });

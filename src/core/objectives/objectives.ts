@@ -51,7 +51,7 @@ export interface Objectives {
 /** Những gì `evaluate` cần đọc; BattleState thỏa interface này. */
 export interface ObjectiveView {
   turn: number;
-  units: { id: string; faction: string; hp: number; pos: Pos; structure?: boolean; passive?: boolean; transient?: boolean; gone?: string }[];
+  units: { id: string; faction: string; hp: number; pos: Pos; structure?: boolean; passive?: boolean; transient?: boolean; gone?: string; surrendered?: boolean }[];
   morale: { player: number };
   /** Sĩ khí ta thấp nhất từ đầu trận. */
   moraleMin: number;
@@ -74,7 +74,7 @@ export interface ObjectiveView {
 export function evaluate(v: ObjectiveView, c: Condition): boolean {
   switch (c.type) {
     case "defeat-unit":
-      return v.units.some((u) => u.id === c.unitId && u.hp <= 0);
+      return v.units.some((u) => u.id === c.unitId && (u.hp <= 0 || !!u.surrendered));
     case "defeat-all":
       return v.units.every((u) => u.faction !== "enemy" || u.hp <= 0 || !!u.gone || u.passive);
     case "reach-tile":

@@ -8,7 +8,7 @@ const statsShape = { hp: z.number(), atk: z.number(), def: z.number(), res: z.nu
 const stats = z.object(statsShape).strict();
 const moveType = z.enum(["foot", "cavalry", "heavy", "boat-light", "boat-heavy", "amphibious"]);
 const archetype = z.enum(["lord", "vanguard", "flanker", "wall", "tactician", "support", "ranged", "siege"]);
-const behavior = z.enum(["charge", "hold", "guard-area", "in-range", "flee", "raid"]);
+const behavior = z.enum(["charge", "hold", "guard-area", "in-range", "flee", "raid", "march"]);
 const faction = z.enum(["player", "enemy"]);
 
 export const unitDefSchema = z
@@ -85,8 +85,8 @@ const placement = z
     level: z.number().int().min(1).max(20).optional(),
     moveType: moveType.optional(),
     weaponId: z.string().optional(),
-    onZeroHp: z.enum(["retreat", "capture"]).optional(),
-    /** Tên vùng đích của hành vi `flee`. */
+    onZeroHp: z.enum(["retreat", "capture", "surrender"]).optional(),
+    /** Tên vùng đích của hành vi `flee` hoặc `march`. */
     goalArea: z.string().optional(),
     tag: z.string().regex(/^[a-z0-9-]+$/).optional(),
   })
@@ -110,6 +110,9 @@ const effect = z.union([
   z.object({ type: z.literal("morale"), faction, value: z.number().int() }).strict(),
   z.object({ type: z.literal("counter"), name: z.string(), add: z.number().int() }).strict(),
   z.object({ type: z.literal("remove-items"), ids: z.array(z.string()).min(1) }).strict(),
+  z.object({ type: z.literal("set-vision"), value: z.number().int().positive().nullable() }).strict(),
+  z.object({ type: z.literal("reveal"), units: z.array(z.string()).min(1) }).strict(),
+  z.object({ type: z.literal("remove"), units: z.array(z.string()).min(1), text: z.string().optional() }).strict(),
 ]);
 
 const scriptEvent = z.object({ id: z.string(), trigger, if: conditionSchema.optional(), effects: z.array(effect).min(1) }).strict();
@@ -154,6 +157,10 @@ export const chapterSchema = z
     events: z.array(scriptEvent).optional(),
     /** Trận đêm: bán kính nhìn thấy quân địch quanh quân ta. */
     vision: z.number().int().positive().optional(),
+    /** Trận diễn tập: không mất Độ bền, mọi đơn vị về 0 HP thì rời sân. */
+    practice: z.boolean().optional(),
+    /** Hỏa công: sát thương mỗi thuyền bén lửa, chiều gió theo lượt. */
+    fire: z.object({ damage: z.number().int().positive(), winds: z.array(z.enum(["n", "s", "e", "w"])).min(1) }).strict().optional(),
     items: z.array(z.object({ id: z.string(), tag: z.string(), name: z.string(), at: pos, supply: z.number().int().nonnegative().optional() }).strict()),
     objectives: z.object({ primary: objective, secondary: z.array(objective), character: z.array(objective), mastery: z.array(objective) }).strict(),
     hints: z.array(z.string()),
@@ -177,7 +184,7 @@ export const classFileSchema = z
         .object({
           id: z.string().regex(/^[a-z0-9-]+$/),
           name: z.string().min(1),
-          tier: z.union([z.literal(1), z.literal(2)]),
+          tier: z.union([z.literal(1), z.literal(2), z.literal(3)]),
           weaponTypes: z.array(weaponType).min(1),
           promotesTo: z.object({ classId: z.string(), minLevel: z.number().int().min(1), requires: z.string().regex(/^cleared:p[1-7]-ch\d{2}$/).optional() }).strict().optional(),
           promotionBonus: z.object(Object.fromEntries(Object.keys(statsShape).map((k) => [k, z.number().int().optional()]))).strict().optional(),

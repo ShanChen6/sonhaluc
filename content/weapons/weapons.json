@@ -168,6 +168,34 @@
       ],
       "durability": 40,
       "durabilityCostPerUse": 1
+    },
+    {
+      "id": "dai-dao",
+      "name": "Đại đao",
+      "type": "sword",
+      "might": 7,
+      "hit": 80,
+      "crit": 5,
+      "range": [
+        1,
+        1
+      ],
+      "durability": 40,
+      "durabilityCostPerUse": 1
+    },
+    {
+      "id": "gay-tre",
+      "name": "Gậy tre",
+      "type": "spear",
+      "might": 3,
+      "hit": 85,
+      "crit": 0,
+      "range": [
+        1,
+        1
+      ],
+      "durability": 30,
+      "durabilityCostPerUse": 1
     }
   ]
 }

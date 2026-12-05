@@ -1,15 +1,16 @@
-// Kỹ năng riêng của nhân vật (GDD 4.0, 4.1). Số là số tạm, cân bằng sau.
-// Hàm thuần: nhận đơn vị và vị trí, trả số cộng/giảm. `battle.ts` ghép chúng vào CombatContext.
+// Kỹ năng riêng của nhân vật (GDD 4.0–4.2). Số là số tạm, cân bằng sau.
+// Hàm thuần: nhận đơn vị, vị trí và trạng thái cần thiết, trả số cộng/giảm. `battle.ts` ghép chúng vào CombatContext.
 
 import { manhattan, terrainAt, type Pos } from "../grid/grid";
-import type { Grid, RuleSet, UnitState } from "../types";
+import type { Faction, Grid, RuleSet, UnitState } from "../types";
 
 export const SKILL = {
+  // Phần I
   /** Ngô Quyền: giảm sát thương lâu thuyền cho đồng minh trong 2 ô; con nước đổi thì Sĩ khí +5. */
   hieuLenh: "hieu-lenh-bach-dang",
   /** Dương Tam Kha: đứng trên ô công sự (lũy, cổng, đồn, điện) nhận ít sát thương hơn. */
   giuThanh: "giu-thanh-co-thu",
-  /** Đinh Công Trứ: mở giao tranh từ ô cao (đồi, núi, lũy) gây thêm sát thương; đồng minh đứng kề giảm tiêu hao Lương thảo. */
+  /** Đinh Công Trứ: mở giao tranh từ ô cao gây thêm sát thương; đồng minh đứng kề giảm tiêu hao Lương thảo. */
   hoanChau: "quan-hoan-chau",
   /** Thủy tướng ven sông: đánh thuyền nhẹ, thuyền vận tải gây thêm sát thương. */
   canQuet: "can-quet-mat-nuoc",
@@ -21,6 +22,25 @@ export const SKILL = {
   quayGiao: "quay-giao-tu-liem",
   /** Quân sư: một lần mỗi trận, ghi tên một đồng minh; người đó hạ chỉ huy địch thì Sĩ khí tăng thêm. */
   ghiSu: "ghi-vao-su-sach",
+  // Phần II
+  /** Đinh Bộ Lĩnh: hạ địch thì Sĩ khí tăng thêm. */
+  vanThang: "van-thang-vuong",
+  /** Nguyễn Bặc: đứng trên công sự nhận ít sát thương hơn; đầu lượt có đồng minh đứng kề thì Sĩ khí tăng. */
+  truCot: "tru-cot-trieu-cuong",
+  /** Đinh Liễn: đứng kề Đinh Bộ Lĩnh thì gây thêm sát thương. */
+  conTruong: "con-truong-cung-gian-kho",
+  /** Trần Lãm: đầu lượt ta, Sĩ khí phe ta hồi thêm khi còn dưới mức khởi đầu. */
+  nghiaPhu: "nghia-phu",
+  /** Phạm Phòng Át: đứng kề chủ tướng (lord) thì nhận ít sát thương hơn. */
+  thanVe: "than-ve",
+  /** Lê Hoàn: Sĩ khí phe mình dưới mức cao, hoặc đang thiếu lương, thì mạnh hơn cả công lẫn thủ. */
+  thapDao: "thap-dao-ganh-son-ha",
+  /** Phạm Hạp: đứng trên núi đá, vách, đầm lầy nhận ít sát thương hơn. */
+  vachDa: "vach-da-hoa-lu",
+  /** Phạm Cự Lạng: đứng kề chủ tướng hoặc giữ cổng, ô hẹp thì mạnh hơn cả công lẫn thủ. */
+  nghiaLon: "nghia-lon-truoc-danh-phan",
+  /** Lệnh chung của chương có `fire` (Ch.8 Phần II): cung nỏ đốt thuyền, lửa lan theo chiều gió. */
+  hoaCong: "hoa-cong",
 } as const;
 
 export const SKILL_NUM = {
@@ -30,85 +50,93 @@ export const SKILL_NUM = {
   canQuetDamage: 2,
   dongDichReduce: 1,
   quayGiaoMorale: 60,
+  truCotReduce: 1,
+  truCotMorale: 2,
+  conTruongDamage: 2,
+  nghiaPhuMorale: 3,
+  thanVeReduce: 2,
+  thapDaoBonus: 2,
+  vachDaReduce: 2,
+  nghiaLonBonus: 1,
 } as const;
 
-export const has = (u: UnitState, skill: string): boolean =>
-  !!u.skills?.includes(skill);
+/** Đồng đội mà kỹ năng cần đứng kề (theo id đặt quân). */
+const PARTNER: Record<string, string> = { [SKILL.conTruong]: "dinh-bo-linh" };
 
-const living = (units: readonly UnitState[]) =>
-  units.filter((u) => u.hp > 0 && !u.gone);
+export const has = (u: UnitState, skill: string): boolean => !!u.skills?.includes(skill);
+
+const living = (units: readonly UnitState[]) => units.filter((u) => u.hp > 0 && !u.gone);
+const adjacentAllies = (units: readonly UnitState[], u: UnitState, at: Pos = u.pos) =>
+  living(units).filter((o) => o.id !== u.id && o.faction === u.faction && !o.structure && manhattan(o.pos, at) === 1);
+
+/** Trạng thái trận mà kỹ năng cần đọc. */
+export interface SkillView {
+  grid: Grid;
+  set: RuleSet;
+  units: readonly UnitState[];
+  morale: Record<Faction, number>;
+  supplyPenalty: Record<Faction, number>;
+}
+
+const tagsAt = (v: SkillView, p: Pos) => terrainAt(v.grid, v.set, p[0], p[1]);
+
+/** Lê Hoàn mạnh lên khi phe mình chưa ở thế cao (Sĩ khí dưới mức `high`) hoặc đang thiếu lương. */
+function thapDaoActive(v: SkillView, u: UnitState): boolean {
+  return v.morale[u.faction] < v.set.rules.morale.high || v.supplyPenalty[u.faction] > 0;
+}
+
+/** Phạm Cự Lạng: đứng kề chủ tướng (lord hoặc đơn vị được bảo vệ) hoặc đứng ở cổng, ô hẹp. */
+function nghiaLonActive(v: SkillView, u: UnitState, at: Pos): boolean {
+  const t = tagsAt(v, at);
+  if (t.id === "gate" || t.tags.includes("narrow")) return true;
+  return adjacentAllies(v.units, u, at).some((o) => o.archetypes.includes("lord") || o.isProtected);
+}
 
 /** Sát thương cộng thêm khi `me` (đứng ở `myPos`) đánh `foe`. `initiating`: `me` là bên mở giao tranh. */
-export function skillDamageBonus(
-  grid: Grid,
-  set: RuleSet,
-  me: UnitState,
-  myPos: Pos,
-  foe: UnitState,
-  initiating: boolean,
-): number {
+export function skillDamageBonus(v: SkillView, me: UnitState, myPos: Pos, foe: UnitState, initiating: boolean): number {
   let b = 0;
-  if (
-    initiating &&
-    has(me, SKILL.hoanChau) &&
-    terrainAt(grid, set, myPos[0], myPos[1]).tags.includes("high-ground")
-  )
-    b += SKILL_NUM.hoanChauDamage;
-  if (
-    has(me, SKILL.canQuet) &&
-    (foe.moveType === "boat-light" || foe.weapon.type === "boat-transport")
-  )
-    b += SKILL_NUM.canQuetDamage;
+  if (initiating && has(me, SKILL.hoanChau) && tagsAt(v, myPos).tags.includes("high-ground")) b += SKILL_NUM.hoanChauDamage;
+  if (has(me, SKILL.canQuet) && (foe.moveType === "boat-light" || foe.weapon.type === "boat-transport")) b += SKILL_NUM.canQuetDamage;
+  if (has(me, SKILL.conTruong) && adjacentAllies(v.units, me, myPos).some((o) => o.id === PARTNER[SKILL.conTruong])) b += SKILL_NUM.conTruongDamage;
+  if (has(me, SKILL.thapDao) && thapDaoActive(v, me)) b += SKILL_NUM.thapDaoBonus;
+  if (has(me, SKILL.nghiaLon) && nghiaLonActive(v, me, myPos)) b += SKILL_NUM.nghiaLonBonus;
   return b;
 }
 
 /** Sát thương giảm cho `defender` đứng ở `defPos` (không gồm Hiệu lệnh và Support). */
-export function skillReduction(
-  grid: Grid,
-  set: RuleSet,
-  units: readonly UnitState[],
-  defender: UnitState,
-  defPos: Pos,
-): number {
+export function skillReduction(v: SkillView, defender: UnitState, defPos: Pos): number {
   let r = 0;
-  if (
-    has(defender, SKILL.giuThanh) &&
-    terrainAt(grid, set, defPos[0], defPos[1]).tags.includes("fortification")
-  )
-    r += SKILL_NUM.giuThanhReduce;
-  const heir = living(units).some(
-    (u) =>
-      u.id !== defender.id &&
-      u.faction === defender.faction &&
-      has(u, SKILL.dongDich) &&
-      manhattan(u.pos, defPos) === 1,
-  );
+  const t = tagsAt(v, defPos);
+  if (has(defender, SKILL.giuThanh) && t.tags.includes("fortification")) r += SKILL_NUM.giuThanhReduce;
+  if (has(defender, SKILL.truCot) && t.tags.includes("fortification")) r += SKILL_NUM.truCotReduce;
+  if (has(defender, SKILL.vachDa) && (t.id === "mountain" || t.id === "swamp" || t.id === "cliff" || t.id === "cave")) r += SKILL_NUM.vachDaReduce;
+  if (has(defender, SKILL.thanVe) && adjacentAllies(v.units, defender, defPos).some((o) => o.archetypes.includes("lord"))) r += SKILL_NUM.thanVeReduce;
+  if (has(defender, SKILL.thapDao) && thapDaoActive(v, defender)) r += SKILL_NUM.thapDaoBonus;
+  if (has(defender, SKILL.nghiaLon) && nghiaLonActive(v, defender, defPos)) r += SKILL_NUM.nghiaLonBonus;
+  const heir = living(v.units).some((u) => u.id !== defender.id && u.faction === defender.faction && has(u, SKILL.dongDich) && manhattan(u.pos, defPos) === 1);
   if (heir) r += SKILL_NUM.dongDichReduce;
   return r;
 }
 
 /** Đơn vị được Phạm Lệnh Công che (đứng kề ông, không phải chính ông): địch không nhắm tới được. */
 export function isShielded(units: readonly UnitState[], u: UnitState): boolean {
-  return living(units).some(
-    (p) =>
-      p.id !== u.id &&
-      p.faction === u.faction &&
-      has(p, SKILL.cheCho) &&
-      manhattan(p.pos, u.pos) === 1,
-  );
+  return living(units).some((p) => p.id !== u.id && p.faction === u.faction && has(p, SKILL.cheCho) && manhattan(p.pos, u.pos) === 1);
 }
 
 /** Lương thảo bớt đi mỗi lượt nhờ Quân Hoan Châu: mỗi đồng minh đứng kề Đinh Công Trứ bớt 1. */
-export function supplyRelief(
-  units: readonly UnitState[],
-  faction: UnitState["faction"],
-): number {
+export function supplyRelief(units: readonly UnitState[], faction: Faction): number {
   const mine = living(units).filter((u) => u.faction === faction);
   let n = 0;
-  for (const c of mine.filter((u) => has(u, SKILL.hoanChau)))
-    n +=
-      mine.filter(
-        (u) => u.id !== c.id && !u.structure && manhattan(u.pos, c.pos) === 1,
-      ).length * SKILL_NUM.hoanChauSupplyRelief;
+  for (const c of mine.filter((u) => has(u, SKILL.hoanChau))) n += adjacentAllies(units, c).length * SKILL_NUM.hoanChauSupplyRelief;
   return n;
+}
+
+/** Sĩ khí cộng đầu lượt nhờ kỹ năng (Trụ cột triều cương, Nghĩa phụ). Trả về [id người dùng, id kỹ năng, số cộng]. */
+export function turnStartMorale(units: readonly UnitState[], faction: Faction, morale: number, start: number): [string, string, number][] {
+  const out: [string, string, number][] = [];
+  for (const u of living(units).filter((x) => x.faction === faction)) {
+    if (has(u, SKILL.truCot) && adjacentAllies(units, u).length > 0) out.push([u.id, SKILL.truCot, SKILL_NUM.truCotMorale]);
+    if (has(u, SKILL.nghiaPhu) && morale < start) out.push([u.id, SKILL.nghiaPhu, SKILL_NUM.nghiaPhuMorale]);
+  }
+  return out;
 }

@@ -9,16 +9,40 @@ import BattleScreen, { type BattleResult } from "@/components/battle/BattleScree
 import { DifficultySelect, Library, Prep, Report, type RosterRow, type SlotRow } from "@/components/game/Camp";
 import { DIFFICULTY_LABEL } from "@/components/labels";
 import Dialogue from "@/components/story/Dialogue";
-import { applyPromotion, availableConversations, equip, rankUp, repair, settleVictory, type ConversationRef, type Progress, type RosterEntry, type VictoryReport } from "@/core/progress/campaign";
+import {
+  applyPromotion,
+  availableConversations,
+  equip,
+  heirloomStat,
+  inheritHeirloom,
+  rankUp,
+  repair,
+  settleVictory,
+  type ConversationRef,
+  type Progress,
+  type RosterEntry,
+  type VictoryReport,
+} from "@/core/progress/campaign";
 import { promotedStats, promotionTarget } from "@/core/progress/classes";
 import type { Difficulty } from "@/core/types";
-import { benchFor, canStandAt, chapterUnlocked, CHAPTERS, classById, fixedWeaponIds, LIBRARY, loadChapter, openSlots, placementUnitId, rewardsFor, sceneById, supportPair, SUPPORTS, unitDef } from "@/data/chapters";
+import { STAT_LABEL } from "@/components/labels";
+import { benchFor, canStandAt, chaptersOf, chapterUnlocked, CHAPTERS, classById, partInfo, PARTS, partUnlocked, fixedWeaponIds, LIBRARY, loadChapter, openSlots, placementUnitId, rewardsFor, sceneById, supportPair, SUPPORTS, unitDef } from "@/data/chapters";
 import { RULESET, weapon } from "@/data/rules";
 import type { StoryScene } from "@/data/schema";
 import { clearSave, cleanName, loadSave, NAME_MAX, newSave, recordClear, writeSave, type SaveData } from "@/lib/save";
 
-const PART = 1;
-const PART_NAME = "Nhà Ngô";
+/** Phần mới nhất đã mở trong bản lưu. */
+const latestPart = (s: SaveData | null): number => (s ? Math.max(...PARTS.filter((p) => partUnlocked(p.part, s.cleared)).map((p) => p.part)) : 1);
+
+/** Lời dẫn đầu phần mới: sách sang đời sau, kèm báu vật gia truyền nếu quân sư đời trước đã ra trận. */
+function heirloomNote(save: SaveData, part: number): string | undefined {
+  if (part <= 1) return undefined;
+  const prev = save.progress.roster[partInfo(part - 1).avatar];
+  const head = `Cuốn Sơn Hà Lục sang tay người đời sau của dòng họ, vẫn mang tên ${save.playerName}.`;
+  if (!prev) return head;
+  const stat = heirloomStat(prev.stats);
+  return `${head} Kèm theo sách là báu vật gia truyền của đời trước: quân sư mới nhận thêm +1 ${STAT_LABEL[stat]}.`;
+}
 
 type Screen =
   | { k: "loading" }
@@ -48,6 +72,7 @@ export default function GameFlow() {
   const [save, setSave] = useState<SaveData | null>(null);
   const [screen, setScreen] = useState<Screen>({ k: "loading" });
   const [deploy, setDeploy] = useState<Record<string, string>>({});
+  const [part, setPart] = useState(1);
 
   useEffect(() => {
     // localStorage chỉ có ở trình duyệt nên đọc sau khi gắn.
@@ -62,8 +87,11 @@ export default function GameFlow() {
     else clearSave();
   };
 
-  const difficulty: Difficulty = save?.difficulty[String(PART)] ?? "normal";
-  const toPart = (s: SaveData | null) => setScreen(s?.difficulty[String(PART)] ? { k: "chapters" } : { k: "difficulty" });
+  const difficulty: Difficulty = save?.difficulty[String(part)] ?? "normal";
+  const toPart = (s: SaveData | null, p = latestPart(s)) => {
+    setPart(p);
+    setScreen(s?.difficulty[String(p)] ? { k: "chapters" } : { k: "difficulty" });
+  };
 
   const startChapter = (id: string) => {
     setDeploy({});
@@ -71,7 +99,7 @@ export default function GameFlow() {
     setScreen(pre && sceneById(pre) ? { k: "pre", id } : { k: "prep", id });
   };
 
-  const available = (n: number) => (save ? availableConversations(RULESET.rules, SUPPORTS[PART] ?? [], save.progress, n) : []);
+  const available = (n: number) => (save ? availableConversations(RULESET.rules, SUPPORTS[part] ?? [], save.progress, n) : []);
 
   switch (screen.k) {
     case "loading":
@@ -93,17 +121,29 @@ export default function GameFlow() {
     case "difficulty":
       return (
         <DifficultySelect
-          part={PART}
-          partName={PART_NAME}
+          part={part}
+          partName={partInfo(part).name}
+          note={heirloomNote(save!, part)}
           onBack={() => setScreen({ k: "title" })}
           onPick={(d) => {
-            update({ ...save!, difficulty: { ...save!.difficulty, [String(PART)]: d } });
+            const progress = part > 1 ? inheritHeirloom(save!.progress, part, partInfo(part - 1).avatar) : save!.progress;
+            update({ ...save!, progress, difficulty: { ...save!.difficulty, [String(part)]: d } });
             setScreen({ k: "chapters" });
           }}
         />
       );
     case "chapters":
-      return <ChapterSelect save={save!} difficulty={difficulty} onPick={startChapter} onLibrary={() => setScreen({ k: "library" })} onBack={() => setScreen({ k: "title" })} />;
+      return (
+        <ChapterSelect
+          save={save!}
+          part={part}
+          difficulty={difficulty}
+          onPart={(p) => toPart(save, p)}
+          onPick={startChapter}
+          onLibrary={() => setScreen({ k: "library" })}
+          onBack={() => setScreen({ k: "title" })}
+        />
+      );
     case "library":
       return <Library pages={LIBRARY.filter((p) => save!.cleared[p.chapterId])} onBack={() => setScreen({ k: "chapters" })} />;
     case "pre":
@@ -304,8 +344,8 @@ function Title({ save, onContinue, onNew }: { save: SaveData | null; onContinue:
     <main className="mx-auto flex min-h-dvh max-w-xl flex-col justify-center gap-8 px-6 py-12 text-center">
       <div className="space-y-3">
         <h1 className="text-5xl font-bold text-son sm:text-6xl">Sơn Hà Lục</h1>
-        <p className="text-lg">Phần I · Nhà Ngô · 938</p>
-        <p className="text-sm text-dam">Bản chơi thử: đủ 12 chương của Phần I (938–951).</p>
+        <p className="text-lg">Bảy phần sử Việt, từ Bạch Đằng 938</p>
+        <p className="text-sm text-dam">Bản chơi thử: đủ 12 chương Phần I (938–951) và các chương đầu Phần II (966–982).</p>
       </div>
       <div className="flex flex-col items-center gap-3">
         {save && (
@@ -378,27 +418,44 @@ function NameForm({ initial, onSubmit, onBack }: { initial: string; onSubmit: (n
 
 function ChapterSelect({
   save,
+  part,
   difficulty,
+  onPart,
   onPick,
   onLibrary,
   onBack,
 }: {
   save: SaveData;
+  part: number;
   difficulty: Difficulty;
+  onPart: (part: number) => void;
   onPick: (id: string) => void;
   onLibrary: () => void;
   onBack: () => void;
 }) {
+  const info = partInfo(part);
+  const parts = PARTS.filter((p) => partUnlocked(p.part, save.cleared));
   return (
     <main className="mx-auto flex min-h-dvh max-w-2xl flex-col gap-6 px-5 py-8">
-      <header className="flex items-baseline justify-between gap-2">
-        <h1 className="text-3xl font-bold text-son">Phần I · Nhà Ngô</h1>
+      <header className="flex flex-wrap items-baseline justify-between gap-2">
+        <h1 className="text-3xl font-bold text-son">
+          Phần {info.roman} · {info.name}
+        </h1>
         <span className="text-sm text-dam">
           Quân sư {save.playerName} · Độ khó {DIFFICULTY_LABEL[difficulty].name}
         </span>
       </header>
+      {parts.length > 1 && (
+        <nav className="flex flex-wrap gap-2" aria-label="Phần">
+          {parts.map((p) => (
+            <button key={p.part} className={p.part === part ? "btn" : "btn-ghost"} aria-current={p.part === part ? "page" : undefined} onClick={() => onPart(p.part)} data-testid={`part-${p.part}`}>
+              Phần {p.roman} · {p.years}
+            </button>
+          ))}
+        </nav>
+      )}
       <ol className="flex flex-col gap-3" aria-label="Chương">
-        {CHAPTERS.map((c) => {
+        {chaptersOf(part).map((c) => {
           const rec = save.cleared[c.id];
           const open = chapterUnlocked(c.id, save.cleared);
           const total = 1 + c.objectives.secondary.length + c.objectives.character.length + c.objectives.mastery.length;

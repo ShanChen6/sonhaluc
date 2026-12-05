@@ -56,6 +56,8 @@ const TERRAIN_COLOR: Record<string, number> = {
   palace: 0xc9a46e,
   cliff: 0x5f5a52,
   "citadel-wall": 0x6b5444,
+  reeds: 0xc9c08a,
+  bridge: 0x9a7b4f,
 };
 const INK = 0x1f1a14;
 const PLAYER = 0x2b4a6f;

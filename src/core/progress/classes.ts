@@ -5,7 +5,7 @@ import type { Stats, WeaponType } from "../types";
 export interface ClassDef {
   id: string;
   name: string;
-  tier: 1 | 2;
+  tier: 1 | 2 | 3;
   weaponTypes: WeaponType[];
   promotesTo?: { classId: string; minLevel: number; /** "cleared:<id chương>" */ requires?: string };
   /** Chỉ số cộng thêm khi thăng lên binh chủng này. */
