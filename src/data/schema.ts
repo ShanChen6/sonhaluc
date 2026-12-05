@@ -161,6 +161,8 @@ export const chapterSchema = z
     practice: z.boolean().optional(),
     /** Hỏa công: sát thương mỗi thuyền bén lửa, chiều gió theo lượt. */
     fire: z.object({ damage: z.number().int().positive(), winds: z.array(z.enum(["n", "s", "e", "w"])).min(1) }).strict().optional(),
+    /** Cặp Đối thoại (lệnh `talk`): id ô đặt quân của người nói và của mục tiêu. */
+    talks: z.array(z.object({ by: z.string(), target: z.string(), tag: z.string().optional(), join: z.boolean().optional(), scene: z.string().optional() }).strict()).optional(),
     items: z.array(z.object({ id: z.string(), tag: z.string(), name: z.string(), at: pos, supply: z.number().int().nonnegative().optional() }).strict()),
     objectives: z.object({ primary: objective, secondary: z.array(objective), character: z.array(objective), mastery: z.array(objective) }).strict(),
     hints: z.array(z.string()),

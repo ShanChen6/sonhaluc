@@ -160,6 +160,11 @@ Mã ở `src/core/skills/skills.ts`; mọi số là số tạm. Kỹ năng bị 
 
 Lệnh kỹ năng là `{ kind: "skill", skill: "recruit", targetId }` trong `act`; số lần đã dùng lưu ở bộ đếm `used:<id kỹ năng>`. (*Ghi vào sử sách* của quân sư đã bỏ ngày 05/12/2026.)
 
+Lệnh mới cho thiết kế 10 phần (05/12/2026):
+
+- **Đối thoại** `{ kind: "skill", skill: "talk", targetId }`: chỉ cặp chương khai báo trong `talks` (`by`, `target`, `tag?`, `join?`, `scene?`), người nói đứng kề mục tiêu địch. Mục tiêu và mọi địch cùng `tag` sang phe ta, đã hành động lượt này; quân tạm trừ khi `join`. Chiếu `scene` nếu có, cộng bộ đếm `talk:<target>` và `talked`.
+- **An Dân** (Dương Như Ngọc, kỹ năng `an-dan`) `{ kind: "skill", skill: "heal", targetId }`: hồi `SKILL_NUM.anDanHeal` (8, số tạm) HP cho một đồng minh bị thương đứng kề, không quá HP tối đa. Dùng mỗi lượt; cộng bộ đếm `healed`.
+
 ## Ghi chú triển khai: kỹ năng riêng Phần II (M5, 05/12/2026)
 
 Cùng cách làm với Phần I; mọi số là số tạm.

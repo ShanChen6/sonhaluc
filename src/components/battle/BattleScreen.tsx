@@ -51,6 +51,8 @@ type Mode =
 const SKILL_BUTTON: Record<SkillAction, { label: string; hint: string }> = {
   recruit: { label: "Chiêu dụ", hint: "Chạm vào một đơn vị địch đứng kề có viền đỏ để chiêu dụ về phe ta." },
   fire: { label: "Hỏa công", hint: "Chạm vào một thuyền địch có viền đỏ để bắn tên lửa; lửa lan sang thuyền đứng xuôi chiều gió." },
+  talk: { label: "Đối thoại", hint: "Chạm vào người đứng kề có viền đỏ để nói chuyện, chiêu hàng về phe ta." },
+  heal: { label: "An Dân", hint: "Chạm vào một đồng minh bị thương đứng kề có viền đỏ để hồi HP." },
 };
 const WIND_LABEL: Record<Wind, string> = { n: "bắc", s: "nam", e: "đông", w: "tây" };
 
@@ -138,6 +140,8 @@ function describe(e: BattleEvent, s: BattleState): string | null {
           return `${name(e.unitId)} phát Hiệu lệnh Bạch Đằng: sĩ khí +5`;
         case SKILL.quayGiao:
           return `${name(e.unitId)} dùng Quay giáo Từ Liêm`;
+        case SKILL.anDan:
+          return `${name(e.unitId)} dùng An Dân`;
         case SKILL.vanThang:
           return `${name(e.unitId)} thêm một trận thắng: sĩ khí tăng`;
         case SKILL.truCot:
@@ -440,7 +444,7 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
                 Đánh
               </button>
             )}
-            {(["recruit", "fire"] as const)
+            {(["talk", "heal", "recruit", "fire"] as const)
               .filter((k) => skillTargets(setup, state, selected, cmdPos, k).length > 0)
               .map((k) => (
                 <button key={k} className="btn" data-testid={`skill-${k}`} onClick={() => setMode({ k: "skill", id: selected.id, to: cmdPos, skill: k })}>

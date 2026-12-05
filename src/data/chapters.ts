@@ -279,6 +279,7 @@ export function loadChapter(id: string, opts: LoadOptions = {}): LoadedChapter {
     ...(def.vision ? { vision: def.vision } : {}),
     ...(def.practice ? { practice: true } : {}),
     ...(def.fire ? { fire: def.fire } : {}),
+    ...(def.talks ? { talks: def.talks } : {}),
     ...(opts.expHeir ? { expHeir: opts.expHeir } : {}),
   };
   const cleared = opts.cleared ?? {};

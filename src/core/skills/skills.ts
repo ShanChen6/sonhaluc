@@ -39,6 +39,9 @@ export const SKILL = {
   nghiaLon: "nghia-lon-truoc-danh-phan",
   /** Lệnh chung của chương có `fire` (Ch.8 Phần II): cung nỏ đốt thuyền, lửa lan theo chiều gió. */
   hoaCong: "hoa-cong",
+  // Phần 1 (thiết kế 10 phần)
+  /** Dương Như Ngọc: hồi HP cho một đồng minh đứng kề (lệnh chủ động, dùng mỗi lượt). */
+  anDan: "an-dan",
 } as const;
 
 export const SKILL_NUM = {
@@ -56,6 +59,7 @@ export const SKILL_NUM = {
   thapDaoBonus: 2,
   vachDaReduce: 2,
   nghiaLonBonus: 1,
+  anDanHeal: 8,
 } as const;
 
 /** Đồng đội mà kỹ năng cần đứng kề (theo id đặt quân). */

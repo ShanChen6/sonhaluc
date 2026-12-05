@@ -48,6 +48,7 @@ export interface BattleSetup {
   fire?: FireRule;
   /** Người nhận EXP phụ: EXP mà quân đồng hành (`transient`, không ở lại đội hình) kiếm được trong trận chuyển cho đơn vị này. */
   expHeir?: string;
+  talks?: TalkDef[];
   /** Di sản Biên niên: % EXP cộng thêm cho phe ta (0 nếu thiếu). */
   expBonus?: number;
 }
@@ -109,7 +110,20 @@ export interface BattleState {
 }
 
 /** `skill`: kỹ năng chủ động. `recruit` = Chiêu dụ (Ngô Xương Văn), `fire` = Hỏa công. */
-export type SkillAction = "recruit" | "fire";
+/** `talk`: Đối thoại theo cặp chương khai báo (`BattleSetup.talks`). `heal`: An Dân. */
+export type SkillAction = "recruit" | "fire" | "talk" | "heal";
+
+/** Cặp Đối thoại của chương: `by` đứng kề `target` thì mục tiêu (và quân cùng `tag`) theo về phe người nói. */
+export interface TalkDef {
+  by: string;
+  target: string;
+  /** Đơn vị địch cùng thẻ này đổi phe theo. */
+  tag?: string;
+  /** Vào đội hình lâu dài (mặc định là quân tạm, không ghi vào đội hình). */
+  join?: boolean;
+  /** Cảnh chiếu khi đối thoại. */
+  scene?: string;
+}
 export type Action = { kind: "wait" } | { kind: "attack"; targetId: string } | { kind: "skill"; skill: SkillAction; targetId: string };
 
 export type Command =
@@ -324,11 +338,26 @@ function onDefeated(setup: BattleSetup, s: BattleState, dead: UnitState, events:
 }
 
 /** Kiểm tra kỹ năng chủ động. `to`: ô người dùng đứng sau khi đi. */
-const SKILL_OF: Record<SkillAction, string> = { recruit: SKILL.quayGiao, fire: SKILL.hoaCong };
+const SKILL_OF: Record<SkillAction, string> = { recruit: SKILL.quayGiao, fire: SKILL.hoaCong, talk: "talk", heal: SKILL.anDan };
 const usedKey = (u: UnitState, skill: SkillAction) => (skill === "fire" ? `used:${SKILL.hoaCong}:${u.id}` : `used:${SKILL_OF[skill]}`);
 const isBoat = (u: UnitState) => u.moveType === "boat-light" || u.moveType === "boat-heavy";
 
+const talkOf = (setup: BattleSetup, u: UnitState, target: UnitState) => setup.talks?.find((t) => t.by === u.id && t.target === target.id);
+
 function checkSkill(setup: BattleSetup, s: BattleState, u: UnitState, to: Pos, skill: SkillAction, target: UnitState): void {
+  if (skill === "talk") {
+    if (target.hp <= 0 || target.gone || target.faction === u.faction) throw new CommandError("Mục tiêu không hợp lệ");
+    if (!talkOf(setup, u, target)) throw new CommandError(`${u.name} không có gì để nói với ${target.name}`);
+    if (manhattan(to, target.pos) !== 1) throw new CommandError("Phải đứng kề mục tiêu");
+    return;
+  }
+  if (skill === "heal") {
+    if (!has(u, SKILL.anDan)) throw new CommandError(`${u.name} không có kỹ năng này`);
+    if (target.hp <= 0 || target.gone || target.faction !== u.faction || target.id === u.id || target.structure) throw new CommandError("Mục tiêu không hợp lệ");
+    if (target.hp >= target.stats.hp) throw new CommandError(`${target.name} không bị thương`);
+    if (manhattan(to, target.pos) !== 1) throw new CommandError("Phải đứng kề mục tiêu");
+    return;
+  }
   if (s.counters[usedKey(u, skill)]) throw new CommandError("Kỹ năng này đã dùng trong trận");
   if (target.hp <= 0 || target.gone) throw new CommandError("Mục tiêu không hợp lệ");
   if (skill === "fire") {
@@ -361,6 +390,26 @@ export function skillTargets(setup: BattleSetup, s: BattleState, u: UnitState, t
 
 function runSkill(setup: BattleSetup, s: BattleState, u: UnitState, skill: SkillAction, target: UnitState, events: BattleEvent[]): void {
   const id = SKILL_OF[skill];
+  if (skill === "heal") {
+    const amount = Math.min(SKILL_NUM.anDanHeal, target.stats.hp - target.hp);
+    target.hp += amount;
+    events.push({ type: "skill", unitId: u.id, skill: id });
+    events.push({ type: "heal", unitId: target.id, amount });
+    bump(s, "healed", amount);
+    return;
+  }
+  if (skill === "talk") {
+    const t = talkOf(setup, u, target)!;
+    if (t.scene) events.push({ type: "scene", id: t.scene });
+    const group = alive(s, target.faction).filter((x) => x.id === target.id || (t.tag && x.tag === t.tag));
+    for (const x of group) {
+      Object.assign(x, { faction: u.faction, acted: true, transient: x.id === target.id ? !t.join : true, triggered: true, behavior: undefined, guardArea: undefined });
+    }
+    bump(s, `talk:${target.id}`);
+    bump(s, "talked");
+    events.push({ type: "switch", unitIds: group.map((x) => x.id), faction: u.faction });
+    return;
+  }
   bump(s, usedKey(u, skill));
   if (skill === "fire") {
     // Lửa bén thuyền trúng tên rồi lan sang thuyền địch đứng ngay xuôi chiều gió, nối tiếp nhau.

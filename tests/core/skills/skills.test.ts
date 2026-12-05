@@ -225,4 +225,48 @@ describe("kỹ năng riêng Phần I", () => {
     );
   });
 
+  it("Đối thoại: chỉ cặp chương khai báo, phải đứng kề; mục tiêu và quân cùng thẻ theo về phe ta", () => {
+    const setup: BattleSetup = { ...open, talks: [{ by: "nq", target: "chief", tag: "ban", scene: "p1-ch04-tu-truong" }] };
+    const units: Units = [
+      mkUnit("nq", "player", [0, 0]),
+      mkUnit("other", "player", [4, 0]),
+      mkUnit("chief", "enemy", [1, 0], { behavior: "hold", tag: "ban" }),
+      mkUnit("guard", "enemy", [3, 3], { behavior: "hold", tag: "ban" }),
+      mkUnit("foe", "enemy", [4, 4], { behavior: "hold" }),
+    ];
+    const s0 = battle(setup, units);
+    assert.throws(() => applyCommand(setup, s0, { type: "act", unitId: "other", to: [4, 0], action: { kind: "skill", skill: "talk", targetId: "chief" } }), /không có gì để nói/);
+    assert.throws(() => applyCommand(setup, s0, { type: "act", unitId: "nq", to: [0, 1], action: { kind: "skill", skill: "talk", targetId: "chief" } }), /đứng kề/);
+    const r = applyCommand(setup, s0, { type: "act", unitId: "nq", to: [0, 0], action: { kind: "skill", skill: "talk", targetId: "chief" } });
+    assert.ok(r.events.some((e) => e.type === "scene" && e.id === "p1-ch04-tu-truong"));
+    assert.equal(unitById(r.state, "chief").faction, "player");
+    assert.equal(unitById(r.state, "guard").faction, "player");
+    assert.equal(unitById(r.state, "foe").faction, "enemy");
+    assert.equal(unitById(r.state, "chief").transient, true);
+    assert.equal(r.state.counters["talk:chief"], 1);
+  });
+
+  it("Đối thoại với `join`: người được chiêu hàng vào đội hình lâu dài", () => {
+    const setup: BattleSetup = { ...open, talks: [{ by: "nq", target: "to", join: true }] };
+    const s0 = battle(setup, [mkUnit("nq", "player", [0, 0]), mkUnit("to", "enemy", [1, 0], { behavior: "hold" }), mkUnit("foe", "enemy", [4, 4], { behavior: "hold" })]);
+    const r = applyCommand(setup, s0, { type: "act", unitId: "nq", to: [0, 0], action: { kind: "skill", skill: "talk", targetId: "to" } });
+    assert.equal(unitById(r.state, "to").transient, false);
+  });
+
+  it("An Dân: hồi HP đồng minh bị thương đứng kề, không quá HP tối đa", () => {
+    const units: Units = [
+      mkUnit("ngoc", "player", [0, 0], { skills: [SKILL.anDan] }),
+      mkUnit("hurt", "player", [1, 0], { hp: 5 }),
+      mkUnit("full", "player", [0, 1]),
+      mkUnit("foe", "enemy", [4, 4], { behavior: "hold" }),
+    ];
+    const s0 = battle(open, units);
+    assert.throws(() => applyCommand(open, s0, { type: "act", unitId: "ngoc", to: [0, 0], action: { kind: "skill", skill: "heal", targetId: "full" } }), /không bị thương/);
+    assert.throws(() => applyCommand(open, s0, { type: "act", unitId: "hurt", to: [1, 0], action: { kind: "skill", skill: "heal", targetId: "ngoc" } }), /không có kỹ năng/);
+    const r = applyCommand(open, s0, { type: "act", unitId: "ngoc", to: [0, 0], action: { kind: "skill", skill: "heal", targetId: "hurt" } });
+    assert.equal(unitById(r.state, "hurt").hp, 13);
+    const max = unitById(r.state, "hurt").stats.hp;
+    const s1 = { ...s0, units: s0.units.map((u) => (u.id === "hurt" ? { ...u, hp: max - 2 } : u)) };
+    assert.equal(unitById(applyCommand(open, s1, { type: "act", unitId: "ngoc", to: [0, 0], action: { kind: "skill", skill: "heal", targetId: "hurt" } }).state, "hurt").hp, max);
+  });
 });
