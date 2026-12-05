@@ -373,6 +373,15 @@ function pierce(s: BattleState, u: UnitState, target: UnitState, events: BattleE
   bump(s, SKILL.hoanhSoc);
 }
 
+/** Hỏa Lôi Xung Thiên: mọi địch đứng sát bốn phía mục tiêu (trừ người đánh) mất HP (còn ít nhất 1). */
+function crossBlast(s: BattleState, u: UnitState, target: UnitState, events: BattleEvent[]): void {
+  const hit = alive(s).filter((o) => o.faction !== u.faction && o.id !== target.id && !o.structure && manhattan(o.pos, target.pos) === 1);
+  if (!hit.length) return;
+  for (const o of hit) o.hp = Math.max(1, o.hp - SKILL_NUM.hoaLoiDamage);
+  events.push({ type: "skill", unitId: u.id, skill: SKILL.hoaLoi });
+  bump(s, SKILL.hoaLoi);
+}
+
 const talkOf = (setup: BattleSetup, u: UnitState, target: UnitState) => setup.talks?.find((t) => t.by === u.id && t.target === target.id);
 
 function checkSkill(setup: BattleSetup, s: BattleState, u: UnitState, to: Pos, skill: SkillAction, target: UnitState): void {
@@ -896,6 +905,7 @@ export function applyCommand(setup: BattleSetup, prev: BattleState, cmd: Command
       if (u.hp <= 0) onDefeated(setup, s, u, events, target);
       else {
         if (has(u, SKILL.hoanhSoc)) pierce(s, u, target, events);
+        if (has(u, SKILL.hoaLoi)) crossBlast(s, u, target, events);
         if (target.hp > 0 && has(u, SKILL.baChu) && isBoat(target)) pushBack(setup, s, u, target, events, SKILL.baChu);
         else if (target.hp > 0 && has(u, SKILL.tuongBinh) && target.moveType === "cavalry") pushBack(setup, s, u, target, events, SKILL.tuongBinh);
       }

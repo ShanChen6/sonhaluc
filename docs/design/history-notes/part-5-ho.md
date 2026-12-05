@@ -44,3 +44,27 @@ Tiêu đề hội thoại Support B của trục Hồ Quý Ly ↔ Hồ Hán Thư
 
 ### Không định danh
 - Voi chiến, Quân Thánh Dực, tướng Minh ở Mộc Hoàn / Lỗi Giang / Điển Canh (Toàn thư không chép tên).
+
+## Phần 7 (thiết kế 10 phần): Trần Khát Chân 1377–1399
+
+Đối chiếu ngày 06/12/2026 với Toàn thư, Kỷ nhà Trần (Duệ Tông, Phế Đế, Thuận Tông, Thiếu Đế). Đặc tả ở [phan-7.md](../v10/phan-7.md).
+
+### Có ghi chép
+- 1377: Duệ Tông tử trận ở Đồ Bàn; tháng 6 quân Chiêm vào kinh thành. 1378: tháng 6 quân Chiêm theo sông Đại Hoàng vào kinh thành, Đỗ Tử Bình chống không nổi. 1380: tháng 2 Chiêm xúi người Tân Bình, Thuận Hóa cướp Nghệ An, Diễn Châu.
+- 1389: tháng 9 Nguyễn Kỵ ở Nông Cống tự xưng Lỗ Vương (không chép ai dẹp); tháng 10 Quý Ly thua ở Cổ Vô; tháng 11 Thượng hoàng sai Trần Khát Chân đem quân Long Tiệp chặn Chế Bồng Nga, đến Hoàng Giang ông thấy đất không đánh được, lui giữ sông Hải Triều; tháng 12 Phạm Sư Ôn nổi ở Quốc Oai, bị Hoàng Phụng Thế dẹp.
+- Ngày 23 tháng giêng 1390, Hải Triều: Ba Lậu Kê chỉ thuyền sơn xanh; các cây súng cùng bắn (chú thích bản dịch: hỏa súng), Chế Bồng Nga chết; Nguyên Diệu chém đầu chạy sang, bị Phạm Nhũ Lặc, Dương Ngang giết; Lê Khát Khiêm đem đầu về Bình Than; La Ngai rút quân. Khát Chân làm Long Tiệp phụng thần nội vệ thượng tướng quân, Vũ Tiết Quan nội hầu.
+- Khát Chân là dòng dõi Trần Bình Trọng (chú thích bản dịch), người Hà Lãng, Vĩnh Linh, ba đời làm thượng tướng quân.
+- 1397: xây thành An Tôn (Tây Đô); Hà Đức Lân bị giáng vì chê phép khai ruộng. Hà Đức Lân, Lương Nguyên Bưu là quan Hành khiển; Bưu người Tuyên Quang, tiên tổ làm phụ đạo đời Lý.
+- 1399: Quý Ly ép Thuận Tông đi tu rồi sai Phạm Khả Vĩnh giết. Hội thề Đốn Sơn: Quý Ly ngồi trên lầu nhà Khát Chân; Phạm Tổ Thu (cháu Khả Vĩnh) và thích khách Phạm Ngưu Tất định xông lên, Khát Chân trừng mắt ngăn. Hơn 370 người bị giết, trong đó có Trần Hãng, Khát Chân, Khả Vĩnh, Hà Đức Lân, Lương Nguyên Bưu, Ngưu Tất. Tháng 6 Hồ Nguyên Trừng làm Tư đồ.
+
+### Truyền thuyết, suy diễn, hư cấu
+- **Truyền thuyết:** Khát Chân lên núi Đốn Sơn gào ba tiếng (Toàn thư chép là "người đời truyền").
+- **Suy diễn:** Khát Chân ở các trận 1377, 1378, 1380 và dẹp Nguyễn Kỵ; Hà Đức Lân, Lương Nguyên Bưu, Ngưu Tất, Tổ Thu theo ông trước năm 1399.
+- **Hư cấu:** vây thành Nghệ An; Hồ Nguyên Trừng ở Hải Triều và Nông Cống; cuộc đưa Trần Nguyên Hãn ra khỏi Thanh Hóa, đưa mật thư, Danh Sách Thanh Trừng, trận mở đường ở Đốn Sơn; mối nối Nguyên Hãn với Khát Chân.
+
+### Đã sửa so với GDD
+- Ch.3 năm 1388 → 1380 (không có vây Nghệ An năm 1388; năm 1380 có cướp Nghệ An).
+- Ch.4 hộ tống Thượng hoàng → rút quân Long Tiệp (Thượng hoàng ở lại).
+- Ch.5 "bắt sống tiểu tướng Chiêm" thành nhiệm vụ phụ; nhiệm vụ chính là đón Ba Lậu Kê, đúng với Toàn thư.
+- Ch.7 Phạm Sư Ôn ở Nông Cống 1391 → Nguyễn Kỵ (Lỗ Vương), năm 1390 (suy diễn).
+- Ch.9 "đầu 1399" → mùa hạ 1399 (sau việc tháng 4).

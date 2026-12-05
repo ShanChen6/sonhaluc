@@ -82,6 +82,15 @@ export const SKILL = {
   phaCuong: "pha-cuong-dich",
   /** Trần Khánh Dư: mở giao tranh từ ô lau sậy thì địch không phản đòn được. */
   phucKich: "phuc-kich-duong-bien",
+  // Phần 7
+  /** Trần Khát Chân: đánh xong mà còn đứng thì mọi địch đứng sát bốn phía mục tiêu mất HP (còn ít nhất 1). */
+  hoaLoi: "hoa-loi-xung-thien",
+  /** Trần Khát Chân: còn nửa HP trở xuống thì gây thêm và nhận ít sát thương hơn. */
+  khiTiet: "khi-tiet-don-son",
+  /** Phạm Ngưu Tất, Phạm Tổ Thu: đứng kề Trần Khát Chân thì ông nhận ít sát thương hơn. */
+  songVe: "song-ve",
+  /** Hồ Nguyên Trừng: đánh công trình hoặc thuyền lớn gây thêm sát thương. */
+  thanCo: "than-co-phao",
 } as const;
 
 export const SKILL_NUM = {
@@ -116,10 +125,16 @@ export const SKILL_NUM = {
   hoanhSocDamage: 3,
   chieuVanDamage: 2,
   phaCuongDamage: 2,
+  hoaLoiDamage: 2,
+  khiTietBonus: 2,
+  songVeReduce: 2,
+  thanCoDamage: 3,
 } as const;
 
 /** Đồng đội mà kỹ năng cần đứng kề (theo id đặt quân). */
 const PARTNER: Record<string, string> = { [SKILL.conTruong]: "dinh-bo-linh", [SKILL.songKiem]: "tran-hung-dao" };
+/** Người mà Song Vệ che (theo id đặt quân). */
+const SONG_VE_LORD = "tran-khat-chan";
 /** Cặp Phiên thần biên giới (theo id đặt quân). */
 const PHIEN_THAN: Record<string, string> = { "hoang-kim-man": "luu-ky", "luu-ky": "hoang-kim-man" };
 const HIGH = new Set(["hill", "mountain"]);
@@ -140,6 +155,9 @@ export interface SkillView {
 }
 
 const tagsAt = (v: SkillView, p: Pos) => terrainAt(v.grid, v.set, p[0], p[1]);
+
+/** Khí Tiết Đốn Sơn: còn nửa HP trở xuống. */
+const khiTietActive = (u: UnitState): boolean => has(u, SKILL.khiTiet) && u.hp * 2 <= u.stats.hp;
 
 /** Lê Hoàn mạnh lên khi phe mình chưa ở thế cao (Sĩ khí dưới mức `high`) hoặc đang thiếu lương. */
 function thapDaoActive(v: SkillView, u: UnitState): boolean {
@@ -170,6 +188,8 @@ export function skillDamageBonus(v: SkillView, me: UnitState, myPos: Pos, foe: U
   if (living(v.units).some((o) => o.faction === me.faction && has(o, SKILL.hichTuong) && manhattan(o.id === me.id ? myPos : o.pos, myPos) <= SKILL_NUM.hichTuongRange))
     b += SKILL_NUM.hichTuongDamage;
   if (me.transient && adjacentAllies(v.units, me, myPos).some((o) => has(o, SKILL.chieuVan))) b += SKILL_NUM.chieuVanDamage;
+  if (khiTietActive(me)) b += SKILL_NUM.khiTietBonus;
+  if (has(me, SKILL.thanCo) && (foe.structure || foe.moveType === "boat-heavy")) b += SKILL_NUM.thanCoDamage;
   return b;
 }
 
@@ -187,6 +207,8 @@ export function skillReduction(v: SkillView, defender: UnitState, defPos: Pos): 
   if (has(defender, SKILL.phienThan) && adjacentAllies(v.units, defender, defPos).some((o) => o.id === PHIEN_THAN[defender.id])) r += SKILL_NUM.phienThanReduce;
   const heir = living(v.units).some((u) => u.id !== defender.id && u.faction === defender.faction && has(u, SKILL.dongDich) && manhattan(u.pos, defPos) === 1);
   if (heir) r += SKILL_NUM.dongDichReduce;
+  if (khiTietActive(defender)) r += SKILL_NUM.khiTietBonus;
+  if (defender.id === SONG_VE_LORD && adjacentAllies(v.units, defender, defPos).some((o) => has(o, SKILL.songVe))) r += SKILL_NUM.songVeReduce;
   return r;
 }
 

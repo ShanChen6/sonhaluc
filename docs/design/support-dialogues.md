@@ -895,103 +895,127 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 
 ---
 
-## Phần VII: Nhà Hồ (Đầu thế kỷ XV)
+## Phần VII: Trần Khát Chân (1377–1399)
 
-> Chưa rà theo thiết kế 10 phần (số phần đã đổi theo thiết kế mới; số chương vẫn theo bản 8 phần cũ).
+> Viết lại cho đội hình Phần 7 (thiết kế 10 phần, 06/12/2026). Bản cũ (các cặp nhà Hồ theo 12 chương cũ) đã bỏ. Dòng ghi chú nói rõ chỗ nào là ghi chép, chỗ nào là suy diễn hay hư cấu.
 
-### Giai đoạn 1: Chương 1–4 — Thành đá & Những cuộc đánh Chiêm
+### Chương 3–10 — Hoàng hôn triều Trần
 
-#### 1. Hồ Quý Ly ↔ Hồ Nguyên Trừng *(Trục cha con – thành đá & hỏa khí)*
+#### 1. Trần Khát Chân ↔ Phạm Ngưu Tất *(Trục tướng & thích khách)*
 
-##### Support C — Chương 1: Công trường Tây Đô
-* **Bối cảnh:** Năm 1397, trên công trường Tây Đô, những phiến đá lớn đang được ghép khít.
-* **Hồ Nguyên Trừng:** Thành đá này nghìn năm còn đó. Nhưng trong triều nhiều người bảo cha dời đô để rời xa tôn thất họ Trần.
-* **Hồ Quý Ly:** Họ nói đúng một nửa. Nửa kia là thành Thăng Long không giữ nổi nếu giặc Bắc sang lần nữa.
-* **Hồ Nguyên Trừng:** Thành đá giữ được cổng. Còn lòng người, con không đúc được.
-* **Hồ Quý Ly:** Thì con đúc súng. Lòng người để cha lo.
-* **Hồ Nguyên Trừng:** Con sợ cha lo theo cách khiến lòng người càng xa.
+##### Support C — Chương 4–5: Người không nói nhiều
+* **Bối cảnh:** Năm 1389, trên đường lui về Hải Triều.
+* **Trần Khát Chân:** Ngươi theo sát ta suốt từ Hoàng Giang. Ta chưa nghe ngươi nói câu nào.
+* **Phạm Ngưu Tất:** Nói nhiều thì tay chậm, tướng quân.
+* **Trần Khát Chân:** Vậy ngươi nói gì khi tay rảnh?
+* **Phạm Ngưu Tất:** Khi ấy tôi mài gươm.
+* *(Ghi chú: Toàn thư gọi Phạm Ngưu Tất là thích khách, có mặt ở Đốn Sơn 1399; việc ông theo Khát Chân từ năm 1389 là **suy diễn**.)*
 
-##### Support B — Chương 4: Sau Chà Bản
-* **Bối cảnh:** Năm 1403, quân từ Chà Bản về; Hồ Quý Ly vừa quở Phạm Nguyên Khôi vì không giết hết thuyền Minh.
-* **Hồ Nguyên Trừng:** Nguyên Khôi gặp 9 thuyền Minh ngoài biển. Đánh thì có cớ cho nhà Minh sang.
-* **Hồ Quý Ly:** Không đánh thì họ cũng sẽ sang. Ta đã thấy điều đó từ khi họ hỏi về con cháu họ Trần.
-* **Hồ Nguyên Trừng:** Vậy cha muốn con làm gì?
-* **Hồ Quý Ly:** Làm súng nhiều hơn, thuyền lớn hơn. Và học cách thua mà không tan.
-* **Hồ Nguyên Trừng:** Cha nói như đã biết ta sẽ thua.
-* **Hồ Quý Ly:** Ta biết ta có thể thua. Người không biết điều ấy mới là người thua chắc.
+##### Support B — Chương 6–7: Tiếng súng
+* **Bối cảnh:** Năm 1390, sau trận Hải Triều.
+* **Phạm Ngưu Tất:** Súng nổ một tiếng, vua Chiêm chết. Gươm của tôi mài mười năm không làm được việc ấy.
+* **Trần Khát Chân:** Súng giết được người ở xa. Còn người ở gần thì vẫn cần gươm, và cần người biết khi nào không rút gươm.
+* **Phạm Ngưu Tất:** Tôi chỉ biết rút, chưa biết khi nào không rút.
+* **Trần Khát Chân:** Thì hãy nhìn ta.
 
----
+##### Support A — Chương 9–10: Trên lầu
+* **Bối cảnh:** Năm 1399, đêm trước hội thề Đốn Sơn.
+* **Phạm Ngưu Tất:** Ngày mai Quý Ly ngồi trên lầu nhà tướng quân. Chỉ cần tướng quân gật đầu.
+* **Trần Khát Chân:** Nếu ta không gật?
+* **Phạm Ngưu Tất:** Thì tôi vứt gươm. Nhưng tướng quân phải biết, khi ấy ai cũng chết.
+* **Trần Khát Chân:** Ta biết.
+* *(Ghi chú: Toàn thư chép Khát Chân trừng mắt ngăn Tổ Thu và Ngưu Tất; Ngưu Tất vứt gươm nói "Chết uổng cả lũ thôi". Toàn thư không chép vì sao Khát Chân ngăn; lời thoại không đoán thay lý do.)*
 
-### Giai đoạn 2: Chương 5–8 — Quân Minh sang
+#### 2. Trần Khát Chân ↔ Hà Đức Lân *(Trục tướng & quan giữ sổ)*
 
-#### 1. Hồ Nguyên Trừng ↔ Hồ Vấn *(Trục người suýt bị vây & người đánh úp)*
+##### Support C — Chương 3–4: Sổ lương
+* **Bối cảnh:** Năm 1380, sau trận Nghệ An.
+* **Hà Đức Lân:** Tướng quân, sổ lương của quân ta thiếu ba trăm thạch so với số ghi ở kinh.
+* **Trần Khát Chân:** Ai ăn mất?
+* **Hà Đức Lân:** Chưa biết. Nhưng tôi biết ai ghi sai. Người ghi sai thì chưa chắc là người ăn.
+* **Trần Khát Chân:** Ông cẩn thận hơn ta tưởng một viên quan văn.
 
-##### Support C — Chương 5: Từ Vũ Cao
-* **Bối cảnh:** Năm 1406, sau khi Hồ Vấn đánh úp làm Hoàng Trung thua chạy.
-* **Hồ Nguyên Trừng:** Ta bỏ thuyền lên bờ, suýt bị vây. Có người dìu ta xuống thuyền mới thoát.
-* **Hồ Vấn:** Tướng quốc thấy quân họ ít nên coi thường.
-* **Hồ Nguyên Trừng:** Ngươi nói thẳng thật. Phạm Nguyên Khôi chết vì cái coi thường ấy.
-* **Hồ Vấn:** Tôi từ Vũ Cao xuống, thấy quân ta núng, chỉ kịp đánh vào sườn họ.
-* **Hồ Nguyên Trừng:** Một cái sườn đổi được cả trận. Lần sau, ta sẽ nhớ chừa lại một cánh như ngươi.
+##### Support B — Chương 6–7: Phép khai ruộng
+* **Bối cảnh:** Năm 1390, sau khi dẹp Lỗ Vương.
+* **Hà Đức Lân:** Dân Nông Cống theo giặc vì mất ruộng. Ai lấy ruộng của họ thì không ai ghi.
+* **Trần Khát Chân:** Ông lại muốn ghi.
+* **Hà Đức Lân:** Ghi thì ta biết. Không ghi thì giặc nào cũng chỉ là giặc.
+* *(Ghi chú: năm 1397 Hà Đức Lân nói kín rằng phép khai ruộng của Quý Ly chỉ để cướp ruộng dân, bị giáng làm Hộ bộ thượng thư (Toàn thư). Lời thoại năm 1390 là **suy diễn** dựa trên chuyện này.)*
 
-#### 2. Hồ Xạ ↔ Trần Đĩnh *(Trục hai tướng Thánh Dực)*
+##### Support A — Chương 9–10: Một dòng chữ
+* **Bối cảnh:** Năm 1399, ở phủ Hà Đức Lân.
+* **Hà Đức Lân:** Cả đời tôi ghi sổ. Lần này tôi ghi tên mình vào một tờ giấy mà ai cũng biết là ghi để chết.
+* **Trần Khát Chân:** Ông có thể không ghi.
+* **Hà Đức Lân:** Có thể. Nhưng người chép sử sau này sẽ thiếu một dòng.
+* *(Ghi chú: Toàn thư chép hành khiển Hà Đức Lân bị giết cùng Trần Khát Chân năm 1399.)*
 
-##### Support C — Chương 5: Ải Chi Lăng
-* **Bối cảnh:** Năm 1406, Hoàng Trung sai người mang thư xin nộp Thiêm Bình để được đi qua.
-* **Trần Đĩnh:** Ta chặn ải từ trước. Họ không còn đường. Sao anh lại cho họ qua?
-* **Hồ Xạ:** Họ nộp Thiêm Bình. Đó là cái cớ để họ sang. Không có cớ thì nhà Minh khó nói với thiên hạ.
-* **Trần Đĩnh:** Nhưng họ còn quân. Quân ấy sẽ quay lại.
-* **Hồ Xạ:** Có thể. Tôi đã chọn, và tôi chịu thưởng ít đi một tư.
-* **Trần Đĩnh:** Thưởng ít không sao. Chỉ mong lần sau anh đừng tin lời giặc.
+#### 3. Trần Khát Chân ↔ Hồ Nguyên Trừng *(Trục tướng nhà Trần & con trưởng Quý Ly)*
 
-##### Support B — Chương 6: Bãi Thiên Mạc
-* **Bối cảnh:** Đêm mồng 7 tháng 12 năm 1406, sau khi Trần Đĩnh đánh lui toán khiêng thuyền.
-* **Hồ Xạ:** Tôi mất bãi cọc Bạch Hạc. Anh giữ được Thiên Mạc.
-* **Trần Đĩnh:** Họ đông hơn ở Bạch Hạc. Không phải lỗi anh.
-* **Hồ Xạ:** Anh có thấy những tấm bảng gỗ trôi trên sông không? Quân mình đọc rồi im lặng.
-* **Trần Đĩnh:** Bảng nói họ Hồ hà khắc. Có chỗ đúng. Nhưng giặc viết thì không phải để cứu dân.
-* **Hồ Xạ:** Vậy anh đánh vì ai?
-* **Trần Đĩnh:** Vì cái bãi này. Bãi này là đất của dân, không phải của họ Hồ hay họ Minh.
+##### Support C — Chương 5–6: Súng dọc bờ
+* **Bối cảnh:** Năm 1390, ở đồn Hải Triều.
+* **Hồ Nguyên Trừng:** Súng bắn được một lần, rồi phải nhồi lại rất lâu. Trận này chỉ có một lần.
+* **Trần Khát Chân:** Vậy một lần ấy phải trúng.
+* **Hồ Nguyên Trừng:** Phải biết bắn vào đâu. Súng không biết phân biệt vua với lính chèo.
+* *(Ghi chú: Hồ Nguyên Trừng có mặt ở Hải Triều là **hư cấu**.)*
 
-##### Support A — Chương 10: Trước cửa Hàm Tử
-* **Bối cảnh:** Ngày 13 tháng 3 năm 1407, Hồ Xạ vừa nhận lời trách của Hồ Đỗ.
-* **Hồ Xạ:** Tôi biết bờ kia có phục binh. Tôi đã nói. Họ bảo tôi sợ.
-* **Trần Đĩnh:** Tôi tin anh. Tôi cũng thấy cờ họ khuất sau lũy.
-* **Hồ Xạ:** Lần ở Chi Lăng tôi tin giặc, lần này tôi không tin giặc mà vẫn phải đi vào bẫy của giặc.
-* **Trần Đĩnh:** Thì ta đi cùng nhau. Anh bờ nam, tôi sát bên.
-* **Hồ Xạ:** Nếu tôi không về, hãy kể cho người chép sử rằng tôi đã nói trước.
-* *(Ghi chú: Toàn thư chép Hồ Xạ biết có phục binh, bị Hồ Đỗ trách mới tiến; lời bàn của Phan Phu Tiên chép Hồ Xạ chết trận.)*
+##### Support B — Chương 7: Người cầm súng
+* **Bối cảnh:** Năm 1390, Hồ Nguyên Trừng sắp về kinh.
+* **Trần Khát Chân:** Cha ngươi mỗi năm một lớn quyền. Có ngày ông ấy sẽ cần súng của ngươi để làm việc khác.
+* **Hồ Nguyên Trừng:** Tướng quân nghĩ tôi sẽ bắn vào ai?
+* **Trần Khát Chân:** Ta mong không ai cả.
+* **Hồ Nguyên Trừng:** Tôi cũng mong vậy. Nhưng tôi là con của cha tôi.
+* *(Ghi chú: năm 1399 Hồ Nguyên Trừng làm Tư đồ, ở phía cha (Toàn thư). Cuộc trò chuyện là **hư cấu**.)*
 
----
+#### 4. Phạm Ngưu Tất ↔ Phạm Tổ Thu *(Trục hai người họ Phạm)*
 
-### Giai đoạn 3: Chương 9–12 — Năm 1407
+##### Support C — Chương 4–5: Cùng họ
+* **Bối cảnh:** Năm 1389, ở đồn Hải Triều.
+* **Phạm Tổ Thu:** Anh cũng họ Phạm. Có họ hàng gì với chú tôi không?
+* **Phạm Ngưu Tất:** Họ Phạm thì nhiều. Tôi không có chú làm thượng tướng quân.
+* **Phạm Tổ Thu:** Chú tôi bảo người không có chỗ dựa thì đánh liều nhất.
+* **Phạm Ngưu Tất:** Chú cậu nói đúng.
+* *(Ghi chú: Toàn thư chép Tổ Thu là cháu Phạm Khả Vĩnh; Ngưu Tất không chép quê quán. Hai người là bộ đôi trong game theo GDD; quan hệ giữa họ là **suy diễn**.)*
 
-#### 1. Hồ Quý Ly ↔ Hồ Hán Thương *(Trục người nhường ngôi & người nhận ngôi)*
+##### Support B — Chương 8–9: Chú tôi
+* **Bối cảnh:** Năm 1399, Thuận Tông vừa bị giết.
+* **Phạm Tổ Thu:** Người ta nói chú tôi là người thắt cổ vua. Theo lệnh Quý Ly.
+* **Phạm Ngưu Tất:** Và giờ chú cậu cũng ở trong hội.
+* **Phạm Tổ Thu:** Tôi không biết chú tôi chuộc tội hay chỉ sợ đến lượt mình.
+* **Phạm Ngưu Tất:** Có khi cả hai. Người ta ít khi làm việc lớn vì một lý do.
+* *(Ghi chú: Toàn thư năm 1399 chép Quý Ly sai Phạm Khả Vĩnh thắt cổ Thuận Tông; Khả Vĩnh cũng bị giết trong vụ Đốn Sơn. Ngô Sĩ Liên viết Trần Hãng đáng lẽ nên hiệp sức với Khả Vĩnh.)*
 
-##### Support C — Chương 9: Lũy cửa Muộn
-* **Bối cảnh:** Năm 1407, hai cha con được đón từ Thanh Hóa đến Hoàng Giang.
-* **Hồ Hán Thương:** Năm 1400 cha nhường ngôi cho con, nhưng việc lớn vẫn do cha định. Nay nước sắp mất, người ta sẽ nói là lỗi của ai?
-* **Hồ Quý Ly:** Của ta. Con không phải lo điều đó.
-* **Hồ Hán Thương:** Con lo cho dân Kinh lộ. Họ bị giặc bắt đi, giờ lại tự đến xin đánh giặc.
-* **Hồ Quý Ly:** Họ đến vì ghét giặc, chưa chắc vì thương họ Hồ. Ta biết sự khác nhau ấy.
-* **Hồ Hán Thương:** Vậy ta có xứng với họ không?
-* **Hồ Quý Ly:** Không đủ. Nhưng hôm nay ta là người còn đứng giữa họ và giặc.
+##### Support A — Chương 10: Hai thanh gươm
+* **Bối cảnh:** Năm 1399, ở Đốn Sơn, việc đã lộ.
+* **Phạm Tổ Thu:** Anh vứt gươm trước mặt cả triều. Họ nhớ mặt anh rồi.
+* **Phạm Ngưu Tất:** Họ nhớ mặt cả hai ta từ lúc ta bước lên lầu.
+* **Phạm Tổ Thu:** Vậy thì nhặt lại gươm đi. Còn một đứa trẻ phải ra tới bến.
+* **Phạm Ngưu Tất:** Lần này tướng quân không ngăn ta nữa.
+* *(Ghi chú: trận mở đường đưa Trần Nguyên Hãn thoát là **hư cấu**.)*
 
-##### Support B — Chương 11: Điển Canh
-* **Bối cảnh:** Năm 1407, sau khi quân tan ở Lỗi Giang và Điển Canh, Ngụy Thức vừa bị chém.
-* **Hồ Hán Thương:** Ngụy Thức xin cha con ta tự thiêu. Cha chém ông ấy.
-* **Hồ Quý Ly:** Ông ấy nói bậc vương giả không chết bởi tay người khác. Ta chưa muốn chết.
-* **Hồ Hán Thương:** Cha sợ chết, hay cha còn hy vọng?
-* **Hồ Quý Ly:** Ta còn muốn vào Tân Bình. Còn đất, còn người, thì còn đánh.
-* **Hồ Hán Thương:** Con đi với cha. Nhưng con không chắc mình còn tin.
+#### 5. Hà Đức Lân ↔ Lương Nguyên Bưu *(Trục hai viên Hành khiển)*
 
-##### Support A — Chương 12: Núi Thiên Cầm
-* **Bối cảnh:** Ở Kỳ La, quân Minh đang áp sát; một phụ lão vừa bị chém vì khuyên đừng dừng ở đây.
-* **Hồ Quý Ly:** Ông già ấy nói đất này không lành. Ta không nghe. Ta chưa bao giờ nghe điềm gở.
-* **Hồ Hán Thương:** Cha cũng không nghe Khát Chân, không nghe những người can cha.
-* **Hồ Quý Ly:** Con trách ta?
-* **Hồ Hán Thương:** Con không trách. Con chỉ muốn cha nhìn thấy điều ấy trước khi họ bắt ta.
-* **Hồ Quý Ly:** Ta thấy rồi. Muộn, nhưng ta thấy. Hãy để người chép sử chép cả điều đó.
+##### Support C — Chương 3–4: Đường mòn
+* **Bối cảnh:** Năm 1380, sau trận Nghệ An.
+* **Hà Đức Lân:** Ông dẫn quân qua rừng mà không lạc. Người Tuyên Quang đều thế cả sao?
+* **Lương Nguyên Bưu:** Tổ tiên tôi làm phụ đạo ở vùng núi từ đời Lý. Ở nhà tôi, trẻ con biết đường rừng trước khi biết chữ.
+* **Hà Đức Lân:** Còn tôi biết chữ trước khi biết đường. Có lẽ vì vậy tôi hay lạc.
+* *(Ghi chú: Toàn thư chép tiên tổ Lương Nguyên Bưu là Thế Sung làm Toát Thông Vương kiêm phụ đạo ở triều Lý.)*
+
+##### Support B — Chương 9–10: Cùng một phủ
+* **Bối cảnh:** Năm 1399, hai người cùng làm Hành khiển.
+* **Lương Nguyên Bưu:** Hai mươi năm trước ông cầm sổ lương, tôi cầm đường. Giờ cả hai cùng ngồi ghế Hành khiển.
+* **Hà Đức Lân:** Ghế cao thì nhìn thấy xa hơn. Tôi thấy ghế ta đang ngồi là của người khác cho mượn.
+* **Lương Nguyên Bưu:** Vậy ta trả lại cho đúng chủ.
+* *(Ghi chú: Toàn thư chép Lương Nguyên Bưu làm Hành khiển tri Đại tông chính, Hà Đức Lân làm Hành khiển; cả hai bị giết năm 1399. Việc họ quen nhau từ năm 1380 là **suy diễn**.)*
+
+#### 6. Lương Nguyên Bưu ↔ Hồ Nguyên Trừng *(Trục người đi trước & người bắn sau)*
+
+##### Support C — Chương 5–7: Khoảng cách
+* **Bối cảnh:** Năm 1390, giữa hai trận ở Hải Triều.
+* **Lương Nguyên Bưu:** Tôi đi trước, nhìn thấy giặc rồi về báo. Ông đứng sau, bắn vào chỗ tôi chỉ.
+* **Hồ Nguyên Trừng:** Ông chỉ sai một ô thì đạn của tôi rơi vào chỗ không người.
+* **Lương Nguyên Bưu:** Còn ông bắn sớm một nhịp thì tôi chưa kịp chạy về.
+* **Hồ Nguyên Trừng:** Thế thì ta cần tin nhau. Lạ thật, súng là thứ người ta làm ra để khỏi phải tin ai.
 
 ---
 

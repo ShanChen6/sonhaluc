@@ -1,0 +1,470 @@
+{
+  "$comment": "Phần 7 (thiết kế 10 phần): quân địch. Chỉ số là số tạm.",
+  "units": [
+    {
+      "id": "linh-chiem-p7",
+      "name": "Lính Chiêm Thành",
+      "label": "Chiêm",
+      "part": 7,
+      "isHistorical": false,
+      "archetypes": [
+        "vanguard"
+      ],
+      "moveType": "foot",
+      "weaponId": "giao-sat",
+      "level": 8,
+      "stats": {
+        "hp": 23,
+        "atk": 9,
+        "def": 5,
+        "res": 1,
+        "dex": 6,
+        "spd": 6,
+        "lck": 2,
+        "mov": 5
+      }
+    },
+    {
+      "id": "cung-chiem-p7",
+      "name": "Cung thủ Chiêm Thành",
+      "label": "Cung",
+      "part": 7,
+      "isHistorical": false,
+      "archetypes": [
+        "ranged"
+      ],
+      "moveType": "foot",
+      "weaponId": "cung-go",
+      "level": 8,
+      "stats": {
+        "hp": 20,
+        "atk": 9,
+        "def": 3,
+        "res": 1,
+        "dex": 8,
+        "spd": 6,
+        "lck": 2,
+        "mov": 5
+      }
+    },
+    {
+      "id": "voi-chiem-p7",
+      "name": "Voi chiến Chiêm Thành",
+      "label": "Voi",
+      "part": 7,
+      "isHistorical": false,
+      "archetypes": [
+        "wall",
+        "vanguard"
+      ],
+      "moveType": "heavy",
+      "weaponId": "giao-sat",
+      "level": 10,
+      "stats": {
+        "hp": 34,
+        "atk": 11,
+        "def": 8,
+        "res": 1,
+        "dex": 5,
+        "spd": 4,
+        "lck": 2,
+        "mov": 4
+      }
+    },
+    {
+      "id": "thuyen-chiem-p7",
+      "name": "Chiến thuyền Chiêm Thành",
+      "label": "Thuyền",
+      "part": 7,
+      "isHistorical": false,
+      "archetypes": [
+        "vanguard"
+      ],
+      "moveType": "boat-light",
+      "weaponId": "thuyen-nhe",
+      "level": 9,
+      "stats": {
+        "hp": 23,
+        "atk": 9,
+        "def": 5,
+        "res": 1,
+        "dex": 6,
+        "spd": 6,
+        "lck": 2,
+        "mov": 6
+      }
+    },
+    {
+      "id": "lau-thuyen-chiem-p7",
+      "name": "Thuyền lớn Chiêm Thành",
+      "label": "Lâu",
+      "part": 7,
+      "isHistorical": false,
+      "archetypes": [
+        "wall"
+      ],
+      "moveType": "boat-heavy",
+      "weaponId": "lau-thuyen",
+      "level": 10,
+      "stats": {
+        "hp": 29,
+        "atk": 10,
+        "def": 8,
+        "res": 2,
+        "dex": 6,
+        "spd": 4,
+        "lck": 2,
+        "mov": 4
+      }
+    },
+    {
+      "id": "thuyen-hoa-chiem",
+      "name": "Thuyền lửa Chiêm Thành",
+      "label": "Lửa",
+      "part": 7,
+      "isHistorical": false,
+      "archetypes": [
+        "vanguard"
+      ],
+      "moveType": "boat-light",
+      "weaponId": "thuyen-hoa-cong",
+      "level": 7,
+      "stats": {
+        "hp": 16,
+        "atk": 6,
+        "def": 3,
+        "res": 1,
+        "dex": 5,
+        "spd": 7,
+        "lck": 1,
+        "mov": 6
+      }
+    },
+    {
+      "id": "tuong-chiem-p7",
+      "name": "Tướng Chiêm Thành",
+      "label": "Tướng",
+      "part": 7,
+      "isHistorical": false,
+      "archetypes": [
+        "lord"
+      ],
+      "moveType": "foot",
+      "weaponId": "dai-dao",
+      "level": 12,
+      "stats": {
+        "hp": 31,
+        "atk": 11,
+        "def": 8,
+        "res": 3,
+        "dex": 9,
+        "spd": 7,
+        "lck": 4,
+        "mov": 5
+      }
+    },
+    {
+      "id": "trai-chiem-p7",
+      "name": "Doanh trại Chiêm Thành",
+      "label": "Trại",
+      "part": 7,
+      "isHistorical": false,
+      "archetypes": [
+        "wall"
+      ],
+      "moveType": "foot",
+      "weaponId": "quat-lenh",
+      "level": 1,
+      "structure": true,
+      "passive": true,
+      "stats": {
+        "hp": 22,
+        "atk": 0,
+        "def": 5,
+        "res": 2,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "mov": 0
+      }
+    },
+    {
+      "id": "che-bong-nga",
+      "name": "Chế Bồng Nga",
+      "label": "Nga",
+      "part": 7,
+      "isHistorical": true,
+      "archetypes": [
+        "lord"
+      ],
+      "moveType": "heavy",
+      "weaponId": "giao-sat",
+      "level": 18,
+      "stats": {
+        "hp": 48,
+        "atk": 15,
+        "def": 11,
+        "res": 6,
+        "dex": 11,
+        "spd": 7,
+        "lck": 8,
+        "mov": 4
+      }
+    },
+    {
+      "id": "thuyen-xanh-bong-nga",
+      "name": "Thuyền sơn xanh của Chế Bồng Nga",
+      "label": "Xanh",
+      "part": 7,
+      "isHistorical": true,
+      "archetypes": [
+        "lord"
+      ],
+      "moveType": "boat-heavy",
+      "weaponId": "lau-thuyen-chu",
+      "level": 15,
+      "stats": {
+        "hp": 40,
+        "atk": 12,
+        "def": 9,
+        "res": 5,
+        "dex": 9,
+        "spd": 5,
+        "lck": 6,
+        "mov": 4
+      }
+    },
+    {
+      "id": "nguyen-dieu",
+      "name": "Nguyên Diệu",
+      "label": "Diệu",
+      "part": 7,
+      "isHistorical": true,
+      "archetypes": [
+        "vanguard"
+      ],
+      "moveType": "boat-heavy",
+      "weaponId": "lau-thuyen",
+      "level": 12,
+      "stats": {
+        "hp": 30,
+        "atk": 10,
+        "def": 8,
+        "res": 3,
+        "dex": 8,
+        "spd": 5,
+        "lck": 3,
+        "mov": 4
+      }
+    },
+    {
+      "id": "la-ngai",
+      "name": "La Ngai",
+      "label": "Ngai",
+      "part": 7,
+      "isHistorical": true,
+      "archetypes": [
+        "lord"
+      ],
+      "moveType": "boat-heavy",
+      "weaponId": "lau-thuyen-chu",
+      "level": 13,
+      "stats": {
+        "hp": 34,
+        "atk": 11,
+        "def": 8,
+        "res": 3,
+        "dex": 8,
+        "spd": 5,
+        "lck": 4,
+        "mov": 4
+      }
+    },
+    {
+      "id": "nguyen-ky",
+      "name": "Nguyễn Kỵ (Lỗ Vương)",
+      "label": "Kỵ",
+      "part": 7,
+      "isHistorical": true,
+      "archetypes": [
+        "lord"
+      ],
+      "moveType": "foot",
+      "weaponId": "dai-dao",
+      "level": 13,
+      "stats": {
+        "hp": 34,
+        "atk": 11,
+        "def": 8,
+        "res": 3,
+        "dex": 9,
+        "spd": 7,
+        "lck": 4,
+        "mov": 5
+      }
+    },
+    {
+      "id": "giac-lo-vuong",
+      "name": "Quân của Lỗ Vương",
+      "label": "Giặc",
+      "part": 7,
+      "isHistorical": false,
+      "archetypes": [
+        "vanguard"
+      ],
+      "moveType": "foot",
+      "weaponId": "dao-phu",
+      "level": 9,
+      "stats": {
+        "hp": 24,
+        "atk": 10,
+        "def": 4,
+        "res": 1,
+        "dex": 6,
+        "spd": 6,
+        "lck": 2,
+        "mov": 5
+      }
+    },
+    {
+      "id": "cung-lo-vuong",
+      "name": "Cung thủ của Lỗ Vương",
+      "label": "Cung",
+      "part": 7,
+      "isHistorical": false,
+      "archetypes": [
+        "ranged"
+      ],
+      "moveType": "foot",
+      "weaponId": "cung-go",
+      "level": 9,
+      "stats": {
+        "hp": 20,
+        "atk": 9,
+        "def": 3,
+        "res": 1,
+        "dex": 8,
+        "spd": 6,
+        "lck": 2,
+        "mov": 5
+      }
+    },
+    {
+      "id": "don-lo-vuong",
+      "name": "Đồn núi của Lỗ Vương",
+      "label": "Đồn",
+      "part": 7,
+      "isHistorical": false,
+      "archetypes": [
+        "wall"
+      ],
+      "moveType": "foot",
+      "weaponId": "quat-lenh",
+      "level": 1,
+      "structure": true,
+      "passive": true,
+      "stats": {
+        "hp": 24,
+        "atk": 0,
+        "def": 6,
+        "res": 2,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "mov": 0
+      }
+    },
+    {
+      "id": "linh-tuan-phong",
+      "name": "Lính tuần phe Quý Ly",
+      "label": "Tuần",
+      "part": 7,
+      "isHistorical": false,
+      "archetypes": [
+        "vanguard"
+      ],
+      "moveType": "foot",
+      "weaponId": "giao-sat",
+      "level": 10,
+      "stats": {
+        "hp": 24,
+        "atk": 9,
+        "def": 6,
+        "res": 2,
+        "dex": 7,
+        "spd": 6,
+        "lck": 3,
+        "mov": 5
+      }
+    },
+    {
+      "id": "cung-tuan-phong",
+      "name": "Cung thủ tuần phe Quý Ly",
+      "label": "Cung",
+      "part": 7,
+      "isHistorical": false,
+      "archetypes": [
+        "ranged"
+      ],
+      "moveType": "foot",
+      "weaponId": "no-cung",
+      "level": 10,
+      "stats": {
+        "hp": 21,
+        "atk": 9,
+        "def": 4,
+        "res": 2,
+        "dex": 9,
+        "spd": 6,
+        "lck": 3,
+        "mov": 5
+      }
+    },
+    {
+      "id": "ky-tuan-phong",
+      "name": "Kỵ tuần phe Quý Ly",
+      "label": "Kỵ",
+      "part": 7,
+      "isHistorical": false,
+      "archetypes": [
+        "flanker"
+      ],
+      "moveType": "cavalry",
+      "weaponId": "giao-ky",
+      "level": 10,
+      "stats": {
+        "hp": 24,
+        "atk": 10,
+        "def": 5,
+        "res": 1,
+        "dex": 7,
+        "spd": 8,
+        "lck": 3,
+        "mov": 6
+      }
+    },
+    {
+      "id": "tuong-cam-ve-p7",
+      "name": "Tướng cấm vệ phe Quý Ly",
+      "label": "Vệ",
+      "part": 7,
+      "isHistorical": false,
+      "archetypes": [
+        "lord"
+      ],
+      "moveType": "foot",
+      "weaponId": "dai-dao",
+      "level": 14,
+      "stats": {
+        "hp": 36,
+        "atk": 12,
+        "def": 9,
+        "res": 4,
+        "dex": 9,
+        "spd": 7,
+        "lck": 5,
+        "mov": 5
+      }
+    }
+  ]
+}

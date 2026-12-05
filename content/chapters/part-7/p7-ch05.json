@@ -1,0 +1,434 @@
+{
+  "id": "p7-ch05",
+  "part": 7,
+  "stage": 2,
+  "number": 5,
+  "title": "Trinh Sát Bến Hải Triều (1390)",
+  "context": "Tháng giêng năm 1390 Chế Bồng Nga cùng Nguyên Diệu đem hơn 100 chiến thuyền đến xem đồn quân ta ở Hải Triều. Tiểu thần của Bồng Nga là Ba Lậu Kê bị trách phạt, sợ bị giết, trốn sang quân ta và chỉ chiếc thuyền sơn xanh là thuyền của vua Chiêm (Toàn thư). Cuộc đón người trong đêm, tiểu tướng Chiêm và Hồ Nguyên Trừng có mặt ở Hải Triều là hư cấu.",
+  "seed": 7105,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "h": "hill",
+      "f": "forest",
+      "r": "reeds",
+      "R": "river",
+      "w": "shallow-water",
+      "D": "dike"
+    },
+    "rows": [
+      "RRRRRRRRRRRRRRRRRRRRRR",
+      "RRRRRRRRRRRRRRRRRRRRRR",
+      "wwwww..wwwwwwwwww..www",
+      "..f.....rr....f....D..",
+      ".....f.....f.......D..",
+      "..f.......h....rr..D..",
+      ".......f......f....D..",
+      "..f.......f........D..",
+      "...f...rr....f.....D..",
+      "ff.....f.....h....ff.."
+    ]
+  },
+  "areas": {
+    "trai-ta": {
+      "rect": [
+        20,
+        3,
+        21,
+        8
+      ]
+    },
+    "trai-chiem": {
+      "rect": [
+        0,
+        3,
+        6,
+        9
+      ]
+    },
+    "gac-g-1": {
+      "rect": [
+        3,
+        3,
+        8,
+        6
+      ]
+    },
+    "gac-g-2": {
+      "rect": [
+        4,
+        6,
+        9,
+        9
+      ]
+    },
+    "gac-g-3": {
+      "rect": [
+        6,
+        3,
+        11,
+        7
+      ]
+    },
+    "gac-g-4": {
+      "rect": [
+        8,
+        5,
+        13,
+        9
+      ]
+    },
+    "gac-g-5": {
+      "rect": [
+        7,
+        3,
+        12,
+        5
+      ]
+    }
+  },
+  "turnLimit": 10,
+  "startingSupply": 55,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "tran-khat-chan",
+      "unitId": "tran-khat-chan",
+      "at": [
+        15,
+        6
+      ]
+    },
+    {
+      "id": "luong-nguyen-buu",
+      "unitId": "luong-nguyen-buu",
+      "at": [
+        13,
+        4
+      ]
+    },
+    {
+      "id": "pham-nguu-tat",
+      "unitId": "pham-nguu-tat",
+      "at": [
+        15,
+        7
+      ]
+    },
+    {
+      "id": "pham-to-thu",
+      "unitId": "pham-to-thu",
+      "at": [
+        16,
+        5
+      ]
+    },
+    {
+      "id": "ho-nguyen-trung",
+      "unitId": "ho-nguyen-trung",
+      "at": [
+        20,
+        5
+      ]
+    },
+    {
+      "id": "ha-duc-lan",
+      "unitId": "ha-duc-lan",
+      "at": [
+        20,
+        6
+      ]
+    },
+    {
+      "id": "sung-1",
+      "unitId": "hoa-khi-thu-p7",
+      "at": [
+        21,
+        4
+      ]
+    },
+    {
+      "id": "cq-1",
+      "unitId": "cam-quan-p7",
+      "at": [
+        17,
+        8
+      ]
+    },
+    {
+      "id": "ba-lau-ke",
+      "unitId": "ba-lau-ke",
+      "at": [
+        5,
+        2
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "tieu-tuong",
+      "unitId": "tuong-chiem-p7",
+      "at": [
+        2,
+        4
+      ],
+      "behavior": "hold",
+      "onZeroHp": "capture"
+    },
+    {
+      "id": "trai-1",
+      "unitId": "trai-chiem-p7",
+      "at": [
+        1,
+        6
+      ]
+    },
+    {
+      "id": "trai-2",
+      "unitId": "trai-chiem-p7",
+      "at": [
+        3,
+        8
+      ]
+    },
+    {
+      "id": "g-1",
+      "unitId": "linh-chiem-p7",
+      "at": [
+        5,
+        4
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-g-1"
+    },
+    {
+      "id": "g-2",
+      "unitId": "linh-chiem-p7",
+      "at": [
+        6,
+        8
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-g-2"
+    },
+    {
+      "id": "g-3",
+      "unitId": "cung-chiem-p7",
+      "at": [
+        8,
+        5
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-g-3"
+    },
+    {
+      "id": "g-4",
+      "unitId": "linh-chiem-p7",
+      "at": [
+        10,
+        7
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-g-4"
+    },
+    {
+      "id": "g-5",
+      "unitId": "linh-chiem-p7",
+      "at": [
+        9,
+        3
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-g-5"
+    },
+    {
+      "id": "g-6",
+      "unitId": "voi-chiem-p7",
+      "at": [
+        1,
+        8
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "tc-1",
+      "unitId": "thuyen-chiem-p7",
+      "at": [
+        6,
+        1
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "tc-2",
+      "unitId": "thuyen-chiem-p7",
+      "at": [
+        12,
+        1
+      ],
+      "behavior": "hold"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "lo",
+      "trigger": {
+        "turn": 4,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Trong doanh Chiêm có tiếng trống: họ biết Ba Lậu Kê đã bỏ trốn!"
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "g-1",
+            "g-2",
+            "g-3",
+            "g-4",
+            "g-5",
+            "g-6",
+            "tc-1",
+            "tc-2"
+          ],
+          "behavior": "charge"
+        },
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "lc-1",
+              "unitId": "linh-chiem-p7",
+              "at": [
+                0,
+                4
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "lc-2",
+              "unitId": "linh-chiem-p7",
+              "at": [
+                0,
+                7
+              ],
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gap",
+      "trigger": {
+        "turn": 1,
+        "phase": "player"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p7-ch05-ba-lau-ke"
+        }
+      ]
+    },
+    {
+      "id": "ve",
+      "trigger": {
+        "reached": "trai-ta",
+        "unitId": "ba-lau-ke"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p7-ch05-thuyen-xanh"
+        }
+      ]
+    }
+  ],
+  "vision": 4,
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Đưa Ba Lậu Kê về doanh quân ta (bờ đê phía đông)",
+      "condition": {
+        "type": "reach-tile",
+        "unitId": "ba-lau-ke",
+        "area": "trai-ta"
+      }
+    },
+    "secondary": [
+      {
+        "id": "bat",
+        "text": "Bắt sống tiểu tướng Chiêm (hư cấu)",
+        "condition": {
+          "type": "defeat-unit",
+          "unitId": "tieu-tuong"
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "buu",
+        "text": "Lương Nguyên Bưu đứng kề Ba Lậu Kê khi hết lượt ít nhất 2 lượt",
+        "condition": {
+          "type": "adjacent-turns",
+          "a": "luong-nguyen-buu",
+          "b": "ba-lau-ke",
+          "turns": 2
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không ai gục, xong trong 6 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 6
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "binh-phu": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Đêm: chỉ thấy địch trong 4 ô (Lương Nguyên Bưu thấy trong 4 ô dù tầm nhìn thấp hơn). Lính gác Chiêm chỉ đánh khi quân ta bước vào khu của họ.",
+    "Lượt 4 doanh Chiêm biết Ba Lậu Kê bỏ trốn và đổ ra đuổi. Ba Lậu Kê gục là thua."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "tran-khat-chan",
+      "luong-nguyen-buu",
+      "ba-lau-ke"
+    ]
+  },
+  "dialogues": {
+    "pre": "p7-ch05-pre",
+    "post": "p7-ch05-post"
+  }
+}

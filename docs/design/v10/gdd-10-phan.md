@@ -227,9 +227,11 @@
 
 ## PHẦN 7: HOÀNG HÔN TRIỀU TRẦN – TRẦN KHÁT CHÂN (1377 – 1399) | 10 CHƯƠNG
 
+✎ *Đã làm trong code theo [phan-7.md](phan-7.md) (06/12/2026). Chỗ lệch: Ch.3 dời về năm 1380 (vây thành là hư cấu); Ch.4 rút quân Long Tiệp thay vì hộ tống Thượng hoàng; Ch.5 mục tiêu chính là đón Ba Lậu Kê; Ch.7 đổi Phạm Sư Ôn thành Nguyễn Kỵ (Lỗ Vương, Nông Cống); Ch.9 mùa hạ 1399. Hà Đức Lân, Lương Nguyên Bưu là quan Hành khiển; Phạm Tổ Thu có trong Toàn thư (cháu Phạm Khả Vĩnh).*
+
 ### I. Nhân Vật Chủ Chốt
 1. **Trần Khát Chân (Lord):** *Võ Tướng Cấm Quân* -> *Long Tiệp Thượng Tướng Quân*. Vũ khí: Đại Đao & Súng Thần Cơ. Kỹ năng: *Hỏa Lôi Xung Thiên* (bắn hỏa pháo diện rộng chữ thập), *Khí Tiết Đốn Sơn*.
-2. **Phạm Ngưu Tất & Phạm Tổ Thu (Twin Knights)** ✎ *(Phạm Ngưu Tất có trong Toàn thư, bị giết cùng Trần Khát Chân năm 1399; Phạm Tổ Thu cần đối chiếu)*: Bộ đôi phó tướng trung thành, đỡ đòn chí tử cho Trần Khát Chân.
+2. **Phạm Ngưu Tất & Phạm Tổ Thu (Twin Knights)** ✎ *(Phạm Ngưu Tất có trong Toàn thư, bị giết cùng Trần Khát Chân năm 1399; Phạm Tổ Thu cũng có trong Toàn thư: cháu Phạm Khả Vĩnh, có mặt ở Đốn Sơn)*: Bộ đôi phó tướng trung thành, đỡ đòn chí tử cho Trần Khát Chân.
 3. **Hồ Nguyên Trừng (Artificer – Gia nhập Chương 5):** Nhà phát minh quân sự chế tạo *Thần cơ thương pháo* và *Cổ lâu thuyền*. ✎ Con trưởng Hồ Quý Ly: rời đội sau Chương 7, vì ở vụ Đốn Sơn ông đứng phía bên kia.
 4. **Hà Đức Lân & Lương Nguyên Bưu (Tactician & Rogue – Gia nhập Chương 3):** Bộ đôi mưu sĩ và trinh sát.
 5. ✎ **Trần Nguyên Hãn (khách, không chiến đấu – Chương 8 và 10):** cậu bé dòng dõi Trần Quang Khải (sinh khoảng 1390, *cần đối chiếu*). Được đưa ra khỏi Thanh Hóa và thoát khỏi vụ Đốn Sơn, rồi **chiến đấu từ Phần 8 (Lam Sơn)**. *(Mối nối với Trần Khát Chân là hư cấu.)*
@@ -239,11 +241,11 @@
 | :--- | :--- | :--- | :--- | :--- |
 | **1** | **Biên Thùy Dậy Sóng (1377)** | Cầm cự 7 lượt đẩy lùi giặc cướp vùng biên ải. | Khởi đầu binh nghiệp sau trận Đồ Bàn, bảo vệ làng mạc biên giới. | Bảo vệ an toàn 3 ngôi làng. |
 | **2** | **Thăng Long Rực Lửa (1378)** | Bảo vệ Hoàng thành trong 9 lượt trước tập kích đường thủy. | Đóng các cổng thành ven sông Hồng và dập lửa do quân Chiêm phóng hỏa. | Diệt 3 thuyền hỏa công địch. |
-| **3** | **Giải Vây Nghệ An (1388)** | Phá vòng vây giải cứu thành Nghệ An trong 10 lượt. | Dùng trinh sát mở đường mòn xuyên rừng đánh úp sau lưng quân Chiêm. | Thu phục **Hà Đức Lân** & **Lương Nguyên Bưu**. |
+| **3** | **Giải Vây Nghệ An (1388)** ✎ *(game: 1380, hư cấu)* | Phá vòng vây giải cứu thành Nghệ An trong 10 lượt. | Dùng trinh sát mở đường mòn xuyên rừng đánh úp sau lưng quân Chiêm. | Thu phục **Hà Đức Lân** & **Lương Nguyên Bưu**. |
 | **4** | **Phòng Tuyến Hoàng Giang (1389)** | Cầm cự 8 lượt hộ tống Thượng hoàng rút lui. | Đối đầu vua Chiêm **Chế Bồng Nga** (chỉ số áp đảo), dùng đê điều khóa chân voi chiến. | Bảo toàn đội cận vệ Thượng hoàng. |
 | **5** | **Trinh Sát Bến Hải Triều (1390)** | Đột nhập doanh trại bắt sống tiểu tướng Chiêm. | Trinh sát đêm tối khai thác bí mật về *chiếc thuyền sơn xanh* của Chế Bồng Nga. | **Bắt sống tiểu tướng Chiêm**. |
 | **6** | **Đại Chiến Sông Hải Triều (1390)** | Dùng hỏa pháo bắn trúng soái hạm sơn xanh và diệt **Chế Bồng Nga**. | Giải đố xạ kích hỏa pháo giữa 100 chiến thuyền Chiêm giống hệt nhau. | Diệt Chế Bồng Nga trước lượt 10. |
-| **7** | **Dẹp Loạn Nông Cống (1391)** | Hạ thủ lĩnh phản loạn Phạm Sư Ôn tại Thanh Hóa. | Dùng hỏa khí tầm xa phá vỡ các chốt phòng thủ trên cao điểm rừng núi. | Không để mất đơn vị quân nào. |
+| **7** | **Dẹp Loạn Nông Cống (1391)** ✎ *(game: 1390)* | Hạ thủ lĩnh phản loạn Phạm Sư Ôn tại Thanh Hóa. ✎ *(Toàn thư: Phạm Sư Ôn nổi ở Quốc Oai 1389, Hoàng Phụng Thế dẹp; game dùng Nguyễn Kỵ, Lỗ Vương ở Nông Cống.)* | Dùng hỏa khí tầm xa phá vỡ các chốt phòng thủ trên cao điểm rừng núi. | Không để mất đơn vị quân nào. |
 | **8** | **Sóng Ngầm Tây Đô (1397)** | Giải cứu tôn thất nhà Trần rời khỏi Thanh Hóa. | Giải đố ẩn nấp ban đêm, tránh giao tranh trực diện với quân triều đình phe Hồ Quý Ly. *(Hư cấu.)* | ✎ Đưa cậu bé **Trần Nguyên Hãn** ra ngoài an toàn. |
 | **9** | **Mật Mưu Đốn Sơn (Đầu 1399)** | Đưa 3 mật sứ liên kết với trung thần trong kinh thành. | Giải đố đấu trí cung đình, lợi dụng giờ đổi gác để chuẩn bị hội thề. | Đánh cắp *Danh Sách Thanh Trừng*. |
 | **10** | **Hội Thề Đốn Sơn (1399 – Trùm Cuối)** | Mở đường máu đưa **Trần Nguyên Hãn** thoát khỏi vòng vây. | Màn kết bi tráng: Trần Khát Chân chiến đấu đến hơi thở cuối cùng cản hậu cho hậu duệ phục quốc. ✎ *(Toàn thư chép Trần Khát Chân mưu giết Hồ Quý Ly ở Đốn Sơn không thành, bị bắt và giết; trận cản hậu là hư cấu, kết chương giữ đúng kết cục.)* | **Đưa Trần Nguyên Hãn thoát an toàn** sang Phần 8. |

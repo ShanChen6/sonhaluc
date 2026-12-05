@@ -128,6 +128,30 @@
           "units": [
             "dang-van"
           ]
+        },
+        {
+          "classId": "long-tiep-thuong-tuong-quan",
+          "minLevel": 1,
+          "requires": "cleared:p7-ch06",
+          "units": [
+            "tran-khat-chan"
+          ]
+        },
+        {
+          "classId": "kiem-thanh",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "luong-nguyen-buu"
+          ]
+        },
+        {
+          "classId": "du-ky-cung-thu",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "luong-nguyen-buu"
+          ]
         }
       ]
     },
@@ -427,6 +451,38 @@
           "units": [
             "luu-ky"
           ]
+        },
+        {
+          "classId": "thiet-giap-tuong-quan",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "pham-nguu-tat"
+          ]
+        },
+        {
+          "classId": "cam-ve-quan",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "pham-nguu-tat"
+          ]
+        },
+        {
+          "classId": "thiet-giap-tuong-quan",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "pham-to-thu"
+          ]
+        },
+        {
+          "classId": "cam-ve-quan",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "pham-to-thu"
+          ]
         }
       ]
     },
@@ -516,6 +572,22 @@
           "item": "binh-phu",
           "units": [
             "tran-khac-chung"
+          ]
+        },
+        {
+          "classId": "dai-quan-su",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "ha-duc-lan"
+          ]
+        },
+        {
+          "classId": "te-tuu",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "ha-duc-lan"
           ]
         }
       ]
@@ -2405,6 +2477,141 @@
         "def": 2,
         "dex": 1,
         "spd": 1
+      }
+    },
+    {
+      "id": "long-tiep-thuong-tuong-quan",
+      "name": "Long Tiệp thượng tướng quân",
+      "tier": 2,
+      "weaponTypes": [
+        "sword",
+        "firearm"
+      ],
+      "promotionBonus": {
+        "hp": 3,
+        "atk": 2,
+        "def": 2,
+        "dex": 1
+      },
+      "promotesTo": [
+        {
+          "classId": "binh-chiem-dai-tuong",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "tran-khat-chan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "binh-chiem-dai-tuong",
+      "name": "Bình Chiêm đại tướng",
+      "tier": 3,
+      "weaponTypes": [
+        "sword",
+        "firearm",
+        "spear"
+      ],
+      "promotionBonus": {
+        "hp": 4,
+        "atk": 3,
+        "def": 2,
+        "res": 1,
+        "dex": 1,
+        "mov": 1
+      }
+    },
+    {
+      "id": "cong-thanh-su",
+      "name": "Công thành sư",
+      "tier": 1,
+      "weaponTypes": [
+        "siege",
+        "firearm"
+      ],
+      "promotesTo": [
+        {
+          "classId": "than-co-phao-thu",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "ho-nguyen-trung"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "than-co-phao-thu",
+      "name": "Thần cơ pháo thủ",
+      "tier": 2,
+      "weaponTypes": [
+        "siege",
+        "firearm"
+      ],
+      "promotionBonus": {
+        "hp": 3,
+        "atk": 3,
+        "def": 1,
+        "dex": 2
+      }
+    },
+    {
+      "id": "hoa-khi-thu",
+      "name": "Hỏa khí thủ",
+      "tier": 1,
+      "weaponTypes": [
+        "firearm"
+      ],
+      "promotesTo": [
+        {
+          "classId": "than-co-xa-thu",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "hoa-khi-thu-p7",
+            "thuyen-sung-p7"
+          ]
+        },
+        {
+          "classId": "phao-binh-cong-thanh",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "hoa-khi-thu-p7"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "than-co-xa-thu",
+      "name": "Thần cơ xạ thủ",
+      "tier": 2,
+      "weaponTypes": [
+        "firearm",
+        "sword"
+      ],
+      "promotionBonus": {
+        "hp": 3,
+        "atk": 2,
+        "def": 1,
+        "dex": 2,
+        "mov": 1
+      }
+    },
+    {
+      "id": "phao-binh-cong-thanh",
+      "name": "Pháo binh công thành",
+      "tier": 2,
+      "weaponTypes": [
+        "siege",
+        "firearm"
+      ],
+      "promotionBonus": {
+        "hp": 3,
+        "atk": 3,
+        "def": 2,
+        "dex": 1
       }
     }
   ]

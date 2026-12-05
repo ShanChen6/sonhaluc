@@ -1,0 +1,463 @@
+{
+  "id": "p7-ch04",
+  "part": 7,
+  "stage": 2,
+  "number": 4,
+  "title": "Phòng Tuyến Hoàng Giang (1389)",
+  "context": "Tháng 11 năm 1389 quân Chiêm của Chế Bồng Nga tiến ra; Thượng hoàng Nghệ Tông sai Trần Khát Chân đem quân Long Tiệp đi chặn, hai bên đều khóc khi từ biệt. Đến Hoàng Giang gặp giặc, Khát Chân xem thế đất thấy không thể đánh, lui về giữ sông Hải Triều (Toàn thư). Trận cản hậu, cống đê làm ngập ruộng là chi tiết của game; GDD cho hộ tống Thượng hoàng, game đổi thành rút quân Long Tiệp vì Thượng hoàng không ra trận.",
+  "seed": 7104,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "h": "hill",
+      "f": "forest",
+      "v": "village",
+      "R": "river",
+      "w": "shallow-water",
+      "D": "dike",
+      "s": "swamp"
+    },
+    "rows": [
+      "RRRRRRRRRRRRRRRRRRRRRR",
+      "RRRRRRRRRRRRRRRRRRRRRR",
+      "wwwwwwwwwwwwwwwwwwwwww",
+      "DDDDDDDDDDDDDDDDDDDDDD",
+      "..f...................",
+      "...........h.....f....",
+      ".f....................",
+      ".........v.........h..",
+      "ff..h............f....",
+      "fff.......ss.......fff"
+    ]
+  },
+  "areas": {
+    "cong": {
+      "tiles": [
+        [
+          15,
+          3
+        ]
+      ]
+    },
+    "ruong": {
+      "rect": [
+        5,
+        4,
+        14,
+        8
+      ]
+    }
+  },
+  "turnLimit": 8,
+  "startingSupply": 60,
+  "startingMorale": 55,
+  "player": [
+    {
+      "id": "tran-khat-chan",
+      "unitId": "tran-khat-chan",
+      "at": [
+        17,
+        5
+      ]
+    },
+    {
+      "id": "pham-nguu-tat",
+      "unitId": "pham-nguu-tat",
+      "at": [
+        16,
+        5
+      ]
+    },
+    {
+      "id": "pham-to-thu",
+      "unitId": "pham-to-thu",
+      "at": [
+        17,
+        6
+      ]
+    },
+    {
+      "id": "ha-duc-lan",
+      "unitId": "ha-duc-lan",
+      "at": [
+        19,
+        5
+      ]
+    },
+    {
+      "id": "luong-nguyen-buu",
+      "unitId": "luong-nguyen-buu",
+      "at": [
+        18,
+        3
+      ]
+    },
+    {
+      "id": "cq-1",
+      "unitId": "cam-quan-p7",
+      "at": [
+        15,
+        6
+      ]
+    },
+    {
+      "id": "cq-2",
+      "unitId": "cam-quan-p7",
+      "at": [
+        16,
+        8
+      ]
+    },
+    {
+      "id": "cung-1",
+      "unitId": "cung-thu-p7",
+      "at": [
+        18,
+        6
+      ]
+    },
+    {
+      "id": "cung-2",
+      "unitId": "cung-thu-p7",
+      "at": [
+        18,
+        8
+      ]
+    },
+    {
+      "id": "lt-1",
+      "unitId": "thuy-quan-p7",
+      "at": [
+        16,
+        1
+      ],
+      "tag": "long-tiep"
+    },
+    {
+      "id": "lt-2",
+      "unitId": "thuy-quan-p7",
+      "at": [
+        18,
+        0
+      ],
+      "tag": "long-tiep"
+    },
+    {
+      "id": "lt-3",
+      "unitId": "thuy-quan-p7",
+      "at": [
+        20,
+        1
+      ],
+      "tag": "long-tiep"
+    }
+  ],
+  "enemies": [
+    {
+      "id": "che-bong-nga",
+      "unitId": "che-bong-nga",
+      "at": [
+        1,
+        6
+      ],
+      "behavior": "charge",
+      "isBoss": true,
+      "onZeroHp": "retreat"
+    },
+    {
+      "id": "voi-1",
+      "unitId": "voi-chiem-p7",
+      "at": [
+        2,
+        4
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "voi-2",
+      "unitId": "voi-chiem-p7",
+      "at": [
+        2,
+        8
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "lc-1",
+      "unitId": "linh-chiem-p7",
+      "at": [
+        3,
+        5
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "lc-2",
+      "unitId": "linh-chiem-p7",
+      "at": [
+        3,
+        7
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "cc-1",
+      "unitId": "cung-chiem-p7",
+      "at": [
+        0,
+        5
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "tc-1",
+      "unitId": "thuyen-chiem-p7",
+      "at": [
+        2,
+        1
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "tc-2",
+      "unitId": "thuyen-chiem-p7",
+      "at": [
+        1,
+        0
+      ],
+      "behavior": "charge"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 3,
+      "units": [
+        {
+          "id": "tc-3",
+          "unitId": "thuyen-chiem-p7",
+          "at": [
+            0,
+            1
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "lc-3",
+          "unitId": "linh-chiem-p7",
+          "at": [
+            0,
+            4
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "voi-3",
+          "unitId": "voi-chiem-p7",
+          "at": [
+            0,
+            8
+          ],
+          "behavior": "charge"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "units": [
+        {
+          "id": "tc-4",
+          "unitId": "thuyen-chiem-p7",
+          "at": [
+            0,
+            0
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "lt-c",
+          "unitId": "lau-thuyen-chiem-p7",
+          "at": [
+            1,
+            1
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "lc-4",
+          "unitId": "linh-chiem-p7",
+          "at": [
+            0,
+            6
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "cc-2",
+          "unitId": "cung-chiem-p7",
+          "at": [
+            0,
+            7
+          ],
+          "behavior": "in-range"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "units": [
+        {
+          "id": "voi-4",
+          "unitId": "voi-chiem-p7",
+          "at": [
+            0,
+            5
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "lc-5",
+          "unitId": "linh-chiem-p7",
+          "at": [
+            0,
+            9
+          ],
+          "behavior": "charge"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "mo-cong",
+      "trigger": {
+        "reached": "cong"
+      },
+      "if": {
+        "type": "counter-at-most",
+        "counter": "ngap",
+        "value": 0
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "ruong",
+          "terrain": "swamp"
+        },
+        {
+          "type": "counter",
+          "name": "ngap",
+          "add": 1
+        },
+        {
+          "type": "scene",
+          "id": "p7-ch04-mo-cong"
+        }
+      ]
+    },
+    {
+      "id": "som",
+      "trigger": {
+        "counter": "ngap",
+        "atLeast": 1
+      },
+      "if": {
+        "type": "not",
+        "of": {
+          "type": "turn-reached",
+          "value": 4
+        }
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "ngap-som",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "vua-chiem",
+      "trigger": {
+        "turn": 2,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p7-ch04-bong-nga"
+        }
+      ]
+    }
+  ],
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Cầm cự hết lượt 8 cho quân Long Tiệp rút về sông Hải Triều",
+      "condition": {
+        "type": "turn-reached",
+        "value": 9
+      }
+    },
+    "secondary": [
+      {
+        "id": "long-tiep",
+        "text": "Không thuyền Long Tiệp nào gục",
+        "condition": {
+          "type": "counter-at-most",
+          "counter": "down:long-tiep",
+          "value": 0
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "ngap",
+        "text": "Mở cống đê làm ngập ruộng trước lượt 4",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "ngap-som",
+          "value": 1
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không đơn vị nào gục",
+        "condition": {
+          "type": "no-unit-lost"
+        },
+        "reward": {
+          "items": {
+            "chien-ma-lenh": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Chế Bồng Nga cưỡi voi, sức mạnh áp đảo: không cần hạ ông, chỉ cần cầm cự. Về 0 HP thì ông lui.",
+    "Có người đứng lên ô cống trên đê (cột thứ 16) thì nước tràn làm ngập ruộng giữa bản đồ: voi chiến đi rất chậm trên đất lầy."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "tran-khat-chan",
+      "pham-nguu-tat",
+      "pham-to-thu"
+    ]
+  },
+  "dialogues": {
+    "pre": "p7-ch04-pre",
+    "post": "p7-ch04-post"
+  }
+}

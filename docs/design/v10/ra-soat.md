@@ -45,8 +45,12 @@ Nhân vật cũng lệch: ví dụ Phần 1 của cây thăng cấp có Đỗ C�
 | P6 Ch.12 | Trúc Động | Không có ghi chép | Giữ là hư cấu |
 | P6 lớp | Dã Tượng nhánh "Thần Cơ Tượng Thủ" | Súng thần cơ chưa có ở thế kỷ XIII | Đã sửa (06/12/2026): Tượng nỏ thủ |
 | P6 Ex | Huyền Trân, Trần Khắc Chung | Có ghi chép; chi tiết "giàn hỏa thiêu" là tục Chiêm, cần ghi nguồn | Đã làm (06/12/2026): ghi nguồn Toàn thư 1307; trận đặt ở bờ biển |
-| P7 Ch.8–10 | Trần Nguyên Hãn được Trần Khát Chân đưa thoát năm 1399 | Trần Nguyên Hãn sinh khoảng 1390 (*cần đối chiếu*); không có ghi chép liên hệ với vụ Đốn Sơn | Ghi là hư cấu, hoặc bỏ mối nối này |
-| P7 Ch.5 | Hồ Nguyên Trừng theo Trần Khát Chân | Con trưởng Hồ Quý Ly; cùng đánh Chiêm năm 1390 là có thể, nhưng Đốn Sơn thì đứng phía bên kia | Giữ đến Ch.7, rời đội trước Ch.8 |
+| P7 Ch.8–10 | Trần Nguyên Hãn được Trần Khát Chân đưa thoát năm 1399 | Trần Nguyên Hãn sinh khoảng 1390 (*cần đối chiếu*); không có ghi chép liên hệ với vụ Đốn Sơn | Đã làm (06/12/2026): giữ, ghi hư cấu (Ch.8, Ch.10); năm sinh chưa rõ |
+| P7 Ch.5 | Hồ Nguyên Trừng theo Trần Khát Chân | Con trưởng Hồ Quý Ly; cùng đánh Chiêm năm 1390 là có thể, nhưng Đốn Sơn thì đứng phía bên kia | Đã làm (06/12/2026): Ch.5–7, ghi hư cấu (Toàn thư không chép ông ở Hải Triều); năm 1399 ông làm Tư đồ |
+| P7 Ch.3 | Giải vây Nghệ An 1388, thu phục Hà Đức Lân, Lương Nguyên Bưu | Không có vây Nghệ An năm 1388; năm 1380 có cướp Nghệ An, Diễn Châu; hai ông là quan Hành khiển | Đã sửa (06/12/2026): năm 1380, trận ghi hư cấu, hai ông theo Khát Chân là suy diễn |
+| P7 Ch.4 | Hộ tống Thượng hoàng rút lui ở Hoàng Giang | Toàn thư: Thượng hoàng sai Khát Chân đi; ông thấy đất không đánh được, lui về Hải Triều | Đã sửa (06/12/2026): rút quân Long Tiệp |
+| P7 Ch.7 | Phạm Sư Ôn ở Nông Cống 1391 | Phạm Sư Ôn nổi ở Quốc Oai tháng 12/1389, Hoàng Phụng Thế dẹp; Nông Cống là Nguyễn Kỵ (Lỗ Vương) tháng 9/1389 | Đã sửa (06/12/2026): Nguyễn Kỵ, trận năm 1390 là suy diễn |
+| P7 Ch.10 | Khát Chân gào ba tiếng ở Đốn Sơn | Toàn thư chép là lời người đời truyền | Ghi truyền thuyết, không dựng cảnh |
 | P8 Ch.1 | Hội thề Lũng Nhai năm 1418 | Đầu phần ghi 1416; hội thề Lũng Nhai thường ghi năm 1416, khởi nghĩa năm 1418 | Sửa cho khớp |
 | P8 Ch.3 | Lê Lai cứu chúa | Truyền thuyết, đã có quy tắc ghi nhãn | Giữ, ghi là truyền thuyết |
 | P10 | Bùi Thị Xuân, Trần Quang Diệu, Võ Văn Dũng ra trận | Rà soát nhân vật ngày 05/12 đã đưa ba người này ra khỏi các trận năm 1789 vì thiếu ghi chép | Shan xác nhận lại; nếu giữ thì ghi rõ là suy diễn |

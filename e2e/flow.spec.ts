@@ -80,7 +80,7 @@ test("chiến dịch độc lập: chưa thắng chương nào vẫn nhảy th�
   await page.goto("/game");
   await page.getByRole("button", { name: "Tiếp tục (Minh)" }).click();
   await expect(page.getByRole("heading", { name: "Phần I · Ngô Quyền" })).toBeVisible();
-  await expect(page.getByTestId("legacy")).toContainText("Ấn Biên niên: 0/6");
+  await expect(page.getByTestId("legacy")).toContainText("Ấn Biên niên: 0/7");
   await page.getByTestId("part-2").click();
   await page.getByRole("button", { name: /^Khó/ }).click();
   await expect(page.getByRole("heading", { name: "Phần II · Đinh Bộ Lĩnh" })).toBeVisible();
@@ -277,4 +277,17 @@ test("chuẩn bị trận: sửa vũ khí, đổi vũ khí từ kho, thăng cấ
   const nb = page.getByTestId("unit-nghia-binh-1");
   await nb.getByRole("button", { name: "Thăng cấp: Nghĩa quân Thống lĩnh" }).click();
   await expect(nb).toContainText("Nghĩa quân Thống lĩnh");
+});
+
+test("Phần 7 Trần Khát Chân: vào Chương 1, mục tiêu cầm cự 7 lượt", async ({ page }) => {
+  const save = { version: 5, playerName: "Minh", cleared: {}, difficulty: { "1": "normal" }, campaigns: {} };
+  await page.addInitScript((s) => window.localStorage.setItem("sonhaluc.save", s), JSON.stringify(save));
+  await page.goto("/game");
+  await page.getByRole("button", { name: "Tiếp tục (Minh)" }).click();
+  await page.getByTestId("part-7").click();
+  await page.getByRole("button", { name: /^Bình thường/ }).click();
+  await expect(page.getByRole("heading", { name: "Phần VII · Trần Khát Chân" })).toBeVisible();
+  await page.getByTestId("chapter-p7-ch01").click();
+  await skipToBattle(page);
+  await expect(page.getByTestId("objectives")).toContainText("Cầm cự hết lượt 7");
 });

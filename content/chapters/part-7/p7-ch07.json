@@ -1,0 +1,423 @@
+{
+  "id": "p7-ch07",
+  "part": 7,
+  "stage": 2,
+  "number": 7,
+  "title": "Dẹp Loạn Nông Cống (1390)",
+  "context": "Tháng 9 năm 1389 Nguyễn Kỵ người Nông Cống tụ họp bè đảng đi cướp, tự xưng Lỗ Vương (Toàn thư). Toàn thư không chép ai dẹp, dẹp lúc nào; trận ở đây và vai của Trần Khát Chân là suy diễn. GDD ghi \"Phạm Sư Ôn ở Nông Cống 1391\" là nhầm: Phạm Sư Ôn nổi ở Quốc Oai tháng 12 năm 1389 và bị Hoàng Phụng Thế dẹp.",
+  "seed": 7107,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "h": "hill",
+      "f": "forest",
+      "M": "mountain",
+      "K": "fort",
+      "=": "road",
+      "v": "village"
+    },
+    "rows": [
+      "ffMMMhhffffMMMffhhMMff",
+      "fMMhKhhfffhhKhhffhMMMf",
+      "ffhhhhffhhhhhhfffhhKhf",
+      "f..f...ff..h.f...fhhhf",
+      "..f..f......f...f..f..",
+      "......f...f......f....",
+      ".f.........h..........",
+      "...f....f......f...f..",
+      "..=================...",
+      "ff.....v.......v....ff"
+    ]
+  },
+  "areas": {
+    "gac-gl-1": {
+      "rect": [
+        0,
+        2,
+        8,
+        6
+      ]
+    },
+    "gac-gl-2": {
+      "rect": [
+        7,
+        2,
+        14,
+        6
+      ]
+    },
+    "gac-gl-3": {
+      "rect": [
+        15,
+        2,
+        21,
+        6
+      ]
+    }
+  },
+  "turnLimit": 12,
+  "startingSupply": 60,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "tran-khat-chan",
+      "unitId": "tran-khat-chan",
+      "at": [
+        10,
+        8
+      ]
+    },
+    {
+      "id": "ho-nguyen-trung",
+      "unitId": "ho-nguyen-trung",
+      "at": [
+        9,
+        9
+      ]
+    },
+    {
+      "id": "pham-nguu-tat",
+      "unitId": "pham-nguu-tat",
+      "at": [
+        9,
+        8
+      ]
+    },
+    {
+      "id": "pham-to-thu",
+      "unitId": "pham-to-thu",
+      "at": [
+        11,
+        8
+      ]
+    },
+    {
+      "id": "ha-duc-lan",
+      "unitId": "ha-duc-lan",
+      "at": [
+        12,
+        9
+      ]
+    },
+    {
+      "id": "luong-nguyen-buu",
+      "unitId": "luong-nguyen-buu",
+      "at": [
+        6,
+        8
+      ]
+    },
+    {
+      "id": "sung-1",
+      "unitId": "hoa-khi-thu-p7",
+      "at": [
+        8,
+        9
+      ]
+    },
+    {
+      "id": "sung-2",
+      "unitId": "hoa-khi-thu-p7",
+      "at": [
+        13,
+        8
+      ]
+    },
+    {
+      "id": "cq-1",
+      "unitId": "cam-quan-p7",
+      "at": [
+        7,
+        8
+      ]
+    },
+    {
+      "id": "ky-1",
+      "unitId": "ky-binh-p7",
+      "at": [
+        14,
+        8
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "nguyen-ky",
+      "unitId": "nguyen-ky",
+      "at": [
+        12,
+        1
+      ],
+      "behavior": "hold",
+      "isBoss": true
+    },
+    {
+      "id": "don-1",
+      "unitId": "don-lo-vuong",
+      "at": [
+        4,
+        1
+      ],
+      "tag": "don"
+    },
+    {
+      "id": "don-2",
+      "unitId": "don-lo-vuong",
+      "at": [
+        19,
+        2
+      ],
+      "tag": "don"
+    },
+    {
+      "id": "don-3",
+      "unitId": "don-lo-vuong",
+      "at": [
+        11,
+        2
+      ],
+      "tag": "don"
+    },
+    {
+      "id": "cg-1",
+      "unitId": "cung-lo-vuong",
+      "at": [
+        5,
+        2
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "cg-2",
+      "unitId": "cung-lo-vuong",
+      "at": [
+        13,
+        2
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "cg-3",
+      "unitId": "cung-lo-vuong",
+      "at": [
+        18,
+        3
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "gl-1",
+      "unitId": "giac-lo-vuong",
+      "at": [
+        3,
+        3
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-gl-1"
+    },
+    {
+      "id": "gl-2",
+      "unitId": "giac-lo-vuong",
+      "at": [
+        10,
+        3
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-gl-2"
+    },
+    {
+      "id": "gl-3",
+      "unitId": "giac-lo-vuong",
+      "at": [
+        19,
+        4
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-gl-3"
+    },
+    {
+      "id": "gl-4",
+      "unitId": "giac-lo-vuong",
+      "at": [
+        7,
+        5
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "gl-5",
+      "unitId": "giac-lo-vuong",
+      "at": [
+        15,
+        5
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "gl-6",
+      "unitId": "giac-lo-vuong",
+      "at": [
+        12,
+        0
+      ],
+      "behavior": "hold"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 4,
+      "units": [
+        {
+          "id": "gl-7",
+          "unitId": "giac-lo-vuong",
+          "at": [
+            0,
+            4
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "gl-8",
+          "unitId": "giac-lo-vuong",
+          "at": [
+            21,
+            4
+          ],
+          "behavior": "charge"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "units": [
+        {
+          "id": "gl-9",
+          "unitId": "giac-lo-vuong",
+          "at": [
+            8,
+            0
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "cg-4",
+          "unitId": "cung-lo-vuong",
+          "at": [
+            16,
+            0
+          ],
+          "behavior": "in-range"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "don",
+      "trigger": {
+        "counter": "down:don",
+        "atLeast": 3
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Ba đồn núi đã vỡ. Lỗ Vương hết chỗ dựa."
+        }
+      ]
+    },
+    {
+      "id": "ky",
+      "trigger": {
+        "defeated": "nguyen-ky"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p7-ch07-lo-vuong"
+        }
+      ]
+    }
+  ],
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Hạ thủ lĩnh Nguyễn Kỵ (Lỗ Vương)",
+      "condition": {
+        "type": "defeat-unit",
+        "unitId": "nguyen-ky"
+      }
+    },
+    "secondary": [
+      {
+        "id": "ven-toan",
+        "text": "Không để mất đơn vị quân nào",
+        "condition": {
+          "type": "no-unit-lost"
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "don",
+        "text": "Phá cả 3 đồn núi",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "down:don",
+          "value": 3
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "trung",
+        "text": "Hồ Nguyên Trừng hạ ít nhất 2 mục tiêu, xong trong 9 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "feat-at-least",
+              "feat": "kill",
+              "units": [
+                "ho-nguyen-trung"
+              ],
+              "value": 2
+            },
+            {
+              "type": "turns-at-most",
+              "value": 9
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "binh-phu": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Ba đồn núi và Lỗ Vương đứng trên cao. Hỏa khí và hỏa pháo của Hồ Nguyên Trừng bắn từ xa, phá đồn mạnh hơn hẳn.",
+    "Quân giặc giữ các sườn núi, chỉ ra đánh khi quân ta bước vào khu của họ."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "tran-khat-chan",
+      "ho-nguyen-trung"
+    ]
+  },
+  "dialogues": {
+    "pre": "p7-ch07-pre",
+    "post": "p7-ch07-post"
+  }
+}

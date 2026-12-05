@@ -160,7 +160,7 @@ Mỗi lớp nhân vật cơ bản (Tier 1) có **2 nhánh lựa chọn thăng c�
 | **Trần Khát Chân** | Chủ Tướng (Lord) | Kiếm Sĩ | **Long Tiệp Thượng Tướng Quân** *(Đại Đao/Súng Thần Cơ; thăng theo cốt truyện sau trận Hải Triều 1390)* | — | **Bình Chiêm Đại Tướng** |
 | **Phạm Ngưu Tất & Phạm Tổ Thu** | Phó Tướng (Twin Knights) | Thuẫn Binh | **Thiết Giáp Tướng Quân** *(Thương/Đao)* | Cấm Vệ Quân | — |
 | **Hồ Nguyên Trừng** *(Ch.5–7)* | Nhà Chế Tạo (Artificer) | Công Thành Sư | **Thần Cơ Pháo Thủ** *(Hỏa Pháo/Hỏa Hổ)* | — | — |
-| **Hà Đức Lân** *(từ Ch.3)* | Mưu Sĩ (Tactician) | Mưu Sĩ | **Đại Quân Sư** *(Binh Thư/Kiếm)* | Tế Tửu Quốc Tử Giám | — |
+| **Hà Đức Lân** *(từ Ch.3; ✎ Toàn thư: quan Hành khiển)* | Mưu Sĩ (Tactician) | Mưu Sĩ | **Đại Quân Sư** *(Binh Thư/Kiếm)* | Tế Tửu Quốc Tử Giám | — |
 | **Lương Nguyên Bưu** *(từ Ch.3)* | Trinh Sát (Rogue) | Kiếm Sĩ | **Kiếm Thánh / Đao Vương** *(Kiếm)* | Du Kỵ Cung Thủ | — |
 | **Trần Nguyên Hãn** *(Ch.8, 10: khách, không đánh)* | Hậu Duệ Nhà Trần | — | — | — | *(chiến đấu từ Phần 8)* |
 

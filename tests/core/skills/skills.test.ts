@@ -427,3 +427,42 @@ describe("kỹ năng riêng Phần 6", () => {
     assert.equal(counter([SKILL.phucKich], [0, 1]), true);
   });
 });
+
+describe("kỹ năng riêng Phần 7", () => {
+  it("Hỏa Lôi Xung Thiên: địch sát bốn phía mục tiêu mất HP, còn ít nhất 1", () => {
+    const setup = mkSetup(["......", "......", "......"], { type: "turn-reached", value: 9 });
+    const s0 = battle(setup, [
+      mkUnit("p", "player", [0, 1], { skills: [SKILL.hoaLoi], stats: { atk: 8 } }),
+      mkUnit("e", "enemy", [2, 1], { stats: { hp: 60 }, behavior: "hold" }),
+      mkUnit("a", "enemy", [2, 0], { stats: { hp: 30 }, behavior: "hold" }),
+      mkUnit("b", "enemy", [3, 1], { stats: { hp: 30 }, hp: 1, behavior: "hold" }),
+      mkUnit("c", "enemy", [3, 2], { stats: { hp: 30 }, behavior: "hold" }),
+    ]);
+    const s = applyCommand(setup, s0, { type: "act", unitId: "p", to: [1, 1], action: { kind: "attack", targetId: "e" } }).state;
+    assert.equal(unitById(s, "a").hp, 30 - SKILL_NUM.hoaLoiDamage);
+    assert.equal(unitById(s, "b").hp, 1);
+    assert.equal(unitById(s, "c").hp, 30, "chéo góc thì không trúng");
+    assert.equal(s.counters[SKILL.hoaLoi], 1);
+  });
+
+  it("Khí Tiết Đốn Sơn: còn nửa HP trở xuống thì đánh mạnh hơn và chịu ít hơn", () => {
+    const atk = (hp: number) => dmg(open, [mkUnit("p", "player", [0, 0], { skills: [SKILL.khiTiet], hp, stats: { hp: 30, atk: 14 } }), mkUnit("e", "enemy", [1, 0])], "p", [0, 0], "e");
+    assert.equal(atk(15), atk(16) + SKILL_NUM.khiTietBonus);
+    const taken = (hp: number) => dmg(open, [mkUnit("e", "enemy", [1, 0], { stats: { atk: 14 } }), mkUnit("p", "player", [0, 0], { skills: [SKILL.khiTiet], hp, stats: { hp: 30 } })], "e", [1, 0], "p");
+    assert.equal(taken(15), taken(30) - SKILL_NUM.khiTietBonus);
+  });
+
+  it("Song Vệ: Trần Khát Chân nhận ít sát thương hơn khi Ngưu Tất hoặc Tổ Thu đứng kề", () => {
+    const taken = (guard: string[] | undefined, id = "tran-khat-chan") =>
+      dmg(open, [mkUnit("e", "enemy", [1, 0], { stats: { atk: 14 } }), mkUnit(id, "player", [0, 0]), mkUnit("g", "player", [0, 1], { skills: guard })], "e", [1, 0], id);
+    assert.equal(taken([SKILL.songVe]), taken(undefined) - SKILL_NUM.songVeReduce);
+    assert.equal(taken([SKILL.songVe], "linh"), taken(undefined, "linh"));
+  });
+
+  it("Thần Cơ Pháo: đánh công trình, thuyền lớn gây thêm sát thương", () => {
+    const vs = (skills: string[] | undefined, structure: boolean) =>
+      dmg(open, [mkUnit("p", "player", [0, 0], { skills, stats: { atk: 14 } }), mkUnit("e", "enemy", [1, 0], { structure, passive: structure })], "p", [0, 0], "e");
+    assert.equal(vs([SKILL.thanCo], true), vs(undefined, true) + SKILL_NUM.thanCoDamage);
+    assert.equal(vs([SKILL.thanCo], false), vs(undefined, false));
+  });
+});

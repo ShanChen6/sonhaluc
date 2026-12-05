@@ -131,7 +131,7 @@ test("rewardsFor: thưởng chương và thưởng của nhiệm vụ đã đạ
 test("Phần 3 Lê Hoàn: 11 chương, nhân vật chính có mặt và phải bảo vệ", () => {
   assert.deepEqual(
     PARTS.map((p) => p.hero),
-    ["ngo-quyen", "dinh-bo-linh", "le-hoan", "ly-cong-uan", "ly-thuong-kiet", "tran-hung-dao"],
+    ["ngo-quyen", "dinh-bo-linh", "le-hoan", "ly-cong-uan", "ly-thuong-kiet", "tran-hung-dao", "tran-khat-chan"],
   );
   const p3 = CHAPTERS.filter((c) => c.part === 3);
   assert.equal(p3.length, 11);
@@ -216,4 +216,19 @@ test("Phần 6 Trần Hưng Đạo: 14 chương + ngoại truyện; ngoại truy
   assert.ok(partSealed(6, ids), "thắng Ch.14 là có Ấn Biên niên");
   assert.equal(chapterLabel(p6[14]!), "Ngoại truyện");
   assert.equal(p6.slice(10).some((c) => c.player.some((p) => p.id === "tran-quoc-toan")), false, "Quốc Toản chỉ có mặt tới năm 1285");
+});
+
+test("Phần 7 Trần Khát Chân: 10 chương; Nguyên Trừng chỉ Ch.5–7; Nguyên Hãn là khách cần bảo vệ", () => {
+  const p7 = chaptersOf(7);
+  assert.equal(p7.length, 10);
+  for (const c of p7) assert.ok(loadChapter(c.id).initial().units.find((u) => u.id === "tran-khat-chan")?.isProtected, `${c.id}: Trần Khát Chân`);
+  assert.deepEqual(
+    p7.filter((c) => c.player.some((p) => p.id === "ho-nguyen-trung")).map((c) => c.number),
+    [5, 6, 7],
+  );
+  for (const id of ["p7-ch08", "p7-ch10"]) {
+    const han = loadChapter(id).initial().units.find((u) => u.id === "tran-nguyen-han");
+    assert.ok(han?.isProtected && han.transient, `${id}: Nguyên Hãn`);
+  }
+  assert.ok(partSealed(7, Object.fromEntries(p7.map((c) => [c.id, {}]))));
 });

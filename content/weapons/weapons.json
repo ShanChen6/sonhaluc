@@ -196,6 +196,48 @@
       ],
       "durability": 30,
       "durabilityCostPerUse": 1
+    },
+    {
+      "id": "hoa-sung",
+      "name": "Hỏa súng",
+      "type": "firearm",
+      "might": 9,
+      "hit": 70,
+      "crit": 5,
+      "range": [
+        1,
+        2
+      ],
+      "durability": 20,
+      "durabilityCostPerUse": 1
+    },
+    {
+      "id": "hoa-phao",
+      "name": "Hỏa pháo",
+      "type": "siege",
+      "might": 10,
+      "hit": 65,
+      "crit": 0,
+      "range": [
+        2,
+        3
+      ],
+      "durability": 15,
+      "durabilityCostPerUse": 1
+    },
+    {
+      "id": "thuyen-hoa-cong",
+      "name": "Thuyền chở củi lửa",
+      "type": "boat-light",
+      "might": 6,
+      "hit": 70,
+      "crit": 0,
+      "range": [
+        1,
+        1
+      ],
+      "durability": 10,
+      "durabilityCostPerUse": 1
     }
   ]
 }
