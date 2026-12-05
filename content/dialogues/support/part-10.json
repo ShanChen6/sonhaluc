@@ -12,7 +12,7 @@
         "Nguyễn Huệ",
         "Nguyễn Lữ"
       ],
-      "axis": "Trục ba anh em – thủy quân vào cửa Thuận An",
+      "axis": "Trục ba anh em – người đứng giữa",
       "conversations": [
         {
           "rank": "C",
@@ -52,8 +52,8 @@
         {
           "rank": "B",
           "chapterRange": [
-            3,
-            3
+            2,
+            2
           ],
           "title": "Sau đêm mở cổng Quy Nhơn",
           "setting": "Thành Quy Nhơn vừa vào tay nghĩa quân; anh Cả đang được mọi người tung hô ở sân phủ.",
@@ -84,8 +84,8 @@
         {
           "rank": "A",
           "chapterRange": [
-            7,
-            7
+            5,
+            5
           ],
           "title": "Trên thuyền trước cửa Thuận An",
           "setting": "Năm 1786, Nguyễn Lữ đốc thủy quân, Nguyễn Huệ sang thuyền anh trước giờ vào cửa biển.",
@@ -132,13 +132,13 @@
         "Nguyễn Huệ",
         "Nguyễn Nhạc"
       ],
-      "axis": "Trục huynh đệ – rạn nứt & giảng hòa",
+      "axis": "Trục huynh đệ – người cầm cờ",
       "conversations": [
         {
           "rank": "C",
           "chapterRange": [
-            2,
-            2
+            1,
+            1
           ],
           "title": "Kho lương chia cho ai",
           "setting": "Sau khi phá kho lương của cường hào, hai anh em đứng nhìn dân làng xếp hàng nhận thóc.",
@@ -177,86 +177,36 @@
         {
           "rank": "B",
           "chapterRange": [
-            8,
-            8
+            2,
+            2
           ],
-          "title": "Tiếng gọi từ mặt thành",
-          "setting": "Giữa trận đối đầu quanh Quy Nhơn, Nguyễn Nhạc đứng trên mặt thành gọi xuống.",
+          "title": "Người nằm trong cũi",
+          "setting": "Sáng hôm sau khi lấy phủ Quy Nhơn, Nguyễn Huệ tìm anh Cả đang ngồi xoa cổ tay ở sân phủ.",
           "lines": [
             {
+              "speaker": "Nguyễn Huệ",
+              "text": "Đêm qua nếu then cũi không lỏng, anh đã chết trong sân này rồi."
+            },
+            {
               "speaker": "Nguyễn Nhạc",
-              "text": "Huệ! Em đem quân vây thành của anh, em có còn nhớ ai đã dựng cờ ở Tây Sơn không?"
+              "text": "Thì em sẽ đánh vào bằng cách khác. Anh biết em không chịu đứng ngoài cổng lâu."
             },
             {
               "speaker": "Nguyễn Huệ",
-              "text": "Em nhớ. Em cũng nhớ anh đã nói: anh em mình làm gì cũng cùng nhau."
+              "text": "Lần sau, để em vào cũi."
+            },
+            {
+              "speaker": "Nguyễn Nhạc",
+              "text": "Không. Người cầm cờ phải là người dám vào trước. Còn em, em phải sống mà đánh những trận lớn hơn."
             },
             {
               "speaker": "Nguyễn Huệ",
-              "text": "Vậy sao giờ anh chia đất, giữ quân, mà không hỏi em một lời?"
+              "text": "Trận lớn hơn là trận nào?"
             },
             {
               "speaker": "Nguyễn Nhạc",
-              "text": "Vì anh là anh cả! Anh phải giữ cho cả nhà, giữ cho cả cơ nghiệp này."
-            },
-            {
-              "speaker": "Nguyễn Huệ",
-              "text": "Cơ nghiệp này là của những người đã chết vì nó, không phải của riêng anh em mình."
-            },
-            {
-              "speaker": "Nguyễn Nhạc",
-              "text": "...Em nói nặng lời quá."
-            },
-            {
-              "speaker": "Nguyễn Huệ",
-              "text": "Anh ra lệnh cho quân dưới thành ngừng bắn đi. Em sẽ ra lệnh cho quân em lùi lại một dặm."
-            },
-            {
-              "speaker": "Nguyễn Nhạc",
-              "text": "Được. Ta nói chuyện, chứ không đánh nhau nữa."
-            }
-          ]
-        },
-        {
-          "rank": "A",
-          "chapterRange": [
-            8,
-            8
-          ],
-          "title": "Chén trà giảng hòa",
-          "setting": "Sau khi hai bên lui quân, hai anh em ngồi riêng trong một ngôi chùa nhỏ.",
-          "lines": [
-            {
-              "speaker": "Nguyễn Nhạc",
-              "text": "Hồi nhỏ, mỗi lần em đánh nhau ngoài chợ, anh là người kéo em về."
-            },
-            {
-              "speaker": "Nguyễn Huệ",
-              "text": "Bây giờ anh em mình lại đánh nhau, và không ai kéo ai về được nữa."
-            },
-            {
-              "speaker": "Nguyễn Nhạc",
-              "text": "Anh già rồi, Huệ ạ. Anh muốn giữ những gì đã có."
-            },
-            {
-              "speaker": "Nguyễn Nhạc",
-              "text": "Còn em thì vẫn nhìn ra phía Bắc, nhìn xa hơn anh rất nhiều."
-            },
-            {
-              "speaker": "Nguyễn Huệ",
-              "text": "Em chỉ sợ, nếu anh em mình chia rẽ, người ngoài sẽ thừa cơ."
-            },
-            {
-              "speaker": "Nguyễn Nhạc",
-              "text": "Thế thì ta chia đường, nhưng không chia lòng. Anh giữ Quy Nhơn, em giữ từ Thăng Hoa, Điện Bàn trở ra."
-            },
-            {
-              "speaker": "Nguyễn Huệ",
-              "text": "Nếu phía Bắc có giặc, anh có gửi quân cho em không?"
-            },
-            {
-              "speaker": "Nguyễn Nhạc",
-              "text": "Nếu có giặc ngoài, anh em mình vẫn là một nhà."
+              "text": "Anh chưa biết. Nhưng anh nhìn em cầm giáo đêm qua, anh biết nó sẽ tới.",
+              "note": "kế cũi tù là **truyền thuyết**; ĐNTL chỉ chép năm 1773 đánh úp phủ Quy Nhơn. Lời thoại là viết thêm."
             }
           ]
         }
@@ -277,8 +227,8 @@
         {
           "rank": "C",
           "chapterRange": [
-            7,
-            7
+            5,
+            5
           ],
           "title": "Tả quân",
           "setting": "Trước khi tiến đánh Phú Xuân, Nguyễn Huệ giao cánh tả quân cho Võ Văn Nhậm.",
@@ -312,8 +262,8 @@
         {
           "rank": "B",
           "chapterRange": [
-            7,
-            7
+            5,
+            5
           ],
           "title": "Sau khi Phú Xuân hạ",
           "setting": "Thành Phú Xuân vừa mất, quân Tây Sơn bàn chuyện có nên ra Bắc Hà hay không.",
@@ -347,11 +297,11 @@
         {
           "rank": "A",
           "chapterRange": [
-            8,
-            8
+            5,
+            6
           ],
           "title": "Lệnh ra Bắc",
-          "setting": "Sau khi giảng hòa với anh Cả, Nguyễn Huệ gọi Võ Văn Nhậm vào trướng. Nhậm không ra trận ở Chương 8; cảnh này xảy ra sau trận.",
+          "setting": "Năm 1787, sau khi giảng hòa với anh Cả, Nguyễn Huệ gọi Võ Văn Nhậm vào trướng. Cảnh này xảy ra sau Chương 6, giữa hai lần ra Bắc.",
           "lines": [
             {
               "speaker": "Nguyễn Huệ",
@@ -401,8 +351,8 @@
         {
           "rank": "C",
           "chapterRange": [
-            10,
-            10
+            8,
+            8
           ],
           "title": "Tam Điệp",
           "setting": "Tại núi Tam Điệp, sau khi Ngô Văn Sở và Phan Văn Lân mang gươm sau lưng xin chịu tội, Quang Trung gọi riêng Ngô Thì Nhậm.",
@@ -440,8 +390,8 @@
         {
           "rank": "B",
           "chapterRange": [
-            10,
-            10
+            8,
+            8
           ],
           "title": "Lời hẹn mùng 7",
           "setting": "Tiệc khao quân ngày 30 tháng chạp ở Tam Điệp; đoàn quân vừa tới bằng lối ba người một võng, thay nhau đi suốt ngày đêm.",
@@ -483,8 +433,8 @@
         {
           "rank": "A",
           "chapterRange": [
-            10,
-            10
+            8,
+            8
           ],
           "title": "Phòng tuyến Tam Điệp",
           "setting": "Đêm cuối năm ở Tam Điệp, đại quân đã hội đủ, những bát rượu Tết sớm được rót.",
@@ -536,8 +486,8 @@
         {
           "rank": "C",
           "chapterRange": [
-            10,
-            10
+            8,
+            8
           ],
           "title": "Gươm sau lưng",
           "setting": "Ở Tam Điệp, trước khi vào trình diện Quang Trung, hai người buộc gươm sau lưng để xin chịu tội.",
@@ -567,8 +517,8 @@
         {
           "rank": "B",
           "chapterRange": [
-            11,
-            11
+            10,
+            10
           ],
           "title": "Trước đồn Ngọc Hồi",
           "setting": "Rạng sáng mùng 5 Tết, Phan Văn Lân đứng ở hàng tiền quân sau những tấm ván phủ rơm ướt; Ngô Văn Sở đi từ trung quân lên.",

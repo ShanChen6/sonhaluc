@@ -1,0 +1,538 @@
+{
+  "id": "p10-ch09",
+  "part": 10,
+  "stage": 3,
+  "number": 9,
+  "title": "Đồn Gián Khẩu & Hà Hồi (Mùng 3 Tết 1789)",
+  "context": "Ra tới sông Gián, nghĩa binh nhà Lê trấn giữ ở đó tan chạy trước. Tới sông Thanh Quyết, toán quân Thanh đi do thám trông thấy bóng cũng chạy; vua Quang Trung thúc quân đuổi, tới huyện Phú Xuyên bắt sống hết, không ai chạy về báo tin được. Nửa đêm mồng 3 tháng giêng năm Kỷ Dậu (1789) vua tới làng Hà Hồi, lặng lẽ vây kín, bắc loa truyền gọi, quân lính luân phiên dạ ran như có vài vạn người; quân trong đồn sợ hãi xin hàng (Hoàng Lê nhất thống chí, hồi 14). Gộp các nơi vào một bàn cờ là cách kể của game.",
+  "seed": 10109,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "f": "forest",
+      "h": "hill",
+      "K": "fort",
+      "v": "village",
+      "=": "road",
+      "R": "river",
+      "F": "ferry",
+      "B": "bridge"
+    },
+    "rows": [
+      "f....h.....f.....h...f",
+      "..f....v.KKK.v......f.",
+      ".h......KKKKK.....f...",
+      "...f....vKKKv.h.......",
+      "..f.........=........f",
+      "RRRRRRFRRRRRBRRRRFRRRR",
+      ".f.....f....=...f.....",
+      "...h........=.....h...",
+      ".f....f.....=....f....",
+      "RRRFRRRRRRRRBRRRRRRFRR",
+      "...f....f...=......f..",
+      "ff.....f....=.....f.ff"
+    ]
+  },
+  "areas": {
+    "vay-bac": {
+      "rect": [
+        8,
+        0,
+        12,
+        0
+      ]
+    },
+    "vay-nam": {
+      "rect": [
+        8,
+        4,
+        12,
+        4
+      ]
+    },
+    "vay-tay": {
+      "rect": [
+        6,
+        1,
+        7,
+        3
+      ]
+    },
+    "vay-dong": {
+      "rect": [
+        13,
+        1,
+        14,
+        3
+      ]
+    },
+    "ben-gian": {
+      "rect": [
+        0,
+        9,
+        21,
+        9
+      ]
+    },
+    "thanh-quyet": {
+      "rect": [
+        0,
+        6,
+        21,
+        7
+      ]
+    },
+    "bac": {
+      "rect": [
+        0,
+        0,
+        21,
+        0
+      ]
+    }
+  },
+  "turnLimit": 12,
+  "startingSupply": 60,
+  "startingMorale": 65,
+  "player": [
+    {
+      "id": "nguyen-hue",
+      "unitId": "nguyen-hue",
+      "at": [
+        12,
+        11
+      ]
+    },
+    {
+      "id": "ngo-van-so",
+      "unitId": "ngo-van-so",
+      "at": [
+        11,
+        11
+      ]
+    },
+    {
+      "id": "phan-van-lan",
+      "unitId": "phan-van-lan",
+      "at": [
+        13,
+        10
+      ]
+    },
+    {
+      "id": "ham-ho-hau",
+      "unitId": "ham-ho-hau",
+      "at": [
+        10,
+        11
+      ]
+    },
+    {
+      "id": "bb-1",
+      "unitId": "bo-binh-tay-son",
+      "at": [
+        9,
+        10
+      ]
+    },
+    {
+      "id": "bb-2",
+      "unitId": "bo-binh-tay-son",
+      "at": [
+        14,
+        11
+      ]
+    },
+    {
+      "id": "bb-3",
+      "unitId": "bo-binh-tay-son",
+      "at": [
+        15,
+        10
+      ]
+    },
+    {
+      "id": "ky-1",
+      "unitId": "ky-binh-tay-son",
+      "at": [
+        16,
+        11
+      ]
+    },
+    {
+      "id": "ky-2",
+      "unitId": "ky-binh-tay-son",
+      "at": [
+        6,
+        11
+      ]
+    },
+    {
+      "id": "sung-1",
+      "unitId": "sung-tay-son",
+      "at": [
+        11,
+        10
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "tuong-ha-hoi",
+      "unitId": "tuong-ha-hoi",
+      "at": [
+        10,
+        2
+      ],
+      "behavior": "hold",
+      "isBoss": true,
+      "tag": "ha-hoi"
+    },
+    {
+      "id": "hh-1",
+      "unitId": "linh-thanh",
+      "at": [
+        9,
+        1
+      ],
+      "behavior": "hold",
+      "tag": "ha-hoi"
+    },
+    {
+      "id": "hh-2",
+      "unitId": "linh-thanh",
+      "at": [
+        11,
+        1
+      ],
+      "behavior": "hold",
+      "tag": "ha-hoi"
+    },
+    {
+      "id": "hh-3",
+      "unitId": "linh-thanh",
+      "at": [
+        9,
+        3
+      ],
+      "behavior": "hold",
+      "tag": "ha-hoi"
+    },
+    {
+      "id": "hh-4",
+      "unitId": "linh-thanh",
+      "at": [
+        11,
+        3
+      ],
+      "behavior": "hold",
+      "tag": "ha-hoi"
+    },
+    {
+      "id": "hh-5",
+      "unitId": "sung-thanh",
+      "at": [
+        8,
+        2
+      ],
+      "behavior": "hold",
+      "tag": "ha-hoi"
+    },
+    {
+      "id": "hh-6",
+      "unitId": "sung-thanh",
+      "at": [
+        12,
+        2
+      ],
+      "behavior": "hold",
+      "tag": "ha-hoi"
+    },
+    {
+      "id": "gian-1",
+      "unitId": "huong-binh-le",
+      "at": [
+        3,
+        8
+      ],
+      "behavior": "hold",
+      "tag": "gian"
+    },
+    {
+      "id": "gian-2",
+      "unitId": "huong-binh-le",
+      "at": [
+        12,
+        8
+      ],
+      "behavior": "hold",
+      "tag": "gian"
+    },
+    {
+      "id": "gian-3",
+      "unitId": "huong-binh-le",
+      "at": [
+        19,
+        8
+      ],
+      "behavior": "hold",
+      "tag": "gian"
+    },
+    {
+      "id": "tham-1",
+      "unitId": "do-tham-thanh",
+      "at": [
+        3,
+        7
+      ],
+      "behavior": "hold",
+      "tag": "tham"
+    },
+    {
+      "id": "tham-2",
+      "unitId": "do-tham-thanh",
+      "at": [
+        9,
+        6
+      ],
+      "behavior": "hold",
+      "tag": "tham"
+    },
+    {
+      "id": "tham-3",
+      "unitId": "do-tham-thanh",
+      "at": [
+        16,
+        6
+      ],
+      "behavior": "hold",
+      "tag": "tham"
+    },
+    {
+      "id": "tham-4",
+      "unitId": "do-tham-thanh",
+      "at": [
+        20,
+        7
+      ],
+      "behavior": "hold",
+      "tag": "tham"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "gian",
+      "trigger": {
+        "reached": "ben-gian"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p10-ch09-gian"
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "gian-1",
+            "gian-2",
+            "gian-3"
+          ],
+          "behavior": "flee",
+          "goalArea": "bac"
+        }
+      ]
+    },
+    {
+      "id": "thanh-quyet",
+      "trigger": {
+        "reached": "thanh-quyet"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p10-ch09-tham"
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "tham-1",
+            "tham-2",
+            "tham-3",
+            "tham-4"
+          ],
+          "behavior": "flee",
+          "goalArea": "bac"
+        }
+      ]
+    },
+    {
+      "id": "vay-bac",
+      "trigger": {
+        "reached": "vay-bac"
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "vay",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "vay-nam",
+      "trigger": {
+        "reached": "vay-nam"
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "vay",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "vay-tay",
+      "trigger": {
+        "reached": "vay-tay"
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "vay",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "vay-dong",
+      "trigger": {
+        "reached": "vay-dong"
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "vay",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "loa",
+      "trigger": {
+        "counter": "vay",
+        "atLeast": 4
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p10-ch09-loa"
+        },
+        {
+          "type": "remove",
+          "units": [
+            "tuong-ha-hoi",
+            "hh-1",
+            "hh-2",
+            "hh-3",
+            "hh-4",
+            "hh-5",
+            "hh-6"
+          ],
+          "text": "Quân trong đồn Hà Hồi rụng rời, xin ra hàng."
+        },
+        {
+          "type": "counter",
+          "name": "hang",
+          "add": 1
+        }
+      ]
+    }
+  ],
+  "vision": 4,
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Vây kín bốn mặt đồn Hà Hồi, gọi hàng",
+      "condition": {
+        "type": "counter-at-least",
+        "counter": "hang",
+        "value": 1
+      }
+    },
+    "secondary": [
+      {
+        "id": "tham",
+        "text": "Không để toán do thám Thanh nào chạy về báo tin",
+        "condition": {
+          "type": "counter-at-most",
+          "counter": "escaped:tham",
+          "value": 0
+        },
+        "reward": {
+          "materials": 3
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "lan",
+        "text": "Phan Văn Lân hạ ít nhất 2 địch",
+        "condition": {
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "phan-van-lan"
+          ],
+          "value": 2
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không ai gục, xong trong 9 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 9
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "binh-phu": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Đêm: chỉ thấy địch trong 4 ô. Tới sông Gián thì hương binh bỏ chạy; tới sông Thanh Quyết thì do thám Thanh chạy về mép bắc: đuổi bắt cho hết.",
+    "Đồn Hà Hồi ở phía bắc: cho quân tới đủ bốn mặt (bắc, nam, đông, tây) thì đồn xin hàng, không cần đánh. Nguyễn Huệ gục là thua."
+  ],
+  "rewards": {
+    "materials": 3
+  },
+  "deployment": {
+    "forced": [
+      "nguyen-hue",
+      "ngo-van-so",
+      "phan-van-lan"
+    ]
+  },
+  "dialogues": {
+    "pre": "p10-ch09-pre",
+    "post": "p10-ch09-post"
+  }
+}

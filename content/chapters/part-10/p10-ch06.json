@@ -1,0 +1,553 @@
+{
+  "id": "p10-ch06",
+  "part": 10,
+  "stage": 2,
+  "number": 6,
+  "title": "Phù Lê Diệt Trịnh – Thăng Long (1786)",
+  "context": "Tháng 6 năm 1786 Nguyễn Hữu Chỉnh đi trước lấy kho lương Vị Hoàng, Nguyễn Huệ đem thủy quân theo sau, phá thủy quân Đinh Tích Nhưỡng ở cửa Luộc. Thuyền Tây Sơn tới bến Nam Dư, quân bỏ thuyền lên bộ đánh úp thủy binh ở cửa Thúy Ái đang lên bờ tản mát; quân của quận Thạc (Hoàng Phùng Cơ) đóng ở hồ Vạn Xuân đang ăn cơm thì bị đánh tan. Tới bến Tây Long, chúa Trịnh Khải cưỡi voi đốc chiến; quân Tây Sơn dùng hỏa hổ phun lửa, quân Trịnh vỡ, chúa chạy về phía tây. Ngày 26 tháng 6 Nguyễn Huệ vào Thăng Long, cấm quân sĩ cướp bóc (Hoàng Lê nhất thống chí, hồi 4). GDD cho chiêu mộ Ngô Thì Nhậm ở đây; ông ra với Tây Sơn năm 1788 nên game dời sang Chương 7.",
+  "seed": 10106,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "f": "forest",
+      "h": "hill",
+      "K": "fort",
+      "P": "palace",
+      "G": "gate",
+      "=": "road",
+      "w": "shallow-water",
+      "v": "village",
+      "R": "river",
+      "F": "ferry"
+    },
+    "rows": [
+      ".f...KKPPPPKK.......RR",
+      "....fKPPPPPPK..=====FR",
+      "..f..KKKGKKKK.=.....RR",
+      ".h.......=....=..v..RR",
+      "...f.....=...=......RR",
+      "..wwww...=..=...f...RR",
+      ".wwwwww..====.....v.FR",
+      "..wwww....=.........RR",
+      ".f.......=...f......RR",
+      "...h....=.....f...v.RR",
+      "f.....==....f.......FR",
+      "ff...f....h.....f...RR"
+    ]
+  },
+  "areas": {
+    "phu-chua": {
+      "rect": [
+        7,
+        0,
+        10,
+        1
+      ]
+    },
+    "tay-long": {
+      "rect": [
+        17,
+        0,
+        20,
+        2
+      ]
+    },
+    "thuy-ai": {
+      "rect": [
+        16,
+        5,
+        20,
+        7
+      ]
+    },
+    "tay": {
+      "rect": [
+        0,
+        0,
+        0,
+        4
+      ]
+    },
+    "gac-pc-3": {
+      "rect": [
+        6,
+        3,
+        11,
+        5
+      ]
+    },
+    "gac-tl-1": {
+      "rect": [
+        15,
+        0,
+        20,
+        3
+      ]
+    },
+    "gac-tl-2": {
+      "rect": [
+        13,
+        2,
+        18,
+        4
+      ]
+    }
+  },
+  "turnLimit": 12,
+  "startingSupply": 55,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "nguyen-hue",
+      "unitId": "nguyen-hue",
+      "at": [
+        18,
+        10
+      ]
+    },
+    {
+      "id": "nguyen-huu-chinh",
+      "unitId": "nguyen-huu-chinh",
+      "at": [
+        17,
+        9
+      ]
+    },
+    {
+      "id": "bb-1",
+      "unitId": "bo-binh-tay-son",
+      "at": [
+        19,
+        10
+      ]
+    },
+    {
+      "id": "bb-2",
+      "unitId": "bo-binh-tay-son",
+      "at": [
+        18,
+        11
+      ]
+    },
+    {
+      "id": "bb-3",
+      "unitId": "bo-binh-tay-son",
+      "at": [
+        19,
+        9
+      ]
+    },
+    {
+      "id": "hh-1",
+      "unitId": "hoa-ho-tay-son",
+      "at": [
+        17,
+        10
+      ]
+    },
+    {
+      "id": "hh-2",
+      "unitId": "hoa-ho-tay-son",
+      "at": [
+        18,
+        9
+      ]
+    },
+    {
+      "id": "sung-1",
+      "unitId": "sung-tay-son",
+      "at": [
+        16,
+        10
+      ]
+    },
+    {
+      "id": "ky-1",
+      "unitId": "ky-binh-tay-son",
+      "at": [
+        19,
+        11
+      ]
+    },
+    {
+      "id": "thuy-1",
+      "unitId": "thuy-binh-tay-son",
+      "at": [
+        21,
+        9
+      ]
+    },
+    {
+      "id": "thuy-2",
+      "unitId": "thuy-binh-tay-son",
+      "at": [
+        21,
+        11
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "ta-1",
+      "unitId": "thuy-binh-trinh",
+      "at": [
+        18,
+        6
+      ],
+      "behavior": "hold",
+      "tag": "trinh"
+    },
+    {
+      "id": "ta-2",
+      "unitId": "thuy-binh-trinh",
+      "at": [
+        19,
+        5
+      ],
+      "behavior": "hold",
+      "tag": "trinh"
+    },
+    {
+      "id": "ta-3",
+      "unitId": "thuy-binh-trinh",
+      "at": [
+        17,
+        7
+      ],
+      "behavior": "hold",
+      "tag": "trinh"
+    },
+    {
+      "id": "ta-4",
+      "unitId": "thuyen-trinh",
+      "at": [
+        21,
+        6
+      ],
+      "behavior": "hold",
+      "tag": "trinh"
+    },
+    {
+      "id": "hoang-phung-co",
+      "unitId": "hoang-phung-co",
+      "at": [
+        7,
+        5
+      ],
+      "behavior": "hold",
+      "onZeroHp": "retreat",
+      "tag": "trinh"
+    },
+    {
+      "id": "vx-1",
+      "unitId": "linh-trinh",
+      "at": [
+        6,
+        4
+      ],
+      "behavior": "hold",
+      "tag": "trinh"
+    },
+    {
+      "id": "vx-2",
+      "unitId": "linh-trinh",
+      "at": [
+        8,
+        6
+      ],
+      "behavior": "hold",
+      "tag": "trinh"
+    },
+    {
+      "id": "vx-3",
+      "unitId": "linh-trinh",
+      "at": [
+        7,
+        7
+      ],
+      "behavior": "hold",
+      "tag": "trinh"
+    },
+    {
+      "id": "vx-4",
+      "unitId": "linh-trinh",
+      "at": [
+        8,
+        4
+      ],
+      "behavior": "hold",
+      "tag": "trinh"
+    },
+    {
+      "id": "trinh-khai",
+      "unitId": "trinh-khai",
+      "at": [
+        8,
+        1
+      ],
+      "behavior": "hold",
+      "isBoss": true,
+      "onZeroHp": "retreat",
+      "tag": "phu"
+    },
+    {
+      "id": "pc-1",
+      "unitId": "cam-binh-trinh",
+      "at": [
+        7,
+        1
+      ],
+      "behavior": "hold",
+      "tag": "phu"
+    },
+    {
+      "id": "pc-2",
+      "unitId": "cam-binh-trinh",
+      "at": [
+        9,
+        1
+      ],
+      "behavior": "hold",
+      "tag": "phu"
+    },
+    {
+      "id": "pc-3",
+      "unitId": "cam-binh-trinh",
+      "at": [
+        8,
+        3
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-pc-3",
+      "tag": "phu"
+    },
+    {
+      "id": "pc-4",
+      "unitId": "sung-trinh",
+      "at": [
+        5,
+        0
+      ],
+      "behavior": "hold",
+      "tag": "phu"
+    },
+    {
+      "id": "pc-5",
+      "unitId": "sung-trinh",
+      "at": [
+        12,
+        0
+      ],
+      "behavior": "hold",
+      "tag": "phu"
+    },
+    {
+      "id": "pc-6",
+      "unitId": "sung-trinh",
+      "at": [
+        12,
+        2
+      ],
+      "behavior": "hold",
+      "tag": "phu"
+    },
+    {
+      "id": "tl-1",
+      "unitId": "linh-trinh",
+      "at": [
+        17,
+        1
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-tl-1",
+      "tag": "trinh"
+    },
+    {
+      "id": "tl-2",
+      "unitId": "voi-trinh",
+      "at": [
+        15,
+        3
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-tl-2",
+      "tag": "trinh"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 4,
+      "units": [
+        {
+          "id": "vien-1",
+          "unitId": "ky-trinh",
+          "at": [
+            0,
+            6
+          ],
+          "behavior": "charge",
+          "tag": "trinh"
+        },
+        {
+          "id": "vien-2",
+          "unitId": "ky-trinh",
+          "at": [
+            0,
+            9
+          ],
+          "behavior": "charge",
+          "tag": "trinh"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "an-com",
+      "trigger": {
+        "reached": "thuy-ai"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p10-ch06-thuy-ai"
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "hoang-phung-co",
+            "vx-1",
+            "vx-2",
+            "vx-3",
+            "vx-4",
+            "ta-1",
+            "ta-2",
+            "ta-3"
+          ],
+          "behavior": "charge"
+        }
+      ]
+    },
+    {
+      "id": "chay",
+      "trigger": {
+        "reached": "tay-long"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p10-ch06-tay-long"
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "trinh-khai"
+          ],
+          "behavior": "flee",
+          "goalArea": "tay"
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "pc-1",
+            "pc-2"
+          ],
+          "behavior": "charge"
+        }
+      ]
+    }
+  ],
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Vào phủ chúa Trịnh",
+      "condition": {
+        "type": "area-reached",
+        "area": "phu-chua"
+      }
+    },
+    "secondary": [
+      {
+        "id": "co",
+        "text": "Đánh lui Hoàng Phùng Cơ ở hồ Vạn Xuân",
+        "condition": {
+          "type": "defeat-unit",
+          "unitId": "hoang-phung-co"
+        },
+        "reward": {
+          "materials": 2
+        }
+      },
+      {
+        "id": "nhanh",
+        "text": "Vào phủ chúa trong 10 lượt",
+        "condition": {
+          "type": "turns-at-most",
+          "value": 10
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "hoa-ho",
+        "text": "Lính hỏa hổ hạ ít nhất 2 địch",
+        "condition": {
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "hh-1",
+            "hh-2"
+          ],
+          "value": 2
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không ai gục, xong trong 10 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 10
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "an-trien": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Quân ta lên bộ ở bến Nam Dư (đông nam). Thủy binh Trịnh ở Thúy Ái và quân hồ Vạn Xuân chưa phòng bị: tới Thúy Ái thì chúng mới xông ra.",
+    "Tới bến Tây Long thì Trịnh Khải bỏ chạy về phía tây. Hỏa hổ đánh gần, rất mạnh. Nguyễn Huệ gục là thua."
+  ],
+  "rewards": {
+    "materials": 3
+  },
+  "deployment": {
+    "forced": [
+      "nguyen-hue",
+      "nguyen-huu-chinh"
+    ]
+  },
+  "dialogues": {
+    "pre": "p10-ch06-pre",
+    "post": "p10-ch06-post"
+  }
+}

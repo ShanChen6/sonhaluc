@@ -63,8 +63,13 @@ Nhân vật cũng lệch: ví dụ Phần 1 của cây thăng cấp có Đỗ C�
 | P9 Ch.5 | Vượt sông Gianh năm 1633 | Không có trong sử; năm 1630 có trận lấy Nam Bố Chính | Đã sửa (06/12/2026): Ch.5 là trận Nam Bố Chính 1630; Lũy Thầy Ch.6, Nhật Lệ 1633 Ch.7 |
 | P9 Ch.8 | Trận năm 1634 | Không thấy chép | Đã làm (06/12/2026): ghi hư cấu |
 | P9 Ch.9 | Đập xả lũ ở trận 1648 | Sử chép đánh đêm, voi xung trận, không có đập | Đã sửa (06/12/2026): đánh đêm có voi, bắt tướng |
-| P10 | Bùi Thị Xuân, Trần Quang Diệu, Võ Văn Dũng ra trận | Rà soát nhân vật ngày 05/12 đã đưa ba người này ra khỏi các trận năm 1789 vì thiếu ghi chép | Shan xác nhận lại; nếu giữ thì ghi rõ là suy diễn |
-| P10 Ch.2 | Bùi Thị Xuân thuần voi rừng | Truyền thuyết | Ghi là truyền thuyết |
+| P10 | Bùi Thị Xuân, Trần Quang Diệu, Võ Văn Dũng ra trận | Rà soát nhân vật ngày 05/12 đã đưa ba người này ra khỏi các trận năm 1789 vì thiếu ghi chép | Shan chốt (05/12/2026): không ra trận, chỉ nhắc ở đoạn kết Ch.12 |
+| P10 Ch.2 | Bùi Thị Xuân thuần voi rừng | Truyền thuyết | Đã sửa (06/12/2026): theo quyết định trên, Ch.2 là trận đánh úp phủ Quy Nhơn năm 1773 |
+| P10 Ch.6 | Chiêu mộ Ngô Thì Nhậm năm 1786 | HLNTC: ông ra với Tây Sơn năm 1788 | Đã sửa (06/12/2026): gia nhập Ch.7 |
+| P10 Ch.8 | Vượt 3 trạm kiểm soát Nghệ An – Thanh Hóa | Thanh Nghệ là đất Tây Sơn | Đã sửa (06/12/2026): kén lính ba làng; do thám, thổ phỉ ghi hư cấu |
+| P10 Ch.10 | Chông sắt, địa lôi ở Ngọc Hồi | HLNTC không chép; chép ván rơm ướt và gió đổi chiều | Đã sửa (06/12/2026): bỏ chông, địa lôi; thêm gió đổi chiều |
+| P10 Ch.11 | Nguyễn Huệ đánh Khương Thượng | HLNTC: Đô đốc Long đánh, Huệ ở Ngọc Hồi | Đã sửa (06/12/2026): Đô đốc Long là khách cần bảo vệ |
+| P10 Ch.12 | Đợt phản công cuối của quân Thanh | Không có; quân Thanh vỡ chạy, cầu phao đứt | Đã sửa (06/12/2026): mục tiêu vào thành trước giữa trưa |
 
 ## 3. Quyết định cũ bị thay
 

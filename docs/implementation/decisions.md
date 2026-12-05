@@ -6,6 +6,7 @@ Ngày theo giờ Việt Nam (UTC+7).
 
 | Ngày | Quyết định | Chi tiết |
 | :--- | :--- | :--- |
+| 05/12/2026 | **Phần 10: Bùi Thị Xuân, Trần Quang Diệu, Võ Văn Dũng không ra trận**, chỉ nhắc ở đoạn kết Chương 12 (giữ kết quả rà soát nhân vật 05/12; ĐNTL, HLNTC không chép ba người ở các trận 1771–1789). Ch.2 "Nữ Tướng Cưỡi Voi" đổi thành trận đánh úp phủ Quy Nhơn năm 1773 | [v10/phan-10.md](../design/v10/phan-10.md) |
 | 05/12/2026 | **Hồng Hiến theo đội Phần 3 từ Ch.1 tới Ch.7** (hết trận phá Tống 981). Toàn thư chép ông làm Thái sư năm 980 và mất năm 988. Support Phần 1–3 viết lại theo đội hình mới, bỏ hẳn Support cũ giai đoạn 944–951 | [v10/phan-3.md](../design/v10/phan-3.md) |
 | 05/12/2026 | **Chiến dịch độc lập + Di sản gián tiếp**: người chơi nhảy cóc tự do giữa 10 phần nên **không kế thừa nhân vật** (cấp, chỉ số, kho đồ không sang phần khác). Mọi phần mở ngay, chương trong phần mở lần lượt. Thay bằng **Ấn Biên niên** (thắng chương cuối phần) và Di sản nhân vật. Con số và danh sách thưởng là bản phác (câu hỏi mở 11) | [v10/di-san.md](../design/v10/di-san.md) |
 | 05/12/2026 | **Thiết kế 10 phần thay thế** (Shan gửi): 10 phần, 109 chương + 1 ngoại truyện, cây thăng cấp hai nhánh và bậc 3. Thay cấu trúc 8 phần. Shan chốt: **giữ khung 10 phần và tên chương, sửa chỗ sai thời, ghi nhãn truyền thuyết**; GDD 10 phần là chuẩn khi hai tài liệu lệch nhau. Phần 2 kéo tới năm 979 (thay quyết định dừng ở 968) | [v10/ra-soat.md](../design/v10/ra-soat.md) |

@@ -516,3 +516,18 @@ describe("kỹ năng riêng Phần 9", () => {
     assert.equal(vs([SKILL.xungPhong], [1, 1]), vs(undefined, [1, 1]));
   });
 });
+
+describe("kỹ năng riêng Phần 10", () => {
+  it("Hành Quân Thần Tốc: bản thân +2 Di chuyển, đồng minh đứng kề +1, đứng xa thì không", () => {
+    const setup = mkSetup(["........", "........", "........"], { type: "turn-reached", value: 9 });
+    const s = battle(setup, [
+      mkUnit("h", "player", [0, 0], { skills: [SKILL.thanToc] }),
+      mkUnit("a", "player", [1, 0]),
+      mkUnit("b", "player", [5, 2]),
+      mkUnit("e", "enemy", [7, 2], { behavior: "hold" }),
+    ]);
+    assert.equal(unitById(s, "h").movBonus, SKILL_NUM.thanTocSelf);
+    assert.equal(unitById(s, "a").movBonus, SKILL_NUM.thanTocAlly);
+    assert.equal(unitById(s, "b").movBonus, undefined);
+  });
+});

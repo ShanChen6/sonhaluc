@@ -1,0 +1,396 @@
+{
+  "id": "p10-ch02",
+  "part": 10,
+  "stage": 1,
+  "number": 2,
+  "title": "Kế Cũi Tù Hạ Phủ Quy Nhơn (1773)",
+  "context": "Năm 1773 quân Tây Sơn đánh úp phủ Quy Nhơn; tuần phủ Nguyễn Khắc Tuyên bỏ thành chạy, Nguyễn Nhạc chiếm phủ (Đại Nam thực lục, Tiền biên chỉ chép \"đánh úp\"). Chuyện Nguyễn Nhạc tự vào cũi cho người khiêng nộp vào thành rồi nửa đêm phá cũi mở cổng là **truyền thuyết** dân gian. GDD đặt ở đây chương \"Nữ tướng cưỡi voi\" thu phục Bùi Thị Xuân; game bỏ vì sử không chép bà ở các trận 1771–1789.",
+  "seed": 10102,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "f": "forest",
+      "h": "hill",
+      "=": "road",
+      "C": "citadel-wall",
+      "g": "gate-closed",
+      "G": "gate",
+      "K": "fort",
+      "P": "palace"
+    },
+    "rows": [
+      "ff...h......CCCCCCCCCC",
+      "f..f....f...C..K...K.C",
+      "...f..h.....C........C",
+      ".h....f.....C...PPP..C",
+      "..f.....f...C...PPP..C",
+      "....=====..=g.......=G",
+      ".f......f...C........C",
+      "..h..f......C..K...K.C",
+      "f.....f..h..C........C",
+      "..f......f..C........C",
+      "ff...h......CCCCCCCCCC"
+    ]
+  },
+  "areas": {
+    "chot": {
+      "rect": [
+        13,
+        4,
+        13,
+        6
+      ]
+    },
+    "cong": {
+      "rect": [
+        12,
+        5,
+        12,
+        5
+      ]
+    },
+    "phu": {
+      "rect": [
+        16,
+        3,
+        18,
+        4
+      ]
+    },
+    "dong": {
+      "rect": [
+        21,
+        5,
+        21,
+        5
+      ]
+    },
+    "gac-tuan-1": {
+      "rect": [
+        7,
+        1,
+        11,
+        4
+      ]
+    },
+    "gac-tuan-2": {
+      "rect": [
+        7,
+        6,
+        11,
+        9
+      ]
+    }
+  },
+  "turnLimit": 10,
+  "startingSupply": 45,
+  "startingMorale": 55,
+  "player": [
+    {
+      "id": "nguyen-hue",
+      "unitId": "nguyen-hue",
+      "at": [
+        5,
+        5
+      ]
+    },
+    {
+      "id": "nguyen-lu",
+      "unitId": "nguyen-lu",
+      "at": [
+        5,
+        4
+      ]
+    },
+    {
+      "id": "nguyen-nhac",
+      "unitId": "nguyen-nhac",
+      "at": [
+        18,
+        7
+      ]
+    },
+    {
+      "id": "nq-1",
+      "unitId": "nghia-quan-tay-son",
+      "at": [
+        4,
+        6
+      ]
+    },
+    {
+      "id": "nq-2",
+      "unitId": "nghia-quan-tay-son",
+      "at": [
+        6,
+        6
+      ]
+    },
+    {
+      "id": "nq-3",
+      "unitId": "nghia-quan-tay-son",
+      "at": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "nq-4",
+      "unitId": "nghia-quan-tay-son",
+      "at": [
+        6,
+        4
+      ]
+    },
+    {
+      "id": "bb-1",
+      "unitId": "bo-binh-tay-son",
+      "at": [
+        3,
+        6
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "nguyen-khac-tuyen",
+      "unitId": "nguyen-khac-tuyen",
+      "at": [
+        17,
+        3
+      ],
+      "behavior": "hold",
+      "isBoss": true,
+      "tag": "phu"
+    },
+    {
+      "id": "ve-1",
+      "unitId": "linh-phu-nguyen",
+      "at": [
+        16,
+        4
+      ],
+      "behavior": "hold",
+      "tag": "phu"
+    },
+    {
+      "id": "ve-2",
+      "unitId": "linh-phu-nguyen",
+      "at": [
+        18,
+        4
+      ],
+      "behavior": "hold",
+      "tag": "phu"
+    },
+    {
+      "id": "gac-1",
+      "unitId": "linh-phu-nguyen",
+      "at": [
+        15,
+        3
+      ],
+      "behavior": "hold",
+      "tag": "phu"
+    },
+    {
+      "id": "gac-2",
+      "unitId": "linh-phu-nguyen",
+      "at": [
+        15,
+        7
+      ],
+      "behavior": "hold",
+      "tag": "phu"
+    },
+    {
+      "id": "gac-3",
+      "unitId": "linh-phu-nguyen",
+      "at": [
+        16,
+        5
+      ],
+      "behavior": "hold",
+      "tag": "phu"
+    },
+    {
+      "id": "cung-1",
+      "unitId": "cung-phu-nguyen",
+      "at": [
+        15,
+        1
+      ],
+      "behavior": "hold",
+      "tag": "phu"
+    },
+    {
+      "id": "cung-2",
+      "unitId": "cung-phu-nguyen",
+      "at": [
+        19,
+        1
+      ],
+      "behavior": "hold",
+      "tag": "phu"
+    },
+    {
+      "id": "tuan-1",
+      "unitId": "linh-phu-nguyen",
+      "at": [
+        9,
+        2
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-tuan-1",
+      "tag": "phu"
+    },
+    {
+      "id": "tuan-2",
+      "unitId": "linh-phu-nguyen",
+      "at": [
+        9,
+        8
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-tuan-2",
+      "tag": "phu"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "cui",
+      "trigger": {
+        "turn": 1,
+        "phase": "player"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p10-ch02-cui"
+        }
+      ]
+    },
+    {
+      "id": "mo-cong",
+      "trigger": {
+        "reached": "chot",
+        "unitId": "nguyen-nhac"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "cong",
+          "terrain": "gate"
+        },
+        {
+          "type": "scene",
+          "id": "p10-ch02-mo-cong"
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "gac-1",
+            "gac-2",
+            "gac-3",
+            "ve-1",
+            "ve-2"
+          ],
+          "behavior": "charge"
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "nguyen-khac-tuyen"
+          ],
+          "behavior": "flee",
+          "goalArea": "dong"
+        }
+      ]
+    }
+  ],
+  "vision": 4,
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Nguyễn Huệ vào phủ đường Quy Nhơn",
+      "condition": {
+        "type": "reach-tile",
+        "unitId": "nguyen-hue",
+        "area": "phu"
+      }
+    },
+    "secondary": [
+      {
+        "id": "tuyen",
+        "text": "Bắt Nguyễn Khắc Tuyên trước khi ông chạy ra cổng đông",
+        "condition": {
+          "type": "defeat-unit",
+          "unitId": "nguyen-khac-tuyen"
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "lu",
+        "text": "Nguyễn Lữ hạ ít nhất 2 địch",
+        "condition": {
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "nguyen-lu"
+          ],
+          "value": 2
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không ai gục, xong trong 9 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 9
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "binh-phu": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Nguyễn Nhạc ở trong thành (truyền thuyết kế cũi tù). Đưa ông tới cửa tây (cột ngay trong cổng) mà không đi sát lính gác: tới nơi thì cổng mở.",
+    "Cổng mở thì Nguyễn Khắc Tuyên bỏ chạy ra cổng đông. Nguyễn Huệ hoặc Nguyễn Nhạc gục là thua."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "nguyen-hue",
+      "nguyen-nhac",
+      "nguyen-lu"
+    ]
+  },
+  "dialogues": {
+    "pre": "p10-ch02-pre",
+    "post": "p10-ch02-post"
+  }
+}

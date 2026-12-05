@@ -131,7 +131,7 @@ test("rewardsFor: thưởng chương và thưởng của nhiệm vụ đã đạ
 test("Phần 3 Lê Hoàn: 11 chương, nhân vật chính có mặt và phải bảo vệ", () => {
   assert.deepEqual(
     PARTS.map((p) => p.hero),
-    ["ngo-quyen", "dinh-bo-linh", "le-hoan", "ly-cong-uan", "ly-thuong-kiet", "tran-hung-dao", "tran-khat-chan", "le-loi", "dao-duy-tu"],
+    ["ngo-quyen", "dinh-bo-linh", "le-hoan", "ly-cong-uan", "ly-thuong-kiet", "tran-hung-dao", "tran-khat-chan", "le-loi", "dao-duy-tu", "nguyen-hue"],
   );
   const p3 = CHAPTERS.filter((c) => c.part === 3);
   assert.equal(p3.length, 11);
@@ -155,7 +155,7 @@ test("chiến dịch độc lập: mọi phần có chương đều mở, chươ
     assert.equal(chapterUnlocked(chaptersOf(p.part)[0]!.id, {}), true);
     if (chaptersOf(p.part).length > 1) assert.equal(chapterUnlocked(chaptersOf(p.part)[1]!.id, {}), false);
   }
-  assert.equal(partUnlocked(10), false);
+  assert.equal(partUnlocked(11), false);
 });
 
 test("Di sản: Ấn Biên niên của phần khác cộng % EXP, nhân vật đi trọn phần trước được cộng chỉ số một lần", () => {
@@ -253,4 +253,15 @@ test("Phần 9 Đào Duy Từ: 10 chương; Đào Duy Từ mất năm 1634, Hữ
   assert.deepEqual(has("nguyen-huu-tien"), [6, 7, 8, 9, 10]);
   assert.ok(chaptersOf(9).find((c) => c.number === 2)?.practice, "Ch.2 là diễn tập");
   assert.ok(partSealed(9, Object.fromEntries(p9.map((c) => [c.id, {}]))));
+});
+
+test("Phần 10 Quang Trung: 12 chương; Nguyễn Huệ vắng Ch.7, 11; ba tướng chưa có ghi chép không ra trận", () => {
+  const p10 = chaptersOf(10);
+  assert.equal(p10.length, 12);
+  for (const c of p10) assert.ok(loadChapter(c.id).initial().units.some((u) => u.faction === "player" && u.isProtected), `${c.id}: cần người phải bảo vệ`);
+  const has = (id: string) => p10.filter((c) => c.player.some((p) => p.id === id)).map((c) => c.number);
+  assert.deepEqual(has("nguyen-hue"), [1, 2, 3, 4, 5, 6, 8, 9, 10, 12]);
+  assert.deepEqual(has("ngo-thi-nham"), [7, 8]);
+  for (const id of ["bui-thi-xuan", "tran-quang-dieu", "vo-van-dung"]) assert.deepEqual(has(id), [], `${id} không ra trận`);
+  assert.ok(partSealed(10, Object.fromEntries(p10.map((c) => [c.id, {}]))));
 });

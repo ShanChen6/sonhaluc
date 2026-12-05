@@ -8,7 +8,7 @@ import { inRange, pathTo, reachable } from "../grid/pathfinding";
 import { evaluate, inArea, type Condition } from "../objectives/objectives";
 import { combatExp, gainExp, withExpBonus, type StatGains } from "../progress/exp";
 import { pairId, supportBonus, type SupportLink } from "../progress/support";
-import { blocksCounter, has, isShielded, SKILL, SKILL_NUM, skillDamageBonus, skillReduction, supplyRelief, turnMoveBonus, turnStartMorale, type SkillView } from "../skills/skills";
+import { blocksCounter, has, isShielded, SKILL, SKILL_NUM, skillDamageBonus, skillReduction, supplyRelief, unitMoveBonus, turnStartMorale, type SkillView } from "../skills/skills";
 import { applyMorale, supplyCost, tickSupply, upkeepOf } from "../resources/resources";
 import { createRng } from "../rng";
 import type { Difficulty, Faction, Grid, MoraleEvent, RuleSet, UnitState } from "../types";
@@ -189,8 +189,7 @@ export function createBattle(
     log: [],
   };
   for (const u of s.units) if (u.passive) u.acted = true;
-  const movBonus = turnMoveBonus(s.units, "player", 1);
-  if (movBonus) for (const u of s.units) if (u.faction === "player") u.movBonus = movBonus;
+  for (const u of s.units) if (u.faction === "player") u.movBonus = unitMoveBonus(s.units, u, 1) || undefined;
   if (setup?.environment) s.tide = tideAt(setup.environment, 1);
   if (setup) {
     refreshTiles(setup, s);
@@ -690,8 +689,7 @@ function startTurn(setup: BattleSetup, s: BattleState, f: Faction, events: Battl
   s.phase = f;
   s.attackedBy = {};
   for (const u of s.units) if (u.faction === f) u.acted = !!u.passive;
-  const movBonus = turnMoveBonus(s.units, f, s.turn);
-  for (const u of s.units) if (u.faction === f) u.movBonus = movBonus || undefined;
+  for (const u of s.units) if (u.faction === f) u.movBonus = unitMoveBonus(s.units, u, s.turn) || undefined;
   events.push({ type: "turn-start", faction: f, turn: s.turn });
   if (f === "player") applyEnvironment(setup, s, events);
 

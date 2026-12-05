@@ -1238,11 +1238,11 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 * **Mạc Cảnh Huống:** Tôi già rồi, chạy không nổi. Cứ để tôi đứng ở cổng.
 * **Đào Duy Từ:** Người đứng ở cổng là người quan trọng nhất. Ông đứng thì người sau mới dám đứng.
 
-## Phần X: Nhà Tây Sơn (Cuối thế kỷ XVIII)
+## Phần X: Nhà Tây Sơn (1771–1789)
 
-> Chưa rà theo thiết kế 10 phần (số phần đã đổi theo thiết kế mới; số chương vẫn theo bản 8 phần cũ).
+> Rà theo thiết kế 10 phần (06/12/2026): số chương theo [phan-10.md](v10/phan-10.md). Bùi Thị Xuân, Trần Quang Diệu, Võ Văn Dũng không ra trận nên không có cặp Support (Shan chốt 05/12/2026). Bỏ hai hội thoại Huệ ↔ Nhạc năm 1787 (vây thành Quy Nhơn, giảng hòa) vì không có chương nào; việc ấy kể ở cảnh sau Chương 6.
 
-### Giai đoạn 1: Chương 1–4 — Dựng cờ Tây Sơn & Hạ thành Quy Nhơn
+### Giai đoạn 1: Chương 1–4 — Dựng cờ Tây Sơn & Nam chinh
 
 #### 1. Nguyễn Huệ ↔ Nguyễn Lữ *(Trục ba anh em – người đứng giữa)*
 
@@ -1255,7 +1255,7 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 * **Nguyễn Huệ:** Đứng giữa thì mệt.
 * **Nguyễn Lữ:** Mệt cũng được. Miễn là ba anh em còn ngồi chung một đống lửa.
 
-##### Support B — Chương 3: Sau đêm mở cổng Quy Nhơn
+##### Support B — Chương 2: Sau đêm mở cổng Quy Nhơn
 * **Bối cảnh:** Thành Quy Nhơn vừa vào tay nghĩa quân; anh Cả đang được mọi người tung hô ở sân phủ.
 * **Nguyễn Lữ:** Người ta chỉ nhắc anh Cả nằm cũi vào thành. Không ai nhắc người khiêng cũi.
 * **Nguyễn Huệ:** Anh muốn người ta nhắc à?
@@ -1266,9 +1266,9 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 
 ---
 
-#### 2. Nguyễn Huệ ↔ Nguyễn Nhạc *(Trục huynh đệ – chí lớn & lối đi riêng)*
+#### 2. Nguyễn Huệ ↔ Nguyễn Nhạc *(Trục huynh đệ – người cầm cờ)*
 
-##### Support C — Chương 2: Kho lương chia cho ai
+##### Support C — Chương 1: Kho lương chia cho ai
 * **Bối cảnh:** Sau khi phá kho lương của cường hào, hai anh em đứng nhìn dân làng xếp hàng nhận thóc.
 * **Nguyễn Nhạc:** Chia hết thế này thì mùa sau quân ta ăn gì?
 * **Nguyễn Huệ:** Mùa sau, những người hôm nay nhận thóc sẽ mang con em đến theo ta.
@@ -1279,13 +1279,23 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 * **Nguyễn Huệ:** Em biết. Anh em mình dựng cờ cùng nhau, thì việc gì cũng cùng nhau.
 * *(Ghi chú: việc chia kho cho dân theo truyền thống dân gian; sử nhà Nguyễn chép khác.)*
 
+##### Support B — Chương 2: Người nằm trong cũi
+* **Bối cảnh:** Sáng hôm sau khi lấy phủ Quy Nhơn, Nguyễn Huệ tìm anh Cả đang ngồi xoa cổ tay ở sân phủ.
+* **Nguyễn Huệ:** Đêm qua nếu then cũi không lỏng, anh đã chết trong sân này rồi.
+* **Nguyễn Nhạc:** Thì em sẽ đánh vào bằng cách khác. Anh biết em không chịu đứng ngoài cổng lâu.
+* **Nguyễn Huệ:** Lần sau, để em vào cũi.
+* **Nguyễn Nhạc:** Không. Người cầm cờ phải là người dám vào trước. Còn em, em phải sống mà đánh những trận lớn hơn.
+* **Nguyễn Huệ:** Trận lớn hơn là trận nào?
+* **Nguyễn Nhạc:** Anh chưa biết. Nhưng anh nhìn em cầm giáo đêm qua, anh biết nó sẽ tới.
+* *(Ghi chú: kế cũi tù là **truyền thuyết**; ĐNTL chỉ chép năm 1773 đánh úp phủ Quy Nhơn. Lời thoại là viết thêm.)*
+
 ---
 
-### Giai đoạn 2: Chương 5–8 — Nam chinh & Bắc tiến
+### Giai đoạn 2: Chương 5–7 — Phú Xuân, Thăng Long & lui về Tam Điệp
 
-#### 1. Nguyễn Huệ ↔ Nguyễn Lữ *(Trục ba anh em – thủy quân vào cửa Thuận An)*
+#### 1. Nguyễn Huệ ↔ Nguyễn Lữ *(tiếp theo)*
 
-##### Support A — Chương 7: Trên thuyền trước cửa Thuận An
+##### Support A — Chương 5: Trên thuyền trước cửa Thuận An
 * **Bối cảnh:** Năm 1786, Nguyễn Lữ đốc thủy quân, Nguyễn Huệ sang thuyền anh trước giờ vào cửa biển.
 * **Nguyễn Huệ:** Mười năm trước anh vào Gia Định, em còn đi theo sau anh.
 * **Nguyễn Lữ:** Bây giờ thì anh đi theo em. Anh Cả bảo thế, anh cũng thấy thế là phải.
@@ -1297,7 +1307,7 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 
 #### 2. Nguyễn Huệ ↔ Võ Văn Nhậm *(Trục chủ tướng & con rể anh Cả – lòng tin có giới hạn)*
 
-##### Support C — Chương 7: Tả quân
+##### Support C — Chương 5: Tả quân
 * **Bối cảnh:** Trước khi tiến đánh Phú Xuân, Nguyễn Huệ giao cánh tả quân cho Võ Văn Nhậm.
 * **Võ Văn Nhậm:** Thưa tướng quân, cánh tả có cả đội bộ binh mạnh nhất. Ngài tin giao cho tôi?
 * **Nguyễn Huệ:** Ông là con rể anh Cả. Anh Cả tin ông, thì ta cũng tin.
@@ -1306,7 +1316,7 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 * **Võ Văn Nhậm:** Tôi là người nhà cả hai bên. Không hỏi bây giờ thì sau này khó hỏi.
 * **Nguyễn Huệ:** Ngày đó chưa tới. Hôm nay, chỉ cần ông giữ được cánh tả.
 
-##### Support B — Chương 7: Sau khi Phú Xuân hạ
+##### Support B — Chương 5: Sau khi Phú Xuân hạ
 * **Bối cảnh:** Thành Phú Xuân vừa mất, quân Tây Sơn bàn chuyện có nên ra Bắc Hà hay không.
 * **Võ Văn Nhậm:** Nguyễn Hữu Chỉnh nói đường ra Bắc đã mở, chỉ cần đi là được.
 * **Nguyễn Huệ:** Chỉnh biết đường. Nhưng ta chưa biết lòng Chỉnh.
@@ -1315,8 +1325,8 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 * **Võ Văn Nhậm:** Câu ấy... cũng có thể nói về bất cứ ai trong quân này.
 * **Nguyễn Huệ:** Phải. Nên ta mới cần những người dám hỏi thẳng như ông.
 
-##### Support A — Chương 8: Lệnh ra Bắc
-* **Bối cảnh:** Sau khi giảng hòa với anh Cả, Nguyễn Huệ gọi Võ Văn Nhậm vào trướng. Nhậm không ra trận ở Chương 8; cảnh này xảy ra sau trận.
+##### Support A — Chương 5–6 (năm 1787): Lệnh ra Bắc
+* **Bối cảnh:** Năm 1787, sau khi giảng hòa với anh Cả, Nguyễn Huệ gọi Võ Văn Nhậm vào trướng. Cảnh này xảy ra sau Chương 6, giữa hai lần ra Bắc.
 * **Nguyễn Huệ:** Chỉnh đã quay về với vua Lê, cầm quyền ở Bắc Hà, gọi không về. Ta muốn ông đem quân ra.
 * **Võ Văn Nhậm:** Tôi vừa đứng giữa hai anh em ngài ở Quy Nhơn. Giờ ngài lại tin giao trọng binh cho tôi?
 * **Nguyễn Huệ:** Ta giao. Và ta cũng cho Ngô Văn Sở, Phan Văn Lân đi cùng làm tham tán.
@@ -1326,37 +1336,13 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 * **Nguyễn Huệ:** Đi đi. Giữ được Bắc Hà, ông sẽ không cần ai bênh vực.
 * *(Ghi chú: Hoàng Lê nhất thống chí chép Huệ sai Sở, Lân làm tham tán để chia bớt quyền của Nhậm. Năm 1788, Sở mật báo Nhậm làm phản, Huệ ra Bắc giết Nhậm. Lời thoại trong trướng là viết thêm, không có trong sử.)*
 
-#### 3. Nguyễn Huệ ↔ Nguyễn Nhạc *(Trục huynh đệ – rạn nứt & giảng hòa)*
-
-##### Support B — Chương 8: Tiếng gọi từ mặt thành
-* **Bối cảnh:** Giữa trận đối đầu quanh Quy Nhơn, Nguyễn Nhạc đứng trên mặt thành gọi xuống.
-* **Nguyễn Nhạc:** Huệ! Em đem quân vây thành của anh, em có còn nhớ ai đã dựng cờ ở Tây Sơn không?
-* **Nguyễn Huệ:** Em nhớ. Em cũng nhớ anh đã nói: anh em mình làm gì cũng cùng nhau.
-* **Nguyễn Huệ:** Vậy sao giờ anh chia đất, giữ quân, mà không hỏi em một lời?
-* **Nguyễn Nhạc:** Vì anh là anh cả! Anh phải giữ cho cả nhà, giữ cho cả cơ nghiệp này.
-* **Nguyễn Huệ:** Cơ nghiệp này là của những người đã chết vì nó, không phải của riêng anh em mình.
-* **Nguyễn Nhạc:** ...Em nói nặng lời quá.
-* **Nguyễn Huệ:** Anh ra lệnh cho quân dưới thành ngừng bắn đi. Em sẽ ra lệnh cho quân em lùi lại một dặm.
-* **Nguyễn Nhạc:** Được. Ta nói chuyện, chứ không đánh nhau nữa.
-
-##### Support A — Chương 8: Chén trà giảng hòa
-* **Bối cảnh:** Sau khi hai bên lui quân, hai anh em ngồi riêng trong một ngôi chùa nhỏ.
-* **Nguyễn Nhạc:** Hồi nhỏ, mỗi lần em đánh nhau ngoài chợ, anh là người kéo em về.
-* **Nguyễn Huệ:** Bây giờ anh em mình lại đánh nhau, và không ai kéo ai về được nữa.
-* **Nguyễn Nhạc:** Anh già rồi, Huệ ạ. Anh muốn giữ những gì đã có.
-* **Nguyễn Nhạc:** Còn em thì vẫn nhìn ra phía Bắc, nhìn xa hơn anh rất nhiều.
-* **Nguyễn Huệ:** Em chỉ sợ, nếu anh em mình chia rẽ, người ngoài sẽ thừa cơ.
-* **Nguyễn Nhạc:** Thế thì ta chia đường, nhưng không chia lòng. Anh giữ Quy Nhơn, em giữ từ Thăng Hoa, Điện Bàn trở ra.
-* **Nguyễn Huệ:** Nếu phía Bắc có giặc, anh có gửi quân cho em không?
-* **Nguyễn Nhạc:** Nếu có giặc ngoài, anh em mình vẫn là một nhà.
-
 ---
 
-### Giai đoạn 3: Chương 9–12 — Thần tốc ra Bắc & Đại phá Ngọc Hồi – Đống Đa
+### Giai đoạn 3: Chương 8–12 — Thần tốc ra Bắc & Đại phá Ngọc Hồi – Đống Đa
 
 #### 1. Nguyễn Huệ ↔ Ngô Thì Nhậm *(Trục quân vương & mưu sĩ – lui để tiến)*
 
-##### Support C — Chương 10: Tam Điệp
+##### Support C — Chương 8: Tam Điệp
 * **Bối cảnh:** Tại núi Tam Điệp, sau khi Ngô Văn Sở và Phan Văn Lân mang gươm sau lưng xin chịu tội, Quang Trung gọi riêng Ngô Thì Nhậm.
 * **Nguyễn Huệ:** Sở và Lân đều nói kế lui quân về đây là của khanh.
 * **Ngô Thì Nhậm:** Tâu bệ hạ, đúng là của thần. Nếu đánh, quân ta ở Bắc đã mất sạch trước khi bệ hạ tới.
@@ -1366,7 +1352,7 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 * **Ngô Thì Nhậm:** Đến Tết. Chúng đang mải yến tiệc ở Thăng Long.
 * **Nguyễn Huệ:** Vậy ta sẽ ăn Tết cùng chúng.
 
-##### Support B — Chương 10: Lời hẹn mùng 7
+##### Support B — Chương 8: Lời hẹn mùng 7
 * **Bối cảnh:** Tiệc khao quân ngày 30 tháng chạp ở Tam Điệp; đoàn quân vừa tới bằng lối ba người một võng, thay nhau đi suốt ngày đêm.
 * **Ngô Thì Nhậm:** Ba người một võng, hai người khiêng một người nghỉ. Thần chưa từng thấy quân nào đi nhanh như thế.
 * **Nguyễn Huệ:** Đi nhanh chưa đủ. Phải tới nơi mà vẫn còn sức đánh.
@@ -1377,7 +1363,7 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 * **Nguyễn Huệ:** Còn khanh, đánh xong trận này, ta cần khanh lo việc dựng lại hòa hiếu với nước lớn.
 * **Ngô Thì Nhậm:** Đánh để giữ nước, rồi hòa để giữ dân. Thần hiểu ý bệ hạ.
 
-##### Support A — Chương 10: Phòng tuyến Tam Điệp
+##### Support A — Chương 8: Phòng tuyến Tam Điệp
 * **Bối cảnh:** Đêm cuối năm ở Tam Điệp, đại quân đã hội đủ, những bát rượu Tết sớm được rót.
 * **Nguyễn Huệ:** Khanh đã giữ được cánh quân này cho ta. Không có nó, ta không đủ sức tiến.
 * **Ngô Thì Nhậm:** Thần chỉ làm đúng điều một người mưu sĩ phải làm: biết khi nào nên lui.
@@ -1389,7 +1375,7 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 
 #### 2. Ngô Văn Sở ↔ Phan Văn Lân *(Trục hai tướng giữ Bắc Hà – lui quân & rửa nhục)*
 
-##### Support C — Chương 10: Gươm sau lưng
+##### Support C — Chương 8: Gươm sau lưng
 * **Bối cảnh:** Ở Tam Điệp, trước khi vào trình diện Quang Trung, hai người buộc gươm sau lưng để xin chịu tội.
 * **Phan Văn Lân:** Nếu bệ hạ chém, xin chém tôi trước. Trận Như Nguyệt là lỗi của tôi.
 * **Ngô Văn Sở:** Ông đem một nghìn quân lội sông giữa trời rét. Tôi là người cho ông đi.
@@ -1397,7 +1383,7 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 * **Ngô Văn Sở:** Tôi giấu việc thua ấy, rồi rút cả quân. Nhục của ông, tôi cũng mang một nửa.
 * **Phan Văn Lân:** Vậy thì vào thôi. Hai người cùng mang thì nhẹ hơn.
 
-##### Support B — Chương 11: Trước đồn Ngọc Hồi
+##### Support B — Chương 10: Trước đồn Ngọc Hồi
 * **Bối cảnh:** Rạng sáng mùng 5 Tết, Phan Văn Lân đứng ở hàng tiền quân sau những tấm ván phủ rơm ướt; Ngô Văn Sở đi từ trung quân lên.
 * **Ngô Văn Sở:** Bệ hạ cho ông đi tiên phong. Ông biết vì sao không?
 * **Phan Văn Lân:** Vì tôi đã thua một lần, nên phải thắng lần này.

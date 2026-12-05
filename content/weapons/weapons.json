@@ -238,6 +238,20 @@
       ],
       "durability": 10,
       "durabilityCostPerUse": 1
+    },
+    {
+      "id": "hoa-ho",
+      "name": "Hỏa hổ",
+      "type": "firearm",
+      "might": 10,
+      "hit": 75,
+      "crit": 5,
+      "range": [
+        1,
+        1
+      ],
+      "durability": 15,
+      "durabilityCostPerUse": 1
     }
   ]
 }

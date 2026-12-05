@@ -312,6 +312,8 @@
 ---
 
 ## PHẦN 10: ÁO VẢI CỜ ĐÀO – QUANG TRUNG (1771 – 1789) | 12 CHƯƠNG
+
+✎ *Đã làm trong code theo [phan-10.md](phan-10.md) (06/12/2026), đối chiếu Đại Nam thực lục và Hoàng Lê nhất thống chí. Shan chốt (05/12/2026): Bùi Thị Xuân, Trần Quang Diệu, Võ Văn Dũng không ra trận, chỉ nhắc ở đoạn kết. Chỗ lệch: Ch.2 là trận phủ Quy Nhơn 1773 (kế cũi tù, truyền thuyết); Ngô Thì Nhậm gia nhập Ch.7 (ra với Tây Sơn năm 1788); Ch.8 bỏ trạm kiểm soát; Ch.10 bỏ chông sắt, địa lôi; Ch.11 do Đô đốc Long đánh; Ch.12 không có phản công cuối.*
 *(Chương kết khép lại toàn bộ hành trình 10 phần sử thi)*
 
 ### I. Nhân Vật Chủ Chốt

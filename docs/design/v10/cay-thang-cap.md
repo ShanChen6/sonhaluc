@@ -196,10 +196,10 @@ Mỗi lớp nhân vật cơ bản (Tier 1) có **2 nhánh lựa chọn thăng c�
 | Nhân Vật | Vai Trò | Lớp Cơ Bản (Tier 1) | Nhánh Thăng Cấp Chuẩn (Tier 2) | Nhánh Thay Thế (Tier 2 Alt) | Lớp Huyền Thoại (Tier 3) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Nguyễn Huệ** | Chủ Tướng (Lord) | Kiếm Sĩ | **Bắc Bình Vương** *(Đại Đao/Hỏa Hổ; thăng theo cốt truyện năm 1786)* | — | **Quang Trung Hoàng Đế** *(lên ngôi năm 1788)* |
-| **Bùi Thị Xuân** *(từ Ch.2)* | Nữ Đô Đốc Tượng Binh (Elephant Lord) | Quản Tượng | **Thiết Tượng Chiến Tướng** *(Song Kiếm/Voi)* | Kiếm Thánh | **Tây Sơn Nữ Kiệt** |
-| **Trần Quang Diệu** *(từ Ch.3)* | Đại Đô Đốc (Paladin) | Khinh Kỵ | **Thiết Kỵ Xung Phong** *(Thương/Kiếm)* | Thiết Giáp Tướng Quân | **Thiếu Phó Đại Tướng** |
-| **Ngô Thì Nhậm** *(từ Ch.7)* | Quân Sư Bắc Hà (Grand Strategist) | Mưu Sĩ | **Đại Quân Sư** *(Binh Thư; giữ Kế Sách Tam Điệp)* | Tế Tửu Quốc Tử Giám | **Binh Bộ Thượng Thư** |
-| **Võ Văn Dũng & Nguyễn Văn Tuyết** *(từ Ch.4)* | Biệt Kích (Twin Assassins) | Kiếm Sĩ | **Kiếm Thánh / Đao Vương** *(Đại Đao)* | Du Kỵ Cung Thủ | **Đại Đô Đốc Tây Sơn** |
+| ~~**Bùi Thị Xuân**~~ ✎ *(không ra trận, Shan chốt 05/12/2026)* | Nữ Đô Đốc Tượng Binh (Elephant Lord) | Quản Tượng | **Thiết Tượng Chiến Tướng** *(Song Kiếm/Voi)* | Kiếm Thánh | **Tây Sơn Nữ Kiệt** |
+| ~~**Trần Quang Diệu**~~ ✎ *(không ra trận)* | Đại Đô Đốc (Paladin) | Khinh Kỵ | **Thiết Kỵ Xung Phong** *(Thương/Kiếm)* | Thiết Giáp Tướng Quân | **Thiếu Phó Đại Tướng** |
+| **Ngô Thì Nhậm** *(từ Ch.7; ✎ game: Ch.7–8)* | Quân Sư Bắc Hà (Grand Strategist) | Mưu Sĩ | **Đại Quân Sư** *(Binh Thư; giữ Kế Sách Tam Điệp)* | Tế Tửu Quốc Tử Giám | **Binh Bộ Thượng Thư** |
+| **Võ Văn Dũng & Nguyễn Văn Tuyết** *(từ Ch.4; ✎ game: chỉ Nguyễn Văn Tuyết, Ch.7–8; Võ Văn Dũng không ra trận)* | Biệt Kích (Twin Assassins) | Kiếm Sĩ | **Kiếm Thánh / Đao Vương** *(Đại Đao)* | Du Kỵ Cung Thủ | **Đại Đô Đốc Tây Sơn** |
 
 ---
 

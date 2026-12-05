@@ -1,0 +1,480 @@
+{
+  "id": "p10-ch08",
+  "part": 10,
+  "stage": 3,
+  "number": 8,
+  "title": "Lên Ngôi Hoàng Đế – Xuất Quân Thần Tốc (1788)",
+  "context": "Nhận tin của Nguyễn Văn Tuyết, Bắc Bình Vương đắp đàn trên núi Bân, lên ngôi hoàng đế, đặt niên hiệu Quang Trung, ngày 25 tháng chạp năm Mậu Thân (1788) xuất quân. Ngày 29 tới Nghệ An, vua hỏi kế Nguyễn Thiếp, sai Hám Hổ Hầu kén lính, ba suất đinh lấy một, được hơn 1 vạn; rồi duyệt binh, dụ quân sĩ. Tới núi Tam Điệp, Sở và Lân mang gươm sau lưng ra xin chịu tội (Hoàng Lê nhất thống chí, hồi 14). Lối đi ba người một võng theo Lê triều dã sử (HLNTC dẫn). Toán do thám và thổ phỉ dọc đường là hư cấu.",
+  "seed": 10108,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "f": "forest",
+      "h": "hill",
+      "M": "mountain",
+      "=": "road",
+      "v": "village",
+      "R": "river",
+      "F": "ferry"
+    },
+    "rows": [
+      "MMMM....MMMMMMM....MMM",
+      "M....f..=.MM...f.....M",
+      "..f.....=.....h...f...",
+      ".h...f..=..v......h...",
+      "RRRRRRRRFRRRRRRRRFRRRR",
+      "..f.....=....f....f...",
+      ".v...h..=..f.....v....",
+      "...f....=.....h.......",
+      "f.....f.=..f.....f..f.",
+      "..h.....=....v....h...",
+      "f...f...=......f....ff",
+      "ff......=......f....ff"
+    ]
+  },
+  "areas": {
+    "tam-diep": {
+      "rect": [
+        4,
+        0,
+        18,
+        1
+      ]
+    },
+    "lang-1": {
+      "rect": [
+        1,
+        6,
+        1,
+        6
+      ]
+    },
+    "lang-2": {
+      "rect": [
+        17,
+        6,
+        17,
+        6
+      ]
+    },
+    "lang-3": {
+      "rect": [
+        13,
+        9,
+        13,
+        9
+      ]
+    },
+    "thoat": {
+      "rect": [
+        21,
+        1,
+        21,
+        3
+      ]
+    },
+    "gac-cuop-1": {
+      "rect": [
+        6,
+        2,
+        10,
+        3
+      ]
+    },
+    "gac-cuop-2": {
+      "rect": [
+        15,
+        2,
+        19,
+        3
+      ]
+    },
+    "gac-cuop-3": {
+      "rect": [
+        9,
+        1,
+        13,
+        2
+      ]
+    }
+  },
+  "turnLimit": 7,
+  "startingSupply": 60,
+  "startingMorale": 65,
+  "player": [
+    {
+      "id": "nguyen-hue",
+      "unitId": "nguyen-hue",
+      "at": [
+        8,
+        11
+      ]
+    },
+    {
+      "id": "ham-ho-hau",
+      "unitId": "ham-ho-hau",
+      "at": [
+        7,
+        11
+      ]
+    },
+    {
+      "id": "nguyen-van-tuyet",
+      "unitId": "nguyen-van-tuyet",
+      "at": [
+        9,
+        11
+      ]
+    },
+    {
+      "id": "bb-1",
+      "unitId": "bo-binh-tay-son",
+      "at": [
+        9,
+        10
+      ]
+    },
+    {
+      "id": "bb-2",
+      "unitId": "bo-binh-tay-son",
+      "at": [
+        7,
+        10
+      ]
+    },
+    {
+      "id": "voi-1",
+      "unitId": "voi-tay-son",
+      "at": [
+        10,
+        11
+      ]
+    },
+    {
+      "id": "ky-1",
+      "unitId": "ky-binh-tay-son",
+      "at": [
+        6,
+        11
+      ]
+    },
+    {
+      "id": "ngo-van-so",
+      "unitId": "ngo-van-so",
+      "at": [
+        5,
+        0
+      ]
+    },
+    {
+      "id": "phan-van-lan",
+      "unitId": "phan-van-lan",
+      "at": [
+        16,
+        0
+      ]
+    },
+    {
+      "id": "ngo-thi-nham",
+      "unitId": "ngo-thi-nham",
+      "at": [
+        6,
+        1
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "dt-1",
+      "unitId": "do-tham-thanh",
+      "at": [
+        3,
+        7
+      ],
+      "behavior": "flee",
+      "goalArea": "thoat",
+      "tag": "tham"
+    },
+    {
+      "id": "dt-2",
+      "unitId": "do-tham-thanh",
+      "at": [
+        12,
+        7
+      ],
+      "behavior": "flee",
+      "goalArea": "thoat",
+      "tag": "tham"
+    },
+    {
+      "id": "dt-3",
+      "unitId": "do-tham-thanh",
+      "at": [
+        19,
+        8
+      ],
+      "behavior": "flee",
+      "goalArea": "thoat",
+      "tag": "tham"
+    },
+    {
+      "id": "cuop-1",
+      "unitId": "cuop-song",
+      "at": [
+        8,
+        3
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-cuop-1",
+      "tag": "cuop"
+    },
+    {
+      "id": "cuop-2",
+      "unitId": "cuop-song",
+      "at": [
+        17,
+        3
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-cuop-2",
+      "tag": "cuop"
+    },
+    {
+      "id": "cuop-3",
+      "unitId": "cuop-song",
+      "at": [
+        11,
+        1
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-cuop-3",
+      "tag": "cuop"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "du",
+      "trigger": {
+        "turn": 1,
+        "phase": "player"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p10-ch08-du"
+        }
+      ]
+    },
+    {
+      "id": "tuyen-1",
+      "trigger": {
+        "reached": "lang-1"
+      },
+      "effects": [
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "tb-10",
+              "unitId": "bo-binh-tay-son",
+              "at": [
+                1,
+                7
+              ]
+            },
+            {
+              "id": "tb-11",
+              "unitId": "bo-binh-tay-son",
+              "at": [
+                2,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "type": "counter",
+          "name": "tuyen",
+          "add": 1
+        },
+        {
+          "type": "notice",
+          "text": "Hám Hổ Hầu kén thêm tinh binh Nghệ An (ba suất đinh lấy một)."
+        }
+      ]
+    },
+    {
+      "id": "tuyen-2",
+      "trigger": {
+        "reached": "lang-2"
+      },
+      "effects": [
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "tb-20",
+              "unitId": "bo-binh-tay-son",
+              "at": [
+                17,
+                7
+              ]
+            },
+            {
+              "id": "tb-21",
+              "unitId": "bo-binh-tay-son",
+              "at": [
+                16,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "type": "counter",
+          "name": "tuyen",
+          "add": 1
+        },
+        {
+          "type": "notice",
+          "text": "Hám Hổ Hầu kén thêm tinh binh Nghệ An (ba suất đinh lấy một)."
+        }
+      ]
+    },
+    {
+      "id": "tuyen-3",
+      "trigger": {
+        "reached": "lang-3"
+      },
+      "effects": [
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "tb-30",
+              "unitId": "bo-binh-tay-son",
+              "at": [
+                13,
+                10
+              ]
+            },
+            {
+              "id": "tb-31",
+              "unitId": "bo-binh-tay-son",
+              "at": [
+                12,
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "type": "counter",
+          "name": "tuyen",
+          "add": 1
+        },
+        {
+          "type": "notice",
+          "text": "Hám Hổ Hầu kén thêm tinh binh Nghệ An (ba suất đinh lấy một)."
+        }
+      ]
+    }
+  ],
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Đưa Nguyễn Huệ và Hám Hổ Hầu ra tới núi Tam Điệp",
+      "condition": {
+        "type": "all",
+        "of": [
+          {
+            "type": "reach-tile",
+            "unitId": "nguyen-hue",
+            "area": "tam-diep"
+          },
+          {
+            "type": "reach-tile",
+            "unitId": "ham-ho-hau",
+            "area": "tam-diep"
+          }
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "tuyen",
+        "text": "Kén lính ở cả 3 làng",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "tuyen",
+          "value": 3
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "tham",
+        "text": "Không để toán do thám nào chạy thoát",
+        "condition": {
+          "type": "counter-at-most",
+          "counter": "escaped:tham",
+          "value": 0
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không ai gục, xong trong 6 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 6
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "chien-ma-lenh": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Đi từ Nghệ An (mép nam) ra Tam Điệp (mép bắc) trong 7 lượt, cả Nguyễn Huệ lẫn Hám Hổ Hầu. Nguyễn Huệ +2 Di chuyển, ai đứng kề ông lúc đầu lượt +1.",
+    "Tới ba làng thì kén thêm lính. Do thám chạy về góc đông bắc. Nguyễn Huệ gục là thua."
+  ],
+  "rewards": {
+    "materials": 3
+  },
+  "deployment": {
+    "forced": [
+      "nguyen-hue",
+      "ham-ho-hau",
+      "ngo-thi-nham",
+      "ngo-van-so",
+      "phan-van-lan"
+    ]
+  },
+  "dialogues": {
+    "pre": "p10-ch08-pre",
+    "post": "p10-ch08-post"
+  }
+}

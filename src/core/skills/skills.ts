@@ -105,9 +105,14 @@ export const SKILL = {
   hoTruong: "ho-truong-khu-co",
   /** Nguyễn Hữu Tiến: đánh địch đứng trên công sự (lũy, đồn, cổng) gây thêm sát thương. */
   xungPhong: "xung-phong-vuot-luy",
+  // Phần 10
+  /** Nguyễn Huệ: bản thân +2 Di chuyển, đồng minh đứng kề ông lúc đầu lượt +1 Di chuyển. */
+  thanToc: "hanh-quan-than-toc",
 } as const;
 
 export const SKILL_NUM = {
+  thanTocSelf: 2,
+  thanTocAlly: 1,
   giuThanhReduce: 2,
   hoanChauDamage: 2,
   hoanChauSupplyRelief: 1,
@@ -270,6 +275,14 @@ export function blocksCounter(v: SkillView, attacker: UnitState, from: Pos): boo
   const id = tagsAt(v, from).id;
   if (has(attacker, SKILL.phucKich) && id === "reeds") return true;
   return has(attacker, SKILL.bongMa) && (id === "forest" || id === "reeds");
+}
+
+/** Di chuyển cộng thêm riêng cho `u` lúc đầu lượt: chung của phe (`turnMoveBonus`) cộng Hành Quân Thần Tốc. */
+export function unitMoveBonus(units: readonly UnitState[], u: UnitState, turn: number): number {
+  let b = turnMoveBonus(units, u.faction, turn);
+  if (has(u, SKILL.thanToc)) b += SKILL_NUM.thanTocSelf;
+  else if (living(units).some((o) => o.faction === u.faction && o.id !== u.id && has(o, SKILL.thanToc) && manhattan(o.pos, u.pos) === 1)) b += SKILL_NUM.thanTocAlly;
+  return b;
 }
 
 /** Di chuyển cộng thêm cho quân phe `faction` ở lượt `turn` (Tiên Phát Chế Nhân: ba lượt đầu, khi Lý Thường Kiệt còn trên bàn cờ). */

@@ -29,7 +29,7 @@ HLNTC là tiểu thuyết lịch sử chương hồi, không phải chính sử.
 - [Phần IV – Trần](part-4-tran.md)
 - [Phần V – Hồ](part-5-ho.md)
 - [Phần VI – Hậu Lê](part-6-hau-le.md)
-- [Phần VII – Tây Sơn](part-7-tay-son.md)
+- [Phần VII – Tây Sơn](part-7-tay-son.md) (có mục Phần 10 theo thiết kế 10 phần)
 - [Phần 9 (thiết kế 10 phần) – Đào Duy Từ](part-9-dao-duy-tu.md)
 
 ## Tư liệu nên bổ sung
