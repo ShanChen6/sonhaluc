@@ -193,9 +193,11 @@
 ## PHẦN 6: HÀO KHÍ ĐÔNG A – TRẦN HƯNG ĐẠO (1257 – 1288) | 14 CHƯƠNG (+ 1 NGOẠI TRUYỆN)
 *(Phần có quy mô đồ sộ nhất toàn bộ series, xuyên suốt 3 lần kháng chiến chống Nguyên – Mông)*
 
+✎ *Đã làm trong code theo [phan-6.md](phan-6.md) (06/12/2026). Chỗ lệch: Quốc Toản tự kéo tới bãi tập ở Ch.5 (Toàn thư chép ông tự dựng cờ); Phạm Ngũ Lão đan sọt là truyền thuyết, ông dự các trận 1285–1288 là suy diễn; Ch.12 Trúc Động là hư cấu; ngoại truyện đặt ở bờ biển (Toàn thư) thay vì Đồ Bàn.*
+
 ### I. Nhân Vật Chủ Chốt
 1. **Trần Hưng Đạo (Lord):** *Tướng Trẻ Biên Ải* -> *Quốc Công Tiết Chế*. Kỹ năng: *Hịch Tướng Sĩ* (+15% chí mạng/né tránh, miễn nhiễm hoảng loạn toàn quân), *Vạn Kiếp Tông Bí Truyền Thư* (nhìn trước bước đi địch).
-2. **Yết Kiêu & Dã Tượng (Twin Retainers):** *Yết Kiêu* (Thủy biệt kích tàng hình dưới nước, đục thuyền địch); *Dã Tượng* (Tượng binh thống lĩnh húc đẩy lùi kỵ binh nặng).
+2. **Yết Kiêu & Dã Tượng (Twin Retainers):** *Yết Kiêu* (Thủy biệt kích tàng hình dưới nước, đục thuyền địch ✎ *truyền thuyết*); *Dã Tượng* (Tượng binh thống lĩnh húc đẩy lùi kỵ binh nặng).
 3. **Trần Quang Khải (Paladin):** *Thượng Tướng Thái Sư*. Mở khóa kỹ năng *Song Kiếm Đông A* sau màn giải hòa Chương 5.
 4. **Phạm Ngũ Lão (Hero/Vanguard):** *Tướng Tiên Phong*. Kỹ năng: *Hoành Sóc* (đánh xuyên 2 ô thẳng hàng).
 5. **Trần Nhật Duật (Sage/Diplomat):** *Chiêu Văn Vương*. Chuyên đánh đa chủng tộc và chiêu hàng lính đánh thuê.
@@ -216,7 +218,7 @@
 | **9** | **Giải Phóng Chương Dương** | Chiếm 3 doanh trại liên hoàn của địch bên sông Hồng. | Dùng Phạm Ngũ Lão cắt đứt đường truyền tin giữa các trại trước khi công phá. | Giải phóng Thăng Long trong 10 lượt. |
 | **10** | **Trận Tây Kết (Chém Toa Đô)** | Khép vòng vây và tiêu diệt hoàn toàn đạo quân Toa Đô. | Dùng Dã Tượng và bộ binh nặng bịt kín 3 cửa sông chặn đường ra biển của địch. | Hạ Toa Đô trước khi chạm ô bờ biển. |
 | **11** | **Phục Kích Vân Đồn (1287)** | Đốt cháy 7 đoàn thuyền lương của Trương Văn Hổ. | Điều khiển **Trần Khánh Dư** ẩn nấp sau đảo đá, bỏ qua hạm đội chiến đấu chỉ đánh thuyền lương. | Không để thuyền lương nào trốn thoát. |
-| **12** | **Đêm Đen Sông Trúc Động** | Đưa **Yết Kiêu** đục thủng 4 chiến thuyền lớn của Ô Mã Nhi. | Giải đố lén lút dưới nước ban đêm, né ánh đèn đuốc tuần tra trên thuyền địch. | Trộm *Sơ Đồ Hành Quân Đường Thủy*. |
+| **12** | **Đêm Đen Sông Trúc Động** ✎ *(hư cấu)* | Đưa **Yết Kiêu** đục thủng 4 chiến thuyền lớn của Ô Mã Nhi. | Giải đố lén lút dưới nước ban đêm, né ánh đèn đuốc tuần tra trên thuyền địch. | Trộm *Sơ Đồ Hành Quân Đường Thủy*. |
 | **13** | **Dàn Trận Bạch Đằng (1288)** | Bố trí 8 hàng cọc ngầm và 4 đội thuyền lửa trên 3 nhánh sông. | Giải đố chiến thuật đỉnh cao: tính chu kỳ thủy triều và điểm mù tầm nhìn địch. | Bố trí tối ưu ngân sách tài nguyên. |
 | **14** | **Đại Thắng Bạch Đằng** | Tiêu diệt hạm đội và bắt sống chủ tướng **Ô Mã Nhi**. | Nhử địch qua bãi cọc lúc triều lên, chờ triều rút khóa chặt thuyền và phóng hỏa công. | **Bắt sống Ô Mã Nhi và Phàn Tiếp**. |
 | **Ex** | **Ngoại Truyện: Huyền Trân Công Chúa (1307)** | Đưa **Trần Khắc Chung** giải cứu Công chúa Huyền Trân khỏi giàn hỏa thiêu tại Đồ Bàn. ✎ *(Toàn thư chép Khắc Chung lấy cớ để công chúa làm lễ rồi đưa thuyền đi đường biển; trận mở đường máu là hư cấu.)* | Màn giải cứu (Rescue Mission) ban đêm tại kinh đô Chiêm Thành và mở đường máu ra biển. | Thu hồi *Bản Đồ Châu Ô – Châu Lý*. |

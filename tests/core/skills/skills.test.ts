@@ -368,3 +368,62 @@ describe("kỹ năng riêng Phần 5", () => {
     assert.equal(taken(true), taken(false) - SKILL_NUM.phienThanReduce);
   });
 });
+
+describe("kỹ năng riêng Phần 6", () => {
+  const atkOn = (units: ReturnType<typeof mkUnit>[], from: [number, number] = [0, 0]) => dmg(open, units, "p", from, "e");
+
+  it("Hịch Tướng Sĩ: quân ta trong 2 ô quanh Trần Hưng Đạo gây thêm sát thương", () => {
+    const base = atkOn([mkUnit("p", "player", [0, 0], { stats: { atk: 14 } }), mkUnit("e", "enemy", [1, 0])]);
+    const near = atkOn([mkUnit("p", "player", [0, 0], { stats: { atk: 14 } }), mkUnit("e", "enemy", [1, 0]), mkUnit("h", "player", [0, 2], { skills: [SKILL.hichTuong] })]);
+    const far = atkOn([mkUnit("p", "player", [0, 0], { stats: { atk: 14 } }), mkUnit("e", "enemy", [1, 0]), mkUnit("h", "player", [4, 2], { skills: [SKILL.hichTuong] })]);
+    assert.equal(near, base + SKILL_NUM.hichTuongDamage);
+    assert.equal(far, base);
+  });
+
+  it("Đục thuyền và Phá Cường Địch cộng sát thương đúng mục tiêu", () => {
+    const setup = mkSetup(["RRRRR", "RRRRR"], { type: "turn-reached", value: 9 });
+    const vsBoat = (skills?: string[]) =>
+      dmg(setup, [mkUnit("p", "player", [0, 0], { skills, moveType: "boat-light", weaponId: "thuyen-nhe", stats: { atk: 14 } }), mkUnit("e", "enemy", [1, 0], { moveType: "boat-heavy", weaponId: "thuyen-nhe" })], "p", [0, 0], "e");
+    assert.equal(vsBoat([SKILL.ducThuyen]), vsBoat() + SKILL_NUM.ducThuyenDamage);
+    const vsLevel = (lv: number) => atkOn([mkUnit("p", "player", [0, 0], { skills: [SKILL.phaCuong], level: 5, stats: { atk: 14 } }), mkUnit("e", "enemy", [1, 0], { level: lv })]);
+    assert.equal(vsLevel(9), vsLevel(5) + SKILL_NUM.phaCuongDamage);
+  });
+
+  it("Song Kiếm Đông A: Trần Quang Khải đứng kề Trần Hưng Đạo thì đánh mạnh hơn", () => {
+    const out = (partner: string) => atkOn([mkUnit("p", "player", [0, 0], { skills: [SKILL.songKiem], stats: { atk: 14 } }), mkUnit("e", "enemy", [1, 0]), mkUnit(partner, "player", [0, 1])]);
+    assert.equal(out("tran-hung-dao"), out("linh") + SKILL_NUM.songKiemDamage);
+  });
+
+  it("Chiêu Văn: quân về hàng đứng kề Trần Nhật Duật đánh mạnh hơn", () => {
+    const out = (transient: boolean) => atkOn([mkUnit("p", "player", [0, 0], { transient, stats: { atk: 14 } }), mkUnit("e", "enemy", [1, 0]), mkUnit("d", "player", [0, 1], { skills: [SKILL.chieuVan] })]);
+    assert.equal(out(true), out(false) + SKILL_NUM.chieuVanDamage);
+  });
+
+  it("Hoành Sóc: địch đứng ngay sau mục tiêu cũng mất HP", () => {
+    const setup = mkSetup(["......", "......"], { type: "turn-reached", value: 9 });
+    const s0 = battle(setup, [
+      mkUnit("p", "player", [0, 0], { skills: [SKILL.hoanhSoc], stats: { atk: 8 } }),
+      mkUnit("e", "enemy", [2, 0], { stats: { hp: 60 }, behavior: "hold" }),
+      mkUnit("b", "enemy", [3, 0], { stats: { hp: 30 }, behavior: "hold" }),
+    ]);
+    const s = applyCommand(setup, s0, { type: "act", unitId: "p", to: [1, 0], action: { kind: "attack", targetId: "e" } }).state;
+    assert.equal(unitById(s, "b").hp, 30 - SKILL_NUM.hoanhSocDamage);
+    assert.equal(s.counters[SKILL.hoanhSoc], 1);
+  });
+
+  it("Tượng Binh Xung Kích: húc kỵ binh lùi 1 ô; Phục Kích Đường Biển: từ lau sậy địch không phản đòn", () => {
+    const setup = mkSetup(["r.....", "......"], { type: "turn-reached", value: 9 });
+    const s0 = battle(setup, [
+      mkUnit("p", "player", [1, 1], { skills: [SKILL.tuongBinh], stats: { atk: 8 } }),
+      mkUnit("e", "enemy", [3, 1], { moveType: "cavalry", stats: { hp: 60, def: 2 }, behavior: "hold" }),
+    ]);
+    const s = applyCommand(setup, s0, { type: "act", unitId: "p", to: [2, 1], action: { kind: "attack", targetId: "e" } }).state;
+    assert.deepEqual(unitById(s, "e").pos, [4, 1]);
+    const counter = (skills: string[] | undefined, from: [number, number]) => {
+      const st = battle(setup, [mkUnit("p", "player", from, { skills }), mkUnit("e", "enemy", [from[0] + 1, from[1]])]);
+      return forecast(combatContext(setup, st), unitById(st, "p"), from, unitById(st, "e")).defender.canStrike;
+    };
+    assert.equal(counter([SKILL.phucKich], [0, 0]), false);
+    assert.equal(counter([SKILL.phucKich], [0, 1]), true);
+  });
+});

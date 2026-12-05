@@ -718,128 +718,180 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 
 ---
 
-## Phần VI: Nhà Trần (Thế kỷ XIII – XIV)
+## Phần VI: Trần Hưng Đạo (1257–1288)
 
-> Chưa rà theo thiết kế 10 phần (số phần đã đổi theo thiết kế mới; số chương vẫn theo bản 8 phần cũ).
+> Viết lại cho đội hình Phần 6 (thiết kế 10 phần, 06/12/2026). Bản cũ (cặp Trần Thái Tông ↔ Trần Thủ Độ và các cặp theo 12 chương cũ) đã bỏ. Dòng ghi chú nói rõ chỗ nào là ghi chép, chỗ nào là truyền thuyết hay suy diễn.
 
-### Giai đoạn 1: Chương 1–4 — Năm 1258 & Chuẩn bị năm 1285
+### Chương 6–14 — Hào khí Đông A
 
-#### 1. Trần Thái Tông ↔ Trần Thủ Độ *(Trục ông vua trẻ & người dựng ngôi)*
+#### 1. Trần Hưng Đạo ↔ Yết Kiêu *(Trục chủ và gia nô – sáu trụ cánh)*
 
-##### Support C — Chương 2: Mạn thuyền Thiên Mạc
-* **Bối cảnh:** Năm 1258, vừa rời thuyền Trần Nhật Hiệu, Thái Tông sang thuyền Thái sư.
-* **Trần Thái Tông:** Nhật Hiệu bảo trẫm sang nhờ nhà Tống. Thái sư nghĩ sao?
-* **Trần Thủ Độ:** Đầu thần chưa rơi xuống đất, bệ hạ đừng lo gì khác.
-* **Trần Thái Tông:** Thái sư nói như thể đầu mình là bức tường thành.
-* **Trần Thủ Độ:** Thần đã đưa bệ hạ lên ngôi. Thần không để ai đưa bệ hạ đi ở nhờ nước khác.
-* **Trần Thái Tông:** Có những việc Thái sư làm năm xưa, trẫm vẫn chưa nguôi.
-* **Trần Thủ Độ:** Bệ hạ cứ giữ cái giận ấy. Nhưng hôm nay hãy giữ nước trước.
-
-##### Support B — Chương 3: Lâu thuyền Đông Bộ Đầu
-* **Bối cảnh:** Đêm trước khi lâu thuyền tiến ra Đông Bộ Đầu.
-* **Trần Thái Tông:** Thái tử đi cùng trẫm. Nếu thua, nhà Trần mất cả hai đời vua.
-* **Trần Thủ Độ:** Nếu không đi, quân sẽ nghĩ nhà Trần chỉ biết lui.
-* **Trần Thái Tông:** Giặc lấy được Vân Nam rồi tràn xuống, cướp rồi đi. Chúng không có ý ở lâu.
-* **Trần Thủ Độ:** Vậy càng phải đánh lúc chúng mỏi. Đánh một trận cho chúng nhớ đường về.
-* **Trần Thái Tông:** Thái sư già rồi mà vẫn nói như người cầm giáo.
-* **Trần Thủ Độ:** Thần già, nhưng nước thì còn trẻ.
-
-#### 2. Trần Quốc Tuấn ↔ Yết Kiêu *(Trục chủ và gia nô – sáu trụ cánh)*
-
-##### Support C — Chương 4: Bến Bãi Tân
+##### Support C — Chương 6: Bến Bãi Tân
 * **Bối cảnh:** Cuối năm 1284, thủy quân tan cả; Hưng Đạo Vương đến Bãi Tân và thấy chỉ còn thuyền của Yết Kiêu.
-* **Trần Quốc Tuấn:** Cả thủy quân đã tan. Sao ngươi còn ở đây?
+* **Trần Hưng Đạo:** Cả thủy quân đã tan. Sao ngươi còn ở đây?
 * **Yết Kiêu:** Đại Vương chưa tới, tôi không dời thuyền.
-* **Trần Quốc Tuấn:** Dã Tượng cũng nói thế. Ta tưởng hắn nói cho ta yên lòng.
+* **Trần Hưng Đạo:** Dã Tượng cũng nói thế. Ta tưởng hắn nói cho ta yên lòng.
 * **Yết Kiêu:** Dã Tượng không biết nói dối. Tôi cũng không.
-* **Trần Quốc Tuấn:** Chim hồng hộc muốn bay cao phải nhờ sáu trụ cánh. Không có thì cũng chim thường thôi.
-* **Yết Kiêu:** Vậy xin Đại Vương lên thuyền. Kỵ binh giặc sắp tới.
+* *(Ghi chú: Toàn thư năm 1284 chép Yết Kiêu giữ thuyền ở Bãi Tân, Dã Tượng nói Yết Kiêu chưa thấy Đại Vương thì không dời thuyền.)*
 
----
+##### Support B — Chương 13: Người ta đồn
+* **Bối cảnh:** Năm 1288, bên bãi cọc vừa cắm xong.
+* **Yết Kiêu:** Người ta đồn tôi lặn được cả ngày dưới nước, đục thủng thuyền giặc.
+* **Trần Hưng Đạo:** Ngươi có làm được không?
+* **Yết Kiêu:** Tôi bơi giỏi. Còn chuyện cả ngày dưới nước thì để người đời kể.
+* **Trần Hưng Đạo:** Ta không cần chuyện kể. Ta cần ngươi biết chỗ nào cọc nông, chỗ nào cọc sâu.
+* *(Ghi chú: chuyện Yết Kiêu lặn đục thuyền là **truyền thuyết**; Toàn thư chỉ chép ông dự công dẹp Ô Mã Nhi, Toa Đô.)*
 
-### Giai đoạn 2: Chương 5–8 — Kháng chiến năm 1285
+##### Support A — Chương 14: Triều xuống
+* **Bối cảnh:** Năm 1288, sau trận Bạch Đằng, nước sông còn đỏ.
+* **Trần Hưng Đạo:** Năm ấy ở Bãi Tân, nếu ngươi dời thuyền, ta đã phải chạy theo chân núi.
+* **Yết Kiêu:** Đại Vương sẽ tìm được đường khác.
+* **Trần Hưng Đạo:** Có thể. Nhưng ta sẽ không biết ai đáng tin đến thế.
+* **Yết Kiêu:** Đại Vương chưa rời sông, tôi chưa rời thuyền. Giờ thì sông yên rồi.
 
-#### 1. Trần Nhật Duật ↔ Trần Quang Khải *(Trục Hàm Tử – Chương Dương)*
+#### 2. Yết Kiêu ↔ Dã Tượng *(Trục hai gia thần)*
 
-##### Support C — Chương 6: Người hiểu tiếng giặc
-* **Bối cảnh:** Tháng 4 năm 1285, trong doanh trại ven sông, trước khi hai cánh quân chia đường.
-* **Trần Quang Khải:** Nghe nói chú đọc được thư của giặc mà không cần thông ngôn.
-* **Trần Nhật Duật:** Người Tống chạy sang ta nhiều. Tôi thu nạp họ, học tiếng họ. Triệu Trung theo tôi làm gia tướng.
-* **Trần Nhật Duật:** Hiểu tiếng người thì đoán được lòng người, đánh hay hòa đều dễ hơn.
-* **Trần Quang Khải:** Giữa lúc này, hiểu lòng người là việc khó nhất. Ích Tắc, Trần Lộng, Trần Kiện đã ra hàng giặc.
-* **Trần Nhật Duật:** Có người hàng thì cũng có người ở lại. Ta đánh cho thắng, kẻ dao động sẽ tự quay về.
-* **Trần Quang Khải:** Vậy chú đánh Hàm Tử, ta lo Chương Dương.
+##### Support C — Chương 6: Người đi bộ, người giữ thuyền
+* **Bối cảnh:** Năm 1285, trên thuyền rời vòng vây.
+* **Dã Tượng:** Ta đi theo Đại Vương bằng chân. Ngươi giữ thuyền. Ai cực hơn?
+* **Yết Kiêu:** Ngươi. Ta chỉ ngồi đợi.
+* **Dã Tượng:** Đợi lúc thủy quân tan cả, kỵ binh giặc sắp tới, là việc khó nhất.
+* **Yết Kiêu:** Vì ta biết ngươi sẽ đưa Đại Vương tới. Ngươi nói được thì làm được.
 
-##### Support B — Chương 8: Sau Tây Kết
-* **Bối cảnh:** Sau khi Toa Đô bị chém, tin các vương hầu đầu hàng vẫn còn làm lòng quân xao động.
-* **Trần Nhật Duật:** Thắng ba trận lớn, vậy mà ngoài doanh vẫn có người bàn về những kẻ đã bỏ đi.
-* **Trần Quang Khải:** Phản bội của người thân đau hơn mũi tên của giặc.
-* **Trần Quang Khải:** Nhưng nếu để nỗi đau ấy làm mềm tay, thì công của bao người đã chết thành vô ích.
-* **Trần Nhật Duật:** Thượng hoàng cởi áo ngự đắp cho xác Toa Đô. Người ta bảo vua thương cả giặc.
-* **Trần Quang Khải:** Vua thương người biết chết vì chủ. Thứ đáng thương ấy, giặc có mà kẻ hàng giặc thì không.
+##### Support B — Chương 13: Voi và nước
+* **Bối cảnh:** Năm 1288, ở bờ sông Bạch Đằng.
+* **Yết Kiêu:** Voi của ngươi không xuống nước được. Mai ngươi đứng đâu?
+* **Dã Tượng:** Đứng trên bờ. Giặc trèo lên khỏi thuyền mắc cọc thì gặp ta.
+* **Yết Kiêu:** Vậy dưới nước là của ta, trên bờ là của ngươi.
+* *(Ghi chú: Toàn thư chép Dã Tượng, Yết Kiêu là gia thần, có dự công dẹp Ô Mã Nhi, Toa Đô; vai từng người ở Bạch Đằng là **suy diễn**.)*
 
-#### 2. Trần Quốc Toản ↔ Trần Quang Khải *(Trục cờ thêu sáu chữ)*
+##### Support A — Chương 14: Sau trận
+* **Bối cảnh:** Năm 1288, hai người ngồi trên bờ nhìn thuyền giặc mắc cọc.
+* **Dã Tượng:** Người ta sẽ chép tên các vương, các tướng. Gia nô như ta, ai chép?
+* **Yết Kiêu:** Đại Vương nhớ. Thế là đủ.
+* *(Ghi chú: Toàn thư (năm 1300) chép Hưng Đạo Vương khéo tiến cử người tài, kể tên Dã Tượng, Yết Kiêu là gia thần của ông.)*
+* **Dã Tượng:** Vậy là sử cũng chép rồi.
 
-##### Support C — Chương 7: Bến Chương Dương
+#### 3. Trần Hưng Đạo ↔ Phạm Ngũ Lão *(Trục chủ tướng & môn khách)*
+
+##### Support C — Chương 8: Người đọc sách cầm giáo
+* **Bối cảnh:** Năm 1285, trong lau sậy ở Hàm Tử.
+* **Phạm Ngũ Lão:** Tôi xuất thân trong hàng quân ngũ. Vậy mà Đại Vương cho tôi cầm giáo bên cạnh vương hầu.
+* **Trần Hưng Đạo:** Ta không chọn người theo dòng họ. Ngươi đọc sách, có chí lớn. Thế là đủ.
+* *(Ghi chú: Toàn thư (năm 1320) chép Ngũ Lão người Phù Ủng, hơn hai mươi tuổi được Hưng Đạo Vương thấy là có kỳ tài, gả con gái nuôi cho, làm gia thần; ông thích đọc sách, ngâm thơ. Ông dự trận Hàm Tử là **suy diễn**.)*
+* **Phạm Ngũ Lão:** Đọc sách mà không đánh giặc thì sách cũng như giấy gói.
+
+##### Support B — Chương 10: Đầu đường giặc chạy
+* **Bối cảnh:** Năm 1285, sau trận Tây Kết, tin Thoát Hoan chui vào ống đồng chạy về.
+* **Phạm Ngũ Lão:** Đường đường thái tử nước lớn mà chui vào ống đồng.
+* **Trần Hưng Đạo:** Đừng cười kẻ chạy. Năm trước ta cũng chạy về Bãi Tân.
+* **Phạm Ngũ Lão:** Đại Vương chạy để quay lại đánh. Hắn chạy để không quay lại.
+* **Trần Hưng Đạo:** Hắn sẽ quay lại. Vua Nguyên không chịu thua hai lần.
+* *(Ghi chú: Toàn thư năm 1285 chép Lý Quán giấu Thoát Hoan vào đồ đồng chạy về Bắc.)*
+
+##### Support A — Chương 13–14: Quân quý ở tinh nhuệ
+* **Bối cảnh:** Năm 1288, trước trận Bạch Đằng.
+* **Phạm Ngũ Lão:** Đại Vương nói đúng, hắn quay lại thật.
+* **Trần Hưng Đạo:** Năm ngoái quan chấp chính xin bắt thêm tráng đinh. Ta bảo quân quý ở tinh nhuệ, không quý ở số đông.
+* *(Ghi chú: Toàn thư năm 1287 chép câu "quân quý ở tinh nhuệ, không quý ở số đông" và câu "năm nay đánh giặc nhàn" của Hưng Đạo Vương.)*
+* **Phạm Ngũ Lão:** Vậy đội tôi ít người, nhưng không ai bỏ ai.
+* **Trần Hưng Đạo:** Ta biết. Người ta gọi quân ngươi là đội quân cha con.
+* *(Ghi chú: Toàn thư (năm 1320) chép quân Ngũ Lão chỉ huy "thực là đội quân phụ tử".)*
+
+#### 4. Trần Hưng Đạo ↔ Trần Quang Khải *(Trục hai trụ cột triều Trần)*
+
+##### Support C — Chương 8: Sau buổi tắm
+* **Bối cảnh:** Năm 1285, trước trận Hàm Tử.
+* **Trần Quang Khải:** Người ta vẫn nhắc chuyện ông tắm cho tôi. Ông có thấy ngượng không?
+* **Trần Hưng Đạo:** Không. Ta chỉ tiếc đã không làm sớm hơn.
+* *(Ghi chú: Toàn thư chép Quốc Tuấn tắm cho Quang Khải để giải hòa, không ghi năm.)*
+* **Trần Quang Khải:** Nhà ông và nhà tôi có chuyện cũ. Giặc đến thì chuyện cũ phải đứng sau.
+* **Trần Hưng Đạo:** Ông đánh Chương Dương, ta lo Vạn Kiếp. Gặp nhau ở kinh thành.
+
+##### Support B — Chương 10: Ở kinh thành
+* **Bối cảnh:** Năm 1285, sau khi kinh thành được lấy lại.
+* **Trần Quang Khải:** Tôi đã làm hai câu thơ cho trận Chương Dương. Ông có muốn nghe không?
+* **Trần Hưng Đạo:** Thơ để ông làm. Ta chỉ biết viết hịch.
+* **Trần Quang Khải:** Hịch của ông làm người ta muốn đánh. Thơ của tôi chỉ làm người ta nhớ.
+* **Trần Hưng Đạo:** Đánh xong thì cần người nhớ. Ông giữ phần ấy.
+* *(Ghi chú: bài "Hịch tướng sĩ" được truyền là của Hưng Đạo Vương; Toàn thư (năm 1300) chép ông soạn sách khích lệ tướng sĩ, dẫn chuyện Kỷ Tín, Do Vu.)*
+
+#### 5. Trần Quốc Toản ↔ Trần Quang Khải *(Trục cờ thêu sáu chữ)*
+
+##### Support C — Chương 8–9: Bến Chương Dương
 * **Bối cảnh:** Năm 1285, trước trận Chương Dương, Quang Khải nhìn lá cờ của Hoài Văn hầu.
-* **Trần Quang Khải:** “Phá cường địch, báo hoàng ân.” Cờ của cháu to hơn cờ của ta.
+* **Trần Quang Khải:** "Phá cường địch, báo hoàng ân." Cờ của cháu to hơn cờ của ta.
 * **Trần Quốc Toản:** Năm ở Bình Than, cháu nhỏ tuổi không được dự bàn. Cháu về nhà gọi gia nô, may lá cờ này.
 * **Trần Quang Khải:** Ta nghe nói cháu tức quá, bóp nát quả cam vua ban mà không biết.
 * **Trần Quốc Toản:** Chuyện ấy người ta kể nhiều hơn cháu nhớ.
-* **Trần Quang Khải:** Hôm nay không ai còn chê cháu nhỏ. Đánh xong Chương Dương, cháu dự bàn bên cạnh ta.
-* *(Ghi chú: Toàn thư chép Quốc Toản bóp nát quả cam vua ban ở Bình Than năm 1282.)*
+* *(Ghi chú: Toàn thư năm 1282 chép Quốc Toản bóp nát quả cam vua ban ở Bình Than; năm 1285 chép ông cùng Quang Khải đánh ở Chương Dương.)*
 
----
+##### Support B — Chương 10: Giặc lui tránh
+* **Bối cảnh:** Năm 1285, sau trận Tây Kết.
+* **Trần Quang Khải:** Lính giặc thấy cờ cháu là lui tránh. Cháu không sợ sao?
+* **Trần Quốc Toản:** Sợ. Nhưng cháu đứng trước thì gia nô của cháu không ai đứng sau.
+* **Trần Quang Khải:** Hôm nay không ai còn chê cháu nhỏ. Lần sau bàn việc, cháu ngồi cạnh ta.
+* *(Ghi chú: Toàn thư chép Quốc Toản khi đối trận tự xông lên trước, giặc thấy phải lui tránh; khi ông mất, vua thân làm văn tế, gia phong tước vương. Toàn thư không chép năm ông mất.)*
 
-### Giai đoạn 3: Chương 9–12 — Vạn Kiếp, Vân Đồn & Bạch Đằng
+#### 6. Trần Nhật Duật ↔ Trần Quang Khải *(Trục Hàm Tử – Chương Dương)*
 
-#### 1. Trần Quốc Tuấn ↔ Phạm Ngũ Lão *(Trục chủ tướng & môn khách)*
+##### Support C — Chương 8: Người hiểu tiếng giặc
+* **Bối cảnh:** Tháng 4 năm 1285, trong doanh trại ven sông, trước khi hai cánh quân chia đường.
+* **Trần Quang Khải:** Nghe nói chú đọc được thư của giặc mà không cần thông ngôn.
+* **Trần Nhật Duật:** Người Tống chạy sang ta nhiều. Tôi thu nạp họ, học tiếng họ. Triệu Trung theo tôi làm gia tướng.
+* **Trần Quang Khải:** Giữa lúc này, hiểu lòng người là việc khó nhất. Ích Tắc đã ra hàng giặc.
+* **Trần Nhật Duật:** Có người hàng thì cũng có người ở lại. Ta đánh cho thắng, kẻ dao động sẽ tự quay về.
+* *(Ghi chú: Toàn thư năm 1285 chép Chiêu Quốc Vương Ích Tắc hàng Nguyên và chép quân người Tống của Nhật Duật.)*
 
-##### Support C — Chương 9: Đường lên Tư Minh
-* **Bối cảnh:** Năm 1285, khi quân ta đuổi theo ống đồng của Thoát Hoan.
-* **Phạm Ngũ Lão:** Thoát Hoan chui vào ống đồng mà chạy. Đường đường thái tử nước lớn.
-* **Trần Quốc Tuấn:** Đừng cười kẻ chạy. Năm trước ta cũng chạy về Bãi Tân.
-* **Phạm Ngũ Lão:** Đại Vương chạy để quay lại đánh. Hắn chạy để không bao giờ quay lại.
-* **Trần Quốc Tuấn:** Hắn sẽ quay lại. Vua Nguyên không chịu thua hai lần.
-* **Phạm Ngũ Lão:** Vậy lần sau tôi đứng ở đầu đường hắn chạy.
+##### Support B — Chương 10: Áo ngự
+* **Bối cảnh:** Sau khi Toa Đô bị chém, tin các vương hầu đầu hàng vẫn làm lòng quân xao động.
+* **Trần Nhật Duật:** Thượng hoàng cởi áo ngự đắp cho xác Toa Đô. Người ta bảo vua thương cả giặc.
+* **Trần Quang Khải:** Vua thương người biết chết vì chủ. Thứ đáng thương ấy, giặc có mà kẻ hàng giặc thì không.
+* **Trần Nhật Duật:** Anh nói nặng quá.
+* **Trần Quang Khải:** Ta nói cho ta nghe. Phản bội của người thân đau hơn mũi tên của giặc.
 
-##### Support B — Chương 12: Trượng phu chí lớn
-* **Bối cảnh:** Năm 1288, trên đường núi về Tư Minh, quân Nguyên lại tháo chạy.
-* **Phạm Ngũ Lão:** Đại Vương nói đúng, hắn quay lại thật. Và lại chạy thật.
-* **Trần Quốc Tuấn:** Ta nói năm nay đánh giặc nhàn. Không nhàn lắm, nhưng xong rồi.
-* **Phạm Ngũ Lão:** Tôi chỉ là môn khách. Đại Vương cho tôi cầm giáo bên cạnh vương hầu.
-* **Trần Quốc Tuấn:** Ta không chọn người theo dòng họ. Quân quý ở tinh nhuệ, không quý ở số đông.
-* *(Ghi chú: hai câu “năm nay đánh giặc nhàn” và “quân quý ở tinh nhuệ” là lời Hưng Đạo Vương được Toàn thư chép năm 1287.)*
+#### 7. Trần Khánh Dư ↔ Yết Kiêu *(Trục hai thủy tướng)*
 
-#### 2. Trần Quốc Tuấn ↔ Trần Khánh Dư *(Trục người có tội & người tin dùng)*
+##### Support C — Chương 12: Ngoài cửa sông
+* **Bối cảnh:** Đêm đầu năm 1288, thuyền Khánh Dư chờ ở cửa sông Trúc Động.
+* **Trần Khánh Dư:** Ngươi là gia nô của Hưng Đạo. Ta là người từng bị tước hết quan tước. Đêm nay hai ta cùng một thuyền.
+* **Yết Kiêu:** Dưới nước không ai hỏi ai từng làm gì.
+* **Trần Khánh Dư:** Câu ấy ta nhớ. Lên bờ rồi người ta sẽ hỏi.
+* *(Ghi chú: trận đêm Trúc Động là **hư cấu**; Toàn thư không chép Khánh Dư và Yết Kiêu cùng trận.)*
 
-##### Support C — Chương 10: Xiềng ở Vân Đồn
-* **Bối cảnh:** Cuối năm 1287, trung sứ vừa đến xiềng Khánh Dư; Hưng Đạo Vương sai người đến hỏi.
-* **Trần Khánh Dư:** Đại Vương giao biên thùy cho tôi, tôi để giặc qua. Tội ấy tôi nhận.
-* **Trần Quốc Tuấn:** Ngươi xin khất hai ba ngày. Ngươi định làm gì?
+##### Support B — Chương 13: Nón Ma Lôi
+* **Bối cảnh:** Năm 1288, Yết Kiêu thấy quân Vân Đồn ai cũng đội nón Ma Lôi.
+* **Yết Kiêu:** Nón của quân ông giống hệt nhau.
+* **Trần Khánh Dư:** Lệnh của ta. Đội nón phương Bắc thì lúc vội khó phân biệt ta với giặc.
+* **Yết Kiêu:** Người ta bảo nón ấy là của nhà ông chở đến bán.
+* **Trần Khánh Dư:** Lệnh đúng, lòng tham cũng thật. Cả hai, sử sẽ chép.
+* *(Ghi chú: Toàn thư năm 1287 chép chuyện nón Ma Lôi và chê Khánh Dư tham lam.)*
+
+#### 8. Trần Hưng Đạo ↔ Trần Khánh Dư *(Trục người có tội & người tin dùng)*
+
+##### Support C — Chương 13: Xiềng ở Vân Đồn
+* **Bối cảnh:** Năm 1288, Hưng Đạo Vương nhắc lại chuyện cuối năm trước.
+* **Trần Hưng Đạo:** Ta giao biên thùy cho ngươi, ngươi để giặc qua. Rồi ngươi xin khất hai ba ngày.
 * **Trần Khánh Dư:** Chiến thuyền qua rồi, thuyền lương ắt theo sau. Chúng nặng, chậm, hộ tống thưa.
-* **Trần Quốc Tuấn:** Nếu ngươi sai?
+* **Trần Hưng Đạo:** Nếu ngươi sai?
 * **Trần Khánh Dư:** Thì tôi về chịu búa rìu, không oán ai.
-* **Trần Quốc Tuấn:** Đi đi. Ta không cần ngươi chết. Ta cần thuyền lương của giặc.
+* **Trần Hưng Đạo:** Ngươi không sai. Năm nay giặc đói từ trước khi tới sông này.
+* *(Ghi chú: Toàn thư năm 1287 chép Hưng Đạo Vương giao việc biên thùy cho Khánh Dư; Khánh Dư thua, bị xiềng, xin khất rồi đánh bại đoàn thuyền vận tải.)*
 
-##### Support B — Chương 11: Nón Ma Lôi
-* **Bối cảnh:** Trước trận Bạch Đằng, Hưng Đạo Vương nhắc chuyện Khánh Dư buôn nón ở Vân Đồn.
-* **Trần Quốc Tuấn:** Người ta kể ngươi ra lệnh quân đội nón Ma Lôi, mà thuyền nón của nhà ngươi đã đậu sẵn trong cảng.
-* **Trần Khánh Dư:** Lệnh ấy đúng. Quân đội nón phương Bắc thì lúc vội khó phân biệt ta với giặc.
-* **Trần Quốc Tuấn:** Lệnh đúng, lòng tham cũng thật. Cả hai, sử sẽ chép.
-* **Trần Khánh Dư:** Đại Vương vẫn dùng tôi.
-* **Trần Quốc Tuấn:** Vì ngươi biết đánh. Còn lòng tham của ngươi, ta để cho sử phán.
+#### 9. Trần Hưng Đạo ↔ Dã Tượng *(Trục chủ tướng & người đi theo)*
 
-#### 3. Trần Quốc Tuấn ↔ Yết Kiêu *(tiếp theo)*
+##### Support C — Chương 10: Ba khe ra biển
+* **Bối cảnh:** Năm 1285, trước khi Toa Đô bỏ doanh.
+* **Dã Tượng:** Đại Vương bảo tôi giữ khe giữa. Nếu Toa Đô chạy qua khe khác?
+* **Trần Hưng Đạo:** Thì người khác giữ. Ta đặt ngươi ở chỗ khó nhất vì ngươi không lùi.
+* **Dã Tượng:** Voi không biết lùi. Tôi cũng vậy.
 
-##### Support B — Chương 11: Dưới nước Bạch Đằng
-* **Bối cảnh:** Năm 1288, lúc triều bắt đầu xuống.
-* **Yết Kiêu:** Người ta đồn tôi lặn được cả ngày dưới nước, đục thủng thuyền giặc.
-* **Trần Quốc Tuấn:** Ngươi có làm được không?
-* **Yết Kiêu:** Tôi bơi giỏi. Còn chuyện cả ngày dưới nước thì để người đời kể.
-* **Trần Quốc Tuấn:** Ta không cần chuyện kể. Ta cần ngươi giữ thuyền cho chắc như ở Bãi Tân.
-* **Yết Kiêu:** Đại Vương chưa rời sông, tôi chưa rời thuyền.
-* *(Ghi chú: chuyện Yết Kiêu lặn đục thuyền là truyền thuyết; Toàn thư chỉ chép ông dự công dẹp Ô Mã Nhi, Toa Đô.)*
+##### Support B — Chương 14: Lối chân núi
+* **Bối cảnh:** Năm 1288, sau trận Bạch Đằng.
+* **Trần Hưng Đạo:** Năm ấy ta định rút theo lối chân núi. Ngươi bảo ta đi Bãi Tân.
+* **Dã Tượng:** Tôi chỉ biết Yết Kiêu đang đợi.
+* **Trần Hưng Đạo:** Người biết người khác đang đợi mình, ít khi đi lạc đường.
+* *(Ghi chú: Toàn thư năm 1284 chép Hưng Đạo Vương định rút theo lối chân núi, Dã Tượng nói Yết Kiêu chưa thấy Đại Vương thì không dời thuyền.)*
 
 ---
 

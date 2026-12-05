@@ -5,7 +5,7 @@ import { posKey } from "../../src/core/grid/grid";
 import { reachable } from "../../src/core/grid/pathfinding";
 import type { Condition } from "../../src/core/objectives/objectives";
 import { applyCommand, type BattleState } from "../../src/core/turn/battle";
-import { benchFor, canStandAt, chapterById, chaptersOf, CHAPTERS, chapterUnlocked, hasLegacy, loadChapter, openSlots, PARTS, partSealed, partUnlocked, rewardsFor, sceneById, sceneIds, sealsBesides } from "../../src/data/chapters";
+import { benchFor, canStandAt, chapterById, chapterLabel, chaptersOf, CHAPTERS, chapterUnlocked, hasLegacy, loadChapter, openSlots, PARTS, partSealed, partUnlocked, rewardsFor, sceneById, sceneIds, sealsBesides } from "../../src/data/chapters";
 
 test("mỗi chương nạp được, có người phải bảo vệ, không còn quân sư", () => {
   for (const c of CHAPTERS) {
@@ -131,7 +131,7 @@ test("rewardsFor: thưởng chương và thưởng của nhiệm vụ đã đạ
 test("Phần 3 Lê Hoàn: 11 chương, nhân vật chính có mặt và phải bảo vệ", () => {
   assert.deepEqual(
     PARTS.map((p) => p.hero),
-    ["ngo-quyen", "dinh-bo-linh", "le-hoan", "ly-cong-uan", "ly-thuong-kiet"],
+    ["ngo-quyen", "dinh-bo-linh", "le-hoan", "ly-cong-uan", "ly-thuong-kiet", "tran-hung-dao"],
   );
   const p3 = CHAPTERS.filter((c) => c.part === 3);
   assert.equal(p3.length, 11);
@@ -196,4 +196,24 @@ test("Phần 5 Lý Thường Kiệt: 10 chương; Lý Thường Kiệt giữ m�
   const ch4 = CHAPTERS.find((c) => c.id === "p5-ch04")!;
   assert.ok(ch4.player.some((p) => p.id === "luu-ky") && ch4.player.some((p) => p.id === "hoang-kim-man"), "hai phiên thần còn ở Ch.4");
   assert.equal(chaptersOf(5).slice(4).some((c) => c.player.some((p) => p.id === "luu-ky" || p.id === "hoang-kim-man")), false, "sau Ch.4 hai người đã hàng Tống");
+});
+
+test("Phần 6 Trần Hưng Đạo: 14 chương + ngoại truyện; ngoại truyện không tính vào Ấn Biên niên", () => {
+  const p6 = chaptersOf(6);
+  assert.equal(p6.length, 15);
+  assert.deepEqual(
+    p6.filter((c) => c.side).map((c) => c.id),
+    ["p6-ch15"],
+  );
+  const lead: Record<string, string> = { "p6-ch07": "tran-binh-trong", "p6-ch09": "tran-quang-khai", "p6-ch11": "tran-khanh-du", "p6-ch12": "yet-kieu", "p6-ch15": "huyen-tran" };
+  for (const c of p6) {
+    const key = lead[c.id] ?? "tran-hung-dao";
+    const u = loadChapter(c.id).initial().units.find((x) => x.id === key);
+    assert.ok(u && u.faction === "player", `${c.id}: ${key}`);
+    if (key === "tran-hung-dao" || key === "tran-binh-trong" || key === "huyen-tran") assert.ok(u.isProtected, `${c.id}: ${key} cần bảo vệ`);
+  }
+  const ids = Object.fromEntries(p6.slice(0, 14).map((c) => [c.id, {}]));
+  assert.ok(partSealed(6, ids), "thắng Ch.14 là có Ấn Biên niên");
+  assert.equal(chapterLabel(p6[14]!), "Ngoại truyện");
+  assert.equal(p6.slice(10).some((c) => c.player.some((p) => p.id === "tran-quoc-toan")), false, "Quốc Toản chỉ có mặt tới năm 1285");
 });

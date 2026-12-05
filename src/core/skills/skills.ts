@@ -65,6 +65,23 @@ export const SKILL = {
   baChu: "ba-chu-song-nuoc",
   /** Hoàng Kim Mãn, Lưu Kỷ: đứng kề người kia thì nhận ít sát thương hơn. */
   phienThan: "phien-than-bien-gioi",
+  // Phần 6
+  /** Trần Hưng Đạo (bản tạm của Hịch Tướng Sĩ): quân ta trong 2 ô quanh ông (cả ông) gây thêm sát thương. */
+  hichTuong: "hich-tuong-si",
+  /** Yết Kiêu: đánh thuyền địch gây thêm sát thương (đục thuyền). */
+  ducThuyen: "duc-thuyen",
+  /** Dã Tượng: đánh kỵ binh địch mà nó còn đứng thì húc nó lùi 1 ô (như Bá Chủ Sông Nước). */
+  tuongBinh: "tuong-binh-xung-kich",
+  /** Trần Quang Khải: đứng kề Trần Hưng Đạo thì gây thêm sát thương. */
+  songKiem: "song-kiem-dong-a",
+  /** Phạm Ngũ Lão: đánh thẳng hàng thì địch đứng ngay sau mục tiêu cũng mất HP (còn ít nhất 1). */
+  hoanhSoc: "hoanh-soc",
+  /** Trần Nhật Duật: quân về hàng (quân đồng hành) đứng kề ông gây thêm sát thương. */
+  chieuVan: "chieu-van",
+  /** Trần Quốc Toản: đánh địch cấp cao hơn mình thì gây thêm sát thương. */
+  phaCuong: "pha-cuong-dich",
+  /** Trần Khánh Dư: mở giao tranh từ ô lau sậy thì địch không phản đòn được. */
+  phucKich: "phuc-kich-duong-bien",
 } as const;
 
 export const SKILL_NUM = {
@@ -92,10 +109,17 @@ export const SKILL_NUM = {
   sonCuocDamage: 2,
   sonCuocReduce: 1,
   phienThanReduce: 2,
+  hichTuongRange: 2,
+  hichTuongDamage: 1,
+  ducThuyenDamage: 3,
+  songKiemDamage: 2,
+  hoanhSocDamage: 3,
+  chieuVanDamage: 2,
+  phaCuongDamage: 2,
 } as const;
 
 /** Đồng đội mà kỹ năng cần đứng kề (theo id đặt quân). */
-const PARTNER: Record<string, string> = { [SKILL.conTruong]: "dinh-bo-linh" };
+const PARTNER: Record<string, string> = { [SKILL.conTruong]: "dinh-bo-linh", [SKILL.songKiem]: "tran-hung-dao" };
 /** Cặp Phiên thần biên giới (theo id đặt quân). */
 const PHIEN_THAN: Record<string, string> = { "hoang-kim-man": "luu-ky", "luu-ky": "hoang-kim-man" };
 const HIGH = new Set(["hill", "mountain"]);
@@ -140,6 +164,12 @@ export function skillDamageBonus(v: SkillView, me: UnitState, myPos: Pos, foe: U
   if (has(me, SKILL.banSon) && foe.stats.def > me.stats.def) b += SKILL_NUM.banSonDamage;
   if (initiating && has(me, SKILL.khaiThien) && foe.isBoss) b += SKILL_NUM.khaiThienDamage;
   if (has(me, SKILL.sonCuoc) && HIGH.has(tagsAt(v, myPos).id)) b += SKILL_NUM.sonCuocDamage;
+  if (has(me, SKILL.songKiem) && adjacentAllies(v.units, me, myPos).some((o) => o.id === PARTNER[SKILL.songKiem])) b += SKILL_NUM.songKiemDamage;
+  if (has(me, SKILL.ducThuyen) && (foe.moveType === "boat-light" || foe.moveType === "boat-heavy")) b += SKILL_NUM.ducThuyenDamage;
+  if (has(me, SKILL.phaCuong) && (foe.level ?? 1) > (me.level ?? 1)) b += SKILL_NUM.phaCuongDamage;
+  if (living(v.units).some((o) => o.faction === me.faction && has(o, SKILL.hichTuong) && manhattan(o.id === me.id ? myPos : o.pos, myPos) <= SKILL_NUM.hichTuongRange))
+    b += SKILL_NUM.hichTuongDamage;
+  if (me.transient && adjacentAllies(v.units, me, myPos).some((o) => has(o, SKILL.chieuVan))) b += SKILL_NUM.chieuVanDamage;
   return b;
 }
 
@@ -184,9 +214,10 @@ export function turnStartMorale(units: readonly UnitState[], faction: Faction, m
   return out;
 }
 
-/** Thân Cảnh Phúc mở giao tranh từ rừng, lau sậy: địch không phản đòn. */
+/** Thân Cảnh Phúc mở giao tranh từ rừng, lau sậy; Trần Khánh Dư mở giao tranh từ lau sậy: địch không phản đòn. */
 export function blocksCounter(v: SkillView, attacker: UnitState, from: Pos): boolean {
   const id = tagsAt(v, from).id;
+  if (has(attacker, SKILL.phucKich) && id === "reeds") return true;
   return has(attacker, SKILL.bongMa) && (id === "forest" || id === "reeds");
 }
 

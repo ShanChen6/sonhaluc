@@ -24,7 +24,7 @@ import {
 } from "@/core/progress/campaign";
 import { PROMOTION_ITEMS, promotedStats, promotionTargets } from "@/core/progress/classes";
 import type { Difficulty } from "@/core/types";
-import { benchFor, canStandAt, chaptersOf, chapterUnlocked, CHAPTERS, classById, classIdOf, partInfo, PARTS, partSealed, partUnlocked, sealsBesides, fixedWeaponIds, LIBRARY, loadChapter, openSlots, placementUnitId, rewardsFor, sceneById, sceneIds, supportPair, SUPPORTS, unitDef } from "@/data/chapters";
+import { benchFor, canStandAt, chapterLabel, chaptersOf, chapterUnlocked, CHAPTERS, classById, classIdOf, partInfo, PARTS, partSealed, partUnlocked, sealsBesides, fixedWeaponIds, LIBRARY, loadChapter, openSlots, placementUnitId, rewardsFor, sceneById, sceneIds, supportPair, SUPPORTS, unitDef } from "@/data/chapters";
 import { RULESET, weapon } from "@/data/rules";
 import type { StoryScene } from "@/data/schema";
 import { campaignOf, clearSave, cleanName, loadSave, NAME_MAX, newSave, recordClear, withCampaign, writeSave, type SaveData } from "@/lib/save";
@@ -48,7 +48,7 @@ type Screen =
   | { k: "support"; ref: ConversationRef; back: Screen };
 
 const chapter = (id: string) => CHAPTERS.find((c) => c.id === id)!;
-const shortTitle = (id: string) => `Chương ${chapter(id).number}: ${chapter(id).title.split(" — ")[0]}`;
+const shortTitle = (id: string) => `${chapterLabel(chapter(id))}: ${chapter(id).title.split(" — ")[0]}`;
 
 function supportScene(ref: ConversationRef): StoryScene | undefined {
   const pair = supportPair(ref.pairId);
@@ -320,7 +320,7 @@ function ChapterBattle({
     <BattleScreen
       setup={loaded.setup}
       initial={loaded.initial}
-      title={`Ch.${loaded.def.number} · ${loaded.def.title.split(" — ")[0]}`}
+      title={`${loaded.def.side ? "Ngoại truyện" : `Ch.${loaded.def.number}`} · ${loaded.def.title.split(" — ")[0]}`}
       objectives={loaded.objectives}
       hints={loaded.def.hints}
       onFinish={(r) =>
@@ -478,7 +478,7 @@ function ChapterSelect({
               >
                 <span className="flex items-baseline justify-between gap-2">
                   <span className="text-lg font-semibold">
-                    Chương {c.number}: {c.title.split(" — ")[0]}
+                    {chapterLabel(c)}: {c.title.split(" — ")[0]}
                   </span>
                   {!open && <span className="text-sm text-dam">Thắng chương trước để mở</span>}
                   {rec && (

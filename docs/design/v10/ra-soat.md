@@ -40,7 +40,11 @@ Nhân vật cũng lệch: ví dụ Phần 1 của cây thăng cấp có Đỗ C�
 | P5 nhân vật | Lý Nhân Tông ra trận làm Buffer | Sinh năm 1066, năm 1076 mới 10 tuổi | Đã sửa (06/12/2026): chỉ nhắc trong hội thoại |
 | P5 Ch.6–8 | Chi Lăng, Đông Kênh, cầu phao | Toàn thư không chép; có trong sách Tống (qua Hoàng Xuân Hãn) | Giữ, ghi nguồn; chưa đối chiếu bản gốc |
 | P5 Ch.9 | Bài thơ *Nam quốc sơn hà* | Toàn thư chép là lời truyền | Giữ, ghi rõ truyền thuyết |
-| P6 Ex | Huyền Trân, Trần Khắc Chung | Có ghi chép; chi tiết "giàn hỏa thiêu" là tục Chiêm, cần ghi nguồn | Giữ, ghi nguồn |
+| P6 Ch.5 | Thu phục Phạm Ngũ Lão, Trần Quốc Toản ở Bình Than | Toàn thư: Quốc Toản không được dự bàn, tự dựng cờ; chuyện Ngũ Lão đan sọt là truyền thuyết | Đã sửa (06/12/2026): Quốc Toản tự kéo tới; Ngũ Lão ghi truyền thuyết |
+| P6 nhân vật | Phạm Ngũ Lão, Yết Kiêu, Dã Tượng ở các trận 1285–1288 | Toàn thư không chép từng trận; Yết Kiêu, Dã Tượng "có dự công dẹp Ô Mã Nhi, Toa Đô" | Giữ, ghi suy diễn |
+| P6 Ch.12 | Trúc Động | Không có ghi chép | Giữ là hư cấu |
+| P6 lớp | Dã Tượng nhánh "Thần Cơ Tượng Thủ" | Súng thần cơ chưa có ở thế kỷ XIII | Đã sửa (06/12/2026): Tượng nỏ thủ |
+| P6 Ex | Huyền Trân, Trần Khắc Chung | Có ghi chép; chi tiết "giàn hỏa thiêu" là tục Chiêm, cần ghi nguồn | Đã làm (06/12/2026): ghi nguồn Toàn thư 1307; trận đặt ở bờ biển |
 | P7 Ch.8–10 | Trần Nguyên Hãn được Trần Khát Chân đưa thoát năm 1399 | Trần Nguyên Hãn sinh khoảng 1390 (*cần đối chiếu*); không có ghi chép liên hệ với vụ Đốn Sơn | Ghi là hư cấu, hoặc bỏ mối nối này |
 | P7 Ch.5 | Hồ Nguyên Trừng theo Trần Khát Chân | Con trưởng Hồ Quý Ly; cùng đánh Chiêm năm 1390 là có thể, nhưng Đốn Sơn thì đứng phía bên kia | Giữ đến Ch.7, rời đội trước Ch.8 |
 | P8 Ch.1 | Hội thề Lũng Nhai năm 1418 | Đầu phần ghi 1416; hội thề Lũng Nhai thường ghi năm 1416, khởi nghĩa năm 1418 | Sửa cho khớp |

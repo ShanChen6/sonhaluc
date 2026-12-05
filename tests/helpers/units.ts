@@ -13,6 +13,7 @@ export const LEGEND: Record<string, string> = {
   R: "river",
   v: "village",
   F: "fort",
+  r: "reeds",
 };
 
 export const baseStats = (over: Partial<Stats> = {}): Stats => ({ hp: 20, atk: 6, def: 3, res: 1, dex: 5, spd: 5, lck: 2, mov: 5, ...over });

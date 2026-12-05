@@ -145,7 +145,7 @@ Mỗi lớp nhân vật cơ bản (Tier 1) có **2 nhánh lựa chọn thăng c�
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Trần Hưng Đạo** | Chủ Tướng (Lord) | Kiếm Sĩ | **Quốc Công Tiết Chế** *(Kiếm/Binh Thư/Thương; thăng theo cốt truyện)* | — | **Hưng Đạo Đại Vương** |
 | **Yết Kiêu** *(truyền thuyết, ghi nhãn)* | Thủy Biệt Kích | Thủy Binh | **Yết Kiêu Thủy Quỷ** *(Giáo Ngắn)* | Đô Đốc Thủy Sư | **Thủy Thần Đô Thống** |
-| **Dã Tượng** | Tượng Binh Thống Lĩnh | Quản Tượng | **Thiết Tượng Chiến Tướng** *(Giáo Dài)* | Thần Cơ Tượng Thủ | **Tượng Binh Đại Tướng** |
+| **Dã Tượng** | Tượng Binh Thống Lĩnh | Quản Tượng | **Thiết Tượng Chiến Tướng** *(Giáo Dài)* | ✎ Tượng Nỏ Thủ *(GDD: Thần Cơ Tượng Thủ; súng thần cơ chưa có ở thế kỷ XIII)* | **Tượng Binh Đại Tướng** |
 | **Trần Quang Khải** | Thượng Tướng Thái Sư (Paladin) | Khinh Kỵ | **Thiết Kỵ Xung Phong** *(Kiếm/Thương)* | Đại Quân Sư | **Chiêu Minh Đại Vương** |
 | **Phạm Ngũ Lão** | Tướng Tiên Phong (Hero) | Thương Binh | **Thần Thương Tướng** *(Thương; giữ Hoành Sóc)* | Câu Liêm Vệ | **Điện Súy Thượng Tướng** |
 | **Trần Nhật Duật** | Chiêu Văn Vương (Sage/Diplomat) | Mưu Sĩ | **Tế Tửu Quốc Tử Giám** *(Binh Thư)* | Du Kỵ Cung Thủ | **Chiêu Văn Đại Vương** |

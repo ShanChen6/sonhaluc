@@ -1,0 +1,414 @@
+{
+  "id": "p6-ch02",
+  "part": 6,
+  "stage": 1,
+  "number": 2,
+  "title": "Rút Lui Bình Lệ Nguyên (1258)",
+  "context": "Tháng 12 năm Đinh Tỵ (đầu năm 1258) quân Mông Cổ tới Bình Lệ Nguyên. Vua Thái Tông thân đốc chiến; Lê Phụ Trần can vua lui, lấy ván thuyền che tên cho vua, rồi lui về sông Lô (Toàn thư). Trần Quốc Tuấn có mặt ở trận này là suy diễn; cây cầu gỗ bị đốt là chi tiết của game.",
+  "seed": 6102,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "h": "hill",
+      "f": "forest",
+      "v": "village",
+      "R": "river",
+      "b": "bridge",
+      "w": "shallow-water"
+    },
+    "rows": [
+      "..h....f.....h....f...",
+      "......f......h........",
+      ".f.....v..f......f....",
+      "....h........f....h...",
+      "RRRRRRRRRRbRRRRRRRRRRR",
+      "RRRRRRRRRRbRRRRRRRRRRR",
+      "..f....h.....f....wwww",
+      ".....f......f....wwRRR",
+      "f.......v......f.wwRRR",
+      "ff....h.....h...wwRRRR"
+    ]
+  },
+  "areas": {
+    "bo-nam": {
+      "rect": [
+        0,
+        6,
+        21,
+        9
+      ]
+    },
+    "cau": {
+      "tiles": [
+        [
+          10,
+          4
+        ],
+        [
+          10,
+          5
+        ]
+      ]
+    },
+    "ben": {
+      "rect": [
+        16,
+        6,
+        19,
+        9
+      ]
+    }
+  },
+  "turnLimit": 9,
+  "startingSupply": 60,
+  "startingMorale": 55,
+  "player": [
+    {
+      "id": "tran-thai-tong",
+      "unitId": "tran-thai-tong",
+      "at": [
+        7,
+        2
+      ]
+    },
+    {
+      "id": "le-phu-tran",
+      "unitId": "le-phu-tran",
+      "at": [
+        8,
+        2
+      ]
+    },
+    {
+      "id": "tran-hung-dao",
+      "unitId": "tran-hung-dao",
+      "at": [
+        7,
+        3
+      ]
+    },
+    {
+      "id": "cv-1",
+      "unitId": "cam-quan-tran",
+      "at": [
+        6,
+        3
+      ],
+      "tag": "can-ve"
+    },
+    {
+      "id": "cv-2",
+      "unitId": "cam-quan-tran",
+      "at": [
+        9,
+        3
+      ],
+      "tag": "can-ve"
+    },
+    {
+      "id": "cung-1",
+      "unitId": "cung-thu-tran",
+      "at": [
+        8,
+        3
+      ]
+    },
+    {
+      "id": "ky-1",
+      "unitId": "ky-binh-tran",
+      "at": [
+        5,
+        2
+      ]
+    },
+    {
+      "id": "cq-1",
+      "unitId": "cam-quan-tran",
+      "at": [
+        11,
+        7
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "kb-1",
+      "unitId": "ky-binh-mong",
+      "at": [
+        2,
+        0
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "kb-2",
+      "unitId": "ky-binh-mong",
+      "at": [
+        14,
+        0
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "xa-1",
+      "unitId": "ky-xa-mong",
+      "at": [
+        0,
+        1
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "xa-2",
+      "unitId": "ky-xa-mong",
+      "at": [
+        21,
+        1
+      ],
+      "behavior": "in-range"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 2,
+      "units": [
+        {
+          "id": "kb-3",
+          "unitId": "ky-binh-mong",
+          "at": [
+            4,
+            0
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "xa-3",
+          "unitId": "ky-xa-mong",
+          "at": [
+            17,
+            0
+          ],
+          "behavior": "in-range"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "units": [
+        {
+          "id": "kb-4",
+          "unitId": "ky-binh-mong",
+          "at": [
+            0,
+            0
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "kb-5",
+          "unitId": "ky-binh-mong",
+          "at": [
+            21,
+            0
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "bb-1",
+          "unitId": "bo-binh-mong",
+          "at": [
+            10,
+            0
+          ],
+          "behavior": "charge"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "units": [
+        {
+          "id": "kb-6",
+          "unitId": "ky-binh-mong",
+          "at": [
+            8,
+            0
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "xa-4",
+          "unitId": "ky-xa-mong",
+          "at": [
+            12,
+            0
+          ],
+          "behavior": "in-range"
+        },
+        {
+          "id": "bb-2",
+          "unitId": "bo-binh-mong",
+          "at": [
+            3,
+            0
+          ],
+          "behavior": "charge"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "qua-song",
+      "trigger": {
+        "reached": "bo-nam",
+        "unitId": "tran-thai-tong"
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "vua-qua",
+          "add": 1
+        },
+        {
+          "type": "scene",
+          "id": "p6-ch02-qua-cau"
+        }
+      ]
+    },
+    {
+      "id": "dot-cau",
+      "trigger": {
+        "turn": 1,
+        "every": 1,
+        "phase": "enemy"
+      },
+      "if": {
+        "type": "all",
+        "of": [
+          {
+            "type": "counter-at-least",
+            "counter": "vua-qua",
+            "value": 1
+          },
+          {
+            "type": "counter-at-most",
+            "counter": "dot-cau",
+            "value": 0
+          }
+        ]
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "cau",
+          "terrain": "shallow-water"
+        },
+        {
+          "type": "counter",
+          "name": "dot-cau",
+          "add": 1
+        },
+        {
+          "type": "notice",
+          "text": "Cầu gỗ đã cháy sập. Kỵ binh Mông Cổ không qua được; người đi bộ chỉ lội chậm qua chỗ cầu gãy."
+        }
+      ]
+    },
+    {
+      "id": "ven-song",
+      "trigger": {
+        "reached": "ben",
+        "unitId": "tran-thai-tong"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p6-ch02-ben"
+        }
+      ]
+    }
+  ],
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Đưa vua Trần Thái Tông tới bến thuyền sông Lô trong 9 lượt",
+      "condition": {
+        "type": "reach-tile",
+        "unitId": "tran-thai-tong",
+        "area": "ben"
+      }
+    },
+    "secondary": [
+      {
+        "id": "can-ve",
+        "text": "Bảo toàn đội cận vệ nhà vua (không ai trong 2 cận vệ gục)",
+        "condition": {
+          "type": "counter-at-most",
+          "counter": "down:can-ve",
+          "value": 0
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "phu-tran",
+        "text": "Lê Phụ Trần đứng kề nhà vua khi hết lượt ít nhất 4 lượt",
+        "condition": {
+          "type": "adjacent-turns",
+          "a": "le-phu-tran",
+          "b": "tran-thai-tong",
+          "turns": 4
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không ai gục, xong trong 7 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 7
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "chien-ma-lenh": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Vua qua cầu sang bờ nam thì hết lượt ấy cầu bị đốt: quân nào còn ở bờ bắc phải lội rất chậm qua chỗ cầu gãy.",
+    "Bến thuyền ở góc đông nam. Vua gục là thua."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "tran-thai-tong",
+      "le-phu-tran",
+      "tran-hung-dao"
+    ]
+  },
+  "dialogues": {
+    "pre": "p6-ch02-pre",
+    "post": "p6-ch02-post"
+  }
+}

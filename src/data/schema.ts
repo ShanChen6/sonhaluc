@@ -128,6 +128,8 @@ export const chapterSchema = z
     part: z.number().int().min(1).max(10),
     stage: z.union([z.literal(1), z.literal(2), z.literal(3)]),
     number: z.number().int().min(1).max(15),
+    /** Ngoại truyện: chơi sau chương cuối, không tính vào Ấn Biên niên. */
+    side: z.boolean().optional(),
     title: z.string().min(1),
     context: z.string().min(1),
     seed: z.number().int(),

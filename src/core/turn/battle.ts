@@ -345,8 +345,8 @@ const SKILL_OF: Record<SkillAction, string> = { recruit: SKILL.quayGiao, fire: S
 const usedKey = (u: UnitState, skill: SkillAction) => (skill === "fire" ? `used:${SKILL.hoaCong}:${u.id}` : `used:${SKILL_OF[skill]}`);
 const isBoat = (u: UnitState) => u.moveType === "boat-light" || u.moveType === "boat-heavy";
 
-/** Bá Chủ Sông Nước: đẩy thuyền `target` lùi 1 ô theo hướng từ `u` tới nó (chỉ khi thẳng hàng, ô sau trống và thuyền đi được). */
-function pushBack(setup: BattleSetup, s: BattleState, u: UnitState, target: UnitState, events: BattleEvent[]): void {
+/** Bá Chủ Sông Nước, Tượng Binh Xung Kích: đẩy `target` lùi 1 ô theo hướng từ `u` tới nó (chỉ khi thẳng hàng, ô sau trống và nó đi được). */
+function pushBack(setup: BattleSetup, s: BattleState, u: UnitState, target: UnitState, events: BattleEvent[], skill: string): void {
   const dx = Math.sign(target.pos[0] - u.pos[0]);
   const dy = Math.sign(target.pos[1] - u.pos[1]);
   if (dx !== 0 && dy !== 0) return;
@@ -357,8 +357,20 @@ function pushBack(setup: BattleSetup, s: BattleState, u: UnitState, target: Unit
   if (alive(s).some((o) => o.pos[0] === to[0] && o.pos[1] === to[1])) return;
   events.push({ type: "move", unitId: target.id, path: [[target.pos[0], target.pos[1]], to] });
   target.pos = to;
-  events.push({ type: "skill", unitId: u.id, skill: SKILL.baChu });
-  bump(s, SKILL.baChu);
+  events.push({ type: "skill", unitId: u.id, skill });
+  bump(s, skill);
+}
+
+/** Hoành Sóc: đánh kề, thẳng hàng thì địch đứng ngay sau mục tiêu mất HP (còn ít nhất 1). */
+function pierce(s: BattleState, u: UnitState, target: UnitState, events: BattleEvent[]): void {
+  const dx = target.pos[0] - u.pos[0];
+  const dy = target.pos[1] - u.pos[1];
+  if (Math.abs(dx) + Math.abs(dy) !== 1) return;
+  const behind = alive(s).find((o) => o.pos[0] === target.pos[0] + dx && o.pos[1] === target.pos[1] + dy && o.faction !== u.faction && !o.structure);
+  if (!behind) return;
+  behind.hp = Math.max(1, behind.hp - SKILL_NUM.hoanhSocDamage);
+  events.push({ type: "skill", unitId: u.id, skill: SKILL.hoanhSoc });
+  bump(s, SKILL.hoanhSoc);
 }
 
 const talkOf = (setup: BattleSetup, u: UnitState, target: UnitState) => setup.talks?.find((t) => t.by === u.id && t.target === target.id);
@@ -882,7 +894,11 @@ export function applyCommand(setup: BattleSetup, prev: BattleState, cmd: Command
       const downed = new Set([u, target].filter((x) => x.hp <= 0).map((x) => x.id));
       if (target.hp <= 0) onDefeated(setup, s, target, events, u);
       if (u.hp <= 0) onDefeated(setup, s, u, events, target);
-      else if (target.hp > 0 && has(u, SKILL.baChu) && isBoat(target)) pushBack(setup, s, u, target, events);
+      else {
+        if (has(u, SKILL.hoanhSoc)) pierce(s, u, target, events);
+        if (target.hp > 0 && has(u, SKILL.baChu) && isBoat(target)) pushBack(setup, s, u, target, events, SKILL.baChu);
+        else if (target.hp > 0 && has(u, SKILL.tuongBinh) && target.moveType === "cavalry") pushBack(setup, s, u, target, events, SKILL.tuongBinh);
+      }
       awardSameTarget(setup, s, u, target);
       for (const [me, foe, by] of [
         [u, target, "attacker"],
