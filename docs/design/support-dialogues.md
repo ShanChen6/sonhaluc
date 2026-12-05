@@ -133,13 +133,13 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 
 ---
 
-## Phần II: Đinh Bộ Lĩnh (thuở cờ lau – 968)
+## Phần II: Đinh Bộ Lĩnh (thuở cờ lau – 979)
 
-### Chương 1–5 — Cờ lau & Dẹp sứ quân
+### Chương 1–11 — Cờ lau, dẹp sứ quân & Biến cố Hoa Lư
 
 #### 1. Trần Lãm ↔ Đinh Bộ Lĩnh *(Trục nghĩa phụ – người có đức & người có khí lượng)*
 
-##### Support C — Chương 2: Bến Bố Hải
+##### Support C — Chương 3: Bến Bố Hải
 * **Bối cảnh:** Năm 967, Đinh Bộ Lĩnh dắt con là Liễn đến cửa sông Bố Hải xin nương nhờ Trần Minh Công.
 * **Trần Lãm:** Mười hai người xưng hùng, ai cũng muốn ta theo. Sao cậu lại đến đây theo ta?
 * **Đinh Bộ Lĩnh:** Người ta nói ông có đức. Kẻ có đức không bắt người theo, chỉ để người tự đến.
@@ -148,7 +148,7 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 * **Trần Lãm:** Ta già rồi, lại không có con nối. Chí ấy, ta không có sức mang.
 * **Trần Lãm:** Nhưng ta có quân. Ở lại đây đi.
 
-##### Support B — Chương 2: Ấn coi quân
+##### Support B — Chương 4: Ấn coi quân
 * **Bối cảnh:** Sau khi Phạm Phòng Át về hàng, Trần Minh Công gọi Đinh Bộ Lĩnh vào trại.
 * **Trần Lãm:** Phòng Át không chịu hàng ta suốt mấy năm. Cậu đánh một trận là hắn về.
 * **Đinh Bộ Lĩnh:** Con không giết người của ông ấy. Người hàng rồi thì là người mình.
@@ -159,7 +159,7 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 
 #### 2. Đinh Bộ Lĩnh ↔ Đinh Liễn *(Trục cha con – cùng chịu gian khổ)*
 
-##### Support C — Chương 4: Lễ cưới ở Đường Lâm
+##### Support C — Chương 6: Lễ cưới ở Đường Lâm
 * **Bối cảnh:** Sau khi Ngô Nhật Khánh hàng, Đinh Bộ Lĩnh định gả em gái Nhật Khánh cho Liễn.
 * **Đinh Liễn:** Cha cưới mẹ hắn, con cưới em hắn, lại gả em gái con cho hắn. Một nhà mà ba lễ cưới.
 * **Đinh Bộ Lĩnh:** Hắn là cháu Ngô Vương. Không buộc bằng tình thân thì sớm muộn hắn cũng phản.
@@ -170,31 +170,25 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 
 #### 3. Đinh Bộ Lĩnh ↔ Lê Hoàn *(Trục niềm tin chiến lược – dựng nền & gánh sơn hà)*
 
-##### Support C — Chương 4: Người coi nghìn quân
-* **Bối cảnh:** Ở Đường Lâm, Đinh Bộ Lĩnh hỏi Đinh Liễn về viên tướng trẻ người Ái Châu đi theo cậu.
+##### Support C — Chương 8: Người coi nghìn quân
+* **Bối cảnh:** Trước trận bốn thành, Đinh Bộ Lĩnh hỏi Đinh Liễn về viên tướng trẻ người Ái Châu đi theo cậu.
 * **Đinh Bộ Lĩnh:** Liễn khen ngươi nhiều lắm. Ngươi từ đâu đến?
 * **Lê Hoàn:** Thần người Ái Châu, mồ côi từ nhỏ, được một viên quan sát họ Lê nuôi.
 * **Đinh Bộ Lĩnh:** Ta cũng mồ côi cha từ bé. Người mồ côi thường hoặc rất liều, hoặc rất cẩn thận. Ngươi là loại nào?
 * **Lê Hoàn:** Thần liều khi đã tính kỹ.
 * **Đinh Bộ Lĩnh:** Câu trả lời khéo. Từ nay ngươi coi một nghìn quân. Ta muốn xem ngươi tính kỹ đến đâu.
 
----
+#### 4. Nguyễn Bặc ↔ Phạm Hạp *(Trục trụ cột triều chính – kỷ cương & thế thủ Hoa Lư)*
 
-## Phần III: Lê Hoàn (974–982)
-
-### Chương 1–3 — Mười đạo quân & Biến cố Hoa Lư
-
-#### 1. Nguyễn Bặc ↔ Phạm Hạp *(Trục trụ cột triều chính – kỷ cương & thế thủ Hoa Lư)*
-
-##### Support C — Chương 1: Núi đá vôi & Kỷ cương tân triều
-* **Bối cảnh:** Sau buổi diễn tập, Định quốc công Nguyễn Bặc tìm vệ úy Phạm Hạp bên vách đá Hoa Lư.
-* **Nguyễn Bặc:** Cậu giữ cửa ngõ khá lắm. Lê Hoàn phải mất trọn mười lượt mới vào được.
+##### Support C — Chương 10: Núi đá vôi & Kỷ cương tân triều
+* **Bối cảnh:** Sau khi dẹp các ổ giặc quanh kinh, Định quốc công Nguyễn Bặc tìm vệ úy Phạm Hạp bên vách đá Hoa Lư.
+* **Nguyễn Bặc:** Cậu nhìn người khá lắm. Bốn đầu sỏ lẫn trong dân mà không thoát đứa nào.
 * **Phạm Hạp:** Núi cao đầm sâu, Hoa Lư là thế đất hiểm. Nhưng thành lũy tự nhiên không thay được phép nước.
 * **Nguyễn Bặc:** Vạc dầu, chuồng hổ ở sân triều là để răn kẻ phạm phép. Ta mong không bao giờ phải dùng.
 * **Phạm Hạp:** Tôi lo phần canh giữ cung cấm, còn việc triều cương nhờ anh quán xuyến.
 * **Nguyễn Bặc:** Hai ta cùng gánh một vai, hễ thấy chỗ nào lỏng lẻo thì nhắc nhau ngay.
 
-##### Support B — Chương 2: Máng nước trong cung
+##### Support B — Chương 11: Máng nước trong cung
 * **Bối cảnh:** Sau khi bắt được Đỗ Thích, hai người đứng ở sân cung nơi Tiên Hoàng bị hại.
 * **Phạm Hạp:** Tôi giữ cung cấm mà để một tên lại lẻn vào giết cả vua lẫn Nam Việt Vương.
 * **Nguyễn Bặc:** Lỗi ấy cả triều cùng gánh. Giờ việc của ta là giữ vua nhỏ.
@@ -202,6 +196,10 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 * **Nguyễn Bặc:** Lê Hoàn cùng ta rước Vệ Vương lên ngôi. Chưa có cớ gì để ngờ.
 * **Phạm Hạp:** Chưa có. Nhưng nếu có, anh sẽ làm gì?
 * **Nguyễn Bặc:** Thì ta sẽ làm điều một bề tôi họ Đinh phải làm, dù sống hay chết.
+
+---
+
+## Phần III: Lê Hoàn (974–982)
 
 ### Chương 4–7 — Phá Tống bình Chiêm
 

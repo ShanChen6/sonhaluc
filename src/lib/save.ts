@@ -8,8 +8,9 @@ export const SAVE_KEY = "sonhaluc.save";
 /**
  * v1 (M2): tên + chương đã thắng. v2 (M3): thêm độ khó từng phần và tiến trình đội hình/Support.
  * v3: tiến trình tách theo phần (chiến dịch độc lập, decisions.md 05/12/2026).
+ * v4: Phần 2 làm lại thành 11 chương mới (docs/design/v10/phan-2.md): bỏ tiến độ cũ của Phần 2 và 3.
  */
-export const SAVE_VERSION = 3;
+export const SAVE_VERSION = 4;
 
 export interface ChapterRecord {
   /** Số lượt ít nhất khi thắng. */
@@ -54,17 +55,14 @@ export function cleanName(raw: string): string | null {
 }
 
 /**
- * Chương 6–12 cũ của Phần II nay là Phần III, Chương 1–7 (05/12/2026).
- * Phần I còn 10 chương theo thiết kế 10 phần: bỏ Ch.11–12 cũ.
+ * Bản trước v4: Phần I còn 10 chương (bỏ Ch.11–12 cũ); Phần 2 và 3 đã làm lại chương mới,
+ * id cũ không còn ứng với chương nào nên bỏ cả chương đã thắng lẫn tiến trình của hai phần ấy.
  */
-function renameCleared(cleared: SaveData["cleared"]): SaveData["cleared"] {
-  return Object.fromEntries(
-    Object.entries(cleared).filter(([id]) => id !== "p1-ch11" && id !== "p1-ch12").map(([id, v]) => {
-      const m = /^p2-ch(\d{2})$/.exec(id);
-      const n = m ? Number(m[1]) : 0;
-      return [n >= 6 ? `p3-ch${String(n - 5).padStart(2, "0")}` : id, v];
-    }),
-  );
+const OUTDATED_PARTS = ["2", "3"];
+const outdated = (id: string) => id === "p1-ch11" || id === "p1-ch12" || OUTDATED_PARTS.some((p) => id.startsWith(`p${p}-`));
+
+function dropOutdated(cleared: SaveData["cleared"]): SaveData["cleared"] {
+  return Object.fromEntries(Object.entries(cleared).filter(([id]) => !outdated(id)));
 }
 
 export function parseSave(text: string | null): SaveData | null {
@@ -72,11 +70,13 @@ export function parseSave(text: string | null): SaveData | null {
   try {
     const d = JSON.parse(text) as Record<string, unknown>;
     if (typeof d.playerName !== "string" || typeof d.cleared !== "object" || d.cleared === null) return null;
-    const base = { version: SAVE_VERSION as typeof SAVE_VERSION, playerName: d.playerName, cleared: renameCleared(d.cleared as SaveData["cleared"]) };
+    if (d.version !== 1 && d.version !== 2 && d.version !== 3 && d.version !== SAVE_VERSION) return null;
+    const old = d.version !== SAVE_VERSION;
+    const rawCleared = d.cleared as SaveData["cleared"];
+    const base = { version: SAVE_VERSION as typeof SAVE_VERSION, playerName: d.playerName, cleared: old ? dropOutdated(rawCleared) : rawCleared };
     if (d.version === 1) return { ...base, difficulty: {}, campaigns: {} };
-    if (d.version !== 2 && d.version !== SAVE_VERSION) return null;
     const diff = (typeof d.difficulty === "object" && d.difficulty ? d.difficulty : {}) as Record<string, unknown>;
-    const difficulty = Object.fromEntries(Object.entries(diff).filter((e): e is [string, Difficulty] => DIFFICULTIES.includes(e[1] as Difficulty)));
+    const difficulty = Object.fromEntries(Object.entries(diff).filter((e): e is [string, Difficulty] => DIFFICULTIES.includes(e[1] as Difficulty) && !(old && OUTDATED_PARTS.includes(e[0]))));
     let campaigns: SaveData["campaigns"];
     if (d.version === 2) {
       // Bản v2 có một tiến trình chung: chép sang mọi phần đã chơi (đơn vị phần khác bị bỏ qua khi nạp).
@@ -85,7 +85,7 @@ export function parseSave(text: string | null): SaveData | null {
       campaigns = Object.fromEntries((played.length ? played : ["1"]).map((p) => [p, shared]));
     } else {
       const raw = (typeof d.campaigns === "object" && d.campaigns ? d.campaigns : {}) as Record<string, unknown>;
-      campaigns = Object.fromEntries(Object.entries(raw).filter(([k]) => /^\d+$/.test(k)).map(([k, v]) => [k, cleanProgress(v)]));
+      campaigns = Object.fromEntries(Object.entries(raw).filter(([k]) => /^\d+$/.test(k) && !(old && OUTDATED_PARTS.includes(k))).map(([k, v]) => [k, cleanProgress(v)]));
     }
     return { ...base, difficulty, campaigns };
   } catch {

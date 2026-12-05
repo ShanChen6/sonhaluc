@@ -42,12 +42,25 @@ test("parseSave bỏ độ khó không hợp lệ", () => {
 
 test("bản lưu v2 chép tiến trình chung sang từng phần đã chơi", () => {
   const progress = { roster: { "le-hoan": { level: 5, exp: 0, stats: {} } }, supports: {}, inventory: { convoy: [], materials: 3 } };
-  const v2 = { version: 2, playerName: "An", cleared: { "p1-ch01": { bestTurns: 9, achieved: [] }, "p2-ch07": { bestTurns: 9, achieved: [] } }, difficulty: {}, progress };
+  const v2 = { version: 2, playerName: "An", cleared: { "p1-ch01": { bestTurns: 9, achieved: [] }, "p4-ch01": { bestTurns: 9, achieved: [] } }, difficulty: {}, progress };
   const s = parseSave(JSON.stringify(v2));
   assert.ok(s);
-  assert.deepEqual(Object.keys(s.campaigns).sort(), ["1", "3"]);
-  assert.equal(campaignOf(s, 3).inventory.materials, 3);
+  assert.deepEqual(Object.keys(s.campaigns).sort(), ["1", "4"]);
+  assert.equal(campaignOf(s, 4).inventory.materials, 3);
   assert.equal(campaignOf(s, 2).inventory.materials, 0);
+});
+
+test("bản lưu trước v4 bỏ tiến độ cũ của Phần 2, 3 (đã làm lại chương)", () => {
+  const pr = { roster: {}, supports: {}, inventory: { convoy: [], materials: 5 } };
+  const rec = { bestTurns: 9, achieved: [] };
+  const v3 = { version: 3, playerName: "An", cleared: { "p1-ch01": rec, "p1-ch11": rec, "p2-ch03": rec, "p3-ch01": rec }, difficulty: { "1": "easy", "2": "hard" }, campaigns: { "1": pr, "2": pr, "3": pr } };
+  const s = parseSave(JSON.stringify(v3));
+  assert.ok(s);
+  assert.deepEqual(Object.keys(s.cleared), ["p1-ch01"]);
+  assert.deepEqual(Object.keys(s.campaigns), ["1"]);
+  assert.deepEqual(s.difficulty, { "1": "easy" });
+  const v4 = { ...s, cleared: { ...s.cleared, "p2-ch07": rec } };
+  assert.deepEqual(Object.keys(parseSave(JSON.stringify(v4))!.cleared).sort(), ["p1-ch01", "p2-ch07"]);
 });
 
 test("tiến trình mỗi phần độc lập", () => {

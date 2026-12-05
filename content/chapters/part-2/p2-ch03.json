@@ -3,89 +3,55 @@
   "part": 2,
   "stage": 1,
   "number": 3,
-  "title": "Ô Man và Đỗ Động Giang",
-  "context": "Năm 967, Trần Minh Công mất. Con em họ Ngô ở Đỗ Động đem quân đánh tới đất Ô Man, bị người làng là Ngô Phó sứ đánh lui. Đinh Bộ Lĩnh nhân đó tiến đánh vùng sông và động của sứ quân Đỗ Cảnh Thạc.",
-  "seed": 2303,
+  "title": "Vượt Biển Sang Bố Hải Khẩu",
+  "context": "Lớn lên, Bộ Lĩnh cùng con trưởng là Liễn sang nương nhờ sứ quân Trần Minh Công (Trần Lãm) ở Bố Hải Khẩu. Minh Công thấy ông khí độ khác thường, giao cho cầm quân. Toán giặc biển chặn đường trong trận là hư cấu.",
+  "seed": 2203,
   "map": {
     "legend": {
       ".": "plain",
       "=": "road",
-      "L": "rampart",
-      "G": "gate",
-      "v": "village",
-      "R": "river",
+      "d": "dike",
       "w": "shallow-water",
+      "R": "river",
+      "s": "swamp",
+      "F": "fort",
+      "v": "village",
       "f": "forest",
       "h": "hill",
-      "M": "mountain",
-      "c": "cave",
-      "P": "palace",
-      "s": "swamp"
+      "x": "ferry"
     },
     "rows": [
-      "LLLLLL.f...h..wR..MM",
-      "Lv..vL......f.wR.McM",
-      "L....L..h.....wR..h.",
-      "L.v..G====....wR....",
-      "L....L...=....ww=.PM",
-      "Lv...L.f.=...hwR..MM",
-      "LLLLLL...=....wR.h..",
-      "......f..===..wR....",
-      ".s...h.......fwR..f.",
-      "..s......f....wR...."
+      "f.v..swwwwwws..f..",
+      ".vv..wRRRRRRw...h.",
+      "..=..wRRRRRRw.FFF.",
+      "..=ddddddddddd=FF.",
+      "..=..wRRRRRRw..F..",
+      "..=..wRRRRRRw.....",
+      ".s=..xRRRRRRx..f..",
+      "..=..wRRRRRRw.h...",
+      "sss..wRRRRRRw..ss.",
+      "..s..swwwwwws....."
     ]
   },
   "areas": {
-    "o-man": {
+    "trai": {
       "rect": [
+        14,
         1,
-        1,
-        4,
-        5
-      ]
-    },
-    "cong": {
-      "tiles": [
-        [
-          5,
-          3
-        ]
-      ]
-    },
-    "chot": {
-      "tiles": [
-        [
-          18,
-          4
-        ]
-      ]
-    },
-    "bac": {
-      "rect": [
-        6,
-        0,
-        10,
-        1
+        16,
+        4
       ]
     }
   },
   "turnLimit": 14,
-  "startingSupply": 55,
-  "startingMorale": 50,
+  "startingSupply": 50,
+  "startingMorale": 55,
   "player": [
     {
       "id": "dinh-bo-linh",
       "unitId": "dinh-bo-linh",
       "at": [
-        3,
-        2
-      ]
-    },
-    {
-      "id": "le-hoan",
-      "unitId": "le-hoan",
-      "at": [
-        4,
+        2,
         3
       ]
     },
@@ -93,130 +59,137 @@
       "id": "dinh-lien",
       "unitId": "dinh-lien",
       "at": [
-        4,
+        2,
         4
-      ]
-    },
-    {
-      "id": "pham-phong-at",
-      "unitId": "pham-phong-at",
-      "at": [
-        4,
-        2
       ]
     },
     {
       "id": "nguyen-bac",
       "unitId": "nguyen-bac",
       "at": [
-        3,
-        4
+        2,
+        2
+      ]
+    },
+    {
+      "id": "dinh-dien",
+      "unitId": "dinh-dien",
+      "at": [
+        1,
+        3
       ]
     },
     {
       "id": "dan-1",
       "unitId": "dan-binh",
       "at": [
-        2,
+        1,
         5
-      ],
-      "weaponId": "cung-go"
+      ]
     },
     {
       "id": "dan-2",
       "unitId": "dan-binh",
       "at": [
-        1,
+        0,
+        5
+      ],
+      "weaponId": "cung-go"
+    },
+    {
+      "id": "tran-lam",
+      "unitId": "tran-lam",
+      "at": [
+        15,
         2
       ]
     }
   ],
   "enemies": [
     {
-      "id": "do-1",
-      "unitId": "quan-do-dong",
+      "id": "thuyen-1",
+      "unitId": "thuyen-giac",
       "at": [
-        8,
-        3
+        7,
+        1
       ],
       "behavior": "charge"
     },
     {
-      "id": "do-2",
-      "unitId": "quan-do-dong",
+      "id": "thuyen-2",
+      "unitId": "thuyen-giac",
       "at": [
-        9,
+        10,
         5
       ],
       "behavior": "charge"
     },
     {
-      "id": "do-cung-1",
-      "unitId": "cung-do-dong",
+      "id": "thuyen-3",
+      "unitId": "thuyen-giac",
       "at": [
-        10,
-        4
+        8,
+        7
       ],
       "behavior": "in-range"
     },
     {
-      "id": "do-ky-1",
-      "unitId": "ky-do-dong",
+      "id": "trum-giac",
+      "unitId": "trum-giac",
       "at": [
-        11,
+        9,
         8
+      ],
+      "behavior": "hold",
+      "isBoss": true
+    },
+    {
+      "id": "giac-1",
+      "unitId": "giac-bien",
+      "at": [
+        13,
+        2
       ],
       "behavior": "charge"
     },
     {
-      "id": "do-4",
-      "unitId": "quan-do-dong",
+      "id": "giac-2",
+      "unitId": "giac-bien",
+      "at": [
+        14,
+        6
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "giac-3",
+      "unitId": "giac-bien",
       "at": [
         16,
-        3
+        6
       ],
-      "behavior": "hold"
-    },
-    {
-      "id": "do-cung-2",
-      "unitId": "cung-do-dong",
-      "at": [
-        17,
-        5
-      ],
-      "behavior": "hold"
-    },
-    {
-      "id": "canh-thac",
-      "unitId": "do-canh-thac-su-quan",
-      "at": [
-        18,
-        4
-      ],
-      "behavior": "hold",
-      "isBoss": true,
-      "onZeroHp": "retreat"
-    },
-    {
-      "id": "kho",
-      "unitId": "kho-luong-su-quan",
-      "at": [
-        18,
-        8
-      ],
-      "tag": "kho"
+      "behavior": "charge"
     }
   ],
   "reinforcements": [
     {
-      "turn": 2,
+      "turn": 4,
       "units": [
         {
-          "id": "do-5",
-          "unitId": "quan-do-dong",
+          "id": "thuyen-4",
+          "unitId": "thuyen-giac",
           "at": [
-            9,
+            11,
             0
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "thuyen-5",
+          "unitId": "thuyen-giac",
+          "at": [
+            6,
+            9
           ],
           "behavior": "charge"
         }
@@ -225,66 +198,18 @@
   ],
   "events": [
     {
-      "id": "pho-su",
+      "id": "lam-ra",
       "trigger": {
-        "turn": 4
+        "turn": 3
       },
       "effects": [
         {
           "type": "scene",
-          "id": "p2-ch03-t4"
+          "id": "p2-ch03-t3"
         },
-        {
-          "type": "spawn",
-          "faction": "player",
-          "units": [
-            {
-              "id": "ngo-pho-su",
-              "unitId": "ngo-pho-su",
-              "at": [
-                7,
-                0
-              ]
-            },
-            {
-              "id": "dan-o-man-1",
-              "unitId": "dan-binh",
-              "at": [
-                6,
-                0
-              ]
-            },
-            {
-              "id": "dan-o-man-2",
-              "unitId": "dan-binh",
-              "at": [
-                8,
-                0
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "canh-thac-ra",
-      "trigger": {
-        "turn": 7,
-        "phase": "enemy"
-      },
-      "effects": [
         {
           "type": "notice",
-          "text": "Đỗ Cảnh Thạc rời động, xuống giữ bờ sông."
-        },
-        {
-          "type": "set-behavior",
-          "units": [
-            "canh-thac",
-            "do-4",
-            "do-cung-2"
-          ],
-          "behavior": "charge"
+          "text": "Trần Minh Công mở trại, cho người ra đón."
         }
       ]
     }
@@ -293,28 +218,20 @@
   "objectives": {
     "primary": {
       "id": "main",
-      "text": "Giữ Ô Man tới khi Ngô Phó sứ phản công (lượt 4), rồi đẩy Đỗ Cảnh Thạc khỏi chốt chỉ huy Đỗ Động",
+      "text": "Đưa Đinh Liễn tới trại Trần Minh Công bên kia sông",
       "condition": {
-        "type": "all",
-        "of": [
-          {
-            "type": "defeat-unit",
-            "unitId": "canh-thac"
-          },
-          {
-            "type": "area-reached",
-            "area": "chot"
-          }
-        ]
+        "type": "reach-tile",
+        "unitId": "dinh-lien",
+        "area": "trai"
       }
     },
     "secondary": [
       {
-        "id": "kho",
-        "text": "Phá kho lương của sứ quân ở bờ nam",
+        "id": "trum",
+        "text": "Đánh chìm thuyền trùm giặc biển",
         "condition": {
           "type": "defeat-unit",
-          "unitId": "kho"
+          "unitId": "trum-giac"
         },
         "reward": {
           "materials": 2
@@ -323,14 +240,12 @@
     ],
     "character": [
       {
-        "id": "cong-lang",
-        "text": "Phạm Phòng Át đứng giữ cổng làng ít nhất 2 lượt",
+        "id": "minh-cong",
+        "text": "Đinh Bộ Lĩnh và Trần Minh Công đứng kề nhau",
         "condition": {
-          "type": "unit-action",
-          "unitId": "pham-phong-at",
-          "action": "stand-on",
-          "area": "cong",
-          "turns": 2
+          "type": "adjacent",
+          "a": "dinh-bo-linh",
+          "b": "tran-lam"
         },
         "reward": {
           "materials": 1
@@ -339,30 +254,41 @@
     ],
     "mastery": [
       {
-        "id": "nhanh",
-        "text": "Thắng trong 10 lượt",
+        "id": "ven-toan",
+        "text": "Không đơn vị nào gục, xong trong 9 lượt",
         "condition": {
-          "type": "turns-at-most",
-          "value": 10
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 9
+            }
+          ]
         },
         "reward": {
-          "weapons": [
-            "dai-dao"
-          ]
+          "items": {
+            "binh-phu": 1
+          }
         }
       }
     ]
   },
   "hints": [
-    "Lũy tre và cổng làng giúp phòng thủ; ba lượt đầu quân Đỗ Động dồn vào Ô Man.",
-    "Lượt 4 Ngô Phó sứ đem người làng đánh từ phía bắc.",
-    "Đỗ Cảnh Thạc về 0 HP thì rút lui; phải có người bước vào chốt chỉ huy trong động."
+    "Lối qua sông là con đê giữa bản đồ; thuyền giặc đánh vào người đi trên đê.",
+    "Trần Minh Công là khách: ông không theo đội sang chương sau Ch.4.",
+    "Người nhận EXP phụ nhận phần EXP của khách."
   ],
+  "rewards": {
+    "materials": 1
+  },
   "deployment": {
     "forced": [
       "dinh-bo-linh",
-      "le-hoan",
-      "pham-phong-at"
+      "dinh-lien",
+      "tran-lam"
     ]
   },
   "dialogues": {

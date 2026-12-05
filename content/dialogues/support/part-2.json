@@ -17,8 +17,8 @@
         {
           "rank": "C",
           "chapterRange": [
-            2,
-            2
+            3,
+            3
           ],
           "title": "Bến Bố Hải",
           "setting": "Năm 967, Đinh Bộ Lĩnh dắt con là Liễn đến cửa sông Bố Hải xin nương nhờ Trần Minh Công.",
@@ -52,8 +52,8 @@
         {
           "rank": "B",
           "chapterRange": [
-            2,
-            2
+            4,
+            4
           ],
           "title": "Ấn coi quân",
           "setting": "Sau khi Phạm Phòng Át về hàng, Trần Minh Công gọi Đinh Bộ Lĩnh vào trại.",
@@ -101,8 +101,8 @@
         {
           "rank": "C",
           "chapterRange": [
-            4,
-            4
+            6,
+            6
           ],
           "title": "Lễ cưới ở Đường Lâm",
           "setting": "Sau khi Ngô Nhật Khánh hàng, Đinh Bộ Lĩnh định gả em gái Nhật Khánh cho Liễn.",
@@ -150,11 +150,11 @@
         {
           "rank": "C",
           "chapterRange": [
-            4,
-            4
+            8,
+            8
           ],
           "title": "Người coi nghìn quân",
-          "setting": "Ở Đường Lâm, Đinh Bộ Lĩnh hỏi Đinh Liễn về viên tướng trẻ người Ái Châu đi theo cậu.",
+          "setting": "Trước trận bốn thành, Đinh Bộ Lĩnh hỏi Đinh Liễn về viên tướng trẻ người Ái Châu đi theo cậu.",
           "lines": [
             {
               "speaker": "Đinh Bộ Lĩnh",
@@ -175,6 +175,86 @@
             {
               "speaker": "Đinh Bộ Lĩnh",
               "text": "Câu trả lời khéo. Từ nay ngươi coi một nghìn quân. Ta muốn xem ngươi tính kỹ đến đâu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nguyen-bac--pham-hap",
+      "units": [
+        "nguyen-bac",
+        "pham-hap"
+      ],
+      "names": [
+        "Nguyễn Bặc",
+        "Phạm Hạp"
+      ],
+      "axis": "Trục trụ cột triều chính – kỷ cương & thế thủ Hoa Lư",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            10,
+            10
+          ],
+          "title": "Núi đá vôi & Kỷ cương tân triều",
+          "setting": "Sau khi dẹp các ổ giặc quanh kinh, Định quốc công Nguyễn Bặc tìm vệ úy Phạm Hạp bên vách đá Hoa Lư.",
+          "lines": [
+            {
+              "speaker": "Nguyễn Bặc",
+              "text": "Cậu nhìn người khá lắm. Bốn đầu sỏ lẫn trong dân mà không thoát đứa nào."
+            },
+            {
+              "speaker": "Phạm Hạp",
+              "text": "Núi cao đầm sâu, Hoa Lư là thế đất hiểm. Nhưng thành lũy tự nhiên không thay được phép nước."
+            },
+            {
+              "speaker": "Nguyễn Bặc",
+              "text": "Vạc dầu, chuồng hổ ở sân triều là để răn kẻ phạm phép. Ta mong không bao giờ phải dùng."
+            },
+            {
+              "speaker": "Phạm Hạp",
+              "text": "Tôi lo phần canh giữ cung cấm, còn việc triều cương nhờ anh quán xuyến."
+            },
+            {
+              "speaker": "Nguyễn Bặc",
+              "text": "Hai ta cùng gánh một vai, hễ thấy chỗ nào lỏng lẻo thì nhắc nhau ngay."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            11,
+            11
+          ],
+          "title": "Máng nước trong cung",
+          "setting": "Sau khi bắt được Đỗ Thích, hai người đứng ở sân cung nơi Tiên Hoàng bị hại.",
+          "lines": [
+            {
+              "speaker": "Phạm Hạp",
+              "text": "Tôi giữ cung cấm mà để một tên lại lẻn vào giết cả vua lẫn Nam Việt Vương."
+            },
+            {
+              "speaker": "Nguyễn Bặc",
+              "text": "Lỗi ấy cả triều cùng gánh. Giờ việc của ta là giữ vua nhỏ."
+            },
+            {
+              "speaker": "Phạm Hạp",
+              "text": "Vua mới sáu tuổi. Binh quyền cả nước nằm trong tay Thập đạo tướng quân."
+            },
+            {
+              "speaker": "Nguyễn Bặc",
+              "text": "Lê Hoàn cùng ta rước Vệ Vương lên ngôi. Chưa có cớ gì để ngờ."
+            },
+            {
+              "speaker": "Phạm Hạp",
+              "text": "Chưa có. Nhưng nếu có, anh sẽ làm gì?"
+            },
+            {
+              "speaker": "Nguyễn Bặc",
+              "text": "Thì ta sẽ làm điều một bề tôi họ Đinh phải làm, dù sống hay chết."
             }
           ]
         }

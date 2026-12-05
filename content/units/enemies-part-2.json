@@ -3,7 +3,7 @@
   "units": [
     {
       "id": "nguoi-chu-sach-bong",
-      "name": "Người chú giữ sách Bông",
+      "name": "Người chú",
       "label": "Chú",
       "part": 2,
       "isHistorical": false,
@@ -72,8 +72,8 @@
     },
     {
       "id": "pham-phong-at-su-quan",
-      "name": "Phạm Phòng Át",
-      "label": "Át",
+      "name": "Phạm Bạch Hổ",
+      "label": "Hổ",
       "part": 2,
       "isHistorical": true,
       "archetypes": [
@@ -602,7 +602,7 @@
       }
     },
     {
-      "id": "dinh-dien",
+      "id": "dinh-dien-khoi-binh",
       "name": "Đinh Điền",
       "label": "Điền",
       "part": 2,
@@ -1202,6 +1202,307 @@
         "spd": 0,
         "lck": 0,
         "mov": 0
+      }
+    },
+    {
+      "id": "tre-lang-ben",
+      "name": "Trẻ làng bên",
+      "label": "Trẻ",
+      "part": 2,
+      "isHistorical": false,
+      "archetypes": [
+        "vanguard"
+      ],
+      "moveType": "foot",
+      "weaponId": "gay-tre",
+      "level": 1,
+      "stats": {
+        "hp": 14,
+        "atk": 4,
+        "def": 2,
+        "res": 0,
+        "dex": 4,
+        "spd": 5,
+        "lck": 2,
+        "mov": 5
+      }
+    },
+    {
+      "id": "dau-tro-lang-ben",
+      "name": "Đầu trò làng bên",
+      "label": "Đầu",
+      "part": 2,
+      "isHistorical": false,
+      "archetypes": [
+        "lord"
+      ],
+      "moveType": "foot",
+      "weaponId": "gay-tre",
+      "level": 2,
+      "stats": {
+        "hp": 18,
+        "atk": 5,
+        "def": 3,
+        "res": 1,
+        "dex": 5,
+        "spd": 5,
+        "lck": 3,
+        "mov": 5
+      }
+    },
+    {
+      "id": "thuyen-giac",
+      "name": "Thuyền giặc biển",
+      "label": "Giặc",
+      "part": 2,
+      "isHistorical": false,
+      "archetypes": [
+        "flanker"
+      ],
+      "moveType": "boat-light",
+      "weaponId": "thuyen-nhe",
+      "level": 3,
+      "stats": {
+        "hp": 19,
+        "atk": 6,
+        "def": 3,
+        "res": 1,
+        "dex": 6,
+        "spd": 6,
+        "lck": 2,
+        "mov": 6
+      }
+    },
+    {
+      "id": "trum-giac",
+      "name": "Trùm giặc biển",
+      "label": "Trùm",
+      "part": 2,
+      "isHistorical": false,
+      "archetypes": [
+        "lord"
+      ],
+      "moveType": "boat-light",
+      "weaponId": "thuyen-chi-huy",
+      "level": 5,
+      "stats": {
+        "hp": 26,
+        "atk": 8,
+        "def": 5,
+        "res": 1,
+        "dex": 6,
+        "spd": 6,
+        "lck": 3,
+        "mov": 6
+      }
+    },
+    {
+      "id": "ngo-xuong-xi",
+      "name": "Ngô Xương Xí",
+      "label": "Xí",
+      "part": 2,
+      "isHistorical": true,
+      "archetypes": [
+        "lord"
+      ],
+      "moveType": "foot",
+      "weaponId": "kiem-sat",
+      "level": 6,
+      "stats": {
+        "hp": 27,
+        "atk": 8,
+        "def": 6,
+        "res": 3,
+        "dex": 6,
+        "spd": 6,
+        "lck": 5,
+        "mov": 5
+      }
+    },
+    {
+      "id": "quan-binh-kieu",
+      "name": "Quân Bình Kiều",
+      "label": "Kiều",
+      "part": 2,
+      "isHistorical": false,
+      "archetypes": [
+        "vanguard"
+      ],
+      "moveType": "foot",
+      "weaponId": "giao-sat",
+      "level": 4,
+      "stats": {
+        "hp": 21,
+        "atk": 6,
+        "def": 5,
+        "res": 1,
+        "dex": 5,
+        "spd": 5,
+        "lck": 2,
+        "mov": 5
+      }
+    },
+    {
+      "id": "nguyen-sieu",
+      "name": "Nguyễn Siêu",
+      "label": "Siêu",
+      "part": 2,
+      "isHistorical": true,
+      "archetypes": [
+        "lord"
+      ],
+      "moveType": "foot",
+      "weaponId": "dai-dao",
+      "level": 8,
+      "stats": {
+        "hp": 32,
+        "atk": 10,
+        "def": 7,
+        "res": 2,
+        "dex": 7,
+        "spd": 6,
+        "lck": 4,
+        "mov": 5
+      }
+    },
+    {
+      "id": "quan-tay-phu-liet",
+      "name": "Quân Tây Phù Liệt",
+      "label": "Liệt",
+      "part": 2,
+      "isHistorical": false,
+      "archetypes": [
+        "vanguard"
+      ],
+      "moveType": "foot",
+      "weaponId": "giao-sat",
+      "level": 5,
+      "stats": {
+        "hp": 22,
+        "atk": 7,
+        "def": 5,
+        "res": 1,
+        "dex": 5,
+        "spd": 5,
+        "lck": 2,
+        "mov": 5
+      }
+    },
+    {
+      "id": "cung-tay-phu-liet",
+      "name": "Cung thủ Tây Phù Liệt",
+      "label": "Cung",
+      "part": 2,
+      "isHistorical": false,
+      "archetypes": [
+        "ranged"
+      ],
+      "moveType": "foot",
+      "weaponId": "cung-go",
+      "level": 5,
+      "stats": {
+        "hp": 18,
+        "atk": 6,
+        "def": 3,
+        "res": 1,
+        "dex": 7,
+        "spd": 5,
+        "lck": 2,
+        "mov": 5
+      }
+    },
+    {
+      "id": "thap-den-hieu",
+      "name": "Tháp đèn hiệu",
+      "label": "Đèn",
+      "part": 2,
+      "isHistorical": false,
+      "archetypes": [
+        "wall"
+      ],
+      "moveType": "foot",
+      "weaponId": "quat-lenh",
+      "level": 1,
+      "stats": {
+        "hp": 16,
+        "atk": 0,
+        "def": 3,
+        "res": 0,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "mov": 0
+      },
+      "structure": true,
+      "passive": true
+    },
+    {
+      "id": "giac-cuop-hoa-lu",
+      "name": "Giặc cướp",
+      "label": "Cướp",
+      "part": 2,
+      "isHistorical": false,
+      "archetypes": [
+        "vanguard"
+      ],
+      "moveType": "foot",
+      "weaponId": "dao-phu",
+      "level": 5,
+      "stats": {
+        "hp": 21,
+        "atk": 7,
+        "def": 4,
+        "res": 0,
+        "dex": 5,
+        "spd": 5,
+        "lck": 1,
+        "mov": 5
+      }
+    },
+    {
+      "id": "dau-so",
+      "name": "Đầu sỏ",
+      "label": "Sỏ",
+      "part": 2,
+      "isHistorical": false,
+      "archetypes": [
+        "lord"
+      ],
+      "moveType": "foot",
+      "weaponId": "kiem-sat",
+      "level": 7,
+      "stats": {
+        "hp": 26,
+        "atk": 8,
+        "def": 5,
+        "res": 2,
+        "dex": 7,
+        "spd": 6,
+        "lck": 3,
+        "mov": 5
+      }
+    },
+    {
+      "id": "giac-bien",
+      "name": "Giặc biển",
+      "label": "Giặc",
+      "part": 2,
+      "isHistorical": false,
+      "archetypes": [
+        "vanguard"
+      ],
+      "moveType": "foot",
+      "weaponId": "dao-phu",
+      "level": 3,
+      "stats": {
+        "hp": 19,
+        "atk": 6,
+        "def": 3,
+        "res": 0,
+        "dex": 5,
+        "spd": 5,
+        "lck": 2,
+        "mov": 5
       }
     }
   ]

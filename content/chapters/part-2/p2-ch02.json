@@ -3,148 +3,165 @@
   "part": 2,
   "stage": 1,
   "number": 2,
-  "title": "Nương nhờ Trần Minh Công — Phạm Phòng Át về hàng",
-  "context": "Năm 967, mười hai sứ quân tranh nhau làm trưởng. Đinh Bộ Lĩnh cùng con là Liễn đến nương Trần Minh Công ở Bố Hải Khẩu và được giao coi quân. Ở Đằng Châu, Phạm Phòng Át giữ trại.",
+  "title": "Thoát Vòng Vây Người Chú",
+  "context": "Người chú của Bộ Lĩnh giận cháu cầm đầu bọn trẻ, đem người đuổi đánh. Toàn thư chép cậu chạy tới cầu Đàm Gia thì cầu gãy, người chú định đâm thì thấy hai con rồng vàng che, sợ mà lui. Chuyện rồng vàng là truyền thuyết; game chỉ giữ chuyện cầu gãy.",
   "seed": 2202,
   "map": {
     "legend": {
       ".": "plain",
       "=": "road",
-      "d": "dike",
-      "w": "shallow-water",
-      "R": "river",
+      "r": "reeds",
       "s": "swamp",
-      "F": "fort",
+      "R": "river",
+      "w": "shallow-water",
+      "B": "bridge",
       "v": "village",
       "f": "forest",
       "h": "hill",
-      "x": "ferry"
+      "c": "cave"
     },
     "rows": [
-      "f.v..swwwwwws..f..",
-      ".vv..wRRRRRRw...h.",
-      "..=..wRRRRRRw.FFF.",
-      "..=ddddddddddd=FF.",
-      "..=..wRRRRRRw..F..",
-      "..=..wRRRRRRw.....",
-      ".s=..xRRRRRRx..f..",
-      "..=..wRRRRRRw.h...",
-      "sss..wRRRRRRw..ss.",
-      "..s..swwwwwws....."
+      "cv.rr..RR...r..v",
+      "v...r..RR..rr..v",
+      "..f....RR.....f.",
+      ".rr...sRRs..r...",
+      "....==.BB.==....",
+      ".r....sRRs...rr.",
+      "..rr...RR..f....",
+      "f......RR...r..h",
+      "..r....ww.....r.",
+      ".....s.RR.s....."
     ]
   },
   "areas": {
-    "trai": {
-      "rect": [
-        14,
-        1,
-        16,
-        4
+    "bridge": {
+      "tiles": [
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          4
+        ]
       ]
     },
-    "de": {
+    "hang": {
+      "tiles": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "hang-tay": {
       "rect": [
-        3,
-        3,
-        13,
+        0,
+        0,
+        6,
         3
       ]
     }
   },
-  "turnLimit": 18,
-  "startingSupply": 50,
+  "turnLimit": 12,
+  "startingSupply": 35,
   "startingMorale": 55,
   "player": [
     {
       "id": "dinh-bo-linh",
       "unitId": "dinh-bo-linh",
       "at": [
-        2,
-        3
-      ]
-    },
-    {
-      "id": "tran-lam",
-      "unitId": "tran-lam",
-      "at": [
-        1,
-        2
-      ]
-    },
-    {
-      "id": "dinh-lien",
-      "unitId": "dinh-lien",
-      "at": [
-        2,
+        11,
         4
-      ]
+      ],
+      "weaponId": "gay-tre"
     },
     {
       "id": "nguyen-bac",
       "unitId": "nguyen-bac",
       "at": [
-        2,
-        2
+        12,
+        4
       ]
     },
     {
-      "id": "su-gia-p2c2",
-      "unitId": "su-gia-minh-cong",
+      "id": "dinh-dien",
+      "unitId": "dinh-dien",
       "at": [
-        0,
+        11,
         3
       ]
     },
     {
-      "id": "dan-1",
-      "unitId": "dan-binh",
+      "id": "tre-1",
+      "unitId": "tre-chan-trau",
       "at": [
-        1,
-        5
-      ]
+        10,
+        3
+      ],
+      "tag": "tre"
     },
     {
-      "id": "dan-2",
-      "unitId": "dan-binh",
+      "id": "tre-2",
+      "unitId": "tre-chan-trau",
       "at": [
-        0,
+        10,
         5
       ],
-      "weaponId": "cung-go"
+      "tag": "tre"
+    },
+    {
+      "id": "tre-3",
+      "unitId": "tre-chan-trau",
+      "at": [
+        12,
+        5
+      ],
+      "tag": "tre"
     }
   ],
   "enemies": [
     {
-      "id": "dang-1",
-      "unitId": "quan-dang-chau",
+      "id": "nguoi-chu",
+      "unitId": "nguoi-chu-sach-bong",
       "at": [
-        7,
-        3
+        15,
+        1
       ],
-      "behavior": "hold"
+      "behavior": "hold",
+      "isBoss": true,
+      "onZeroHp": "retreat"
     },
     {
-      "id": "dang-2",
-      "unitId": "quan-dang-chau",
-      "at": [
-        11,
-        3
-      ],
-      "behavior": "hold"
-    },
-    {
-      "id": "dang-3",
-      "unitId": "quan-dang-chau",
+      "id": "bong-1",
+      "unitId": "trai-trang-sach-bong",
       "at": [
         14,
         3
       ],
-      "behavior": "guard-area",
-      "guardArea": "trai"
+      "behavior": "charge"
     },
     {
-      "id": "dang-cung-1",
-      "unitId": "cung-dang-chau",
+      "id": "bong-2",
+      "unitId": "trai-trang-sach-bong",
+      "at": [
+        15,
+        5
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "bong-3",
+      "unitId": "trai-trang-sach-bong",
+      "at": [
+        14,
+        6
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "bong-cung",
+      "unitId": "cung-sach-bong",
       "at": [
         15,
         2
@@ -152,104 +169,151 @@
       "behavior": "in-range"
     },
     {
-      "id": "dang-cung-2",
-      "unitId": "cung-dang-chau",
+      "id": "chan-1",
+      "unitId": "trai-trang-sach-bong",
       "at": [
-        13,
-        5
+        5,
+        2
+      ],
+      "behavior": "guard-area",
+      "guardArea": "hang-tay"
+    },
+    {
+      "id": "chan-2",
+      "unitId": "cung-sach-bong",
+      "at": [
+        2,
+        2
       ],
       "behavior": "in-range"
     }
   ],
-  "reinforcements": [],
-  "events": [
+  "reinforcements": [
     {
-      "id": "phong-at",
-      "trigger": {
-        "turn": 5,
-        "phase": "enemy"
-      },
-      "effects": [
+      "turn": 2,
+      "units": [
         {
-          "type": "scene",
-          "id": "p2-ch02-t5"
-        },
-        {
-          "type": "spawn",
-          "faction": "enemy",
-          "units": [
-            {
-              "id": "phong-at",
-              "unitId": "pham-phong-at-su-quan",
-              "at": [
-                16,
-                2
-              ],
-              "behavior": "charge",
-              "isBoss": true,
-              "onZeroHp": "surrender"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "dang-chau-hang",
-      "trigger": {
-        "defeated": "phong-at"
-      },
-      "effects": [
-        {
-          "type": "notice",
-          "text": "Phạm Phòng Át chịu hàng. Quân Đằng Châu hạ giáo theo chủ tướng."
-        },
-        {
-          "type": "set-faction",
-          "units": [
-            "dang-1",
-            "dang-2",
-            "dang-3",
-            "dang-cung-1",
-            "dang-cung-2"
+          "id": "bong-4",
+          "unitId": "trai-trang-sach-bong",
+          "at": [
+            15,
+            4
           ],
-          "faction": "player"
+          "behavior": "charge"
+        },
+        {
+          "id": "bong-5",
+          "unitId": "trai-trang-sach-bong",
+          "at": [
+            15,
+            7
+          ],
+          "behavior": "charge"
         }
       ]
     }
   ],
-  "items": [],
+  "events": [
+    {
+      "id": "chu-xuat",
+      "trigger": {
+        "turn": 3,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Người chú cầm giáo đích thân đuổi theo."
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "nguoi-chu"
+          ],
+          "behavior": "charge"
+        }
+      ]
+    },
+    {
+      "id": "cau-gay",
+      "trigger": {
+        "turn": 4
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p2-ch02-t4"
+        },
+        {
+          "type": "set-tiles",
+          "area": "bridge",
+          "terrain": "shallow-water"
+        },
+        {
+          "type": "notice",
+          "text": "Cầu tre ở Đàm Gia gãy. Muốn qua sông phải lội chỗ nước nông phía nam."
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "guom",
+      "tag": "guom",
+      "name": "Thanh Gươm Gia Truyền (hư cấu)",
+      "at": [
+        4,
+        8
+      ]
+    },
+    {
+      "id": "luong",
+      "tag": "luong",
+      "name": "Gói lương giấu trong lau",
+      "at": [
+        4,
+        1
+      ],
+      "supply": 6
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
-      "text": "Đưa Phạm Phòng Át (ra trận từ lượt 5) về 0 HP để ông chịu hàng",
+      "text": "Đưa Đinh Bộ Lĩnh tới hang phía tây bắc",
       "condition": {
-        "type": "defeat-unit",
-        "unitId": "phong-at"
+        "type": "reach-tile",
+        "unitId": "dinh-bo-linh",
+        "area": "hang"
       }
     },
     "secondary": [
       {
-        "id": "su-gia",
-        "text": "Đưa sứ giả của Trần Minh Công tới trại Đằng Châu",
+        "id": "guom",
+        "text": "Nhặt Thanh Gươm Gia Truyền ở bãi phía tây nam",
         "condition": {
-          "type": "reach-tile",
-          "unitId": "su-gia-p2c2",
-          "area": "trai"
+          "type": "collect",
+          "itemTag": "guom",
+          "count": 1
         },
         "reward": {
-          "materials": 2
+          "weapons": [
+            "kiem-sat"
+          ]
         }
       }
     ],
     "character": [
       {
-        "id": "nghia-phu",
-        "text": "Trần Lãm và Đinh Bộ Lĩnh đứng kề nhau khi hết lượt ít nhất 2 lượt",
+        "id": "dien",
+        "text": "Đinh Điền hạ ít nhất 2 trai tráng",
         "condition": {
-          "type": "adjacent-turns",
-          "a": "tran-lam",
-          "b": "dinh-bo-linh",
-          "turns": 2
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "dinh-dien"
+          ],
+          "value": 2
         },
         "reward": {
           "materials": 1
@@ -258,29 +322,41 @@
     ],
     "mastery": [
       {
-        "id": "ven-toan",
-        "text": "Không mất đơn vị nào",
+        "id": "tre",
+        "text": "Không trẻ chăn trâu nào gục, xong trong 8 lượt",
         "condition": {
-          "type": "no-unit-lost"
+          "type": "all",
+          "of": [
+            {
+              "type": "counter-at-most",
+              "counter": "down:tre",
+              "value": 0
+            },
+            {
+              "type": "turns-at-most",
+              "value": 8
+            }
+          ]
         },
         "reward": {
           "weapons": [
-            "giao-sat"
+            "cung-go"
           ]
         }
       }
     ]
   },
   "hints": [
-    "Đường đê hẹp: đi hàng dọc thì dễ bị chặn đầu. Lội nước nông chậm nhưng mở được hướng khác.",
-    "Phạm Phòng Át về 0 HP thì chịu hàng; quân Đằng Châu theo ông về phe ta.",
-    "Trần Lãm giữ Sĩ khí khi quân ta còn dưới mức khởi đầu."
+    "Lượt 4 cầu tre gãy: qua sông trước đó, hoặc lội chỗ cạn ở phía nam.",
+    "Người chú ra đuổi từ lượt 3. Đánh ông về 0 HP thì ông bỏ về, không cần thắng ông.",
+    "Hai người nhà sách Bông chặn sẵn gần hang."
   ],
+  "rewards": {
+    "materials": 1
+  },
   "deployment": {
     "forced": [
-      "dinh-bo-linh",
-      "tran-lam",
-      "su-gia-p2c2"
+      "dinh-bo-linh"
     ]
   },
   "dialogues": {

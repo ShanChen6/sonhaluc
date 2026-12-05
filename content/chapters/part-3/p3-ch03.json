@@ -129,7 +129,7 @@
   "enemies": [
     {
       "id": "dinh-dien",
-      "unitId": "dinh-dien",
+      "unitId": "dinh-dien-khoi-binh",
       "at": [
         11,
         2

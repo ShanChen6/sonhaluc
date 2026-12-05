@@ -1,0 +1,520 @@
+{
+  "id": "p2-ch07",
+  "part": 2,
+  "stage": 2,
+  "number": 7,
+  "title": "Huyết Chiến Tây Phù Liệt",
+  "context": "Sứ quân Nguyễn Siêu (Nguyễn Hữu Công) giữ Tây Phù Liệt. Theo truyền thống, Bộ Lĩnh đánh trại Tây Phù Liệt, Nguyễn Siêu thua chạy rồi chết. Trận đêm và các tháp đèn hiệu là diễn giải của game.",
+  "seed": 2207,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "=": "road",
+      "h": "hill",
+      "f": "forest",
+      "M": "mountain",
+      "C": "cliff",
+      "c": "cave",
+      "G": "gate",
+      "s": "swamp",
+      "L": "rampart"
+    },
+    "rows": [
+      "MMCCMM....MMCCCMMM",
+      "M....M..h.M.....CM",
+      "C.....=====.....CC",
+      "C..f..=...=..s..LG",
+      "M.....=...=.....LM",
+      "MM....=.h.====..LM",
+      "C.....=.......=..C",
+      "C..s..=..f....=..C",
+      "M.....=====...=..M",
+      "M.h...........=.MM",
+      "MMCCMMMM..MMCCMMMM"
+    ]
+  },
+  "areas": {
+    "trai": {
+      "rect": [
+        13,
+        2,
+        16,
+        5
+      ]
+    },
+    "bac": {
+      "rect": [
+        6,
+        0,
+        12,
+        3
+      ]
+    }
+  },
+  "turnLimit": 16,
+  "startingSupply": 60,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "dinh-bo-linh",
+      "unitId": "dinh-bo-linh",
+      "at": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "nguyen-bac",
+      "unitId": "nguyen-bac",
+      "at": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "dinh-dien",
+      "unitId": "dinh-dien",
+      "at": [
+        2,
+        5
+      ]
+    },
+    {
+      "id": "dinh-lien",
+      "unitId": "dinh-lien",
+      "at": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": "pham-phong-at",
+      "unitId": "pham-phong-at",
+      "at": [
+        3,
+        5
+      ]
+    },
+    {
+      "id": "luu-co",
+      "unitId": "luu-co",
+      "at": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "trinh-tu",
+      "unitId": "trinh-tu",
+      "at": [
+        2,
+        3
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "thap-1",
+      "unitId": "thap-den-hieu",
+      "at": [
+        8,
+        1
+      ],
+      "tag": "thap"
+    },
+    {
+      "id": "thap-2",
+      "unitId": "thap-den-hieu",
+      "at": [
+        2,
+        9
+      ],
+      "tag": "thap"
+    },
+    {
+      "id": "thap-3",
+      "unitId": "thap-den-hieu",
+      "at": [
+        8,
+        5
+      ],
+      "tag": "thap"
+    },
+    {
+      "id": "thap-4",
+      "unitId": "thap-den-hieu",
+      "at": [
+        13,
+        7
+      ],
+      "tag": "thap"
+    },
+    {
+      "id": "nguyen-sieu",
+      "unitId": "nguyen-sieu",
+      "at": [
+        15,
+        3
+      ],
+      "behavior": "hold",
+      "isBoss": true
+    },
+    {
+      "id": "ve-1",
+      "unitId": "quan-tay-phu-liet",
+      "at": [
+        15,
+        2
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "ve-2",
+      "unitId": "quan-tay-phu-liet",
+      "at": [
+        15,
+        4
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "tpl-1",
+      "unitId": "quan-tay-phu-liet",
+      "at": [
+        6,
+        3
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "tpl-2",
+      "unitId": "quan-tay-phu-liet",
+      "at": [
+        10,
+        2
+      ],
+      "behavior": "guard-area",
+      "guardArea": "bac"
+    },
+    {
+      "id": "tpl-3",
+      "unitId": "quan-tay-phu-liet",
+      "at": [
+        11,
+        6
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "tpl-cung-1",
+      "unitId": "cung-tay-phu-liet",
+      "at": [
+        12,
+        4
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "tpl-cung-2",
+      "unitId": "cung-tay-phu-liet",
+      "at": [
+        9,
+        8
+      ],
+      "behavior": "in-range"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "cuu-3",
+      "trigger": {
+        "turn": 3,
+        "phase": "enemy"
+      },
+      "if": {
+        "type": "counter-at-most",
+        "counter": "down:thap",
+        "value": 3
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Đèn hiệu còn sáng: trại bên cạnh đem quân sang cứu."
+        },
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "cuu-3-0",
+              "unitId": "quan-tay-phu-liet",
+              "at": [
+                13,
+                1
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "cuu-3-1",
+              "unitId": "quan-tay-phu-liet",
+              "at": [
+                14,
+                1
+              ],
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cuu-5",
+      "trigger": {
+        "turn": 5,
+        "phase": "enemy"
+      },
+      "if": {
+        "type": "counter-at-most",
+        "counter": "down:thap",
+        "value": 3
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Đèn hiệu còn sáng: trại bên cạnh đem quân sang cứu."
+        },
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "cuu-5-0",
+              "unitId": "quan-tay-phu-liet",
+              "at": [
+                13,
+                8
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "cuu-5-1",
+              "unitId": "quan-tay-phu-liet",
+              "at": [
+                14,
+                8
+              ],
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cuu-7",
+      "trigger": {
+        "turn": 7,
+        "phase": "enemy"
+      },
+      "if": {
+        "type": "counter-at-most",
+        "counter": "down:thap",
+        "value": 3
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Đèn hiệu còn sáng: trại bên cạnh đem quân sang cứu."
+        },
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "cuu-7-0",
+              "unitId": "quan-tay-phu-liet",
+              "at": [
+                11,
+                1
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "cuu-7-1",
+              "unitId": "quan-tay-phu-liet",
+              "at": [
+                16,
+                6
+              ],
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cuu-9",
+      "trigger": {
+        "turn": 9,
+        "phase": "enemy"
+      },
+      "if": {
+        "type": "counter-at-most",
+        "counter": "down:thap",
+        "value": 3
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Đèn hiệu còn sáng: trại bên cạnh đem quân sang cứu."
+        },
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "cuu-9-0",
+              "unitId": "quan-tay-phu-liet",
+              "at": [
+                12,
+                8
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "cuu-9-1",
+              "unitId": "quan-tay-phu-liet",
+              "at": [
+                16,
+                7
+              ],
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tat-den",
+      "trigger": {
+        "counter": "down:thap",
+        "atLeast": 4
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p2-ch07-den"
+        },
+        {
+          "type": "notice",
+          "text": "Bốn tháp đèn hiệu đã tắt: các trại không còn gọi nhau được."
+        },
+        {
+          "type": "morale",
+          "faction": "enemy",
+          "value": -15
+        }
+      ]
+    }
+  ],
+  "vision": 2,
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Hạ Nguyễn Siêu",
+      "condition": {
+        "type": "defeat-unit",
+        "unitId": "nguyen-sieu"
+      }
+    },
+    "secondary": [
+      {
+        "id": "nhanh",
+        "text": "Xong trong 12 lượt",
+        "condition": {
+          "type": "turns-at-most",
+          "value": 12
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "tu-thap",
+        "text": "Trịnh Tú phá ít nhất một tháp đèn hiệu",
+        "condition": {
+          "type": "any",
+          "of": [
+            {
+              "type": "counter-at-least",
+              "counter": "down-by:trinh-tu:thap-1",
+              "value": 1
+            },
+            {
+              "type": "counter-at-least",
+              "counter": "down-by:trinh-tu:thap-2",
+              "value": 1
+            },
+            {
+              "type": "counter-at-least",
+              "counter": "down-by:trinh-tu:thap-3",
+              "value": 1
+            },
+            {
+              "type": "counter-at-least",
+              "counter": "down-by:trinh-tu:thap-4",
+              "value": 1
+            }
+          ]
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "tat-den",
+        "text": "Phá cả 4 tháp đèn hiệu, không đơn vị nào gục",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "counter-at-least",
+              "counter": "down:thap",
+              "value": 4
+            },
+            {
+              "type": "no-unit-lost"
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "binh-phu": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Trận đêm: chỉ thấy địch trong 2 ô quanh quân ta.",
+    "Còn tháp đèn hiệu nào sáng thì lượt 3, 5, 7, 9 trại bên cạnh lại đem quân sang cứu.",
+    "Thắng chương này mở thăng cấp Vạn Thắng Vương cho Đinh Bộ Lĩnh."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "dinh-bo-linh"
+    ]
+  },
+  "dialogues": {
+    "pre": "p2-ch07-pre",
+    "post": "p2-ch07-post"
+  }
+}

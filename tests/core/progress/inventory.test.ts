@@ -23,6 +23,10 @@ test("thăng cấp: đủ cấp, đủ điều kiện cốt truyện, nhánh c�
   assert.deepEqual(ids(promotionTargets(BASE, 10, new Set(), { "binh-phu": 1 })), ["b", "b2"]);
   assert.deepEqual(ids(promotionTargets(STORY, 5, new Set(["p1-ch06"]))), []);
   assert.deepEqual(ids(promotionTargets(STORY, 5, new Set(["p1-ch08"]))), ["d"]);
+  const OWN: ClassDef = { id: "e", name: "E", tier: 1, weaponTypes: ["axe"], promotesTo: [{ classId: "f", minLevel: 1, units: ["dinh-bo-linh"] }, { classId: "g", minLevel: 1 }] };
+  assert.deepEqual(ids(promotionTargets(OWN, 1, new Set(), {}, "dinh-bo-linh")), ["f", "g"]);
+  assert.deepEqual(ids(promotionTargets(OWN, 1, new Set(), {}, "duong-tam-kha")), ["g"]);
+  assert.deepEqual(ids(promotionTargets(OWN, 1, new Set())), ["g"]);
   const pr = { ...withUnit(), inventory: { convoy: [], materials: 0, items: { "binh-phu": 1 } } };
   const up = applyPromotion(pr, "u", "b2", baseStats(), "binh-phu");
   assert.equal(up.roster.u!.classId, "b2");

@@ -25,6 +25,12 @@ import p2ch02 from "../../content/chapters/part-2/p2-ch02.json";
 import p2ch03 from "../../content/chapters/part-2/p2-ch03.json";
 import p2ch04 from "../../content/chapters/part-2/p2-ch04.json";
 import p2ch05 from "../../content/chapters/part-2/p2-ch05.json";
+import p2ch06 from "../../content/chapters/part-2/p2-ch06.json";
+import p2ch07 from "../../content/chapters/part-2/p2-ch07.json";
+import p2ch08 from "../../content/chapters/part-2/p2-ch08.json";
+import p2ch09 from "../../content/chapters/part-2/p2-ch09.json";
+import p2ch10 from "../../content/chapters/part-2/p2-ch10.json";
+import p2ch11 from "../../content/chapters/part-2/p2-ch11.json";
 import p3ch01 from "../../content/chapters/part-3/p3-ch01.json";
 import p3ch02 from "../../content/chapters/part-3/p3-ch02.json";
 import p3ch03 from "../../content/chapters/part-3/p3-ch03.json";
@@ -41,8 +47,7 @@ import supportP3 from "../../content/dialogues/support/part-3.json";
 import libraryP1 from "../../content/library/part-1.json";
 import libraryP2 from "../../content/library/part-2.json";
 import libraryP3 from "../../content/library/part-3.json";
-import classesP1 from "../../content/classes/part-1.json";
-import classesP2 from "../../content/classes/part-2.json";
+import classTree from "../../content/classes/tree.json";
 import type { ClassDef } from "../core/progress/classes";
 import { applyRoster, chronicleExpBonus, emptyProgress, legacyBoost, linksFor, type Progress } from "../core/progress/campaign";
 import type { Difficulty } from "../core/types";
@@ -52,7 +57,7 @@ import { chapterSchema, classFileSchema, libraryFileSchema, storyFileSchema, sup
 // Parse bằng Zod khi nạp: JSON nhập vào không mang kiểu tuple, và lỗi nội dung lộ ra ngay.
 export const UNIT_DEFS: UnitDef[] = [unitsP1, enemiesP1, unitsP2, enemiesP2].flatMap((f) => unitFileSchema.parse(f).units);
 /** Mọi chương đã có, theo thứ tự chơi (hết phần này sang phần sau). */
-export const CHAPTERS: ChapterDef[] = [ch01, ch02, ch03, ch04, ch05, ch06, ch07, ch08, ch09, ch10, p2ch01, p2ch02, p2ch03, p2ch04, p2ch05, p3ch01, p3ch02, p3ch03, p3ch04, p3ch05, p3ch06, p3ch07].map((c) => chapterSchema.parse(c));
+export const CHAPTERS: ChapterDef[] = [ch01, ch02, ch03, ch04, ch05, ch06, ch07, ch08, ch09, ch10, p2ch01, p2ch02, p2ch03, p2ch04, p2ch05, p2ch06, p2ch07, p2ch08, p2ch09, p2ch10, p2ch11, p3ch01, p3ch02, p3ch03, p3ch04, p3ch05, p3ch06, p3ch07].map((c) => chapterSchema.parse(c));
 
 export interface PartInfo {
   part: number;
@@ -100,7 +105,9 @@ export const sealsBesides = (part: number, cleared: Readonly<Record<string, unkn
 export function hasLegacy(unitId: string, part: number, cleared: Readonly<Record<string, unknown>>): boolean {
   const d = unitDef(unitId);
   if (!d || d.transient || d.structure) return false;
-  const parts = new Set([d.part, ...(d.chapters ?? []).map((id) => Number(/^p(\d+)-/.exec(id)![1]))]);
+  const root = d.legacyOf ?? d.id;
+  const same = UNIT_DEFS.filter((x) => (x.legacyOf ?? x.id) === root);
+  const parts = new Set(same.flatMap((x) => [x.part, ...(x.chapters ?? []).map((id) => Number(/^p(\d+)-/.exec(id)![1]))]));
   return [...parts].some((p) => p < part && partSealed(p, cleared));
 }
 
@@ -109,7 +116,7 @@ export const STORY: StoryScene[] = [storyP1, storyP2, storyP3].flatMap((f) => st
 export const SUPPORTS: Record<number, SupportPairDef[]> = { 1: supportFileSchema.parse(supportP1).pairs, 2: supportFileSchema.parse(supportP2).pairs, 3: supportFileSchema.parse(supportP3).pairs };
 
 export const LIBRARY: LibraryPage[] = [libraryP1, libraryP2, libraryP3].flatMap((f) => libraryFileSchema.parse(f).pages);
-export const CLASSES: ClassDef[] = [classesP1, classesP2].flatMap((f) => classFileSchema.parse(f).classes as ClassDef[]);
+export const CLASSES: ClassDef[] = classFileSchema.parse(classTree).classes as ClassDef[];
 
 export const classById = (id: string | undefined): ClassDef | undefined => CLASSES.find((c) => c.id === id);
 export const unitDef = (id: string | undefined): UnitDef | undefined => UNIT_DEFS.find((d) => d.id === id);

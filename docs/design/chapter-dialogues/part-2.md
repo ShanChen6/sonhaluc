@@ -1,8 +1,8 @@
-# Hội thoại cốt truyện Phần II
+# Hội thoại cốt truyện Phần 2 – Cờ Lau Dựng Đế Nghiệp
 
-> Trạng thái: **bản nháp** (05/12/2026), viết cho M5. Cảnh có đuôi `-t<lượt>` hiện giữa trận, khi sự kiện của chương kích hoạt. Đây là nguồn của `content/dialogues/story/part-2.json`; sửa ở đây rồi chạy `pnpm story:build`.
+> Trạng thái: **bản nháp** (05/12/2026), viết lại cho 11 chương theo [đặc tả Phần 2](../v10/phan-2.md). Cảnh có đuôi `-t<lượt>` hoặc một từ (như `-kho`) hiện giữa trận, khi sự kiện của chương kích hoạt. Đây là nguồn của `content/dialogues/story/part-2.json`; sửa ở đây rồi chạy `pnpm story:build`.
 >
-> Lời thoại là viết thêm, khớp với [ghi chú lịch sử Phần II](../history-notes/part-2-dinh-tien-le.md) và GDD mục 4.2, 5.2; không tạo sự kiện mới. Dòng `*(Ghi chú: …)*` gắn vào câu thoại ngay trước nó.
+> Lời thoại là viết thêm, khớp với [ghi chú lịch sử Phần 2](../history-notes/part-2-dinh-tien-le.md); không tạo sự kiện mới. Dòng `*(Ghi chú: …)*` gắn vào câu thoại ngay trước nó.
 
 Định dạng:
 
@@ -13,110 +13,249 @@
 * *(Ghi chú: <nguồn hoặc nhãn truyền thuyết/hư cấu>)*
 ```
 
-## p2-ch01-pre — Cờ lau ở sách Đào Áo
+## p2-ch01-pre — Cờ lau ở Đào Áo
 * **Bối cảnh:** Thuở nhỏ của Đinh Bộ Lĩnh, ở động Hoa Lư. Trẻ chăn trâu trong động tụ lại bên bờ sông.
 * **Nguyễn Bặc:** Cha cậu là quan lớn ở Hoan Châu, sao cậu lại đi chăn trâu như bọn tôi?
 * **Đinh Bộ Lĩnh:** Cha tôi mất rồi. Mẹ đem tôi về ở cạnh đền sơn thần trong động. Ở đây ai chẳng chăn trâu.
 * *(Ghi chú: Toàn thư chép Bộ Lĩnh là con Đinh Công Trứ; cha mất sớm, mẹ họ Đàm đem về ở cạnh đền sơn thần trong động Hoa Lư; lúc nhỏ chăn trâu cùng trẻ trong thôn. Toàn thư không ghi năm.)*
-* **Nguyễn Bặc:** Trẻ sách Bông lại sang tranh bãi cỏ. Lần này chúng đông hơn.
+* **Đinh Điền:** Trẻ làng bên lại sang tranh bãi cỏ. Đầu trò của chúng thách đánh một trận cho biết ai làm trưởng.
 * **Đinh Bộ Lĩnh:** Bẻ lau làm cờ. Đứa nào cầm cờ thì đứng sau tôi.
-* *(Ghi chú: chuyện trẻ chăn trâu lấy hoa lau làm cờ là Toàn thư chép. Nguyễn Bặc cùng chơi từ nhỏ là theo truyền thống địa phương Hoa Lư; Toàn thư chỉ chép ông từ năm 971.)*
-* **Nguyễn Bặc:** Người lớn sách Bông cũng kéo theo kìa. Có cả ông chú của cậu.
-* **Đinh Bộ Lĩnh:** Chú tôi không ưa tôi. Phụ lão lập tôi làm trưởng sách này, chú cho là trẻ con láo.
-* *(Ghi chú: Toàn thư chép phụ lão các sách thấy cậu có khí lượng, đem con em theo, lập làm trưởng ở sách Đào Áo; người chú giữ sách Bông chống lại. Sử không chép tên người chú.)*
-* **Nguyễn Bặc:** Bên kia cầu là bãi lau. Nấp trong lau thì người lớn cũng khó mà túm được.
+* *(Ghi chú: chuyện trẻ chăn trâu lấy hoa lau làm cờ, bày trận đánh nhau là Toàn thư chép. Nguyễn Bặc và Đinh Điền cùng chơi từ nhỏ là theo truyền thống địa phương Hoa Lư; Toàn thư chỉ chép hai ông từ năm 971.)*
+* **Nguyễn Bặc:** Đánh bằng gậy tre thôi đấy. Ai bị gõ trúng thì ra ngoài bãi ngồi.
+* **Đinh Bộ Lĩnh:** Thế thì ai ngồi trước, người đó phải chăn trâu hộ cả bọn ba ngày.
 
-## p2-ch01-t4 — Cầu gãy ở Đàm Gia Nương Loan
+## p2-ch01-post — Người cầm cờ
+* **Bối cảnh:** Trẻ làng bên chịu thua, kéo sang đứng sau lá cờ lau.
+* **Đầu trò làng bên:** Bọn tao phục rồi. Từ nay mày cầm cờ.
+* **Đinh Điền:** Trâu làng bên cũng phải chăn hộ ba ngày chứ?
+* **Đinh Bộ Lĩnh:** Thôi. Đã theo cờ thì là người một nhà. Người một nhà không bắt nhau chăn trâu hộ.
+* *(Ghi chú: Toàn thư chép trẻ các thôn đều phục, thường hai tay bắt chéo làm kiệu khiêng Bộ Lĩnh, cầm hoa lau đi hai bên như nghi trượng thiên tử. Lời thoại là viết thêm.)*
+
+## p2-ch02-pre — Người chú
+* **Bối cảnh:** Ít lâu sau. Phụ lão trong vùng thấy Bộ Lĩnh có khí lượng, đem con em theo cậu. Người chú của cậu không ưa.
+* **Nguyễn Bặc:** Người lớn bên kia sông kéo sang kìa. Có cả ông chú của cậu, tay cầm giáo.
+* **Đinh Bộ Lĩnh:** Chú tôi cho là trẻ con láo. Đánh với người lớn thì thua chắc. Chạy về hang núi phía tây bắc đã.
+* *(Ghi chú: Toàn thư chép người chú giận Bộ Lĩnh tụ tập trẻ con, đem quân đánh. Sử không chép tên người chú; truyền thống dân gian gọi là Đinh Thúc Dự.)*
+* **Đinh Điền:** Đường về hang phải qua cầu tre. Cầu ấy cũ lắm rồi.
+* **Đinh Bộ Lĩnh:** Thì qua nhanh. Lũ nhỏ đi giữa, ba đứa ta đi sau cùng.
+
+## p2-ch02-t4 — Cầu gãy ở Đàm Gia
 * **Bối cảnh:** Lượt 4. Cầu tre bắc qua chỗ Đàm Gia Nương Loan gãy giữa chừng.
 * **Đinh Bộ Lĩnh:** *(dưới bùn)* Không sao! Bùn chỉ tới ngực.
 * **Nguyễn Bặc:** Ông chú cậu đứng ngay trên bờ, giáo trong tay mà không đâm. Ông ấy lùi lại rồi, như là thấy cái gì đó.
 * *(Ghi chú: Toàn thư chép người chú toan đâm thì thấy hai con rồng vàng hộ vệ nên sợ mà lui. Đây là **truyền thuyết**; game không vẽ rồng, chỉ giữ lời kể.)*
 * **Đinh Bộ Lĩnh:** Gom người lại. Chỗ nước nông phía nam lội qua được.
 
-## p2-ch01-post — Người trưởng sách
-* **Bối cảnh:** Người chú đã chịu thua. Trẻ các sách kéo về đứng sau lá cờ lau.
-* **Nguyễn Bặc:** Từ nay sách Bông cũng theo cậu.
-* **Đinh Bộ Lĩnh:** Theo tôi thì phải theo lệ: đánh thì cùng đánh, được thì cùng chia.
-* **Nguyễn Bặc:** Bà con trong động kể với nhau chuyện con rồng dưới cầu. Mai kia không chừng thành chuyện người ta kể cả trăm năm.
+## p2-ch02-post — Người trưởng sách
+* **Bối cảnh:** Trong hang núi. Người chú đã thôi đuổi; phụ lão các sách kéo tới.
+* **Nguyễn Bặc:** Bà con kể với nhau chuyện con rồng dưới cầu. Mai kia không chừng thành chuyện người ta kể cả trăm năm.
 * **Đinh Bộ Lĩnh:** Kể thì cứ kể. Ta ngã xuống bùn là thật, lội lên được là thật.
-* *(Ghi chú: Toàn thư chép từ đó người trong vùng nể phục; về sau đi đánh đâu được đấy, người đời gọi là Vạn Thắng Vương. Lời thoại ở cảnh này là viết thêm.)*
+* **Đinh Điền:** Phụ lão nói muốn lập cậu làm trưởng ở sách Đào Áo.
+* *(Ghi chú: Toàn thư chép phụ lão các sách bàn nhau lập Bộ Lĩnh làm trưởng ở sách Đào Áo; người chú về sau cũng phục. Thanh Gươm Gia Truyền trong trận là **hư cấu**.)*
+* **Đinh Bộ Lĩnh:** Làm trưởng thì phải theo lệ: đánh thì cùng đánh, được thì cùng chia.
 
-## p2-ch02-pre — Bến Bố Hải Khẩu
-* **Bối cảnh:** Năm 967. Nam Tấn Vương đã mất; các hào trưởng nổi lên, mười hai sứ quân tranh nhau làm trưởng. Đinh Bộ Lĩnh đem con là Liễn đến nương Trần Minh Công ở Bố Hải Khẩu.
+## p2-ch03-pre — Sang Bố Hải Khẩu
+* **Bối cảnh:** Các hào trưởng nổi lên tranh nhau làm trưởng. Đinh Bộ Lĩnh đem con trưởng là Liễn sang nương sứ quân Trần Minh Công ở Bố Hải Khẩu.
+* **Đinh Liễn:** Cha, bến này có thuyền lạ. Không treo cờ của ai cả.
+* **Đinh Bộ Lĩnh:** Giặc biển. Thấy loạn thì chúng ra cướp bến.
+* *(Ghi chú: toán giặc biển là **hư cấu**, dựng cho trận vượt sông.)*
+* **Nguyễn Bặc:** Trại Trần Minh Công ở bờ bên kia. Đường qua chỉ có một con đê.
+* **Đinh Bộ Lĩnh:** Liễn đi giữa. Gặp được Minh Công là việc của con: con phải tự đứng trước mặt ông mà xin.
+
+## p2-ch03-t3 — Minh Công mở trại
+* **Bối cảnh:** Lượt 3. Trần Minh Công đứng trên cổng trại nhìn sang.
+* **Trần Lãm:** Người kia dẫn quân qua đê mà hàng không loạn. Mở trại, cho người ra đón!
+
+## p2-ch03-post — Con nuôi Minh Công
+* **Bối cảnh:** Trong trại Bố Hải Khẩu.
 * **Trần Lãm:** Ta già mà không có con nối. Ông dáng mạo khác người, lại có khí lượng. Ta nhận ông làm con, giao cho coi quân.
-* *(Ghi chú: Toàn thư chép năm Đinh Mão [967] mười hai sứ quân tranh nhau làm trưởng; Bộ Lĩnh cùng con là Liễn sang nương Trần Minh Công ở Bố Hải Khẩu. Lời Minh Công phỏng theo Toàn thư: thấy Bộ Lĩnh dáng mạo khôi ngô lạ thường, lại có khí lượng, nhận làm con nuôi và cho coi quân.)*
-* **Đinh Bộ Lĩnh:** Đội ơn Minh Công. Việc đầu tiên con làm là gì?
-* **Trần Lãm:** Bên kia cửa sông là Đằng Châu. Phạm Phòng Át giữ trại ở đó. Ta sai sứ sang bảo y về với ta, nhưng y còn đắn đo.
-* **Đinh Liễn:** Đường sang chỉ có một con đê hẹp. Quân Đằng Châu đứng chặn hai đầu.
-* **Đinh Bộ Lĩnh:** Đưa sứ giả tới tận trại thì Phòng Át phải nghe. Đánh y tới mức y biết không giữ nổi thì y sẽ hàng.
+* *(Ghi chú: Toàn thư chép Trần Minh Công thấy Bộ Lĩnh dáng mạo khôi ngô lạ thường, lại có khí lượng, nhận làm con nuôi và cho coi quân.)*
+* **Đinh Bộ Lĩnh:** Đội ơn Minh Công. Liễn, lạy Minh Công đi.
+* **Đinh Liễn:** Con xin theo hầu Minh Công như theo cha.
 
-## p2-ch02-t5 — Phòng Át ra trận
-* **Bối cảnh:** Lượt 5. Cửa trại Đằng Châu mở, Phạm Phòng Át đích thân cầm quân.
-* **Trần Lãm:** Y ra rồi. Đừng giết y. Người như y mà về với ta thì hơn được trăm người.
-* **Đinh Bộ Lĩnh:** Vậy đánh cho y biết sức. Không ai được xuống tay quá nặng.
+## p2-ch04-pre — Bên kia cửa sông
+* **Bối cảnh:** Ở Bố Hải Khẩu. Bên kia cửa sông là Đằng Châu, đất của sứ quân Phạm Phòng Át.
+* **Trần Lãm:** Phạm Phòng Át giữ trại ở đó. Người ta gọi y là Phạm Bạch Hổ. Ta sai sứ sang bảo y về với ta, nhưng y còn đắn đo.
+* *(Ghi chú: Toàn thư kê Phạm Phòng Át (Phạm Bạch Hổ) giữ Đằng Châu trong mười hai sứ quân, sau về hàng Đinh Bộ Lĩnh.)*
+* **Đinh Liễn:** Y ngồi trong trại không ra. Đánh vào trại thì chết nhiều người.
+* **Đinh Bộ Lĩnh:** Kho lương của y ở ngoài trại. Đốt kho thì y phải ra. Ra rồi thì đánh cho y biết sức, đừng giết.
 
-## p2-ch02-post — Phòng Át về hàng
-* **Bối cảnh:** Trong trại Đằng Châu. Phạm Phòng Át đem quân về hàng.
-* **Phạm Phòng Át:** Tôi giữ Đằng Châu không phải để làm vua. Gặp được người đáng theo thì theo.
+## p2-ch04-kho — Kho lương cháy
+* **Bối cảnh:** Khói bốc từ kho lương Đằng Châu. Cửa trại mở, Phạm Bạch Hổ đích thân cầm quân.
+* **Phạm Bạch Hổ:** Đứa nào đốt lương của ta? Ra đây!
+* *(Ghi chú: việc đốt kho lương là **hư cấu**.)*
+* **Trần Lãm:** Người như y mà về với ta thì hơn được trăm người. Đừng xuống tay quá nặng.
+
+## p2-ch04-hang — Bạch Hổ hạ giáo
+* **Bối cảnh:** Phạm Bạch Hổ chống giáo đứng thở.
+* **Phạm Bạch Hổ:** Thôi. Đánh nữa thì chết cả quân của ta. Ta nghe các người.
+
+## p2-ch04-post — Phòng Át về hàng
+* **Bối cảnh:** Trong trại Đằng Châu. Phạm Bạch Hổ đem quân về hàng.
+* **Phạm Bạch Hổ:** Tôi giữ Đằng Châu không phải để làm vua. Gặp được người đáng theo thì theo.
 * *(Ghi chú: Toàn thư chép Phạm Phòng Át đem quân về hàng; dưới triều Đinh làm Thân vệ tướng quân. Lời thoại là viết thêm.)*
 * **Trần Lãm:** Bộ Lĩnh, quân này từ nay là của con. Ta già rồi.
 * **Đinh Bộ Lĩnh:** Minh Công còn đó thì quân này vẫn là của Minh Công.
+* *(Ghi chú: Toàn thư chép Trần Minh Công mất, Bộ Lĩnh thay coi quân, đem về giữ Hoa Lư. Trần Lãm không theo đội sang chương sau.)*
 
-## p2-ch03-pre — Tang Minh Công
-* **Bối cảnh:** Cũng năm 967. Trần Minh Công mất. Quân Bố Hải còn đang chịu tang thì tin dữ tới từ phía Ô Man.
-* **Đinh Bộ Lĩnh:** Minh Công giao quân cho ta. Chưa kịp báo đáp thì người đã đi.
-* *(Ghi chú: Toàn thư chép Trần Minh Công mất, Bộ Lĩnh thay coi quân. Cảnh tang lễ là viết thêm.)*
-* **Lê Hoàn:** Con em họ Ngô ở Đỗ Động kéo hơn năm trăm người đánh xuống Ô Man.
-* *(Ghi chú: Toàn thư chép hơn năm trăm con em họ Ngô ở Đỗ Động Giang đem quân đánh tới đất Ô Man. Lê Hoàn có mặt ở trận này là suy diễn từ việc ông theo Đinh Liễn.)*
-* **Đinh Liễn:** Cha, đây là Lê Hoàn, người Ái Châu, theo con đã lâu. Người này coi được nghìn quân.
-* **Đinh Bộ Lĩnh:** Vậy giao cho y nghìn quân.
-* **Lê Hoàn:** Làng Ô Man có lũy tre. Giữ được ba ngày thì người làng tự đánh ra.
-* **Phạm Phòng Át:** Cổng làng để tôi đứng.
-* **Đinh Liễn:** Đỗ Động là đất của Đỗ Cảnh Thạc. Ông ấy từng theo Nam Tấn Vương rồi quay giáo ở Từ Liêm. Nay ông ấy là một trong mười hai sứ quân.
+## p2-ch05-pre — Đỗ Động Giang
+* **Bối cảnh:** Trần Minh Công đã mất. Bộ Lĩnh đem quân về Hoa Lư. Phía bắc là Đỗ Động Giang của sứ quân Đỗ Cảnh Thạc.
+* **Lưu Cơ:** Cảnh Thạc ngồi trong động, quanh động là sông với rừng. Đánh thẳng vào thì như ném đá xuống giếng.
+* *(Ghi chú: Lưu Cơ là người Đại Hữu, Toàn thư chép năm 971 làm Đô hộ phủ sĩ sư. Vai mưu sĩ trong trận là suy diễn.)*
+* **Trịnh Tú:** Tôi đã dò quanh động. Lương của y chứa ở ba kho tách xa nhau.
+* *(Ghi chú: Trịnh Tú là công thần khai quốc nhà Đinh theo truyền thống, cùng Nguyễn Bặc, Đinh Điền, Lưu Cơ được gọi là “Tứ trụ triều Đinh”. Ba kho lương là chi tiết của game.)*
+* **Đinh Bộ Lĩnh:** Vậy không đánh động. Đốt ba kho. Hết lương thì y tự ra.
+* **Phạm Bạch Hổ:** Ra thì để tôi đón.
+* *(Ghi chú: Toàn thư chép Bộ Lĩnh đánh Đỗ Động mãi không được, về sau mới dẹp yên. Năm 951 Ngô Xương Văn và Ngô Xương Ngập cũng từng đem quân đánh Hoa Lư; game không dựng trận ấy.)*
 
-## p2-ch03-t4 — Ngô Phó sứ
-* **Bối cảnh:** Lượt 4. Từ phía bắc làng, người Ô Man cầm gậy gộc kéo ra, đi đầu là một người làng tên Ngô Phó sứ.
-* **Ngô Phó sứ:** Đất Ô Man không phải chỗ cho người ngoài tới cướp. Anh em, đánh!
-* *(Ghi chú: Toàn thư chép người làng là Ngô Phó sứ đánh lui quân Đỗ Động ở Ô Man.)*
-* **Đinh Bộ Lĩnh:** Người làng đã ra. Quân ta theo đà ấy mà tiến sang Đỗ Động.
+## p2-ch05-luong — Ba kho đã cháy
+* **Bối cảnh:** Kho lương thứ ba đổ sập trong lửa.
+* **Lưu Cơ:** Đêm nay trong động không còn gì mà nấu. Sáng mai Cảnh Thạc sẽ ra.
+* **Đinh Bộ Lĩnh:** Bày quân đón ở bờ sông.
 
-## p2-ch03-post — Không bộ lạc nào không hàng
-* **Bối cảnh:** Chốt chỉ huy trong động đã chiếm. Đỗ Cảnh Thạc đã rút đi.
-* **Lê Hoàn:** Cảnh Thạc chạy rồi. Có đuổi không?
-* **Đinh Bộ Lĩnh:** Đất đã lấy, người đã lui. Đuổi tới cùng thì vùng này thành đất oán.
-* *(Ghi chú: Toàn thư không chép rõ kết cục riêng của Đỗ Cảnh Thạc, nên trong game ông chỉ rút lui.)*
+## p2-ch05-post — Lấy được Đỗ Động
+* **Bối cảnh:** Quân Đỗ Động đã tan.
+* **Đinh Liễn:** Cha, rương trong động còn ít bạc. Có chia cho quân không?
+* **Đinh Bộ Lĩnh:** Chia. Người theo ta không phải để đói.
+* **Lưu Cơ:** Một sứ quân ngã thì mười hai còn mười một. Nhưng mười một người kia giờ đã biết sợ.
 
-## p2-ch04-pre — Cháu Ngô Vương
-* **Bối cảnh:** Năm 967–968. Quân Đinh tới vùng gò đồi Đường Lâm, đất của sứ quân Ngô Nhật Khánh.
-* **Đinh Bộ Lĩnh:** Nhật Khánh là cháu Ngô Vương. Đánh y thì người ta nói ta đánh vào nhà Ngô.
-* *(Ghi chú: Toàn thư chép Ngô Nhật Khánh, hiệu Ngô Lãm Công, giữ Đường Lâm, là một trong mười hai sứ quân.)*
-* **Lê Hoàn:** Cha ông ta theo Ngô Vương ở Bạch Đằng. Nhưng nhà Ngô đã hết người giữ nước rồi. Ai giữ được nước thì người ta theo người ấy.
-* **Lê Hoàn:** Làng của dân nằm giữa đường đất đỏ. Đánh vào lũy mà không cẩn thận thì làng cháy trước.
-* **Đinh Liễn:** Con đi đầu. Lê Hoàn giữ sườn cho con.
-* **Đinh Bộ Lĩnh:** Đánh cho y hàng. Người hàng rồi thì là người nhà.
+## p2-ch06-pre — Hai người họ Ngô
+* **Bối cảnh:** Quân Đinh tới vùng gò đồi Đường Lâm. Ngô Nhật Khánh giữ lũy Đường Lâm; Ngô Xương Xí đem quân Bình Kiều đóng gần đó.
+* **Đinh Bộ Lĩnh:** Nhật Khánh và Xương Xí đều là con cháu Ngô Vương. Đánh họ thì người ta nói ta đánh vào nhà Ngô.
+* *(Ghi chú: Toàn thư kê Ngô Nhật Khánh (Ngô Lãm Công) giữ Đường Lâm, Ngô Xương Xí giữ Bình Kiều trong mười hai sứ quân. Việc hai người đóng quân gần nhau trên một bản đồ là sắp đặt của game.)*
+* **Lưu Cơ:** Vậy đừng đánh. Đến nói chuyện. Người họ Ngô không cần thắng, chỉ cần giữ được thể diện.
+* **Đinh Liễn:** Lính của họ đứng giữ chỗ, chưa ra đánh. Đi vòng qua được.
+* **Đinh Bộ Lĩnh:** Ai giết quá tay một người họ Ngô thì hôm nay ta mất cả hai nhà.
 
-## p2-ch04-post — Ba cuộc hôn nhân
-* **Bối cảnh:** Ngô Nhật Khánh đã chịu hàng. Về sau, Đinh Bộ Lĩnh lấy mẹ Khánh làm vợ, gả em gái Khánh cho Đinh Liễn, gả con gái mình cho Khánh.
-* **Ngô Nhật Khánh:** Đội ơn Vạn Thắng Vương. Từ nay họ Ngô và họ Đinh là một nhà.
+## p2-ch06-nhat-khanh — Đối thoại: Ngô Nhật Khánh
+* **Bối cảnh:** Đinh Bộ Lĩnh tới trước mặt Ngô Nhật Khánh.
+* **Ngô Nhật Khánh:** Ông tới đây để bắt ta hàng?
+* **Đinh Bộ Lĩnh:** Ta tới để hỏi ông một câu: đất này loạn mãi, ông giữ được Đường Lâm bao lâu nữa?
+* **Ngô Nhật Khánh:** …Nhà Ngô không còn người giữ nước. Ta biết.
+* **Đinh Bộ Lĩnh:** Thì về với ta. Họ Ngô và họ Đinh làm một nhà.
+
+## p2-ch06-xuong-xi — Đối thoại: Ngô Xương Xí
+* **Bối cảnh:** Người bên Đinh tới trước trại Bình Kiều.
+* **Ngô Xương Xí:** Cha ta là Thiên Sách Vương. Ta giữ Bình Kiều đã mười năm.
+* *(Ghi chú: Ngô Xương Xí là con Thiên Sách Vương Ngô Xương Ngập, theo Toàn thư.)*
+* **Lưu Cơ:** Mười năm không mất Bình Kiều là giỏi. Nhưng mười năm nữa, người giữ được cả nước mới giữ được Bình Kiều.
+* **Ngô Xương Xí:** Lời ấy khó nghe, nhưng đúng. Ta hạ giáo.
+
+## p2-ch06-post — Ba cuộc hôn nhân
+* **Bối cảnh:** Hai người họ Ngô đã về. Về sau, Đinh Bộ Lĩnh lấy mẹ Nhật Khánh làm vợ, gả em gái Khánh cho Đinh Liễn, gả con gái mình cho Khánh.
+* **Ngô Nhật Khánh:** Từ nay họ Ngô và họ Đinh là một nhà.
 * *(Ghi chú: Toàn thư chép các cuộc hôn nhân này nhằm dập lòng oán của họ Ngô; mẹ Khánh về sau được lập làm hoàng hậu.)*
-* **Lê Hoàn:** Y cười nói như không có chuyện gì.
+* **Đinh Liễn:** Y cười nói như không có chuyện gì.
 * **Đinh Bộ Lĩnh:** Cười hay không là việc của y. Ta không giết người đã hàng.
-* *(Ghi chú: Toàn thư chép Khánh bề ngoài cười nói như không. Năm 979 Ngô Nhật Khánh dẫn thuyền Chiêm Thành vào đánh Hoa Lư, gặp bão mà chết; xem Phần III, Chương 3.)*
+* *(Ghi chú: Toàn thư chép Khánh bề ngoài cười nói như không. Năm 979 Ngô Nhật Khánh dẫn thuyền Chiêm Thành vào đánh Hoa Lư, gặp bão mà chết; xem Phần 3.)*
 
-## p2-ch05-pre — Hai cánh sứ quân
-* **Bối cảnh:** Năm 968. Phần lớn các sứ quân đã hàng. Còn Kiều Công Hãn giữ Phong Châu và Lý Khuê giữ Siêu Loại.
-* **Đinh Bộ Lĩnh:** Hai nơi cách nhau một con sông. Đánh một nơi thì nơi kia kéo sang đánh sau lưng.
-* *(Ghi chú: Toàn thư kê Kiều Công Hãn (Kiều Tam Chế) giữ Phong Châu, Lý Khuê (Lý Lãng Công) giữ Siêu Loại trong mười hai sứ quân, và chép Bộ Lĩnh “một phen cất quân là dẹp yên”, không chép từng trận.)*
-* **Lê Hoàn:** Thì đánh cả hai cùng lúc. Quân chia hai cánh, cánh nào xong trước thì kéo sang giúp cánh kia.
-* **Đinh Liễn:** Giữa đồng có ba chốt chứa lương của sứ quân. Lấy được sớm thì quân ta không phải lo đói.
-* **Nguyễn Bặc:** Tôi theo cánh trái. Đinh Liễn theo cánh phải.
-* **Đinh Bộ Lĩnh:** Đánh xong hai cánh này, đất này mới là một nhà.
+## p2-ch07-pre — Đèn hiệu Tây Phù Liệt
+* **Bối cảnh:** Đêm. Trước mặt là các trại của sứ quân Nguyễn Siêu ở Tây Phù Liệt; trên các gò có tháp đèn hiệu.
+* **Trịnh Tú:** Bốn tháp đèn. Trại nào bị đánh thì đốt đèn, trại bên cạnh kéo sang cứu.
+* *(Ghi chú: Toàn thư kê Nguyễn Siêu (Nguyễn Hữu Công) giữ Tây Phù Liệt trong mười hai sứ quân. Tháp đèn hiệu và trận đêm là diễn giải của game.)*
+* **Lưu Cơ:** Đèn còn sáng thì đánh trại nào cũng như đánh cả bốn.
+* **Đinh Bộ Lĩnh:** Tắt đèn trước. Rồi mới tới Nguyễn Siêu.
 
-## p2-ch05-post — Lên ngôi ở Hoa Lư
+## p2-ch07-den — Tắt đèn
+* **Bối cảnh:** Tháp đèn hiệu cuối cùng đổ xuống. Trong các trại, quân Tây Phù Liệt gọi nhau mà không ai đáp.
+* **Trịnh Tú:** Tối cả rồi. Giờ mỗi trại chỉ biết lo thân mình.
+
+## p2-ch07-post — Vạn Thắng Vương
+* **Bối cảnh:** Nguyễn Siêu đã thua chạy.
+* **Nguyễn Bặc:** Quân sĩ gọi cậu là Vạn Thắng Vương. Đánh đâu được đấy.
+* *(Ghi chú: Toàn thư chép Bộ Lĩnh đi đánh đâu được đấy, người đương thời gọi là Vạn Thắng Vương.)*
+* **Đinh Bộ Lĩnh:** Vạn thắng mà thua một trận thì cũng hết. Đừng gọi to quá.
+* **Trịnh Tú:** Nguyễn Siêu vượt sông chạy rồi.
+* *(Ghi chú: theo truyền thống, Nguyễn Siêu thua, vượt sông chạy rồi chết. Toàn thư không chép chi tiết trận này.)*
+
+## p2-ch08-pre — Bốn thành
+* **Bối cảnh:** Phần lớn các sứ quân đã hàng. Còn Kiều Công Hãn giữ Phong Châu, Lý Khuê giữ Siêu Loại, và hai đồn của tàn quân.
+* **Đinh Bộ Lĩnh:** Bốn nơi ở bốn góc. Đánh một nơi thì ba nơi kia kéo sang đánh sau lưng.
+* *(Ghi chú: Toàn thư kê Kiều Công Hãn (Kiều Tam Chế) giữ Phong Châu, Lý Khuê (Lý Lãng Công) giữ Siêu Loại, và chép Bộ Lĩnh “một phen cất quân là dẹp yên”, không chép từng trận. Hai đồn tàn quân là hư cấu.)*
+* **Lê Hoàn:** Thì chia quân. Cánh nào xong trước thì kéo sang giúp cánh kia.
+* *(Ghi chú: Lê Hoàn người Ái Châu, theo Đinh Liễn từ trẻ; Toàn thư chép Bộ Lĩnh khen ông trung dũng, giao cho coi hai nghìn quân.)*
+* **Đinh Liễn:** Cha, đây là Lê Hoàn. Người này coi được nghìn quân.
+* **Đinh Bộ Lĩnh:** Vậy giao cho y hai nghìn.
+* **Nguyễn Bặc:** Kỵ binh sứ quân hay cướp làng. Phải để người giữ làng.
+
+## p2-ch08-yen — Bốn thành đã yên
+* **Bối cảnh:** Đồn cuối cùng hạ cờ.
+* **Lê Hoàn:** Không còn sứ quân nào giữ thành nữa.
+* **Đinh Bộ Lĩnh:** Mười hai sứ quân, nay chỉ còn một nhà.
+
+## p2-ch08-post — Lên ngôi ở Hoa Lư
 * **Bối cảnh:** Năm Mậu Thìn (968). Ở Hoa Lư, Đinh Bộ Lĩnh lên ngôi hoàng đế, đặt quốc hiệu là Đại Cồ Việt.
-* **Nguyễn Bặc:** Đất Hoa Lư hẹp, núi đá bọc quanh. Đóng đô ở đây thì giặc khó vào.
-* *(Ghi chú: Toàn thư chép năm Mậu Thìn [968] vua lên ngôi, đặt quốc hiệu Đại Cồ Việt, dời kinh về động Hoa Lư, dựng đô mới, đắp thành đào hào, xây cung điện, đặt triều nghi.)*
 * **Đinh Bộ Lĩnh:** Thằng bé cầm cờ lau ngày trước, nay ngồi chỗ này. Các ngươi có thấy lạ không?
+* *(Ghi chú: Toàn thư chép năm Mậu Thìn [968] vua lên ngôi, đặt quốc hiệu Đại Cồ Việt, dời kinh về động Hoa Lư.)*
 * **Lê Hoàn:** Không lạ. Ngày ấy bệ hạ đã đánh như người làm vua rồi.
 * **Đinh Liễn:** Đại Cồ Việt. Từ nay tên nước này là của mọi người đứng đây.
 * **Đinh Bộ Lĩnh:** Nhớ lấy tên những người đứng cạnh ta. Không có họ thì không có ngày hôm nay.
+
+## p2-ch09-pre — Đắp thành
+* **Bối cảnh:** Năm 968. Kinh đô mới ở Hoa Lư, núi đá bọc quanh, còn mấy khe hở phải đắp tường.
+* **Nguyễn Bặc:** Đất Hoa Lư hẹp, núi bọc quanh. Lấp được các khe núi thì giặc khó vào.
+* *(Ghi chú: Toàn thư chép vua dựng đô mới ở Hoa Lư, đắp thành, đào hào, xây cung điện, đặt triều nghi.)*
+* **Lê Hoàn:** Có toán cướp quanh vùng nghe tin xây thành, định tới phá cho bõ.
+* *(Ghi chú: toán cướp là **hư cấu**.)*
+* **Đinh Bộ Lĩnh:** Người xây thì cứ xây. Người cầm giáo thì đứng trước người xây.
+
+## p2-ch09-post — Thập đạo
+* **Bối cảnh:** Năm đoạn tường đã nối núi.
+* **Đinh Bộ Lĩnh:** Lê Hoàn, sau này quân cả nước chia làm mười đạo. Ta muốn khanh coi cả mười.
+* *(Ghi chú: Toàn thư chép năm 971 định phẩm cấp văn võ: Nguyễn Bặc làm Định quốc công, Đinh Điền làm Ngoại giáp, Lưu Cơ làm Đô hộ phủ sĩ sư, Lê Hoàn làm Thập đạo tướng quân. Game mở thăng cấp Thập Đạo Tướng Quân sau chương này.)*
+* **Lê Hoàn:** Thần xin nhận. Thành này còn thì quân này còn.
+
+## p2-ch10-pre — Vạc dầu, chuồng hổ
+* **Bối cảnh:** Những năm đầu nhà Đinh. Trong các làng còn giặc cỏ, có kẻ mạo danh quan thu thuế để vơ vét.
+* **Đinh Bộ Lĩnh:** Ta đặt vạc dầu ở sân, nuôi hổ trong cũi. Kẻ trái phép thì bỏ vào.
+* *(Ghi chú: Toàn thư chép năm 968 vua muốn lấy uy chế ngự thiên hạ, đặt vạc lớn ở sân, nuôi hổ dữ trong cũi, hạ lệnh ai trái phép thì phải chịu tội nấu, cho hổ ăn. Game chỉ kể lại, không dựng cảnh hành hình.)*
+* **Lưu Cơ:** Uy thì có rồi. Nhưng giặc lẫn trong dân, nhìn mặt không biết ai.
+* **Phạm Hạp:** Thì tới tận làng. Đứa nào thấy quân tới mà rút dao thì là giặc.
+* *(Ghi chú: Phạm Hạp là tướng nhà Đinh theo Toàn thư. Các ổ giặc và kẻ mạo danh quan thu thuế là **hư cấu**.)*
+
+## p2-ch10-yen — Làng đã yên
+* **Bối cảnh:** Đầu sỏ cuối cùng bị bắt.
+* **Lưu Cơ:** Bốn ổ giặc đã dẹp. Hòm thuế đem về kho, không thiếu một đồng thì dân mới tin.
+
+## p2-ch10-post — Lập con nhỏ
+* **Bối cảnh:** Năm 978, trong cung Hoa Lư.
+* **Đinh Liễn:** Cha, con theo cha từ Bố Hải. Vì sao cha lập Hạng Lang làm thái tử?
+* *(Ghi chú: Toàn thư chép năm Mậu Dần [978] vua lập con nhỏ là Hạng Lang làm hoàng thái tử, bỏ con trưởng là Nam Việt Vương Liễn.)*
+* **Đinh Bộ Lĩnh:** Hạng Lang là con ta. Con cũng là con ta.
+* **Đinh Liễn:** …
+* **Đinh Bộ Lĩnh:** Liễn, đừng để lòng con đi xa hơn lời con nói.
+* *(Ghi chú: mùa xuân năm 979, Đinh Liễn sai người giết Hạng Lang. Toàn thư chép việc này; lời thoại trên là viết thêm.)*
+
+## p2-ch11-yen — Đêm yến cuối cùng
+* **Bối cảnh:** Mùa đông năm 979, vài tháng sau khi thái tử Hạng Lang bị Đinh Liễn sai người giết. Đêm yến ở Hoa Lư, trước khi Đỗ Thích ra tay.
+* **Đinh Bộ Lĩnh:** Hạng Lang chết rồi. Liễn là con trưởng, cùng ta chịu khổ từ thuở hàn vi. Ta không nỡ xử nó.
+* **Đinh Bộ Lĩnh:** Ta lập con nhỏ, con lớn giết em. Lỗi ấy là của ta trước.
+* **Nguyễn Bặc:** Bệ hạ uống ít thôi. Đêm đã khuya.
+* **Đinh Bộ Lĩnh:** Bặc, ngày ở bãi lau ngươi cũng bảo ta về sớm. Ta có bao giờ nghe đâu.
+* *(Ghi chú: đêm yến và lời thoại là viết thêm; Toàn thư chỉ chép vua say rượu nằm ở sân cung thì bị Đỗ Thích giết.)*
+
+## p2-ch11-pre — Đêm ở cung Hoa Lư
+* **Bối cảnh:** Mùa đông năm Kỷ Mão (979). Vua và Nam Việt Vương Liễn vừa bị Chi hậu nội nhân Đỗ Thích giết khi vua say nằm ở sân cung. Đỗ Thích biến mất trong cung.
+* **Nguyễn Bặc:** Đóng hết bốn cổng. Không ai được ra, không ai được vào.
+* *(Ghi chú: Toàn thư chép mùa đông năm 979 Đỗ Thích giết vua và Liễn khi vua say rượu nằm trong sân cung. Cảnh vua bị hại chỉ được kể, không chơi được.)*
+* **Đinh Điền:** Vệ Vương còn nhỏ. Phải giữ người cho bằng được. Mất Vệ Vương là mất cả nhà Đinh.
+* **Phạm Hạp:** Trong cung tối như mực. Thắp đuốc thì kẻ gian thấy ta trước.
+* **Phạm Hạp:** Năm năm trước trong cung có lời đồn: Đỗ Thích nằm mơ thấy sao rơi vào miệng, lại có câu “Đỗ Thích thí Đinh Đinh”.
+* *(Ghi chú: Toàn thư chép lời sấm năm 974 và giấc mơ của Đỗ Thích. Game kể lại như lời đồn trong cung và ghi rõ là **sấm truyền**. Mật Lệnh trong trận là **hư cấu**.)*
+* **Lưu Cơ:** Trời sáng thì y lẫn vào người ra vào cung. Phải bắt trước bình minh.
+* **Nguyễn Bặc:** Lục từng hành lang, từng máng nước. Y không ra khỏi cung được đâu.
+
+## p2-ch11-mua — Mưa
+* **Bối cảnh:** Lượt 5. Trời đổ mưa. Ở một góc cung có bàn tay thò ra khỏi máng nước hứng nước mưa.
+* **Phạm Hạp:** Kia! Trong máng nước có người.
+* *(Ghi chú: Toàn thư chép Đỗ Thích núp trong máng nước của cung ba ngày; trời mưa, y khát, thò tay hứng nước uống thì bị cung nữ trông thấy.)*
+* **Nguyễn Bặc:** Đỗ Thích! Bắt sống. Ta phải hỏi y trước mặt cả triều.
+
+## p2-ch11-post — Rước Vệ Vương
+* **Bối cảnh:** Đỗ Thích đã bị bắt và xử tội. Nguyễn Bặc, Đinh Điền và Lê Hoàn rước Vệ Vương Đinh Toàn lên ngôi. Dương Thái hậu ngồi sau rèm.
+* **Dương Thái hậu:** Con ta mới sáu tuổi. Các khanh là bề tôi cũ của tiên đế, xin hết lòng giúp nó.
+* *(Ghi chú: Toàn thư chép Nguyễn Bặc bắt được Đỗ Thích và xử tội; Bặc, Đinh Điền, Lê Hoàn rước Vệ Vương Toàn, sáu tuổi, lên ngôi; mẹ là Dương Thị được tôn làm hoàng thái hậu. Tên Dương Vân Nga là theo truyền thống dân gian.)*
+* **Lê Hoàn:** Thần xin đem thân này giữ ngôi cho Vệ Vương.
+* **Nguyễn Bặc:** *(khẽ, với Phạm Hạp)* Lời ấy hay. Để xem việc làm có như lời không.
+* **Phạm Hạp:** Một nhà dựng nước mười năm, mất trong một đêm.
+* *(Ghi chú: câu chuyện tiếp tục ở Phần 3, khi Lê Hoàn nhiếp chính.)*

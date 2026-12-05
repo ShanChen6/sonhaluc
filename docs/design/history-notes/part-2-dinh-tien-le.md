@@ -49,3 +49,11 @@ Nguồn: Toàn thư, Kỷ nhà Ngô (phần sứ quân), Kỷ nhà Đinh, Kỷ n
 
 ### Không định danh
 - *Trẻ chăn trâu Đào Áo* (Ch.1), *Quân thập đạo* (từ Ch.6), người lính trá hàng (Ch.10), thám báo Tống (Ch.9). Không có Support.
+
+## Thiết kế 10 phần (05/12/2026)
+- Phần 2 nay là 11 chương từ thuở cờ lau tới biến cố năm 979 ([v10/phan-2.md](../v10/phan-2.md)); Đinh Bộ Lĩnh là chủ tướng tới Ch.10. Biến cố 979 (Đỗ Thích) chuyển từ Phần III cũ sang Ch.11; từ năm 979 trở đi thuộc Phần 3 Lê Hoàn.
+- Nhân vật mới: **Đinh Điền** và **Lưu Cơ** (đại thần năm 971 theo Toàn thư; vai bạn thuở nhỏ của Điền và vai mưu sĩ của Cơ là truyền thống/suy diễn), **Trịnh Tú** (công thần theo truyền thống "Tứ trụ triều Đinh", vai trinh sát là suy diễn), **Ngô Xương Xí** (sứ quân Bình Kiều, Toàn thư), **Nguyễn Siêu** (sứ quân Tây Phù Liệt; trận Tây Phù Liệt theo truyền thống).
+- Phạm Phòng Át hiển thị tên **Phạm Bạch Hổ** (cả hai tên đều có trong Toàn thư).
+- Hư cấu, đã ghi trong game: giặc biển (Ch.3), kho lương Đằng Châu (Ch.4), ba kho Đỗ Động (Ch.5), tháp đèn hiệu (Ch.7), hai đồn tàn quân (Ch.8), toán cướp Hoa Lư (Ch.9), ổ giặc và kẻ mạo danh thu thuế (Ch.10), Thanh Gươm Gia Truyền (Ch.2), Mật Lệnh (Ch.11).
+- Trận năm 951 (Ngô Xương Văn, Ngô Xương Ngập đánh Hoa Lư, Đinh Liễn làm con tin) chưa dựng thành trận; chỉ nhắc trong ghi chú Ch.5.
+- Hội thoại cũ của Phần II (5 chương) giữ ở lịch sử git (commit trước 05/12/2026); cảnh Ch.11 lấy từ Phần III Ch.2 cũ.

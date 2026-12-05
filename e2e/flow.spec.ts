@@ -89,23 +89,23 @@ test("chiến dịch độc lập: chưa thắng chương nào vẫn nhảy th�
   await expect(page.getByTestId("chapter-p2-ch02")).toBeDisabled();
   await page.getByTestId("chapter-p2-ch01").click();
   await skipToBattle(page);
-  await expect(page.getByTestId("objectives")).toContainText("người chú giữ sách Bông");
+  await expect(page.getByTestId("objectives")).toContainText("đầu trò làng bên");
   const tap = await tapper(page, 16, 10);
-  await tap(11, 4);
+  await tap(3, 4);
   await expect(page.getByTestId("unit-card")).toContainText("Đinh Bộ Lĩnh");
 });
 
-test("bản lưu cũ đã thắng Phần II đến Chương 7 cũ: mở Phần III Lê Hoàn, hai cảnh trước Chương 2 chiếu lần lượt", async ({ page }) => {
+test("Phần 2 đã thắng 10 chương: mở Chương 11, hai cảnh trước trận chiếu lần lượt", async ({ page }) => {
   const done = { bestTurns: 9, achieved: ["main"] };
-  const ids = [...Array.from({ length: 12 }, (_, i) => `p1-ch${String(i + 1).padStart(2, "0")}`), ...Array.from({ length: 6 }, (_, i) => `p2-ch${String(i + 1).padStart(2, "0")}`)];
-  const save = { version: 2, playerName: "Minh", cleared: Object.fromEntries(ids.map((id) => [id, done])), difficulty: { "1": "normal", "2": "normal", "3": "normal" }, progress: { roster: {}, supports: {}, inventory: { convoy: [], materials: 0 } } };
+  const ids = Array.from({ length: 10 }, (_, i) => `p2-ch${String(i + 1).padStart(2, "0")}`);
+  const save = { version: 4, playerName: "Minh", cleared: Object.fromEntries(ids.map((id) => [id, done])), difficulty: { "2": "normal" }, campaigns: {} };
   await page.addInitScript((s) => window.localStorage.setItem("sonhaluc.save", s), JSON.stringify(save));
   await page.goto("/game");
   await page.getByRole("button", { name: "Tiếp tục (Minh)" }).click();
-  await expect(page.getByRole("heading", { name: "Phần III · Lê Hoàn" })).toBeVisible();
-  await expect(page.getByTestId("chapter-p3-ch02")).toBeEnabled();
-  await expect(page.getByTestId("chapter-p3-ch03")).toBeDisabled();
-  await page.getByTestId("chapter-p3-ch02").click();
+  await page.getByTestId("part-2").click();
+  await expect(page.getByRole("heading", { name: "Phần II · Đinh Bộ Lĩnh" })).toBeVisible();
+  await expect(page.getByTestId("chapter-p2-ch11")).toBeEnabled();
+  await page.getByTestId("chapter-p2-ch11").click();
   await expect(page.getByTestId("speaker")).toHaveText("Đinh Bộ Lĩnh");
   await page.getByRole("button", { name: "Bỏ qua" }).click();
   await expect(page.getByTestId("speaker")).toHaveText("Nguyễn Bặc");

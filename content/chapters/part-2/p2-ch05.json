@@ -1,469 +1,403 @@
 {
   "id": "p2-ch05",
   "part": 2,
-  "stage": 1,
+  "stage": 2,
   "number": 5,
-  "title": "Một phen cất quân — Lập nước ở Hoa Lư",
-  "context": "Năm 968, Đinh Bộ Lĩnh dẹp nốt các sứ quân, trong đó có Kiều Công Hãn ở Phong Châu và Lý Khuê ở Siêu Loại, rồi lên ngôi, đặt quốc hiệu Đại Cồ Việt, đóng đô ở Hoa Lư.",
-  "seed": 2505,
+  "title": "Mê Cung Đỗ Động Giang",
+  "context": "Sứ quân Đỗ Cảnh Thạc giữ Đỗ Động Giang. Toàn thư chép Đinh Bộ Lĩnh đánh Đỗ Động mãi chưa được; sau mới dẹp yên. Ba kho lương và ba rương là chi tiết của game.",
+  "seed": 2205,
   "map": {
     "legend": {
       ".": "plain",
       "=": "road",
-      "h": "hill",
-      "f": "forest",
-      "F": "fort",
+      "L": "rampart",
+      "G": "gate",
       "v": "village",
       "R": "river",
       "w": "shallow-water",
-      "T": "mudflat",
-      "s": "swamp",
-      "b": "bridge"
+      "f": "forest",
+      "h": "hill",
+      "M": "mountain",
+      "c": "cave",
+      "P": "palace",
+      "s": "swamp"
     },
     "rows": [
-      "..h...F...f....wRRR..",
-      ".v..h.FF......TwRRR.F",
-      "......=.......TwRRRFF",
-      "..f...=...h...TwRRR..",
-      "......=.......T.wRR..",
-      "h..====..===..T.wbb.v",
-      "......=..=v=..T.wRR..",
-      "..v...=..=.=..TwRRR..",
-      "......=..===..TwRRR.f",
-      ".f..h.=.......TwRRR..",
-      "......=====.====wbb..",
-      "..h........v.....wR.."
+      "LLLLLL.f...h..wR..MM",
+      "Lv..vL......f.wR.McM",
+      "L....L..h.....wR..h.",
+      "L.v..G====....wR....",
+      "L....L...=....ww=.PM",
+      "Lv...L.f.=...hwR..MM",
+      "LLLLLL...=....wR.h..",
+      "......f..===..wR....",
+      ".s...h.......fwR..f.",
+      "..s......f....wR...."
     ]
   },
   "areas": {
-    "cp-1": {
-      "tiles": [
-        [
-          2,
-          7
-        ]
-      ]
-    },
-    "cp-2": {
-      "tiles": [
-        [
-          10,
-          6
-        ]
-      ]
-    },
-    "cp-3": {
-      "tiles": [
-        [
-          20,
-          5
-        ]
-      ]
-    },
-    "phong-chau": {
+    "o-man": {
       "rect": [
-        5,
-        0,
-        7,
-        2
-      ]
-    },
-    "sieu-loai": {
-      "rect": [
-        19,
         1,
-        20,
+        1,
+        4,
+        5
+      ]
+    },
+    "chot": {
+      "tiles": [
+        [
+          18,
+          4
+        ]
+      ]
+    },
+    "kho-bac": {
+      "rect": [
+        9,
+        0,
+        13,
         2
+      ]
+    },
+    "kho-nam": {
+      "rect": [
+        15,
+        6,
+        19,
+        9
       ]
     }
   },
   "turnLimit": 16,
-  "startingSupply": 70,
-  "startingMorale": 60,
+  "startingSupply": 55,
+  "startingMorale": 50,
   "player": [
     {
       "id": "dinh-bo-linh",
       "unitId": "dinh-bo-linh",
       "at": [
-        11,
-        10
-      ]
-    },
-    {
-      "id": "le-hoan",
-      "unitId": "le-hoan",
-      "at": [
-        9,
-        10
-      ]
-    },
-    {
-      "id": "dinh-lien",
-      "unitId": "dinh-lien",
-      "at": [
-        8,
-        10
-      ]
-    },
-    {
-      "id": "pham-phong-at",
-      "unitId": "pham-phong-at",
-      "at": [
-        12,
-        10
+        3,
+        2
       ]
     },
     {
       "id": "nguyen-bac",
       "unitId": "nguyen-bac",
       "at": [
-        10,
-        10
+        3,
+        4
       ]
     },
     {
-      "id": "dan-1",
-      "unitId": "dan-binh",
+      "id": "dinh-dien",
+      "unitId": "dinh-dien",
       "at": [
-        7,
-        11
+        2,
+        3
       ]
     },
     {
-      "id": "dan-2",
-      "unitId": "dan-binh",
+      "id": "dinh-lien",
+      "unitId": "dinh-lien",
       "at": [
-        13,
-        11
-      ],
-      "weaponId": "cung-go"
+        4,
+        3
+      ]
     },
     {
-      "id": "dan-3",
-      "unitId": "dan-binh",
+      "id": "pham-phong-at",
+      "unitId": "pham-phong-at",
       "at": [
-        14,
-        10
+        4,
+        2
+      ]
+    },
+    {
+      "id": "luu-co",
+      "unitId": "luu-co",
+      "at": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "trinh-tu",
+      "unitId": "trinh-tu",
+      "at": [
+        4,
+        4
       ]
     }
   ],
   "enemies": [
     {
-      "id": "kieu-cong-han",
-      "unitId": "kieu-cong-han",
+      "id": "do-1",
+      "unitId": "quan-do-dong",
       "at": [
-        6,
-        1
-      ],
-      "behavior": "hold",
-      "isBoss": true,
-      "onZeroHp": "retreat"
-    },
-    {
-      "id": "pc-1",
-      "unitId": "quan-su-quan",
-      "at": [
-        6,
+        8,
         3
       ],
-      "behavior": "guard-area",
-      "guardArea": "phong-chau"
+      "behavior": "charge"
     },
     {
-      "id": "pc-2",
-      "unitId": "quan-su-quan",
+      "id": "do-2",
+      "unitId": "quan-do-dong",
       "at": [
-        4,
+        9,
         5
       ],
       "behavior": "charge"
     },
     {
-      "id": "pc-cung",
-      "unitId": "cung-su-quan",
+      "id": "do-cung-1",
+      "unitId": "cung-do-dong",
       "at": [
-        7,
-        2
+        10,
+        4
       ],
       "behavior": "in-range"
     },
     {
-      "id": "pc-ky",
-      "unitId": "ky-su-quan",
+      "id": "do-ky-1",
+      "unitId": "ky-do-dong",
       "at": [
-        2,
-        4
+        11,
+        8
       ],
       "behavior": "charge"
     },
     {
-      "id": "ly-khue",
-      "unitId": "ly-khue",
-      "at": [
-        20,
-        2
-      ],
-      "behavior": "hold",
-      "isBoss": true,
-      "onZeroHp": "retreat"
-    },
-    {
-      "id": "sl-1",
-      "unitId": "quan-su-quan",
-      "at": [
-        19,
-        3
-      ],
-      "behavior": "guard-area",
-      "guardArea": "sieu-loai"
-    },
-    {
-      "id": "sl-2",
-      "unitId": "quan-su-quan",
+      "id": "do-4",
+      "unitId": "quan-do-dong",
       "at": [
         16,
-        6
+        3
       ],
-      "behavior": "charge"
+      "behavior": "hold"
     },
     {
-      "id": "sl-cung",
-      "unitId": "cung-su-quan",
+      "id": "do-cung-2",
+      "unitId": "cung-do-dong",
       "at": [
-        20,
+        17,
+        5
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "canh-thac",
+      "unitId": "do-canh-thac-su-quan",
+      "at": [
+        18,
         4
       ],
-      "behavior": "in-range"
+      "behavior": "hold",
+      "isBoss": true
     },
     {
-      "id": "sl-thuyen",
-      "unitId": "thuyen-khoi-binh",
+      "id": "kho-1",
+      "unitId": "kho-luong-su-quan",
+      "at": [
+        11,
+        1
+      ],
+      "tag": "kho"
+    },
+    {
+      "id": "kho-2",
+      "unitId": "kho-luong-su-quan",
+      "at": [
+        8,
+        8
+      ],
+      "tag": "kho"
+    },
+    {
+      "id": "kho-3",
+      "unitId": "kho-luong-su-quan",
       "at": [
         17,
         8
       ],
-      "behavior": "charge"
+      "tag": "kho"
+    },
+    {
+      "id": "do-5",
+      "unitId": "quan-do-dong",
+      "at": [
+        12,
+        1
+      ],
+      "behavior": "guard-area",
+      "guardArea": "kho-bac"
+    },
+    {
+      "id": "do-6",
+      "unitId": "quan-do-dong",
+      "at": [
+        16,
+        8
+      ],
+      "behavior": "guard-area",
+      "guardArea": "kho-nam"
     }
   ],
   "reinforcements": [],
   "events": [
     {
-      "id": "chot-1",
+      "id": "het-luong",
       "trigger": {
-        "reached": "cp-1"
-      },
-      "if": {
-        "type": "not",
-        "of": {
-          "type": "turn-reached",
-          "value": 8
-        }
+        "counter": "down:kho",
+        "atLeast": 3
       },
       "effects": [
         {
-          "type": "counter",
-          "name": "chot",
-          "add": 1
+          "type": "scene",
+          "id": "p2-ch05-luong"
         },
         {
           "type": "notice",
-          "text": "Đã chiếm chốt tiếp tế phía tây."
+          "text": "Ba kho lương đã cháy. Đỗ Cảnh Thạc rời động ra liều đánh."
         },
         {
-          "type": "supply",
-          "value": 6
-        }
-      ]
-    },
-    {
-      "id": "chot-2",
-      "trigger": {
-        "reached": "cp-2"
-      },
-      "if": {
-        "type": "not",
-        "of": {
-          "type": "turn-reached",
-          "value": 8
-        }
-      },
-      "effects": [
-        {
-          "type": "counter",
-          "name": "chot",
-          "add": 1
+          "type": "morale",
+          "faction": "enemy",
+          "value": -20
         },
         {
-          "type": "notice",
-          "text": "Đã chiếm chốt tiếp tế giữa đồng."
-        },
-        {
-          "type": "supply",
-          "value": 6
-        }
-      ]
-    },
-    {
-      "id": "chot-3",
-      "trigger": {
-        "reached": "cp-3"
-      },
-      "if": {
-        "type": "not",
-        "of": {
-          "type": "turn-reached",
-          "value": 8
-        }
-      },
-      "effects": [
-        {
-          "type": "counter",
-          "name": "chot",
-          "add": 1
-        },
-        {
-          "type": "notice",
-          "text": "Đã chiếm chốt tiếp tế bờ sông."
-        },
-        {
-          "type": "supply",
-          "value": 6
-        }
-      ]
-    },
-    {
-      "id": "vien-phai",
-      "trigger": {
-        "defeated": "kieu-cong-han"
-      },
-      "effects": [
-        {
-          "type": "notice",
-          "text": "Cánh Phong Châu đã yên. Quân dự bị kéo sang cánh Siêu Loại."
-        },
-        {
-          "type": "spawn",
-          "faction": "player",
+          "type": "set-behavior",
           "units": [
-            {
-              "id": "vien-1",
-              "unitId": "dan-binh",
-              "at": [
-                13,
-                7
-              ]
-            },
-            {
-              "id": "vien-2",
-              "unitId": "dan-binh",
-              "at": [
-                13,
-                8
-              ],
-              "weaponId": "cung-go"
-            }
-          ]
+            "canh-thac",
+            "do-4",
+            "do-cung-2"
+          ],
+          "behavior": "charge"
         }
       ]
     },
     {
-      "id": "vien-trai",
+      "id": "canh-thac-ra",
       "trigger": {
-        "defeated": "ly-khue"
-      },
-      "effects": [
-        {
-          "type": "notice",
-          "text": "Cánh Siêu Loại đã yên. Quân dự bị kéo sang cánh Phong Châu."
-        },
-        {
-          "type": "spawn",
-          "faction": "player",
-          "units": [
-            {
-              "id": "vien-3",
-              "unitId": "dan-binh",
-              "at": [
-                7,
-                6
-              ]
-            },
-            {
-              "id": "vien-4",
-              "unitId": "dan-binh",
-              "at": [
-                7,
-                7
-              ],
-              "weaponId": "cung-go"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "hai-canh",
-      "trigger": {
-        "turn": 4,
+        "turn": 10,
         "phase": "enemy"
       },
       "effects": [
         {
-          "type": "set-behavior",
-          "units": [
-            "kieu-cong-han",
-            "ly-khue"
-          ],
-          "behavior": "charge"
+          "type": "notice",
+          "text": "Đỗ Cảnh Thạc rời động, xuống giữ bờ sông."
         },
         {
-          "type": "notice",
-          "text": "Hai sứ quân cùng ra khỏi đồn."
+          "type": "set-behavior",
+          "units": [
+            "canh-thac",
+            "do-4",
+            "do-cung-2"
+          ],
+          "behavior": "charge"
         }
       ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong động",
+      "at": [
+        0,
+        9
+      ]
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trong động",
+      "at": [
+        12,
+        0
+      ],
+      "supply": 6
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương trong động",
+      "at": [
+        19,
+        9
+      ]
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
-      "text": "Buộc cả Kiều Công Hãn (Phong Châu) và Lý Khuê (Siêu Loại) rút lui",
+      "text": "Hạ Đỗ Cảnh Thạc",
       "condition": {
-        "type": "all",
-        "of": [
-          {
-            "type": "defeat-unit",
-            "unitId": "kieu-cong-han"
-          },
-          {
-            "type": "defeat-unit",
-            "unitId": "ly-khue"
-          }
-        ]
+        "type": "defeat-unit",
+        "unitId": "canh-thac"
       }
     },
     "secondary": [
       {
-        "id": "chot",
-        "text": "Chiếm cả 3 chốt tiếp tế trước lượt 8",
+        "id": "ruong",
+        "text": "Mở cả 3 rương",
         "condition": {
-          "type": "counter-at-least",
-          "counter": "chot",
-          "value": 3
+          "type": "collect",
+          "itemTag": "ruong",
+          "count": 3
         },
         "reward": {
           "materials": 2
         }
       }
     ],
-    "character": [],
+    "character": [
+      {
+        "id": "tu-kho",
+        "text": "Trịnh Tú phá ít nhất một kho lương",
+        "condition": {
+          "type": "any",
+          "of": [
+            {
+              "type": "counter-at-least",
+              "counter": "down-by:trinh-tu:kho-1",
+              "value": 1
+            },
+            {
+              "type": "counter-at-least",
+              "counter": "down-by:trinh-tu:kho-2",
+              "value": 1
+            },
+            {
+              "type": "counter-at-least",
+              "counter": "down-by:trinh-tu:kho-3",
+              "value": 1
+            }
+          ]
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
     "mastery": [
       {
         "id": "nhanh",
-        "text": "Thắng trong 12 lượt",
+        "text": "Phá đủ 3 kho và thắng trong 11 lượt",
         "condition": {
-          "type": "turns-at-most",
-          "value": 12
+          "type": "all",
+          "of": [
+            {
+              "type": "counter-at-least",
+              "counter": "down:kho",
+              "value": 3
+            },
+            {
+              "type": "turns-at-most",
+              "value": 11
+            }
+          ]
         },
         "reward": {
           "weapons": [
@@ -474,14 +408,16 @@
     ]
   },
   "hints": [
-    "Hai mặt trận: phải chia quân. Cánh nào thắng trước thì quân dự bị kéo sang cánh kia.",
-    "Ba chốt tiếp tế cho thêm Lương thảo nếu chiếm trước lượt 8.",
-    "Từ lượt 4 cả hai sứ quân ra khỏi đồn."
+    "Đỗ Cảnh Thạc ngồi trong động phía đông sông; chưa hết lương thì ông không ra.",
+    "Phá cả 3 kho lương thì quân Đỗ Động mất Sĩ khí và ông phải ra đánh.",
+    "Chỗ lội qua sông ở hàng giữa bản đồ."
   ],
+  "rewards": {
+    "materials": 2
+  },
   "deployment": {
     "forced": [
-      "dinh-bo-linh",
-      "le-hoan"
+      "dinh-bo-linh"
     ]
   },
   "dialogues": {

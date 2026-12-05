@@ -176,7 +176,7 @@ export default function GameFlow() {
       const rows: RosterRow[] = players.map((u) => {
         const ud = unitDef(unitIdOf(u.id));
         const cls = classById(classIdOf(progress, u.id, ud?.id));
-        const targets = promotionTargets(cls, u.level ?? 1, cleared, progress.inventory.items);
+        const targets = promotionTargets(cls, u.level ?? 1, cleared, progress.inventory.items, ud?.id);
         const isFixed = fixed.has(u.id);
         return {
           id: u.id,
@@ -241,7 +241,7 @@ export default function GameFlow() {
             const pr = withEntry(progress, id);
             const entry = pr.roster[id]!;
             const cls = classById(classIdOf(progress, id, unitIdOf(id)));
-            const path = promotionTargets(cls, entry.level, cleared, pr.inventory.items).find((p) => p.classId === classId);
+            const path = promotionTargets(cls, entry.level, cleared, pr.inventory.items, unitIdOf(id)).find((p) => p.classId === classId);
             const to = classById(path?.classId);
             if (path && to) setProgress(applyPromotion(pr, id, to.id, promotedStats(entry.stats, to), path.item));
           }}

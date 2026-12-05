@@ -320,7 +320,7 @@ interface SaveData {               // localStorage "sonhaluc.save", version 2
 }
 ```
 
-`progress` còn có `inventory: { convoy: { weaponId, durability }[]; materials: number }`, và mỗi mục `roster` có thêm `unitId`, `classId?` (binh chủng sau thăng cấp), `weapon?: { weaponId, durability }`. Binh chủng nằm ở `content/classes/part-<n>.json` theo `ClassDef` ở trên (`promotesTo` chỉ một đích, `promotionBonus` là chỉ số cộng thêm; chưa có `baseStats`/`maxStats`). File chương có thêm `deployment: { forced: string[] }`, `rewards?` và `reward?` cho từng nhiệm vụ (`{ materials?, weapons? }`).
+`progress` còn có `inventory: { convoy: { weaponId, durability }[]; materials: number }`, và mỗi mục `roster` có thêm `unitId`, `classId?` (binh chủng sau thăng cấp), `weapon?: { weaponId, durability }`. Binh chủng nằm ở `content/classes/tree.json` (một cây chung cho mọi phần, theo [cay-thang-cap.md](../design/v10/cay-thang-cap.md); trước 05/12/2026 là `part-<n>.json`) theo `ClassDef` ở trên. Nhánh thăng cấp có thể có `units: string[]` để chỉ mở cho vài nhân vật; đơn vị có thể có `legacyOf` khi cùng một người xuất hiện ở nhiều phần với binh chủng khác nhau (`promotesTo` chỉ một đích, `promotionBonus` là chỉ số cộng thêm; chưa có `baseStats`/`maxStats`). File chương có thêm `deployment: { forced: string[] }`, `rewards?` và `reward?` cho từng nhiệm vụ (`{ materials?, weapons? }`).
 
 Bản lưu v1 (M2) tự nâng lên v2 khi đọc. Trang Thư viện mở theo `cleared`, không lưu riêng.
 

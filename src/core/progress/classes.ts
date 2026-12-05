@@ -17,6 +17,8 @@ export interface PromotionPath {
   /** "cleared:<id chương>" (thăng theo cốt truyện). */
   requires?: string;
   item?: PromotionItem;
+  /** Chỉ những nhân vật này (id UnitDef) được đi nhánh này; thiếu thì ai cũng được. */
+  units?: string[];
 }
 
 export interface ClassDef {
@@ -38,8 +40,10 @@ export function requirementMet(req: string | undefined, cleared: ReadonlySet<str
 }
 
 /** Các nhánh thăng được ngay: đủ cấp, đủ điều kiện cốt truyện và có vật phẩm (nếu cần). */
-export function promotionTargets(cls: ClassDef | undefined, level: number, cleared: ReadonlySet<string>, items: Readonly<Record<string, number>> = {}): PromotionPath[] {
-  return (cls?.promotesTo ?? []).filter((p) => level >= p.minLevel && requirementMet(p.requires, cleared) && (!p.item || (items[p.item] ?? 0) > 0));
+export function promotionTargets(cls: ClassDef | undefined, level: number, cleared: ReadonlySet<string>, items: Readonly<Record<string, number>> = {}, unitId?: string): PromotionPath[] {
+  return (cls?.promotesTo ?? []).filter(
+    (p) => level >= p.minLevel && requirementMet(p.requires, cleared) && (!p.item || (items[p.item] ?? 0) > 0) && (!p.units || (!!unitId && p.units.includes(unitId))),
+  );
 }
 
 /** Chỉ số sau khi thăng lên `to`. */

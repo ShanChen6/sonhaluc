@@ -32,6 +32,8 @@ export const unitDefSchema = z
     passive: z.boolean().optional(),
     /** Không ghi vào đội hình (dân thường, cận thần). */
     transient: z.boolean().optional(),
+    /** Cùng một nhân vật lịch sử ở phần khác (id UnitDef gốc), để tính Di sản nhân vật. */
+    legacyOf: z.string().optional(),
     /** Các chương nhân vật có mặt ở phe ta (đổi quân ở màn chuẩn bị chỉ đưa ra được trong các chương này). */
     chapters: z.array(z.string().regex(/^p[1-8]-ch(0[1-9]|1[0-2])$/)).optional(),
     stats,
@@ -189,7 +191,7 @@ export const classFileSchema = z
           name: z.string().min(1),
           tier: z.union([z.literal(1), z.literal(2), z.literal(3)]),
           weaponTypes: z.array(weaponType).min(1),
-          promotesTo: z.array(z.object({ classId: z.string(), minLevel: z.number().int().min(1), requires: z.string().regex(/^cleared:p[1-8]-ch\d{2}$/).optional(), item: promotionItem.optional() }).strict()).min(1).optional(),
+          promotesTo: z.array(z.object({ classId: z.string(), minLevel: z.number().int().min(1), requires: z.string().regex(/^cleared:p[1-8]-ch\d{2}$/).optional(), item: promotionItem.optional(), units: z.array(z.string()).min(1).optional() }).strict()).min(1).optional(),
           promotionBonus: z.object(Object.fromEntries(Object.keys(statsShape).map((k) => [k, z.number().int().optional()]))).strict().optional(),
         })
         .strict(),
