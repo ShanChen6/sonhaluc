@@ -12,7 +12,7 @@
         "Lê Lợi",
         "Lê Lai"
       ],
-      "axis": "Trục lời thề Lũng Nhai – chủ tướng & người cận vệ",
+      "axis": "Trục lời thề – chủ tướng & người cận vệ",
       "conversations": [
         {
           "rank": "C",
@@ -20,40 +20,21 @@
             1,
             1
           ],
-          "title": "Lời thề Lũng Nhai",
-          "setting": "Đêm sau hội thề, bên đống lửa nhỏ giữa rừng Lam Sơn.",
+          "title": "Rượu thề",
+          "setting": "Đêm sau hội thề, bên đống lửa nhỏ giữa rừng.",
           "lines": [
             {
               "speaker": "Lê Lai",
-              "text": "Rượu thề còn cay nơi đầu lưỡi, chủ tướng ạ."
+              "text": "Tôi không biết nhiều chữ. Chỉ biết đã thề thì sống chết không đổi."
+            },
+            {
+              "speaker": "Lê Lợi",
+              "text": "Lời thề không nằm ở chén rượu, mà ở những ngày đói sắp tới."
             },
             {
               "speaker": "Lê Lai",
-              "text": "Tôi không biết nhiều chữ, chỉ biết đã thề thì sống chết cũng không đổi."
-            },
-            {
-              "speaker": "Lê Lợi",
-              "text": "Lời thề không nằm ở chén rượu, mà ở những ngày khó khăn sắp tới."
-            },
-            {
-              "speaker": "Lê Lợi",
-              "text": "Giặc đông, ta ít. Có lúc phải lùi, phải nhịn, phải chịu đói."
-            },
-            {
-              "speaker": "Lê Lai",
-              "text": "Lùi thì lùi, đói thì đói. Miễn là ngọn cờ này còn đứng."
-            },
-            {
-              "speaker": "Lê Lai",
-              "text": "Chủ tướng cứ đi phía trước. Mũi giáo nào nhắm vào ngài, tôi đỡ trước."
-            },
-            {
-              "speaker": "Lê Lợi",
-              "text": "Ta không cần anh đỡ thay ta."
-            },
-            {
-              "speaker": "Lê Lợi",
-              "text": "Ta cần anh sống, để cùng ta thấy ngày giặc rút khỏi đất này."
+              "text": "Đói thì đói. Miễn là ngọn cờ còn đứng.",
+              "note": "hội thề Lũng Nhai theo các sách đời sau, là **truyền thuyết**."
             }
           ]
         },
@@ -63,44 +44,21 @@
             2,
             2
           ],
-          "title": "Nắm cơm trên núi Chí Linh",
-          "setting": "Trong hang đá trên núi Chí Linh, lương cạn, quân sĩ chia nhau từng nắm cơm.",
+          "title": "Nắm cơm",
+          "setting": "Năm 1418, trên núi, lương đã cạn.",
           "lines": [
             {
               "speaker": "Lê Lợi",
-              "text": "Nắm cơm này anh ăn đi. Anh đứng gác từ chiều tới giờ."
+              "text": "Nắm cơm này anh ăn đi. Anh đứng gác từ chiều."
             },
             {
               "speaker": "Lê Lai",
-              "text": "Chủ tướng chưa ăn, tôi sao nuốt được."
-            },
-            {
-              "speaker": "Lê Lai",
-              "text": "Anh em ngoài kia đang nhìn ngài. Ngài còn đứng vững thì họ còn tin."
+              "text": "Chủ tướng chưa ăn, tôi sao nuốt được. Anh em đang nhìn ngài."
             },
             {
               "speaker": "Lê Lợi",
-              "text": "Vòng vây mỗi ngày một siết. Ta đếm được mấy lối ra, lối nào cũng có giặc chờ."
-            },
-            {
-              "speaker": "Lê Lợi",
-              "text": "Nếu cứ thế này, cả nghĩa quân sẽ chết đói trên núi."
-            },
-            {
-              "speaker": "Lê Lai",
-              "text": "Vậy thì phải có người đánh lạc hướng chúng."
-            },
-            {
-              "speaker": "Lê Lai",
-              "text": "Một người mặc áo bào của ngài, xông ra cửa Đông, giặc sẽ dồn cả về đó."
-            },
-            {
-              "speaker": "Lê Lợi",
-              "text": "Ta không cho phép. Đừng nhắc lại chuyện ấy nữa."
-            },
-            {
-              "speaker": "Lê Lai",
-              "text": "Tôi nghe lệnh. Nhưng tôi vẫn nhớ lời thề ở Lũng Nhai."
+              "text": "Vậy chia đôi. Người đứng gác cũng là người giữ cờ.",
+              "note": "Toàn thư năm 1418 chép nghĩa quân trên núi Chí Linh hết lương."
             }
           ]
         },
@@ -110,8 +68,8 @@
             3,
             3
           ],
-          "title": "Hoàng bào nơi cửa Đông",
-          "setting": "Trước giờ phá vây, Lê Lai đã khoác áo bào, chờ ở cửa Đông của thung lũng.",
+          "title": "Áo bào",
+          "setting": "Trước giờ phá vây, Lê Lai đã khoác áo bào.",
           "lines": [
             {
               "speaker": "Lê Lợi",
@@ -119,32 +77,12 @@
             },
             {
               "speaker": "Lê Lai",
-              "text": "Không còn cách khác nữa, chủ tướng biết rõ hơn ai hết."
-            },
-            {
-              "speaker": "Lê Lai",
-              "text": "Lam Sơn có thể mất tôi. Nhưng không thể mất ngài."
+              "text": "Không còn cách khác. Lam Sơn mất tôi thì được, mất ngài thì không."
             },
             {
               "speaker": "Lê Lợi",
-              "text": "Anh em kết nghĩa, sao ta có thể nhìn anh đi vào chỗ chết."
-            },
-            {
-              "speaker": "Lê Lai",
-              "text": "Ngày giặc rút về nước, ngài nhớ rót cho tôi một chén rượu là đủ."
-            },
-            {
-              "speaker": "Lê Lai",
-              "text": "Đi đi. Đừng ngoảnh lại, kẻo giặc nhận ra."
-            },
-            {
-              "speaker": "Lê Lợi",
-              "text": "Ta thề với anh, ngọn cờ này sẽ không gãy."
-            },
-            {
-              "speaker": "Lê Lợi",
-              "text": "Và chừng nào nước Nam còn, người đời còn nhớ tên Lê Lai.",
-              "note": "việc Lê Lai cứu chúa là **truyền thuyết**, Toàn thư không chép; Toàn thư chỉ xác nhận ông là công thần và có lời thề của Lê Lợi với con cháu ông."
+              "text": "Ngày giặc rút, ta rót cho anh chén rượu đầu.",
+              "note": "**truyền thuyết**; Toàn thư không chép chuyện Lê Lai cứu chúa."
             }
           ]
         }
@@ -160,7 +98,7 @@
         "Lê Lợi",
         "Nguyễn Trãi"
       ],
-      "axis": "Trục mưu lược – nhân nghĩa & bình yên",
+      "axis": "Trục chủ tướng & mưu sĩ – lấy nhân nghĩa thắng hung tàn",
       "conversations": [
         {
           "rank": "C",
@@ -168,300 +106,20 @@
             4,
             4
           ],
-          "title": "Bản đồ vẽ trên đất",
-          "setting": "Trong những ngày hòa hoãn, hai người ngồi bên một tấm bản đồ vẽ bằng que trên nền đất.",
-          "lines": [
-            {
-              "speaker": "Nguyễn Trãi",
-              "text": "Giặc giữ các thành lớn, ta giữ núi rừng. Đánh thẳng vào thành lúc này là tự sát."
-            },
-            {
-              "speaker": "Lê Lợi",
-              "text": "Ta biết. Nhưng quân sĩ đã quá mệt với việc lùi."
-            },
-            {
-              "speaker": "Lê Lợi",
-              "text": "Họ hỏi ta: chờ đến bao giờ?"
-            },
-            {
-              "speaker": "Nguyễn Trãi",
-              "text": "Chờ đến khi lòng dân ngả hẳn về ta, và lòng giặc bắt đầu chán chiến."
-            },
-            {
-              "speaker": "Nguyễn Trãi",
-              "text": "Lấy yếu chống mạnh thì phải đánh vào chỗ hư. Lấy ít địch nhiều thì phải dùng phục binh."
-            },
-            {
-              "speaker": "Lê Lợi",
-              "text": "Ông nói như thể đã thấy trước cả cuộc chiến."
-            },
-            {
-              "speaker": "Nguyễn Trãi",
-              "text": "Tôi chỉ thấy một điều: giặc mạnh vì binh khí, ta mạnh vì lòng người."
-            },
-            {
-              "speaker": "Lê Lợi",
-              "text": "Vậy hãy giúp ta giữ lấy lòng người ấy."
-            }
-          ]
-        },
-        {
-          "rank": "B",
-          "chapterRange": [
-            5,
-            8
-          ],
-          "title": "Lửa trại bên sông Lam",
-          "setting": "Đêm trước trận Khả Lưu, những đống lửa trại trống cháy dọc bờ sông.",
+          "title": "Thư trên bè",
+          "setting": "Năm 1424, bên ngoài Trà Lân.",
           "lines": [
             {
               "speaker": "Lê Lợi",
-              "text": "Giặc bên kia sông chắc đang đếm lửa của ta."
+              "text": "Ông viết thư cho giặc mà chữ nào cũng nhún nhường."
             },
             {
               "speaker": "Nguyễn Trãi",
-              "text": "Cứ để chúng đếm. Lửa càng nhiều, chúng càng tin ta còn ở đây."
-            },
-            {
-              "speaker": "Nguyễn Trãi",
-              "text": "Trong khi đó, quân ta đã lặng lẽ xuống thuyền ở khúc sông phía trên."
+              "text": "Chữ nhún thì người đọc yên lòng. Người yên lòng thì không tiến quân."
             },
             {
               "speaker": "Lê Lợi",
-              "text": "Từ Chí Linh tới đây, ta đã mất quá nhiều người. Ta không muốn mất thêm vì một canh bạc."
-            },
-            {
-              "speaker": "Nguyễn Trãi",
-              "text": "Đây không phải canh bạc. Là cái giá của những năm chờ đợi."
-            },
-            {
-              "speaker": "Nguyễn Trãi",
-              "text": "Giặc đã quen thấy ta lùi. Đêm nay, chúng sẽ thấy ta tiến."
-            },
-            {
-              "speaker": "Lê Lợi",
-              "text": "Ông có bao giờ sợ không?"
-            },
-            {
-              "speaker": "Nguyễn Trãi",
-              "text": "Có. Nhưng sợ thì phải tính kỹ hơn, chứ không phải đứng yên."
-            },
-            {
-              "speaker": "Lê Lợi",
-              "text": "Được. Sáng mai, ta sẽ ăn sáng ở doanh trại của chúng."
-            }
-          ]
-        },
-        {
-          "rank": "A",
-          "chapterRange": [
-            11,
-            12
-          ],
-          "title": "Mở đường cho giặc về nước",
-          "setting": "Sau Chi Lăng – Xương Giang, các tướng muốn đánh thẳng vào thành Đông Quan để trả thù.",
-          "lines": [
-            {
-              "speaker": "Lê Lợi",
-              "text": "Các tướng đều xin đánh thành. Mười năm máu xương, ai cũng muốn trả."
-            },
-            {
-              "speaker": "Nguyễn Trãi",
-              "text": "Đánh thì thắng được. Nhưng mỗi trận đánh lại thêm những người mẹ mất con, cả bên ta lẫn bên kia."
-            },
-            {
-              "speaker": "Nguyễn Trãi",
-              "text": "Cho họ đường về, để hai nước dứt mối binh đao, đó mới là thắng lâu dài."
-            },
-            {
-              "speaker": "Lê Lợi",
-              "text": "Ông có nghĩ ta yếu lòng không, khi tha cho kẻ đã giết bao anh em ta?"
-            },
-            {
-              "speaker": "Nguyễn Trãi",
-              "text": "Lấy đại nghĩa thắng hung tàn, lấy chí nhân thay cường bạo. Đó không phải yếu lòng."
-            },
-            {
-              "speaker": "Lê Lợi",
-              "text": "Lê Lai đã chết để ta sống tới hôm nay. Ta muốn những người còn sống không phải chết thêm nữa."
-            },
-            {
-              "speaker": "Nguyễn Trãi",
-              "text": "Vậy xin chủ tướng cho tôi soạn một bài cáo, để đời sau biết vì sao ta đánh và vì sao ta dừng."
-            },
-            {
-              "speaker": "Lê Lợi",
-              "text": "Hãy viết đi. Và nhớ viết tên những người đã ngã xuống."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "le-le--le-loi",
-      "units": [
-        "le-loi",
-        "le-le"
-      ],
-      "names": [
-        "Lê Lợi",
-        "Lê Lễ"
-      ],
-      "axis": "Trục chủ tướng & viên tướng quen thắng",
-      "conversations": [
-        {
-          "rank": "C",
-          "chapterRange": [
-            2,
-            2
-          ],
-          "title": "Năm người trên núi",
-          "setting": "Năm 1418, sau khi tên phản bội Ái dẫn giặc đánh úp, bắt mất gia thuộc của Lê Lợi. Trên núi Chí Linh chỉ còn vài người theo.",
-          "lines": [
-            {
-              "speaker": "Lê Lễ",
-              "text": "Quân sĩ bỏ đi gần hết. Gia quyến của chúa công cũng bị bắt."
-            },
-            {
-              "speaker": "Lê Lợi",
-              "text": "Còn ngươi, Lê Náo, Lê Bí, Lê Xí, Lê Đạp. Năm người là đủ để giữ một ngọn lửa."
-            },
-            {
-              "speaker": "Lê Lễ",
-              "text": "Lửa nhỏ quá thì gió thổi tắt."
-            },
-            {
-              "speaker": "Lê Lợi",
-              "text": "Thì ta che gió. Ngươi đi tìm củi."
-            },
-            {
-              "speaker": "Lê Lễ",
-              "text": "Tôi sẽ không bỏ núi này chừng nào chúa công còn ở đây.",
-              "note": "năm cái tên theo Toàn thư năm 1418."
-            }
-          ]
-        },
-        {
-          "rank": "B",
-          "chapterRange": [
-            8,
-            8
-          ],
-          "title": "Tinh binh theo sau",
-          "setting": "Tháng 8 năm 1426, Lê Lễ và Lê Xí được giao đem tinh binh theo sau hai đạo quân ra Bắc.",
-          "lines": [
-            {
-              "speaker": "Lê Lễ",
-              "text": "Hai đạo đi trước được đánh. Tôi đi sau, chỉ được nhìn."
-            },
-            {
-              "speaker": "Lê Lợi",
-              "text": "Đạo đi sau là đạo cứu những đạo đi trước khi họ vấp. Ta giao nó cho người ta tin nhất."
-            },
-            {
-              "speaker": "Lê Lễ",
-              "text": "Chúa công khen tôi để tôi chịu đi sau."
-            },
-            {
-              "speaker": "Lê Lợi",
-              "text": "Ta khen để ngươi biết ngươi giỏi. Còn ngươi chịu đi sau là để ngươi biết ngươi chưa thắng hết thiên hạ."
-            },
-            {
-              "speaker": "Lê Lễ",
-              "text": "Tôi nhớ lời ấy."
-            }
-          ]
-        },
-        {
-          "rank": "A",
-          "chapterRange": [
-            9,
-            9
-          ],
-          "title": "Sau Tốt Động",
-          "setting": "Cuối năm 1426, sau trận Tốt Động – Chúc Động, cả doanh trại khen Lê Lễ.",
-          "lines": [
-            {
-              "speaker": "Lê Lễ",
-              "text": "Trần Hiệp, Lý Lượng đều bị chém. Năm vạn quân giặc. Chúa công thấy chưa?"
-            },
-            {
-              "speaker": "Lê Lợi",
-              "text": "Ta thấy. Ta cũng thấy ngươi bắt đầu tin mình không thể thua."
-            },
-            {
-              "speaker": "Lê Lễ",
-              "text": "Tôi đã thắng mỗi trận ra quân."
-            },
-            {
-              "speaker": "Lê Lợi",
-              "text": "Trăm trận đánh được cả trăm không phải điều hay cả đâu. Kẻ quen thắng sẽ có ngày khinh địch."
-            },
-            {
-              "speaker": "Lê Lễ",
-              "text": "Tôi sẽ nhớ. Nhưng hôm nay cho tôi vui một chút."
-            },
-            {
-              "speaker": "Lê Lợi",
-              "text": "Vui đi. Rồi ngày mai lại sợ như ngày trên núi.",
-              "note": "câu “trăm trận đánh được cả trăm không phải là điều hay” theo lời Lê Lợi được Toàn thư chép khi kể cái chết của Lê Lễ ở My Động, đầu năm 1427."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "le-sat--luu-nhan-chu",
-      "units": [
-        "le-sat",
-        "luu-nhan-chu"
-      ],
-      "names": [
-        "Lê Sát",
-        "Lưu Nhân Chú"
-      ],
-      "axis": "Trục mũi nhọn & lá chắn – chặn đầu khóa đuôi",
-      "conversations": [
-        {
-          "rank": "C",
-          "chapterRange": [
-            5,
-            6
-          ],
-          "title": "Ai đi trước, ai đứng sau",
-          "setting": "Sau trận Đa Căng, hai tướng tranh luận bên đồn gỗ vừa chiếm được.",
-          "lines": [
-            {
-              "speaker": "Lê Sát",
-              "text": "Nếu ông không chặn ở cửa sau lâu như thế, ta đã đuổi kịp bọn tàn quân."
-            },
-            {
-              "speaker": "Lưu Nhân Chú",
-              "text": "Nếu tôi bỏ cửa sau, chúng đã vòng lại đánh vào lưng anh."
-            },
-            {
-              "speaker": "Lê Sát",
-              "text": "Đánh trận phải nhanh. Chậm một khắc là địch kịp hoàn hồn."
-            },
-            {
-              "speaker": "Lưu Nhân Chú",
-              "text": "Nhanh mà không có người giữ đường lui thì gọi là liều."
-            },
-            {
-              "speaker": "Lê Sát",
-              "text": "Hừ, ông lúc nào cũng nói chuyện đường lui."
-            },
-            {
-              "speaker": "Lưu Nhân Chú",
-              "text": "Vì tôi muốn anh còn sống để đánh trận sau."
-            },
-            {
-              "speaker": "Lê Sát",
-              "text": "...Lần sau, ông giữ cửa. Ta mở đường."
-            },
-            {
-              "speaker": "Lưu Nhân Chú",
-              "text": "Thế là hợp lý."
+              "text": "Ta dùng gươm đã quen. Từ nay học dùng cả chữ."
             }
           ]
         },
@@ -469,89 +127,242 @@
           "rank": "B",
           "chapterRange": [
             7,
-            8
+            7
           ],
-          "title": "Ba đạo quân, một con đèo",
-          "setting": "Đêm trước khi chia quân ra Bắc, hai người được giao cùng một đạo, phải vượt đèo hẹp.",
+          "title": "Lầu Bồ Đề",
+          "setting": "Năm 1427, trên tầng hai lầu dinh Bồ Đề, đèn thắp suốt đêm.",
           "lines": [
             {
-              "speaker": "Lưu Nhân Chú",
-              "text": "Con đèo này chỉ đủ cho hai người đi song song. Một toán phục binh là đủ chặn cả đạo quân."
+              "speaker": "Lê Lợi",
+              "text": "Ông viết cả đêm. Thư nào cũng gửi vào thành, chưa thấy ai trả lời."
             },
             {
-              "speaker": "Lê Sát",
-              "text": "Vậy ta sẽ đi trước, dọn sạch phục binh trước khi chúng kịp giăng bẫy."
-            },
-            {
-              "speaker": "Lưu Nhân Chú",
-              "text": "Và tôi sẽ giữ miệng đèo cho tới khi đội cuối cùng qua hết."
-            },
-            {
-              "speaker": "Lê Sát",
-              "text": "Lần ở Đa Căng, ta đã nói nặng lời với ông."
-            },
-            {
-              "speaker": "Lê Sát",
-              "text": "Sau này nghĩ lại, nếu không có ông giữ cửa, có khi ta đã nằm lại đó."
-            },
-            {
-              "speaker": "Lưu Nhân Chú",
-              "text": "Tôi cũng học được từ anh: có lúc chậm một khắc là mất cả trận."
-            },
-            {
-              "speaker": "Lê Sát",
-              "text": "Vậy là ta hòa."
-            },
-            {
-              "speaker": "Lưu Nhân Chú",
-              "text": "Vượt đèo xong, tôi mời anh bát rượu."
+              "speaker": "Nguyễn Trãi",
+              "text": "Không trả lời không phải là không đọc. Mỗi lá thư làm thành ấy nặng thêm một chút.",
+              "note": "Toàn thư chép Nguyễn Trãi ngồi ở tầng hai lầu dinh Bồ Đề soạn thư từ."
             }
           ]
         },
         {
           "rank": "A",
           "chapterRange": [
-            11,
-            11
+            12,
+            12
           ],
-          "title": "Ải Chi Lăng",
-          "setting": "Trên vách đá ải Chi Lăng, chờ đoàn viện binh địch tiến vào lòng ải.",
+          "title": "Để chúng về",
+          "setting": "Tháng 12 năm 1427, sau hội thề.",
+          "lines": [
+            {
+              "speaker": "Lê Lợi",
+              "text": "Tướng sĩ giận ta vì không giết quân Minh."
+            },
+            {
+              "speaker": "Nguyễn Trãi",
+              "text": "Giận một lúc. Nếu giết, con cháu hai nước sẽ thù nhau trăm năm."
+            },
+            {
+              "speaker": "Lê Lợi",
+              "text": "Ông viết một bài cáo đi. Cho thiên hạ biết ta đánh vì đâu, dừng vì đâu.",
+              "note": "Toàn thư chép vua dụ không giết kẻ đã hàng; Bình Ngô đại cáo soạn đầu năm 1428."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dinh-le--ly-trien",
+      "units": [
+        "dinh-le",
+        "ly-trien"
+      ],
+      "names": [
+        "Đinh Lễ",
+        "Lý Triện"
+      ],
+      "axis": "Trục hai tiên phong",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            5,
+            5
+          ],
+          "title": "Hai trăm người",
+          "setting": "Năm 1425, trước cửa Tây Đô.",
+          "lines": [
+            {
+              "speaker": "Lý Triện",
+              "text": "Hai trăm người, hai con voi. Anh định đánh úp thành đá thật à?"
+            },
+            {
+              "speaker": "Đinh Lễ",
+              "text": "Thành đá không biết sợ, người giữ thành thì biết.",
+              "note": "Toàn thư chép Lê Lễ, Lê Triện cùng mấy tướng đem 200 quân, 2 voi đánh úp Tây Đô."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            6,
+            6
+          ],
+          "title": "Cầu Tam La",
+          "setting": "Năm 1426, sau trận Tốt Động.",
+          "lines": [
+            {
+              "speaker": "Đinh Lễ",
+              "text": "Anh giả thua giống quá. Tôi đứng trong rừng còn tưởng anh chạy thật."
+            },
+            {
+              "speaker": "Lý Triện",
+              "text": "Muốn giặc tin thì mình phải tin trước. Tôi chạy thật, chỉ là biết đường chạy."
+            }
+          ]
+        },
+        {
+          "rank": "A",
+          "chapterRange": [
+            7,
+            7
+          ],
+          "title": "Cửa Bắc, cửa Nam",
+          "setting": "Năm 1427, vây Đông Quan, hai người giữ hai cửa đối nhau.",
+          "lines": [
+            {
+              "speaker": "Lý Triện",
+              "text": "Từ cửa Bắc tôi nhìn sang cửa Nam, thấy cờ anh là yên lòng."
+            },
+            {
+              "speaker": "Đinh Lễ",
+              "text": "Thành vỡ ngày nào, ta gặp nhau giữa thành.",
+              "note": "Toàn thư chép tháng 2 năm 1427 Lê Triện tử trận ở Cảo Động; cùng năm Lê Lễ bị bắt ở My Động và bị giết. Hai người không thấy ngày thành mở."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dinh-le--le-loi",
+      "units": [
+        "le-loi",
+        "dinh-le"
+      ],
+      "names": [
+        "Lê Lợi",
+        "Đinh Lễ"
+      ],
+      "axis": "Trục chủ tướng & viên tướng quen thắng",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            3,
+            3
+          ],
+          "title": "Cháu",
+          "setting": "Năm 1418, trên núi Chí Linh.",
+          "lines": [
+            {
+              "speaker": "Đinh Lễ",
+              "text": "Cậu, cháu theo cậu từ ngày dựng cờ. Có nhịn đói cũng không về."
+            },
+            {
+              "speaker": "Lê Lợi",
+              "text": "Ở trận thì gọi ta là chủ tướng. Ở đây thì cứ gọi cậu.",
+              "note": "Toàn thư chép Lê Lễ là cháu gọi vua bằng cậu, có mặt cùng vua trên núi năm 1418."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            5,
+            5
+          ],
+          "title": "Thắng mãi",
+          "setting": "Năm 1425, sau khi cướp thuyền lương ở Diễn Châu.",
+          "lines": [
+            {
+              "speaker": "Đinh Lễ",
+              "text": "Đánh đâu thắng đó. Quân Minh nghe tên cháu là lui."
+            },
+            {
+              "speaker": "Lê Lợi",
+              "text": "Đừng khinh địch. Người thắng mãi dễ quên đường lui."
+            }
+          ]
+        },
+        {
+          "rank": "A",
+          "chapterRange": [
+            7,
+            7
+          ],
+          "title": "Trăm trận",
+          "setting": "Năm 1427, ở dinh Bồ Đề.",
+          "lines": [
+            {
+              "speaker": "Lê Lợi",
+              "text": "Ai cũng khen cháu giỏi. Nhưng trăm trận đánh được cả trăm không phải là điều hay cả đâu."
+            },
+            {
+              "speaker": "Đinh Lễ",
+              "text": "Cháu nhớ. Lần sau cháu mang thêm quân.",
+              "note": "câu \"trăm trận đánh được cả trăm không phải là điều hay cả đâu\" Toàn thư chép là lời vua nói về Lê Lễ sau Tốt Động, khi kể cái chết của ông ở My Động năm 1427."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "le-nhan-chu--le-sat",
+      "units": [
+        "le-sat",
+        "le-nhan-chu"
+      ],
+      "names": [
+        "Lê Sát",
+        "Lê Nhân Chú"
+      ],
+      "axis": "Trục mũi nhọn & lá chắn",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            9,
+            9
+          ],
+          "title": "Hai vách núi",
+          "setting": "Năm 1427, đêm trước khi Liễu Thăng vào Chi Lăng.",
           "lines": [
             {
               "speaker": "Lê Sát",
-              "text": "Lần này ông chặn đầu, ta khóa đuôi. Ngược với thói quen của cả hai."
+              "text": "Anh giữ vách đông, tôi giữ vách tây. Nghe hiệu thì cùng xuống."
             },
             {
-              "speaker": "Lưu Nhân Chú",
-              "text": "Chủ tướng bảo, ai giữ chặt nhất thì đứng đầu ải, ai đánh nhanh nhất thì đứng cuối."
-            },
+              "speaker": "Lê Nhân Chú",
+              "text": "Anh xuống trước thì giặc quay về phía anh. Tôi xuống sau, đánh vào lưng."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            11,
+            11
+          ],
+          "title": "Mưa",
+          "setting": "Năm 1427, ngoài lũy Xương Giang, mưa không dứt.",
+          "lines": [
             {
-              "speaker": "Lưu Nhân Chú",
-              "text": "Khi đuôi đã khóa, giặc sẽ dồn hết lên đầu ải, tức là dồn hết vào tôi."
-            },
-            {
-              "speaker": "Lê Sát",
-              "text": "Vậy ta sẽ khóa đuôi thật nhanh, rồi đánh dồn lên, đừng để ông phải chống một mình lâu."
-            },
-            {
-              "speaker": "Lưu Nhân Chú",
-              "text": "Nhớ hồi ở Đa Căng không? Anh còn chê tôi chỉ biết nghĩ đường lui."
-            },
-            {
-              "speaker": "Lê Sát",
-              "text": "Hôm nay không ai có đường lui cả. Cả ta lẫn giặc."
-            },
-            {
-              "speaker": "Lưu Nhân Chú",
-              "text": "Thế thì cùng đứng vững tới cuối trận."
+              "speaker": "Lê Nhân Chú",
+              "text": "Trận này không cần xông. Mưa đánh thay ta rồi."
             },
             {
               "speaker": "Lê Sát",
-              "text": "Xong trận này, bát rượu ông còn nợ ta ở con đèo năm trước, ta đòi đủ."
-            },
-            {
-              "speaker": "Lưu Nhân Chú",
-              "text": "Tôi mời cả vò."
+              "text": "Mưa tạnh thì chúng liều. Lúc ấy mới là trận.",
+              "note": "về sau, thời Thái Tông, Lê Sát làm phụ chính và ép Lê Nhân Chú tự tử năm 1433; Lê Sát cũng bị giết năm 1437. Lời thoại chỉ nói về thời chiến."
             }
           ]
         }
@@ -567,134 +378,141 @@
         "Trần Nguyên Hãn",
         "Nguyễn Trãi"
       ],
-      "axis": "Trục công thành & tâm công – vây Đông Quan",
+      "axis": "Trục đánh vào thành & đánh vào lòng",
       "conversations": [
         {
           "rank": "C",
           "chapterRange": [
-            7,
-            8
+            4,
+            4
           ],
-          "title": "Cổng thành Thuận Hóa",
-          "setting": "Ngoài thành Thuận Hóa, Trần Nguyên Hãn chuẩn bị chiếc gỗ phá cổng thì nhận thư của Nguyễn Trãi.",
+          "title": "Dòng dõi",
+          "setting": "Năm 1424, sau khi Trà Lân hàng.",
           "lines": [
             {
               "speaker": "Trần Nguyên Hãn",
-              "text": "Thư của ông bảo ta đợi thêm hai ngày. Hai ngày là đủ để giặc gia cố cổng."
+              "text": "Ông nội tôi là Trần Nguyên Đán, cũng là ông ngoại của ông. Hai ta đều là con cháu triều cũ."
             },
             {
               "speaker": "Nguyễn Trãi",
-              "text": "Hai ngày cũng là đủ để quân trong thành đọc lá thư dụ hàng."
-            },
-            {
-              "speaker": "Trần Nguyên Hãn",
-              "text": "Một lá thư thì làm được gì trước tường cao hào sâu?"
-            },
-            {
-              "speaker": "Nguyễn Trãi",
-              "text": "Tường cao là để giữ người bên trong. Nếu người bên trong không còn muốn giữ, tường cũng vô dụng."
-            },
-            {
-              "speaker": "Trần Nguyên Hãn",
-              "text": "Ta là người cầm quân. Ta tin vào gỗ phá cổng hơn vào lời lẽ."
-            },
-            {
-              "speaker": "Nguyễn Trãi",
-              "text": "Tôi không bảo tướng quân bỏ gỗ phá cổng."
-            },
-            {
-              "speaker": "Nguyễn Trãi",
-              "text": "Chỉ xin tướng quân để nó đứng đó, cho quân trong thành nhìn thấy, trong khi họ đọc thư."
-            },
-            {
-              "speaker": "Trần Nguyên Hãn",
-              "text": "...Được. Hai ngày. Sang ngày thứ ba, ta phá cổng."
+              "text": "Triều cũ đã mất. Việc của ta là đất nước, không phải dòng họ.",
+              "note": "theo các sách đời sau, Trần Nguyên Hãn là cháu nội, Nguyễn Trãi là cháu ngoại Tư đồ Trần Nguyên Đán (dòng dõi Trần Quang Khải), nên hai người là anh em họ; Toàn thư không chép rõ."
             }
           ]
         },
         {
           "rank": "B",
           "chapterRange": [
-            9,
-            10
+            7,
+            7
           ],
-          "title": "Những lá thư bay vào thành",
-          "setting": "Ngoài thành Đông Quan, một thành vệ tinh vừa mở cổng hàng sau lá thư của Nguyễn Trãi.",
+          "title": "Thuyền và thư",
+          "setting": "Năm 1427, bến sông trước Đông Quan.",
           "lines": [
             {
               "speaker": "Trần Nguyên Hãn",
-              "text": "Ta đã đứng ngoài cổng ấy với gỗ phá thành suốt ba ngày, rồi họ tự mở cổng."
-            },
-            {
-              "speaker": "Trần Nguyên Hãn",
-              "text": "Không mất một mũi tên."
+              "text": "Tôi giữ mặt sông. Không thuyền nào ra vào được."
             },
             {
               "speaker": "Nguyễn Trãi",
-              "text": "Họ mở cổng vì nhìn thấy gỗ phá thành của tướng quân, chứ không chỉ vì lá thư."
-            },
-            {
-              "speaker": "Nguyễn Trãi",
-              "text": "Thư và gỗ, thiếu một thứ thì cũng không xong."
-            },
-            {
-              "speaker": "Trần Nguyên Hãn",
-              "text": "Ông khéo nói. Nhưng ta thừa nhận, ta đã coi nhẹ ngòi bút."
-            },
-            {
-              "speaker": "Nguyễn Trãi",
-              "text": "Còn tôi thì không dám coi nhẹ những người đứng dưới chân thành, đội tên đạn."
-            },
-            {
-              "speaker": "Trần Nguyên Hãn",
-              "text": "Thành Đông Quan lớn hơn nhiều. Ông định viết bao nhiêu lá thư?"
-            },
-            {
-              "speaker": "Nguyễn Trãi",
-              "text": "Bao nhiêu cũng được, miễn là tướng quân giữ vòng vây cho đủ chặt."
+              "text": "Anh khóa đường thuyền, tôi mở đường thư. Thành ấy sẽ chọn lối nào ít đau hơn."
             }
           ]
         },
         {
           "rank": "A",
           "chapterRange": [
-            10,
-            11
+            12,
+            12
           ],
-          "title": "Hạ thành không đổ máu",
-          "setting": "Tin viện binh lớn đang tới biên giới; hai người bàn cách giữ vòng vây mà vẫn chặn được viện binh.",
+          "title": "Sau chiến tranh",
+          "setting": "Năm 1427, nhìn đoàn thuyền Minh đi xa.",
           "lines": [
             {
               "speaker": "Trần Nguyên Hãn",
-              "text": "Nếu ta rút quân vây để chặn viện binh, thành Đông Quan sẽ thở lại."
+              "text": "Đánh xong rồi. Tôi chỉ mong về quê, làm ruộng."
             },
             {
               "speaker": "Nguyễn Trãi",
-              "text": "Còn nếu không rút, ta sẽ bị đánh từ hai phía."
+              "text": "Tôi cũng mong thế. Nhưng người làm quan sau chiến tranh khó hơn người cầm giáo.",
+              "note": "năm 1429 Trần Nguyên Hãn bị nghi, tự trầm; năm 1442 Nguyễn Trãi bị án Lệ Chi viên. Lời thoại không nói trước các việc này."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dinh-le--nguyen-xi",
+      "units": [
+        "nguyen-xi",
+        "dinh-le"
+      ],
+      "names": [
+        "Nguyễn Xí",
+        "Đinh Lễ"
+      ],
+      "axis": "Trục hai người cưỡi chung voi",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            3,
+            3
+          ],
+          "title": "Người trẻ",
+          "setting": "Năm 1418, trên núi.",
+          "lines": [
+            {
+              "speaker": "Đinh Lễ",
+              "text": "Cậu còn trẻ quá. Sợ không?"
             },
             {
-              "speaker": "Nguyễn Trãi",
-              "text": "Tướng quân hãy giữ vòng vây bằng một nửa quân, nhưng làm như vẫn đủ cả."
+              "speaker": "Nguyễn Xí",
+              "text": "Sợ đói hơn sợ giặc.",
+              "note": "Toàn thư chép Lê Xí cùng Lê Lễ ở bên vua trên núi năm 1418."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            6,
+            6
+          ],
+          "title": "Phục binh",
+          "setting": "Năm 1426, sau Tốt Động.",
+          "lines": [
+            {
+              "speaker": "Nguyễn Xí",
+              "text": "Nằm im nghe súng nổ sau lưng, khó hơn xông trận."
             },
             {
-              "speaker": "Trần Nguyên Hãn",
-              "text": "Cờ nhiều, trống nhiều, lửa nhiều. Ông dạy ta kế ấy từ bên sông Lam rồi."
+              "speaker": "Đinh Lễ",
+              "text": "Thế mới thắng. Lần sau nếu ta phải xông, cậu đi cùng ta."
+            }
+          ]
+        },
+        {
+          "rank": "A",
+          "chapterRange": [
+            7,
+            7
+          ],
+          "title": "My Động",
+          "setting": "Năm 1427, trước lúc ra đánh quân Vương Thông.",
+          "lines": [
+            {
+              "speaker": "Đinh Lễ",
+              "text": "Năm trăm Thiết đột, hai con voi. Đủ rồi."
             },
             {
-              "speaker": "Nguyễn Trãi",
-              "text": "Còn tôi sẽ viết thư cho quân trong thành: viện binh của chúng sẽ không bao giờ tới."
+              "speaker": "Nguyễn Xí",
+              "text": "Đủ để đuổi. Không đủ nếu chúng quay lại."
             },
             {
-              "speaker": "Trần Nguyên Hãn",
-              "text": "Và phải làm cho lời ấy thành thật, ở ải Chi Lăng."
-            },
-            {
-              "speaker": "Trần Nguyên Hãn",
-              "text": "Ngày trước ta nghĩ ông chỉ là người cầm bút. Giờ ta biết ông cầm cả trận đánh trong tay."
-            },
-            {
-              "speaker": "Nguyễn Trãi",
-              "text": "Ngòi bút và mũi giáo, rốt cuộc cũng chỉ để giữ một thứ: bình yên cho dân."
+              "speaker": "Đinh Lễ",
+              "text": "Thì cậu chạy về báo chủ tướng.",
+              "note": "Toàn thư chép Lê Lễ, Lê Xí đem hơn 500 Thiết đột đuổi giặc tới My Động; voi sa lầy, cả hai bị bắt; Lễ bị giết, Xí sau trốn về, vua kêu \"Sống lại\". Đoạn thoại trước trận là viết thêm."
             }
           ]
         }

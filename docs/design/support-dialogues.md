@@ -1019,203 +1019,145 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 
 ---
 
-## Phần VIII: Nhà Hậu Lê — Khởi nghĩa Lam Sơn (Đầu thế kỷ XV)
+## Phần VIII: Lê Lợi & Nguyễn Trãi (1416–1428)
 
-> Chưa rà theo thiết kế 10 phần (số phần đã đổi theo thiết kế mới; số chương vẫn theo bản 8 phần cũ).
+> Viết lại cho đội hình Phần 8 (thiết kế 10 phần, 06/12/2026). Bản cũ (các cặp Lam Sơn theo 12 chương cũ) đã bỏ. Toàn thư gọi Đinh Lễ là Lê Lễ, Lý Triện là Lê Triện, Nguyễn Xí là Lê Xí, Lưu Nhân Chú là Lê Nhân Chú. Dòng ghi chú nói rõ chỗ nào là ghi chép, chỗ nào là truyền thuyết, suy diễn hay hư cấu.
 
-### Giai đoạn 1: Chương 1–4 — Dựng cờ Lam Sơn & Những năm gian khổ
+### Chương 1–12 — Mười năm Lam Sơn
 
-#### 1. Lê Lợi ↔ Lê Lai *(Trục lời thề Lũng Nhai – chủ tướng & người cận vệ)*
+#### 1. Lê Lợi ↔ Lê Lai *(Trục lời thề – chủ tướng & người cận vệ)*
 
-##### Support C — Chương 1: Lời thề Lũng Nhai
-* **Bối cảnh:** Đêm sau hội thề, bên đống lửa nhỏ giữa rừng Lam Sơn.
-* **Lê Lai:** Rượu thề còn cay nơi đầu lưỡi, chủ tướng ạ.
-* **Lê Lai:** Tôi không biết nhiều chữ, chỉ biết đã thề thì sống chết cũng không đổi.
-* **Lê Lợi:** Lời thề không nằm ở chén rượu, mà ở những ngày khó khăn sắp tới.
-* **Lê Lợi:** Giặc đông, ta ít. Có lúc phải lùi, phải nhịn, phải chịu đói.
-* **Lê Lai:** Lùi thì lùi, đói thì đói. Miễn là ngọn cờ này còn đứng.
-* **Lê Lai:** Chủ tướng cứ đi phía trước. Mũi giáo nào nhắm vào ngài, tôi đỡ trước.
-* **Lê Lợi:** Ta không cần anh đỡ thay ta.
-* **Lê Lợi:** Ta cần anh sống, để cùng ta thấy ngày giặc rút khỏi đất này.
+##### Support C — Chương 1: Rượu thề
+* **Bối cảnh:** Đêm sau hội thề, bên đống lửa nhỏ giữa rừng.
+* **Lê Lai:** Tôi không biết nhiều chữ. Chỉ biết đã thề thì sống chết không đổi.
+* **Lê Lợi:** Lời thề không nằm ở chén rượu, mà ở những ngày đói sắp tới.
+* **Lê Lai:** Đói thì đói. Miễn là ngọn cờ còn đứng.
+* *(Ghi chú: hội thề Lũng Nhai theo các sách đời sau, là **truyền thuyết**.)*
 
-##### Support B — Chương 2: Nắm cơm trên núi Chí Linh
-* **Bối cảnh:** Trong hang đá trên núi Chí Linh, lương cạn, quân sĩ chia nhau từng nắm cơm.
-* **Lê Lợi:** Nắm cơm này anh ăn đi. Anh đứng gác từ chiều tới giờ.
-* **Lê Lai:** Chủ tướng chưa ăn, tôi sao nuốt được.
-* **Lê Lai:** Anh em ngoài kia đang nhìn ngài. Ngài còn đứng vững thì họ còn tin.
-* **Lê Lợi:** Vòng vây mỗi ngày một siết. Ta đếm được mấy lối ra, lối nào cũng có giặc chờ.
-* **Lê Lợi:** Nếu cứ thế này, cả nghĩa quân sẽ chết đói trên núi.
-* **Lê Lai:** Vậy thì phải có người đánh lạc hướng chúng.
-* **Lê Lai:** Một người mặc áo bào của ngài, xông ra cửa Đông, giặc sẽ dồn cả về đó.
-* **Lê Lợi:** Ta không cho phép. Đừng nhắc lại chuyện ấy nữa.
-* **Lê Lai:** Tôi nghe lệnh. Nhưng tôi vẫn nhớ lời thề ở Lũng Nhai.
+##### Support B — Chương 2: Nắm cơm
+* **Bối cảnh:** Năm 1418, trên núi, lương đã cạn.
+* **Lê Lợi:** Nắm cơm này anh ăn đi. Anh đứng gác từ chiều.
+* **Lê Lai:** Chủ tướng chưa ăn, tôi sao nuốt được. Anh em đang nhìn ngài.
+* **Lê Lợi:** Vậy chia đôi. Người đứng gác cũng là người giữ cờ.
+* *(Ghi chú: Toàn thư năm 1418 chép nghĩa quân trên núi Chí Linh hết lương.)*
 
-##### Support A — Chương 3: Hoàng bào nơi cửa Đông
-* **Bối cảnh:** Trước giờ phá vây, Lê Lai đã khoác áo bào, chờ ở cửa Đông của thung lũng.
+##### Support A — Chương 3: Áo bào
+* **Bối cảnh:** Trước giờ phá vây, Lê Lai đã khoác áo bào.
 * **Lê Lợi:** Anh cởi áo ấy ra. Ta sẽ tìm cách khác.
-* **Lê Lai:** Không còn cách khác nữa, chủ tướng biết rõ hơn ai hết.
-* **Lê Lai:** Lam Sơn có thể mất tôi. Nhưng không thể mất ngài.
-* **Lê Lợi:** Anh em kết nghĩa, sao ta có thể nhìn anh đi vào chỗ chết.
-* **Lê Lai:** Ngày giặc rút về nước, ngài nhớ rót cho tôi một chén rượu là đủ.
-* **Lê Lai:** Đi đi. Đừng ngoảnh lại, kẻo giặc nhận ra.
-* **Lê Lợi:** Ta thề với anh, ngọn cờ này sẽ không gãy.
-* **Lê Lợi:** Và chừng nào nước Nam còn, người đời còn nhớ tên Lê Lai.
-* *(Ghi chú: việc Lê Lai cứu chúa là **truyền thuyết**, Toàn thư không chép; Toàn thư chỉ xác nhận ông là công thần và có lời thề của Lê Lợi với con cháu ông.)*
+* **Lê Lai:** Không còn cách khác. Lam Sơn mất tôi thì được, mất ngài thì không.
+* **Lê Lợi:** Ngày giặc rút, ta rót cho anh chén rượu đầu.
+* *(Ghi chú: **truyền thuyết**; Toàn thư không chép chuyện Lê Lai cứu chúa.)*
 
-#### 2. Lê Lợi ↔ Nguyễn Trãi *(Trục mưu lược – lấy yếu chống mạnh)*
+#### 2. Lê Lợi ↔ Nguyễn Trãi *(Trục chủ tướng & mưu sĩ – lấy nhân nghĩa thắng hung tàn)*
 
-##### Support C — Chương 4: Bản đồ vẽ trên đất
-* **Bối cảnh:** Trong những ngày hòa hoãn, hai người ngồi bên một tấm bản đồ vẽ bằng que trên nền đất.
-* **Nguyễn Trãi:** Giặc giữ các thành lớn, ta giữ núi rừng. Đánh thẳng vào thành lúc này là tự sát.
-* **Lê Lợi:** Ta biết. Nhưng quân sĩ đã quá mệt với việc lùi.
-* **Lê Lợi:** Họ hỏi ta: chờ đến bao giờ?
-* **Nguyễn Trãi:** Chờ đến khi lòng dân ngả hẳn về ta, và lòng giặc bắt đầu chán chiến.
-* **Nguyễn Trãi:** Lấy yếu chống mạnh thì phải đánh vào chỗ hư. Lấy ít địch nhiều thì phải dùng phục binh.
-* **Lê Lợi:** Ông nói như thể đã thấy trước cả cuộc chiến.
-* **Nguyễn Trãi:** Tôi chỉ thấy một điều: giặc mạnh vì binh khí, ta mạnh vì lòng người.
-* **Lê Lợi:** Vậy hãy giúp ta giữ lấy lòng người ấy.
+##### Support C — Chương 4: Thư trên bè
+* **Bối cảnh:** Năm 1424, bên ngoài Trà Lân.
+* **Lê Lợi:** Ông viết thư cho giặc mà chữ nào cũng nhún nhường.
+* **Nguyễn Trãi:** Chữ nhún thì người đọc yên lòng. Người yên lòng thì không tiến quân.
+* **Lê Lợi:** Ta dùng gươm đã quen. Từ nay học dùng cả chữ.
 
-#### 3. Lê Lợi ↔ Lê Lễ *(Trục chủ tướng & viên tướng quen thắng)*
+##### Support B — Chương 7: Lầu Bồ Đề
+* **Bối cảnh:** Năm 1427, trên tầng hai lầu dinh Bồ Đề, đèn thắp suốt đêm.
+* **Lê Lợi:** Ông viết cả đêm. Thư nào cũng gửi vào thành, chưa thấy ai trả lời.
+* **Nguyễn Trãi:** Không trả lời không phải là không đọc. Mỗi lá thư làm thành ấy nặng thêm một chút.
+* *(Ghi chú: Toàn thư chép Nguyễn Trãi ngồi ở tầng hai lầu dinh Bồ Đề soạn thư từ.)*
 
-##### Support C — Chương 2: Năm người trên núi
-* **Bối cảnh:** Năm 1418, sau khi tên phản bội Ái dẫn giặc đánh úp, bắt mất gia thuộc của Lê Lợi. Trên núi Chí Linh chỉ còn vài người theo.
-* **Lê Lễ:** Quân sĩ bỏ đi gần hết. Gia quyến của chúa công cũng bị bắt.
-* **Lê Lợi:** Còn ngươi, Lê Náo, Lê Bí, Lê Xí, Lê Đạp. Năm người là đủ để giữ một ngọn lửa.
-* **Lê Lễ:** Lửa nhỏ quá thì gió thổi tắt.
-* **Lê Lợi:** Thì ta che gió. Ngươi đi tìm củi.
-* **Lê Lễ:** Tôi sẽ không bỏ núi này chừng nào chúa công còn ở đây.
-* *(Ghi chú: năm cái tên theo Toàn thư năm 1418.)*
----
+##### Support A — Chương 12: Để chúng về
+* **Bối cảnh:** Tháng 12 năm 1427, sau hội thề.
+* **Lê Lợi:** Tướng sĩ giận ta vì không giết quân Minh.
+* **Nguyễn Trãi:** Giận một lúc. Nếu giết, con cháu hai nước sẽ thù nhau trăm năm.
+* **Lê Lợi:** Ông viết một bài cáo đi. Cho thiên hạ biết ta đánh vì đâu, dừng vì đâu.
+* *(Ghi chú: Toàn thư chép vua dụ không giết kẻ đã hàng; Bình Ngô đại cáo soạn đầu năm 1428.)*
 
-### Giai đoạn 2: Chương 5–8 — Tiến vào Nghệ An & Mở rộng vùng giải phóng
+#### 3. Đinh Lễ ↔ Lý Triện *(Trục hai tiên phong)*
 
-#### 1. Lê Lợi ↔ Nguyễn Trãi *(Trục mưu lược – hư hư thực thực)*
+##### Support C — Chương 5: Hai trăm người
+* **Bối cảnh:** Năm 1425, trước cửa Tây Đô.
+* **Lý Triện:** Hai trăm người, hai con voi. Anh định đánh úp thành đá thật à?
+* **Đinh Lễ:** Thành đá không biết sợ, người giữ thành thì biết.
+* *(Ghi chú: Toàn thư chép Lê Lễ, Lê Triện cùng mấy tướng đem 200 quân, 2 voi đánh úp Tây Đô.)*
 
-##### Support B — Chương 5–8: Lửa trại bên sông Lam
-* **Bối cảnh:** Đêm trước trận Khả Lưu, những đống lửa trại trống cháy dọc bờ sông.
-* **Lê Lợi:** Giặc bên kia sông chắc đang đếm lửa của ta.
-* **Nguyễn Trãi:** Cứ để chúng đếm. Lửa càng nhiều, chúng càng tin ta còn ở đây.
-* **Nguyễn Trãi:** Trong khi đó, quân ta đã lặng lẽ xuống thuyền ở khúc sông phía trên.
-* **Lê Lợi:** Từ Chí Linh tới đây, ta đã mất quá nhiều người. Ta không muốn mất thêm vì một canh bạc.
-* **Nguyễn Trãi:** Đây không phải canh bạc. Là cái giá của những năm chờ đợi.
-* **Nguyễn Trãi:** Giặc đã quen thấy ta lùi. Đêm nay, chúng sẽ thấy ta tiến.
-* **Lê Lợi:** Ông có bao giờ sợ không?
-* **Nguyễn Trãi:** Có. Nhưng sợ thì phải tính kỹ hơn, chứ không phải đứng yên.
-* **Lê Lợi:** Được. Sáng mai, ta sẽ ăn sáng ở doanh trại của chúng.
+##### Support B — Chương 6: Cầu Tam La
+* **Bối cảnh:** Năm 1426, sau trận Tốt Động.
+* **Đinh Lễ:** Anh giả thua giống quá. Tôi đứng trong rừng còn tưởng anh chạy thật.
+* **Lý Triện:** Muốn giặc tin thì mình phải tin trước. Tôi chạy thật, chỉ là biết đường chạy.
 
-#### 2. Lê Sát ↔ Lưu Nhân Chú *(Trục mũi nhọn & lá chắn – tiến và giữ)*
+##### Support A — Chương 7: Cửa Bắc, cửa Nam
+* **Bối cảnh:** Năm 1427, vây Đông Quan, hai người giữ hai cửa đối nhau.
+* **Lý Triện:** Từ cửa Bắc tôi nhìn sang cửa Nam, thấy cờ anh là yên lòng.
+* **Đinh Lễ:** Thành vỡ ngày nào, ta gặp nhau giữa thành.
+* *(Ghi chú: Toàn thư chép tháng 2 năm 1427 Lê Triện tử trận ở Cảo Động; cùng năm Lê Lễ bị bắt ở My Động và bị giết. Hai người không thấy ngày thành mở.)*
 
-##### Support C — Chương 5–6: Ai đi trước, ai đứng sau
-* **Bối cảnh:** Sau trận Đa Căng, hai tướng tranh luận bên đồn gỗ vừa chiếm được.
-* **Lê Sát:** Nếu ông không chặn ở cửa sau lâu như thế, ta đã đuổi kịp bọn tàn quân.
-* **Lưu Nhân Chú:** Nếu tôi bỏ cửa sau, chúng đã vòng lại đánh vào lưng anh.
-* **Lê Sát:** Đánh trận phải nhanh. Chậm một khắc là địch kịp hoàn hồn.
-* **Lưu Nhân Chú:** Nhanh mà không có người giữ đường lui thì gọi là liều.
-* **Lê Sát:** Hừ, ông lúc nào cũng nói chuyện đường lui.
-* **Lưu Nhân Chú:** Vì tôi muốn anh còn sống để đánh trận sau.
-* **Lê Sát:** ...Lần sau, ông giữ cửa. Ta mở đường.
-* **Lưu Nhân Chú:** Thế là hợp lý.
+#### 4. Lê Lợi ↔ Đinh Lễ *(Trục chủ tướng & viên tướng quen thắng)*
 
-##### Support B — Chương 7–8: Ba đạo quân, một con đèo
-* **Bối cảnh:** Đêm trước khi chia quân ra Bắc, hai người được giao cùng một đạo, phải vượt đèo hẹp.
-* **Lưu Nhân Chú:** Con đèo này chỉ đủ cho hai người đi song song. Một toán phục binh là đủ chặn cả đạo quân.
-* **Lê Sát:** Vậy ta sẽ đi trước, dọn sạch phục binh trước khi chúng kịp giăng bẫy.
-* **Lưu Nhân Chú:** Và tôi sẽ giữ miệng đèo cho tới khi đội cuối cùng qua hết.
-* **Lê Sát:** Lần ở Đa Căng, ta đã nói nặng lời với ông.
-* **Lê Sát:** Sau này nghĩ lại, nếu không có ông giữ cửa, có khi ta đã nằm lại đó.
-* **Lưu Nhân Chú:** Tôi cũng học được từ anh: có lúc chậm một khắc là mất cả trận.
-* **Lê Sát:** Vậy là ta hòa.
-* **Lưu Nhân Chú:** Vượt đèo xong, tôi mời anh bát rượu.
+##### Support C — Chương 3: Cháu
+* **Bối cảnh:** Năm 1418, trên núi Chí Linh.
+* **Đinh Lễ:** Cậu, cháu theo cậu từ ngày dựng cờ. Có nhịn đói cũng không về.
+* **Lê Lợi:** Ở trận thì gọi ta là chủ tướng. Ở đây thì cứ gọi cậu.
+* *(Ghi chú: Toàn thư chép Lê Lễ là cháu gọi vua bằng cậu, có mặt cùng vua trên núi năm 1418.)*
 
-#### 3. Trần Nguyên Hãn ↔ Nguyễn Trãi *(Trục công thành & tâm công – đánh vào tường hay đánh vào lòng)*
+##### Support B — Chương 5: Thắng mãi
+* **Bối cảnh:** Năm 1425, sau khi cướp thuyền lương ở Diễn Châu.
+* **Đinh Lễ:** Đánh đâu thắng đó. Quân Minh nghe tên cháu là lui.
+* **Lê Lợi:** Đừng khinh địch. Người thắng mãi dễ quên đường lui.
 
-##### Support C — Chương 7–8: Cổng thành Thuận Hóa
-* **Bối cảnh:** Ngoài thành Thuận Hóa, Trần Nguyên Hãn chuẩn bị chiếc gỗ phá cổng thì nhận thư của Nguyễn Trãi.
-* **Trần Nguyên Hãn:** Thư của ông bảo ta đợi thêm hai ngày. Hai ngày là đủ để giặc gia cố cổng.
-* **Nguyễn Trãi:** Hai ngày cũng là đủ để quân trong thành đọc lá thư dụ hàng.
-* **Trần Nguyên Hãn:** Một lá thư thì làm được gì trước tường cao hào sâu?
-* **Nguyễn Trãi:** Tường cao là để giữ người bên trong. Nếu người bên trong không còn muốn giữ, tường cũng vô dụng.
-* **Trần Nguyên Hãn:** Ta là người cầm quân. Ta tin vào gỗ phá cổng hơn vào lời lẽ.
-* **Nguyễn Trãi:** Tôi không bảo tướng quân bỏ gỗ phá cổng.
-* **Nguyễn Trãi:** Chỉ xin tướng quân để nó đứng đó, cho quân trong thành nhìn thấy, trong khi họ đọc thư.
-* **Trần Nguyên Hãn:** ...Được. Hai ngày. Sang ngày thứ ba, ta phá cổng.
+##### Support A — Chương 7: Trăm trận
+* **Bối cảnh:** Năm 1427, ở dinh Bồ Đề.
+* **Lê Lợi:** Ai cũng khen cháu giỏi. Nhưng trăm trận đánh được cả trăm không phải là điều hay cả đâu.
+* **Đinh Lễ:** Cháu nhớ. Lần sau cháu mang thêm quân.
+* *(Ghi chú: câu "trăm trận đánh được cả trăm không phải là điều hay cả đâu" Toàn thư chép là lời vua nói về Lê Lễ sau Tốt Động, khi kể cái chết của ông ở My Động năm 1427.)*
 
-#### 4. Lê Lợi ↔ Lê Lễ *(tiếp theo)*
+#### 5. Lê Sát ↔ Lê Nhân Chú *(Trục mũi nhọn & lá chắn)*
 
-##### Support B — Chương 8: Tinh binh theo sau
-* **Bối cảnh:** Tháng 8 năm 1426, Lê Lễ và Lê Xí được giao đem tinh binh theo sau hai đạo quân ra Bắc.
-* **Lê Lễ:** Hai đạo đi trước được đánh. Tôi đi sau, chỉ được nhìn.
-* **Lê Lợi:** Đạo đi sau là đạo cứu những đạo đi trước khi họ vấp. Ta giao nó cho người ta tin nhất.
-* **Lê Lễ:** Chúa công khen tôi để tôi chịu đi sau.
-* **Lê Lợi:** Ta khen để ngươi biết ngươi giỏi. Còn ngươi chịu đi sau là để ngươi biết ngươi chưa thắng hết thiên hạ.
-* **Lê Lễ:** Tôi nhớ lời ấy.
----
+##### Support C — Chương 9: Hai vách núi
+* **Bối cảnh:** Năm 1427, đêm trước khi Liễu Thăng vào Chi Lăng.
+* **Lê Sát:** Anh giữ vách đông, tôi giữ vách tây. Nghe hiệu thì cùng xuống.
+* **Lê Nhân Chú:** Anh xuống trước thì giặc quay về phía anh. Tôi xuống sau, đánh vào lưng.
 
-### Giai đoạn 3: Chương 9–12 — Tốt Động, Chi Lăng & Bình Ngô
+##### Support B — Chương 11: Mưa
+* **Bối cảnh:** Năm 1427, ngoài lũy Xương Giang, mưa không dứt.
+* **Lê Nhân Chú:** Trận này không cần xông. Mưa đánh thay ta rồi.
+* **Lê Sát:** Mưa tạnh thì chúng liều. Lúc ấy mới là trận.
+* *(Ghi chú: về sau, thời Thái Tông, Lê Sát làm phụ chính và ép Lê Nhân Chú tự tử năm 1433; Lê Sát cũng bị giết năm 1437. Lời thoại chỉ nói về thời chiến.)*
 
-#### 1. Trần Nguyên Hãn ↔ Nguyễn Trãi *(Trục công thành & tâm công – vây Đông Quan)*
+#### 6. Trần Nguyên Hãn ↔ Nguyễn Trãi *(Trục đánh vào thành & đánh vào lòng)*
 
-##### Support B — Chương 9–10: Những lá thư bay vào thành
-* **Bối cảnh:** Ngoài thành Đông Quan, một thành vệ tinh vừa mở cổng hàng sau lá thư của Nguyễn Trãi.
-* **Trần Nguyên Hãn:** Ta đã đứng ngoài cổng ấy với gỗ phá thành suốt ba ngày, rồi họ tự mở cổng.
-* **Trần Nguyên Hãn:** Không mất một mũi tên.
-* **Nguyễn Trãi:** Họ mở cổng vì nhìn thấy gỗ phá thành của tướng quân, chứ không chỉ vì lá thư.
-* **Nguyễn Trãi:** Thư và gỗ, thiếu một thứ thì cũng không xong.
-* **Trần Nguyên Hãn:** Ông khéo nói. Nhưng ta thừa nhận, ta đã coi nhẹ ngòi bút.
-* **Nguyễn Trãi:** Còn tôi thì không dám coi nhẹ những người đứng dưới chân thành, đội tên đạn.
-* **Trần Nguyên Hãn:** Thành Đông Quan lớn hơn nhiều. Ông định viết bao nhiêu lá thư?
-* **Nguyễn Trãi:** Bao nhiêu cũng được, miễn là tướng quân giữ vòng vây cho đủ chặt.
+##### Support C — Chương 4: Dòng dõi
+* **Bối cảnh:** Năm 1424, sau khi Trà Lân hàng.
+* **Trần Nguyên Hãn:** Ông nội tôi là Trần Nguyên Đán, cũng là ông ngoại của ông. Hai ta đều là con cháu triều cũ.
+* **Nguyễn Trãi:** Triều cũ đã mất. Việc của ta là đất nước, không phải dòng họ.
+* *(Ghi chú: theo các sách đời sau, Trần Nguyên Hãn là cháu nội, Nguyễn Trãi là cháu ngoại Tư đồ Trần Nguyên Đán (dòng dõi Trần Quang Khải), nên hai người là anh em họ; Toàn thư không chép rõ.)*
 
-##### Support A — Chương 10–11: Hạ thành không đổ máu
-* **Bối cảnh:** Tin viện binh lớn đang tới biên giới; hai người bàn cách giữ vòng vây mà vẫn chặn được viện binh.
-* **Trần Nguyên Hãn:** Nếu ta rút quân vây để chặn viện binh, thành Đông Quan sẽ thở lại.
-* **Nguyễn Trãi:** Còn nếu không rút, ta sẽ bị đánh từ hai phía.
-* **Nguyễn Trãi:** Tướng quân hãy giữ vòng vây bằng một nửa quân, nhưng làm như vẫn đủ cả.
-* **Trần Nguyên Hãn:** Cờ nhiều, trống nhiều, lửa nhiều. Ông dạy ta kế ấy từ bên sông Lam rồi.
-* **Nguyễn Trãi:** Còn tôi sẽ viết thư cho quân trong thành: viện binh của chúng sẽ không bao giờ tới.
-* **Trần Nguyên Hãn:** Và phải làm cho lời ấy thành thật, ở ải Chi Lăng.
-* **Trần Nguyên Hãn:** Ngày trước ta nghĩ ông chỉ là người cầm bút. Giờ ta biết ông cầm cả trận đánh trong tay.
-* **Nguyễn Trãi:** Ngòi bút và mũi giáo, rốt cuộc cũng chỉ để giữ một thứ: bình yên cho dân.
+##### Support B — Chương 7: Thuyền và thư
+* **Bối cảnh:** Năm 1427, bến sông trước Đông Quan.
+* **Trần Nguyên Hãn:** Tôi giữ mặt sông. Không thuyền nào ra vào được.
+* **Nguyễn Trãi:** Anh khóa đường thuyền, tôi mở đường thư. Thành ấy sẽ chọn lối nào ít đau hơn.
 
-#### 2. Lê Sát ↔ Lưu Nhân Chú *(Trục mũi nhọn & lá chắn – chặn đầu khóa đuôi)*
+##### Support A — Chương 12: Sau chiến tranh
+* **Bối cảnh:** Năm 1427, nhìn đoàn thuyền Minh đi xa.
+* **Trần Nguyên Hãn:** Đánh xong rồi. Tôi chỉ mong về quê, làm ruộng.
+* **Nguyễn Trãi:** Tôi cũng mong thế. Nhưng người làm quan sau chiến tranh khó hơn người cầm giáo.
+* *(Ghi chú: năm 1429 Trần Nguyên Hãn bị nghi, tự trầm; năm 1442 Nguyễn Trãi bị án Lệ Chi viên. Lời thoại không nói trước các việc này.)*
 
-##### Support A — Chương 11: Ải Chi Lăng
-* **Bối cảnh:** Trên vách đá ải Chi Lăng, chờ đoàn viện binh địch tiến vào lòng ải.
-* **Lê Sát:** Lần này ông chặn đầu, ta khóa đuôi. Ngược với thói quen của cả hai.
-* **Lưu Nhân Chú:** Chủ tướng bảo, ai giữ chặt nhất thì đứng đầu ải, ai đánh nhanh nhất thì đứng cuối.
-* **Lưu Nhân Chú:** Khi đuôi đã khóa, giặc sẽ dồn hết lên đầu ải, tức là dồn hết vào tôi.
-* **Lê Sát:** Vậy ta sẽ khóa đuôi thật nhanh, rồi đánh dồn lên, đừng để ông phải chống một mình lâu.
-* **Lưu Nhân Chú:** Nhớ hồi ở Đa Căng không? Anh còn chê tôi chỉ biết nghĩ đường lui.
-* **Lê Sát:** Hôm nay không ai có đường lui cả. Cả ta lẫn giặc.
-* **Lưu Nhân Chú:** Thế thì cùng đứng vững tới cuối trận.
-* **Lê Sát:** Xong trận này, bát rượu ông còn nợ ta ở con đèo năm trước, ta đòi đủ.
-* **Lưu Nhân Chú:** Tôi mời cả vò.
+#### 7. Nguyễn Xí ↔ Đinh Lễ *(Trục hai người cưỡi chung voi)*
 
-#### 3. Lê Lợi ↔ Nguyễn Trãi *(Trục mưu lược – nhân nghĩa & bình yên)*
+##### Support C — Chương 3: Người trẻ
+* **Bối cảnh:** Năm 1418, trên núi.
+* **Đinh Lễ:** Cậu còn trẻ quá. Sợ không?
+* **Nguyễn Xí:** Sợ đói hơn sợ giặc.
+* *(Ghi chú: Toàn thư chép Lê Xí cùng Lê Lễ ở bên vua trên núi năm 1418.)*
 
-##### Support A — Chương 11–12: Mở đường cho giặc về nước
-* **Bối cảnh:** Sau Chi Lăng – Xương Giang, các tướng muốn đánh thẳng vào thành Đông Quan để trả thù.
-* **Lê Lợi:** Các tướng đều xin đánh thành. Mười năm máu xương, ai cũng muốn trả.
-* **Nguyễn Trãi:** Đánh thì thắng được. Nhưng mỗi trận đánh lại thêm những người mẹ mất con, cả bên ta lẫn bên kia.
-* **Nguyễn Trãi:** Cho họ đường về, để hai nước dứt mối binh đao, đó mới là thắng lâu dài.
-* **Lê Lợi:** Ông có nghĩ ta yếu lòng không, khi tha cho kẻ đã giết bao anh em ta?
-* **Nguyễn Trãi:** Lấy đại nghĩa thắng hung tàn, lấy chí nhân thay cường bạo. Đó không phải yếu lòng.
-* **Lê Lợi:** Lê Lai đã chết để ta sống tới hôm nay. Ta muốn những người còn sống không phải chết thêm nữa.
-* **Nguyễn Trãi:** Vậy xin chủ tướng cho tôi soạn một bài cáo, để đời sau biết vì sao ta đánh và vì sao ta dừng.
-* **Lê Lợi:** Hãy viết đi. Và nhớ viết tên những người đã ngã xuống.
+##### Support B — Chương 6: Phục binh
+* **Bối cảnh:** Năm 1426, sau Tốt Động.
+* **Nguyễn Xí:** Nằm im nghe súng nổ sau lưng, khó hơn xông trận.
+* **Đinh Lễ:** Thế mới thắng. Lần sau nếu ta phải xông, cậu đi cùng ta.
 
-#### 4. Lê Lợi ↔ Lê Lễ *(tiếp theo)*
-
-##### Support A — Chương 9: Sau Tốt Động
-* **Bối cảnh:** Cuối năm 1426, sau trận Tốt Động – Chúc Động, cả doanh trại khen Lê Lễ.
-* **Lê Lễ:** Trần Hiệp, Lý Lượng đều bị chém. Năm vạn quân giặc. Chúa công thấy chưa?
-* **Lê Lợi:** Ta thấy. Ta cũng thấy ngươi bắt đầu tin mình không thể thua.
-* **Lê Lễ:** Tôi đã thắng mỗi trận ra quân.
-* **Lê Lợi:** Trăm trận đánh được cả trăm không phải điều hay cả đâu. Kẻ quen thắng sẽ có ngày khinh địch.
-* **Lê Lễ:** Tôi sẽ nhớ. Nhưng hôm nay cho tôi vui một chút.
-* **Lê Lợi:** Vui đi. Rồi ngày mai lại sợ như ngày trên núi.
-* *(Ghi chú: câu “trăm trận đánh được cả trăm không phải là điều hay” theo lời Lê Lợi được Toàn thư chép khi kể cái chết của Lê Lễ ở My Động, đầu năm 1427.)*
----
+##### Support A — Chương 7: My Động
+* **Bối cảnh:** Năm 1427, trước lúc ra đánh quân Vương Thông.
+* **Đinh Lễ:** Năm trăm Thiết đột, hai con voi. Đủ rồi.
+* **Nguyễn Xí:** Đủ để đuổi. Không đủ nếu chúng quay lại.
+* **Đinh Lễ:** Thì cậu chạy về báo chủ tướng.
+* *(Ghi chú: Toàn thư chép Lê Lễ, Lê Xí đem hơn 500 Thiết đột đuổi giặc tới My Động; voi sa lầy, cả hai bị bắt; Lễ bị giết, Xí sau trốn về, vua kêu "Sống lại". Đoạn thoại trước trận là viết thêm.)*
 
 ## Phần X: Nhà Tây Sơn (Cuối thế kỷ XVIII)
 

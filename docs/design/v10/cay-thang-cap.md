@@ -174,8 +174,9 @@ Mỗi lớp nhân vật cơ bản (Tier 1) có **2 nhánh lựa chọn thăng c�
 | **Lê Lai** *(truyền thuyết, ghi nhãn)* | Tướng Hộ Vệ (Jagen) | Thuẫn Binh | **Cấm Vệ Quân** *(Kiếm/Thương; giữ Hộ Giá)* | Thiết Giáp Tướng Quân | **Trung Túc Vương** |
 | **Trần Nguyên Hãn** *(gia nhập Ch.4, từ Phần 7)* | Tướng Kỵ (Legacy Paladin) | Khinh Kỵ | **Thiết Kỵ Xung Phong** *(Thương/Kiếm)* | Đô Đốc Thủy Sư | **Tả Tướng Quốc** |
 | **Nguyễn Xí** | Tướng Cảm Tử (Berserker) | Sơn Cước | **Mãnh Tướng Sơn Lâm** *(Rìu)* | Quản Tượng | **Cương Quốc Công** |
-| **Đinh Lễ & Lý Triện** | Tiên Phong (Twin Vanguards) | Thương Binh | **Thần Thương Tướng** *(Thương)* | Thiết Kỵ Xung Phong | — |
+| **Đinh Lễ & Lý Triện** *(✎ Ch.3–7; cùng nhánh: Lê Nhân Chú)* | Tiên Phong (Twin Vanguards) | Thương Binh | **Thần Thương Tướng** *(Thương)* | Thiết Kỵ Xung Phong | — |
 | **Phạm Văn Xảo** | Tướng Chặn Viện (Sniper) | Cung Thủ | **Thần Tiễn Thủ** *(Cung)* | Nỏ Liên Châu Vệ | **Đại Tư Mã** |
+| ✎ **Lê Sát** *(Ch.9, 11; thêm 06/12/2026)* | Tướng Phục Binh | Kiếm Sĩ | **Cấm Vệ Quân** *(Kiếm/Thương)* | Kiếm Thánh / Đao Vương | — |
 
 ---
 

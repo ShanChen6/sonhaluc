@@ -131,7 +131,7 @@ test("rewardsFor: thưởng chương và thưởng của nhiệm vụ đã đạ
 test("Phần 3 Lê Hoàn: 11 chương, nhân vật chính có mặt và phải bảo vệ", () => {
   assert.deepEqual(
     PARTS.map((p) => p.hero),
-    ["ngo-quyen", "dinh-bo-linh", "le-hoan", "ly-cong-uan", "ly-thuong-kiet", "tran-hung-dao", "tran-khat-chan"],
+    ["ngo-quyen", "dinh-bo-linh", "le-hoan", "ly-cong-uan", "ly-thuong-kiet", "tran-hung-dao", "tran-khat-chan", "le-loi"],
   );
   const p3 = CHAPTERS.filter((c) => c.part === 3);
   assert.equal(p3.length, 11);
@@ -231,4 +231,15 @@ test("Phần 7 Trần Khát Chân: 10 chương; Nguyên Trừng chỉ Ch.5–7; 
     assert.ok(han?.isProtected && han.transient, `${id}: Nguyên Hãn`);
   }
   assert.ok(partSealed(7, Object.fromEntries(p7.map((c) => [c.id, {}]))));
+});
+
+test("Phần 8 Lê Lợi & Nguyễn Trãi: 12 chương; Lý Triện, Đinh Lễ không có mặt sau năm 1427", () => {
+  const p8 = chaptersOf(8);
+  assert.equal(p8.length, 12);
+  for (const c of p8) assert.ok(loadChapter(c.id).initial().units.some((u) => u.faction === "player" && u.isProtected), `${c.id}: cần người phải bảo vệ`);
+  const has = (id: string) => p8.filter((c) => c.player.some((p) => p.id === id)).map((c) => c.number);
+  assert.deepEqual(has("ly-trien"), [5, 6, 7]);
+  assert.deepEqual(has("dinh-le"), [3, 5, 6, 7]);
+  assert.deepEqual(has("le-loi"), [1, 2, 3, 4, 5, 7, 12], "Lê Lợi không ở Tốt Động, Chi Lăng, Lê Hoa, Xương Giang");
+  assert.ok(partSealed(8, Object.fromEntries(p8.map((c) => [c.id, {}]))));
 });

@@ -1,0 +1,371 @@
+{
+  "id": "p8-ch02",
+  "part": 8,
+  "stage": 1,
+  "number": 2,
+  "title": "Mai Phục Mường Một (1418)",
+  "context": "Tháng 9 năm 1418 Tổng binh nhà Minh Lý Bân đem quân tới đánh; Lê Lợi đặt phục binh ở Mường Một, dùng tên thuốc độc bắn, giặc chết và bị thương quá nửa, Lý Bân thua rút về (Toàn thư). GDD tả đoàn thuyền lương trên sông; Toàn thư chép trận trên đường núi, nên game dựng hẻm núi. Đá lăn chặn hẻm và xe lương là chi tiết của game.",
+  "seed": 8102,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "M": "mountain",
+      "f": "forest",
+      "=": "road"
+    },
+    "rows": [
+      "MMMMMMMMMMMMMMMMMMMMMM",
+      "MMffMMMffffMMMffMMMffM",
+      "Mf..ff..f..f..ff..f..M",
+      "=========.....========",
+      "......=========.......",
+      "Mf..ff..f..f..ff..f..M",
+      "MMffMMMffffMMMffMMMffM",
+      "MMMMMMMMMMMMMMMMMMMMMM",
+      "MMMMMMMMMMMMMMMMMMMMMM",
+      "MMMMMMMMMMMMMMMMMMMMMM"
+    ]
+  },
+  "areas": {
+    "cuoi": {
+      "tiles": [
+        [
+          21,
+          3
+        ],
+        [
+          21,
+          4
+        ]
+      ]
+    },
+    "vach": {
+      "tiles": [
+        [
+          20,
+          2
+        ],
+        [
+          19,
+          5
+        ]
+      ]
+    },
+    "ra": {
+      "rect": [
+        0,
+        3,
+        0,
+        4
+      ]
+    }
+  },
+  "turnLimit": 8,
+  "startingSupply": 50,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "le-loi",
+      "unitId": "le-loi",
+      "at": [
+        10,
+        1
+      ]
+    },
+    {
+      "id": "le-lai",
+      "unitId": "le-lai",
+      "at": [
+        11,
+        2
+      ]
+    },
+    {
+      "id": "nq-1",
+      "unitId": "nghia-quan-lam-son",
+      "at": [
+        3,
+        1
+      ]
+    },
+    {
+      "id": "nq-2",
+      "unitId": "nghia-quan-lam-son",
+      "at": [
+        8,
+        6
+      ]
+    },
+    {
+      "id": "cung-1",
+      "unitId": "cung-thu-lam-son",
+      "at": [
+        7,
+        2
+      ]
+    },
+    {
+      "id": "cung-2",
+      "unitId": "cung-thu-lam-son",
+      "at": [
+        14,
+        5
+      ]
+    },
+    {
+      "id": "cung-3",
+      "unitId": "cung-thu-lam-son",
+      "at": [
+        19,
+        6
+      ]
+    },
+    {
+      "id": "nq-3",
+      "unitId": "nghia-quan-lam-son",
+      "at": [
+        16,
+        1
+      ]
+    },
+    {
+      "id": "cung-4",
+      "unitId": "cung-thu-lam-son",
+      "at": [
+        4,
+        5
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "ly-ban",
+      "unitId": "ly-ban",
+      "at": [
+        20,
+        3
+      ],
+      "behavior": "march",
+      "goalArea": "ra",
+      "isBoss": true,
+      "onZeroHp": "retreat"
+    },
+    {
+      "id": "xe-1",
+      "unitId": "xe-luong-minh",
+      "at": [
+        18,
+        4
+      ],
+      "behavior": "march",
+      "goalArea": "ra",
+      "tag": "luong"
+    },
+    {
+      "id": "xe-2",
+      "unitId": "xe-luong-minh",
+      "at": [
+        16,
+        4
+      ],
+      "behavior": "march",
+      "goalArea": "ra",
+      "tag": "luong"
+    },
+    {
+      "id": "xe-3",
+      "unitId": "xe-luong-minh",
+      "at": [
+        14,
+        4
+      ],
+      "behavior": "march",
+      "goalArea": "ra",
+      "tag": "luong"
+    },
+    {
+      "id": "xe-4",
+      "unitId": "xe-luong-minh",
+      "at": [
+        21,
+        4
+      ],
+      "behavior": "march",
+      "goalArea": "ra",
+      "tag": "luong"
+    },
+    {
+      "id": "lm-1",
+      "unitId": "linh-minh",
+      "at": [
+        19,
+        4
+      ],
+      "behavior": "march",
+      "goalArea": "ra"
+    },
+    {
+      "id": "lm-2",
+      "unitId": "linh-minh",
+      "at": [
+        17,
+        3
+      ],
+      "behavior": "march",
+      "goalArea": "ra"
+    },
+    {
+      "id": "lm-3",
+      "unitId": "linh-minh",
+      "at": [
+        15,
+        3
+      ],
+      "behavior": "march",
+      "goalArea": "ra"
+    },
+    {
+      "id": "no-1",
+      "unitId": "no-minh",
+      "at": [
+        20,
+        4
+      ],
+      "behavior": "march",
+      "goalArea": "ra"
+    },
+    {
+      "id": "ky-1",
+      "unitId": "ky-minh",
+      "at": [
+        13,
+        4
+      ],
+      "behavior": "march",
+      "goalArea": "ra"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "da",
+      "trigger": {
+        "reached": "vach"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "cuoi",
+          "terrain": "cliff"
+        },
+        {
+          "type": "notice",
+          "text": "Đá lăn từ vách núi chặn đường lui của quân Minh!"
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "ly-ban",
+            "lm-1",
+            "lm-2",
+            "lm-3",
+            "no-1",
+            "ky-1"
+          ],
+          "behavior": "charge"
+        }
+      ]
+    },
+    {
+      "id": "mai-phuc",
+      "trigger": {
+        "turn": 1,
+        "phase": "player"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p8-ch02-mai-phuc"
+        }
+      ]
+    }
+  ],
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Đánh tan đoàn quân Lý Bân trong 8 lượt: hạ hoặc đuổi Lý Bân",
+      "condition": {
+        "type": "defeat-unit",
+        "unitId": "ly-ban"
+      }
+    },
+    "secondary": [
+      {
+        "id": "luong",
+        "text": "Thu cả 4 xe lương",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "down:luong",
+          "value": 4
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "chan",
+        "text": "Lăn đá chặn đường lui (cho quân ta lên mỏm đá ở đầu hẻm phía đông)",
+        "condition": {
+          "type": "area-reached",
+          "area": "vach"
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không ai gục, xong trong 6 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 6
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "chien-ma-lenh": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Quân Lý Bân đi qua hẻm núi từ đông sang tây. Cung nỏ đứng trong rừng hai bên vách bắn xuống.",
+    "Cho một người lên mỏm đá ở đầu hẻm phía đông (ô cột 20 hàng 3, hoặc cột 19 hàng 6) thì đá lăn chặn đường lui: quân Minh quay ra đánh. Xe lương về 0 HP là quân ta thu được."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "le-loi",
+      "le-lai"
+    ]
+  },
+  "dialogues": {
+    "pre": "p8-ch02-pre",
+    "post": "p8-ch02-post"
+  }
+}

@@ -1,0 +1,471 @@
+{
+  "id": "p8-ch06",
+  "part": 8,
+  "stage": 3,
+  "number": 6,
+  "title": "Tốt Động – Chúc Động (1426)",
+  "context": "Tháng 10 năm 1426 Vương Thông đem hơn 10 vạn quân chia ba đường. Lê Triện (Lý Triện) phục ở Cổ Lãm, giả thua nhử giặc qua cầu Tam La, nơi \"ruộng nước, bùn lầy\", giặc sa lầy; Lê Lễ (Đinh Lễ) đem 3000 quân, 2 voi hội ở Cao Bộ, bắt được gián điệp biết giặc định đặt súng sau lưng ta, ra lệnh nghe súng vẫn nằm im; phục binh ba mặt ở Tốt Động, Chúc Động chém thượng thư Trần Hiệp, nội quan Lý Lượng (Toàn thư). Lê Lợi lúc ấy không ở đây. Nguyễn Xí có mặt là suy diễn; mưa to trong GDD không có trong sử nên game dùng bùn ruộng.",
+  "seed": 8106,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "f": "forest",
+      "h": "hill",
+      "=": "road",
+      "R": "river",
+      "B": "bridge",
+      "w": "shallow-water",
+      "v": "village"
+    },
+    "rows": [
+      "ff...=.........=.....ff.",
+      "f....=.........=......f.",
+      ".....=....h....=........",
+      "RRRRRBRRRRRRRRRBRRRRRRRR",
+      "....w=.........=w.......",
+      "ff.......=====.......fff",
+      "ffff...............fffff",
+      "ffff.......v.......fffff",
+      "fff.................ffff",
+      "ff.......ffff.......ffff",
+      "f.......fffff........ff.",
+      "......vv.......vv......."
+    ]
+  },
+  "areas": {
+    "tam-la": {
+      "rect": [
+        4,
+        4,
+        18,
+        8
+      ]
+    },
+    "thoat-nam": {
+      "rect": [
+        0,
+        11,
+        1,
+        11
+      ]
+    },
+    "tot-dong": {
+      "rect": [
+        0,
+        5,
+        4,
+        10
+      ]
+    },
+    "chuc-dong": {
+      "rect": [
+        19,
+        5,
+        23,
+        10
+      ]
+    }
+  },
+  "turnLimit": 12,
+  "startingSupply": 60,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "dinh-le",
+      "unitId": "dinh-le",
+      "at": [
+        1,
+        7
+      ]
+    },
+    {
+      "id": "ly-trien",
+      "unitId": "ly-trien",
+      "at": [
+        2,
+        8
+      ]
+    },
+    {
+      "id": "cung-1",
+      "unitId": "cung-thu-lam-son",
+      "at": [
+        3,
+        6
+      ]
+    },
+    {
+      "id": "nq-1",
+      "unitId": "nghia-quan-lam-son",
+      "at": [
+        0,
+        9
+      ]
+    },
+    {
+      "id": "voi-1",
+      "unitId": "voi-lam-son",
+      "at": [
+        1,
+        6
+      ]
+    },
+    {
+      "id": "nguyen-xi",
+      "unitId": "nguyen-xi",
+      "at": [
+        20,
+        7
+      ]
+    },
+    {
+      "id": "nq-2",
+      "unitId": "nghia-quan-lam-son",
+      "at": [
+        21,
+        8
+      ]
+    },
+    {
+      "id": "td-1",
+      "unitId": "thiet-dot-lam-son",
+      "at": [
+        22,
+        6
+      ]
+    },
+    {
+      "id": "hoa-1",
+      "unitId": "hoa-thu-lam-son",
+      "at": [
+        20,
+        9
+      ]
+    },
+    {
+      "id": "cung-2",
+      "unitId": "cung-thu-lam-son",
+      "at": [
+        21,
+        6
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "vuong-thong",
+      "unitId": "vuong-thong",
+      "at": [
+        10,
+        0
+      ],
+      "behavior": "charge",
+      "isBoss": true,
+      "onZeroHp": "retreat",
+      "tag": "minh"
+    },
+    {
+      "id": "tran-hiep",
+      "unitId": "tran-hiep",
+      "at": [
+        5,
+        1
+      ],
+      "behavior": "charge",
+      "tag": "minh"
+    },
+    {
+      "id": "ly-luong",
+      "unitId": "ly-luong",
+      "at": [
+        15,
+        1
+      ],
+      "behavior": "charge",
+      "tag": "minh"
+    },
+    {
+      "id": "tt-1",
+      "unitId": "linh-minh",
+      "at": [
+        4,
+        2
+      ],
+      "behavior": "charge",
+      "tag": "minh"
+    },
+    {
+      "id": "tt-2",
+      "unitId": "linh-minh",
+      "at": [
+        6,
+        2
+      ],
+      "behavior": "charge",
+      "tag": "minh"
+    },
+    {
+      "id": "tt-3",
+      "unitId": "linh-minh",
+      "at": [
+        14,
+        2
+      ],
+      "behavior": "charge",
+      "tag": "minh"
+    },
+    {
+      "id": "tt-4",
+      "unitId": "linh-minh",
+      "at": [
+        16,
+        2
+      ],
+      "behavior": "charge",
+      "tag": "minh"
+    },
+    {
+      "id": "tt-5",
+      "unitId": "no-minh",
+      "at": [
+        8,
+        1
+      ],
+      "behavior": "in-range",
+      "tag": "minh"
+    },
+    {
+      "id": "tt-6",
+      "unitId": "no-minh",
+      "at": [
+        12,
+        1
+      ],
+      "behavior": "in-range",
+      "tag": "minh"
+    },
+    {
+      "id": "tt-7",
+      "unitId": "ky-minh",
+      "at": [
+        9,
+        0
+      ],
+      "behavior": "charge",
+      "tag": "minh"
+    },
+    {
+      "id": "tt-8",
+      "unitId": "ky-minh",
+      "at": [
+        11,
+        0
+      ],
+      "behavior": "charge",
+      "tag": "minh"
+    },
+    {
+      "id": "gian-diep",
+      "unitId": "gian-diep-minh",
+      "at": [
+        11,
+        10
+      ],
+      "behavior": "flee",
+      "goalArea": "thoat-nam",
+      "tag": "gian"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 3,
+      "units": [
+        {
+          "id": "tt-9",
+          "unitId": "sung-minh",
+          "at": [
+            3,
+            0
+          ],
+          "behavior": "in-range",
+          "tag": "minh"
+        },
+        {
+          "id": "tt-10",
+          "unitId": "sung-minh",
+          "at": [
+            17,
+            0
+          ],
+          "behavior": "in-range",
+          "tag": "minh"
+        },
+        {
+          "id": "tt-11",
+          "unitId": "linh-minh",
+          "at": [
+            0,
+            1
+          ],
+          "behavior": "charge",
+          "tag": "minh"
+        },
+        {
+          "id": "tt-12",
+          "unitId": "linh-minh",
+          "at": [
+            23,
+            1
+          ],
+          "behavior": "charge",
+          "tag": "minh"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "bun",
+      "trigger": {
+        "turn": 2,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "tam-la",
+          "terrain": "swamp"
+        },
+        {
+          "type": "scene",
+          "id": "p8-ch06-bun"
+        }
+      ]
+    },
+    {
+      "id": "diep",
+      "trigger": {
+        "defeated": "gian-diep"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p8-ch06-gian-diep"
+        }
+      ]
+    },
+    {
+      "id": "sung",
+      "trigger": {
+        "turn": 3,
+        "phase": "player"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Súng nổ sau lưng quân ta: giặc dò phục binh. Lệnh của Đinh Lễ: nghe súng vẫn nằm im."
+        }
+      ]
+    }
+  ],
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Chém Trần Hiệp và Lý Lượng",
+      "condition": {
+        "type": "all",
+        "of": [
+          {
+            "type": "defeat-unit",
+            "unitId": "tran-hiep"
+          },
+          {
+            "type": "defeat-unit",
+            "unitId": "ly-luong"
+          }
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "diep",
+        "text": "Bắt tên gián điệp chạy ở phía nam",
+        "condition": {
+          "type": "defeat-unit",
+          "unitId": "gian-diep"
+        },
+        "reward": {
+          "materials": 2
+        }
+      },
+      {
+        "id": "thong",
+        "text": "Đánh lui Vương Thông",
+        "condition": {
+          "type": "defeat-unit",
+          "unitId": "vuong-thong"
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "song",
+        "text": "Đinh Lễ và Lý Triện đứng kề nhau 3 lượt",
+        "condition": {
+          "type": "adjacent-turns",
+          "a": "dinh-le",
+          "b": "ly-trien",
+          "turns": 3
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không ai gục, xong trong 10 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 10
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "an-trien": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Lượt 2 ruộng Tam La giữa bàn cờ thành bùn lầy: chờ giặc sa vào rồi mới đánh từ hai rừng.",
+    "Tên gián điệp ở phía nam cố chạy về góc tây nam: chặn và bắt hắn. Vương Thông gục thì rút chạy về Đông Quan."
+  ],
+  "rewards": {
+    "materials": 3
+  },
+  "deployment": {
+    "forced": [
+      "dinh-le",
+      "ly-trien",
+      "nguyen-xi"
+    ]
+  },
+  "dialogues": {
+    "pre": "p8-ch06-pre",
+    "post": "p8-ch06-post"
+  }
+}

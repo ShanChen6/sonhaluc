@@ -51,8 +51,13 @@ Nhân vật cũng lệch: ví dụ Phần 1 của cây thăng cấp có Đỗ C�
 | P7 Ch.4 | Hộ tống Thượng hoàng rút lui ở Hoàng Giang | Toàn thư: Thượng hoàng sai Khát Chân đi; ông thấy đất không đánh được, lui về Hải Triều | Đã sửa (06/12/2026): rút quân Long Tiệp |
 | P7 Ch.7 | Phạm Sư Ôn ở Nông Cống 1391 | Phạm Sư Ôn nổi ở Quốc Oai tháng 12/1389, Hoàng Phụng Thế dẹp; Nông Cống là Nguyễn Kỵ (Lỗ Vương) tháng 9/1389 | Đã sửa (06/12/2026): Nguyễn Kỵ, trận năm 1390 là suy diễn |
 | P7 Ch.10 | Khát Chân gào ba tiếng ở Đốn Sơn | Toàn thư chép là lời người đời truyền | Ghi truyền thuyết, không dựng cảnh |
-| P8 Ch.1 | Hội thề Lũng Nhai năm 1418 | Đầu phần ghi 1416; hội thề Lũng Nhai thường ghi năm 1416, khởi nghĩa năm 1418 | Sửa cho khớp |
-| P8 Ch.3 | Lê Lai cứu chúa | Truyền thuyết, đã có quy tắc ghi nhãn | Giữ, ghi là truyền thuyết |
+| P8 Ch.1 | Hội thề Lũng Nhai năm 1418 | Đầu phần ghi 1416; hội thề Lũng Nhai thường ghi năm 1416, khởi nghĩa năm 1418 | Đã sửa (06/12/2026): hội thề 1416 kể ở cảnh mở (sách đời sau), trận là Lạc Thủy tháng giêng 1418 |
+| P8 Ch.3 | Lê Lai cứu chúa | Truyền thuyết, đã có quy tắc ghi nhãn | Đã làm (06/12/2026): giữ, ghi truyền thuyết; nhắc "Tư mã Lê Lai" bị giết năm 1427 |
+| P8 Ch.2 | Diệt đoàn thuyền lương ở Mường Một | Toàn thư: phục binh trên đường núi, tên thuốc độc | Đã sửa (06/12/2026): hẻm núi; đá lăn là chi tiết lối chơi |
+| P8 Ch.6 | Trời mưa ở Tốt Động | Toàn thư: ruộng nước bùn lầy ở cầu Tam La, không chép mưa | Đã sửa (06/12/2026): ruộng thành bùn |
+| P8 Ch.11 | Công phá thành Xương Giang tháng 11/1427 | Thành bị hạ ngày 8/9/1427, trước khi viện binh tới | Đã sửa (06/12/2026): trận tháng 10 đánh lũy Thôi Tụ, Hoàng Phúc giữa đồng |
+| P8 Ch.12 | Phản kích cuối của Vương Thông | Toàn thư không chép | Đã sửa (06/12/2026): hộ tống thuyền, lương cho quân Minh về; toán không chịu rút ghi hư cấu |
+| P8 Ch.8–12 | Đinh Lễ, Lý Triện | Lý Triện tử trận 2/1427, Đinh Lễ bị giết ở My Động năm 1427 | Đã làm (06/12/2026): hai ông chỉ có mặt Ch.3–7 |
 | P10 | Bùi Thị Xuân, Trần Quang Diệu, Võ Văn Dũng ra trận | Rà soát nhân vật ngày 05/12 đã đưa ba người này ra khỏi các trận năm 1789 vì thiếu ghi chép | Shan xác nhận lại; nếu giữ thì ghi rõ là suy diễn |
 | P10 Ch.2 | Bùi Thị Xuân thuần voi rừng | Truyền thuyết | Ghi là truyền thuyết |
 

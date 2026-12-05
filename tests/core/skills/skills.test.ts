@@ -466,3 +466,35 @@ describe("kỹ năng riêng Phần 7", () => {
     assert.equal(vs([SKILL.thanCo], false), vs(undefined, false));
   });
 });
+
+describe("kỹ năng riêng Phần 8", () => {
+  it("Thuận Thiên Kiếm Khí: cộng nửa Phòng thủ của địch vào sát thương", () => {
+    const vs = (skills: string[] | undefined, def: number) =>
+      dmg(open, [mkUnit("p", "player", [0, 0], { skills, stats: { atk: 16 } }), mkUnit("e", "enemy", [1, 0], { stats: { def } })], "p", [0, 0], "e");
+    assert.equal(vs([SKILL.thuanThien], 7), vs(undefined, 7) + 3);
+    assert.equal(vs([SKILL.thuanThien], 1), vs(undefined, 1));
+  });
+
+  it("Đột Kích Thần Tốc: mở giao tranh từ rừng thì gây thêm sát thương", () => {
+    const setup = mkSetup(["f.....", "......"], { type: "turn-reached", value: 9 });
+    const out = (skills: string[] | undefined, from: [number, number]) =>
+      dmg(setup, [mkUnit("p", "player", from, { skills, stats: { atk: 14 } }), mkUnit("e", "enemy", [from[0] + 1, from[1]])], "p", from, "e");
+    assert.equal(out([SKILL.dotKich], [0, 0]), out(undefined, [0, 0]) + SKILL_NUM.dotKichDamage);
+    assert.equal(out([SKILL.dotKich], [0, 1]), out(undefined, [0, 1]), "ngoài rừng thì không cộng");
+  });
+
+  it("Song Tiên Phong: Đinh Lễ đứng kề Lý Triện thì gây thêm sát thương", () => {
+    const out = (partner: string | undefined) =>
+      dmg(open, [mkUnit("dinh-le", "player", [0, 0], { skills: [SKILL.songTien], stats: { atk: 14 } }), mkUnit("e", "enemy", [1, 0]), ...(partner ? [mkUnit(partner, "player", [0, 1])] : [])], "dinh-le", [0, 0], "e");
+    assert.equal(out("ly-trien"), out(undefined) + SKILL_NUM.songTienDamage);
+    assert.equal(out("linh"), out(undefined));
+  });
+
+  it("Bắn Chặn Sơn Cước: địch đứng trên đồi, núi chịu thêm sát thương", () => {
+    const setup = mkSetup([".h....", "......"], { type: "turn-reached", value: 9 });
+    const vs = (skills: string[] | undefined, at: [number, number]) =>
+      dmg(setup, [mkUnit("p", "player", [0, at[1]], { skills, stats: { atk: 14 } }), mkUnit("e", "enemy", at)], "p", [0, at[1]], "e");
+    assert.equal(vs([SKILL.banChan], [1, 0]), vs(undefined, [1, 0]) + SKILL_NUM.banChanDamage);
+    assert.equal(vs([SKILL.banChan], [1, 1]), vs(undefined, [1, 1]));
+  });
+});

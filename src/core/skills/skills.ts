@@ -91,6 +91,15 @@ export const SKILL = {
   songVe: "song-ve",
   /** Hồ Nguyên Trừng: đánh công trình hoặc thuyền lớn gây thêm sát thương. */
   thanCo: "than-co-phao",
+  // Phần 8
+  /** Lê Lợi (bản tạm của Thuận Thiên Kiếm Khí): đánh địch thì bỏ qua một nửa Phòng thủ của nó. */
+  thuanThien: "thuan-thien-kiem-khi",
+  /** Nguyễn Xí (bản tạm của Đột Kích Thần Tốc): mở giao tranh từ ô rừng thì gây thêm sát thương. */
+  dotKich: "dot-kich-than-toc",
+  /** Đinh Lễ, Lý Triện: đứng kề người kia thì gây thêm sát thương. */
+  songTien: "song-tien-phong",
+  /** Phạm Văn Xảo: đánh địch đứng trên đồi, núi thì gây thêm sát thương. */
+  banChan: "ban-chan-son-cuoc",
 } as const;
 
 export const SKILL_NUM = {
@@ -129,12 +138,17 @@ export const SKILL_NUM = {
   khiTietBonus: 2,
   songVeReduce: 2,
   thanCoDamage: 3,
+  dotKichDamage: 2,
+  songTienDamage: 2,
+  banChanDamage: 2,
 } as const;
 
 /** Đồng đội mà kỹ năng cần đứng kề (theo id đặt quân). */
 const PARTNER: Record<string, string> = { [SKILL.conTruong]: "dinh-bo-linh", [SKILL.songKiem]: "tran-hung-dao" };
 /** Người mà Song Vệ che (theo id đặt quân). */
 const SONG_VE_LORD = "tran-khat-chan";
+/** Cặp Song Tiên Phong (theo id đặt quân). */
+const SONG_TIEN: Record<string, string> = { "dinh-le": "ly-trien", "ly-trien": "dinh-le" };
 /** Cặp Phiên thần biên giới (theo id đặt quân). */
 const PHIEN_THAN: Record<string, string> = { "hoang-kim-man": "luu-ky", "luu-ky": "hoang-kim-man" };
 const HIGH = new Set(["hill", "mountain"]);
@@ -190,6 +204,10 @@ export function skillDamageBonus(v: SkillView, me: UnitState, myPos: Pos, foe: U
   if (me.transient && adjacentAllies(v.units, me, myPos).some((o) => has(o, SKILL.chieuVan))) b += SKILL_NUM.chieuVanDamage;
   if (khiTietActive(me)) b += SKILL_NUM.khiTietBonus;
   if (has(me, SKILL.thanCo) && (foe.structure || foe.moveType === "boat-heavy")) b += SKILL_NUM.thanCoDamage;
+  if (has(me, SKILL.thuanThien)) b += Math.floor(foe.stats.def / 2);
+  if (initiating && has(me, SKILL.dotKich) && tagsAt(v, myPos).id === "forest") b += SKILL_NUM.dotKichDamage;
+  if (has(me, SKILL.songTien) && adjacentAllies(v.units, me, myPos).some((o) => o.id === SONG_TIEN[me.id])) b += SKILL_NUM.songTienDamage;
+  if (has(me, SKILL.banChan) && HIGH.has(tagsAt(v, foe.pos).id)) b += SKILL_NUM.banChanDamage;
   return b;
 }
 

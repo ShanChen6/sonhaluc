@@ -254,6 +254,8 @@
 
 ## PHẦN 8: BÌNH NGÔ ĐẠI CÁO – LÊ LỢI & NGUYỄN TRÃI (1416 – 1428) | 12 CHƯƠNG
 
+✎ *Đã làm trong code theo [phan-8.md](phan-8.md) (06/12/2026). Chỗ lệch: Ch.1 trận là Lạc Thủy 1418 (hội thề 1416 kể ở cảnh mở); Ch.2 hẻm núi, tên thuốc độc thay đoàn thuyền; Ch.4 bỏ cắt nguồn nước, dùng thư thả bè; Ch.6 bùn ruộng Tam La thay trời mưa; Ch.9 tháng 9/1427; Ch.11 đánh lũy Thôi Tụ, Hoàng Phúc tháng 10 (thành Xương Giang đã hạ ngày 8/9); Ch.12 hộ tống quân Minh về nước, toán không chịu rút là hư cấu. Lý Triện, Đinh Lễ chỉ có mặt tới Ch.7 (tử trận năm 1427); Lê Lợi không có mặt ở Tốt Động, Chi Lăng, Lê Hoa, Xương Giang.*
+
 ### I. Nhân Vật Chủ Chốt
 1. **Lê Lợi (Lord):** *Bình Định Vương* -> *Lê Thái Tổ Hoàng Đế*. Vũ khí: Kiếm Thuận Thiên & Thương. Kỹ năng: *Chí Lớn Lam Sơn*, *Thuận Thiên Kiếm Khí* (xuyên 50% giáp).
 2. **Nguyễn Trãi (Grand Tactician):** *Tuyên Phụng Đại Phu*. Kỹ năng: *Tâm Công* (gửi thư chiêu hàng tướng giữ thành dưới 60% HP mà không cần giao chiến), *Bình Ngô Sách*.
@@ -271,13 +273,13 @@
 | **3** | **Lê Lai Cứu Chúa (1419)** | Cầm cự 8 lượt trên núi Chí Linh mở đường cho Lê Lợi rút lui. | Màn chơi bi tráng: Lê Lai mặc áo hoàng bào thu hút toàn bộ hỏa lực đại quân Minh. ✎ *(Truyền thuyết, ghi nhãn trong game.)* | Hạ ít nhất 12 đơn vị địch. |
 | **4** | **Giải Phóng Trà Lân (1424)** | Hạ thành Trà Lân và thu phục Cầm Bành. | Cắt nguồn nước và đường tiếp viện vào thành; hội ngộ **Trần Nguyên Hãn**. | Dùng **Nguyễn Trãi** chiêu hàng Cầm Bành. |
 | **5** | **Tiến Quân Ra Bắc (1425)** | Chiếm đồng thời 3 cứ điểm Thanh Hóa, Diễn Châu, Thuận Hóa. | Chia quân 3 mặt trận phối hợp cùng Đinh Lễ, Lý Triện, Trần Nguyên Hãn. | Không để cứ điểm nào bị tái chiếm. |
-| **6** | **Tốt Động – Chúc Động (1426)** | Đánh tan 5 vạn quân Vương Thông trong đầm lầy. | Giải đố thời tiết: trời đổ mưa lượt thứ 3 làm kỵ binh và pháo binh Minh sa lầy. | Chém chết Trần Hiệp và Lý Lượng. |
+| **6** | **Tốt Động – Chúc Động (1426)** | Đánh tan 5 vạn quân Vương Thông trong đầm lầy. | Giải đố thời tiết: trời đổ mưa lượt thứ 3 ✎ *(Toàn thư: ruộng nước bùn lầy, không chép mưa)* làm kỵ binh và pháo binh Minh sa lầy. | Chém chết Trần Hiệp và Lý Lượng. |
 | **7** | **Vây Thành Đông Quan (1427)** | Thiết lập 4 trạm phong tỏa quanh thành Đông Quan. | Chiến thuật *Vây thành diệt viện*: xây lũy bao vây kín 4 cửa thành chặn sứ giả địch. | Bắt giữ 3 gián điệp trốn khỏi thành. |
 | **8** | **Nghệ Thuật "Tâm Công"** | Chiêu hàng 3 thành trì lớn, **không giết quá 3 lính địch**. | Giải đố ngoại giao đỉnh cao của **Nguyễn Trãi**: bắn thư chiêu hàng và thuyết phục mở cổng. | **Chiêu hàng cả 3 thành không đổ máu**. |
 | **9** | **Phục Kích Ải Chi Lăng (10/1427)** | Nhử chủ tướng viện binh **Liễu Thăng** vào bãi lầy và tiêu diệt. | Dùng kỵ binh nhẹ giả thua chạy qua 3 trạm gác dụ Liễu Thăng lọt thung lũng Mã Yên. | Hạ Liễu Thăng trước lượt thứ 8. |
 | **10** | **Chặn Quân Mộc Thạnh (Ải Lê Hoa)** | Cầm cự 8 lượt và tung đòn tâm lý khiến Mộc Thạnh rút chạy. | Giữ phòng tuyến 6 lượt đầu, lượt 7 ném *Ấn Tín Liễu Thăng* vào trại khiến địch hoảng loạn. | Thu hồi vũ khí địch bỏ lại. |
-| **11** | **Hạ Thành Xương Giang (11/1427)** | Công phá thành Xương Giang trước khi tàn quân viện binh tới. | Chạy đua thời gian dùng thang mây, địa đạo và hỏa pháo hạ thành trong 10 lượt. | Chiếm thành trước lượt thứ 9. |
-| **12** | **Hội Thề Đông Quan & Bình Ngô Đại Cáo** | Đánh bại đợt phản kích cuối của Vương Thông và ký hòa ước. | Màn kết sử thi: đánh tan đội hình địch và cấp thuyền lương cho tù binh Minh về nước. | Không danh tướng nào bị hạ gục. |
+| **11** | **Hạ Thành Xương Giang (11/1427)** ✎ *(thành hạ 8/9/1427; game: lũy giữa đồng, 10/1427)* | Công phá thành Xương Giang trước khi tàn quân viện binh tới. | Chạy đua thời gian dùng thang mây, địa đạo và hỏa pháo hạ thành trong 10 lượt. | Chiếm thành trước lượt thứ 9. |
+| **12** | **Hội Thề Đông Quan & Bình Ngô Đại Cáo** | Đánh bại đợt phản kích cuối của Vương Thông và ký hòa ước. ✎ *(Toàn thư không chép phản kích; game: hộ tống, toán không chịu rút là hư cấu.)* | Màn kết sử thi: đánh tan đội hình địch và cấp thuyền lương cho tù binh Minh về nước. | Không danh tướng nào bị hạ gục. |
 
 ---
 

@@ -1,0 +1,428 @@
+{
+  "id": "p8-ch04",
+  "part": 8,
+  "stage": 2,
+  "number": 4,
+  "title": "Giải Phóng Trà Lân (1424)",
+  "context": "Mùa đông năm 1424 Lê Lợi vây Tri phủ Trà Lân Cầm Bành, ông dựng rào lũy trên đỉnh núi chờ viện. Phương Chính tới Nghệ An không dám tiến, gửi thư xin giải vây; Lê Lợi viết thư thả trên bè trôi xuống, giả cách xin hòa để kéo dài; Cầm Bành biết viện binh không tới, mở cửa thành ra hàng, Lê Lợi ra lệnh không giết một người nào (Toàn thư). Nguyễn Trãi, Trần Nguyên Hãn có mặt ở đây là suy diễn; cắt nguồn nước là chi tiết GDD không có trong sử nên game bỏ.",
+  "seed": 8104,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "h": "hill",
+      "f": "forest",
+      "#": "rampart",
+      "K": "fort",
+      "G": "gate",
+      "w": "shallow-water",
+      "R": "river",
+      "=": "road"
+    },
+    "rows": [
+      "ff....f.....h....f.wRR",
+      "f..hhhhhh.......f..wRR",
+      "..hh####hh..f......wRR",
+      ".hh#hKKh#hh.....f..wRR",
+      ".hh#KKKh#hh........wRR",
+      "..h#hhhh#hh..f.....wRR",
+      "..hh##G#hh.........wRR",
+      "f...hhhhh....f.....wRR",
+      "ff.......f......f..wRR",
+      "fff....=========...wRR"
+    ]
+  },
+  "areas": {
+    "nam": {
+      "rect": [
+        6,
+        9,
+        15,
+        9
+      ]
+    },
+    "nui": {
+      "rect": [
+        4,
+        3,
+        7,
+        5
+      ]
+    }
+  },
+  "turnLimit": 12,
+  "startingSupply": 55,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "le-loi",
+      "unitId": "le-loi",
+      "at": [
+        12,
+        7
+      ]
+    },
+    {
+      "id": "nguyen-trai",
+      "unitId": "nguyen-trai",
+      "at": [
+        13,
+        8
+      ]
+    },
+    {
+      "id": "tran-nguyen-han",
+      "unitId": "tran-nguyen-han",
+      "at": [
+        14,
+        6
+      ]
+    },
+    {
+      "id": "nq-1",
+      "unitId": "nghia-quan-lam-son",
+      "at": [
+        11,
+        6
+      ]
+    },
+    {
+      "id": "nq-2",
+      "unitId": "nghia-quan-lam-son",
+      "at": [
+        10,
+        8
+      ]
+    },
+    {
+      "id": "cung-1",
+      "unitId": "cung-thu-lam-son",
+      "at": [
+        12,
+        8
+      ]
+    },
+    {
+      "id": "voi-1",
+      "unitId": "voi-lam-son",
+      "at": [
+        14,
+        8
+      ]
+    },
+    {
+      "id": "nq-3",
+      "unitId": "nghia-quan-lam-son",
+      "at": [
+        15,
+        7
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "cam-banh",
+      "unitId": "cam-banh",
+      "at": [
+        5,
+        4
+      ],
+      "behavior": "hold",
+      "isBoss": true,
+      "tag": "tra-lan"
+    },
+    {
+      "id": "tl-1",
+      "unitId": "quan-cam-banh",
+      "at": [
+        6,
+        3
+      ],
+      "behavior": "hold",
+      "tag": "tra-lan"
+    },
+    {
+      "id": "tl-2",
+      "unitId": "quan-cam-banh",
+      "at": [
+        6,
+        6
+      ],
+      "behavior": "hold",
+      "tag": "tra-lan"
+    },
+    {
+      "id": "tl-3",
+      "unitId": "cung-cam-banh",
+      "at": [
+        4,
+        3
+      ],
+      "behavior": "hold",
+      "tag": "tra-lan"
+    },
+    {
+      "id": "tl-4",
+      "unitId": "cung-cam-banh",
+      "at": [
+        7,
+        4
+      ],
+      "behavior": "hold",
+      "tag": "tra-lan"
+    },
+    {
+      "id": "tl-5",
+      "unitId": "quan-cam-banh",
+      "at": [
+        5,
+        5
+      ],
+      "behavior": "hold",
+      "tag": "tra-lan"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 3,
+      "units": [
+        {
+          "id": "phuong-chinh",
+          "unitId": "phuong-chinh",
+          "at": [
+            9,
+            9
+          ],
+          "behavior": "charge",
+          "tag": "vien",
+          "onZeroHp": "retreat"
+        },
+        {
+          "id": "vm-1",
+          "unitId": "linh-minh",
+          "at": [
+            8,
+            9
+          ],
+          "behavior": "charge",
+          "tag": "vien"
+        },
+        {
+          "id": "vm-2",
+          "unitId": "linh-minh",
+          "at": [
+            11,
+            9
+          ],
+          "behavior": "charge",
+          "tag": "vien"
+        },
+        {
+          "id": "vm-3",
+          "unitId": "no-minh",
+          "at": [
+            10,
+            9
+          ],
+          "behavior": "in-range",
+          "tag": "vien"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "units": [
+        {
+          "id": "vm-4",
+          "unitId": "ky-minh",
+          "at": [
+            0,
+            9
+          ],
+          "behavior": "charge",
+          "tag": "vien"
+        },
+        {
+          "id": "vm-5",
+          "unitId": "linh-minh",
+          "at": [
+            1,
+            8
+          ],
+          "behavior": "charge",
+          "tag": "vien"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "be",
+      "trigger": {
+        "counter": "collected:be-thu",
+        "atLeast": 1
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p8-ch04-be-thu"
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "phuong-chinh",
+            "vm-1",
+            "vm-2",
+            "vm-3",
+            "vm-4",
+            "vm-5"
+          ],
+          "behavior": "hold"
+        }
+      ]
+    },
+    {
+      "id": "vien",
+      "trigger": {
+        "turn": 3,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Quân Minh của Phương Chính kéo tới cứu Cầm Bành."
+        }
+      ]
+    },
+    {
+      "id": "hang",
+      "trigger": {
+        "counter": "talk:cam-banh",
+        "atLeast": 1
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Cầm Bành mở cửa thành ra hàng."
+        }
+      ]
+    }
+  ],
+  "talks": [
+    {
+      "by": "le-loi",
+      "target": "cam-banh",
+      "tag": "tra-lan",
+      "scene": "p8-ch04-cam-banh"
+    },
+    {
+      "by": "nguyen-trai",
+      "target": "cam-banh",
+      "tag": "tra-lan",
+      "scene": "p8-ch04-cam-banh"
+    }
+  ],
+  "items": [
+    {
+      "id": "be-thu",
+      "tag": "be-thu",
+      "name": "Bè thư",
+      "at": [
+        19,
+        1
+      ]
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Thả bè thư rồi chiêu hàng Cầm Bành (Đối thoại khi đứng kề)",
+      "condition": {
+        "type": "all",
+        "of": [
+          {
+            "type": "collect",
+            "itemTag": "be-thu",
+            "count": 1
+          },
+          {
+            "type": "counter-at-least",
+            "counter": "talk:cam-banh",
+            "value": 1
+          }
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "khong-giet",
+        "text": "Không giết quân Trà Lân nào",
+        "condition": {
+          "type": "counter-at-most",
+          "counter": "down:tra-lan",
+          "value": 0
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "han",
+        "text": "Trần Nguyên Hãn hạ ít nhất 2 quân cứu viện",
+        "condition": {
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "tran-nguyen-han"
+          ],
+          "value": 2
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không ai gục, xong trong 8 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 8
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "binh-phu": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Đưa một người tới bè thư ở bờ sông phía đông bắc: thư trôi xuống, quân cứu viện của Phương Chính đứng lại không tiến.",
+    "Đứng kề Cầm Bành (Lê Lợi hoặc Nguyễn Trãi) và chọn Đối thoại để chiêu hàng; cả quân Trà Lân sang phe ta. Giết quân Trà Lân là mất nhiệm vụ phụ."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "le-loi",
+      "nguyen-trai",
+      "tran-nguyen-han"
+    ]
+  },
+  "dialogues": {
+    "pre": "p8-ch04-pre",
+    "post": "p8-ch04-post"
+  }
+}
