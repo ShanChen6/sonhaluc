@@ -164,6 +164,8 @@ Lệnh mới cho thiết kế 10 phần (05/12/2026):
 
 - **Đối thoại** `{ kind: "skill", skill: "talk", targetId }`: chỉ cặp chương khai báo trong `talks` (`by`, `target`, `tag?`, `join?`, `scene?`), người nói đứng kề mục tiêu địch. Mục tiêu và mọi địch cùng `tag` sang phe ta, đã hành động lượt này; quân tạm trừ khi `join`. Chiếu `scene` nếu có, cộng bộ đếm `talk:<target>` và `talked`.
 - **An Dân** (Dương Như Ngọc, kỹ năng `an-dan`) `{ kind: "skill", skill: "heal", targetId }`: hồi `SKILL_NUM.anDanHeal` (8, số tạm) HP cho một đồng minh bị thương đứng kề, không quá HP tối đa. Dùng mỗi lượt; cộng bộ đếm `healed`.
+- **Thiên Văn** (Hồng Hiến, kỹ năng `thien-van`, Phần 3): không phải lệnh. Khi ông còn trên bàn cờ ở trận có `fire`, bảng trận hiện hướng gió của 2 lượt tới (`windAt(setup, state, ahead)`).
+- **Bão** (hiệu ứng kịch bản `damage { area, value, faction?, text? }`, Phần 3 Ch.3): mọi đơn vị (của `faction` nếu có) đứng trên các ô của vùng mất `value` HP nhưng còn ít nhất 1. Không tính là bị hạ, không cộng bộ đếm.
 
 ## Ghi chú triển khai: kỹ năng riêng Phần II (M5, 05/12/2026)
 

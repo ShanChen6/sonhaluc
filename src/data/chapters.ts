@@ -38,6 +38,10 @@ import p3ch04 from "../../content/chapters/part-3/p3-ch04.json";
 import p3ch05 from "../../content/chapters/part-3/p3-ch05.json";
 import p3ch06 from "../../content/chapters/part-3/p3-ch06.json";
 import p3ch07 from "../../content/chapters/part-3/p3-ch07.json";
+import p3ch08 from "../../content/chapters/part-3/p3-ch08.json";
+import p3ch09 from "../../content/chapters/part-3/p3-ch09.json";
+import p3ch10 from "../../content/chapters/part-3/p3-ch10.json";
+import p3ch11 from "../../content/chapters/part-3/p3-ch11.json";
 import storyP1 from "../../content/dialogues/story/part-1.json";
 import storyP2 from "../../content/dialogues/story/part-2.json";
 import storyP3 from "../../content/dialogues/story/part-3.json";
@@ -57,7 +61,7 @@ import { chapterSchema, classFileSchema, libraryFileSchema, storyFileSchema, sup
 // Parse bằng Zod khi nạp: JSON nhập vào không mang kiểu tuple, và lỗi nội dung lộ ra ngay.
 export const UNIT_DEFS: UnitDef[] = [unitsP1, enemiesP1, unitsP2, enemiesP2].flatMap((f) => unitFileSchema.parse(f).units);
 /** Mọi chương đã có, theo thứ tự chơi (hết phần này sang phần sau). */
-export const CHAPTERS: ChapterDef[] = [ch01, ch02, ch03, ch04, ch05, ch06, ch07, ch08, ch09, ch10, p2ch01, p2ch02, p2ch03, p2ch04, p2ch05, p2ch06, p2ch07, p2ch08, p2ch09, p2ch10, p2ch11, p3ch01, p3ch02, p3ch03, p3ch04, p3ch05, p3ch06, p3ch07].map((c) => chapterSchema.parse(c));
+export const CHAPTERS: ChapterDef[] = [ch01, ch02, ch03, ch04, ch05, ch06, ch07, ch08, ch09, ch10, p2ch01, p2ch02, p2ch03, p2ch04, p2ch05, p2ch06, p2ch07, p2ch08, p2ch09, p2ch10, p2ch11, p3ch01, p3ch02, p3ch03, p3ch04, p3ch05, p3ch06, p3ch07, p3ch08, p3ch09, p3ch10, p3ch11].map((c) => chapterSchema.parse(c));
 
 export interface PartInfo {
   part: number;
@@ -201,6 +205,8 @@ function toEffect(e: NonNullable<ChapterDef["events"]>[number]["effects"][number
       return { type: "spawn", units: e.units.map((p) => instantiate(p, e.faction, areas, practice)), ...(e.exact ? { exact: true } : {}) };
     case "set-tiles":
       return { type: "set-tiles", tiles: areas[e.area] ?? [], terrain: e.terrain };
+    case "damage":
+      return { type: "damage", tiles: areas[e.area] ?? [], value: e.value, faction: e.faction, text: e.text };
     case "set-behavior":
       return { type: "set-behavior", units: e.units, behavior: e.behavior, ...(e.goalArea ? { goalArea: areas[e.goalArea] } : {}) };
     default:

@@ -282,14 +282,7 @@
       "chapters": [
         "p2-ch08",
         "p2-ch09",
-        "p2-ch10",
-        "p3-ch01",
-        "p3-ch02",
-        "p3-ch03",
-        "p3-ch04",
-        "p3-ch05",
-        "p3-ch06",
-        "p3-ch07"
+        "p2-ch10"
       ],
       "stats": {
         "hp": 24,
@@ -379,10 +372,16 @@
       },
       "level": 8,
       "chapters": [
+        "p3-ch01",
+        "p3-ch02",
+        "p3-ch03",
         "p3-ch04",
         "p3-ch05",
         "p3-ch06",
-        "p3-ch07"
+        "p3-ch07",
+        "p3-ch09",
+        "p3-ch10",
+        "p3-ch11"
       ],
       "stats": {
         "hp": 29,
@@ -953,6 +952,280 @@
         "lck": 0,
         "mov": 0
       }
+    },
+    {
+      "id": "le-hoan-p3",
+      "name": "Lê Hoàn",
+      "label": "Hoàn",
+      "part": 3,
+      "isHistorical": true,
+      "isProtected": true,
+      "archetypes": [
+        "lord",
+        "vanguard"
+      ],
+      "moveType": "foot",
+      "classId": "thap-dao-tuong-quan",
+      "weaponId": "giao-sat",
+      "skills": [
+        "thap-dao-ganh-son-ha"
+      ],
+      "personalSkill": {
+        "name": "Thập đạo gánh sơn hà",
+        "text": "Khi Sĩ khí phe ta dưới 70 hoặc đang thiếu lương: gây thêm 2 sát thương và nhận ít hơn 2 sát thương."
+      },
+      "level": 8,
+      "chapters": [
+        "p3-ch01",
+        "p3-ch02",
+        "p3-ch03",
+        "p3-ch04",
+        "p3-ch05",
+        "p3-ch06",
+        "p3-ch07",
+        "p3-ch08",
+        "p3-ch09",
+        "p3-ch10",
+        "p3-ch11"
+      ],
+      "stats": {
+        "hp": 30,
+        "atk": 11,
+        "def": 8,
+        "res": 4,
+        "dex": 10,
+        "spd": 9,
+        "lck": 8,
+        "mov": 5
+      },
+      "growthRates": {
+        "hp": 70,
+        "atk": 55,
+        "def": 45,
+        "res": 25,
+        "dex": 50,
+        "spd": 45,
+        "lck": 40,
+        "mov": 0
+      },
+      "legacyOf": "le-hoan"
+    },
+    {
+      "id": "duong-van-nga",
+      "name": "Dương Vân Nga",
+      "label": "Nga",
+      "part": 3,
+      "isHistorical": true,
+      "archetypes": [
+        "support",
+        "tactician"
+      ],
+      "moveType": "foot",
+      "classId": "nhac-cong",
+      "weaponId": "quat-lenh",
+      "skills": [
+        "an-dan"
+      ],
+      "personalSkill": {
+        "name": "An Dân",
+        "text": "Lệnh chủ động: hồi 8 HP cho một đồng minh bị thương đứng kề. Dùng mỗi lượt. (Tên Dương Vân Nga theo truyền thống; Toàn thư gọi Dương Thị.)"
+      },
+      "level": 5,
+      "stats": {
+        "hp": 20,
+        "atk": 4,
+        "def": 4,
+        "res": 8,
+        "dex": 7,
+        "spd": 7,
+        "lck": 8,
+        "mov": 5
+      },
+      "growthRates": {
+        "hp": 45,
+        "atk": 20,
+        "def": 20,
+        "res": 55,
+        "dex": 40,
+        "spd": 45,
+        "lck": 50,
+        "mov": 0
+      },
+      "chapters": [
+        "p3-ch01",
+        "p3-ch02",
+        "p3-ch03",
+        "p3-ch04",
+        "p3-ch05",
+        "p3-ch06",
+        "p3-ch07",
+        "p3-ch09",
+        "p3-ch10",
+        "p3-ch11"
+      ]
+    },
+    {
+      "id": "hong-hien",
+      "name": "Hồng Hiến",
+      "label": "Hiến",
+      "part": 3,
+      "isHistorical": true,
+      "archetypes": [
+        "tactician"
+      ],
+      "moveType": "foot",
+      "classId": "muu-si",
+      "weaponId": "quat-lenh",
+      "level": 6,
+      "stats": {
+        "hp": 20,
+        "atk": 5,
+        "def": 3,
+        "res": 9,
+        "dex": 8,
+        "spd": 6,
+        "lck": 7,
+        "mov": 5
+      },
+      "growthRates": {
+        "hp": 40,
+        "atk": 25,
+        "def": 20,
+        "res": 55,
+        "dex": 45,
+        "spd": 35,
+        "lck": 45,
+        "mov": 0
+      },
+      "chapters": [
+        "p3-ch01",
+        "p3-ch02",
+        "p3-ch03"
+      ],
+      "skills": [
+        "thien-van"
+      ],
+      "personalSkill": {
+        "name": "Thiên Văn",
+        "text": "Còn trên bàn cờ thì báo trước hướng gió 2 lượt tới (trận có Hỏa công)."
+      }
+    },
+    {
+      "id": "ngo-tu-canh",
+      "name": "Ngô Tử Canh",
+      "label": "Canh",
+      "part": 3,
+      "isHistorical": true,
+      "archetypes": [
+        "flanker"
+      ],
+      "moveType": "foot",
+      "classId": "kiem-si",
+      "weaponId": "kiem-sat",
+      "level": 5,
+      "stats": {
+        "hp": 22,
+        "atk": 7,
+        "def": 4,
+        "res": 3,
+        "dex": 9,
+        "spd": 10,
+        "lck": 7,
+        "mov": 6
+      },
+      "growthRates": {
+        "hp": 50,
+        "atk": 40,
+        "def": 25,
+        "res": 25,
+        "dex": 55,
+        "spd": 60,
+        "lck": 50,
+        "mov": 0
+      },
+      "chapters": [
+        "p3-ch08",
+        "p3-ch09",
+        "p3-ch10",
+        "p3-ch11"
+      ]
+    },
+    {
+      "id": "tu-muc",
+      "name": "Từ Mục",
+      "label": "Mục",
+      "part": 3,
+      "isHistorical": true,
+      "archetypes": [
+        "flanker"
+      ],
+      "moveType": "foot",
+      "classId": "kiem-si",
+      "weaponId": "kiem-sat",
+      "level": 5,
+      "stats": {
+        "hp": 21,
+        "atk": 6,
+        "def": 4,
+        "res": 4,
+        "dex": 10,
+        "spd": 10,
+        "lck": 8,
+        "mov": 6
+      },
+      "growthRates": {
+        "hp": 45,
+        "atk": 35,
+        "def": 25,
+        "res": 30,
+        "dex": 60,
+        "spd": 60,
+        "lck": 55,
+        "mov": 0
+      },
+      "chapters": [
+        "p3-ch08",
+        "p3-ch09",
+        "p3-ch10",
+        "p3-ch11"
+      ]
+    },
+    {
+      "id": "ly-cong-uan",
+      "name": "Lý Công Uẩn",
+      "label": "Uẩn",
+      "part": 3,
+      "isHistorical": true,
+      "archetypes": [
+        "vanguard"
+      ],
+      "moveType": "foot",
+      "classId": "thuong-binh",
+      "weaponId": "giao-sat",
+      "level": 6,
+      "stats": {
+        "hp": 26,
+        "atk": 9,
+        "def": 6,
+        "res": 4,
+        "dex": 9,
+        "spd": 9,
+        "lck": 9,
+        "mov": 5
+      },
+      "growthRates": {
+        "hp": 75,
+        "atk": 60,
+        "def": 45,
+        "res": 35,
+        "dex": 60,
+        "spd": 55,
+        "lck": 55,
+        "mov": 0
+      },
+      "chapters": [
+        "p3-ch11"
+      ]
     }
   ]
 }

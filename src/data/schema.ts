@@ -115,6 +115,7 @@ const effect = z.union([
   z.object({ type: z.literal("set-vision"), value: z.number().int().positive().nullable() }).strict(),
   z.object({ type: z.literal("reveal"), units: z.array(z.string()).min(1) }).strict(),
   z.object({ type: z.literal("remove"), units: z.array(z.string()).min(1), text: z.string().optional() }).strict(),
+  z.object({ type: z.literal("damage"), area: z.string(), value: z.number().int().positive(), faction: faction.optional(), text: z.string().optional() }).strict(),
 ]);
 
 const scriptEvent = z.object({ id: z.string(), trigger, if: conditionSchema.optional(), effects: z.array(effect).min(1) }).strict();

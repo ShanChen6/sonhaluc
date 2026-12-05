@@ -1,0 +1,323 @@
+{
+  "id": "p3-ch08",
+  "part": 3,
+  "stage": 3,
+  "number": 8,
+  "title": "Sứ Mệnh Bị Phản Bội (982)",
+  "context": "Năm 982 Lê Đại Hành sai Từ Mục và Ngô Tử Canh sang Chiêm Thành; vua Chiêm giữ sứ lại. Vua nổi giận, đóng chiến thuyền, tự làm tướng đi đánh (Toàn thư). Cuộc vượt ngục là hư cấu.",
+  "seed": 2308,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "h": "hill",
+      "f": "forest",
+      "v": "village",
+      "R": "river",
+      "w": "shallow-water",
+      "W": "citadel-wall",
+      "G": "gate",
+      "P": "palace"
+    },
+    "rows": [
+      "RRRRww....f...WWWWWWWW",
+      "RRRRww..h.....W......W",
+      "RRRRRww.......W.....PW",
+      "RRRRRww...f...W......W",
+      "RRRRRww.......G...P..W",
+      "RRRRRww...v...W......W",
+      "RRRRww....f...W......W",
+      "RRRRww...h....W.....PW",
+      "RRRRRww.......WWWWWWWW",
+      "RRRRRRww...f..h...f..."
+    ]
+  },
+  "areas": {
+    "thoat": {
+      "rect": [
+        7,
+        3,
+        9,
+        5
+      ]
+    }
+  },
+  "turnLimit": 12,
+  "startingSupply": 60,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "ngo-tu-canh",
+      "unitId": "ngo-tu-canh",
+      "at": [
+        19,
+        1
+      ],
+      "weaponId": "gay-tre"
+    },
+    {
+      "id": "tu-muc",
+      "unitId": "tu-muc",
+      "at": [
+        19,
+        7
+      ],
+      "weaponId": "gay-tre"
+    },
+    {
+      "id": "le-hoan",
+      "unitId": "le-hoan-p3",
+      "at": [
+        7,
+        4
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "nguc-1",
+      "unitId": "linh-nguc-chiem",
+      "at": [
+        17,
+        1
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "nguc-2",
+      "unitId": "linh-nguc-chiem",
+      "at": [
+        17,
+        7
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "nguc-3",
+      "unitId": "linh-nguc-chiem",
+      "at": [
+        16,
+        4
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "gac-cong",
+      "unitId": "quan-chiem",
+      "at": [
+        15,
+        4
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "gac-ngoai",
+      "unitId": "cung-chiem",
+      "at": [
+        12,
+        2
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "tuan-1",
+      "unitId": "linh-nguc-chiem",
+      "at": [
+        19,
+        4
+      ],
+      "behavior": "hold"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "bao-dong",
+      "trigger": {
+        "turn": 3,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Ngục Chiêm phát hiện hai sứ giả trốn: lính ngục đổ ra đuổi."
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "nguc-1",
+            "nguc-2",
+            "nguc-3",
+            "tuan-1"
+          ],
+          "behavior": "charge"
+        },
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "duoi-1",
+              "unitId": "linh-nguc-chiem",
+              "at": [
+                20,
+                3
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "duoi-2",
+              "unitId": "linh-nguc-chiem",
+              "at": [
+                20,
+                5
+              ],
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quan-ta",
+      "trigger": {
+        "turn": 6
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p3-ch08-quan-ta"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "td-bo-1",
+              "unitId": "quan-thap-dao-bo",
+              "at": [
+                7,
+                4
+              ]
+            },
+            {
+              "id": "td-cung-1",
+              "unitId": "quan-thap-dao-cung",
+              "at": [
+                7,
+                3
+              ]
+            },
+            {
+              "id": "td-ky-1",
+              "unitId": "quan-thap-dao-ky",
+              "at": [
+                8,
+                5
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vision": 2,
+  "items": [
+    {
+      "id": "quoc-thu",
+      "tag": "quoc-thu",
+      "name": "Quốc Thư Đại Cồ Việt",
+      "at": [
+        20,
+        4
+      ]
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Đưa cả Ngô Tử Canh và Từ Mục ra vùng thoát ngoài cổng tây",
+      "condition": {
+        "type": "units-in-area",
+        "area": "thoat",
+        "units": [
+          "ngo-tu-canh",
+          "tu-muc"
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "quoc-thu",
+        "text": "Lấy lại Quốc Thư trong điện Chiêm",
+        "condition": {
+          "type": "collect",
+          "itemTag": "quoc-thu",
+          "count": 1
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "song-hanh",
+        "text": "Ngô Tử Canh và Từ Mục đứng kề nhau khi hết lượt ít nhất 2 lượt",
+        "condition": {
+          "type": "adjacent-turns",
+          "a": "ngo-tu-canh",
+          "b": "tu-muc",
+          "turns": 2
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "nhanh",
+        "text": "Không ai gục, xong trong 9 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 9
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "chien-ma-lenh": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Đêm: chỉ thấy người trong 2 ô. Hai sứ giả chỉ có gậy tre.",
+    "Lượt 3 ngục báo động. Lê Hoàn chờ ngoài thành; lượt 6 quân Đại Cồ Việt tới cổng tây.",
+    "Phải đưa cả hai người tới vùng thoát."
+  ],
+  "rewards": {
+    "materials": 2,
+    "weapons": [
+      "kiem-sat"
+    ]
+  },
+  "deployment": {
+    "forced": [
+      "ngo-tu-canh",
+      "tu-muc",
+      "le-hoan"
+    ]
+  },
+  "dialogues": {
+    "pre": "p3-ch08-pre",
+    "post": "p3-ch08-post"
+  }
+}

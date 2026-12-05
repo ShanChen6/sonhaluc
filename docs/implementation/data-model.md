@@ -195,7 +195,7 @@ Mười chương còn lại của Phần I cần thêm các trường sau. Tất
 - **Nhiều phần**: `PARTS` trong `src/data/chapters.ts` (tên, năm, nhân vật chính `hero` của phần). Mọi phần có chương đều mở ngay (chiến dịch độc lập, xem mục bổ sung bên dưới); màn chuẩn bị chỉ cho đổi quân cùng phần.
 - **Đặt quân** thêm `onZeroHp: "surrender"` (về 0 HP thì sang phe ta với nửa HP, không nhận EXP, không vào đội sau trận; bộ đếm `surrender:<id>`). Điều kiện `defeat-unit` tính cả đơn vị đầu hàng.
 - **Hành vi AI** thêm `march`: đi về `goalArea`, không đánh ai, không rời bản đồ (dùng cho Hầu Nhân Bảo tiến vào nhận hàng).
-- **Hiệu ứng kịch bản** thêm `set-vision { value }` (đổi tầm nhìn giữa trận, `null` = hết đêm), `reveal { units }` (luôn thấy đơn vị này dù tối) và `remove { units, text? }` (đơn vị rời bản đồ theo kịch bản, tính là "rút").
+- **Hiệu ứng kịch bản** thêm `set-vision { value }` (đổi tầm nhìn giữa trận, `null` = hết đêm), `reveal { units }` (luôn thấy đơn vị này dù tối) và `remove { units, text? }` (đơn vị rời bản đồ theo kịch bản, tính là "rút"). Từ Phần 3 (05/12/2026) có thêm `damage { area, value, faction?, text? }`: đơn vị trên các ô của vùng mất HP, còn ít nhất 1 (bão biển).
 - **Chương** thêm `practice` (diễn tập: không mất Độ bền, ai về 0 HP thì rời sân, người cần bảo vệ rời sân không làm thua) và `fire { damage, winds }` (cho phép lệnh *Hỏa công*; chiều gió theo lượt, lặp lại khi hết danh sách).
 - **Bộ đếm mới**: `down-by:<người hạ>:<người gục>`, `burned`, `fire-max` (số thuyền cháy nhiều nhất trong một đợt), `used:hoa-cong:<id>`.
 - **Địa hình mới**: `reeds` (bãi lau, thẻ `conceal`: đơn vị đứng trong lau chỉ bị đánh từ ô kề), `bridge` (cầu tre, thuyền nhẹ chui qua được).
@@ -205,7 +205,7 @@ Mười chương còn lại của Phần I cần thêm các trường sau. Tất
 
 - Chương 6–12 cũ của Phần II nay ở `content/chapters/part-3/` (`p3-ch01`…`p3-ch07`). `parseSave` đổi id `p2-ch06`…`p2-ch12` đã thắng sang id mới.
 - `UnitDef.chapters` nay là danh sách id chương (`"p2-ch03"`, `"p3-ch01"`…), để một nhân vật như Lê Hoàn vào đội ở cả hai phần. Không có `chapters` thì chỉ vào đội trong phần `part` của mình.
-- `dialogues.pre`/`post` của chương nhận một id hoặc một danh sách id, chiếu lần lượt (ví dụ trước Phần III Chương 2: `p3-ch02-yen` rồi `p3-ch02-pre`).
+- `dialogues.pre`/`post` của chương nhận một id hoặc một danh sách id, chiếu lần lượt (ví dụ trước Phần 2 Chương 11: `p2-ch11-yen` rồi `p2-ch11-pre`).
 - Bỏ `isAvatar`, `ClassDef.avatar`, `Progress.heirlooms`, `Progress.avatarClass`, kỹ năng `ghi-vao-su-sach` (lệnh `mark`). Tên người chơi chỉ dùng để đánh dấu bản lưu.
 
 ### Bổ sung chiến dịch độc lập

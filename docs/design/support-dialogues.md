@@ -199,9 +199,9 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 
 ---
 
-## Phần III: Lê Hoàn (974–982)
+## Phần III: Lê Hoàn (979–1001)
 
-### Chương 4–7 — Phá Tống bình Chiêm
+### Chương 1–11 — Phá Tống bình Chiêm
 
 #### 2. Lê Hoàn ↔ Phạm Cự Lạng *(Trục nghĩa lớn – danh phận & giữ vững cửa ngõ)*
 

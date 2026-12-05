@@ -1504,6 +1504,237 @@
         "lck": 2,
         "mov": 5
       }
+    },
+    {
+      "id": "thuyen-luong-khoi-binh",
+      "name": "Thuyền lương",
+      "label": "Lương",
+      "part": 3,
+      "isHistorical": false,
+      "archetypes": [
+        "support"
+      ],
+      "moveType": "boat-heavy",
+      "weaponId": "thuyen-van-tai",
+      "level": 6,
+      "stats": {
+        "hp": 20,
+        "atk": 2,
+        "def": 4,
+        "res": 1,
+        "dex": 2,
+        "spd": 3,
+        "lck": 1,
+        "mov": 4
+      },
+      "passive": true
+    },
+    {
+      "id": "tuong-tien-phong-chiem",
+      "name": "Tướng tiên phong Chiêm",
+      "label": "Tiên",
+      "part": 3,
+      "isHistorical": false,
+      "archetypes": [
+        "lord"
+      ],
+      "moveType": "boat-light",
+      "weaponId": "thuyen-chi-huy",
+      "level": 9,
+      "stats": {
+        "hp": 30,
+        "atk": 10,
+        "def": 6,
+        "res": 2,
+        "dex": 7,
+        "spd": 7,
+        "lck": 4,
+        "mov": 6
+      }
+    },
+    {
+      "id": "thuyen-chien-chiem-nhe",
+      "name": "Thuyền chiến Chiêm",
+      "label": "Chiêm",
+      "part": 3,
+      "isHistorical": false,
+      "archetypes": [
+        "flanker"
+      ],
+      "moveType": "boat-light",
+      "weaponId": "thuyen-nhe",
+      "level": 8,
+      "stats": {
+        "hp": 22,
+        "atk": 8,
+        "def": 4,
+        "res": 1,
+        "dex": 6,
+        "spd": 6,
+        "lck": 2,
+        "mov": 6
+      }
+    },
+    {
+      "id": "ngo-nhat-khanh-chiem",
+      "name": "Ngô Nhật Khánh",
+      "label": "Khánh",
+      "part": 3,
+      "isHistorical": true,
+      "archetypes": [
+        "lord"
+      ],
+      "moveType": "boat-heavy",
+      "weaponId": "lau-thuyen-chu",
+      "level": 10,
+      "stats": {
+        "hp": 34,
+        "atk": 10,
+        "def": 8,
+        "res": 3,
+        "dex": 7,
+        "spd": 5,
+        "lck": 5,
+        "mov": 4
+      }
+    },
+    {
+      "id": "voi-chien-chiem",
+      "name": "Voi chiến Chiêm Thành",
+      "label": "Voi",
+      "part": 3,
+      "isHistorical": false,
+      "archetypes": [
+        "vanguard"
+      ],
+      "moveType": "heavy",
+      "weaponId": "giao-sat",
+      "level": 10,
+      "stats": {
+        "hp": 34,
+        "atk": 11,
+        "def": 8,
+        "res": 0,
+        "dex": 5,
+        "spd": 4,
+        "lck": 1,
+        "mov": 5
+      }
+    },
+    {
+      "id": "quan-phuc-kich-chiem",
+      "name": "Quân phục kích Chiêm",
+      "label": "Phục",
+      "part": 3,
+      "isHistorical": false,
+      "archetypes": [
+        "flanker"
+      ],
+      "moveType": "foot",
+      "weaponId": "kiem-sat",
+      "level": 9,
+      "stats": {
+        "hp": 22,
+        "atk": 8,
+        "def": 4,
+        "res": 1,
+        "dex": 7,
+        "spd": 7,
+        "lck": 2,
+        "mov": 5
+      }
+    },
+    {
+      "id": "linh-nguc-chiem",
+      "name": "Lính ngục Chiêm",
+      "label": "Ngục",
+      "part": 3,
+      "isHistorical": false,
+      "archetypes": [
+        "vanguard"
+      ],
+      "moveType": "foot",
+      "weaponId": "giao-sat",
+      "level": 7,
+      "stats": {
+        "hp": 20,
+        "atk": 7,
+        "def": 4,
+        "res": 1,
+        "dex": 5,
+        "spd": 5,
+        "lck": 2,
+        "mov": 5
+      }
+    },
+    {
+      "id": "quan-cu-long",
+      "name": "Quân Cử Long",
+      "label": "Cử",
+      "part": 3,
+      "isHistorical": false,
+      "archetypes": [
+        "vanguard"
+      ],
+      "moveType": "foot",
+      "weaponId": "dao-phu",
+      "level": 9,
+      "stats": {
+        "hp": 24,
+        "atk": 9,
+        "def": 5,
+        "res": 1,
+        "dex": 6,
+        "spd": 6,
+        "lck": 2,
+        "mov": 5
+      }
+    },
+    {
+      "id": "cung-cu-long",
+      "name": "Cung thủ Cử Long",
+      "label": "Cung",
+      "part": 3,
+      "isHistorical": false,
+      "archetypes": [
+        "ranged"
+      ],
+      "moveType": "foot",
+      "weaponId": "cung-go",
+      "level": 9,
+      "stats": {
+        "hp": 19,
+        "atk": 8,
+        "def": 3,
+        "res": 1,
+        "dex": 8,
+        "spd": 6,
+        "lck": 2,
+        "mov": 5
+      }
+    },
+    {
+      "id": "thu-linh-cu-long",
+      "name": "Thủ lĩnh Cử Long",
+      "label": "Lĩnh",
+      "part": 3,
+      "isHistorical": false,
+      "archetypes": [
+        "lord"
+      ],
+      "moveType": "foot",
+      "weaponId": "dai-dao",
+      "level": 12,
+      "stats": {
+        "hp": 36,
+        "atk": 12,
+        "def": 8,
+        "res": 3,
+        "dex": 8,
+        "spd": 7,
+        "lck": 4,
+        "mov": 5
+      }
     }
   ]
 }

@@ -3,275 +3,300 @@
   "part": 3,
   "stage": 2,
   "number": 6,
-  "title": "Bạch Đằng và Tây Kết",
-  "context": "Năm 981, Lưu Trừng đem thủy quân Tống vào sông Bạch Đằng, Trần Khâm Tộ đem quân bộ đến Tây Kết. Thủy quân Tống thua; Khâm Tộ nghe tin thì rút, bị quân ta đuổi đánh, chết quá nửa; tướng Quách Quân Biện, Triệu Phụng Huân bị bắt đưa về Hoa Lư.",
-  "seed": 3111,
+  "title": "Phục Kích Ải Chi Lăng",
+  "context": "Tin lời trá hàng, Hầu Nhân Bảo tiến vào. Lê Đại Hành đặt phục binh ở Chi Lăng, đánh tan quân Tống, chém Hầu Nhân Bảo (Toàn thư, năm 981). Đá lăn chặn hai đầu ải là diễn giải của game.",
+  "seed": 2306,
   "map": {
     "legend": {
       ".": "plain",
       "=": "road",
       "h": "hill",
       "f": "forest",
-      "v": "village",
-      "R": "river",
-      "S": "stake-field",
-      "T": "tidal-flat"
+      "M": "mountain"
     },
     "rows": [
-      "..h..f...v....f..hh...",
-      "f.....==========......",
-      "..v..==.....h...f..v..",
-      "TTTTTTTTTTTTTTTTTTTTTT",
-      "RRRRRRRRSSSRRRRRRRRRRR",
-      "RRRRRRRRSSSRRRRRRRRRRR",
-      "RRRRRRRRSSSRRRRRRRRRRR",
-      "TTTTTTTTTTTTTTTTTTTTTT",
-      "..f..h....v.....f..h..",
-      "h....f..hh.....v....f."
-    ],
-    "environment": {
-      "kind": "tide",
-      "pattern": [
-        "high",
-        "high",
-        "high",
-        "low",
-        "low",
-        "low"
-      ],
-      "startTurn": 1,
-      "overrides": {
-        "stake-field": {
-          "high": "stake-hidden",
-          "low": "stake-revealed"
-        },
-        "tidal-flat": {
-          "high": "shallow-water",
-          "low": "mudflat"
-        }
-      },
-      "trapTile": "stake-field",
-      "trapMoveTypes": [
-        "boat-heavy"
-      ],
-      "trapDamagePct": 40
+      "MMMMMMMMMMMMMMMMMMMMMM",
+      "Mh..f.MMhh...hhMM..f.M",
+      "M.....MM.......MM.....",
+      "......==.......======.",
+      "=======.........M.....",
+      "M.....MM.......MM.f...",
+      "Mh..f.MMhh...hhMM....M",
+      "MMMMMMMMMMMMMMMMMMMMMM"
+    ]
+  },
+  "areas": {
+    "thung-lung": {
+      "rect": [
+        10,
+        2,
+        12,
+        5
+      ]
+    },
+    "dau-tay": {
+      "tiles": [
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          4
+        ]
+      ]
+    },
+    "dau-dong": {
+      "tiles": [
+        [
+          15,
+          3
+        ],
+        [
+          15,
+          4
+        ]
+      ]
     }
   },
-  "areas": {},
-  "turnLimit": 16,
-  "startingSupply": 70,
-  "startingMorale": 65,
+  "turnLimit": 12,
+  "startingSupply": 60,
+  "startingMorale": 60,
   "player": [
     {
       "id": "le-hoan",
-      "unitId": "le-hoan",
+      "unitId": "le-hoan-p3",
       "at": [
         3,
-        2
+        3
       ]
     },
     {
       "id": "pham-cu-lang",
       "unitId": "pham-cu-lang",
       "at": [
-        4,
-        2
+        5,
+        4
+      ]
+    },
+    {
+      "id": "duong-van-nga",
+      "unitId": "duong-van-nga",
+      "at": [
+        2,
+        4
       ]
     },
     {
       "id": "td-bo-1",
       "unitId": "quan-thap-dao-bo",
       "at": [
-        3,
-        1
+        4,
+        4
       ]
     },
     {
       "id": "td-cung-1",
       "unitId": "quan-thap-dao-cung",
       "at": [
-        5,
-        1
+        2,
+        2
       ]
-    },
-    {
-      "id": "thuy-1",
-      "unitId": "thuy-quan-dai-co-viet",
-      "at": [
-        4,
-        4
-      ],
-      "tag": "thuyen-ta"
-    },
-    {
-      "id": "thuy-2",
-      "unitId": "thuy-quan-dai-co-viet",
-      "at": [
-        4,
-        5
-      ],
-      "tag": "thuyen-ta"
-    },
-    {
-      "id": "thuy-3",
-      "unitId": "thuy-quan-dai-co-viet",
-      "at": [
-        4,
-        6
-      ],
-      "tag": "thuyen-ta"
     },
     {
       "id": "td-cung-2",
       "unitId": "quan-thap-dao-cung",
       "at": [
-        4,
-        8
+        3,
+        5
       ]
     },
     {
       "id": "td-ky-1",
       "unitId": "quan-thap-dao-ky",
       "at": [
-        3,
-        8
+        1,
+        4
       ]
     }
   ],
   "enemies": [
     {
-      "id": "luu-trung",
-      "unitId": "luu-trung",
+      "id": "ton-toan-hung",
+      "unitId": "ton-toan-hung",
       "at": [
-        19,
-        5
+        13,
+        3
       ],
       "behavior": "charge",
       "isBoss": true,
       "onZeroHp": "retreat"
     },
     {
-      "id": "lau-1",
-      "unitId": "lau-thuyen-tong",
+      "id": "tong-1",
+      "unitId": "quan-tong",
       "at": [
-        16,
+        10,
+        3
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "tong-2",
+      "unitId": "quan-tong",
+      "at": [
+        10,
         4
       ],
-      "behavior": "charge",
-      "tag": "thuyen-tong"
+      "behavior": "charge"
     },
     {
-      "id": "lau-2",
-      "unitId": "lau-thuyen-tong",
+      "id": "tong-3",
+      "unitId": "quan-tong",
       "at": [
-        16,
-        6
+        12,
+        2
       ],
-      "behavior": "charge",
-      "tag": "thuyen-tong"
+      "behavior": "charge"
     },
     {
-      "id": "nhe-1",
-      "unitId": "thuyen-nhe-tong",
+      "id": "tong-cung-1",
+      "unitId": "cung-tong",
       "at": [
         14,
-        5
-      ],
-      "behavior": "charge",
-      "tag": "thuyen-tong"
-    },
-    {
-      "id": "nhe-2",
-      "unitId": "thuyen-nhe-tong",
-      "at": [
-        20,
         4
       ],
-      "behavior": "charge",
-      "tag": "thuyen-tong"
+      "behavior": "in-range"
+    },
+    {
+      "id": "tong-ky-1",
+      "unitId": "ky-tong",
+      "at": [
+        15,
+        3
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "hau-nhan-bao",
+      "unitId": "hau-nhan-bao",
+      "at": [
+        20,
+        3
+      ],
+      "behavior": "hold",
+      "isBoss": true
+    },
+    {
+      "id": "than-binh-1",
+      "unitId": "quan-tong",
+      "at": [
+        19,
+        2
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "than-binh-2",
+      "unitId": "quan-tong",
+      "at": [
+        19,
+        4
+      ],
+      "behavior": "hold"
     }
   ],
   "reinforcements": [],
   "events": [
     {
-      "id": "tay-ket",
+      "id": "co-hang",
       "trigger": {
-        "turn": 7
+        "turn": 3
       },
       "effects": [
         {
           "type": "scene",
-          "id": "p3-ch06-t7"
+          "id": "p3-ch06-co"
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "hau-nhan-bao"
+          ],
+          "behavior": "march",
+          "goalArea": "thung-lung"
         },
         {
           "type": "notice",
-          "text": "Trần Khâm Tộ nghe tin thủy quân thua, rút khỏi Tây Kết. Đuổi theo!"
+          "text": "Quân ta dựng cờ hàng. Hầu Nhân Bảo dẫn thân binh vào thung lũng nhận hàng."
+        }
+      ]
+    },
+    {
+      "id": "da-lan",
+      "trigger": {
+        "reached": "thung-lung",
+        "unitId": "hau-nhan-bao"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Đá lăn từ vách núi chặn hai đầu ải! Phục binh khép lại."
+        },
+        {
+          "type": "set-tiles",
+          "area": "dau-dong",
+          "terrain": "mountain"
         },
         {
           "type": "spawn",
-          "faction": "enemy",
+          "faction": "player",
           "units": [
             {
-              "id": "tran-kham-to",
-              "unitId": "tran-kham-to",
+              "id": "phuc-1",
+              "unitId": "quan-thap-dao-bo",
               "at": [
-                20,
+                9,
                 1
-              ],
-              "behavior": "hold",
-              "isBoss": true,
-              "onZeroHp": "retreat"
+              ]
             },
             {
-              "id": "quach-quan-bien",
-              "unitId": "quach-quan-bien",
+              "id": "phuc-2",
+              "unitId": "quan-thap-dao-cung",
               "at": [
-                17,
+                13,
                 1
-              ],
-              "behavior": "in-range",
-              "isBoss": true,
-              "onZeroHp": "capture"
+              ]
             },
             {
-              "id": "trieu-phung-huan",
-              "unitId": "trieu-phung-huan",
+              "id": "phuc-3",
+              "unitId": "quan-thap-dao-bo",
               "at": [
-                18,
-                2
-              ],
-              "behavior": "in-range",
-              "isBoss": true,
-              "onZeroHp": "capture"
+                9,
+                6
+              ]
             },
             {
-              "id": "tk-1",
-              "unitId": "quan-tong",
+              "id": "phuc-4",
+              "unitId": "quan-thap-dao-cung",
               "at": [
-                15,
-                1
-              ],
-              "behavior": "charge"
-            },
-            {
-              "id": "tk-2",
-              "unitId": "quan-tong",
-              "at": [
-                15,
-                2
-              ],
-              "behavior": "charge"
-            },
-            {
-              "id": "tk-cung",
-              "unitId": "cung-tong",
-              "at": [
-                19,
-                0
-              ],
-              "behavior": "in-range"
+                13,
+                6
+              ]
             }
           ]
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "hau-nhan-bao"
+          ],
+          "behavior": "charge"
+        },
+        {
+          "type": "morale",
+          "faction": "enemy",
+          "value": -15
         }
       ]
     }
@@ -280,52 +305,33 @@
   "objectives": {
     "primary": {
       "id": "main",
-      "text": "Pha sông: đẩy lui Lưu Trừng. Pha bộ (từ lượt 7): bắt sống Quách Quân Biện và Triệu Phụng Huân, đẩy lui Trần Khâm Tộ",
+      "text": "Hạ Hầu Nhân Bảo",
       "condition": {
-        "type": "all",
-        "of": [
-          {
-            "type": "defeat-unit",
-            "unitId": "luu-trung"
-          },
-          {
-            "type": "defeat-unit",
-            "unitId": "quach-quan-bien"
-          },
-          {
-            "type": "defeat-unit",
-            "unitId": "trieu-phung-huan"
-          },
-          {
-            "type": "defeat-unit",
-            "unitId": "tran-kham-to"
-          }
-        ]
+        "type": "defeat-unit",
+        "unitId": "hau-nhan-bao"
       }
     },
     "secondary": [
       {
-        "id": "dam-thuyen",
-        "text": "Đánh chìm ít nhất 3 thuyền Tống",
+        "id": "nhanh",
+        "text": "Xong trong 8 lượt",
         "condition": {
-          "type": "counter-at-least",
-          "counter": "down:thuyen-tong",
-          "value": 3
+          "type": "turns-at-most",
+          "value": 8
         },
         "reward": {
-          "materials": 3
+          "materials": 2
         }
       }
     ],
     "character": [
       {
-        "id": "hoan-lang",
-        "text": "Lê Hoàn và Phạm Cự Lạng đứng kề nhau khi hết lượt ít nhất 3 lượt",
+        "id": "tu-tay",
+        "text": "Lê Hoàn tự tay hạ Hầu Nhân Bảo",
         "condition": {
-          "type": "adjacent-turns",
-          "a": "le-hoan",
-          "b": "pham-cu-lang",
-          "turns": 3
+          "type": "counter-at-least",
+          "counter": "down-by:le-hoan:hau-nhan-bao",
+          "value": 1
         },
         "reward": {
           "materials": 1
@@ -334,30 +340,39 @@
     ],
     "mastery": [
       {
-        "id": "giu-thuyen",
-        "text": "Không mất thuyền nào của ta",
+        "id": "toan-hung",
+        "text": "Đẩy lui cả Tôn Toàn Hưng, không đơn vị nào gục",
         "condition": {
-          "type": "counter-at-most",
-          "counter": "down:thuyen-ta",
-          "value": 0
+          "type": "all",
+          "of": [
+            {
+              "type": "defeat-unit",
+              "unitId": "ton-toan-hung"
+            },
+            {
+              "type": "no-unit-lost"
+            }
+          ]
         },
         "reward": {
           "weapons": [
-            "thuyen-chi-huy"
+            "dai-dao"
           ]
         }
       }
     ]
   },
   "hints": [
-    "Nước lên ba lượt rồi rút ba lượt (rút từ lượt 4). Khi nước rút, lâu thuyền mắc cọc và bãi bồi thành đất.",
-    "Thuyền nhẹ của ta yếu hơn lâu thuyền: nhử chúng vào bãi cọc giữa sông.",
-    "Lượt 7 Trần Khâm Tộ rút khỏi Tây Kết ở bờ bắc. Quách Quân Biện và Triệu Phụng Huân về 0 HP thì bị bắt."
+    "Lượt 3 quân ta dựng cờ hàng; Hầu Nhân Bảo tiến vào thung lũng giữa bản đồ.",
+    "Nhân Bảo vào tới thung lũng thì đá lăn chặn đầu ải phía đông và phục binh ra.",
+    "Tôn Toàn Hưng về 0 HP thì rút lui."
   ],
+  "rewards": {
+    "materials": 2
+  },
   "deployment": {
     "forced": [
-      "le-hoan",
-      "pham-cu-lang"
+      "le-hoan"
     ]
   },
   "dialogues": {

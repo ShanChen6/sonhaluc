@@ -359,6 +359,7 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
     state.outcome === "ongoing"
       ? undefined
       : { outcome: state.outcome, turns: state.turn, achieved: state.outcome === "victory" ? objStatus.filter((x) => x.done).map((x) => x.obj.id) : [], state };
+  const seer = alive(state, "player").find((u) => u.skills?.includes(SKILL.thienVan));
   const tideInfo = setup.environment && state.tide ? { tide: state.tide, next: turnsUntilChange(setup.environment, state.turn) } : undefined;
 
   const info = (selected && mode.k !== "idle" ? selected : inspectUnit) ?? undefined;
@@ -412,6 +413,12 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
         {windAt(setup, state) && (
           <p className="rounded border border-dam/30 p-2 text-sm" data-testid="wind">
             <b>Gió {WIND_LABEL[windAt(setup, state)!]}</b>: lửa hỏa công lan sang thuyền đứng ngay phía {WIND_LABEL[windAt(setup, state)!]} của thuyền đang cháy.
+            {seer && (
+              <span data-testid="wind-forecast">
+                {" "}
+                Thiên Văn ({seer.name}): lượt sau gió {WIND_LABEL[windAt(setup, state, 1)!]}, lượt sau nữa gió {WIND_LABEL[windAt(setup, state, 2)!]}.
+              </span>
+            )}
           </p>
         )}
         {tideInfo && (

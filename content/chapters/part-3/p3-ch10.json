@@ -1,0 +1,394 @@
+{
+  "id": "p3-ch10",
+  "part": 3,
+  "stage": 3,
+  "number": 10,
+  "title": "Hạ Thành Indrapura",
+  "context": "Năm 982 quân Đại Cồ Việt đánh vào kinh thành Chiêm Thành, chém vua Chiêm Bế Mi Thuế tại trận, bắt được rất nhiều người, phá san thành trì rồi về (Toàn thư).",
+  "seed": 2310,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "h": "hill",
+      "f": "forest",
+      "v": "village",
+      "R": "river",
+      "w": "shallow-water",
+      "W": "citadel-wall",
+      "G": "gate",
+      "P": "palace"
+    },
+    "rows": [
+      "RRRRww....f...WWWWWWWW",
+      "RRRRww..h.....W......W",
+      "RRRRRww.......G.....PW",
+      "RRRRRww...f...W......W",
+      "RRRRRww.......G...P..W",
+      "RRRRRww...v...W......W",
+      "RRRRww....f...G......W",
+      "RRRRww...h....W.....PW",
+      "RRRRRww.......WWWWWWWW",
+      "RRRRRRww...f..h...f..."
+    ]
+  },
+  "areas": {
+    "truoc-cong": {
+      "rect": [
+        11,
+        3,
+        13,
+        5
+      ]
+    }
+  },
+  "turnLimit": 18,
+  "startingSupply": 70,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "le-hoan",
+      "unitId": "le-hoan-p3",
+      "at": [
+        8,
+        4
+      ]
+    },
+    {
+      "id": "pham-cu-lang",
+      "unitId": "pham-cu-lang",
+      "at": [
+        8,
+        3
+      ]
+    },
+    {
+      "id": "duong-van-nga",
+      "unitId": "duong-van-nga",
+      "at": [
+        7,
+        5
+      ]
+    },
+    {
+      "id": "ngo-tu-canh",
+      "unitId": "ngo-tu-canh",
+      "at": [
+        8,
+        6
+      ]
+    },
+    {
+      "id": "tu-muc",
+      "unitId": "tu-muc",
+      "at": [
+        8,
+        2
+      ]
+    },
+    {
+      "id": "td-bo-1",
+      "unitId": "quan-thap-dao-bo",
+      "at": [
+        7,
+        3
+      ]
+    },
+    {
+      "id": "td-cung-1",
+      "unitId": "quan-thap-dao-cung",
+      "at": [
+        7,
+        4
+      ]
+    },
+    {
+      "id": "td-ky-1",
+      "unitId": "quan-thap-dao-ky",
+      "at": [
+        7,
+        2
+      ]
+    },
+    {
+      "id": "thuy-1",
+      "unitId": "thuy-quan-dai-co-viet",
+      "at": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "thuy-2",
+      "unitId": "thuy-quan-dai-co-viet",
+      "at": [
+        3,
+        5
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "chiem-1",
+      "unitId": "quan-chiem",
+      "at": [
+        11,
+        2
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "chiem-2",
+      "unitId": "quan-chiem",
+      "at": [
+        11,
+        6
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "chiem-3",
+      "unitId": "quan-chiem",
+      "at": [
+        12,
+        4
+      ],
+      "behavior": "guard-area",
+      "guardArea": "truoc-cong"
+    },
+    {
+      "id": "chiem-cung-1",
+      "unitId": "cung-chiem",
+      "at": [
+        13,
+        2
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "chiem-cung-2",
+      "unitId": "cung-chiem",
+      "at": [
+        13,
+        6
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "chiem-thuyen-1",
+      "unitId": "thuyen-chien-chiem",
+      "at": [
+        1,
+        1
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "chiem-thuyen-2",
+      "unitId": "thuyen-chien-chiem",
+      "at": [
+        1,
+        8
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "be-mi-thue",
+      "unitId": "be-mi-thue",
+      "at": [
+        19,
+        4
+      ],
+      "behavior": "hold",
+      "isBoss": true
+    },
+    {
+      "id": "ve-1",
+      "unitId": "quan-chiem",
+      "at": [
+        17,
+        3
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "ve-2",
+      "unitId": "quan-chiem",
+      "at": [
+        17,
+        5
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "trong-cung",
+      "unitId": "cung-chiem",
+      "at": [
+        16,
+        4
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "cong-1",
+      "unitId": "cong-thanh-chiem",
+      "at": [
+        14,
+        2
+      ],
+      "tag": "cong"
+    },
+    {
+      "id": "cong-2",
+      "unitId": "cong-thanh-chiem",
+      "at": [
+        14,
+        4
+      ],
+      "tag": "cong"
+    },
+    {
+      "id": "cong-3",
+      "unitId": "cong-thanh-chiem",
+      "at": [
+        14,
+        6
+      ],
+      "tag": "cong"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "pha-cong",
+      "trigger": {
+        "counter": "down:cong",
+        "atLeast": 1
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p3-ch10-cong"
+        },
+        {
+          "type": "notice",
+          "text": "Một cổng thành Chiêm đã vỡ. Bế Mi Thuế ra đánh."
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "be-mi-thue",
+            "ve-1",
+            "ve-2"
+          ],
+          "behavior": "charge"
+        }
+      ]
+    },
+    {
+      "id": "ba-cong",
+      "trigger": {
+        "counter": "down:cong",
+        "atLeast": 3
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Cả ba cổng đã vỡ: quân trong thành rối loạn."
+        },
+        {
+          "type": "morale",
+          "faction": "enemy",
+          "value": -20
+        },
+        {
+          "type": "morale",
+          "faction": "player",
+          "value": 5
+        }
+      ]
+    }
+  ],
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Hạ vua Chiêm Bế Mi Thuế",
+      "condition": {
+        "type": "defeat-unit",
+        "unitId": "be-mi-thue"
+      }
+    },
+    "secondary": [
+      {
+        "id": "cu-lang",
+        "text": "Phạm Cự Lạng hạ ít nhất 3 địch",
+        "condition": {
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "pham-cu-lang"
+          ],
+          "value": 3
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "tu-tay",
+        "text": "Lê Hoàn tự tay hạ Bế Mi Thuế",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "down-by:le-hoan:be-mi-thue",
+          "value": 1
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ba-cong",
+        "text": "Phá cả 3 cổng thành, thắng trong 12 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "counter-at-least",
+              "counter": "down:cong",
+              "value": 3
+            },
+            {
+              "type": "turns-at-most",
+              "value": 12
+            }
+          ]
+        },
+        "reward": {
+          "weapons": [
+            "dai-dao"
+          ]
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Thành có ba cổng. Phá một cổng là Bế Mi Thuế ra đánh; phá cả ba thì quân Chiêm mất Sĩ khí.",
+    "Thuyền Chiêm trên sông phía tây đánh vào sườn."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "le-hoan"
+    ]
+  },
+  "dialogues": {
+    "pre": "p3-ch10-pre",
+    "post": "p3-ch10-post"
+  }
+}

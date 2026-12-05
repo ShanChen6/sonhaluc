@@ -63,9 +63,9 @@ export interface FireRule {
 const WIND_STEP: Record<Wind, Pos> = { n: [0, -1], s: [0, 1], e: [1, 0], w: [-1, 0] };
 
 /** Chiều gió ở lượt hiện tại (không có hỏa công thì undefined). */
-export function windAt(setup: BattleSetup, s: BattleState): Wind | undefined {
+export function windAt(setup: BattleSetup, s: BattleState, ahead = 0): Wind | undefined {
   const w = setup.fire?.winds;
-  return w?.length ? w[(s.turn - 1) % w.length] : undefined;
+  return w?.length ? w[(s.turn - 1 + ahead) % w.length] : undefined;
 }
 
 export type Outcome = "ongoing" | "victory" | "defeat";
@@ -560,6 +560,12 @@ function applyEffect(setup: BattleSetup, s: BattleState, e: Effect, events: Batt
         events.push({ type: "defeated", unitId: u.id, how: "retreated" });
       }
       return;
+    case "damage": {
+      if (e.text) events.push({ type: "notice", text: e.text });
+      const on = new Set(e.tiles.map((p) => `${p[0]},${p[1]}`));
+      for (const u of alive(s).filter((x) => (!e.faction || x.faction === e.faction) && on.has(`${x.pos[0]},${x.pos[1]}`))) u.hp = Math.max(1, u.hp - e.value);
+      return;
+    }
   }
 }
 

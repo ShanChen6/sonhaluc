@@ -3,9 +3,9 @@
   "part": 3,
   "stage": 2,
   "number": 5,
-  "title": "Lạng Sơn — Kế trá hàng",
-  "context": "Mùa xuân năm 981, Hầu Nhân Bảo và Tôn Toàn Hưng đem quân Tống tới Lạng Sơn. Lê Hoàn tự làm tướng đi chặn, sai quân sĩ trá hàng để dụ Nhân Bảo vào rồi chém.",
-  "seed": 3010,
+  "title": "Kế \"Trá Hàng\" Lạng Sơn",
+  "context": "Quân bộ Tống của Hầu Nhân Bảo tiến tới Lạng Sơn. Lê Đại Hành sai người sang trá hàng để dụ Nhân Bảo (Toàn thư). Sử không chép tên người trá hàng; đường đi đêm và tấm bản đồ là chi tiết của game.",
+  "seed": 2305,
   "map": {
     "legend": {
       ".": "plain",
@@ -26,44 +26,56 @@
     ]
   },
   "areas": {
-    "thung-lung": {
+    "trai": {
       "rect": [
-        10,
+        19,
         2,
-        12,
+        21,
+        4
+      ]
+    },
+    "canh-1": {
+      "rect": [
+        8,
+        2,
+        10,
         5
       ]
     },
-    "deo": {
-      "tiles": [
-        [
-          6,
-          3
-        ],
-        [
-          7,
-          3
-        ],
-        [
-          6,
-          4
-        ],
-        [
-          7,
-          4
-        ]
+    "canh-2": {
+      "rect": [
+        12,
+        1,
+        14,
+        6
+      ]
+    },
+    "canh-3": {
+      "rect": [
+        15,
+        2,
+        18,
+        5
       ]
     }
   },
-  "turnLimit": 15,
+  "turnLimit": 12,
   "startingSupply": 60,
   "startingMorale": 60,
   "player": [
     {
-      "id": "le-hoan",
-      "unitId": "le-hoan",
+      "id": "tra-hang",
+      "unitId": "quan-tra-hang",
       "at": [
-        3,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "le-hoan",
+      "unitId": "le-hoan-p3",
+      "at": [
+        1,
         3
       ]
     },
@@ -71,107 +83,95 @@
       "id": "pham-cu-lang",
       "unitId": "pham-cu-lang",
       "at": [
-        5,
-        4
+        3,
+        3
       ]
     },
     {
-      "id": "tra-hang",
-      "unitId": "quan-tra-hang",
+      "id": "duong-van-nga",
+      "unitId": "duong-van-nga",
       "at": [
-        2,
-        5
+        0,
+        4
       ]
     },
     {
       "id": "td-bo-1",
       "unitId": "quan-thap-dao-bo",
       "at": [
-        4,
-        4
+        2,
+        2
       ]
     },
     {
       "id": "td-cung-1",
       "unitId": "quan-thap-dao-cung",
       "at": [
-        2,
-        2
-      ]
-    },
-    {
-      "id": "td-cung-2",
-      "unitId": "quan-thap-dao-cung",
-      "at": [
-        3,
-        5
-      ]
-    },
-    {
-      "id": "td-ky-1",
-      "unitId": "quan-thap-dao-ky",
-      "at": [
         1,
-        4
+        5
       ]
     }
   ],
   "enemies": [
     {
-      "id": "ton-toan-hung",
-      "unitId": "ton-toan-hung",
+      "id": "canh-1-0",
+      "unitId": "quan-tong",
+      "at": [
+        9,
+        3
+      ],
+      "behavior": "hold",
+      "tag": "canh-1"
+    },
+    {
+      "id": "canh-1-1",
+      "unitId": "quan-tong",
+      "at": [
+        9,
+        4
+      ],
+      "behavior": "hold",
+      "tag": "canh-1"
+    },
+    {
+      "id": "canh-2-0",
+      "unitId": "quan-tong",
       "at": [
         13,
-        3
-      ],
-      "behavior": "charge",
-      "isBoss": true,
-      "onZeroHp": "retreat"
-    },
-    {
-      "id": "tong-1",
-      "unitId": "quan-tong",
-      "at": [
-        10,
-        3
-      ],
-      "behavior": "charge"
-    },
-    {
-      "id": "tong-2",
-      "unitId": "quan-tong",
-      "at": [
-        10,
-        4
-      ],
-      "behavior": "charge"
-    },
-    {
-      "id": "tong-3",
-      "unitId": "quan-tong",
-      "at": [
-        12,
         2
       ],
-      "behavior": "charge"
+      "behavior": "hold",
+      "tag": "canh-2"
     },
     {
-      "id": "tong-cung-1",
+      "id": "canh-2-1",
       "unitId": "cung-tong",
       "at": [
-        14,
-        4
+        13,
+        5
       ],
-      "behavior": "in-range"
+      "behavior": "hold",
+      "tag": "canh-2"
     },
     {
-      "id": "tong-ky-1",
-      "unitId": "ky-tong",
+      "id": "canh-3-0",
+      "unitId": "quan-tong",
       "at": [
-        15,
+        17,
         3
       ],
-      "behavior": "charge"
+      "behavior": "hold",
+      "tag": "canh-3"
+    },
+    {
+      "id": "canh-3-1",
+      "unitId": "ky-tong",
+      "at": [
+        18,
+        4
+      ],
+      "behavior": "hold",
+      "tag": "canh-3"
     },
     {
       "id": "hau-nhan-bao",
@@ -187,7 +187,7 @@
       "id": "than-binh-1",
       "unitId": "quan-tong",
       "at": [
-        19,
+        20,
         2
       ],
       "behavior": "hold"
@@ -196,7 +196,7 @@
       "id": "than-binh-2",
       "unitId": "quan-tong",
       "at": [
-        19,
+        20,
         4
       ],
       "behavior": "hold"
@@ -205,110 +205,124 @@
   "reinforcements": [],
   "events": [
     {
-      "id": "co-hang",
+      "id": "bao-dong-1",
       "trigger": {
-        "turn": 4
-      },
-      "effects": [
-        {
-          "type": "scene",
-          "id": "p3-ch05-t4"
-        },
-        {
-          "type": "set-behavior",
-          "units": [
-            "hau-nhan-bao"
-          ],
-          "behavior": "march",
-          "goalArea": "thung-lung"
-        },
-        {
-          "type": "notice",
-          "text": "Quân ta dựng cờ hàng. Hầu Nhân Bảo dẫn thân binh tiến vào thung lũng nhận hàng."
-        }
-      ]
-    },
-    {
-      "id": "phuc-binh",
-      "trigger": {
-        "reached": "thung-lung",
-        "unitId": "hau-nhan-bao"
+        "reached": "canh-1"
       },
       "effects": [
         {
           "type": "notice",
-          "text": "Phục binh trên sườn núi khép lại!"
-        },
-        {
-          "type": "spawn",
-          "faction": "player",
-          "units": [
-            {
-              "id": "phuc-1",
-              "unitId": "quan-thap-dao-bo",
-              "at": [
-                9,
-                1
-              ]
-            },
-            {
-              "id": "phuc-2",
-              "unitId": "quan-thap-dao-cung",
-              "at": [
-                13,
-                1
-              ]
-            },
-            {
-              "id": "phuc-3",
-              "unitId": "quan-thap-dao-bo",
-              "at": [
-                9,
-                6
-              ]
-            },
-            {
-              "id": "phuc-4",
-              "unitId": "quan-thap-dao-cung",
-              "at": [
-                13,
-                6
-              ]
-            }
-          ]
+          "text": "Lính canh Tống thấy bóng người: trạm canh báo động."
         },
         {
           "type": "set-behavior",
           "units": [
-            "hau-nhan-bao"
+            "canh-1-0",
+            "canh-1-1"
           ],
           "behavior": "charge"
         },
         {
-          "type": "morale",
-          "faction": "enemy",
-          "value": -15
+          "type": "counter",
+          "name": "bao-dong",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "bao-dong-2",
+      "trigger": {
+        "reached": "canh-2"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Lính canh Tống thấy bóng người: trạm canh báo động."
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "canh-2-0",
+            "canh-2-1"
+          ],
+          "behavior": "charge"
+        },
+        {
+          "type": "counter",
+          "name": "bao-dong",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "bao-dong-3",
+      "trigger": {
+        "reached": "canh-3"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Lính canh Tống thấy bóng người: trạm canh báo động."
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "canh-3-0",
+            "canh-3-1"
+          ],
+          "behavior": "charge"
+        },
+        {
+          "type": "counter",
+          "name": "bao-dong",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "toi-trai",
+      "trigger": {
+        "reached": "trai",
+        "unitId": "tra-hang"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p3-ch05-thu"
         }
       ]
     }
   ],
-  "items": [],
+  "vision": 3,
+  "items": [
+    {
+      "id": "ban-do",
+      "tag": "ban-do",
+      "name": "Bản Đồ Hành Quân Tống (hư cấu)",
+      "at": [
+        18,
+        6
+      ]
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
-      "text": "Dụ Hầu Nhân Bảo vào thung lũng và hạ ông",
+      "text": "Đưa người trá hàng tới trại Hầu Nhân Bảo",
       "condition": {
-        "type": "defeat-unit",
-        "unitId": "hau-nhan-bao"
+        "type": "reach-tile",
+        "unitId": "tra-hang",
+        "area": "trai"
       }
     },
     "secondary": [
       {
-        "id": "toan-hung",
-        "text": "Đẩy lui phó tướng Tôn Toàn Hưng",
+        "id": "ban-do",
+        "text": "Lấy Bản Đồ Hành Quân Tống ở góc đông nam",
         "condition": {
-          "type": "defeat-unit",
-          "unitId": "ton-toan-hung"
+          "type": "collect",
+          "itemTag": "ban-do",
+          "count": 1
         },
         "reward": {
           "materials": 2
@@ -317,14 +331,15 @@
     ],
     "character": [
       {
-        "id": "lang-deo",
-        "text": "Phạm Cự Lạng đứng chặn ở đèo phía tây 2 lượt",
+        "id": "cu-lang",
+        "text": "Phạm Cự Lạng hạ ít nhất 2 lính Tống",
         "condition": {
-          "type": "unit-action",
-          "unitId": "pham-cu-lang",
-          "action": "stand-on",
-          "area": "deo",
-          "turns": 2
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "pham-cu-lang"
+          ],
+          "value": 2
         },
         "reward": {
           "materials": 1
@@ -333,30 +348,32 @@
     ],
     "mastery": [
       {
-        "id": "tra-hang",
-        "text": "Lính trá hàng không bị hạ",
+        "id": "lang-le",
+        "text": "Không trạm canh nào báo động",
         "condition": {
-          "type": "protect-unit",
-          "unitId": "tra-hang"
+          "type": "counter-at-most",
+          "counter": "bao-dong",
+          "value": 0
         },
         "reward": {
-          "weapons": [
-            "dai-dao"
-          ]
+          "items": {
+            "binh-phu": 1
+          }
         }
       }
     ]
   },
   "hints": [
-    "Đèo phía tây chỉ rộng hai ô; người đứng chặn ở đó sẽ giữ được quân Tống.",
-    "Lượt 4 quân ta dựng cờ hàng. Hầu Nhân Bảo sẽ tiến vào thung lũng giữa, không đánh ai, cho tới khi phục binh khép lại.",
-    "Tôn Toàn Hưng về 0 HP thì rút lui."
+    "Đêm: chỉ thấy địch trong 3 ô. Bước vào vùng quanh một trạm canh là trạm đó kéo ra đánh.",
+    "Người trá hàng phải tự đi tới trại; người khác dọn đường hoặc giữ chân lính canh."
   ],
+  "rewards": {
+    "materials": 2
+  },
   "deployment": {
     "forced": [
-      "le-hoan",
-      "pham-cu-lang",
-      "tra-hang"
+      "tra-hang",
+      "le-hoan"
     ]
   },
   "dialogues": {

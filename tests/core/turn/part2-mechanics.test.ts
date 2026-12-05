@@ -69,6 +69,16 @@ describe("cơ chế mới Phần II", () => {
     assert.equal(alive(s, "enemy").length, 1);
   });
 
+  it("bão (damage): chỉ trúng đơn vị đứng trên các ô của vùng, đúng phe, không chết", () => {
+    const script: ScriptEvent[] = [{ id: "bao", trigger: { turn: 2 }, effects: [{ type: "damage", tiles: [[0, 0], [4, 4], [2, 1]], value: 50, faction: "enemy", text: "Bão." }] }];
+    const setup = open({ script });
+    let s = battle(setup, [mkUnit("a", "player", [0, 0]), mkUnit("far", "enemy", [4, 4], { behavior: "hold" }), mkUnit("safe", "enemy", [3, 3], { behavior: "hold" })]);
+    s = applyCommand(setup, applyCommand(setup, s, { type: "end-turn" }).state, { type: "end-turn" }).state;
+    assert.equal(unitById(s, "far").hp, 1);
+    assert.equal(unitById(s, "safe").hp, unitById(s, "safe").stats.hp);
+    assert.equal(unitById(s, "a").hp, unitById(s, "a").stats.hp);
+  });
+
   it("diễn tập: không mất Độ bền", () => {
     const setup = open({ practice: true });
     const s0 = battle(setup, [mkUnit("a", "player", [0, 0]), mkUnit("e", "enemy", [1, 1], { behavior: "hold", stats: { hp: 60 } })]);

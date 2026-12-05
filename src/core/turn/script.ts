@@ -33,7 +33,9 @@ export type Effect =
   /** Cho các đơn vị luôn hiện dù ngoài tầm nhìn. */
   | { type: "reveal"; units: string[] }
   /** Cho đơn vị rời bàn cờ ngay (ví dụ thuyền đắm vì bão), kèm dòng nhật ký. */
-  | { type: "remove"; units: string[]; text?: string };
+  | { type: "remove"; units: string[]; text?: string }
+  /** Mọi đơn vị (của `faction` nếu có) đứng trên các ô mất `value` HP nhưng còn ít nhất 1 (ví dụ bão biển). */
+  | { type: "damage"; tiles: Pos[]; value: number; faction?: Faction; text?: string };
 
 export interface ScriptEvent {
   id: string;

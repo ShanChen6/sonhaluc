@@ -42,6 +42,9 @@ export const SKILL = {
   // Phần 1 (thiết kế 10 phần)
   /** Dương Như Ngọc: hồi HP cho một đồng minh đứng kề (lệnh chủ động, dùng mỗi lượt). */
   anDan: "an-dan",
+  // Phần 3
+  /** Hồng Hiến: còn trên bàn cờ thì bảng trận báo trước hướng gió 2 lượt tới. */
+  thienVan: "thien-van",
 } as const;
 
 export const SKILL_NUM = {

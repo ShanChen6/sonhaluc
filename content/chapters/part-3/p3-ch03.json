@@ -3,123 +3,485 @@
   "part": 3,
   "stage": 1,
   "number": 3,
-  "title": "Tây Đô và ngọn lửa trên sông",
-  "context": "Cuối năm 979, Nguyễn Bặc, Đinh Điền, Phạm Hạp ngờ Lê Hoàn sẽ bất lợi cho vua nhỏ, chia đường thủy bộ tiến về kinh. Lê Hoàn đánh ở Tây Đô; Điền, Bặc thua, đem quân thủy ra đánh.",
-  "seed": 2808,
-  "fire": {
-    "damage": 9,
-    "winds": [
-      "w",
-      "w",
-      "n",
-      "w",
-      "s",
-      "e",
-      "e",
-      "e",
-      "s",
-      "e",
-      "e",
-      "e",
-      "n",
-      "e",
-      "e",
-      "e"
-    ]
-  },
+  "title": "Bão Tố Biển Hoa Lư",
+  "context": "Cũng năm 979, Ngô Nhật Khánh dẫn hơn nghìn chiến thuyền Chiêm Thành theo cửa biển định đánh Hoa Lư. Đến cửa biển thì gặp bão, thuyền đắm gần hết, Khánh chết (Toàn thư). Trận chặn cửa biển trước cơn bão là diễn giải của game.",
+  "seed": 2303,
   "map": {
     "legend": {
-      ".": "plain",
-      "=": "road",
+      "T": "mudflat",
+      "M": "mountain",
       "F": "fort",
-      "h": "hill",
-      "f": "forest",
-      "v": "village",
-      "x": "ferry",
-      "R": "river",
       "w": "shallow-water",
-      "r": "reeds"
+      "v": "village",
+      "R": "river",
+      ".": "plain"
     },
     "rows": [
-      "..h..f.......h....f...",
-      ".FFF.....=========....",
-      ".FFF..h..=...v....=.h.",
-      "..=......=.....f..=...",
-      "..=====..=...h....=..v",
-      "......=====.......=...",
-      "r..x.....r....x.....r.",
-      "wwwwwwwwwwwwwwwwwwwwww",
-      "RRRRRRRRRRRRRRRRRRRRRR",
-      "RRRRRRRRRRRRRRRRRRRRRR",
-      "RRRRRRRRRRRRRRRRRRRRRR",
-      "wwwwwwwwwwwwwwwwwwwwww"
+      "vF.wRRRRRRRRRRRRRRRR",
+      "..TwRRRRRRRRRRRRMMRR",
+      "..TwRRRMMRRRRRRRMMRR",
+      "v.TwRRRMMRRRRRRRRRRR",
+      "F..wRRRRRRRRMMRRRRRR",
+      "F..wRRRRRRRRMMRRRRRR",
+      "v.TwRRRMMRRRRRRRRRRR",
+      "..TwRRRMMRRRRRRRMMRR",
+      "..TwRRRRRRRRRRRRMMRR",
+      "vF.wRRRRRRRRRRRRRRRR"
     ]
   },
   "areas": {
-    "tay-do": {
+    "bao": {
+      "tiles": [
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          12,
+          0
+        ],
+        [
+          13,
+          0
+        ],
+        [
+          14,
+          0
+        ],
+        [
+          19,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          14,
+          1
+        ],
+        [
+          19,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          12,
+          2
+        ],
+        [
+          13,
+          2
+        ],
+        [
+          14,
+          2
+        ],
+        [
+          19,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          10,
+          3
+        ],
+        [
+          19,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          15,
+          4
+        ],
+        [
+          16,
+          4
+        ],
+        [
+          17,
+          4
+        ],
+        [
+          18,
+          4
+        ],
+        [
+          19,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          15,
+          5
+        ],
+        [
+          16,
+          5
+        ],
+        [
+          17,
+          5
+        ],
+        [
+          18,
+          5
+        ],
+        [
+          19,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          19,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          10,
+          7
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          12,
+          7
+        ],
+        [
+          13,
+          7
+        ],
+        [
+          14,
+          7
+        ],
+        [
+          19,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          12,
+          8
+        ],
+        [
+          13,
+          8
+        ],
+        [
+          14,
+          8
+        ],
+        [
+          19,
+          8
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          9
+        ],
+        [
+          11,
+          9
+        ],
+        [
+          12,
+          9
+        ],
+        [
+          13,
+          9
+        ],
+        [
+          14,
+          9
+        ],
+        [
+          19,
+          9
+        ]
+      ]
+    },
+    "bo": {
       "rect": [
-        1,
-        1,
-        3,
-        2
+        0,
+        0,
+        2,
+        9
       ]
     }
   },
-  "turnLimit": 16,
-  "startingSupply": 70,
-  "startingMorale": 55,
+  "turnLimit": 10,
+  "startingSupply": 60,
+  "startingMorale": 60,
   "player": [
     {
       "id": "le-hoan",
-      "unitId": "le-hoan",
-      "at": [
-        2,
-        2
-      ]
-    },
-    {
-      "id": "td-bo-2",
-      "unitId": "quan-thap-dao-bo",
-      "at": [
-        3,
-        2
-      ]
-    },
-    {
-      "id": "td-bo-1",
-      "unitId": "quan-thap-dao-bo",
+      "unitId": "le-hoan-p3",
       "at": [
         1,
-        3
+        4
+      ]
+    },
+    {
+      "id": "pham-cu-lang",
+      "unitId": "pham-cu-lang",
+      "at": [
+        1,
+        5
+      ]
+    },
+    {
+      "id": "hong-hien",
+      "unitId": "hong-hien",
+      "at": [
+        0,
+        4
+      ]
+    },
+    {
+      "id": "duong-van-nga",
+      "unitId": "duong-van-nga",
+      "at": [
+        0,
+        5
       ]
     },
     {
       "id": "td-cung-1",
       "unitId": "quan-thap-dao-cung",
       "at": [
-        1,
-        2
+        2,
+        3
       ]
     },
     {
       "id": "td-cung-2",
       "unitId": "quan-thap-dao-cung",
       "at": [
-        3,
-        1
-      ]
-    },
-    {
-      "id": "td-ky-1",
-      "unitId": "quan-thap-dao-ky",
-      "at": [
         2,
-        4
+        6
       ]
     },
     {
-      "id": "td-ky-2",
-      "unitId": "quan-thap-dao-ky",
+      "id": "thuy-1",
+      "unitId": "thuy-quan-dai-co-viet",
+      "at": [
+        4,
+        3
+      ]
+    },
+    {
+      "id": "thuy-2",
+      "unitId": "thuy-quan-dai-co-viet",
+      "at": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "thuy-3",
+      "unitId": "thuy-quan-dai-co-viet",
+      "at": [
+        4,
+        7
+      ]
+    },
+    {
+      "id": "thuy-4",
+      "unitId": "thuy-quan-dai-co-viet",
       "at": [
         3,
         4
@@ -128,271 +490,187 @@
   ],
   "enemies": [
     {
-      "id": "dinh-dien",
-      "unitId": "dinh-dien-khoi-binh",
+      "id": "tien-phong",
+      "unitId": "tuong-tien-phong-chiem",
       "at": [
-        11,
-        2
-      ],
-      "behavior": "charge",
-      "isBoss": true,
-      "onZeroHp": "retreat"
-    },
-    {
-      "id": "bac-bo",
-      "unitId": "nguyen-bac-khoi-binh",
-      "at": [
-        13,
+        15,
         4
       ],
       "behavior": "charge",
-      "isBoss": true,
-      "onZeroHp": "retreat"
+      "isBoss": true
     },
     {
-      "id": "kb-1",
-      "unitId": "quan-khoi-binh",
+      "id": "cn-1",
+      "unitId": "thuyen-chien-chiem-nhe",
       "at": [
-        9,
-        3
+        14,
+        2
       ],
       "behavior": "charge"
     },
     {
-      "id": "kb-2",
-      "unitId": "quan-khoi-binh",
+      "id": "cn-2",
+      "unitId": "thuyen-chien-chiem-nhe",
       "at": [
-        10,
+        14,
+        7
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "cn-3",
+      "unitId": "thuyen-chien-chiem-nhe",
+      "at": [
+        17,
+        4
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "nhat-khanh",
+      "unitId": "ngo-nhat-khanh-chiem",
+      "at": [
+        19,
         5
       ],
-      "behavior": "charge"
+      "behavior": "hold",
+      "isBoss": true
     },
     {
-      "id": "kb-cung",
-      "unitId": "cung-khoi-binh",
+      "id": "tc-1",
+      "unitId": "thuyen-chiem",
       "at": [
-        12,
-        1
-      ],
-      "behavior": "in-range"
+        19,
+        2
+      ]
     },
     {
-      "id": "kb-3",
-      "unitId": "quan-khoi-binh",
+      "id": "tc-2",
+      "unitId": "thuyen-chiem",
       "at": [
-        15,
-        3
-      ],
-      "behavior": "charge"
+        19,
+        7
+      ]
+    },
+    {
+      "id": "tc-3",
+      "unitId": "thuyen-chiem",
+      "at": [
+        18,
+        5
+      ]
     }
   ],
-  "reinforcements": [],
+  "reinforcements": [
+    {
+      "turn": 3,
+      "units": [
+        {
+          "id": "cn-4",
+          "unitId": "thuyen-chien-chiem-nhe",
+          "at": [
+            19,
+            0
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "cn-5",
+          "unitId": "thuyen-chien-chiem-nhe",
+          "at": [
+            19,
+            9
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "cn-6",
+          "unitId": "thuyen-chien-chiem-nhe",
+          "at": [
+            19,
+            4
+          ],
+          "behavior": "charge"
+        }
+      ]
+    }
+  ],
   "events": [
     {
-      "id": "ra-song",
+      "id": "bao-1",
       "trigger": {
-        "turn": 6
+        "turn": 4
       },
       "effects": [
         {
           "type": "scene",
-          "id": "p3-ch03-t6"
+          "id": "p3-ch03-bao"
         },
         {
-          "type": "notice",
-          "text": "Điền, Bặc đem quân thủy ra sông. Thuyền ta xuống bến."
-        },
-        {
-          "type": "spawn",
-          "faction": "player",
-          "units": [
-            {
-              "id": "thuy-1",
-              "unitId": "thuy-quan-dai-co-viet",
-              "at": [
-                3,
-                7
-              ]
-            },
-            {
-              "id": "thuy-2",
-              "unitId": "thuy-quan-dai-co-viet",
-              "at": [
-                4,
-                7
-              ]
-            },
-            {
-              "id": "thuy-3",
-              "unitId": "thuy-quan-dai-co-viet",
-              "at": [
-                14,
-                7
-              ]
-            },
-            {
-              "id": "thuy-4",
-              "unitId": "thuy-quan-dai-co-viet",
-              "at": [
-                9,
-                7
-              ]
-            }
-          ]
-        },
-        {
-          "type": "remove",
-          "units": [
-            "dinh-dien",
-            "bac-bo"
-          ]
-        },
-        {
-          "type": "spawn",
-          "faction": "enemy",
-          "units": [
-            {
-              "id": "dien-thuyen",
-              "unitId": "thuyen-chi-huy-khoi-binh",
-              "at": [
-                12,
-                9
-              ],
-              "behavior": "charge",
-              "isBoss": true
-            },
-            {
-              "id": "bac-thuyen",
-              "unitId": "thuyen-chi-huy-khoi-binh",
-              "at": [
-                16,
-                9
-              ],
-              "behavior": "hold",
-              "isBoss": true,
-              "onZeroHp": "capture"
-            },
-            {
-              "id": "tkb-1",
-              "unitId": "thuyen-khoi-binh",
-              "at": [
-                10,
-                9
-              ],
-              "behavior": "in-range"
-            },
-            {
-              "id": "tkb-2",
-              "unitId": "thuyen-khoi-binh",
-              "at": [
-                11,
-                9
-              ],
-              "behavior": "charge"
-            },
-            {
-              "id": "tkb-3",
-              "unitId": "thuyen-khoi-binh",
-              "at": [
-                13,
-                9
-              ],
-              "behavior": "in-range"
-            },
-            {
-              "id": "tkb-4",
-              "unitId": "thuyen-khoi-binh",
-              "at": [
-                14,
-                9
-              ],
-              "behavior": "hold"
-            },
-            {
-              "id": "pham-hap-kb",
-              "unitId": "pham-hap-khoi-binh",
-              "at": [
-                20,
-                4
-              ],
-              "behavior": "charge",
-              "isBoss": true,
-              "onZeroHp": "retreat"
-            }
-          ]
+          "type": "damage",
+          "area": "bao",
+          "value": 10,
+          "text": "Bão nổi! Thuyền ngoài chỗ khuất đảo bị sóng đánh tơi tả."
         }
       ]
     },
     {
-      "id": "thuyen-chiem",
+      "id": "bao-2",
       "trigger": {
-        "turn": 8,
+        "turn": 7
+      },
+      "effects": [
+        {
+          "type": "damage",
+          "area": "bao",
+          "value": 12,
+          "text": "Cơn bão thứ hai ập tới."
+        }
+      ]
+    },
+    {
+      "id": "tien-phong-som",
+      "trigger": {
+        "defeated": "tien-phong"
+      },
+      "if": {
+        "type": "not",
+        "of": {
+          "type": "turn-reached",
+          "value": 7
+        }
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "tien-phong-som",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "bao-lon",
+      "trigger": {
+        "turn": 10,
         "phase": "enemy"
       },
       "effects": [
         {
-          "type": "scene",
-          "id": "p3-ch03-t8"
-        },
-        {
-          "type": "spawn",
-          "faction": "enemy",
-          "units": [
-            {
-              "id": "chiem-1",
-              "unitId": "thuyen-chiem",
-              "at": [
-                21,
-                8
-              ],
-              "tag": "chiem"
-            },
-            {
-              "id": "chiem-2",
-              "unitId": "thuyen-chiem",
-              "at": [
-                21,
-                9
-              ],
-              "tag": "chiem"
-            },
-            {
-              "id": "chiem-3",
-              "unitId": "thuyen-chiem",
-              "at": [
-                21,
-                10
-              ],
-              "tag": "chiem"
-            },
-            {
-              "id": "chiem-4",
-              "unitId": "thuyen-chiem",
-              "at": [
-                20,
-                10
-              ],
-              "tag": "chiem"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "bao",
-      "trigger": {
-        "turn": 10
-      },
-      "effects": [
-        {
           "type": "remove",
           "units": [
-            "chiem-1",
-            "chiem-2",
-            "chiem-3",
-            "chiem-4"
+            "tien-phong",
+            "cn-1",
+            "cn-2",
+            "cn-3",
+            "nhat-khanh",
+            "tc-1",
+            "tc-2",
+            "tc-3",
+            "cn-4",
+            "cn-5",
+            "cn-6"
           ],
-          "text": "Bão nổi ngoài cửa biển. Thuyền Chiêm của Ngô Nhật Khánh đắm cả."
+          "text": "Bão lớn ngoài cửa biển. Hạm đội Chiêm của Ngô Nhật Khánh đắm cả."
         }
       ]
     }
@@ -401,47 +679,34 @@
   "objectives": {
     "primary": {
       "id": "main",
-      "text": "Pha bộ: đẩy lui Đinh Điền và Nguyễn Bặc khỏi Tây Đô. Pha sông (từ lượt 6): hạ thuyền Đinh Điền, bắt Nguyễn Bặc; Phạm Hạp rút chạy",
+      "text": "Giữ cửa biển tới khi bão lớn nổi (hết lượt 10)",
       "condition": {
-        "type": "all",
-        "of": [
-          {
-            "type": "defeat-unit",
-            "unitId": "dien-thuyen"
-          },
-          {
-            "type": "defeat-unit",
-            "unitId": "bac-thuyen"
-          },
-          {
-            "type": "defeat-unit",
-            "unitId": "pham-hap-kb"
-          }
-        ]
+        "type": "turn-reached",
+        "value": 11
       }
     },
     "secondary": [
       {
-        "id": "hoa-cong",
-        "text": "Đốt ít nhất 4 thuyền bằng một đợt Hỏa công",
+        "id": "tien-phong",
+        "text": "Hạ tướng tiên phong Chiêm trước cơn bão thứ hai (lượt 7)",
         "condition": {
           "type": "counter-at-least",
-          "counter": "fire-max",
-          "value": 4
+          "counter": "tien-phong-som",
+          "value": 1
         },
         "reward": {
-          "materials": 3
+          "materials": 2
         }
       }
     ],
     "character": [
       {
-        "id": "hoan-dien",
-        "text": "Lê Hoàn đánh chìm thuyền Đinh Điền",
+        "id": "an-dan",
+        "text": "Dương Vân Nga hồi tổng cộng từ 16 HP",
         "condition": {
           "type": "counter-at-least",
-          "counter": "down-by:le-hoan:dien-thuyen",
-          "value": 1
+          "counter": "healed",
+          "value": 16
         },
         "reward": {
           "materials": 1
@@ -451,28 +716,38 @@
     "mastery": [
       {
         "id": "ven-toan",
-        "text": "Không mất đơn vị nào",
+        "text": "Không đơn vị nào gục, Sĩ khí cuối trận từ 70",
         "condition": {
-          "type": "no-unit-lost"
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "morale-at-least",
+              "value": 70
+            }
+          ]
         },
         "reward": {
-          "weapons": [
-            "thuyen-chi-huy"
-          ]
+          "items": {
+            "an-trien": 1
+          }
         }
       }
     ]
   },
   "hints": [
-    "Từ lượt 6 trận chuyển ra sông. Cung nỏ trên bờ dùng được Hỏa công một lần mỗi người.",
-    "Lửa lan sang thuyền địch đứng ngay xuôi chiều gió; xem ô Gió để canh lượt gió đông.",
-    "Lượt 8 thuyền Chiêm xuất hiện ngoài cửa sông, lượt 10 gặp bão. Không cần đánh."
+    "Lượt 4 và lượt 7 có bão: thuyền nào không đứng sát đảo đá thì mất máu (không chìm). Thuyền Chiêm cũng vậy.",
+    "Hồng Hiến báo trước: lượt 10 bão lớn đánh đắm cả hạm đội Chiêm. Chỉ cần giữ được tới đó.",
+    "Thắng chương này mở thăng cấp Lê Đại Hành Hoàng Đế cho Lê Hoàn."
   ],
+  "rewards": {
+    "materials": 2
+  },
   "deployment": {
     "forced": [
-      "le-hoan",
-      "td-cung-1",
-      "td-cung-2"
+      "le-hoan"
     ]
   },
   "dialogues": {

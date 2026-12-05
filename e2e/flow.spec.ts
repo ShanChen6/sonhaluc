@@ -98,7 +98,7 @@ test("chiến dịch độc lập: chưa thắng chương nào vẫn nhảy th�
 test("Phần 2 đã thắng 10 chương: mở Chương 11, hai cảnh trước trận chiếu lần lượt", async ({ page }) => {
   const done = { bestTurns: 9, achieved: ["main"] };
   const ids = Array.from({ length: 10 }, (_, i) => `p2-ch${String(i + 1).padStart(2, "0")}`);
-  const save = { version: 4, playerName: "Minh", cleared: Object.fromEntries(ids.map((id) => [id, done])), difficulty: { "2": "normal" }, campaigns: {} };
+  const save = { version: 5, playerName: "Minh", cleared: Object.fromEntries(ids.map((id) => [id, done])), difficulty: { "2": "normal" }, campaigns: {} };
   await page.addInitScript((s) => window.localStorage.setItem("sonhaluc.save", s), JSON.stringify(save));
   await page.goto("/game");
   await page.getByRole("button", { name: "Tiếp tục (Minh)" }).click();
@@ -111,6 +111,18 @@ test("Phần 2 đã thắng 10 chương: mở Chương 11, hai cảnh trước t
   await expect(page.getByTestId("speaker")).toHaveText("Nguyễn Bặc");
   await page.getByRole("button", { name: "Bỏ qua" }).click();
   await expect(page.getByTestId("prep")).toBeVisible();
+});
+
+test("Phần 3 Ch.2: Hồng Hiến báo trước hướng gió hai lượt tới", async ({ page }) => {
+  const save = { version: 5, playerName: "Minh", cleared: { "p3-ch01": { bestTurns: 9, achieved: ["main"] } }, difficulty: { "3": "normal" }, campaigns: {} };
+  await page.addInitScript((s) => window.localStorage.setItem("sonhaluc.save", s), JSON.stringify(save));
+  await page.goto("/game");
+  await page.getByRole("button", { name: "Tiếp tục (Minh)" }).click();
+  await page.getByTestId("part-3").click();
+  await page.getByTestId("chapter-p3-ch02").click();
+  await skipToBattle(page);
+  await expect(page.getByTestId("objectives")).toContainText("Phạm Hạp");
+  await expect(page.getByTestId("wind-forecast")).toContainText("Thiên Văn (Hồng Hiến)");
 });
 
 test("chương mở lần lượt: chơi mới chỉ mở Chương 1", async ({ page }) => {

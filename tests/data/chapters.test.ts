@@ -128,13 +128,13 @@ test("rewardsFor: thưởng chương và thưởng của nhiệm vụ đã đạ
   assert.equal(rewardsFor(def, ["main", "ruong"]).length, 2);
 });
 
-test("Phần III Lê Hoàn: 7 chương, nhân vật chính có mặt và phải bảo vệ", () => {
+test("Phần 3 Lê Hoàn: 11 chương, nhân vật chính có mặt và phải bảo vệ", () => {
   assert.deepEqual(
     PARTS.map((p) => p.hero),
     ["ngo-quyen", "dinh-bo-linh", "le-hoan"],
   );
   const p3 = CHAPTERS.filter((c) => c.part === 3);
-  assert.equal(p3.length, 7);
+  assert.equal(p3.length, 11);
   for (const c of p3) assert.ok(loadChapter(c.id).initial().units.find((u) => u.id === "le-hoan")?.isProtected, `${c.id}: Lê Hoàn`);
 });
 

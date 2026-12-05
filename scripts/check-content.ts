@@ -199,6 +199,7 @@ function checkChapter(f: string, c: ChapterDef): void {
         if (!terrainIds.has(x.terrain)) err(`${at}: không có địa hình ${x.terrain}`);
       }
       if (x.type === "set-behavior" && x.goalArea && !(x.goalArea in c.areas)) err(`${at}: không có vùng ${x.goalArea}`);
+      if (x.type === "damage" && !(x.area in c.areas)) err(`${at}: không có vùng ${x.area}`);
       if (x.type === "set-faction" || x.type === "set-behavior") for (const u of x.units) if (!ids.has(u)) err(`${at}: không có quân ${u}`);
       if (x.type === "remove-items") for (const id of x.ids) if (!c.items.some((it) => it.id === id)) err(`${at}: không có vật phẩm ${id}`);
     }
