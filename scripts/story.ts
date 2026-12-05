@@ -39,7 +39,7 @@ export function parseStory(md: string, file = "story.md"): Scene[] {
       return;
     }
     if (inCode) return;
-    const h = line.match(/^## (p\d-ch\d{2}-(?:pre|post)) — (.+)$/);
+    const h = line.match(/^## (p\d-ch\d{2}-(?:pre|post|t\d{1,2})) — (.+)$/);
     if (h) {
       cur = { id: h[1]!, title: h[2]!, setting: "", lines: [] };
       scenes.push(cur);

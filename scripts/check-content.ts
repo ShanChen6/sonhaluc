@@ -10,7 +10,7 @@ import { existsSync, readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import type { z } from "zod";
 import type { Condition } from "../src/core/objectives/objectives";
-import { chapterSchema, classFileSchema, libraryFileSchema, storyFileSchema, supportFileSchema, unitFileSchema, type ChapterDef } from "../src/data/schema";
+import { chapterSchema, classFileSchema, libraryFileSchema, storyFileSchema, supportFileSchema, unitFileSchema, type ChapterDef, type UnitDef } from "../src/data/schema";
 import { buildAll } from "./story";
 
 const ROOT = path.resolve("content");
@@ -44,7 +44,9 @@ function validate<T>(f: string, schema: z.ZodType<T>): T | undefined {
 
 const under = (sub: string) => files.filter((f) => f.startsWith(path.join(ROOT, sub) + path.sep) && parsed.has(f));
 
-const terrainIds = new Set(((parsed.get(path.join(ROOT, "terrain/terrain.json")) as { terrain?: { id: string }[] })?.terrain ?? []).map((t) => t.id));
+const terrainList = (parsed.get(path.join(ROOT, "terrain/terrain.json")) as { terrain?: { id: string; moveCost: Record<string, number | null> }[] })?.terrain ?? [];
+const terrainIds = new Set(terrainList.map((t) => t.id));
+const terrainCost = new Map(terrainList.map((t) => [t.id, t.moveCost]));
 const weaponIds = new Set(((parsed.get(path.join(ROOT, "weapons/weapons.json")) as { weapons?: { id: string }[] })?.weapons ?? []).map((w) => w.id));
 
 const classIds = new Set<string>();
@@ -55,12 +57,14 @@ for (const f of under("classes")) {
 }
 
 const unitIds = new Set<string>();
+const unitDefs = new Map<string, UnitDef>();
 const protectedUnits = new Set<string>();
 for (const f of under("units")) {
   const file = validate(f, unitFileSchema);
   for (const u of file?.units ?? []) {
     if (unitIds.has(u.id)) errors.push(`${rel(f)}: id đơn vị trùng: ${u.id}`);
     unitIds.add(u.id);
+    unitDefs.set(u.id, u);
     if (!weaponIds.has(u.weaponId)) errors.push(`${rel(f)}: ${u.id}: không có vũ khí ${u.weaponId}`);
     if (u.isProtected) protectedUnits.add(u.id);
     if (u.classId && !classIds.has(u.classId)) errors.push(`${rel(f)}: ${u.id}: không có binh chủng ${u.classId}`);
@@ -87,10 +91,14 @@ for (const f of under("dialogues/support")) {
   }
 }
 
-function conditionRefs(c: Condition, out: { units: string[]; areas: string[] }): void {
+/** `units`: đơn vị nhiệm vụ nhắc đích danh (phải xuất trận); `loose`: đơn vị chỉ cần có trong chương. */
+function conditionRefs(c: Condition, out: { units: string[]; areas: string[]; loose?: string[] }): void {
   if ("unitId" in c) out.units.push(c.unitId);
   if ("area" in c) out.areas.push(c.area);
+  if (c.type === "adjacent-turns" || c.type === "adjacent") out.units.push(c.a, c.b);
+  if ((c.type === "feat-at-least" || c.type === "units-in-area") && c.units) (out.loose ??= []).push(...c.units);
   if (c.type === "all" || c.type === "any") for (const x of c.of) conditionRefs(x, out);
+  if (c.type === "not") conditionRefs(c.of, out);
 }
 
 function checkChapter(f: string, c: ChapterDef): void {
@@ -118,10 +126,25 @@ function checkChapter(f: string, c: ChapterDef): void {
 
   const ids = new Set<string>();
   const occupied = new Set<string>();
-  const all = [...c.player, ...c.enemies, ...c.reinforcements.flatMap((w) => w.units)];
+  const events = c.events ?? [];
+  const spawned = events.flatMap((e) => e.effects.flatMap((x) => (x.type === "spawn" ? x.units : [])));
+  const all = [...c.player, ...c.enemies, ...c.reinforcements.flatMap((w) => w.units), ...spawned];
+  const unitOfId = new Map<string, string>();
+  const tileAt = ([x, y]: readonly [number, number]) => legend[rows[y]?.[x] ?? ""] ?? "";
   for (const p of all) {
-    if (ids.has(p.id)) err(`id đặt quân trùng: ${p.id}`);
+    // Sự kiện được đưa lại cùng một đơn vị (ví dụ tướng đã rút lui quay lại); khác đơn vị thì là trùng id.
+    if (ids.has(p.id) && unitOfId.get(p.id) !== p.unitId) err(`id đặt quân trùng: ${p.id}`);
     ids.add(p.id);
+    unitOfId.set(p.id, p.unitId);
+    if (p.goalArea && !(p.goalArea in c.areas)) err(`${p.id}: không có vùng ${p.goalArea}`);
+    if (p.behavior === "flee" && !p.goalArea) err(`${p.id}: hành vi flee cần goalArea`);
+    const def = unitDefs.get(p.unitId);
+    if (def && inBounds(p.at)) {
+      const base = tileAt(p.at);
+      const variants = overrides[base] ? [overrides[base].high, overrides[base].low] : [base];
+      const mt = p.moveType ?? def.moveType;
+      if (!variants.every((id) => terrainCost.get(id)?.[mt] != null)) err(`${p.id}: ${mt} không đứng được ở ô ${p.at.join(",")} (${base})`);
+    }
     if (!unitIds.has(p.unitId)) err(`${p.id}: không có đơn vị ${p.unitId}`);
     if (p.weaponId && !weaponIds.has(p.weaponId)) err(`${p.id}: không có vũ khí ${p.weaponId}`);
     if (p.guardArea && !(p.guardArea in c.areas)) err(`${p.id}: không có vùng ${p.guardArea}`);
@@ -142,6 +165,39 @@ function checkChapter(f: string, c: ChapterDef): void {
     for (const a of refs.areas) if (!(a in c.areas)) err(`nhiệm vụ ${o.id}: không có vùng ${a}`);
   }
   for (const s of [c.dialogues.pre, c.dialogues.post]) if (s && !sceneIds.has(s)) err(`không có cảnh hội thoại ${s}`);
+  for (const o of objs) {
+    const refs = { units: [] as string[], areas: [] as string[], loose: [] as string[] };
+    conditionRefs(o.condition, refs);
+    for (const u of refs.loose) if (!ids.has(u)) err(`nhiệm vụ ${o.id}: không có quân ${u}`);
+  }
+
+  // Sự kiện kịch bản: mọi tham chiếu tới cảnh, vùng, đơn vị, địa hình phải có thật.
+  const evIds = new Set<string>();
+  for (const e of events) {
+    const at = `sự kiện ${e.id}`;
+    if (evIds.has(e.id)) err(`${at}: id trùng`);
+    evIds.add(e.id);
+    const t = e.trigger;
+    if ("defeated" in t && !ids.has(t.defeated)) err(`${at}: không có quân ${t.defeated}`);
+    if ("reached" in t && !(t.reached in c.areas)) err(`${at}: không có vùng ${t.reached}`);
+    if ("turn" in t && t.turn > c.turnLimit + 1) err(`${at}: lượt ${t.turn} quá giới hạn ${c.turnLimit}`);
+    if (e.if) {
+      const refs = { units: [] as string[], areas: [] as string[], loose: [] as string[] };
+      conditionRefs(e.if, refs);
+      for (const u of [...refs.units, ...refs.loose]) if (!ids.has(u)) err(`${at}: không có quân ${u}`);
+      for (const a of refs.areas) if (!(a in c.areas)) err(`${at}: không có vùng ${a}`);
+    }
+    for (const x of e.effects) {
+      if (x.type === "scene" && !sceneIds.has(x.id)) err(`${at}: không có cảnh hội thoại ${x.id}`);
+      if (x.type === "set-tiles") {
+        if (!(x.area in c.areas)) err(`${at}: không có vùng ${x.area}`);
+        if (!terrainIds.has(x.terrain)) err(`${at}: không có địa hình ${x.terrain}`);
+      }
+      if (x.type === "set-behavior" && x.goalArea && !(x.goalArea in c.areas)) err(`${at}: không có vùng ${x.goalArea}`);
+      if (x.type === "set-faction" || x.type === "set-behavior") for (const u of x.units) if (!ids.has(u)) err(`${at}: không có quân ${u}`);
+      if (x.type === "remove-items") for (const id of x.ids) if (!c.items.some((it) => it.id === id)) err(`${at}: không có vật phẩm ${id}`);
+    }
+  }
 
   // Chọn quân: ô bắt buộc phải có thật; quân được nhiệm vụ nhắc tên hoặc cần bảo vệ thì phải là ô bắt buộc.
   const playerIds = new Set(c.player.map((p) => p.id));

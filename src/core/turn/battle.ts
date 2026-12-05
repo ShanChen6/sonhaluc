@@ -8,9 +8,10 @@ import { inRange, pathTo, reachable } from "../grid/pathfinding";
 import { evaluate, inArea, type Condition } from "../objectives/objectives";
 import { combatExp, gainExp, type StatGains } from "../progress/exp";
 import { pairId, supportBonus, type SupportLink } from "../progress/support";
-import { applyMorale, supplyCost, tickSupply } from "../resources/resources";
+import { applyMorale, supplyCost, tickSupply, upkeepOf } from "../resources/resources";
 import { createRng } from "../rng";
 import type { Difficulty, Faction, Grid, MoraleEvent, RuleSet, UnitState } from "../types";
+import type { Effect, ScriptEvent, Trigger } from "./script";
 
 export interface Item {
   id: string;
@@ -36,6 +37,10 @@ export interface BattleSetup {
   difficulty?: Difficulty;
   /** Các cặp Support của phe ta (bậc lấy từ tiến trình). */
   supports?: SupportLink[];
+  /** Sự kiện kịch bản của chương. */
+  script?: ScriptEvent[];
+  /** Trận đêm: chỉ thấy quân địch trong bán kính này quanh quân ta (giao diện ẩn phần còn lại). */
+  vision?: number;
 }
 
 export type Outcome = "ongoing" | "victory" | "defeat";
@@ -64,6 +69,16 @@ export interface BattleState {
   supportPoints: Record<string, number>;
   /** Trong lượt ta hiện tại: id mục tiêu → các đơn vị ta đã đánh nó (để cộng điểm "cùng đánh một mục tiêu"). */
   attackedBy: Record<string, string[]>;
+  /** Ô bị kịch bản đổi địa hình ("x,y" → id địa hình), ví dụ cổng thành đóng. */
+  tileOverride: Record<string, string>;
+  /** id sự kiện kịch bản đã chạy (sự kiện lặp: "id@lượt"). */
+  fired: string[];
+  /** Cảnh hội thoại giữa trận đã kích hoạt, theo thứ tự. */
+  scenes: string[];
+  moraleMin: number;
+  supplyExtra: number;
+  feats: Record<string, number>;
+  present: Record<string, string[]>;
   log: Command[];
 }
 
@@ -78,7 +93,11 @@ export type BattleEvent =
   | { type: "turn-start"; faction: Faction; turn: number }
   | { type: "move"; unitId: string; path: Pos[] }
   | { type: "combat"; attackerId: string; defenderId: string; result: CombatResult }
-  | { type: "defeated"; unitId: string }
+  | { type: "defeated"; unitId: string; how?: "retreated" | "captured" }
+  | { type: "escaped"; unitId: string }
+  | { type: "scene"; id: string }
+  | { type: "notice"; text: string }
+  | { type: "switch"; unitIds: string[]; faction: Faction }
   | { type: "morale"; faction: Faction; value: number; reason: MoraleEvent }
   | { type: "supply"; faction: Faction; cost: number; remaining: number; starved: boolean }
   | { type: "heal"; unitId: string; amount: number }
@@ -117,14 +136,45 @@ export function createBattle(
     taken: [],
     supportPoints: {},
     attackedBy: {},
+    tileOverride: {},
+    fired: [],
+    scenes: [],
+    moraleMin: opts.morale,
+    supplyExtra: 0,
+    feats: {},
+    present: {},
     log: [],
   };
-  if (setup?.environment) {
-    s.tide = tideAt(setup.environment, 1);
-    s.tiles = tilesFor(setup.environment, setup.grid, s.tide);
+  for (const u of s.units) if (u.passive) u.acted = true;
+  if (setup?.environment) s.tide = tideAt(setup.environment, 1);
+  if (setup) {
+    refreshTiles(setup, s);
+    markReached(setup, s);
+    runScript(setup, s, [], "player");
   }
-  if (setup) markReached(setup, s);
   return s;
+}
+
+/** Tính lại lưới địa hình thật: thủy triều rồi tới các ô kịch bản đổi. */
+function refreshTiles(setup: BattleSetup, s: BattleState): void {
+  const overrides = Object.entries(s.tileOverride);
+  if (!setup.environment && overrides.length === 0) {
+    s.tiles = undefined;
+    return;
+  }
+  const tiles = setup.environment && s.tide ? tilesFor(setup.environment, setup.grid, s.tide) : [...setup.grid.tiles];
+  for (const [k, id] of overrides) {
+    const [x, y] = k.split(",").map(Number) as [number, number];
+    tiles[y * setup.grid.width + x] = id;
+  }
+  s.tiles = tiles;
+}
+
+/** id quân địch phe ta đang nhìn thấy (trận đêm); null = thấy hết. */
+export function visibleEnemies(setup: BattleSetup, s: BattleState): Set<string> | null {
+  if (setup.vision === undefined) return null;
+  const eyes = alive(s, "player");
+  return new Set(alive(s, "enemy").filter((e) => eyes.some((p) => manhattan(p.pos, e.pos) <= setup.vision!)).map((e) => e.id));
 }
 
 /** Lưới địa hình đang có hiệu lực (đã áp thủy triều). */
@@ -132,7 +182,7 @@ export function boardOf(setup: BattleSetup, s: BattleState): Grid {
   return s.tiles ? { width: setup.grid.width, height: setup.grid.height, tiles: s.tiles } : setup.grid;
 }
 
-export const alive = (s: BattleState, f?: Faction): UnitState[] => s.units.filter((u) => u.hp > 0 && (f === undefined || u.faction === f));
+export const alive = (s: BattleState, f?: Faction): UnitState[] => s.units.filter((u) => u.hp > 0 && !u.gone && (f === undefined || u.faction === f));
 
 export function unitById(s: BattleState, id: string): UnitState {
   const u = s.units.find((x) => x.id === id);
@@ -175,6 +225,11 @@ function cloneState(s: BattleState): BattleState {
     taken: [...s.taken],
     supportPoints: { ...s.supportPoints },
     attackedBy: Object.fromEntries(Object.entries(s.attackedBy).map(([k, v]) => [k, [...v]])),
+    tileOverride: { ...s.tileOverride },
+    fired: [...s.fired],
+    scenes: [...s.scenes],
+    feats: { ...s.feats },
+    present: { ...s.present },
     log: [...s.log],
   };
 }
@@ -184,19 +239,149 @@ function shiftMorale(setup: BattleSetup, s: BattleState, f: Faction, reason: Mor
   events.push({ type: "morale", faction: f, value: s.morale[f], reason });
 }
 
+function bump(s: BattleState, name: string, by = 1): void {
+  s.counters[name] = (s.counters[name] ?? 0) + by;
+}
+
 function onDefeated(setup: BattleSetup, s: BattleState, dead: UnitState, events: BattleEvent[]): void {
-  events.push({ type: "defeated", unitId: dead.id });
+  const how = dead.onZeroHp === "retreat" ? "retreated" : dead.onZeroHp === "capture" ? "captured" : undefined;
+  if (how) {
+    dead.gone = how;
+    dead.hp = 0;
+  }
+  events.push(how ? { type: "defeated", unitId: dead.id, how } : { type: "defeated", unitId: dead.id });
+  if (dead.tag) bump(s, `down:${dead.tag}`);
+  if (dead.structure) {
+    if (dead.faction === "player") shiftMorale(setup, s, "player", "fortificationLost", events);
+    else shiftMorale(setup, s, "player", "captureKeyPoint", events);
+    return;
+  }
+  if (dead.transient && dead.faction === "player") {
+    shiftMorale(setup, s, "player", "unitLost", events);
+    return;
+  }
   shiftMorale(setup, s, other(dead.faction), isKey(dead) ? "defeatCommander" : "defeatUnit", events);
   shiftMorale(setup, s, dead.faction, isKey(dead) ? "keyUnitLost" : "unitLost", events);
 }
 
 function markReached(setup: BattleSetup, s: BattleState): void {
   if (!setup.areas) return;
-  for (const u of alive(s, "player")) {
-    for (const [name, area] of Object.entries(setup.areas)) {
-      const k = `${u.id}@${name}`;
-      if (inArea(area, u.pos) && !s.reached.includes(k)) s.reached.push(k);
+  const present: Record<string, string[]> = {};
+  for (const [name, area] of Object.entries(setup.areas)) {
+    const here = alive(s, "player").filter((u) => !u.structure && inArea(area, u.pos));
+    present[name] = here.map((u) => u.id);
+    for (const u of here) {
+      for (const k of [`${u.id}@${name}`, `*@${name}`]) if (!s.reached.includes(k)) s.reached.push(k);
     }
+  }
+  s.present = present;
+}
+
+// ---- Kịch bản ----
+
+function triggerReady(s: BattleState, ev: ScriptEvent, turnStart: Faction | null): string | null {
+  const t: Trigger = ev.trigger;
+  if ("turn" in t) {
+    if (turnStart !== (t.phase ?? "player")) return null;
+    if (t.every) {
+      if (s.turn < t.turn || (s.turn - t.turn) % t.every !== 0) return null;
+      const key = `${ev.id}@${s.turn}`;
+      return s.fired.includes(key) ? null : key;
+    }
+    return s.turn === t.turn && !s.fired.includes(ev.id) ? ev.id : null;
+  }
+  if (s.fired.includes(ev.id)) return null;
+  if ("defeated" in t) {
+    const u = s.units.find((x) => x.id === t.defeated);
+    return u && (u.hp <= 0 || u.gone) ? ev.id : null;
+  }
+  if ("reached" in t) return s.reached.includes(`${t.unitId ?? "*"}@${t.reached}`) ? ev.id : null;
+  return (s.counters[t.counter] ?? 0) >= t.atLeast ? ev.id : null;
+}
+
+function applyEffect(setup: BattleSetup, s: BattleState, e: Effect, events: BattleEvent[]): void {
+  switch (e.type) {
+    case "scene":
+      s.scenes.push(e.id);
+      events.push({ type: "scene", id: e.id });
+      return;
+    case "notice":
+      events.push({ type: "notice", text: e.text });
+      return;
+    case "spawn": {
+      const ids: string[] = [];
+      for (const r of e.units) {
+        const old = s.units.find((u) => u.id === r.id);
+        if (old && !old.gone && old.hp > 0) continue;
+        const occupied = alive(s).some((u) => u.pos[0] === r.pos[0] && u.pos[1] === r.pos[1]);
+        const spot = e.exact ? (occupied ? null : r.pos) : freeTileNear(setup, s, r);
+        if (!spot) continue;
+        const fresh: UnitState = { ...r, pos: [spot[0], spot[1]], acted: !!r.passive, hp: r.stats.hp, gone: undefined };
+        if (old) s.units[s.units.indexOf(old)] = { ...fresh, stats: old.stats, hp: old.stats.hp, level: old.level, exp: old.exp, weapon: old.weapon, durability: old.durability };
+        else s.units.push(fresh);
+        ids.push(r.id);
+      }
+      if (ids.length) {
+        events.push({ type: "reinforce", unitIds: ids });
+        markReached(setup, s);
+      }
+      return;
+    }
+    case "set-tiles":
+      for (const p of e.tiles) s.tileOverride[`${p[0]},${p[1]}`] = e.terrain;
+      refreshTiles(setup, s);
+      return;
+    case "set-faction": {
+      const ids: string[] = [];
+      for (const u of alive(s).filter((x) => e.units.includes(x.id))) {
+        u.faction = e.faction;
+        u.acted = false;
+        u.triggered = true;
+        if (e.faction === "player") u.behavior = undefined;
+        ids.push(u.id);
+      }
+      if (ids.length) events.push({ type: "switch", unitIds: ids, faction: e.faction });
+      markReached(setup, s);
+      return;
+    }
+    case "set-behavior":
+      for (const u of alive(s).filter((x) => e.units.includes(x.id))) {
+        u.behavior = e.behavior;
+        u.triggered = true;
+        if (e.goalArea) u.goalArea = e.goalArea;
+      }
+      return;
+    case "supply":
+      if (s.supply.player === null) return;
+      s.supply.player = Math.max(0, s.supply.player + e.value);
+      if (e.value < 0) s.supplyUsed += -e.value;
+      events.push({ type: "supply", faction: "player", cost: -e.value, remaining: s.supply.player, starved: false });
+      return;
+    case "morale":
+      s.morale[e.faction] = Math.min(100, Math.max(0, s.morale[e.faction] + e.value));
+      return;
+    case "counter":
+      bump(s, e.name, e.add);
+      return;
+    case "remove-items":
+      for (const id of e.ids) if (!s.taken.includes(id)) s.taken.push(id);
+      return;
+  }
+}
+
+/** Chạy mọi sự kiện kịch bản đã đủ điều kiện. `turnStart`: phe vừa bắt đầu lượt (null nếu đang giữa lượt). */
+function runScript(setup: BattleSetup, s: BattleState, events: BattleEvent[], turnStart: Faction | null): void {
+  for (let pass = 0; pass < 4; pass++) {
+    let any = false;
+    for (const ev of setup.script ?? []) {
+      const key = triggerReady(s, ev, turnStart);
+      if (!key) continue;
+      s.fired.push(key);
+      if (ev.if && !evaluate(s, ev.if)) continue;
+      any = true;
+      for (const e of ev.effects) applyEffect(setup, s, e, events);
+    }
+    if (!any) break;
   }
 }
 
@@ -214,7 +399,7 @@ function applyEnvironment(setup: BattleSetup, s: BattleState, events: BattleEven
   const tide = tideAt(rule, s.turn);
   if (tide === s.tide) return;
   s.tide = tide;
-  s.tiles = tilesFor(rule, setup.grid, tide);
+  refreshTiles(setup, s);
   events.push({ type: "tide", tide });
 
   for (const u of alive(s)) {
@@ -263,7 +448,7 @@ function freeTileNear(setup: BattleSetup, s: BattleState, u: UnitState): Pos | n
 function startTurn(setup: BattleSetup, s: BattleState, f: Faction, events: BattleEvent[]): void {
   s.phase = f;
   s.attackedBy = {};
-  for (const u of s.units) if (u.faction === f) u.acted = false;
+  for (const u of s.units) if (u.faction === f) u.acted = !!u.passive;
   events.push({ type: "turn-start", faction: f, turn: s.turn });
   if (f === "player") applyEnvironment(setup, s, events);
 
@@ -299,15 +484,29 @@ function startTurn(setup: BattleSetup, s: BattleState, f: Faction, events: Battl
     const t = tickSupply(setup.set, supply, s.supplyPenalty[f], cost);
     s.supply[f] = t.supply;
     s.supplyPenalty[f] = t.penalty;
-    if (f === "player") s.supplyUsed += t.used;
+    if (f === "player") {
+      s.supplyUsed += t.used;
+      const base = Math.round(alive(s, f).reduce((n, u) => n + upkeepOf(setup.set, u), 0));
+      s.supplyExtra += Math.max(0, Math.min(t.used, cost) - base);
+    }
     events.push({ type: "supply", faction: f, cost, remaining: t.supply, starved: t.starved });
     if (t.starved) shiftMorale(setup, s, f, "outOfSupply", events);
   }
+  runScript(setup, s, events, f);
 }
 
 /** Hết lượt ta: cập nhật số lượt liên tiếp mỗi đơn vị đứng trong từng vùng (cho nhiệm vụ "giữ ô"). */
 function updateHoldStreaks(setup: BattleSetup, s: BattleState): void {
+  const mine = alive(s, "player").filter((u) => !u.structure);
+  for (let i = 0; i < mine.length; i++) {
+    for (let j = i + 1; j < mine.length; j++) {
+      if (manhattan(mine[i]!.pos, mine[j]!.pos) !== 1) continue;
+      const k = `adj:${[mine[i]!.id, mine[j]!.id].sort().join("--")}`;
+      s.holdStreak[k] = (s.holdStreak[k] ?? 0) + 1;
+    }
+  }
   if (!setup.areas) return;
+  for (const [name, area] of Object.entries(setup.areas)) if (mine.some((u) => inArea(area, u.pos))) bump(s, `presence:${name}`);
   for (const u of s.units.filter((x) => x.faction === "player")) {
     for (const [name, area] of Object.entries(setup.areas)) {
       const k = `${u.id}@${name}`;
@@ -364,6 +563,7 @@ export function applyCommand(setup: BattleSetup, prev: BattleState, cmd: Command
     const u = unitById(s, cmd.unitId);
     if (u.hp <= 0) throw new CommandError(`${u.name} đã gục`);
     if (u.faction !== s.phase) throw new CommandError(`Chưa tới lượt của ${u.name}`);
+    if (u.gone) throw new CommandError(`${u.name} đã rời trận`);
     if (u.acted) throw new CommandError(`${u.name} đã hành động`);
 
     const board = boardOf(setup, s);
@@ -374,7 +574,7 @@ export function applyCommand(setup: BattleSetup, prev: BattleState, cmd: Command
     let target: UnitState | undefined;
     if (cmd.action.kind === "attack") {
       target = unitById(s, cmd.action.targetId);
-      if (target.hp <= 0 || target.faction === u.faction) throw new CommandError("Mục tiêu không hợp lệ");
+      if (target.hp <= 0 || target.gone || target.faction === u.faction) throw new CommandError("Mục tiêu không hợp lệ");
       if (!inRange(cmd.to, target.pos, u.weapon.range)) throw new CommandError("Mục tiêu ngoài tầm");
     }
 
@@ -400,9 +600,19 @@ export function applyCommand(setup: BattleSetup, prev: BattleState, cmd: Command
       if (!e.triggered && e.guardArea?.some((p) => posKey(p) === here)) e.triggered = true;
     }
 
+    // Hành vi `flee`: tới vùng đích thì rời bản đồ.
+    if (u.behavior === "flee" && inArea(u.goalArea, u.pos)) {
+      u.gone = "escaped";
+      bump(s, "escaped");
+      if (u.tag) bump(s, `escaped:${u.tag}`);
+      events.push({ type: "escaped", unitId: u.id });
+    }
+
     if (target) {
       const rng = createRng(s.rngState);
-      const result = resolveCombat(combatContext(setup, s), u, u.pos, target, rng);
+      const ctx = combatContext(setup, s);
+      const durBefore = { [u.id]: u.durability, [target.id]: target.durability };
+      const result = resolveCombat(ctx, u, u.pos, target, rng);
       s.rngState = rng.state();
       u.hp = result.attackerHp;
       u.durability = result.attackerDurability;
@@ -410,6 +620,23 @@ export function applyCommand(setup: BattleSetup, prev: BattleState, cmd: Command
       target.durability = result.defenderDurability;
       target.triggered = true;
       events.push({ type: "combat", attackerId: u.id, defenderId: target.id, result });
+      for (const [me, foe, by] of [
+        [u, target, "attacker"],
+        [target, u, "defender"],
+      ] as const) {
+        if (me.faction !== "player") continue;
+        if (durBefore[me.id]! > 0 && me.durability === 0) bump(s, "weapon-broken");
+        const mine = result.strikes.filter((st) => st.by === by);
+        const hits = mine.filter((st) => st.hit).length;
+        const feat = (k: string, n = 1) => (s.feats[`${k}:${me.id}`] = (s.feats[`${k}:${me.id}`] ?? 0) + n);
+        if (hits) {
+          feat("hit", hits);
+          feat(`hit-on:${terrainAt(ctx.grid, setup.set, foe.pos[0], foe.pos[1]).id}`, hits);
+        }
+        if (mine.length >= 2) feat("followup");
+        if (by === "attacker") feat("attack");
+        if (foe.hp <= 0) feat("kill");
+      }
       if (target.hp <= 0) onDefeated(setup, s, target, events);
       if (u.hp <= 0) onDefeated(setup, s, u, events);
       awardSameTarget(setup, s, u, target);
@@ -429,6 +656,8 @@ export function applyCommand(setup: BattleSetup, prev: BattleState, cmd: Command
   }
 
   s.log.push(cmd);
+  runScript(setup, s, events, null);
+  s.moraleMin = Math.min(s.moraleMin, s.morale.player);
   const outcome = evaluateOutcome(setup, s);
   if (outcome !== s.outcome) {
     s.outcome = outcome;

@@ -112,7 +112,7 @@ export function settleVictory(
   const rng = createRng(final.rngState ^ 0x5a17);
   const roster = { ...progress.roster };
   const units: UnitReport[] = [];
-  for (const u of final.units.filter((x) => x.faction === "player")) {
+  for (const u of final.units.filter((x) => x.faction === "player" && !x.structure && !x.transient)) {
     const start = initial.units.find((x) => x.id === u.id);
     const clearExp = rules.progress.expChapterClear;
     const r = gainExp(rules, u, clearExp, rng);

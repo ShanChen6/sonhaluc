@@ -1,0 +1,355 @@
+{
+  "id": "p1-ch09",
+  "part": 1,
+  "stage": 3,
+  "number": 9,
+  "title": "Ngô Vương băng hà — Bình Vương cướp ngôi",
+  "context": "Năm 944, Ngô Quyền mất, di chúc giao Dương Tam Kha giúp con. Tam Kha cướp ngôi, xưng Bình Vương. Con trưởng Ngô Xương Ngập phải trốn khỏi Loa Thành trong đêm.",
+  "seed": 9389,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "=": "road",
+      "B": "ferry",
+      "G": "gate",
+      "P": "palace",
+      "R": "river",
+      "W": "citadel-wall",
+      "f": "forest",
+      "h": "hill",
+      "v": "village"
+    },
+    "rows": [
+      "..f...h..f...h...R",
+      ".WWWWWWWGWWWWWWW.R",
+      ".W.....f.....f.W.R",
+      ".W..v.......v..W.R",
+      ".W....=====....WBR",
+      ".W....=PPP=....GBR",
+      ".G....=PPP=....WBR",
+      ".W....=====....WBR",
+      ".W..v.......v..W.R",
+      ".W.....f.....f.W.R",
+      ".WWWWWWWWWWWWWWW.R",
+      "..h...f...f..h...R"
+    ]
+  },
+  "areas": {
+    "ferry": {
+      "rect": [
+        16,
+        4,
+        16,
+        7
+      ]
+    },
+    "gate-n": {
+      "tiles": [
+        [
+          8,
+          1
+        ]
+      ]
+    },
+    "gate-w": {
+      "tiles": [
+        [
+          1,
+          6
+        ]
+      ]
+    },
+    "east-gate": {
+      "rect": [
+        13,
+        4,
+        15,
+        6
+      ]
+    }
+  },
+  "vision": 4,
+  "turnLimit": 14,
+  "startingSupply": 50,
+  "startingMorale": 65,
+  "player": [
+    {
+      "id": "quan-su-p1",
+      "unitId": "quan-su-p1",
+      "at": [
+        7,
+        5
+      ]
+    },
+    {
+      "id": "ngo-xuong-ngap",
+      "unitId": "ngo-xuong-ngap",
+      "at": [
+        8,
+        5
+      ]
+    },
+    {
+      "id": "can-than-1",
+      "unitId": "can-than",
+      "at": [
+        8,
+        6
+      ],
+      "tag": "can-than"
+    },
+    {
+      "id": "can-than-2",
+      "unitId": "can-than",
+      "at": [
+        9,
+        5
+      ],
+      "tag": "can-than"
+    },
+    {
+      "id": "nghia-binh-1",
+      "unitId": "nghia-binh-ai-chau",
+      "at": [
+        9,
+        6
+      ]
+    },
+    {
+      "id": "nghia-binh-2",
+      "unitId": "nghia-binh-ai-chau",
+      "at": [
+        7,
+        6
+      ],
+      "weaponId": "cung-go"
+    }
+  ],
+  "enemies": [
+    {
+      "id": "tam-kha-p9",
+      "unitId": "duong-tam-kha-binh-vuong",
+      "at": [
+        15,
+        5
+      ],
+      "behavior": "hold",
+      "isBoss": true,
+      "onZeroHp": "retreat"
+    },
+    {
+      "id": "ve-dong-1",
+      "unitId": "quan-binh-vuong",
+      "at": [
+        14,
+        4
+      ],
+      "behavior": "guard-area",
+      "guardArea": "east-gate"
+    },
+    {
+      "id": "ve-dong-2",
+      "unitId": "quan-binh-vuong",
+      "at": [
+        14,
+        6
+      ],
+      "behavior": "guard-area",
+      "guardArea": "east-gate"
+    },
+    {
+      "id": "tuan-1",
+      "unitId": "quan-binh-vuong",
+      "at": [
+        2,
+        2
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "tuan-2",
+      "unitId": "quan-binh-vuong",
+      "at": [
+        13,
+        9
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "ngoai-2",
+      "unitId": "cung-binh-vuong",
+      "at": [
+        16,
+        10
+      ],
+      "behavior": "in-range"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "dong-cong-bac",
+      "trigger": {
+        "turn": 2
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p1-ch09-t2"
+        },
+        {
+          "type": "notice",
+          "text": "Tam Kha cho đóng cổng Bắc."
+        },
+        {
+          "type": "set-tiles",
+          "area": "gate-n",
+          "terrain": "gate-closed"
+        }
+      ]
+    },
+    {
+      "id": "quan-cong-bac",
+      "trigger": {
+        "turn": 3,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "bac-1",
+              "unitId": "quan-binh-vuong",
+              "at": [
+                8,
+                2
+              ],
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dong-cong-tay",
+      "trigger": {
+        "turn": 4
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Cổng Tây đã khóa. Chỉ còn cổng Đông, nơi Tam Kha đứng giữ."
+        },
+        {
+          "type": "set-tiles",
+          "area": "gate-w",
+          "terrain": "gate-closed"
+        }
+      ]
+    },
+    {
+      "id": "quan-cong-tay",
+      "trigger": {
+        "turn": 5,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "tay-1",
+              "unitId": "quan-binh-vuong",
+              "at": [
+                2,
+                6
+              ],
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Đưa Ngô Xương Ngập tới bến sông phía đông",
+      "condition": {
+        "type": "reach-tile",
+        "unitId": "ngo-xuong-ngap",
+        "area": "ferry"
+      }
+    },
+    "secondary": [
+      {
+        "id": "can-than",
+        "text": "Không để cận thần nào bị hạ",
+        "condition": {
+          "type": "counter-at-most",
+          "counter": "down:can-than",
+          "value": 0
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "xuong-ngap",
+        "text": "Ngô Xương Ngập thoát ra mà không phải tự tay ra đòn",
+        "condition": {
+          "type": "not",
+          "of": {
+            "type": "feat-at-least",
+            "feat": "attack",
+            "units": [
+              "ngo-xuong-ngap"
+            ],
+            "value": 1
+          }
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "morale",
+        "text": "Sĩ khí không lúc nào dưới 60",
+        "condition": {
+          "type": "morale-min-at-least",
+          "value": 60
+        },
+        "reward": {
+          "weapons": [
+            "kiem-sat"
+          ]
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Trận đêm: chỉ thấy quân địch trong 4 ô quanh quân ta.",
+    "Cổng Bắc đóng ở lượt 2, cổng Tây ở lượt 4. Cổng Đông luôn mở nhưng Dương Tam Kha đứng chắn ngay trong cổng (về 0 HP thì ông rút đi).",
+    "Từ cổng Tây có thể vòng ngoài thành sang bến phía đông."
+  ],
+  "deployment": {
+    "forced": [
+      "quan-su-p1",
+      "ngo-xuong-ngap",
+      "can-than-1",
+      "can-than-2"
+    ]
+  },
+  "dialogues": {
+    "pre": "p1-ch09-pre",
+    "post": "p1-ch09-post"
+  }
+}

@@ -176,6 +176,86 @@
         "dex": 1,
         "spd": 1
       }
+    },
+    {
+      "id": "vuong-tu-truong",
+      "name": "Vương tử (con trưởng)",
+      "tier": 1,
+      "weaponTypes": [
+        "sword",
+        "staff"
+      ],
+      "promotesTo": {
+        "classId": "thien-sach-vuong",
+        "minLevel": 1,
+        "requires": "cleared:p1-ch11"
+      }
+    },
+    {
+      "id": "thien-sach-vuong",
+      "name": "Thiên Sách Vương",
+      "tier": 2,
+      "weaponTypes": [
+        "sword",
+        "staff",
+        "spear"
+      ],
+      "promotionBonus": {
+        "hp": 3,
+        "atk": 1,
+        "def": 2,
+        "res": 2,
+        "lck": 1
+      }
+    },
+    {
+      "id": "vuong-tu-thu",
+      "name": "Vương tử (con thứ)",
+      "tier": 1,
+      "weaponTypes": [
+        "sword",
+        "spear"
+      ],
+      "promotesTo": {
+        "classId": "nam-tan-vuong",
+        "minLevel": 1,
+        "requires": "cleared:p1-ch11"
+      }
+    },
+    {
+      "id": "nam-tan-vuong",
+      "name": "Nam Tấn Vương",
+      "tier": 2,
+      "weaponTypes": [
+        "sword",
+        "spear",
+        "bow"
+      ],
+      "promotionBonus": {
+        "hp": 3,
+        "atk": 2,
+        "def": 1,
+        "dex": 1,
+        "spd": 1
+      }
+    },
+    {
+      "id": "hao-truong",
+      "name": "Hào trưởng",
+      "tier": 1,
+      "weaponTypes": [
+        "spear",
+        "sword"
+      ]
+    },
+    {
+      "id": "chi-huy-su",
+      "name": "Chỉ huy sứ",
+      "tier": 1,
+      "weaponTypes": [
+        "spear",
+        "sword"
+      ]
     }
   ]
 }

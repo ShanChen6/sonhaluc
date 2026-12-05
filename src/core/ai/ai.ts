@@ -58,8 +58,22 @@ function candidatesFor(setup: BattleSetup, s: BattleState, me: UnitState, threat
 
   const board = boardOf(setup, s);
   const reach = reachable(board, setup.set, s.units, me);
-  const stands: Pos[] = behavior === "hold" ? [me.pos] : [...reach.cost.keys()].map(unKey);
-  const foes = alive(s, "player");
+  const stands: Pos[] = behavior === "hold" || me.structure ? [me.pos] : [...reach.cost.keys()].map(unKey);
+
+  // Chạy trốn: không đánh, chỉ đi gần vùng đích nhất (tới nơi thì rời bản đồ).
+  if (behavior === "flee" && me.goalArea?.length) {
+    const dist = distanceField(board, setup.set, me, me.goalArea);
+    const out: Candidate[] = [];
+    for (const to of stands) {
+      const d = dist.get(posKey(to));
+      if (d !== undefined) out.push({ to, score: -d * 10 - threatAt(ctx, s, me, threats, to), canKill: false });
+    }
+    return out.length > 0 ? out : [{ to: me.pos, score: 0, canKill: false }];
+  }
+
+  // Đánh phá: nhắm công trình phe ta (làng, tháp, cụm cọc) nếu còn; hết thì xông vào như `charge`.
+  const structures = alive(s, "player").filter((u) => u.structure);
+  const foes = behavior === "raid" && structures.length > 0 ? structures : alive(s, "player");
 
   const out: Candidate[] = [];
   for (const to of stands) {
@@ -101,7 +115,7 @@ function rank(me: UnitState, best: Candidate): number {
 }
 
 export function nextEnemyCommand(setup: BattleSetup, s: BattleState): Command {
-  const pending = alive(s, "enemy").filter((u) => !u.acted);
+  const pending = alive(s, "enemy").filter((u) => !u.acted && !u.passive);
   if (s.phase !== "enemy" || pending.length === 0 || s.outcome !== "ongoing") return { type: "end-turn" };
 
   // Vùng đe dọa của từng đơn vị ta, tính một lần theo vị trí hiện tại.

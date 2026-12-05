@@ -148,11 +148,11 @@ export function forecast(ctx: CombatContext, attacker: UnitState, from: Pos, def
   const d: Side = { unit: defender, pos: defender.pos };
   const atk = strikeStats(ctx, a, d);
   const def = strikeStats(ctx, d, a);
-  // Cung/nỏ ở ô hẹp bị áp sát thì không phản đòn.
+  // Cung/nỏ ở ô hẹp bị áp sát thì không phản đòn; công trình bị động không bao giờ phản đòn.
   const dTile = terrainAt(ctx.grid, ctx.set, defender.pos[0], defender.pos[1]);
   const isRanged = defender.weapon.type === "bow" || defender.weapon.type === "crossbow";
   const cornered = isRanged && manhattan(from, defender.pos) === 1 && ctx.set.rules.rangedPenalty.narrowTerrainTags.some((t) => dTile.tags.includes(t));
-  if (cornered) return { attacker: atk, defender: { ...def, canStrike: false, strikes: 0 } };
+  if (cornered || defender.passive) return { attacker: atk, defender: { ...def, canStrike: false, strikes: 0 } };
   return { attacker: atk, defender: def };
 }
 

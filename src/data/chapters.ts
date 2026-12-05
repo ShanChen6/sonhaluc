@@ -4,11 +4,22 @@ import type { TideRule } from "../core/environment/tide";
 import { gridFromRows, type Pos } from "../core/grid/grid";
 import type { Objectives } from "../core/objectives/objectives";
 import { createBattle, type BattleSetup, type BattleState } from "../core/turn/battle";
+import type { Effect, ScriptEvent } from "../core/turn/script";
 import type { UnitState } from "../core/types";
 import enemiesP1 from "../../content/units/enemies-part-1.json";
 import unitsP1 from "../../content/units/part-1.json";
 import ch01 from "../../content/chapters/part-1/p1-ch01.json";
+import ch02 from "../../content/chapters/part-1/p1-ch02.json";
+import ch03 from "../../content/chapters/part-1/p1-ch03.json";
+import ch04 from "../../content/chapters/part-1/p1-ch04.json";
+import ch05 from "../../content/chapters/part-1/p1-ch05.json";
 import ch06 from "../../content/chapters/part-1/p1-ch06.json";
+import ch07 from "../../content/chapters/part-1/p1-ch07.json";
+import ch08 from "../../content/chapters/part-1/p1-ch08.json";
+import ch09 from "../../content/chapters/part-1/p1-ch09.json";
+import ch10 from "../../content/chapters/part-1/p1-ch10.json";
+import ch11 from "../../content/chapters/part-1/p1-ch11.json";
+import ch12 from "../../content/chapters/part-1/p1-ch12.json";
 import storyP1 from "../../content/dialogues/story/part-1.json";
 import supportP1 from "../../content/dialogues/support/part-1.json";
 import libraryP1 from "../../content/library/part-1.json";
@@ -21,7 +32,14 @@ import { chapterSchema, classFileSchema, libraryFileSchema, storyFileSchema, sup
 
 // Parse bằng Zod khi nạp: JSON nhập vào không mang kiểu tuple, và lỗi nội dung lộ ra ngay.
 export const UNIT_DEFS: UnitDef[] = [unitsP1, enemiesP1].flatMap((f) => unitFileSchema.parse(f).units);
-export const CHAPTERS: ChapterDef[] = [ch01, ch06].map((c) => chapterSchema.parse(c));
+export const CHAPTERS: ChapterDef[] = [ch01, ch02, ch03, ch04, ch05, ch06, ch07, ch08, ch09, ch10, ch11, ch12].map((c) => chapterSchema.parse(c));
+
+/** Chương mở theo thứ tự: chương đầu luôn mở; chương khác mở khi chương liền trước đã thắng (hoặc chính nó đã thắng). */
+export function chapterUnlocked(id: string, cleared: Readonly<Record<string, unknown>>): boolean {
+  const i = CHAPTERS.findIndex((c) => c.id === id);
+  if (i < 0) return false;
+  return i === 0 || id in cleared || CHAPTERS[i - 1]!.id in cleared;
+}
 export const STORY: StoryScene[] = storyFileSchema.parse(storyP1).scenes;
 /** Cặp Support theo phần (hiện mới nạp Phần I). */
 export const SUPPORTS: Record<number, SupportPairDef[]> = { 1: supportFileSchema.parse(supportP1).pairs };
@@ -58,6 +76,17 @@ function areaTiles(a: ChapterDef["areas"][string]): Pos[] {
 
 type Placement = ChapterDef["player"][number];
 
+/** Mọi ô đặt quân của chương: phe ta, phe địch, viện binh và đơn vị do sự kiện đưa vào. */
+function allPlacements(def: ChapterDef): Placement[] {
+  const spawned = (def.events ?? []).flatMap((e) => e.effects.flatMap((x) => (x.type === "spawn" ? x.units : [])));
+  return [...def.player, ...def.enemies, ...def.reinforcements.flatMap((w) => w.units), ...spawned];
+}
+
+/** id UnitDef của một id đặt quân trong chương (kể cả đơn vị đổi phe hay do sự kiện đưa vào). */
+export function placementUnitId(def: ChapterDef, id: string): string | undefined {
+  return allPlacements(def).find((p) => p.id === id)?.unitId;
+}
+
 function instantiate(p: Placement, faction: "player" | "enemy", areas: Record<string, Pos[]>, playerName?: string): UnitState {
   const def = UNIT_DEFS.find((d) => d.id === p.unitId);
   if (!def) throw new Error(`Không có đơn vị ${p.unitId}`);
@@ -74,7 +103,7 @@ function instantiate(p: Placement, faction: "player" | "enemy", areas: Record<st
     weapon: w,
     durability: w.durability,
     pos: [p.at[0], p.at[1]],
-    acted: false,
+    acted: !!def.passive,
     isProtected: def.isProtected,
     isAvatar: def.isAvatar,
     isBoss: p.isBoss,
@@ -84,7 +113,26 @@ function instantiate(p: Placement, faction: "player" | "enemy", areas: Record<st
     level: p.level ?? def.level ?? 1,
     exp: 0,
     growth: faction === "player" ? def.growthRates : undefined,
+    ...(def.structure ? { structure: true } : {}),
+    ...(def.passive ? { passive: true } : {}),
+    ...(def.transient ? { transient: true } : {}),
+    ...(p.onZeroHp ? { onZeroHp: p.onZeroHp } : {}),
+    ...(p.goalArea ? { goalArea: areas[p.goalArea] } : {}),
+    ...(p.tag ? { tag: p.tag } : {}),
   };
+}
+
+function toEffect(e: NonNullable<ChapterDef["events"]>[number]["effects"][number], areas: Record<string, Pos[]>): Effect {
+  switch (e.type) {
+    case "spawn":
+      return { type: "spawn", units: e.units.map((p) => instantiate(p, e.faction, areas)), ...(e.exact ? { exact: true } : {}) };
+    case "set-tiles":
+      return { type: "set-tiles", tiles: areas[e.area] ?? [], terrain: e.terrain };
+    case "set-behavior":
+      return { type: "set-behavior", units: e.units, behavior: e.behavior, ...(e.goalArea ? { goalArea: areas[e.goalArea] } : {}) };
+    default:
+      return e;
+  }
 }
 
 export interface LoadedChapter {
@@ -104,14 +152,17 @@ export interface LoadOptions {
 
 /** Ô đặt quân phe ta mà người chơi được đổi người. */
 export function openSlots(def: ChapterDef): Placement[] {
-  return def.player.filter((p) => !def.deployment.forced.includes(p.id));
+  return def.player.filter((p) => !def.deployment.forced.includes(p.id) && !unitDef(p.unitId)?.transient && !unitDef(p.unitId)?.structure);
 }
 
 /** Đơn vị trong đội hình đã lưu nhưng không có mặt mặc định ở chương này (ghế dự bị). */
 export function benchFor(def: ChapterDef, progress: Progress): { id: string; unitId: string }[] {
   const here = new Set(def.player.map((p) => p.id));
   return Object.entries(progress.roster)
-    .filter(([id, r]) => !here.has(id) && r.unitId && unitDef(r.unitId) && !unitDef(r.unitId)!.isAvatar)
+    .filter(([id, r]) => {
+      const d = unitDef(r.unitId);
+      return !here.has(id) && d && !d.isAvatar && !d.transient && (!d.chapters || d.chapters.includes(def.number));
+    })
     .map(([id, r]) => ({ id, unitId: r.unitId! }));
 }
 
@@ -151,6 +202,8 @@ export function loadChapter(id: string, opts: LoadOptions = {}): LoadedChapter {
     reinforcements: def.reinforcements.map((w) => ({ turn: w.turn, units: w.units.map((p) => instantiate(p, "enemy", areas)) })),
     items: def.items.map((it) => ({ ...it, at: [it.at[0], it.at[1]] as Pos })),
     difficulty,
+    script: (def.events ?? []).map((e): ScriptEvent => ({ id: e.id, trigger: e.trigger, ...(e.if ? { if: e.if } : {}), effects: e.effects.map((x) => toEffect(x, areas)) })),
+    ...(def.vision ? { vision: def.vision } : {}),
   };
   const placements = def.player.map((p) => {
     const key = opts.deploy?.[p.id];

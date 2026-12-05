@@ -75,7 +75,17 @@
         "spd": 45,
         "lck": 40,
         "mov": 0
-      }
+      },
+      "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
     },
     {
       "id": "duong-tam-kha",
@@ -108,7 +118,17 @@
         "spd": 25,
         "lck": 20,
         "mov": 0
-      }
+      },
+      "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
     },
     {
       "id": "dinh-cong-tru",
@@ -141,7 +161,17 @@
         "spd": 40,
         "lck": 30,
         "mov": 0
-      }
+      },
+      "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
     },
     {
       "id": "thuy-tuong-ven-song",
@@ -207,6 +237,377 @@
         "dex": 40,
         "spd": 40,
         "lck": 30,
+        "mov": 0
+      }
+    },
+    {
+      "id": "ngo-xuong-ngap",
+      "name": "Ngô Xương Ngập",
+      "label": "Ngập",
+      "part": 1,
+      "isHistorical": true,
+      "isProtected": true,
+      "archetypes": [
+        "lord",
+        "support"
+      ],
+      "moveType": "foot",
+      "classId": "vuong-tu-truong",
+      "weaponId": "kiem-sat",
+      "chapters": [
+        9,
+        10,
+        12
+      ],
+      "level": 4,
+      "personalSkill": {
+        "name": "Dòng đích trưởng",
+        "text": "Đồng minh đứng kề tăng Thủ; bản thân không chịu phạt Sĩ khí khi rút lui. (Chưa có hiệu lực trong bản M4.)"
+      },
+      "stats": {
+        "hp": 24,
+        "atk": 6,
+        "def": 6,
+        "res": 4,
+        "dex": 6,
+        "spd": 6,
+        "lck": 6,
+        "mov": 5
+      },
+      "growthRates": {
+        "hp": 60,
+        "atk": 35,
+        "def": 40,
+        "res": 35,
+        "dex": 40,
+        "spd": 40,
+        "lck": 45,
+        "mov": 0
+      }
+    },
+    {
+      "id": "ngo-xuong-van",
+      "name": "Ngô Xương Văn",
+      "label": "Văn",
+      "part": 1,
+      "isHistorical": true,
+      "isProtected": true,
+      "archetypes": [
+        "lord",
+        "vanguard"
+      ],
+      "moveType": "foot",
+      "classId": "vuong-tu-thu",
+      "weaponId": "giao-sat",
+      "chapters": [
+        11,
+        12
+      ],
+      "level": 6,
+      "personalSkill": {
+        "name": "Quay giáo Từ Liêm",
+        "text": "Chiêu dụ một đơn vị địch không phải boss đứng kề nếu Sĩ khí ta từ 60. (Chưa có hiệu lực trong bản M4.)"
+      },
+      "stats": {
+        "hp": 27,
+        "atk": 9,
+        "def": 7,
+        "res": 3,
+        "dex": 8,
+        "spd": 8,
+        "lck": 6,
+        "mov": 5
+      },
+      "growthRates": {
+        "hp": 65,
+        "atk": 50,
+        "def": 40,
+        "res": 25,
+        "dex": 45,
+        "spd": 45,
+        "lck": 40,
+        "mov": 0
+      }
+    },
+    {
+      "id": "pham-lenh-cong",
+      "name": "Phạm Lệnh Công",
+      "label": "Lệnh",
+      "part": 1,
+      "isHistorical": true,
+      "archetypes": [
+        "support",
+        "wall"
+      ],
+      "moveType": "foot",
+      "classId": "hao-truong",
+      "weaponId": "giao-sat",
+      "chapters": [
+        10,
+        12
+      ],
+      "level": 5,
+      "personalSkill": {
+        "name": "Che chở dòng chính",
+        "text": "Đồng minh đứng kề được ẩn khỏi tầm nhắm của địch 1 lượt; giảm sụt Sĩ khí khi rút qua núi, động. (Chưa có hiệu lực trong bản M4.)"
+      },
+      "stats": {
+        "hp": 26,
+        "atk": 7,
+        "def": 8,
+        "res": 3,
+        "dex": 6,
+        "spd": 5,
+        "lck": 5,
+        "mov": 5
+      },
+      "growthRates": {
+        "hp": 65,
+        "atk": 40,
+        "def": 50,
+        "res": 30,
+        "dex": 40,
+        "spd": 35,
+        "lck": 40,
+        "mov": 0
+      }
+    },
+    {
+      "id": "duong-cat-loi",
+      "name": "Dương Cát Lợi",
+      "label": "Lợi",
+      "part": 1,
+      "isHistorical": true,
+      "archetypes": [
+        "vanguard"
+      ],
+      "moveType": "foot",
+      "classId": "chi-huy-su",
+      "weaponId": "giao-sat",
+      "chapters": [
+        11,
+        12
+      ],
+      "level": 7,
+      "stats": {
+        "hp": 28,
+        "atk": 9,
+        "def": 7,
+        "res": 2,
+        "dex": 7,
+        "spd": 7,
+        "lck": 4,
+        "mov": 5
+      },
+      "growthRates": {
+        "hp": 65,
+        "atk": 50,
+        "def": 45,
+        "res": 20,
+        "dex": 40,
+        "spd": 40,
+        "lck": 30,
+        "mov": 0
+      }
+    },
+    {
+      "id": "do-canh-thac",
+      "name": "Đỗ Cảnh Thạc",
+      "label": "Thạc",
+      "part": 1,
+      "isHistorical": true,
+      "archetypes": [
+        "flanker"
+      ],
+      "moveType": "foot",
+      "classId": "chi-huy-su",
+      "weaponId": "kiem-sat",
+      "chapters": [
+        11,
+        12
+      ],
+      "level": 7,
+      "stats": {
+        "hp": 26,
+        "atk": 9,
+        "def": 6,
+        "res": 2,
+        "dex": 8,
+        "spd": 9,
+        "lck": 5,
+        "mov": 5
+      },
+      "growthRates": {
+        "hp": 60,
+        "atk": 50,
+        "def": 35,
+        "res": 20,
+        "dex": 45,
+        "spd": 50,
+        "lck": 35,
+        "mov": 0
+      }
+    },
+    {
+      "id": "can-than",
+      "name": "Cận thần",
+      "label": "Thần",
+      "part": 1,
+      "isHistorical": false,
+      "transient": true,
+      "archetypes": [
+        "support"
+      ],
+      "moveType": "foot",
+      "weaponId": "quat-lenh",
+      "stats": {
+        "hp": 14,
+        "atk": 1,
+        "def": 2,
+        "res": 4,
+        "dex": 3,
+        "spd": 5,
+        "lck": 3,
+        "mov": 4
+      }
+    },
+    {
+      "id": "cum-coc",
+      "name": "Cụm cọc",
+      "label": "Cọc",
+      "part": 1,
+      "isHistorical": false,
+      "structure": true,
+      "passive": true,
+      "transient": true,
+      "archetypes": [
+        "wall"
+      ],
+      "moveType": "foot",
+      "weaponId": "quat-lenh",
+      "stats": {
+        "hp": 16,
+        "atk": 0,
+        "def": 4,
+        "res": 0,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "mov": 0
+      }
+    },
+    {
+      "id": "thap-canh-co-loa",
+      "name": "Tháp canh",
+      "label": "Tháp",
+      "part": 1,
+      "isHistorical": false,
+      "structure": true,
+      "transient": true,
+      "archetypes": [
+        "ranged"
+      ],
+      "moveType": "foot",
+      "weaponId": "cung-go",
+      "stats": {
+        "hp": 24,
+        "atk": 5,
+        "def": 6,
+        "res": 2,
+        "dex": 6,
+        "spd": 0,
+        "lck": 0,
+        "mov": 0
+      }
+    },
+    {
+      "id": "lang-ven-de",
+      "name": "Làng ven đê",
+      "label": "Làng",
+      "part": 1,
+      "isHistorical": false,
+      "structure": true,
+      "passive": true,
+      "transient": true,
+      "archetypes": [
+        "wall"
+      ],
+      "moveType": "foot",
+      "weaponId": "quat-lenh",
+      "stats": {
+        "hp": 18,
+        "atk": 0,
+        "def": 3,
+        "res": 0,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "mov": 0
+      }
+    },
+    {
+      "id": "quan-hoan-chau",
+      "name": "Quân Hoan Châu",
+      "label": "HC",
+      "part": 1,
+      "isHistorical": false,
+      "archetypes": [
+        "vanguard"
+      ],
+      "moveType": "foot",
+      "classId": "nghia-binh",
+      "weaponId": "giao-sat",
+      "stats": {
+        "hp": 20,
+        "atk": 6,
+        "def": 5,
+        "res": 1,
+        "dex": 5,
+        "spd": 5,
+        "lck": 3,
+        "mov": 5
+      },
+      "growthRates": {
+        "hp": 60,
+        "atk": 40,
+        "def": 40,
+        "res": 15,
+        "dex": 40,
+        "spd": 35,
+        "lck": 30,
+        "mov": 0
+      }
+    },
+    {
+      "id": "nghia-si-dai-la",
+      "name": "Nghĩa sĩ Đại La",
+      "label": "NS",
+      "part": 1,
+      "isHistorical": false,
+      "archetypes": [
+        "flanker"
+      ],
+      "moveType": "foot",
+      "classId": "nghia-binh",
+      "weaponId": "giao-sat",
+      "stats": {
+        "hp": 18,
+        "atk": 6,
+        "def": 3,
+        "res": 1,
+        "dex": 6,
+        "spd": 7,
+        "lck": 4,
+        "mov": 5
+      },
+      "growthRates": {
+        "hp": 55,
+        "atk": 40,
+        "def": 30,
+        "res": 20,
+        "dex": 45,
+        "spd": 50,
+        "lck": 40,
         "mov": 0
       }
     }

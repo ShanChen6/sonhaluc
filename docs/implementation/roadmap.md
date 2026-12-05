@@ -82,9 +82,14 @@ Chọn hai chương đối lập để kiểm chứng hệ thống:
 
 ## M4 — Trọn Phần I
 
-- [ ] Dữ liệu 12 chương + 14 đoạn hội thoại Support Phần I (11 + 3 của trục Quân sư ↔ Ngô Quyền).
-- [ ] Biến cố Cổ Loa: Tam Kha cướp ngôi, Trà Hương, quay giáo Từ Liêm, Hoa Lư năm 951 (chương 9–12); đổi phe theo chương (Tam Kha, Dương Cát Lợi, Đỗ Cảnh Thạc).
+- [x] Dữ liệu 12 chương (bản đồ, quân, nhiệm vụ 4 tầng, hội thoại trước/sau trận, 6 cảnh giữa trận, trang Thư viện). Hội thoại Support Phần I đã có từ M3.
+- [x] Biến cố Cổ Loa: Tam Kha cướp ngôi, Trà Hương, quay giáo Từ Liêm, Hoa Lư năm 951 (chương 9–12); đổi phe theo chương (Tam Kha, Dương Cát Lợi, Đỗ Cảnh Thạc).
+- [x] Cơ chế mới: sự kiện kịch bản, công trình có HP, rút lui hoặc bị bắt ở 0 HP, địch chạy trốn và đánh phá, cổng đóng theo lượt, trận đêm, nhiệm vụ cầm cự và rút quân. Xem [data-model.md](data-model.md#bổ-sung-ở-m4-kịch-bản-trong-trận).
+- [x] Mở chương lần lượt.
+- [ ] Kỹ năng riêng của nhân vật Giai đoạn 3 (Che chở dòng chính, Dòng đích trưởng, Chiêu dụ) và Giữ thành cố thủ của Tam Kha: mới ghi trong dữ liệu, chưa có hiệu lực.
 - [ ] Cân bằng độ khó, playtest toàn phần.
+
+**Trạng thái (05/12/2026):** chơi được Chương 1 đến 12 theo thứ tự. Chưa cân bằng (theo Shan: lối chơi trước, cân bằng sau): bot thử thô cho thấy Ch.5, Ch.6 thắng được dễ, còn Ch.9–12 khá nặng nếu quân sư chưa lên cấp.
 
 ## Sau M4 — Tài khoản riêng & lưu đám mây
 

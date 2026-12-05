@@ -8,7 +8,8 @@ const statsShape = { hp: z.number(), atk: z.number(), def: z.number(), res: z.nu
 const stats = z.object(statsShape).strict();
 const moveType = z.enum(["foot", "cavalry", "heavy", "boat-light", "boat-heavy", "amphibious"]);
 const archetype = z.enum(["lord", "vanguard", "flanker", "wall", "tactician", "support", "ranged", "siege"]);
-const behavior = z.enum(["charge", "hold", "guard-area", "in-range"]);
+const behavior = z.enum(["charge", "hold", "guard-area", "in-range", "flee", "raid"]);
+const faction = z.enum(["player", "enemy"]);
 
 export const unitDefSchema = z
   .object({
@@ -26,6 +27,14 @@ export const unitDefSchema = z
     skills: z.array(z.string()).optional(),
     personalSkill: z.object({ name: z.string(), text: z.string() }).optional(),
     level: z.number().int().min(1).max(20).optional(),
+    /** Công trình: không di chuyển, vẽ ô vuông, không vào đội hình. */
+    structure: z.boolean().optional(),
+    /** Không hành động, không phản đòn. */
+    passive: z.boolean().optional(),
+    /** Không ghi vào đội hình (dân thường, cận thần). */
+    transient: z.boolean().optional(),
+    /** Các chương nhân vật có mặt ở phe ta (đổi quân ở màn chuẩn bị chỉ đưa ra được trong các chương này). */
+    chapters: z.array(z.number().int().min(1).max(12)).optional(),
     stats,
     growthRates: stats.optional(),
   })
@@ -45,8 +54,19 @@ export const conditionSchema: z.ZodType<Condition> = z.lazy(() =>
     z.object({ type: z.literal("turns-at-most"), value: z.number().int().positive() }).strict(),
     z.object({ type: z.literal("no-unit-lost") }).strict(),
     z.object({ type: z.literal("unit-action"), unitId: z.string(), action: z.literal("stand-on"), area: z.string(), turns: z.number().int().positive() }).strict(),
+    z.object({ type: z.literal("turn-reached"), value: z.number().int().positive() }).strict(),
+    z.object({ type: z.literal("area-reached"), area: z.string() }).strict(),
+    z.object({ type: z.literal("units-in-area"), area: z.string(), units: z.array(z.string()).optional() }).strict(),
+    z.object({ type: z.literal("counter-at-most"), counter: z.string(), value: z.number().int() }).strict(),
+    z.object({ type: z.literal("morale-min-at-least"), value: z.number().int() }).strict(),
+    z.object({ type: z.literal("supply-used-at-most"), value: z.number().int() }).strict(),
+    z.object({ type: z.literal("supply-extra-at-most"), value: z.number().int() }).strict(),
+    z.object({ type: z.literal("feat-at-least"), feat: z.string(), units: z.array(z.string()).min(1), value: z.number().int().positive() }).strict(),
+    z.object({ type: z.literal("adjacent-turns"), a: z.string(), b: z.string(), turns: z.number().int().positive() }).strict(),
+    z.object({ type: z.literal("adjacent"), a: z.string(), b: z.string() }).strict(),
     z.object({ type: z.literal("all"), of: z.array(conditionSchema) }).strict(),
     z.object({ type: z.literal("any"), of: z.array(conditionSchema) }).strict(),
+    z.object({ type: z.literal("not"), of: conditionSchema }).strict(),
   ]),
 );
 
@@ -65,8 +85,34 @@ const placement = z
     level: z.number().int().min(1).max(20).optional(),
     moveType: moveType.optional(),
     weaponId: z.string().optional(),
+    onZeroHp: z.enum(["retreat", "capture"]).optional(),
+    /** Tên vùng đích của hành vi `flee`. */
+    goalArea: z.string().optional(),
+    tag: z.string().regex(/^[a-z0-9-]+$/).optional(),
   })
   .strict();
+
+const trigger = z.union([
+  z.object({ turn: z.number().int().positive(), phase: faction.optional(), every: z.number().int().positive().optional() }).strict(),
+  z.object({ defeated: z.string() }).strict(),
+  z.object({ reached: z.string(), unitId: z.string().optional() }).strict(),
+  z.object({ counter: z.string(), atLeast: z.number().int() }).strict(),
+]);
+
+const effect = z.union([
+  z.object({ type: z.literal("scene"), id: z.string() }).strict(),
+  z.object({ type: z.literal("notice"), text: z.string().min(1) }).strict(),
+  z.object({ type: z.literal("spawn"), faction, units: z.array(placement).min(1), exact: z.boolean().optional() }).strict(),
+  z.object({ type: z.literal("set-tiles"), area: z.string(), terrain: z.string() }).strict(),
+  z.object({ type: z.literal("set-faction"), units: z.array(z.string()).min(1), faction }).strict(),
+  z.object({ type: z.literal("set-behavior"), units: z.array(z.string()).min(1), behavior, goalArea: z.string().optional() }).strict(),
+  z.object({ type: z.literal("supply"), value: z.number().int() }).strict(),
+  z.object({ type: z.literal("morale"), faction, value: z.number().int() }).strict(),
+  z.object({ type: z.literal("counter"), name: z.string(), add: z.number().int() }).strict(),
+  z.object({ type: z.literal("remove-items"), ids: z.array(z.string()).min(1) }).strict(),
+]);
+
+const scriptEvent = z.object({ id: z.string(), trigger, if: conditionSchema.optional(), effects: z.array(effect).min(1) }).strict();
 
 const tide = z.enum(["high", "low"]);
 
@@ -104,6 +150,10 @@ export const chapterSchema = z
     player: z.array(placement).min(1),
     enemies: z.array(placement).min(1),
     reinforcements: z.array(z.object({ turn: z.number().int().positive(), units: z.array(placement) }).strict()),
+    /** Sự kiện kịch bản (cổng đóng, đổi phe, đợt truy binh, cảnh hội thoại giữa trận…). */
+    events: z.array(scriptEvent).optional(),
+    /** Trận đêm: bán kính nhìn thấy quân địch quanh quân ta. */
+    vision: z.number().int().positive().optional(),
     items: z.array(z.object({ id: z.string(), tag: z.string(), name: z.string(), at: pos, supply: z.number().int().nonnegative().optional() }).strict()),
     objectives: z.object({ primary: objective, secondary: z.array(objective), character: z.array(objective), mastery: z.array(objective) }).strict(),
     hints: z.array(z.string()),

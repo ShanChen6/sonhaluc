@@ -53,8 +53,39 @@ test("đặt tên, xem hội thoại Ch.1, vào trận thấy nhiệm vụ và t
   expect(errors).toEqual([]);
 });
 
+/** Bản lưu đã thắng các chương trước `n` (để mở chương `n`). */
+async function seedCleared(page: Page, name: string, n: number, difficulty = "normal") {
+  const cleared = Object.fromEntries(Array.from({ length: n - 1 }, (_, i) => [`p1-ch${String(i + 1).padStart(2, "0")}`, { bestTurns: 9, achieved: ["main"] }]));
+  const save = { version: 2, playerName: name, cleared, difficulty: { "1": difficulty }, progress: { roster: {}, supports: {}, inventory: { convoy: [], materials: 0 } } };
+  await page.addInitScript((s) => window.localStorage.setItem("sonhaluc.save", s), JSON.stringify(save));
+  await page.goto("/game");
+  await page.getByRole("button", { name: `Tiếp tục (${name})` }).click();
+}
+
+test("chương mở lần lượt: chơi mới chỉ mở Chương 1", async ({ page }) => {
+  await newGame(page, "An");
+  await expect(page.getByTestId("chapter-p1-ch01")).toBeEnabled();
+  await expect(page.getByTestId("chapter-p1-ch02")).toBeDisabled();
+  await expect(page.getByTestId("chapter-p1-ch12")).toBeDisabled();
+});
+
+test("Ch.11: cảnh giữa trận ở lượt 1, hai chỉ huy sứ về phe ta", async ({ page }) => {
+  await seedCleared(page, "Minh", 11);
+  await page.getByTestId("chapter-p1-ch11").click();
+  await skipToBattle(page);
+  await expect(page.getByRole("dialog", { name: "Hội thoại giữa trận" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Lời ở Từ Liêm" })).toBeVisible();
+  await page.getByRole("button", { name: "Bỏ qua" }).click();
+  await expect(page.getByRole("dialog", { name: "Hội thoại giữa trận" })).toHaveCount(0);
+  await expect(page.getByTestId("objectives")).toContainText("bắt sống Dương Tam Kha");
+  const tap = await tapper(page, 22, 10);
+  await tap(1, 3);
+  await expect(page.getByTestId("unit-card")).toContainText("Dương Cát Lợi");
+  await expect(page.getByTestId("unit-card")).toContainText("(ta)");
+});
+
 test("Ch.6 Bạch Đằng: hiện con nước và đếm lượt tới khi nước rút", async ({ page }) => {
-  await newGame(page, "An", "Khó");
+  await seedCleared(page, "An", 6, "hard");
   await page.getByRole("button", { name: /Chương 6:/ }).click();
   await skipToBattle(page);
   await expect(page.getByTestId("tide")).toContainText("Nước lên");

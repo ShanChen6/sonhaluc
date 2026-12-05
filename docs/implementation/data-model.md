@@ -184,6 +184,22 @@ interface ChapterDef {
 - `startingSupply`, `startingMorale`, `seed`, `hints`, `dialogues: { pre?, post? }`, `supportsUnlocked` nằm ở gốc; chưa có `deployment` và `events` (để M3).
 - Điều kiện thua chưa khai báo: luôn là đơn vị `isProtected` gục (quân sư, chủ tướng), hết quân, hoặc quá `turnLimit`.
 
+### Bổ sung ở M4 (kịch bản trong trận)
+
+Mười chương còn lại của Phần I cần thêm các trường sau. Tất cả nằm trong schema Zod (`src/data/schema.ts`) và được `pnpm content:check` soát tham chiếu.
+
+- **`events`**: danh sách `{ id, trigger, if?, effects }` (lõi: `src/core/turn/script.ts`). Chạy đầu mỗi lượt và sau mỗi lệnh; sự kiện lượt 1 phe ta chạy ngay khi tạo trận.
+  - `trigger`: `{ turn, phase?, every? }` (đầu lượt, có thể lặp), `{ defeated: id }` (gục, rút lui, bị bắt hoặc trốn), `{ reached: vùng, unitId? }`, `{ counter, atLeast }`.
+  - `if`: một `Condition` kiểm lúc kích hoạt (ví dụ Ch.4: Đinh Công Trứ có đứng kề Ngô Quyền khi Kiều Công Tiễn gục không).
+  - `effects`: `scene` (cảnh hội thoại giữa trận), `notice` (dòng nhật ký), `spawn { faction, units, exact? }` (đơn vị đã rút lui thì quay lại đủ máu; `exact` = chỉ đặt đúng ô, ô có người thì bỏ), `set-tiles { area, terrain }` (cổng đóng, lối động mở), `set-faction`, `set-behavior { units, behavior, goalArea? }`, `supply`, `morale`, `counter`, `remove-items`.
+- **Bộ đếm tự động** (`state.counters`): `presence:<vùng>` (số lượt ta có quân đứng trong vùng khi hết lượt, cộng dồn; dùng cho đóng cọc, giữ vây), `down:<tag>` (đơn vị có `tag` gục), `escaped`, `escaped:<tag>`, `weapon-broken`.
+- **Đặt quân** thêm `onZeroHp: "retreat" | "capture"` (Cát Lợi, Cảnh Thạc, Tam Kha, Đinh Bộ Lĩnh), `goalArea` (đích của hành vi `flee`) và `tag`. Hành vi AI thêm `flee` (chạy về vùng đích rồi rời bản đồ) và `raid` (nhắm công trình phe ta).
+- **Đơn vị** thêm `structure` (không di chuyển, vẽ ô vuông, gục thì trừ Sĩ khí như mất công sự), `passive` (không hành động, không phản đòn), `transient` (không vào đội hình) và `chapters` (các chương nhân vật có mặt ở phe ta; màn chuẩn bị chỉ cho đổi vào trong các chương ấy). Tháp canh Cổ Loa là công trình phe ta bắn cung được; làng ven đê, cụm cọc, then cổng, ngục là công trình bị động.
+- **Chương** thêm `vision` (trận đêm: giao diện chỉ hiện quân địch trong bán kính này quanh quân ta; AI không bị ảnh hưởng).
+- **Điều kiện nhiệm vụ mới**: `turn-reached` (cầm cự đủ lượt), `area-reached` (quân ta bất kỳ tới vùng), `units-in-area` (mọi quân ta, hoặc danh sách, đang ở trong vùng), `counter-at-most`, `morale-min-at-least` (Sĩ khí thấp nhất cả trận), `supply-used-at-most`, `supply-extra-at-most` (tiêu hao vượt mức cơ bản do địa hình), `feat-at-least` (chiến tích: `attack`, `hit`, `kill`, `followup`, `hit-on:<địa hình>`), `adjacent-turns`, `adjacent`, `not`.
+- **Địa hình mới** (`content/terrain/terrain.json`): `rampart` (lũy đất, leo được), `citadel-wall` (tường thành, không qua được), `gate`, `gate-closed`, `cave`, `cave-sealed`, `cliff`, `ferry`, `dike`, `palace`.
+- **Mở chương**: theo thứ tự trong `CHAPTERS`; chương đầu luôn mở, chương sau mở khi chương liền trước đã thắng (`chapterUnlocked`). Bản lưu cũ đã thắng Ch.6 vẫn chơi lại được Ch.6.
+
 ## Nhiệm vụ 4 tầng
 
 ```ts

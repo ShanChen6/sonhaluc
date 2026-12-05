@@ -1,5 +1,5 @@
 {
-  "$comment": "Địa hình cơ bản. moveCost null = không đi được. Số tạm. stake-hidden/stake-revealed/mudflat là địa hình theo con nước (environment.overrides trong file chương).",
+  "$comment": "Địa hình cơ bản. moveCost null = không đi được. Số tạm. stake-hidden/stake-revealed/mudflat là địa hình theo con nước (environment.overrides trong file chương). rampart/gate/gate-closed/cave/cave-sealed/ferry/dike/palace/cliff/citadel-wall thêm ở M4 (thành, cổng, động núi, bến đò, đê).",
   "terrain": [
     {
       "id": "plain",
@@ -223,6 +223,180 @@
       "defBonus": 0,
       "tags": [
         "heavy-terrain"
+      ]
+    },
+    {
+      "id": "rampart",
+      "name": "Lũy đất",
+      "moveCost": {
+        "foot": 2,
+        "cavalry": null,
+        "heavy": 2,
+        "boat-light": null,
+        "boat-heavy": null,
+        "amphibious": 2
+      },
+      "avoid": 20,
+      "defBonus": 3,
+      "tags": [
+        "fortification",
+        "high-ground"
+      ]
+    },
+    {
+      "id": "gate",
+      "name": "Cổng thành (mở)",
+      "moveCost": {
+        "foot": 1,
+        "cavalry": 1,
+        "heavy": 1,
+        "boat-light": null,
+        "boat-heavy": null,
+        "amphibious": 1
+      },
+      "avoid": 10,
+      "defBonus": 2,
+      "tags": [
+        "fortification",
+        "narrow"
+      ]
+    },
+    {
+      "id": "gate-closed",
+      "name": "Cổng thành (đã khóa)",
+      "moveCost": {
+        "foot": null,
+        "cavalry": null,
+        "heavy": null,
+        "boat-light": null,
+        "boat-heavy": null,
+        "amphibious": null
+      },
+      "avoid": 0,
+      "defBonus": 0,
+      "tags": [
+        "fortification"
+      ]
+    },
+    {
+      "id": "cave",
+      "name": "Cửa động",
+      "moveCost": {
+        "foot": 1,
+        "cavalry": null,
+        "heavy": 2,
+        "boat-light": null,
+        "boat-heavy": null,
+        "amphibious": 1
+      },
+      "avoid": 25,
+      "defBonus": 2,
+      "tags": [
+        "hidden",
+        "narrow"
+      ]
+    },
+    {
+      "id": "cave-sealed",
+      "name": "Vách núi (lối động còn bịt)",
+      "moveCost": {
+        "foot": null,
+        "cavalry": null,
+        "heavy": null,
+        "boat-light": null,
+        "boat-heavy": null,
+        "amphibious": null
+      },
+      "avoid": 0,
+      "defBonus": 0,
+      "tags": [
+        "high-ground"
+      ]
+    },
+    {
+      "id": "ferry",
+      "name": "Bến đò",
+      "moveCost": {
+        "foot": 1,
+        "cavalry": 2,
+        "heavy": 1,
+        "boat-light": 1,
+        "boat-heavy": 2,
+        "amphibious": 1
+      },
+      "avoid": 0,
+      "defBonus": 0,
+      "tags": [
+        "water"
+      ]
+    },
+    {
+      "id": "dike",
+      "name": "Đường đê",
+      "moveCost": {
+        "foot": 1,
+        "cavalry": 1,
+        "heavy": 1,
+        "boat-light": null,
+        "boat-heavy": null,
+        "amphibious": 1
+      },
+      "avoid": 5,
+      "defBonus": 0,
+      "tags": [
+        "high-ground"
+      ]
+    },
+    {
+      "id": "palace",
+      "name": "Điện / chốt chỉ huy",
+      "moveCost": {
+        "foot": 1,
+        "cavalry": 2,
+        "heavy": 1,
+        "boat-light": null,
+        "boat-heavy": null,
+        "amphibious": 1
+      },
+      "avoid": 15,
+      "defBonus": 2,
+      "heal": 10,
+      "tags": [
+        "fortification"
+      ]
+    },
+    {
+      "id": "cliff",
+      "name": "Vách đá",
+      "moveCost": {
+        "foot": null,
+        "cavalry": null,
+        "heavy": null,
+        "boat-light": null,
+        "boat-heavy": null,
+        "amphibious": null
+      },
+      "avoid": 0,
+      "defBonus": 0,
+      "tags": [
+        "high-ground"
+      ]
+    },
+    {
+      "id": "citadel-wall",
+      "name": "Tường thành",
+      "moveCost": {
+        "foot": null,
+        "cavalry": null,
+        "heavy": null,
+        "boat-light": null,
+        "boat-heavy": null,
+        "amphibious": null
+      },
+      "avoid": 0,
+      "defBonus": 0,
+      "tags": [
+        "fortification"
       ]
     }
   ]

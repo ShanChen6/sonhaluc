@@ -51,7 +51,8 @@ export interface WeaponDef {
 
 export type Faction = "player" | "enemy";
 
-export type Behavior = "charge" | "hold" | "guard-area" | "in-range";
+/** `flee`: chạy về `goalArea` rồi rời bản đồ. `raid`: nhắm công trình phe kia (làng, tháp, cọc). */
+export type Behavior = "charge" | "hold" | "guard-area" | "in-range" | "flee" | "raid";
 
 export interface UnitState {
   id: string;
@@ -87,6 +88,20 @@ export interface UnitState {
   exp?: number;
   /** Tỉ lệ tăng chỉ số mỗi lần lên cấp (%), chỉ phe ta. */
   growth?: Stats;
+  /** Công trình (tháp, cổng, làng, cụm cọc, chốt nỏ): không di chuyển, không vào đội hình. */
+  structure?: boolean;
+  /** Không bao giờ hành động hay phản đòn (làng, cổng, ngục, cụm cọc). */
+  passive?: boolean;
+  /** Không ghi vào đội hình sau trận (dân thường, công trình). */
+  transient?: boolean;
+  /** Về 0 HP thì rút khỏi trận hoặc bị bắt sống thay vì gục. */
+  onZeroHp?: "retreat" | "capture";
+  /** Đã rời bàn cờ: trốn thoát, rút lui hoặc bị bắt. */
+  gone?: "escaped" | "retreated" | "captured";
+  /** Nhãn nhóm cho bộ đếm nhiệm vụ: gục thì tăng "down:<tag>", trốn thoát thì "escaped:<tag>". */
+  tag?: string;
+  /** Đích của hành vi `flee`. */
+  goalArea?: [number, number][];
 }
 
 export interface Grid {

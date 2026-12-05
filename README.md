@@ -40,7 +40,7 @@ Hướng dẫn cho AI làm việc trong repo: [AGENTS.md](AGENTS.md).
 
 ## Trạng thái
 
-Dự án đang ở **M3 (tiến trình)**: `/game` chơi được Chương 1 và Chương 6 (Bạch Đằng) với chọn độ khó, đặt tên quân sư, hội thoại, nhiệm vụ 4 tầng, EXP và lên cấp, Support (xem hội thoại khi đủ điểm) và Thư viện *Sơn Hà Lục*; trận thử lõi ở `/game/test`. Đã có thêm thăng cấp binh chủng, chọn quân, đổi và sửa vũ khí.
+Dự án đang ở **M4 (trọn Phần I)**: `/game` chơi được đủ 12 chương Nhà Ngô (938–951), mở lần lượt, với chọn độ khó, đặt tên quân sư, hội thoại trước, sau và giữa trận, nhiệm vụ 4 tầng, EXP và lên cấp, thăng cấp binh chủng, chọn quân, kho vũ khí, Support và Thư viện *Sơn Hà Lục*; trận thử lõi ở `/game/test`. Số liệu cân bằng vẫn là số tạm.
 
 ## Chạy trên máy
 

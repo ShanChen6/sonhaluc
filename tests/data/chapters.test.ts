@@ -1,6 +1,9 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { nextEnemyCommand } from "../../src/core/ai/ai";
+import { posKey } from "../../src/core/grid/grid";
+import { reachable } from "../../src/core/grid/pathfinding";
+import type { Condition } from "../../src/core/objectives/objectives";
 import { applyCommand, type BattleState } from "../../src/core/turn/battle";
 import { benchFor, canStandAt, chapterById, CHAPTERS, loadChapter, openSlots, rewardsFor, sceneById } from "../../src/data/chapters";
 
@@ -14,6 +17,35 @@ test("mỗi chương nạp được, quân sư mang tên người chơi", () => 
     assert.equal(s.outcome, "ongoing");
     assert.ok(setup.grid.width > 0);
     for (const id of [c.dialogues.pre, c.dialogues.post]) if (id) assert.ok(sceneById(id), `${c.id}: có cảnh ${id}`);
+  }
+});
+
+/** Vùng mà nhiệm vụ chính yêu cầu tới, kèm đơn vị phải tới (nếu có). */
+function primaryTargets(c: Condition, out: { area: string; unitId?: string }[] = []): { area: string; unitId?: string }[] {
+  if (c.type === "reach-tile") out.push({ area: c.area, unitId: c.unitId });
+  if (c.type === "area-reached" || c.type === "units-in-area") out.push({ area: c.area });
+  if (c.type === "all" || c.type === "any") for (const x of c.of) primaryTargets(x, out);
+  return out;
+}
+
+test("vùng của nhiệm vụ chính đi tới được (sau khi áp mọi thay đổi địa hình của kịch bản)", () => {
+  for (const c of CHAPTERS) {
+    const { initial, setup } = loadChapter(c.id);
+    const s = initial();
+    const tiles = [...(s.tiles ?? setup.grid.tiles)];
+    for (const ev of setup.script ?? []) for (const e of ev.effects) if (e.type === "set-tiles") for (const [x, y] of e.tiles) tiles[y * setup.grid.width + x] = e.terrain;
+    const grid = { ...setup.grid, tiles };
+    for (const t of primaryTargets(c.objectives.primary.condition)) {
+      const area = setup.areas![t.area]!;
+      const who = s.units.filter((u) => u.faction === "player" && !u.structure && (!t.unitId || u.id === t.unitId));
+      assert.ok(who.length > 0, `${c.id}: có quân để tới ${t.area}`);
+      const reaches = (u: (typeof who)[number]) => {
+        const free = { ...u, stats: { ...u.stats, mov: 999 } };
+        const r = reachable(grid, setup.set, [free], free);
+        return area.some((p) => r.cost.has(posKey(p)));
+      };
+      assert.ok(who.some(reaches), `${c.id}: ${t.unitId ?? "một đơn vị ta"} tới được vùng ${t.area}`);
+    }
   }
 });
 
@@ -39,7 +71,8 @@ for (const c of CHAPTERS) for (const difficulty of ["easy", "normal", "hard"] as
       steps++;
     }
     assert.notEqual(s.outcome, "ongoing");
-    assert.notEqual(s.outcome, "victory", "đứng yên thì không thể thắng");
+    // Chương giữ thành (thắng khi cầm cự đủ lượt) thì đứng yên vẫn có thể thắng.
+    if (c.objectives.primary.condition.type !== "turn-reached") assert.notEqual(s.outcome, "victory", "đứng yên thì không thể thắng");
   });
 }
 

@@ -95,9 +95,13 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
   | *Phủ việt* | Dương Tam Kha | *Trấn thủ* | `Lv.10` | Giáo |
   | *Giáo binh* | Đinh Công Trứ | *Giáo tướng* | `Lv.10` | Kiếm |
   | *Thủy binh* | Thủy tướng ven sông | *Thủy quân đội trưởng* | `Lv.10` | Cung |
-  | *Nghĩa binh* (giáo, cung) | Nghĩa binh Ái Châu | *Nghĩa quân Thống lĩnh* | `Lv.10` | Kiếm |
+  | *Nghĩa binh* (giáo, cung) | Nghĩa binh Ái Châu, Quân Hoan Châu, Nghĩa sĩ Đại La | *Nghĩa quân Thống lĩnh* | `Lv.10` | Kiếm |
+  | *Vương tử (con trưởng)* (kiếm, quạt lệnh) | Ngô Xương Ngập | *Thiên Sách Vương* | Sự kiện cốt truyện: thắng Chương 11 (năm 951 xưng vương) | Giáo |
+  | *Vương tử (con thứ)* (kiếm, giáo) | Ngô Xương Văn | *Nam Tấn Vương* | Sự kiện cốt truyện: thắng Chương 11 | Cung |
+  | *Hào trưởng* (giáo, kiếm) | Phạm Lệnh Công | — | — | — |
+  | *Chỉ huy sứ* (giáo, kiếm) | Dương Cát Lợi, Đỗ Cảnh Thạc | — | — | — |
 
-  Tên binh chủng là tên chức năng do game đặt, không phải chức tước trong sử, trừ *Ngô Vương* (Toàn thư chép Ngô Quyền xưng vương năm 939).
+  Tên binh chủng là tên chức năng do game đặt, không phải chức tước trong sử, trừ *Ngô Vương* (Toàn thư chép Ngô Quyền xưng vương năm 939), *Thiên Sách Vương*, *Nam Tấn Vương* (năm 951) và *Chỉ huy sứ* (chức Toàn thư gọi Dương Cát Lợi, Đỗ Cảnh Thạc).
 
 ### 3.4. Hệ thống Support (C → B → A) & Xoay tua nhân vật
 
@@ -381,7 +385,7 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
 * **Ghi chú hội thoại / Support:** Hội thoại mở đầu giữa **Ngô Quyền**, **Dương Tam Kha** và quân sư về việc đòi nợ máu cho Dương Đình Nghệ. Mở *Support C* Quân sư ↔ Ngô Quyền.
 
 ##### Chương 2: Vượt đèo, phá chốt kiểm soát & Tập hợp nghĩa quân
-* **Bối cảnh & Thời điểm:** Trên đường ra Bắc, **Đinh Công Trứ**, quyền thứ sử Hoan Châu và cũng là nha tướng cũ của Dương Đình Nghệ, đem quân hội với Ngô Quyền.
+* **Bối cảnh & Thời điểm:** Trên đường ra Bắc, quân Hoan Châu của **Đinh Công Trứ** (quyền thứ sử Hoan Châu, nha tướng cũ của Dương Đình Nghệ) theo đường núi tới hội với Ngô Quyền. *Bản M4: Công Trứ đi trước cùng Ngô Quyền từ Chương 1; quân Hoan Châu tới ở lượt 2.*
 * **Bản đồ & Cơ chế đặc thù:** Đèo hẹp, vách đá, trạm gác và đường vòng; *Lương thảo* tiêu hao nhanh hơn khi di chuyển trên dốc cao, cung/nỏ có lợi thế tầm cao.
 * **Hệ thống nhiệm vụ:**
   * *Chính:* Chiếm giữ chốt kiểm soát trên đỉnh đèo và hạ tướng trấn thủ.
@@ -422,7 +426,7 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
 * **Bối cảnh & Thời điểm:** Đêm trước trận quyết chiến trên sông Bạch Đằng, quân ta bố trí trận địa, bãi cọc và lực lượng phục kích.
 * **Bản đồ & Cơ chế đặc thù:** Ban đêm/tầm nhìn hạn chế, bãi bồi, cửa sông và các ô đặt cọc; tập trung vào bố trí đội hình, bảo vệ công binh/thủy binh và giữ bí mật vị trí.
 * **Hệ thống nhiệm vụ:**
-  * *Chính:* Hoàn tất việc dựng/kích hoạt các cụm cọc ngầm trọng yếu và bảo vệ lực lượng thi công.
+  * *Chính:* Hoàn tất việc dựng/kích hoạt các cụm cọc ngầm trọng yếu và bảo vệ lực lượng thi công. *Bản M4: đóng xong 3 cụm (mỗi cụm cần quân ta đứng ở khu đóng cọc 3 lượt, cộng dồn) và giữ tới sáng (hết lượt 8).*
   * *Phụ:* Tiêu diệt toán trinh sát/do thám của địch trước khi chúng kịp rút về báo tin.
   * *Nhân vật/Support:* Cho **Thủy tướng ven sông** đứng gần cụm cọc/bãi bồi khi hoàn thành chốt.
   * *Thử thách:* Không để bất kỳ cụm cọc trọng yếu nào bị phá hủy.
@@ -474,7 +478,7 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
 * **Hệ thống nhiệm vụ:**
   * *Chính:* Hộ tống **Ngô Xương Ngập** ra khỏi Loa Thành tới bến sông phía Đông trước khi các cổng bị khóa.
   * *Phụ:* Không để mục tiêu dân sự/cận thần bị hạ gục.
-  * *Nhân vật/Support:* **Ngô Xương Ngập** phải sống sót; **Dương Tam Kha** xuất hiện ở phe địch.
+  * *Nhân vật/Support:* **Ngô Xương Ngập** phải sống sót; **Dương Tam Kha** xuất hiện ở phe địch. *Bản M4: nhiệm vụ nhân vật là Xương Ngập thoát ra mà không tự tay ra đòn; Tam Kha đứng chắn cổng Đông, về 0 HP thì rút đi (ông còn sống tới năm 950).*
   * *Thử thách:* Không để *Sĩ khí* tụt xuống dưới `60` trong suốt trận.
 * **Luồng sự kiện & Nhịp lượt:** Lượt 1 tin Ngô Vương mất; Lượt 2 Tam Kha cho đóng cổng Bắc; Lượt 4 cổng Tây; tới bến sông thì kết thúc màn.
 * **Gợi ý xoay tua & Tài nguyên:** Ưu tiên đơn vị có khả năng giữ *Sĩ khí* và kiểm soát không gian hẹp.
@@ -486,7 +490,7 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
 * **Hệ thống nhiệm vụ:**
   * *Chính:* Giữ **Ngô Xương Ngập** sống sót qua ba đợt truy bắt và đưa vào động núi an toàn.
   * *Phụ:* Thu thập mật thư/vật phẩm quan trọng tại chốt phía Bắc trước khi bị phong tỏa.
-  * *Nhân vật/Support:* **Dương Cát Lợi** và **Đỗ Cảnh Thạc** chỉ rút lui khi HP về `0` (họ còn trở lại ở Chương 11). Mở *Support C/B* Phạm Lệnh Công ↔ Ngô Xương Ngập.
+  * *Nhân vật/Support:* **Dương Cát Lợi** và **Đỗ Cảnh Thạc** chỉ rút lui khi HP về `0` (họ còn trở lại ở Chương 11). Mở *Support C/B* Phạm Lệnh Công ↔ Ngô Xương Ngập. *Bản M4: nhiệm vụ nhân vật là Phạm Lệnh Công đứng kề Xương Ngập khi hết lượt ít nhất 3 lượt; thử thách là không để Lệnh Công gục.*
   * *Thử thách:* Hoàn thành mà không để mất đơn vị chủ lực nào.
 * **Luồng sự kiện & Nhịp lượt:** Ba đợt truy bắt ở Lượt 1, 5 và 9, mỗi đợt từ một hướng; sau đợt thứ ba, **Phạm Lệnh Công** mở lối vào động núi và màn kết thúc khi Xương Ngập vào động.
 * **Gợi ý xoay tua & Tài nguyên:** Chú ý các nhân vật có khả năng chống đẩy lùi và giảm sụt *Sĩ khí*.
@@ -508,7 +512,7 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
 * **Bối cảnh & Thời điểm:** Năm 951, hai vương Ngô Xương Văn và Ngô Xương Ngập cùng trị vì, đem quân đánh **Đinh Bộ Lĩnh** ở Hoa Lư vì không chịu thần phục. Bộ Lĩnh đưa con là Đinh Liễn làm con tin; hai vương treo Liễn trên ngọn sào ép hàng, Bộ Lĩnh vẫn sai bắn. Đánh hơn một tháng không được, hai vương rút quân. Phần kết: Xương Ngập mất (954); năm 965 Xương Văn trúng tên phục binh ở thôn Đường, Nguyễn mà chết; các hào trưởng nổi lên thành 12 sứ quân.
 * **Bản đồ & Cơ chế đặc thù:** Núi đá vôi và đầm trũng quanh Hoa Lư; quân Hoa Lư phòng thủ trên các vách đá, có tay nỏ tầm xa; *Lương thảo* phe ta giảm mỗi lượt vì vây lâu.
 * **Hệ thống nhiệm vụ:**
-  * *Chính:* Giữ vòng vây `12` lượt mà không mất đơn vị chủ chốt, sau đó rút toàn quân về bến sông an toàn.
+  * *Chính:* Giữ vòng vây `12` lượt mà không mất đơn vị chủ chốt, sau đó rút toàn quân về bến sông an toàn. *Bản M4: có quân ta trong vòng vây quanh Hoa Lư ít nhất 8 lượt; từ lượt 13 mọi đơn vị còn trên bàn cờ đứng ở hàng bến sông.*
   * *Phụ:* Phá hủy `3` chốt nỏ trên vách đá trước khi rút.
   * *Nhân vật/Support:* **Đinh Bộ Lĩnh** không thể bị hạ (về `1` HP thì rút vào động). Mở *Support C/B* Ngô Xương Văn ↔ Ngô Xương Ngập và *Support B* Ngô Xương Văn ↔ Đỗ Cảnh Thạc.
   * *Thử thách:* Thắng với *Sĩ khí* `>= 70` và không mất đơn vị chủ chốt nào.

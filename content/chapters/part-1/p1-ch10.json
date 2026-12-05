@@ -1,0 +1,413 @@
+{
+  "id": "p1-ch10",
+  "part": 1,
+  "stage": 3,
+  "number": 10,
+  "title": "Trà Hương — Ba lần truy bắt",
+  "context": "Sau năm 944, Ngô Xương Ngập trốn về Nam Sách, ở nhà Phạm Lệnh Công tại Trà Hương. Dương Tam Kha sai chỉ huy sứ Dương Cát Lợi và Đỗ Cảnh Thạc đem quân đến bắt; ba lần đều không bắt được. Lệnh Công giấu Xương Ngập trong động núi.",
+  "seed": 9390,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "=": "road",
+      "C": "cave-sealed",
+      "F": "fort",
+      "M": "mountain",
+      "X": "cliff",
+      "f": "forest",
+      "h": "hill",
+      "v": "village"
+    },
+    "rows": [
+      "..h...f...F..hMMMX",
+      ".f...v.....=..MXXX",
+      "....=====..=.MMXXX",
+      "h..=..v..===.MXXXX",
+      "...=.vvv....hMXXXX",
+      "f..=.vvv..=..MMCXX",
+      "...=..v...=.hhMXXX",
+      ".f.=......===.MXXX",
+      "...====.....=.hMXX",
+      "..f...=..f..=..MXX",
+      "h.....=.....=...XX",
+      "..f..f=..hh.=..f.X"
+    ]
+  },
+  "areas": {
+    "cave": {
+      "tiles": [
+        [
+          15,
+          5
+        ]
+      ]
+    },
+    "north-post": {
+      "tiles": [
+        [
+          10,
+          0
+        ]
+      ]
+    }
+  },
+  "turnLimit": 16,
+  "startingSupply": 60,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "quan-su-p1",
+      "unitId": "quan-su-p1",
+      "at": [
+        6,
+        3
+      ]
+    },
+    {
+      "id": "ngo-xuong-ngap",
+      "unitId": "ngo-xuong-ngap",
+      "at": [
+        6,
+        4
+      ]
+    },
+    {
+      "id": "pham-lenh-cong",
+      "unitId": "pham-lenh-cong",
+      "at": [
+        7,
+        4
+      ]
+    },
+    {
+      "id": "nghia-binh-1",
+      "unitId": "nghia-binh-ai-chau",
+      "at": [
+        6,
+        6
+      ]
+    },
+    {
+      "id": "nghia-binh-2",
+      "unitId": "nghia-binh-ai-chau",
+      "at": [
+        7,
+        5
+      ],
+      "weaponId": "cung-go"
+    },
+    {
+      "id": "nghia-binh-3",
+      "unitId": "nghia-binh-ai-chau",
+      "at": [
+        5,
+        5
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "cat-loi-p10",
+      "unitId": "duong-cat-loi",
+      "at": [
+        6,
+        11
+      ],
+      "behavior": "charge",
+      "isBoss": true,
+      "onZeroHp": "retreat",
+      "level": 8
+    },
+    {
+      "id": "canh-thac-p10",
+      "unitId": "do-canh-thac",
+      "at": [
+        12,
+        11
+      ],
+      "behavior": "charge",
+      "isBoss": true,
+      "onZeroHp": "retreat",
+      "level": 8
+    },
+    {
+      "id": "truy-1",
+      "unitId": "quan-binh-vuong",
+      "at": [
+        5,
+        10
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "truy-2",
+      "unitId": "quan-binh-vuong",
+      "at": [
+        7,
+        10
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "truy-cung-1",
+      "unitId": "cung-binh-vuong",
+      "at": [
+        9,
+        11
+      ],
+      "behavior": "in-range"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "dot-2",
+      "trigger": {
+        "turn": 5,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Lần truy bắt thứ hai: quân Tam Kha tràn xuống từ chốt phía Bắc."
+        },
+        {
+          "type": "remove-items",
+          "ids": [
+            "mat-thu"
+          ]
+        },
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "cat-loi-p10",
+              "unitId": "duong-cat-loi",
+              "at": [
+                10,
+                0
+              ],
+              "behavior": "charge",
+              "isBoss": true,
+              "onZeroHp": "retreat",
+              "level": 8
+            },
+            {
+              "id": "canh-thac-p10",
+              "unitId": "do-canh-thac",
+              "at": [
+                11,
+                1
+              ],
+              "behavior": "charge",
+              "isBoss": true,
+              "onZeroHp": "retreat",
+              "level": 8
+            },
+            {
+              "id": "truy-3",
+              "unitId": "quan-binh-vuong",
+              "at": [
+                9,
+                0
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "truy-4",
+              "unitId": "quan-binh-vuong",
+              "at": [
+                11,
+                2
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "truy-cung-2",
+              "unitId": "cung-binh-vuong",
+              "at": [
+                12,
+                0
+              ],
+              "behavior": "in-range"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dot-3",
+      "trigger": {
+        "turn": 9,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Lần truy bắt thứ ba: quân Tam Kha vây từ phía Tây."
+        },
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "cat-loi-p10",
+              "unitId": "duong-cat-loi",
+              "at": [
+                0,
+                5
+              ],
+              "behavior": "charge",
+              "isBoss": true,
+              "onZeroHp": "retreat",
+              "level": 8
+            },
+            {
+              "id": "canh-thac-p10",
+              "unitId": "do-canh-thac",
+              "at": [
+                0,
+                7
+              ],
+              "behavior": "charge",
+              "isBoss": true,
+              "onZeroHp": "retreat",
+              "level": 8
+            },
+            {
+              "id": "truy-5",
+              "unitId": "quan-binh-vuong",
+              "at": [
+                0,
+                4
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "truy-6",
+              "unitId": "quan-binh-vuong",
+              "at": [
+                1,
+                8
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "truy-cung-3",
+              "unitId": "cung-binh-vuong",
+              "at": [
+                0,
+                9
+              ],
+              "behavior": "in-range"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mo-dong",
+      "trigger": {
+        "turn": 10
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p1-ch10-t10"
+        },
+        {
+          "type": "notice",
+          "text": "Phạm Lệnh Công mở lối vào động núi phía đông."
+        },
+        {
+          "type": "set-tiles",
+          "area": "cave",
+          "terrain": "cave"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "mat-thu",
+      "tag": "letter",
+      "name": "Mật thư",
+      "at": [
+        10,
+        0
+      ]
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Giữ Ngô Xương Ngập qua ba lần truy bắt và đưa vào động núi (mở từ lượt 10)",
+      "condition": {
+        "type": "reach-tile",
+        "unitId": "ngo-xuong-ngap",
+        "area": "cave"
+      }
+    },
+    "secondary": [
+      {
+        "id": "mat-thu",
+        "text": "Lấy mật thư ở chốt phía Bắc trước khi bị phong tỏa (lượt 5)",
+        "condition": {
+          "type": "collect",
+          "itemTag": "letter",
+          "count": 1
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "lenh-cong",
+        "text": "Phạm Lệnh Công đứng kề Ngô Xương Ngập khi hết lượt ít nhất 3 lượt",
+        "condition": {
+          "type": "adjacent-turns",
+          "a": "pham-lenh-cong",
+          "b": "ngo-xuong-ngap",
+          "turns": 3
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "chu-luc",
+        "text": "Không để Phạm Lệnh Công gục",
+        "condition": {
+          "type": "protect-unit",
+          "unitId": "pham-lenh-cong"
+        },
+        "reward": {
+          "weapons": [
+            "giao-ky"
+          ]
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Ba lần truy bắt ở lượt 1, 5 và 9, mỗi lần một hướng.",
+    "Dương Cát Lợi và Đỗ Cảnh Thạc về 0 HP thì rút lui, lần sau lại tới.",
+    "Động núi phía đông chỉ mở từ lượt 10."
+  ],
+  "deployment": {
+    "forced": [
+      "quan-su-p1",
+      "ngo-xuong-ngap",
+      "pham-lenh-cong"
+    ]
+  },
+  "dialogues": {
+    "pre": "p1-ch10-pre",
+    "post": "p1-ch10-post"
+  }
+}

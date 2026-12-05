@@ -22,6 +22,8 @@ export interface StageView {
   phase?: "player" | "enemy";
   /** Ô có vật phẩm chưa nhặt. */
   items?: [number, number][];
+  /** Trận đêm: ô nằm ngoài tầm nhìn của quân ta (vẽ tối). Đơn vị địch ở đó đã bị lọc khỏi `units`. */
+  fogTiles?: Set<number>;
 }
 
 interface Props {
@@ -44,6 +46,16 @@ const TERRAIN_COLOR: Record<string, number> = {
   "stake-hidden": 0x6f9aa8,
   "stake-revealed": 0x8a8f86,
   mudflat: 0xb9a888,
+  rampart: 0xb08f68,
+  gate: 0xcfb48a,
+  "gate-closed": 0x5b4636,
+  cave: 0x6e6257,
+  "cave-sealed": 0x8c7b6b,
+  ferry: 0xbfae86,
+  dike: 0xcdb98f,
+  palace: 0xc9a46e,
+  cliff: 0x5f5a52,
+  "citadel-wall": 0x6b5444,
 };
 const INK = 0x1f1a14;
 const PLAYER = 0x2b4a6f;
@@ -235,6 +247,15 @@ export default function BattleStage({ view, onTile }: Props) {
               const cy = y * size + size / 2;
               const r = size * 0.22;
               tiles.moveTo(cx - r, cy + r * 0.6).lineTo(cx, cy - r).lineTo(cx + r, cy + r * 0.6).stroke({ width: 1.5, color: INK, alpha: 0.45 });
+            } else if (id === "rampart") {
+              tiles.rect(x * size + 2, y * size + size * 0.4, size - 4, size * 0.2).fill({ color: INK, alpha: 0.35 });
+            } else if (id === "gate" || id === "gate-closed") {
+              tiles.rect(x * size + size * 0.2, y * size + size * 0.2, size * 0.6, size * 0.6).stroke({ width: 2, color: INK, alpha: 0.6 });
+              if (id === "gate-closed") tiles.moveTo(x * size + size * 0.2, y * size + size * 0.5).lineTo(x * size + size * 0.8, y * size + size * 0.5).stroke({ width: 3, color: GOLD });
+            } else if (id === "cave" || id === "cave-sealed") {
+              tiles.circle(x * size + size / 2, y * size + size * 0.6, size * 0.22).fill({ color: INK, alpha: id === "cave" ? 0.6 : 0.15 });
+            } else if (id === "palace") {
+              tiles.rect(x * size + size * 0.2, y * size + size * 0.3, size * 0.6, size * 0.45).stroke({ width: 2, color: GOLD });
             } else if (id === "fort" || id === "village") {
               tiles.rect(x * size + size * 0.25, y * size + size * 0.3, size * 0.5, size * 0.45).stroke({ width: 1.5, color: INK, alpha: 0.5 });
             } else if (id === "stake-hidden" || id === "stake-revealed") {
@@ -265,6 +286,7 @@ export default function BattleStage({ view, onTile }: Props) {
             marks.rect(x * size + 1, y * size + 1, size - 2, size - 2).fill({ color, alpha });
           }
         };
+        paint(v.fogTiles, INK, 0.38);
         paint(v.dangerTiles, ENEMY, 0.16);
         paint(v.attackTiles, ENEMY, 0.32);
         paint(v.moveTiles, MOVE, 0.35);
@@ -276,14 +298,17 @@ export default function BattleStage({ view, onTile }: Props) {
 
         for (const child of units.removeChildren()) child.destroy({ children: true });
         for (const u of v.units) {
-          if (u.hp <= 0) continue;
+          if (u.hp <= 0 || u.gone) continue;
           const pos = u.id === v.selectedId && v.previewPos ? v.previewPos : u.pos;
           const c = new PIXI.Container();
           c.position.set(pos[0] * size + size / 2, pos[1] * size + size / 2);
           const g = new PIXI.Graphics();
           const r = size * 0.38;
           const color = u.faction === "player" ? PLAYER : ENEMY;
-          g.circle(0, 0, r).fill({ color, alpha: u.acted && u.faction === v.phase ? 0.45 : 1 });
+          const alpha = u.acted && !u.passive && u.faction === v.phase ? 0.45 : 1;
+          // Công trình vẽ ô vuông, đơn vị vẽ hình tròn.
+          if (u.structure) g.rect(-r, -r, r * 2, r * 2).fill({ color, alpha }).stroke({ width: 2, color: INK, alpha: 0.6 });
+          else g.circle(0, 0, r).fill({ color, alpha });
           if (u.isProtected || u.isBoss) g.circle(0, 0, r + 3).stroke({ width: 3, color: GOLD });
           if (u.stuck) g.moveTo(-r, -r).lineTo(r, r).moveTo(r, -r).lineTo(-r, r).stroke({ width: 2, color: INK, alpha: 0.7 });
           if (u.id === v.selectedId) g.circle(0, 0, r + 6).stroke({ width: 2, color: INK });

@@ -1,0 +1,468 @@
+{
+  "id": "p1-ch05",
+  "part": 1,
+  "stage": 2,
+  "number": 5,
+  "title": "Chuẩn bị trận địa ven sông & Cắm cọc ngầm trong đêm",
+  "context": "Cuối năm 938, đêm trước trận Bạch Đằng. Quân Ngô Quyền đóng cọc lớn vạt nhọn bịt sắt ở cửa sông. Thuyền do thám Nam Hán đã vào cửa biển dò đường.",
+  "seed": 9385,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "R": "river",
+      "T": "mudflat",
+      "f": "forest",
+      "h": "hill",
+      "v": "village"
+    },
+    "rows": [
+      "hh..f...hh...f..h.",
+      "f..v.....f....v...",
+      "TTTTTTTTTTTTTTTTTT",
+      "RRRRRRRRRRRRRRRRRR",
+      "RRRRRRRRRRRRRRRRRR",
+      "RRRRRRRRRRRRRRRRRR",
+      "RRRRRRRRRRRRRRRRRR",
+      "TTTTTTTTTTTTTTTTTT",
+      "..f..v...h...f....",
+      "h....f..hh..v...ff"
+    ]
+  },
+  "areas": {
+    "site-a": {
+      "rect": [
+        3,
+        2,
+        5,
+        4
+      ]
+    },
+    "site-b": {
+      "rect": [
+        8,
+        6,
+        10,
+        8
+      ]
+    },
+    "site-c": {
+      "rect": [
+        12,
+        2,
+        14,
+        4
+      ]
+    },
+    "stake-zone": {
+      "rect": [
+        2,
+        2,
+        15,
+        8
+      ]
+    },
+    "exit-east": {
+      "rect": [
+        17,
+        3,
+        17,
+        6
+      ]
+    }
+  },
+  "vision": 3,
+  "turnLimit": 8,
+  "startingSupply": 60,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "quan-su-p1",
+      "unitId": "quan-su-p1",
+      "at": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "ngo-quyen",
+      "unitId": "ngo-quyen",
+      "at": [
+        2,
+        1
+      ]
+    },
+    {
+      "id": "thuy-tuong-1",
+      "unitId": "thuy-tuong-ven-song",
+      "at": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": "thuy-tuong-2",
+      "unitId": "thuy-tuong-ven-song",
+      "at": [
+        1,
+        6
+      ]
+    },
+    {
+      "id": "duong-tam-kha",
+      "unitId": "duong-tam-kha",
+      "at": [
+        1,
+        8
+      ]
+    },
+    {
+      "id": "dinh-cong-tru",
+      "unitId": "dinh-cong-tru",
+      "at": [
+        2,
+        9
+      ]
+    },
+    {
+      "id": "nghia-binh-1",
+      "unitId": "nghia-binh-ai-chau",
+      "at": [
+        3,
+        1
+      ],
+      "weaponId": "cung-go"
+    }
+  ],
+  "enemies": [
+    {
+      "id": "tham-1",
+      "unitId": "thuyen-do-tham",
+      "at": [
+        15,
+        4
+      ],
+      "behavior": "raid",
+      "tag": "do-tham"
+    },
+    {
+      "id": "tham-2",
+      "unitId": "thuyen-do-tham",
+      "at": [
+        16,
+        6
+      ],
+      "behavior": "in-range",
+      "tag": "do-tham"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "coc-a",
+      "trigger": {
+        "counter": "presence:site-a",
+        "atLeast": 3
+      },
+      "effects": [
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "coc-a",
+              "unitId": "cum-coc",
+              "at": [
+                4,
+                3
+              ],
+              "moveType": "amphibious",
+              "tag": "cum-coc"
+            }
+          ]
+        },
+        {
+          "type": "counter",
+          "name": "stakes-built",
+          "add": 1
+        },
+        {
+          "type": "notice",
+          "text": "Cụm cọc thứ nhất đã đóng xong."
+        }
+      ]
+    },
+    {
+      "id": "coc-b",
+      "trigger": {
+        "counter": "presence:site-b",
+        "atLeast": 3
+      },
+      "effects": [
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "coc-b",
+              "unitId": "cum-coc",
+              "at": [
+                9,
+                6
+              ],
+              "moveType": "amphibious",
+              "tag": "cum-coc"
+            }
+          ]
+        },
+        {
+          "type": "counter",
+          "name": "stakes-built",
+          "add": 1
+        },
+        {
+          "type": "notice",
+          "text": "Cụm cọc giữa sông đã đóng xong."
+        }
+      ]
+    },
+    {
+      "id": "coc-c",
+      "trigger": {
+        "counter": "presence:site-c",
+        "atLeast": 3
+      },
+      "effects": [
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "coc-c",
+              "unitId": "cum-coc",
+              "at": [
+                13,
+                3
+              ],
+              "moveType": "amphibious",
+              "tag": "cum-coc"
+            }
+          ]
+        },
+        {
+          "type": "counter",
+          "name": "stakes-built",
+          "add": 1
+        },
+        {
+          "type": "notice",
+          "text": "Cụm cọc phía đông đã đóng xong."
+        }
+      ]
+    },
+    {
+      "id": "thuy-tuong-coc",
+      "trigger": {
+        "counter": "stakes-built",
+        "atLeast": 3
+      },
+      "if": {
+        "type": "any",
+        "of": [
+          {
+            "type": "units-in-area",
+            "area": "stake-zone",
+            "units": [
+              "thuy-tuong-1"
+            ]
+          },
+          {
+            "type": "units-in-area",
+            "area": "stake-zone",
+            "units": [
+              "thuy-tuong-2"
+            ]
+          }
+        ]
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "thuy-tuong-o-coc",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "do-tham-1",
+      "trigger": {
+        "turn": 5,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Thuyền do thám Nam Hán lần vào cửa sông."
+        },
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "tham-3",
+              "unitId": "thuyen-do-tham",
+              "at": [
+                17,
+                3
+              ],
+              "behavior": "raid",
+              "tag": "do-tham"
+            },
+            {
+              "id": "tham-4",
+              "unitId": "thuyen-do-tham",
+              "at": [
+                17,
+                6
+              ],
+              "behavior": "raid",
+              "tag": "do-tham"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "do-tham-2",
+      "trigger": {
+        "turn": 6,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "tham-5",
+              "unitId": "thuyen-do-tham",
+              "at": [
+                17,
+                4
+              ],
+              "behavior": "raid",
+              "tag": "do-tham"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "do-tham-rut",
+      "trigger": {
+        "turn": 7,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Trời sắp sáng: thuyền do thám quay đầu chạy về báo tin."
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "tham-1",
+            "tham-2",
+            "tham-3",
+            "tham-4",
+            "tham-5"
+          ],
+          "behavior": "flee",
+          "goalArea": "exit-east"
+        }
+      ]
+    }
+  ],
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Đóng xong 3 cụm cọc (đứng ở chỗ đóng cọc 3 lượt mỗi cụm) và giữ tới sáng (hết lượt 8)",
+      "condition": {
+        "type": "all",
+        "of": [
+          {
+            "type": "counter-at-least",
+            "counter": "stakes-built",
+            "value": 3
+          },
+          {
+            "type": "turn-reached",
+            "value": 9
+          }
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "do-tham",
+        "text": "Không để thuyền do thám nào thoát về báo tin",
+        "condition": {
+          "type": "counter-at-most",
+          "counter": "escaped:do-tham",
+          "value": 0
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "thuy-tuong",
+        "text": "Có Thủy tướng ven sông ở khu bãi cọc khi cụm cọc cuối cùng xong",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "thuy-tuong-o-coc",
+          "value": 1
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "coc",
+        "text": "Không để cụm cọc nào bị phá",
+        "condition": {
+          "type": "counter-at-most",
+          "counter": "down:cum-coc",
+          "value": 0
+        },
+        "reward": {
+          "weapons": [
+            "no-cung"
+          ]
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Trận đêm: chỉ thấy quân địch trong 3 ô quanh quân ta.",
+    "Mỗi cụm cọc cần quân ta đứng ở khu đóng cọc hết 3 lượt ta, cộng dồn.",
+    "Thuyền do thám nhắm vào cọc đã đóng; lượt 7 chúng quay về phía đông báo tin."
+  ],
+  "rewards": {
+    "materials": 1
+  },
+  "deployment": {
+    "forced": [
+      "quan-su-p1",
+      "ngo-quyen"
+    ]
+  },
+  "dialogues": {
+    "pre": "p1-ch05-pre",
+    "post": "p1-ch05-post"
+  }
+}

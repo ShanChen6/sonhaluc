@@ -12,7 +12,7 @@ import Dialogue from "@/components/story/Dialogue";
 import { applyPromotion, availableConversations, equip, rankUp, repair, settleVictory, type ConversationRef, type Progress, type RosterEntry, type VictoryReport } from "@/core/progress/campaign";
 import { promotedStats, promotionTarget } from "@/core/progress/classes";
 import type { Difficulty } from "@/core/types";
-import { benchFor, canStandAt, CHAPTERS, classById, fixedWeaponIds, LIBRARY, loadChapter, openSlots, rewardsFor, sceneById, supportPair, SUPPORTS, unitDef } from "@/data/chapters";
+import { benchFor, canStandAt, chapterUnlocked, CHAPTERS, classById, fixedWeaponIds, LIBRARY, loadChapter, openSlots, placementUnitId, rewardsFor, sceneById, supportPair, SUPPORTS, unitDef } from "@/data/chapters";
 import { RULESET, weapon } from "@/data/rules";
 import type { StoryScene } from "@/data/schema";
 import { clearSave, cleanName, loadSave, NAME_MAX, newSave, recordClear, writeSave, type SaveData } from "@/lib/save";
@@ -127,10 +127,10 @@ export default function GameFlow() {
       const def = chapter(screen.id);
       const progress = save!.progress;
       const loaded = loadChapter(screen.id, { playerName: save!.playerName, progress, difficulty, deploy });
-      const players = loaded.initial().units.filter((u) => u.faction === "player");
+      const players = loaded.initial().units.filter((u) => u.faction === "player" && !u.structure && !u.transient);
       const fixed = fixedWeaponIds(def);
       const cleared = new Set(Object.keys(save!.cleared));
-      const unitIdOf = (id: string) => progress.roster[id]?.unitId ?? def.player.find((p) => p.id === id)?.unitId;
+      const unitIdOf = (id: string) => progress.roster[id]?.unitId ?? placementUnitId(def, id);
       /** Bảo đảm đơn vị có mục trong đội hình đã lưu trước khi đổi đồ, sửa, thăng cấp. */
       const withEntry = (pr: Progress, id: string): Progress => {
         if (pr.roster[id]) return pr;
@@ -285,7 +285,7 @@ function ChapterBattle({
           r.outcome === "victory"
             ? settleVictory(RULESET.rules, startProgress, loaded.setup, loaded.initial(), r.state, {
                 fixedWeapon: fixedWeaponIds(loaded.def),
-                unitIdOf: (uid) => startProgress.roster[uid]?.unitId ?? loaded.def.player.find((p) => p.id === uid)?.unitId,
+                unitIdOf: (uid) => startProgress.roster[uid]?.unitId ?? placementUnitId(loaded.def, uid),
                 rewards: rewardsFor(loaded.def, r.achieved),
                 weaponOf: weapon,
               })
@@ -293,6 +293,8 @@ function ChapterBattle({
         )
       }
       onExit={onExit}
+      sceneOf={sceneById}
+      playerName={save.playerName}
     />
   );
 }
@@ -303,7 +305,7 @@ function Title({ save, onContinue, onNew }: { save: SaveData | null; onContinue:
       <div className="space-y-3">
         <h1 className="text-5xl font-bold text-son sm:text-6xl">Sơn Hà Lục</h1>
         <p className="text-lg">Phần I · Nhà Ngô · 938</p>
-        <p className="text-sm text-dam">Bản chơi thử: Chương 1 và Chương 6 (Bạch Đằng).</p>
+        <p className="text-sm text-dam">Bản chơi thử: đủ 12 chương của Phần I (938–951).</p>
       </div>
       <div className="flex flex-col items-center gap-3">
         {save && (
@@ -398,31 +400,35 @@ function ChapterSelect({
       <ol className="flex flex-col gap-3" aria-label="Chương">
         {CHAPTERS.map((c) => {
           const rec = save.cleared[c.id];
+          const open = chapterUnlocked(c.id, save.cleared);
           const total = 1 + c.objectives.secondary.length + c.objectives.character.length + c.objectives.mastery.length;
           return (
             <li key={c.id}>
               <button
-                className="flex w-full flex-col gap-1 rounded border border-dam/40 p-4 text-left hover:border-son focus-visible:outline-2 focus-visible:outline-son"
+                className="flex w-full flex-col gap-1 rounded border border-dam/40 p-4 text-left hover:border-son focus-visible:outline-2 focus-visible:outline-son disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:border-dam/40"
                 onClick={() => onPick(c.id)}
+                disabled={!open}
+                data-testid={`chapter-${c.id}`}
               >
                 <span className="flex items-baseline justify-between gap-2">
                   <span className="text-lg font-semibold">
                     Chương {c.number}: {c.title.split(" — ")[0]}
                   </span>
+                  {!open && <span className="text-sm text-dam">Thắng chương trước để mở</span>}
                   {rec && (
                     <span className="text-sm text-son" data-testid={`cleared-${c.id}`}>
                       Đã thắng · {rec.achieved.length}/{total} nhiệm vụ
                     </span>
                   )}
                 </span>
-                <span className="text-sm text-dam">{c.context}</span>
+                {open && <span className="text-sm text-dam">{c.context}</span>}
               </button>
             </li>
           );
         })}
       </ol>
       <p className="text-sm text-dam">
-        Các chương 2–5 và 7–12 chưa làm. Muốn thử lõi chiến đấu trên bản đồ trống: <Link href="/game/test" className="underline">trận thử</Link>.
+        Chương mở lần lượt khi thắng chương trước. Muốn thử lõi chiến đấu trên bản đồ trống: <Link href="/game/test" className="underline">trận thử</Link>.
       </p>
       <div className="flex flex-wrap gap-2">
         <button className="btn-ghost" onClick={onLibrary}>

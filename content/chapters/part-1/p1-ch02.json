@@ -1,0 +1,366 @@
+{
+  "id": "p1-ch02",
+  "part": 1,
+  "stage": 1,
+  "number": 2,
+  "title": "Vượt đèo, phá chốt kiểm soát & Tập hợp nghĩa quân",
+  "context": "Năm 938, trên đường từ Ái Châu ra Bắc. Đèo hẹp có hai trạm gác của Kiều Công Tiễn, chốt chỉ huy nằm trên đỉnh đèo. Quân Hoan Châu của Đinh Công Trứ theo đường núi tới hội.",
+  "seed": 9382,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "=": "road",
+      "F": "fort",
+      "M": "mountain",
+      "X": "cliff",
+      "f": "forest",
+      "h": "hill"
+    },
+    "rows": [
+      "XXXXXXXXXhhFFFhX",
+      "XXXXXXXXh==FFF.X",
+      "XXXXXXXh=..hh..X",
+      "XXXXXMh=hXXXXMMX",
+      "XXXXMh=hXXXXMMMX",
+      "XXXf.=.MXXXMMMXX",
+      "XXh.=Fh.XXMMMXXX",
+      "Xh..=..hMMMMXXXX",
+      "Xf.=.hFMMXXXXXXX",
+      "...=..hXXXXXXXXX",
+      "f.=...f..XXXXXXX",
+      "..=......fXXXXXX"
+    ]
+  },
+  "areas": {
+    "summit": {
+      "rect": [
+        11,
+        0,
+        13,
+        1
+      ]
+    },
+    "start": {
+      "rect": [
+        0,
+        9,
+        5,
+        11
+      ]
+    }
+  },
+  "turnLimit": 14,
+  "startingSupply": 40,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "quan-su-p1",
+      "unitId": "quan-su-p1",
+      "at": [
+        1,
+        11
+      ]
+    },
+    {
+      "id": "ngo-quyen",
+      "unitId": "ngo-quyen",
+      "at": [
+        3,
+        11
+      ]
+    },
+    {
+      "id": "dinh-cong-tru",
+      "unitId": "dinh-cong-tru",
+      "at": [
+        2,
+        10
+      ]
+    },
+    {
+      "id": "duong-tam-kha",
+      "unitId": "duong-tam-kha",
+      "at": [
+        4,
+        11
+      ]
+    },
+    {
+      "id": "nghia-binh-1",
+      "unitId": "nghia-binh-ai-chau",
+      "at": [
+        0,
+        10
+      ]
+    },
+    {
+      "id": "nghia-binh-2",
+      "unitId": "nghia-binh-ai-chau",
+      "at": [
+        5,
+        10
+      ],
+      "weaponId": "cung-go"
+    }
+  ],
+  "enemies": [
+    {
+      "id": "gac-duoi-1",
+      "unitId": "linh-don",
+      "at": [
+        6,
+        8
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "gac-duoi-2",
+      "unitId": "linh-dao-don",
+      "at": [
+        4,
+        7
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "cung-doc-1",
+      "unitId": "cung-thu-don",
+      "at": [
+        6,
+        9
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "gac-giua-1",
+      "unitId": "linh-don",
+      "at": [
+        5,
+        6
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "cung-doc-2",
+      "unitId": "cung-thu-don",
+      "at": [
+        6,
+        4
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "gac-giua-2",
+      "unitId": "linh-dao-don",
+      "at": [
+        7,
+        5
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "dinh-1",
+      "unitId": "linh-don",
+      "at": [
+        11,
+        1
+      ],
+      "behavior": "guard-area",
+      "guardArea": "summit"
+    },
+    {
+      "id": "dinh-cung",
+      "unitId": "cung-thu-don",
+      "at": [
+        12,
+        2
+      ],
+      "behavior": "guard-area",
+      "guardArea": "summit"
+    },
+    {
+      "id": "p1-ch02-boss",
+      "unitId": "tuong-tran-deo",
+      "at": [
+        12,
+        0
+      ],
+      "behavior": "hold",
+      "isBoss": true
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "hoan-chau",
+      "trigger": {
+        "turn": 2
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p1-ch02-t2"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "hoan-chau-1",
+              "unitId": "quan-hoan-chau",
+              "at": [
+                0,
+                11
+              ]
+            },
+            {
+              "id": "hoan-chau-2",
+              "unitId": "quan-hoan-chau",
+              "at": [
+                1,
+                9
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "siet-deo",
+      "trigger": {
+        "turn": 5,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Quân trên đỉnh đèo siết đội hình, kéo xuống chặn đường."
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "dinh-1",
+            "dinh-cung"
+          ],
+          "behavior": "charge"
+        },
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "dinh-2",
+              "unitId": "linh-dao-don",
+              "at": [
+                13,
+                1
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "dinh-3",
+              "unitId": "linh-don",
+              "at": [
+                14,
+                2
+              ],
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "luong-deo",
+      "tag": "supply-chest",
+      "name": "Kho lương trạm gác",
+      "at": [
+        6,
+        6
+      ],
+      "supply": 8
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Chiếm chốt trên đỉnh đèo và hạ tướng trấn thủ",
+      "condition": {
+        "type": "all",
+        "of": [
+          {
+            "type": "area-reached",
+            "area": "summit"
+          },
+          {
+            "type": "defeat-unit",
+            "unitId": "p1-ch02-boss"
+          }
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "vanguard",
+        "text": "Không để mất đơn vị nào trong nhóm tiên phong",
+        "condition": {
+          "type": "no-unit-lost"
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "cong-tru",
+        "text": "Ngô Quyền và Đinh Công Trứ đứng kề nhau khi hết lượt ít nhất 1 lượt",
+        "condition": {
+          "type": "adjacent-turns",
+          "a": "ngo-quyen",
+          "b": "dinh-cong-tru",
+          "turns": 1
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "supply",
+        "text": "Dùng ít hơn 25 Lương thảo cả trận",
+        "condition": {
+          "type": "supply-used-at-most",
+          "value": 24
+        },
+        "reward": {
+          "weapons": [
+            "cung-go"
+          ]
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Gò đồi tốn Lương thảo gấp rưỡi: đi đường cái khi có thể.",
+    "Cung thủ trên đồi bắn xa; dọn chúng trước khi đưa bộ binh lên dốc.",
+    "Lượt 5 quân trên đỉnh đèo sẽ kéo xuống."
+  ],
+  "rewards": {
+    "materials": 1
+  },
+  "deployment": {
+    "forced": [
+      "quan-su-p1",
+      "ngo-quyen",
+      "dinh-cong-tru"
+    ]
+  },
+  "dialogues": {
+    "pre": "p1-ch02-pre",
+    "post": "p1-ch02-post"
+  }
+}

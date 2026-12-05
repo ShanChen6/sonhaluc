@@ -1,0 +1,342 @@
+{
+  "id": "p1-ch03",
+  "part": 1,
+  "stage": 1,
+  "number": 3,
+  "title": "Bến sông và cuộc giao tranh mở đường tiến quân",
+  "context": "Năm 938, quân Ngô Quyền tiến về các ngã sông dẫn vào Đại La. Một cánh quân của Kiều Công Tiễn giữ bến đò, có thuyền chiến tuần trên sông và thuyền tiếp tế chở lương về thành.",
+  "seed": 9383,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "=": "road",
+      "B": "ferry",
+      "P": "palace",
+      "R": "river",
+      "T": "mudflat",
+      "f": "forest",
+      "h": "hill",
+      "v": "village",
+      "w": "shallow-water"
+    },
+    "rows": [
+      "f..h..vv..h...ff..",
+      "..f...=PB=....f...",
+      "hh...==.B.=...h..f",
+      "TTTTTTTTwwTTTTTTTT",
+      "RRRRRRRRwwRRRRRRRR",
+      "RRRRRRRRwwRRRRRRRR",
+      "RRRRRRRRwwRRRRRRRR",
+      "TTTTTTTTwwTTTTTTTT",
+      "..f..=..B..h...f..",
+      "f...==..=v...ff..h"
+    ]
+  },
+  "areas": {
+    "ferry-north": {
+      "rect": [
+        7,
+        1,
+        9,
+        2
+      ]
+    },
+    "exit-east": {
+      "rect": [
+        17,
+        4,
+        17,
+        6
+      ]
+    }
+  },
+  "turnLimit": 14,
+  "startingSupply": 55,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "quan-su-p1",
+      "unitId": "quan-su-p1",
+      "at": [
+        2,
+        9
+      ]
+    },
+    {
+      "id": "ngo-quyen",
+      "unitId": "ngo-quyen",
+      "at": [
+        4,
+        8
+      ]
+    },
+    {
+      "id": "dinh-cong-tru",
+      "unitId": "dinh-cong-tru",
+      "at": [
+        5,
+        9
+      ]
+    },
+    {
+      "id": "duong-tam-kha",
+      "unitId": "duong-tam-kha",
+      "at": [
+        3,
+        8
+      ]
+    },
+    {
+      "id": "thuy-tuong-1",
+      "unitId": "thuy-tuong-ven-song",
+      "at": [
+        1,
+        5
+      ]
+    },
+    {
+      "id": "thuy-tuong-2",
+      "unitId": "thuy-tuong-ven-song",
+      "at": [
+        1,
+        6
+      ]
+    },
+    {
+      "id": "nghia-binh-1",
+      "unitId": "nghia-binh-ai-chau",
+      "at": [
+        6,
+        8
+      ],
+      "weaponId": "cung-go"
+    }
+  ],
+  "enemies": [
+    {
+      "id": "p1-ch03-boss",
+      "unitId": "chi-huy-ben",
+      "at": [
+        7,
+        1
+      ],
+      "behavior": "hold",
+      "isBoss": true
+    },
+    {
+      "id": "ben-1",
+      "unitId": "linh-don",
+      "at": [
+        8,
+        2
+      ],
+      "behavior": "guard-area",
+      "guardArea": "ferry-north"
+    },
+    {
+      "id": "ben-cung",
+      "unitId": "cung-thu-don",
+      "at": [
+        10,
+        1
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "ben-2",
+      "unitId": "linh-dao-don",
+      "at": [
+        9,
+        7
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "ben-3",
+      "unitId": "linh-don",
+      "at": [
+        8,
+        8
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "thuyen-ben-1",
+      "unitId": "thuyen-chien-ben",
+      "at": [
+        5,
+        4
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "tiep-te-1",
+      "unitId": "thuyen-tiep-te",
+      "at": [
+        6,
+        5
+      ],
+      "behavior": "flee",
+      "goalArea": "exit-east",
+      "tag": "tiep-te"
+    },
+    {
+      "id": "tiep-te-2",
+      "unitId": "thuyen-tiep-te",
+      "at": [
+        5,
+        6
+      ],
+      "behavior": "flee",
+      "goalArea": "exit-east",
+      "tag": "tiep-te"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "thuyen-giua-song",
+      "trigger": {
+        "turn": 4,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Thuyền chiến địch tiến vào luồng giữa sông."
+        },
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "thuyen-ben-2",
+              "unitId": "thuyen-chien-ben",
+              "at": [
+                15,
+                4
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "thuyen-ben-3",
+              "unitId": "thuyen-chien-ben",
+              "at": [
+                15,
+                6
+              ],
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Làm chủ bến đò phía bắc và hạ chỉ huy giữ bến",
+      "condition": {
+        "type": "all",
+        "of": [
+          {
+            "type": "area-reached",
+            "area": "ferry-north"
+          },
+          {
+            "type": "defeat-unit",
+            "unitId": "p1-ch03-boss"
+          }
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "tiep-te",
+        "text": "Đánh chìm cả 2 thuyền tiếp tế trước khi chúng thoát về phía đông",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "defeat-unit",
+              "unitId": "tiep-te-1"
+            },
+            {
+              "type": "defeat-unit",
+              "unitId": "tiep-te-2"
+            }
+          ]
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "thuy-tuong",
+        "text": "Thủy tướng ven sông đánh hai đòn liền (Follow-up) hoặc đánh trúng địch trên bãi bồi",
+        "condition": {
+          "type": "any",
+          "of": [
+            {
+              "type": "feat-at-least",
+              "feat": "followup",
+              "units": [
+                "thuy-tuong-1",
+                "thuy-tuong-2"
+              ],
+              "value": 1
+            },
+            {
+              "type": "feat-at-least",
+              "feat": "hit-on:mudflat",
+              "units": [
+                "thuy-tuong-1",
+                "thuy-tuong-2"
+              ],
+              "value": 1
+            }
+          ]
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "morale",
+        "text": "Không để Sĩ khí rơi xuống dưới 55",
+        "condition": {
+          "type": "morale-min-at-least",
+          "value": 55
+        },
+        "reward": {
+          "weapons": [
+            "giao-sat"
+          ]
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Bộ binh chỉ qua sông được ở khúc nước nông giữa bản đồ.",
+    "Thuyền tiếp tế chạy về phía đông, không đánh trả: thủy tướng nhanh hơn chúng.",
+    "Thuyền nhẹ đánh thuyền tiếp tế có lợi thế khắc chế."
+  ],
+  "rewards": {
+    "materials": 1
+  },
+  "deployment": {
+    "forced": [
+      "quan-su-p1",
+      "ngo-quyen"
+    ]
+  },
+  "dialogues": {
+    "pre": "p1-ch03-pre",
+    "post": "p1-ch03-post"
+  }
+}
