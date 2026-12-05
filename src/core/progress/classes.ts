@@ -2,12 +2,30 @@
 
 import type { Stats, WeaponType } from "../types";
 
+/** Vật phẩm thăng cấp (cay-thang-cap.md mục 1.1). */
+export const PROMOTION_ITEMS = {
+  "binh-phu": "Binh Phù",
+  "chien-ma-lenh": "Chiến Mã Lệnh",
+  "an-trien": "Ấn Triện",
+  "thien-menh-an": "Thiên Mệnh Ấn",
+} as const;
+export type PromotionItem = keyof typeof PROMOTION_ITEMS;
+
+export interface PromotionPath {
+  classId: string;
+  minLevel: number;
+  /** "cleared:<id chương>" (thăng theo cốt truyện). */
+  requires?: string;
+  item?: PromotionItem;
+}
+
 export interface ClassDef {
   id: string;
   name: string;
   tier: 1 | 2 | 3;
   weaponTypes: WeaponType[];
-  promotesTo?: { classId: string; minLevel: number; /** "cleared:<id chương>" */ requires?: string };
+  /** Các nhánh thăng cấp (thiết kế 10 phần: thường hai nhánh). `item`: vật phẩm tiêu hao khi thăng. */
+  promotesTo?: PromotionPath[];
   /** Chỉ số cộng thêm khi thăng lên binh chủng này. */
   promotionBonus?: Partial<Stats>;
 }
@@ -19,11 +37,9 @@ export function requirementMet(req: string | undefined, cleared: ReadonlySet<str
   return kind === "cleared" && !!arg && cleared.has(arg);
 }
 
-/** Binh chủng đích nếu đơn vị thăng cấp được ngay; null nếu chưa. */
-export function promotionTarget(cls: ClassDef | undefined, level: number, cleared: ReadonlySet<string>): string | null {
-  const p = cls?.promotesTo;
-  if (!p || level < p.minLevel || !requirementMet(p.requires, cleared)) return null;
-  return p.classId;
+/** Các nhánh thăng được ngay: đủ cấp, đủ điều kiện cốt truyện và có vật phẩm (nếu cần). */
+export function promotionTargets(cls: ClassDef | undefined, level: number, cleared: ReadonlySet<string>, items: Readonly<Record<string, number>> = {}): PromotionPath[] {
+  return (cls?.promotesTo ?? []).filter((p) => level >= p.minLevel && requirementMet(p.requires, cleared) && (!p.item || (items[p.item] ?? 0) > 0));
 }
 
 /** Chỉ số sau khi thăng lên `to`. */

@@ -62,7 +62,7 @@ export function parseSave(text: string | null): SaveData | null {
       progress: {
         roster: progress?.roster ?? {},
         supports: progress?.supports ?? {},
-        inventory: { convoy: progress?.inventory?.convoy ?? [], materials: progress?.inventory?.materials ?? 0 },
+        inventory: { convoy: progress?.inventory?.convoy ?? [], materials: progress?.inventory?.materials ?? 0, ...(progress?.inventory?.items ? { items: progress.inventory.items } : {}) },
       },
     };
   } catch {

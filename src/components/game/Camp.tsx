@@ -5,6 +5,7 @@
 
 import { DIFFICULTY_LABEL, STAT_LABEL } from "@/components/labels";
 import type { ConversationRef, Progress, VictoryReport } from "@/core/progress/campaign";
+import { PROMOTION_ITEMS, type PromotionItem } from "@/core/progress/classes";
 import { nextRankReady } from "@/core/progress/support";
 import { STAT_KEYS } from "@/core/progress/exp";
 import type { Difficulty, Stats, SupportRank } from "@/core/types";
@@ -62,8 +63,8 @@ export interface RosterRow {
   maxDurability: number;
   /** Vũ khí do chương cấp sẵn (ví dụ thuyền): không đổi, không sửa. */
   fixedWeapon: boolean;
-  /** Tên binh chủng thăng lên được ngay, nếu có. */
-  promoteTo?: string;
+  /** Các nhánh thăng lên được ngay. */
+  promoteTo: { classId: string; label: string }[];
   canRepair: boolean;
   equipOptions: { index: number; label: string }[];
 }
@@ -137,6 +138,7 @@ export function Prep({
   roster,
   slots,
   materials,
+  items,
   convoy,
   repairCost,
   pairIds,
@@ -162,13 +164,15 @@ export function Prep({
   roster: RosterRow[];
   slots: SlotRow[];
   materials: number;
+  /** Vật phẩm thăng cấp đang có, đã kèm số lượng. */
+  items: string[];
   convoy: string[];
   repairCost: number;
   pairIds: string[];
   progress: Progress;
   available: ConversationRef[];
   onView: (r: ConversationRef) => void;
-  onPromote: (unitId: string) => void;
+  onPromote: (unitId: string, classId: string) => void;
   onRepair: (unitId: string) => void;
   onEquip: (unitId: string, index: number) => void;
   onDeploy: (slotId: string, unitId: string) => void;
@@ -213,6 +217,7 @@ export function Prep({
         </h2>
         <p className="text-sm text-dam" data-testid="inventory">
           Vật liệu rèn: {materials}
+          {items.length > 0 ? ` · Vật phẩm: ${items.join(", ")}` : ""}
           {convoy.length > 0 ? ` · Kho: ${convoy.join(", ")}` : " · Kho trống"}
         </p>
         <ul className="flex flex-col gap-2">
@@ -231,11 +236,11 @@ export function Prep({
                 {u.fixedWeapon && <span className="text-dam"> · chương cấp sẵn</span>}
               </span>
               <span className="flex flex-wrap gap-2">
-                {u.promoteTo && (
-                  <button className="btn" onClick={() => onPromote(u.id)}>
-                    Thăng cấp: {u.promoteTo}
+                {u.promoteTo.map((p) => (
+                  <button key={p.classId} className="btn" onClick={() => onPromote(u.id, p.classId)}>
+                    Thăng cấp: {p.label}
                   </button>
-                )}
+                ))}
                 {u.canRepair && (
                   <button className="btn-ghost" onClick={() => onRepair(u.id)}>
                     Sửa vũ khí ({repairCost} vật liệu)
@@ -339,10 +344,10 @@ export function Report({
           onView={onView}
         />
       )}
-      {(report.rewards.materials || report.rewards.weapons?.length) ? (
+      {(report.rewards.materials || report.rewards.weapons?.length || Object.keys(report.rewards.items ?? {}).length) ? (
         <p className="rounded border border-dam/30 p-3 text-sm" data-testid="rewards">
           Phần thưởng:{" "}
-          {[report.rewards.materials ? `${report.rewards.materials} vật liệu rèn` : null, ...(report.rewards.weapons ?? []).map(weaponName)].filter(Boolean).join(", ")}
+          {[report.rewards.materials ? `${report.rewards.materials} vật liệu rèn` : null, ...(report.rewards.weapons ?? []).map(weaponName), ...Object.entries(report.rewards.items ?? {}).map(([k, n]) => `${PROMOTION_ITEMS[k as PromotionItem] ?? k} ×${n}`)].filter(Boolean).join(", ")}
         </p>
       ) : null}
       {newPage && (

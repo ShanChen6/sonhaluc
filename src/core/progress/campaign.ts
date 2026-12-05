@@ -29,11 +29,14 @@ export interface Inventory {
   convoy: WeaponItem[];
   /** Vật liệu rèn, dùng để sửa vũ khí. */
   materials: number;
+  /** Vật phẩm thăng cấp theo id (Binh Phù…). */
+  items?: Record<string, number>;
 }
 
 export interface Reward {
   materials?: number;
   weapons?: string[];
+  items?: Record<string, number>;
 }
 
 export interface SupportProgress {
@@ -136,16 +139,22 @@ export function settleVictory(
     supports[l.id] = { ...prev, points: prev.points + gained };
     supportGains.push({ pairId: l.id, points: gained, total: prev.points + gained });
   }
-  const inventory: Inventory = { convoy: [...progress.inventory.convoy], materials: progress.inventory.materials };
-  const gained: Reward = { materials: 0, weapons: [] };
+  const inventory: Inventory = { convoy: [...progress.inventory.convoy], materials: progress.inventory.materials, items: { ...progress.inventory.items } };
+  const gained: Reward = { materials: 0, weapons: [], items: {} };
   for (const rw of opts.rewards ?? []) {
     inventory.materials += rw.materials ?? 0;
     gained.materials! += rw.materials ?? 0;
+    for (const [k, n] of Object.entries(rw.items ?? {})) {
+      inventory.items![k] = (inventory.items![k] ?? 0) + n;
+      gained.items![k] = (gained.items![k] ?? 0) + n;
+    }
     for (const w of rw.weapons ?? []) {
       inventory.convoy.push({ weaponId: w, durability: opts.weaponOf?.(w).durability ?? 0 });
       gained.weapons!.push(w);
     }
   }
+  if (!Object.keys(gained.items!).length) delete gained.items;
+  if (!Object.keys(inventory.items!).length) delete inventory.items;
   return { progress: { roster, supports, inventory }, units, supportGains, rewards: gained };
 }
 
@@ -172,11 +181,16 @@ export function repair(progress: Progress, unitId: string, current: WeaponItem, 
   };
 }
 
-/** Thăng cấp: đổi binh chủng và cộng chỉ số. */
-export function applyPromotion(progress: Progress, unitId: string, classId: string, stats: Stats): Progress {
+/** Thăng cấp: đổi binh chủng, cộng chỉ số, tiêu một vật phẩm thăng cấp nếu nhánh cần. */
+export function applyPromotion(progress: Progress, unitId: string, classId: string, stats: Stats, item?: string): Progress {
   const entry = progress.roster[unitId];
   if (!entry) return progress;
-  return { ...progress, roster: { ...progress.roster, [unitId]: { ...entry, classId, stats } } };
+  const items = { ...progress.inventory.items };
+  if (item) {
+    if (!items[item]) return progress;
+    items[item] -= 1;
+  }
+  return { ...progress, roster: { ...progress.roster, [unitId]: { ...entry, classId, stats } }, inventory: { ...progress.inventory, items } };
 }
 
 export interface ConversationRef {

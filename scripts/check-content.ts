@@ -53,7 +53,7 @@ const classIds = new Set<string>();
 for (const f of under("classes")) {
   const file = validate(f, classFileSchema);
   for (const c of file?.classes ?? []) classIds.add(c.id);
-  for (const c of file?.classes ?? []) if (c.promotesTo && !file!.classes.some((x) => x.id === c.promotesTo!.classId)) errors.push(`${rel(f)}: ${c.id}: không có binh chủng ${c.promotesTo.classId}`);
+  for (const c of file?.classes ?? []) for (const p of c.promotesTo ?? []) if (!file!.classes.some((x) => x.id === p.classId)) errors.push(`${rel(f)}: ${c.id}: không có binh chủng ${p.classId}`);
 }
 
 const unitIds = new Set<string>();

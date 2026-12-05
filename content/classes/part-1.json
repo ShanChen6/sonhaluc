@@ -8,11 +8,13 @@
       "weaponTypes": [
         "sword"
       ],
-      "promotesTo": {
-        "classId": "ngo-vuong",
-        "minLevel": 1,
-        "requires": "cleared:p1-ch08"
-      }
+      "promotesTo": [
+        {
+          "classId": "ngo-vuong",
+          "minLevel": 1,
+          "requires": "cleared:p1-ch08"
+        }
+      ]
     },
     {
       "id": "ngo-vuong",
@@ -39,10 +41,12 @@
       "weaponTypes": [
         "axe"
       ],
-      "promotesTo": {
-        "classId": "tran-thu",
-        "minLevel": 10
-      }
+      "promotesTo": [
+        {
+          "classId": "tran-thu",
+          "minLevel": 10
+        }
+      ]
     },
     {
       "id": "tran-thu",
@@ -66,10 +70,12 @@
       "weaponTypes": [
         "spear"
       ],
-      "promotesTo": {
-        "classId": "giao-tuong",
-        "minLevel": 10
-      }
+      "promotesTo": [
+        {
+          "classId": "giao-tuong",
+          "minLevel": 10
+        }
+      ]
     },
     {
       "id": "giao-tuong",
@@ -94,10 +100,12 @@
       "weaponTypes": [
         "boat-light"
       ],
-      "promotesTo": {
-        "classId": "thuy-quan-doi-truong",
-        "minLevel": 10
-      }
+      "promotesTo": [
+        {
+          "classId": "thuy-quan-doi-truong",
+          "minLevel": 10
+        }
+      ]
     },
     {
       "id": "thuy-quan-doi-truong",
@@ -123,10 +131,12 @@
         "spear",
         "bow"
       ],
-      "promotesTo": {
-        "classId": "nghia-quan-thong-linh",
-        "minLevel": 10
-      }
+      "promotesTo": [
+        {
+          "classId": "nghia-quan-thong-linh",
+          "minLevel": 10
+        }
+      ]
     },
     {
       "id": "nghia-quan-thong-linh",
@@ -153,11 +163,13 @@
         "sword",
         "staff"
       ],
-      "promotesTo": {
-        "classId": "thien-sach-vuong",
-        "minLevel": 1,
-        "requires": "cleared:p1-ch11"
-      }
+      "promotesTo": [
+        {
+          "classId": "thien-sach-vuong",
+          "minLevel": 1,
+          "requires": "cleared:p1-ch11"
+        }
+      ]
     },
     {
       "id": "thien-sach-vuong",
@@ -184,11 +196,13 @@
         "sword",
         "spear"
       ],
-      "promotesTo": {
-        "classId": "nam-tan-vuong",
-        "minLevel": 1,
-        "requires": "cleared:p1-ch11"
-      }
+      "promotesTo": [
+        {
+          "classId": "nam-tan-vuong",
+          "minLevel": 1,
+          "requires": "cleared:p1-ch11"
+        }
+      ]
     },
     {
       "id": "nam-tan-vuong",

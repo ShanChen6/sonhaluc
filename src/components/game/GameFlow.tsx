@@ -21,7 +21,7 @@ import {
   type RosterEntry,
   type VictoryReport,
 } from "@/core/progress/campaign";
-import { promotedStats, promotionTarget } from "@/core/progress/classes";
+import { PROMOTION_ITEMS, promotedStats, promotionTargets } from "@/core/progress/classes";
 import type { Difficulty } from "@/core/types";
 import { benchFor, canStandAt, chaptersOf, chapterUnlocked, CHAPTERS, classById, classIdOf, partInfo, PARTS, partUnlocked, fixedWeaponIds, LIBRARY, loadChapter, openSlots, placementUnitId, rewardsFor, sceneById, sceneIds, supportPair, SUPPORTS, unitDef } from "@/data/chapters";
 import { RULESET, weapon } from "@/data/rules";
@@ -174,7 +174,7 @@ export default function GameFlow() {
       const rows: RosterRow[] = players.map((u) => {
         const ud = unitDef(unitIdOf(u.id));
         const cls = classById(classIdOf(progress, u.id, ud?.id));
-        const target = classById(promotionTarget(cls, u.level ?? 1, cleared) ?? undefined);
+        const targets = promotionTargets(cls, u.level ?? 1, cleared, progress.inventory.items);
         const isFixed = fixed.has(u.id);
         return {
           id: u.id,
@@ -187,7 +187,7 @@ export default function GameFlow() {
           durability: u.durability,
           maxDurability: u.weapon.durability,
           fixedWeapon: isFixed,
-          promoteTo: target?.name,
+          promoteTo: targets.map((p) => ({ classId: p.classId, label: `${classById(p.classId)?.name ?? p.classId}${p.item ? ` (dùng ${PROMOTION_ITEMS[p.item]})` : ""}` })),
           canRepair: !isFixed && u.durability < u.weapon.durability && progress.inventory.materials >= RULESET.rules.progress.repairCost,
           equipOptions: isFixed
             ? []
@@ -226,18 +226,22 @@ export default function GameFlow() {
           roster={rows}
           slots={slots.filter((sl) => sl.options.length > 1)}
           materials={progress.inventory.materials}
+          items={Object.entries(progress.inventory.items ?? {})
+            .filter(([, n]) => n > 0)
+            .map(([k, n]) => `${PROMOTION_ITEMS[k as keyof typeof PROMOTION_ITEMS] ?? k} ×${n}`)}
           convoy={progress.inventory.convoy.map((it) => `${weapon(it.weaponId).name} (${it.durability})`)}
           repairCost={RULESET.rules.progress.repairCost}
           pairIds={(loaded.setup.supports ?? []).map((l) => l.id)}
           progress={progress}
           available={available(def.number)}
           onView={(ref) => setScreen({ k: "support", ref, back: screen })}
-          onPromote={(id) => {
+          onPromote={(id, classId) => {
             const pr = withEntry(progress, id);
             const entry = pr.roster[id]!;
             const cls = classById(classIdOf(progress, id, unitIdOf(id)));
-            const to = classById(promotionTarget(cls, entry.level, cleared) ?? undefined);
-            if (to) setProgress(applyPromotion(pr, id, to.id, promotedStats(entry.stats, to)));
+            const path = promotionTargets(cls, entry.level, cleared, pr.inventory.items).find((p) => p.classId === classId);
+            const to = classById(path?.classId);
+            if (path && to) setProgress(applyPromotion(pr, id, to.id, promotedStats(entry.stats, to), path.item));
           }}
           onRepair={(id) => {
             const pr = withEntry(progress, id);

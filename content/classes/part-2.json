@@ -9,11 +9,13 @@
         "sword",
         "spear"
       ],
-      "promotesTo": {
-        "classId": "hoang-de-dai-co-viet",
-        "minLevel": 1,
-        "requires": "cleared:p2-ch05"
-      }
+      "promotesTo": [
+        {
+          "classId": "hoang-de-dai-co-viet",
+          "minLevel": 1,
+          "requires": "cleared:p2-ch05"
+        }
+      ]
     },
     {
       "id": "hoang-de-dai-co-viet",
@@ -42,11 +44,13 @@
         "sword",
         "boat-light"
       ],
-      "promotesTo": {
-        "classId": "thap-dao-tuong-quan",
-        "minLevel": 1,
-        "requires": "cleared:p2-ch05"
-      }
+      "promotesTo": [
+        {
+          "classId": "thap-dao-tuong-quan",
+          "minLevel": 1,
+          "requires": "cleared:p2-ch05"
+        }
+      ]
     },
     {
       "id": "thap-dao-tuong-quan",
@@ -57,11 +61,13 @@
         "spear",
         "boat-light"
       ],
-      "promotesTo": {
-        "classId": "hoang-de-tien-le",
-        "minLevel": 1,
-        "requires": "cleared:p3-ch03"
-      },
+      "promotesTo": [
+        {
+          "classId": "hoang-de-tien-le",
+          "minLevel": 1,
+          "requires": "cleared:p3-ch03"
+        }
+      ],
       "promotionBonus": {
         "hp": 3,
         "atk": 2,
@@ -114,10 +120,12 @@
       "weaponTypes": [
         "spear"
       ],
-      "promotesTo": {
-        "classId": "thap-dao-hieu-uy",
-        "minLevel": 10
-      }
+      "promotesTo": [
+        {
+          "classId": "thap-dao-hieu-uy",
+          "minLevel": 10
+        }
+      ]
     },
     {
       "id": "thap-dao-cung",
@@ -126,10 +134,12 @@
       "weaponTypes": [
         "bow"
       ],
-      "promotesTo": {
-        "classId": "thap-dao-hieu-uy",
-        "minLevel": 10
-      }
+      "promotesTo": [
+        {
+          "classId": "thap-dao-hieu-uy",
+          "minLevel": 10
+        }
+      ]
     },
     {
       "id": "thap-dao-ky",
@@ -138,10 +148,12 @@
       "weaponTypes": [
         "spear"
       ],
-      "promotesTo": {
-        "classId": "thap-dao-hieu-uy",
-        "minLevel": 10
-      }
+      "promotesTo": [
+        {
+          "classId": "thap-dao-hieu-uy",
+          "minLevel": 10
+        }
+      ]
     },
     {
       "id": "thap-dao-hieu-uy",

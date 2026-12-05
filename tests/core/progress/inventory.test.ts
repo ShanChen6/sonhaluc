@@ -1,19 +1,33 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { applyPromotion, emptyProgress, equip, repair, settleVictory, type Progress } from "../../../src/core/progress/campaign";
-import { promotedStats, promotionTarget, requirementMet, type ClassDef } from "../../../src/core/progress/classes";
+import { promotedStats, promotionTargets, requirementMet, type ClassDef } from "../../../src/core/progress/classes";
 import { createBattle } from "../../../src/core/turn/battle";
 import { RULESET, weapon } from "../../../src/data/rules";
 import { baseStats, mkSetup, mkUnit, OPEN_5X5 } from "../../helpers/units";
 
-const BASE: ClassDef = { id: "a", name: "A", tier: 1, weaponTypes: ["sword"], promotesTo: { classId: "b", minLevel: 10 } };
-const STORY: ClassDef = { id: "c", name: "C", tier: 1, weaponTypes: ["sword"], promotesTo: { classId: "d", minLevel: 1, requires: "cleared:p1-ch08" } };
+const BASE: ClassDef = { id: "a", name: "A", tier: 1, weaponTypes: ["sword"], promotesTo: [{ classId: "b", minLevel: 10 }, { classId: "b2", minLevel: 10, item: "binh-phu" }] };
+const STORY: ClassDef = { id: "c", name: "C", tier: 1, weaponTypes: ["sword"], promotesTo: [{ classId: "d", minLevel: 1, requires: "cleared:p1-ch08" }] };
 
-test("thăng cấp: đủ cấp, đủ điều kiện cốt truyện", () => {
-  assert.equal(promotionTarget(BASE, 9, new Set()), null);
-  assert.equal(promotionTarget(BASE, 10, new Set()), "b");
-  assert.equal(promotionTarget(STORY, 5, new Set(["p1-ch06"])), null);
-  assert.equal(promotionTarget(STORY, 5, new Set(["p1-ch08"])), "d");
+const withUnit = (over: Partial<Progress["inventory"]> = {}): Progress => ({
+  ...emptyProgress(),
+  roster: { u: { unitId: "u", level: 1, exp: 0, stats: baseStats(), weapon: { weaponId: "kiem-sat", durability: 3 } } },
+  inventory: { convoy: [{ weaponId: "giao-sat", durability: 20 }], materials: 2, ...over },
+});
+
+const ids = (xs: { classId: string }[]) => xs.map((x) => x.classId);
+
+test("thăng cấp: đủ cấp, đủ điều kiện cốt truyện, nhánh cần vật phẩm thì phải có", () => {
+  assert.deepEqual(ids(promotionTargets(BASE, 9, new Set())), []);
+  assert.deepEqual(ids(promotionTargets(BASE, 10, new Set())), ["b"]);
+  assert.deepEqual(ids(promotionTargets(BASE, 10, new Set(), { "binh-phu": 1 })), ["b", "b2"]);
+  assert.deepEqual(ids(promotionTargets(STORY, 5, new Set(["p1-ch06"]))), []);
+  assert.deepEqual(ids(promotionTargets(STORY, 5, new Set(["p1-ch08"]))), ["d"]);
+  const pr = { ...withUnit(), inventory: { convoy: [], materials: 0, items: { "binh-phu": 1 } } };
+  const up = applyPromotion(pr, "u", "b2", baseStats(), "binh-phu");
+  assert.equal(up.roster.u!.classId, "b2");
+  assert.equal(up.inventory.items!["binh-phu"], 0);
+  assert.equal(applyPromotion(up, "u", "b2", baseStats(), "binh-phu"), up);
   assert.equal(requirementMet("la:gi", new Set()), false);
   const to: ClassDef = { id: "b", name: "B", tier: 2, weaponTypes: ["sword"], promotionBonus: { hp: 3, mov: 1 } };
   const st = promotedStats(baseStats(), to);
@@ -21,11 +35,6 @@ test("thăng cấp: đủ cấp, đủ điều kiện cốt truyện", () => {
   assert.equal(st.mov, baseStats().mov + 1);
 });
 
-const withUnit = (over: Partial<Progress["inventory"]> = {}): Progress => ({
-  ...emptyProgress(),
-  roster: { u: { unitId: "u", level: 1, exp: 0, stats: baseStats(), weapon: { weaponId: "kiem-sat", durability: 3 } } },
-  inventory: { convoy: [{ weaponId: "giao-sat", durability: 20 }], materials: 2, ...over },
-});
 
 test("đổi vũ khí: lấy từ kho, cất vũ khí cũ vào kho", () => {
   const p = equip(withUnit(), "u", 0, { weaponId: "kiem-sat", durability: 3 });

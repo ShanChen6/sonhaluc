@@ -69,7 +69,8 @@ export const conditionSchema: z.ZodType<Condition> = z.lazy(() =>
   ]),
 );
 
-const reward = z.object({ materials: z.number().int().positive().optional(), weapons: z.array(z.string()).optional() }).strict();
+const promotionItem = z.enum(["binh-phu", "chien-ma-lenh", "an-trien", "thien-menh-an"]);
+const reward = z.object({ materials: z.number().int().positive().optional(), weapons: z.array(z.string()).optional(), items: z.record(promotionItem, z.number().int().positive()).optional() }).strict();
 
 const objective = z.object({ id: z.string(), text: z.string().min(1), condition: conditionSchema, reward: reward.optional() }).strict();
 
@@ -186,7 +187,7 @@ export const classFileSchema = z
           name: z.string().min(1),
           tier: z.union([z.literal(1), z.literal(2), z.literal(3)]),
           weaponTypes: z.array(weaponType).min(1),
-          promotesTo: z.object({ classId: z.string(), minLevel: z.number().int().min(1), requires: z.string().regex(/^cleared:p[1-8]-ch\d{2}$/).optional() }).strict().optional(),
+          promotesTo: z.array(z.object({ classId: z.string(), minLevel: z.number().int().min(1), requires: z.string().regex(/^cleared:p[1-8]-ch\d{2}$/).optional(), item: promotionItem.optional() }).strict()).min(1).optional(),
           promotionBonus: z.object(Object.fromEntries(Object.keys(statsShape).map((k) => [k, z.number().int().optional()]))).strict().optional(),
         })
         .strict(),
