@@ -1,9 +1,9 @@
 # HỆ THỐNG NGHỀ NGHIỆP & CÂY THĂNG CẤP NHÂN VẬT (CLASS TREE & PROMOTION SYSTEM)
-**Dự án:** Game Chiến Thuật Lịch Sử Việt Nam (10 Phần Chiến Dịch)  
+**Dự án:** Game Chiến Thuật Lịch Sử Việt Nam (10 Phần Chiến Dịch, 109 chương + 1 ngoại truyện)  
 **Thể loại:** Tactical RPG (Phong cách Fire Emblem)  
 **Tài liệu bổ sung:** Chi tiết hóa hệ thống binh chủng, nhánh thăng cấp (Class Promotion), vũ khí sử dụng, kỹ năng đặc trưng và định hướng phát triển cho hơn 60 danh tướng qua 10 triều đại.
 
-> ✎ **Ghi chú 05/12/2026:** danh sách phần và nhân vật ở mục 3 lệch với [gdd-10-phan.md](gdd-10-phan.md); **GDD 10 phần là chuẩn** cho phần, chương và nhân vật. Mục 1, 2, 4 (quy tắc, cây nhánh, kỹ năng) dùng chung. Bảng mục 3 chỉ dùng cho binh chủng của nhân vật có trong GDD; các dòng trái lịch sử (Đỗ Cảnh Thạc làm quân sư của Ngô Quyền, Kiều Công Hãn ở Phần 1) không dùng.
+> ✎ **Ghi chú 05/12/2026:** mục 3 đã viết lại theo [gdd-10-phan.md](gdd-10-phan.md) (Shan yêu cầu). Mục 1, 2, 4 giữ như bản gửi.
 
 ---
 
@@ -77,123 +77,128 @@ Mỗi lớp nhân vật cơ bản (Tier 1) có **2 nhánh lựa chọn thăng c�
 
 ## 3. BẢNG THĂNG CẤP CHI TIẾT CHO TỪNG DANH TƯỚNG (10 PHẦN CHIẾN DỊCH)
 
-### PHẦN 1: SÓNG DẬY BẠCH ĐẰNG GIANG (Ngô Quyền & Tiền Ngô Vương)
+> ✎ Cập nhật 05/12/2026 theo [gdd-10-phan.md](gdd-10-phan.md): phần, nhân vật và vai trò lấy từ GDD; lớp cơ bản chọn theo vai trò ở GDD, nhánh và bậc theo mục 2. Tên lớp *Huyền Thoại* là tên game đặt, chỉ trùng chức tước trong sử khi có ghi chú năm. Nhân vật *(không đánh)* không có cây thăng cấp.
+
+### PHẦN 1: SÓNG DẬY BẠCH ĐẰNG GIANG (Ngô Quyền, 931–944)
 | Nhân Vật | Vai Trò | Lớp Cơ Bản (Tier 1) | Nhánh Thăng Cấp Chuẩn (Tier 2) | Nhánh Thay Thế (Tier 2 Alt) | Lớp Huyền Thoại (Tier 3) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Ngô Quyền** | Chủ Tướng | Kiếm Sĩ | **Tiền Ngô Vương** *(Kiếm/Thương/Binh Pháp)* | Thiết Kỵ Xung Phong | **Bạch Đằng Thánh Vương** |
-| **Dương Tam Kha** | Tướng Tiên Phong | Sơn Cước | **Mãnh Tướng Sơn Lâm** *(Rìu)* | Cấm Vệ Quân | **Bình Vương Chiến Thần** |
-| **Đỗ Cảnh Thạc** | Quân Sư / Hậu Cần | Mưu Sĩ | **Đại Quân Sư** *(Binh Thư/Kiếm)* | Thiết Giáp Tướng Quân | **Độc Nhĩ Đại Vương** |
-| **Ngô Xương Ngập** | Thiếu Tướng | Thương Binh | **Thần Thương Tướng** *(Thương)* | Thiết Kỵ Xung Phong | **Thiên Sách Vương** |
-| **Ngô Xương Văn** | Thiếu Tướng | Kiếm Sĩ | **Cấm Vệ Quân** *(Kiếm/Rìu)* | Đại Quân Sư | **Nam Tấn Vương** |
-| **Kiều Công Hãn** | Tướng Thủy Bộ | Thủy Binh | **Đô Đốc Thủy Sư** *(Giáo/Cung)* | Thần Tiễn Thủ | **Thủy Chiến Đô Thống** |
+| **Ngô Quyền** | Chủ Tướng (Lord) | Kiếm Sĩ | **Ngô Vương** *(Kiếm/Thương; thăng theo cốt truyện ở Ch.9, xưng vương năm 939)* | — | **Bạch Đằng Thánh Vương** |
+| **Dương Tam Kha** | Hộ Vệ Nặng (Jagen, rời đội cuối phần) | Sơn Cước | **Mãnh Tướng Sơn Lâm** *(Đại Đao/Rìu)* | Thiết Giáp Tướng Quân | **Bình Vương Chiến Thần** |
+| **Đinh Công Trứ** | Kỵ Binh Nhẹ (Cavalier) | Khinh Kỵ | **Thiết Kỵ Xung Phong** *(Thương/Kiếm)* | Du Kỵ Cung Thủ | **Hoan Châu Thứ Sử** |
+| **Nỏ thủ Ái Châu** *(không định danh)* | Xạ Thủ (Archer) | Cung Thủ | **Thần Tiễn Thủ** *(Cung/Nỏ)* | Nỏ Liên Châu Vệ | — |
+| **Dương Như Ngọc** *(truyền thuyết)* | Mưu Sĩ / Y Sư | Thầy Thuốc | **Thánh Y** *(Trượng)* | Đại Quân Sư | **Ngô Vương Hậu** |
+| **Nguyễn Tất Tố** *(truyền thuyết, gia nhập Ch.6)* | Thủy Quân (Corsair) | Thủy Binh | **Đô Đốc Thủy Sư** *(Giáo/Cung)* | Yết Kiêu Thủy Quỷ | **Bạch Đằng Thủy Sư** |
 
 ---
 
-### PHẦN 2: VẠN THẮNG VƯƠNG BÌNH THẬP NHỊ SỨ QUÂN (Đinh Bộ Lĩnh)
+### PHẦN 2: CỜ LAU DỰNG ĐẾ NGHIỆP (Đinh Bộ Lĩnh, 950–979)
 | Nhân Vật | Vai Trò | Lớp Cơ Bản (Tier 1) | Nhánh Thăng Cấp Chuẩn (Tier 2) | Nhánh Thay Thế (Tier 2 Alt) | Lớp Huyền Thoại (Tier 3) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Đinh Bộ Lĩnh** | Chủ Tướng | Sơn Cước | **Vạn Thắng Vương** *(Rìu/Kiếm/Chỉ Huy)* | Thiết Tượng Chiến Tướng | **Đại Thắng Minh Hoàng Đế** |
-| **Đinh Liễn** | Phó Tướng | Khinh Kỵ | **Thiết Kỵ Xung Phong** *(Thương/Kiếm)* | Cấm Vệ Quân | **Nam Việt Vương** |
-| **Nguyễn Bặc** | Khai Quốc Công Thần | Thuẫn Binh | **Thiết Giáp Tướng Quân** *(Thương/Rìu/Đao)* | Thần Thương Tướng | **Định Quốc Công** |
-| **Đinh Điền** | Tướng Tiên Phong | Thương Binh | **Thần Thương Tướng** *(Thương)* | Mãnh Tướng Sơn Lâm | **Ngoại Giáp Tướng Quân** |
-| **Trịnh Tú** | Mưu Sĩ | Mưu Sĩ | **Tế Tửu Quốc Tử Giám** *(Binh Thư)* | Đại Quân Sư | **Thái Sư Khai Quốc** |
-| **Lưu Cơ** | Tướng Trấn Thành | Cung Thủ | **Thần Tiễn Thủ** *(Cung)* | Thiết Giáp Tướng Quân | **Đô Hộ Phủ Sĩ Sư** |
+| **Đinh Bộ Lĩnh** | Chủ Tướng (Lord) | Sơn Cước | **Vạn Thắng Vương** *(Rìu/Kiếm; thăng theo cốt truyện sau khi dẹp sứ quân)* | — | **Đinh Tiên Hoàng Đế** *(lên ngôi năm 968)* |
+| **Đinh Điền** | Kiếm Khách (Cain) | Kiếm Sĩ | **Kiếm Thánh / Đao Vương** *(Kiếm)* | Cấm Vệ Quân | **Ngoại Giáp Tướng Quân** |
+| **Nguyễn Bặc** | Trọng Giáp (Abel) | Thuẫn Binh | **Thiết Giáp Tướng Quân** *(Thương/Rìu/Đao)* | Thần Thương Tướng | **Định Quốc Công** |
+| **Lưu Cơ** | Mưu Sĩ (Tactician) | Mưu Sĩ | **Đại Quân Sư** *(Binh Thư/Kiếm)* | Tế Tửu Quốc Tử Giám | **Đô Hộ Phủ Sĩ Sư** |
+| **Trịnh Tú** | Trinh Sát (Assassin) | Kiếm Sĩ | **Kiếm Thánh / Đao Vương** *(Kiếm; giữ Ẩn Thân)* | Du Kỵ Cung Thủ | **Thái Sư Khai Quốc** |
+| **Phạm Bạch Hổ** *(Phạm Phòng Át, gia nhập Ch.4)* | Mãnh Tướng Kỵ Binh | Khinh Kỵ | **Thiết Kỵ Xung Phong** *(Thương/Kiếm)* | Cấm Vệ Quân | **Thân Vệ Tướng Quân** |
+| **Lê Hoàn** *(gia nhập Ch.8, sang Phần 3)* | Tướng Mạnh Giữa Phần | Thương Binh | **Thập Đạo Tướng Quân** *(Thương/Kiếm/Thủy; thăng theo cốt truyện, chức trao năm 971)* | — | *(xem Phần 3)* |
 
 ---
 
-### PHẦN 3: PHÁ TỐNG BÌNH CHIÊM (Lê Hoàn & Nhà Tiền Lê)
+### PHẦN 3: PHÁ TỐNG BÌNH CHIÊM (Lê Hoàn, 979–1005)
 | Nhân Vật | Vai Trò | Lớp Cơ Bản (Tier 1) | Nhánh Thăng Cấp Chuẩn (Tier 2) | Nhánh Thay Thế (Tier 2 Alt) | Lớp Huyền Thoại (Tier 3) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Lê Hoàn** | Chủ Tướng | Thương Binh | **Thập Đạo Tướng Quân** *(Thương/Kiếm/Thủy)* | Thiết Giáp Tướng Quân | **Đại Hành Hoàng Đế** |
-| **Phạm Cự Lạng** | Đại Tướng | Thuẫn Binh | **Thiết Giáp Tướng Quân** *(Thương/Đao)* | Cấm Vệ Quân | **Thái Úy Đại Tướng** |
-| **Từ Mục** | Quân Sư | Mưu Sĩ | **Đại Quân Sư** *(Binh Thư/Kiếm)* | Pháp Sư Dân Gian | **Quân Sư Thần Toán** |
-| **Phạm Hạp** | Tướng Đối Địch/Thu Phục | Khinh Kỵ | **Thiết Kỵ Xung Phong** *(Thương/Kiếm)* | Du Kỵ Cung Thủ | **Vệ Quốc Tướng Quân** |
-| **Thiền Sư Khuông Việt** | Hỗ Trợ Tinh Thần | Thầy Thuốc | **Pháp Sư Dân Gian** *(Bùa Chú/Trượng)* | Thánh Y | **Quốc Sư Đại Việt** |
+| **Lê Hoàn** | Chủ Tướng (Lord) | *(từ Phần 2)* Thập Đạo Tướng Quân | **Nhiếp Chính Phó Vương** *(thăng theo cốt truyện, năm 979)* | — | **Lê Đại Hành Hoàng Đế** *(lên ngôi năm 980)* |
+| **Dương Vân Nga** | Hỗ Trợ (Buffer, không đánh) | Nhạc Công | **Nhạc Sư Triều Đình** *(dùng làm lớp hỗ trợ)* | — | **Hoàng Thái Hậu** |
+| **Phạm Cự Lạng** | Đại Tướng (Paladin) | Khinh Kỵ | **Thiết Kỵ Xung Phong** *(Thương/Đao)* | Thiết Giáp Tướng Quân | **Thái Úy Đại Tướng** |
+| **Hồng Hiến** *(tới Ch.3)* | Quốc Sư (Sage) | Mưu Sĩ | **Đại Quân Sư** *(Binh Thư)* | Pháp Sư Dân Gian | — |
+| **Ngô Tử Canh & Từ Mục** *(từ Ch.8)* | Bộ Đôi Sứ Giả (Rogues) | Kiếm Sĩ | **Cấm Vệ Quân** *(Kiếm; giữ Cải Trang)* | Tế Tửu Quốc Tử Giám | — |
+| **Lý Công Uẩn** *(gia nhập Ch.11, sang Phần 4)* | Tướng Trẻ (Est) | Thương Binh | **Thần Thương Tướng** *(Thương)* | Thiết Kỵ Xung Phong | *(xem Phần 4)* |
 
 ---
 
-### PHẦN 4: NAM QUỐC SƠN HÀ (Lý Thường Kiệt & Nhà Lý)
+### PHẦN 4: CHIẾU DỜI ĐÔ KHAI SÁNG (Lý Công Uẩn, 1005–1028)
 | Nhân Vật | Vai Trò | Lớp Cơ Bản (Tier 1) | Nhánh Thăng Cấp Chuẩn (Tier 2) | Nhánh Thay Thế (Tier 2 Alt) | Lớp Huyền Thoại (Tier 3) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Lý Thường Kiệt** | Thống Soái | Kiếm Sĩ | **Thái Úy Thống Soái** *(Kiếm/Binh Thư/Thủy)* | Đô Đốc Thủy Sư | **Việt Quốc Công** |
-| **Tông Đản** | Tướng Biên Ải | Sơn Cước | **Mãnh Tướng Sơn Lâm** *(Rìu)* | Du Kỵ Cung Thủ | **Khê Động Đô Thống** |
-| **Thân Cảnh Phúc** | Tướng Du Kích | Cung Thủ | **Thần Tiễn Thủ** *(Cung)* | Nỏ Liên Châu Vệ | **Phò Mã Du Kích Tướng** |
-| **Lý Kế Nguyên** | Đô Đốc Thủy Quân | Thủy Binh | **Đô Đốc Thủy Sư** *(Giáo/Cung)* | Yết Kiêu Thủy Quỷ | **Thủy Sư Đô Đốc** |
-| **Lưu Kỷ** | Tướng Sơn Cước | Quản Tượng | **Thiết Tượng Chiến Tướng** *(Giáo Dài)* | Dõng Sĩ Phá Thành | **Trấn Biên Tượng Tướng** |
-| **Lý Đạo Thành** | Văn Thần Hậu Phương | Mưu Sĩ | **Tế Tửu Quốc Tử Giám** *(Binh Thư)* | Thánh Y | **Thái Sư Hiền Thần** |
+| **Lý Công Uẩn** | Chủ Tướng (Lord) | *(từ Phần 3)* Thần Thương Tướng | **Điện Tiền Chỉ Huy Sứ** *(thăng theo cốt truyện)* | — | **Lý Thái Tổ Hoàng Đế** *(lên ngôi năm 1009)* |
+| **Thiền Sư Vạn Hạnh** | Quốc Sư (Sage) | Thầy Thuốc | **Pháp Sư Dân Gian** *(Trượng; giữ Sấm Ký Tiên Tri)* | Thánh Y | **Quốc Sư Cổ Pháp** |
+| **Đào Cam Mộc** | Thái Sư (Tactician/Bard) | Mưu Sĩ | **Tế Tửu Quốc Tử Giám** *(Binh Thư)* | Đại Quân Sư | **Nghĩa Tín Hầu** |
+| **Lê Phụng Hiểu** | Võ Vệ Tướng Quân (Berserker) | Sơn Cước | **Mãnh Tướng Sơn Lâm** *(Rìu)* | Cấm Vệ Quân | **Đô Thống Thượng Tướng Quân** |
+| **Lý Nhân Nghĩa** | Thân Vệ Kỵ Binh (Paladin) | Khinh Kỵ | **Thiết Kỵ Xung Phong** *(Thương/Kiếm)* | Cấm Vệ Quân | **Trung Quân Hộ Giá** |
+| **Lý Phật Mã** *(gia nhập Ch.7)* | Hoàng Tử (Est) | Kiếm Sĩ | **Cấm Vệ Quân** *(Kiếm/Thương)* | Thiết Kỵ Xung Phong | **Lý Thái Tông Hoàng Đế** |
 
 ---
 
-### PHẦN 5: SÁT THÁT HƯNG ĐẠO VƯƠNG (Trần Quốc Tuấn & Nhà Trần)
+### PHẦN 5: NAM QUỐC SƠN HÀ (Lý Thường Kiệt, 1069–1077)
 | Nhân Vật | Vai Trò | Lớp Cơ Bản (Tier 1) | Nhánh Thăng Cấp Chuẩn (Tier 2) | Nhánh Thay Thế (Tier 2 Alt) | Lớp Huyền Thoại (Tier 3) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Trần Quốc Tuấn** | Quốc Công Tiết Chế | Kiếm Sĩ | **Hưng Đạo Đại Vương** *(Kiếm/Binh Thư/Thương)* | Đại Quân Sư | **Đức Thánh Trần** |
-| **Trần Quang Khải** | Thượng Tướng | Mưu Sĩ | **Đại Quân Sư** *(Binh Thư/Kiếm)* | Cấm Vệ Quân | **Chiêu Minh Đại Vương** |
-| **Trần Nhật Duật** | Tướng Ngoại Giao/Chiến | Khinh Kỵ | **Du Kỵ Cung Thủ** *(Cung/Kiếm)* | Tế Tửu Quốc Tử Giám | **Chiêu Văn Vương** |
-| **Phạm Ngũ Lão** | Tướng Tiên Phong | Thương Binh | **Câu Liêm Vệ** *(Câu Liêm Thương)* | Thần Thương Tướng | **Điện Súy Thượng Tướng** |
-| **Yết Kiêu** | Đặc Công Thủy Chiến | Thủy Binh | **Yết Kiêu Thủy Quỷ** *(Giáo Ngắn)* | Đô Đốc Thủy Sư | **Thủy Thần Đô Thống** |
-| **Dã Tượng** | Tướng Quản Tượng | Quản Tượng | **Thiết Tượng Chiến Tướng** *(Giáo Dài)* | Thần Cơ Tượng Thủ | **Tượng Binh Đại Tướng** |
-| **Trần Quốc Toản** | Thiếu Niên Anh Hùng | Khinh Kỵ | **Thiết Kỵ Xung Phong** *(Thương/Kiếm)* | Kiếm Thánh | **Hoài Văn Vương** |
+| **Lý Thường Kiệt** | Chủ Tướng (Lord) | Kiếm Sĩ | **Thái Úy Đại Tướng Quân** *(Kiếm/Binh Thư/Thủy; thăng theo cốt truyện)* | — | **Việt Quốc Công** |
+| **Tông Đản** | Tù Trưởng Quảng Nguyên (Berserker) | Sơn Cước | **Mãnh Tướng Sơn Lâm** *(Rìu)* | Du Kỵ Cung Thủ | **Khê Động Đô Thống** |
+| **Thân Cảnh Phúc** | Phò Mã, Kỵ Xạ Rừng Sâu (Bow Knight) | Khinh Kỵ | **Du Kỵ Cung Thủ** *(Cung/Kiếm)* | Thần Tiễn Thủ | **Phò Mã Du Kích Tướng** |
+| **Lý Kế Nguyên** | Thủy Quân Đô Đốc (Admiral) | Thủy Binh | **Đô Đốc Thủy Sư** *(Giáo/Cung)* | Yết Kiêu Thủy Quỷ | **Thủy Sư Đô Đốc** |
+| **Hoàng Kim Mãn & Lưu Kỷ** | Phiên Thần Biên Giới (Twin Guardians) | Thuẫn Binh | **Thiết Giáp Tướng Quân** *(Thương/Đao)* | Thần Thương Tướng | **Trấn Biên Phiên Thần** |
+| **Vua Lý Nhân Tông** | Hỗ Trợ (Buffer, không đánh) | Nhạc Công | **Nhạc Sư Triều Đình** *(dùng làm lớp hỗ trợ)* | — | — |
 
 ---
 
-### PHẦN 6: HỒ TRIỀU CẢI CÁCH & THÀNH NHÀ HỒ (Hồ Quý Ly)
+### PHẦN 6: HÀO KHÍ ĐÔNG A (Trần Hưng Đạo, 1257–1288)
 | Nhân Vật | Vai Trò | Lớp Cơ Bản (Tier 1) | Nhánh Thăng Cấp Chuẩn (Tier 2) | Nhánh Thay Thế (Tier 2 Alt) | Lớp Huyền Thoại (Tier 3) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Hồ Quý Ly** | Nhiếp Chính / Vua | Mưu Sĩ | **Thái Thượng Hoàng** *(Binh Thư/Hỏa Khí)* | Thiết Giáp Tướng Quân | **Đại Ngu Quốc Chủ** |
-| **Hồ Nguyên Trừng** | Chế Tạo Thần Cơ Súng | Công Thành Sư | **Thần Cơ Pháo Thủ** *(Hỏa Pháo/Hỏa Hổ)* | Đại Quân Sư | **Thần Cơ Tổ Sư** |
-| **Hồ Hán Thương** | Vua Nhà Hồ | Kiếm Sĩ | **Cấm Vệ Quân** *(Kiếm/Rìu)* | Thần Cơ Pháo Thủ | **Đại Ngu Hoàng Đế** |
-| **Trần Khát Chân** | Danh Tướng Cựu Triều | Cung Thủ | **Thần Tiễn Thủ** *(Cung)* | Thiết Kỵ Xung Phong | **Bình Chiêm Đại Tướng** |
-| **Đặng Tất** | Tướng Trấn Thủ Thuận Hóa | Thuẫn Binh | **Hỏa Công Trọng Vệ** *(Thuẫn/Hỏa Hổ)* | Thiết Giáp Tướng Quân | **Quốc Công Trấn Nam** |
+| **Trần Hưng Đạo** | Chủ Tướng (Lord) | Kiếm Sĩ | **Quốc Công Tiết Chế** *(Kiếm/Binh Thư/Thương; thăng theo cốt truyện)* | — | **Hưng Đạo Đại Vương** |
+| **Yết Kiêu** *(truyền thuyết, ghi nhãn)* | Thủy Biệt Kích | Thủy Binh | **Yết Kiêu Thủy Quỷ** *(Giáo Ngắn)* | Đô Đốc Thủy Sư | **Thủy Thần Đô Thống** |
+| **Dã Tượng** | Tượng Binh Thống Lĩnh | Quản Tượng | **Thiết Tượng Chiến Tướng** *(Giáo Dài)* | Thần Cơ Tượng Thủ | **Tượng Binh Đại Tướng** |
+| **Trần Quang Khải** | Thượng Tướng Thái Sư (Paladin) | Khinh Kỵ | **Thiết Kỵ Xung Phong** *(Kiếm/Thương)* | Đại Quân Sư | **Chiêu Minh Đại Vương** |
+| **Phạm Ngũ Lão** | Tướng Tiên Phong (Hero) | Thương Binh | **Thần Thương Tướng** *(Thương; giữ Hoành Sóc)* | Câu Liêm Vệ | **Điện Súy Thượng Tướng** |
+| **Trần Nhật Duật** | Chiêu Văn Vương (Sage/Diplomat) | Mưu Sĩ | **Tế Tửu Quốc Tử Giám** *(Binh Thư)* | Du Kỵ Cung Thủ | **Chiêu Văn Đại Vương** |
+| **Trần Quốc Toản** | Hoài Văn Hầu (Young Prodigy) | Khinh Kỵ | **Thiết Kỵ Xung Phong** *(Thương/Kiếm)* | Kiếm Thánh | **Hoài Văn Vương** |
+| **Trần Khánh Dư** | Nhân Huệ Vương (Corsair) | Thủy Binh | **Đô Đốc Thủy Sư** *(Giáo/Cung)* | Yết Kiêu Thủy Quỷ | **Phiêu Kỵ Đại Tướng Quân** |
 
 ---
 
-### PHẦN 7: BÌNH NGÔ KHỞI NGHĨA LAM SƠN (Lê Lợi & Nguyễn Trãi)
+### PHẦN 7: HOÀNG HÔN TRIỀU TRẦN (Trần Khát Chân, 1377–1399)
 | Nhân Vật | Vai Trò | Lớp Cơ Bản (Tier 1) | Nhánh Thăng Cấp Chuẩn (Tier 2) | Nhánh Thay Thế (Tier 2 Alt) | Lớp Huyền Thoại (Tier 3) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Lê Lợi** | Bình Định Vương | Kiếm Sĩ | **Bình Định Vương** *(Thuận Thiên Kiếm)* | Cấm Vệ Quân | **Lê Thái Tổ Hoàng Đế** |
-| **Nguyễn Trãi** | Quân Sư Tối Cao | Mưu Sĩ | **Tế Tửu Quốc Tử Giám** *(Bình Ngô Sách)* | Đại Quân Sư | **Ức Trai Đại Quân Sư** |
-| **Lê Lai** | Tướng Cảm Tử | Khinh Kỵ | **Thiết Kỵ Xung Phong** *(Thương/Kiếm)* | Cấm Vệ Quân | **Trung Túc Vương** |
-| **Nguyễn Xí** | Hổ Tướng Lam Sơn | Sơn Cước | **Mãnh Tướng Sơn Lâm** *(Rìu)* | Quản Tượng | **Cương Quốc Công** |
-| **Đinh Liệt** | Tướng Mưu Lược | Thương Binh | **Thần Thương Tướng** *(Thương)* | Đại Quân Sư | **Á Quận Vương** |
-| **Lê Sát** | Tướng Xung Phong | Thuẫn Binh | **Thiết Giáp Tướng Quân** *(Rìu/Thương)* | Dõng Sĩ Phá Thành | **Đại Tư Đồ** |
-| **Bùi Thị Hạnh / Nữ Tướng** | Hỗ Trợ / Du Kích | Cung Thủ | **Nỏ Liên Châu Vệ** *(Nỏ Liên Châu)* | Nhạc Sư Triều Đình | **Thần Nỏ Nữ Tướng** |
+| **Trần Khát Chân** | Chủ Tướng (Lord) | Kiếm Sĩ | **Long Tiệp Thượng Tướng Quân** *(Đại Đao/Súng Thần Cơ; thăng theo cốt truyện sau trận Hải Triều 1390)* | — | **Bình Chiêm Đại Tướng** |
+| **Phạm Ngưu Tất & Phạm Tổ Thu** | Phó Tướng (Twin Knights) | Thuẫn Binh | **Thiết Giáp Tướng Quân** *(Thương/Đao)* | Cấm Vệ Quân | — |
+| **Hồ Nguyên Trừng** *(Ch.5–7)* | Nhà Chế Tạo (Artificer) | Công Thành Sư | **Thần Cơ Pháo Thủ** *(Hỏa Pháo/Hỏa Hổ)* | — | — |
+| **Hà Đức Lân** *(từ Ch.3)* | Mưu Sĩ (Tactician) | Mưu Sĩ | **Đại Quân Sư** *(Binh Thư/Kiếm)* | Tế Tửu Quốc Tử Giám | — |
+| **Lương Nguyên Bưu** *(từ Ch.3)* | Trinh Sát (Rogue) | Kiếm Sĩ | **Kiếm Thánh / Đao Vương** *(Kiếm)* | Du Kỵ Cung Thủ | — |
+| **Trần Nguyên Hãn** *(Ch.8, 10: khách, không đánh)* | Hậu Duệ Nhà Trần | — | — | — | *(chiến đấu từ Phần 8)* |
 
 ---
 
-### PHẦN 8: LÊ TRUNG HƯNG & NAM BẮC TRIỀU (Nguyễn Kim, Trịnh Kiểm, Mạc Đăng Dung)
+### PHẦN 8: BÌNH NGÔ ĐẠI CÁO (Lê Lợi & Nguyễn Trãi, 1416–1428)
 | Nhân Vật | Vai Trò | Lớp Cơ Bản (Tier 1) | Nhánh Thăng Cấp Chuẩn (Tier 2) | Nhánh Thay Thế (Tier 2 Alt) | Lớp Huyền Thoại (Tier 3) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Mạc Đăng Dung** | Võ Trạng Nguyên / Vua Mạc | Thuẫn Binh | **Thiết Giáp Tướng Quân** *(Đại Đao/Thương)* | Cấm Vệ Quân | **Mạc Thái Tổ** |
-| **Nguyễn Kim** | Thái Sư Hưng Quốc | Mưu Sĩ | **Đại Quân Sư** *(Binh Thư/Kiếm)* | Thiết Kỵ Xung Phong | **Chiêu Huân Tĩnh Công** |
-| **Trịnh Kiểm** | Chúa Trịnh Tiên Khởi | Khinh Kỵ | **Thiết Kỵ Xung Phong** *(Thương/Kiếm)* | Thần Thương Tướng | **Thái Quốc Công** |
-| **Nguyễn Hữu Dật** | Quân Sư Đàng Trong | Mưu Sĩ | **Tế Tửu Quốc Tử Giám** *(Binh Thư)* | Pháp Sư Dân Gian | **Chiêu Quận Công** |
-| **Đào Duy Từ** | Kiến Trúc Sư Lũy Thầy | Công Thành Sư | **Thần Cơ Pháo Thủ** *(Hỏa Pháo/Công Sự)* | Đại Quân Sư | **Lộc Khê Hầu** |
+| **Lê Lợi** | Chủ Tướng (Lord) | Kiếm Sĩ | **Bình Định Vương** *(Kiếm/Thương; thăng theo cốt truyện)* | — | **Lê Thái Tổ Hoàng Đế** |
+| **Nguyễn Trãi** | Quân Sư Tối Cao (Grand Tactician) | Mưu Sĩ | **Tế Tửu Quốc Tử Giám** *(Bình Ngô Sách; giữ Tâm Công)* | Đại Quân Sư | **Ức Trai Đại Quân Sư** |
+| **Lê Lai** *(truyền thuyết, ghi nhãn)* | Tướng Hộ Vệ (Jagen) | Thuẫn Binh | **Cấm Vệ Quân** *(Kiếm/Thương; giữ Hộ Giá)* | Thiết Giáp Tướng Quân | **Trung Túc Vương** |
+| **Trần Nguyên Hãn** *(gia nhập Ch.4, từ Phần 7)* | Tướng Kỵ (Legacy Paladin) | Khinh Kỵ | **Thiết Kỵ Xung Phong** *(Thương/Kiếm)* | Đô Đốc Thủy Sư | **Tả Tướng Quốc** |
+| **Nguyễn Xí** | Tướng Cảm Tử (Berserker) | Sơn Cước | **Mãnh Tướng Sơn Lâm** *(Rìu)* | Quản Tượng | **Cương Quốc Công** |
+| **Đinh Lễ & Lý Triện** | Tiên Phong (Twin Vanguards) | Thương Binh | **Thần Thương Tướng** *(Thương)* | Thiết Kỵ Xung Phong | — |
+| **Phạm Văn Xảo** | Tướng Chặn Viện (Sniper) | Cung Thủ | **Thần Tiễn Thủ** *(Cung)* | Nỏ Liên Châu Vệ | **Đại Tư Mã** |
 
 ---
 
-### PHẦN 9: TRỊNH NGUYỄN PHÂN TRANH & MỞ CÕI PHƯƠNG NAM (Nguyễn Hoàng & Nguyễn Hữu Cảnh)
+### PHẦN 9: TRƯỜNG LŨY TRẤN NAM (Đào Duy Từ, 1625–1660)
 | Nhân Vật | Vai Trò | Lớp Cơ Bản (Tier 1) | Nhánh Thăng Cấp Chuẩn (Tier 2) | Nhánh Thay Thế (Tier 2 Alt) | Lớp Huyền Thoại (Tier 3) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Nguyễn Hoàng** | Chúa Tiên | Khinh Kỵ | **Chúa Tiên Trấn Nam** *(Kiếm/Binh Thư)* | Thiết Kỵ Xung Phong | **Gia Dụ Hoàng Đế** |
-| **Nguyễn Hữu Cảnh** | Thống Suất Mở Cõi | Thương Binh | **Thần Thương Tướng** *(Thương/Thủy)* | Đô Đốc Thủy Sư | **Lễ Thành Hầu** |
-| **Mạc Cửu** | Khai Trấn Hà Tiên | Thủy Binh | **Đô Đốc Thủy Sư** *(Giáo/Cung)* | Đại Quân Sư | **Tổng Binh Hà Tiên** |
-| **Nguyễn Cư Trinh** | Danh Tướng / Văn Võ | Mưu Sĩ | **Đại Quân Sư** *(Binh Thư/Kiếm)* | Thần Cơ Tượng Thủ | **Nghi Biểu Hầu** |
-| **Bà Đô Đốc Nữ Binh** | Tướng Tiên Phong | Cung Thủ | **Du Kỵ Cung Thủ** *(Cung/Kiếm)* | Thần Tiễn Thủ | **Nữ Tướng Bình Nam** |
+| **Đào Duy Từ** | Chủ Tướng (Lord) | Mưu Sĩ | **Lộc Khê Hầu** *(Binh Thư/Công Sự; thăng theo cốt truyện)* | — | **Hổ Trướng Khu Cơ Tổ Sư** |
+| **Chúa Sãi Nguyễn Phúc Nguyên** | Chúa (Ruler, không đánh) | — | — | — | — |
+| **Nguyễn Hữu Dật** *(từ Ch.3)* | Học Trò (Sage) | Mưu Sĩ | **Đại Quân Sư** *(Binh Thư; giữ Nghi Binh Kế)* | Tế Tửu Quốc Tử Giám | **Chiêu Quận Công** |
+| **Nguyễn Hữu Tiến** *(từ Ch.4)* | Tiên Phong (Paladin) | Khinh Kỵ | **Thiết Kỵ Xung Phong** *(Thương/Kiếm)* | Thần Thương Tướng | **Tiết Chế Đàng Trong** |
+| **Mạc Cảnh Huống** | Lão Tướng Trấn Biên (Jagen) | Thuẫn Binh | **Thiết Giáp Tướng Quân** *(Thương/Đao)* | — | — |
+| **Joao da Cruz** | Thợ Đúc Súng (Master Cannoneer) | Công Thành Sư | **Thần Cơ Pháo Thủ** *(Hỏa Pháo)* | — | — |
 
 ---
 
-### PHẦN 10: ÁO VẢI CỜ ĐÀO (Quang Trung - Nguyễn Huệ & Tây Sơn)
+### PHẦN 10: ÁO VẢI CỜ ĐÀO (Quang Trung – Nguyễn Huệ, 1771–1789)
 | Nhân Vật | Vai Trò | Lớp Cơ Bản (Tier 1) | Nhánh Thăng Cấp Chuẩn (Tier 2) | Nhánh Thay Thế (Tier 2 Alt) | Lớp Huyền Thoại (Tier 3) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Nguyễn Huệ** | Chủ Tướng Tây Sơn | Kiếm Sĩ | **Bắc Bình Vương** *(Kiếm/Rìu/Hỏa Khí)* | Thiết Kỵ Xung Phong | **Quang Trung Hoàng Đế** |
-| **Nguyễn Nhạc** | Minh Chủ Tây Sơn | Sơn Cước | **Dõng Sĩ Phá Thành** *(Rìu/Cung)* | Thiết Giáp Tướng Quân | **Thái Đức Hoàng Đế** |
-| **Nguyễn Lữ** | Tướng Thủy Quân / Võ Sư | Thủy Binh | **Đô Đốc Thủy Sư** *(Giáo/Quyền Cước)* | Thánh Y | **Đông Định Vương** |
-| **Bùi Thị Xuân** | Nữ Đô Đốc Tượng Binh | Quản Tượng | **Thiết Tượng Chiến Tướng** *(Song Kiếm/Voi)* | Kiếm Thánh | **Tây Sơn Nữ Kiệt** |
-| **Trần Quang Diệu** | Đại Tổng Quản | Thuẫn Binh | **Hỏa Công Trọng Vệ** *(Thuẫn/Hỏa Hổ)* | Thiết Giáp Tướng Quân | **Thiếu Phó Đại Tướng** |
-| **Võ Văn Dũng** | Đại Đô Đốc | Kiếm Sĩ | **Kiếm Thánh / Đao Vương** *(Đại Đao)* | Thiết Kỵ Xung Phong | **Đại Tư Đồ Tây Sơn** |
-| **Ngô Thì Nhậm** | Quân Sư Ngoại Giao | Mưu Sĩ | **Tế Tửu Quốc Tử Giám** *(Binh Thư)* | Đại Quân Sư | **Binh Bộ Thượng Thư** |
-| **Đặng Xuân Phong** | Tướng Hỏa Hổ | Công Thành Sư | **Thần Cơ Pháo Thủ** *(Hỏa Hổ/Pháo)* | Hỏa Công Trọng Vệ | **Thần Hỏa Đô Đốc** |
+| **Nguyễn Huệ** | Chủ Tướng (Lord) | Kiếm Sĩ | **Bắc Bình Vương** *(Đại Đao/Hỏa Hổ; thăng theo cốt truyện năm 1786)* | — | **Quang Trung Hoàng Đế** *(lên ngôi năm 1788)* |
+| **Bùi Thị Xuân** *(từ Ch.2)* | Nữ Đô Đốc Tượng Binh (Elephant Lord) | Quản Tượng | **Thiết Tượng Chiến Tướng** *(Song Kiếm/Voi)* | Kiếm Thánh | **Tây Sơn Nữ Kiệt** |
+| **Trần Quang Diệu** *(từ Ch.3)* | Đại Đô Đốc (Paladin) | Khinh Kỵ | **Thiết Kỵ Xung Phong** *(Thương/Kiếm)* | Thiết Giáp Tướng Quân | **Thiếu Phó Đại Tướng** |
+| **Ngô Thì Nhậm** *(từ Ch.7)* | Quân Sư Bắc Hà (Grand Strategist) | Mưu Sĩ | **Đại Quân Sư** *(Binh Thư; giữ Kế Sách Tam Điệp)* | Tế Tửu Quốc Tử Giám | **Binh Bộ Thượng Thư** |
+| **Võ Văn Dũng & Nguyễn Văn Tuyết** *(từ Ch.4)* | Biệt Kích (Twin Assassins) | Kiếm Sĩ | **Kiếm Thánh / Đao Vương** *(Đại Đao)* | Du Kỵ Cung Thủ | **Đại Đô Đốc Tây Sơn** |
 
 ---
 

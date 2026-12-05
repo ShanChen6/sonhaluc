@@ -14,7 +14,7 @@
 | 9 | Đào Duy Từ | Nguyễn Hoàng, Nguyễn Hữu Cảnh |
 | 10 | Quang Trung | Quang Trung |
 
-Nhân vật cũng lệch: ví dụ Phần 1 của cây thăng cấp có Đỗ Cảnh Thạc (quân sư) và Kiều Công Hãn, còn GDD có Đinh Công Trứ, Dương Như Ngọc, Nguyễn Tất Tố. **Cách hiểu đang dùng:** GDD 10 phần quyết định phần, chương và đội hình; bảng nhân vật của cây thăng cấp chỉ dùng cho binh chủng của nhân vật có mặt trong GDD. Hệ thống nhánh và bậc (mục 1, 2, 4 của cây thăng cấp) dùng chung.
+Nhân vật cũng lệch: ví dụ Phần 1 của cây thăng cấp có Đỗ Cảnh Thạc (quân sư) và Kiều Công Hãn, còn GDD có Đinh Công Trứ, Dương Như Ngọc, Nguyễn Tất Tố. **Đã sửa (Shan, 05/12/2026):** mục 3 của cây thăng cấp viết lại theo GDD 10 phần. Trước đó: GDD 10 phần quyết định phần, chương và đội hình; bảng nhân vật của cây thăng cấp chỉ dùng cho binh chủng của nhân vật có mặt trong GDD. Hệ thống nhánh và bậc (mục 1, 2, 4 của cây thăng cấp) dùng chung.
 
 ## 2. Chỗ lệch với lịch sử (quy tắc hiện hành: nhân vật lịch sử đúng thời, đúng phe, đúng trận; truyền thuyết thì ghi rõ)
 
