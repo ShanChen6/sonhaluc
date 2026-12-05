@@ -117,7 +117,7 @@
 1. **Lê Hoàn (Lord):** *Nhiếp Chính Phó Vương* -> *Lê Đại Hành Hoàng Đế*. ✎ Có mặt từ Phần 2 (Di sản nhân vật, không kế thừa chỉ số). Kỹ năng: *Phá Trận Chi Lăng* (xuyên 50% giáp và gây *Hoảng loạn*).
 2. **Dương Vân Nga (Buffer):** *Hoàng Thái Hậu*. Kỹ năng: *Trao Long Bào* (hồi 25% HP cho Lê Hoàn mỗi lượt), *Hiệu Triệu Giang Sơn* (+1 Movement toàn quân).
 3. **Phạm Cự Lạng (Paladin):** *Đại Tướng Quân*. Kỹ năng: *Đồng Lòng Tôn Vương*.
-4. **Hồng Hiến (Sage):** *Quân sư, người Bắc triều thông kinh sử*; cùng khuyên Lê Hoàn lên ngôi, năm 980 được phong Thái sư (Toàn thư). Kỹ năng: *Thiên Văn Bói Quẻ* (nhìn trước hướng gió/bão 2 lượt, cơ chế của game). ✎ Chỉ có mặt tới Chương 3 (năm 980); năm mất cần đối chiếu.
+4. **Hồng Hiến (Sage):** *Quân sư, người Bắc triều thông kinh sử*; cùng khuyên Lê Hoàn lên ngôi, năm 980 được phong Thái sư (Toàn thư). Kỹ năng: *Thiên Văn Bói Quẻ* (nhìn trước hướng gió/bão 2 lượt, cơ chế của game). ✎ Chỉ có mặt tới Chương 3 (năm 980) theo lựa chọn đội hình; Toàn thư chép ông mất năm 988.
 5. **Ngô Tử Canh & Từ Mục (Twin Rogues):** *Bộ đôi Sứ giả*. Kỹ năng: *Cải Trang* (cải trang thành lính địch trong 2 lượt). ✎ Chỉ xuất hiện từ Chương 8 (năm 982, bị Chiêm giữ); người trá hàng ở Lạng Sơn năm 981 là lính không tên.
 6. ✎ **Lý Công Uẩn (Est – Gia nhập Chương 11):** *Cấm quân trẻ* (về sau là *Điện Tiền Chỉ Huy Sứ*). Tăng trưởng chỉ số cao nhất game, chuyển tiếp sang Phần 4. *(Ông sinh năm 974, nên không thể gia nhập năm 982; năm 1001 ông 27 tuổi. Việc theo Lê Hoàn dẹp Cử Long là suy diễn.)*
 
