@@ -5,8 +5,11 @@ import { emptyProgress, type Progress } from "@/core/progress/campaign";
 import type { Difficulty } from "@/core/types";
 
 export const SAVE_KEY = "sonhaluc.save";
-/** v1 (M2): tên + chương đã thắng. v2 (M3): thêm độ khó từng phần và tiến trình đội hình/Support. */
-export const SAVE_VERSION = 2;
+/**
+ * v1 (M2): tên + chương đã thắng. v2 (M3): thêm độ khó từng phần và tiến trình đội hình/Support.
+ * v3: tiến trình tách theo phần (chiến dịch độc lập, decisions.md 05/12/2026).
+ */
+export const SAVE_VERSION = 3;
 
 export interface ChapterRecord {
   /** Số lượt ít nhất khi thắng. */
@@ -21,7 +24,22 @@ export interface SaveData {
   cleared: Record<string, ChapterRecord>;
   /** Độ khó chọn khi bắt đầu mỗi phần, theo số phần. */
   difficulty: Record<string, Difficulty>;
-  progress: Progress;
+  /** Tiến trình đội hình, Support, kho của từng phần, theo số phần. Mỗi phần là một chiến dịch độc lập. */
+  campaigns: Record<string, Progress>;
+}
+
+/** Tiến trình của một phần (rỗng nếu chưa chơi). */
+export const campaignOf = (s: SaveData, part: number): Progress => s.campaigns[String(part)] ?? emptyProgress();
+
+export const withCampaign = (s: SaveData, part: number, progress: Progress): SaveData => ({ ...s, campaigns: { ...s.campaigns, [String(part)]: progress } });
+
+function cleanProgress(raw: unknown): Progress {
+  const progress = (typeof raw === "object" && raw ? raw : {}) as Partial<Progress>;
+  return {
+    roster: progress.roster ?? {},
+    supports: progress.supports ?? {},
+    inventory: { convoy: progress.inventory?.convoy ?? [], materials: progress.inventory?.materials ?? 0, ...(progress.inventory?.items ? { items: progress.inventory.items } : {}) },
+  };
 }
 
 const DIFFICULTIES: readonly Difficulty[] = ["easy", "normal", "hard"];
@@ -52,26 +70,28 @@ export function parseSave(text: string | null): SaveData | null {
     const d = JSON.parse(text) as Record<string, unknown>;
     if (typeof d.playerName !== "string" || typeof d.cleared !== "object" || d.cleared === null) return null;
     const base = { version: SAVE_VERSION as typeof SAVE_VERSION, playerName: d.playerName, cleared: renameCleared(d.cleared as SaveData["cleared"]) };
-    if (d.version === 1) return { ...base, difficulty: {}, progress: emptyProgress() };
-    if (d.version !== SAVE_VERSION) return null;
+    if (d.version === 1) return { ...base, difficulty: {}, campaigns: {} };
+    if (d.version !== 2 && d.version !== SAVE_VERSION) return null;
     const diff = (typeof d.difficulty === "object" && d.difficulty ? d.difficulty : {}) as Record<string, unknown>;
-    const progress = d.progress as Partial<Progress> | undefined;
-    return {
-      ...base,
-      difficulty: Object.fromEntries(Object.entries(diff).filter((e): e is [string, Difficulty] => DIFFICULTIES.includes(e[1] as Difficulty))),
-      progress: {
-        roster: progress?.roster ?? {},
-        supports: progress?.supports ?? {},
-        inventory: { convoy: progress?.inventory?.convoy ?? [], materials: progress?.inventory?.materials ?? 0, ...(progress?.inventory?.items ? { items: progress.inventory.items } : {}) },
-      },
-    };
+    const difficulty = Object.fromEntries(Object.entries(diff).filter((e): e is [string, Difficulty] => DIFFICULTIES.includes(e[1] as Difficulty)));
+    let campaigns: SaveData["campaigns"];
+    if (d.version === 2) {
+      // Bản v2 có một tiến trình chung: chép sang mọi phần đã chơi (đơn vị phần khác bị bỏ qua khi nạp).
+      const shared = cleanProgress(d.progress);
+      const played = [...new Set(Object.keys(base.cleared).map((id) => /^p(\d+)-/.exec(id)?.[1]).filter((x): x is string => !!x))];
+      campaigns = Object.fromEntries((played.length ? played : ["1"]).map((p) => [p, shared]));
+    } else {
+      const raw = (typeof d.campaigns === "object" && d.campaigns ? d.campaigns : {}) as Record<string, unknown>;
+      campaigns = Object.fromEntries(Object.entries(raw).filter(([k]) => /^\d+$/.test(k)).map(([k, v]) => [k, cleanProgress(v)]));
+    }
+    return { ...base, difficulty, campaigns };
   } catch {
     return null;
   }
 }
 
 export function newSave(playerName: string): SaveData {
-  return { version: SAVE_VERSION, playerName, cleared: {}, difficulty: {}, progress: emptyProgress() };
+  return { version: SAVE_VERSION, playerName, cleared: {}, difficulty: {}, campaigns: {} };
 }
 
 /** Ghi nhận một lần thắng chương. */

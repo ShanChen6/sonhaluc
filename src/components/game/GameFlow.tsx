@@ -12,6 +12,7 @@ import Dialogue from "@/components/story/Dialogue";
 import {
   applyPromotion,
   availableConversations,
+  chronicleExpBonus,
   equip,
   rankUp,
   repair,
@@ -23,13 +24,14 @@ import {
 } from "@/core/progress/campaign";
 import { PROMOTION_ITEMS, promotedStats, promotionTargets } from "@/core/progress/classes";
 import type { Difficulty } from "@/core/types";
-import { benchFor, canStandAt, chaptersOf, chapterUnlocked, CHAPTERS, classById, classIdOf, partInfo, PARTS, partUnlocked, fixedWeaponIds, LIBRARY, loadChapter, openSlots, placementUnitId, rewardsFor, sceneById, sceneIds, supportPair, SUPPORTS, unitDef } from "@/data/chapters";
+import { benchFor, canStandAt, chaptersOf, chapterUnlocked, CHAPTERS, classById, classIdOf, partInfo, PARTS, partSealed, partUnlocked, sealsBesides, fixedWeaponIds, LIBRARY, loadChapter, openSlots, placementUnitId, rewardsFor, sceneById, sceneIds, supportPair, SUPPORTS, unitDef } from "@/data/chapters";
 import { RULESET, weapon } from "@/data/rules";
 import type { StoryScene } from "@/data/schema";
-import { clearSave, cleanName, loadSave, NAME_MAX, newSave, recordClear, writeSave, type SaveData } from "@/lib/save";
+import { campaignOf, clearSave, cleanName, loadSave, NAME_MAX, newSave, recordClear, withCampaign, writeSave, type SaveData } from "@/lib/save";
 
 /** Phần mới nhất đã mở trong bản lưu. */
-const latestPart = (s: SaveData | null): number => (s ? Math.max(...PARTS.filter((p) => partUnlocked(p.part, s.cleared)).map((p) => p.part)) : 1);
+/** Phần chơi gần nhất: phần cao nhất đã thắng chương, chưa có thì Phần I. */
+const latestPart = (s: SaveData | null): number => Math.max(1, ...Object.keys(s?.cleared ?? {}).map((id) => Number(/^p(\d+)-/.exec(id)?.[1] ?? 1)).filter((p) => partUnlocked(p)));
 
 type Screen =
   | { k: "loading" }
@@ -88,7 +90,7 @@ export default function GameFlow() {
     setScreen(pre.some((x) => sceneById(x)) ? { k: "pre", id } : { k: "prep", id });
   };
 
-  const available = (n: number) => (save ? availableConversations(RULESET.rules, SUPPORTS[part] ?? [], save.progress, n) : []);
+  const available = (n: number) => (save ? availableConversations(RULESET.rules, SUPPORTS[part] ?? [], campaignOf(save, part), n) : []);
 
   switch (screen.k) {
     case "loading":
@@ -147,7 +149,7 @@ export default function GameFlow() {
     case "support": {
       const scene = supportScene(screen.ref);
       const done = () => {
-        update({ ...save!, progress: rankUp(save!.progress, screen.ref) });
+        update(withCampaign(save!, part, rankUp(campaignOf(save!, part), screen.ref)));
         setScreen(screen.back);
       };
       if (!scene) return <SkipTo onDone={() => setScreen(screen.back)} />;
@@ -155,8 +157,8 @@ export default function GameFlow() {
     }
     case "prep": {
       const def = chapter(screen.id);
-      const progress = save!.progress;
-      const loaded = loadChapter(screen.id, { progress, difficulty, deploy });
+      const progress = campaignOf(save!, def.part);
+      const loaded = loadChapter(screen.id, { progress, difficulty, deploy, cleared: save!.cleared });
       const players = loaded.initial().units.filter((u) => u.faction === "player" && !u.structure && !u.transient);
       const fixed = fixedWeaponIds(def);
       const cleared = new Set(Object.keys(save!.cleared));
@@ -170,7 +172,7 @@ export default function GameFlow() {
         const entry: RosterEntry = { unitId: ud.id, level: u.level ?? 1, exp: u.exp ?? 0, stats: { ...u.stats }, weapon: { weaponId: w.id, durability: fixed.has(id) ? w.durability : u.durability } };
         return { ...pr, roster: { ...pr.roster, [id]: entry } };
       };
-      const setProgress = (pr: Progress) => update({ ...save!, progress: pr });
+      const setProgress = (pr: Progress) => update(withCampaign(save!, def.part, pr));
       const rows: RosterRow[] = players.map((u) => {
         const ud = unitDef(unitIdOf(u.id));
         const cls = classById(classIdOf(progress, u.id, ud?.id));
@@ -273,7 +275,7 @@ export default function GameFlow() {
           onExit={() => setScreen({ k: "chapters" })}
           onFinish={(r, report) => {
             if (r.outcome !== "victory" || !report) return;
-            update({ ...recordClear(save!, screen.id, r.turns, r.achieved), progress: report.progress });
+            update(withCampaign(recordClear(save!, screen.id, r.turns, r.achieved), chapter(screen.id).part, report.progress));
             setScreen({ k: "report", id: screen.id, report });
           }}
         />
@@ -283,7 +285,7 @@ export default function GameFlow() {
       return (
         <Report
           report={screen.report}
-          progress={save!.progress}
+          progress={campaignOf(save!, chapter(screen.id).part)}
           available={available(chapter(screen.id).number)}
           newPage={LIBRARY.find((p) => p.chapterId === screen.id)}
           onView={(ref) => setScreen({ k: "support", ref, back: screen })}
@@ -312,8 +314,8 @@ function ChapterBattle({
   onExit: () => void;
 }) {
   // Nạp một lần khi vào trận; tiến trình đổi sau khi thắng không làm dựng lại trận đang mở.
-  const [loaded] = useState(() => loadChapter(id, { progress: save.progress, difficulty, deploy, expHeir }));
-  const startProgress = useMemo(() => save.progress, [loaded]); // eslint-disable-line react-hooks/exhaustive-deps
+  const [loaded] = useState(() => loadChapter(id, { progress: campaignOf(save, chapter(id).part), difficulty, deploy, expHeir, cleared: save.cleared }));
+  const startProgress = useMemo(() => campaignOf(save, loaded.def.part), [loaded]); // eslint-disable-line react-hooks/exhaustive-deps
   return (
     <BattleScreen
       setup={loaded.setup}
@@ -326,6 +328,7 @@ function ChapterBattle({
           r,
           r.outcome === "victory"
             ? settleVictory(RULESET.rules, startProgress, loaded.setup, loaded.initial(), r.state, {
+                legacy: loaded.legacy,
                 fixedWeapon: fixedWeaponIds(loaded.def),
                 unitIdOf: (uid) => startProgress.roster[uid]?.unitId ?? placementUnitId(loaded.def, uid),
                 rewards: rewardsFor(loaded.def, r.achieved),
@@ -435,7 +438,8 @@ function ChapterSelect({
   onBack: () => void;
 }) {
   const info = partInfo(part);
-  const parts = PARTS.filter((p) => partUnlocked(p.part, save.cleared));
+  const parts = PARTS.filter((p) => partUnlocked(p.part));
+  const bonus = chronicleExpBonus(RULESET.rules, sealsBesides(part, save.cleared));
   return (
     <main className="mx-auto flex min-h-dvh max-w-2xl flex-col gap-6 px-5 py-8">
       <header className="flex flex-wrap items-baseline justify-between gap-2">
@@ -446,6 +450,10 @@ function ChapterSelect({
           {save.playerName} · Độ khó {DIFFICULTY_LABEL[difficulty].name}
         </span>
       </header>
+      <p className="text-sm text-dam" data-testid="legacy">
+        Ấn Biên niên: {PARTS.filter((p) => partSealed(p.part, save.cleared)).length}/{PARTS.length}
+        {bonus > 0 ? ` · Di sản Biên niên: +${bonus}% EXP ở phần này` : ""}
+      </p>
       {parts.length > 1 && (
         <nav className="flex flex-wrap gap-2" aria-label="Phần">
           {parts.map((p) => (

@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { combatExp, gainExp } from "../../../src/core/progress/exp";
+import { chronicleExpBonus, legacyBoost } from "../../../src/core/progress/campaign";
+import { combatExp, gainExp, withExpBonus } from "../../../src/core/progress/exp";
 import { createRng } from "../../../src/core/rng";
 import { RULESET } from "../../../src/data/rules";
 import { baseStats, mkUnit } from "../../helpers/units";
@@ -41,4 +42,18 @@ test("gainExp: cùng seed cho cùng kết quả; cấp tối đa thì không lê
   const r = gainExp(R, top, 500, createRng(1));
   assert.equal(r.unit.level, R.progress.maxLevel);
   assert.equal(r.levelUps.length, 0);
+});
+
+test("Di sản Biên niên: +10% EXP mỗi ấn, trần 30%; Di sản nhân vật cộng vào chỉ số cao nhất", () => {
+  const rules = RULESET.rules;
+  assert.equal(chronicleExpBonus(rules, 0), 0);
+  assert.equal(chronicleExpBonus(rules, 2), 20);
+  assert.equal(chronicleExpBonus(rules, 9), 30);
+  assert.equal(withExpBonus(30, 20), 36);
+  assert.equal(withExpBonus(7), 7);
+  const s = baseStats({ atk: 9, def: 9 });
+  const b = legacyBoost(s, 1);
+  assert.equal(b.atk, s.atk + 1);
+  assert.equal(b.def, s.def);
+  assert.equal(b.hp, s.hp);
 });

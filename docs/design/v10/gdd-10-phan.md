@@ -1,6 +1,6 @@
 # TÀI LIỆU THIẾT KẾ GAME (GDD) – SỬ THI CHIẾN THUẬT VIỆT NAM (PHONG CÁCH FIRE EMBLEM)
 
-> **Nguồn sự thật cho phần, chương và nhân vật** từ 05/12/2026 (Shan gửi, thay cấu trúc 8 phần). Shan chốt: giữ khung 10 phần và tên chương, **sửa chỗ sai thời**, **ghi nhãn truyền thuyết/hư cấu** ([ra-soat.md](ra-soat.md)). Dòng có dấu ✎ là chỗ đã sửa so với bản Shan gửi. Nhãn *(vai trò: Jagen, Cain…)* chỉ là tên kiểu nhân vật trong thiết kế, không xuất hiện trong game. Công thức chiến đấu, tài nguyên và nhiệm vụ 4 tầng vẫn theo mục 2–3 của [GDD cũ](../game-design-document.md).
+> **Nguồn sự thật cho phần, chương và nhân vật** từ 05/12/2026 (Shan gửi, thay cấu trúc 8 phần). Shan chốt: giữ khung 10 phần và tên chương, **sửa chỗ sai thời**, **ghi nhãn truyền thuyết/hư cấu** ([ra-soat.md](ra-soat.md)). Dòng có dấu ✎ là chỗ đã sửa so với bản Shan gửi. Nhãn *(vai trò: Jagen, Cain…)* chỉ là tên kiểu nhân vật trong thiết kế, không xuất hiện trong game. Công thức chiến đấu, tài nguyên và nhiệm vụ 4 tầng vẫn theo mục 2–3 của [GDD cũ](../game-design-document.md). Mười phần là **chiến dịch độc lập**, chơi theo thứ tự nào cũng được; giữa các phần chỉ có **Di sản gián tiếp** ([di-san.md](di-san.md)).
 
 ## TỔNG QUAN DỰ ÁN
 * **Thể loại:** Chiến thuật theo lượt trên lưới ô vuông kết hợp Giải đố bản đồ (Tactical SRPG / Puzzle).
@@ -92,7 +92,7 @@
 4. **Lưu Cơ (Tactician):** *Mưu Sĩ* ✎ *(Toàn thư chép ông làm Đô hộ phủ sĩ sư năm 971; vai mưu sĩ là suy diễn)*. Kỹ năng *Bày Binh Bố Trận* (đặt chướng ngại vật hoặc phá bẫy địch).
 5. **Trịnh Tú (Assassin):** *Trinh Sát*. Kỹ năng *Ẩn Thân* trong rừng/núi đá, mở khóa rương/cổng.
 6. **Phạm Bạch Hổ (Recruit – Chương 4):** *Mãnh Tướng Kỵ Binh*. Kỹ năng *Mãnh Hổ Hạ Sơn*.
-7. **Lê Hoàn (Mid-game Powerhouse – Chương 8):** *Thập Đạo Tướng Quân*. Kế thừa chỉ số sang Phần 3.
+7. **Lê Hoàn (Mid-game Powerhouse – Chương 8):** *Thập Đạo Tướng Quân*. ✎ Sang Phần 3 bắt đầu lại từ mức cân bằng của Phần 3; chỉ nhận Di sản nhân vật ([di-san.md](di-san.md)).
 
 ### II. Danh Sách 11 Chương
 | Chương | Tên màn chơi | Mục tiêu chính | Cơ chế Giải đố & Chiến thuật | Nhiệm vụ phụ |
@@ -114,7 +114,7 @@
 ## PHẦN 3: PHÁ TỐNG BÌNH CHIÊM – LÊ HOÀN (979 – 1005) | 11 CHƯƠNG
 
 ### I. Nhân Vật Chủ Chốt
-1. **Lê Hoàn (Lord):** *Nhiếp Chính Phó Vương* -> *Lê Đại Hành Hoàng Đế*. Kế thừa từ Phần 2. Kỹ năng: *Phá Trận Chi Lăng* (xuyên 50% giáp và gây *Hoảng loạn*).
+1. **Lê Hoàn (Lord):** *Nhiếp Chính Phó Vương* -> *Lê Đại Hành Hoàng Đế*. ✎ Có mặt từ Phần 2 (Di sản nhân vật, không kế thừa chỉ số). Kỹ năng: *Phá Trận Chi Lăng* (xuyên 50% giáp và gây *Hoảng loạn*).
 2. **Dương Vân Nga (Buffer):** *Hoàng Thái Hậu*. Kỹ năng: *Trao Long Bào* (hồi 25% HP cho Lê Hoàn mỗi lượt), *Hiệu Triệu Giang Sơn* (+1 Movement toàn quân).
 3. **Phạm Cự Lạng (Paladin):** *Đại Tướng Quân*. Kỹ năng: *Đồng Lòng Tôn Vương*.
 4. **Hồng Hiến (Sage):** *Quốc Sư*. Kỹ năng: *Thiên Văn Bói Quẻ* (nhìn trước hướng gió/bão 2 lượt). ✎ Chỉ có mặt tới Chương 3 (năm 980); Toàn thư chép ông mất năm ấy *(cần đối chiếu)*.
@@ -141,7 +141,7 @@
 ## PHẦN 4: CHIẾU DỜI ĐÔ KHAI SÁNG – LÝ CÔNG UẨN (1005 – 1028) | 10 CHƯƠNG
 
 ### I. Nhân Vật Chủ Chốt
-1. **Lý Công Uẩn (Lord):** *Điện Tiền Chỉ Huy Sứ* -> *Lý Thái Tổ Hoàng Đế*. Kế thừa từ Phần 3. Kỹ năng: *Thiên Đô Chiếu* (+2 Movement và miễn nhiễm địa hình xấu toàn đội trong 1 lượt).
+1. **Lý Công Uẩn (Lord):** *Điện Tiền Chỉ Huy Sứ* -> *Lý Thái Tổ Hoàng Đế*. ✎ Có mặt từ Phần 3 (Di sản nhân vật, không kế thừa chỉ số). Kỹ năng: *Thiên Đô Chiếu* (+2 Movement và miễn nhiễm địa hình xấu toàn đội trong 1 lượt).
 2. **Thiền Sư Vạn Hạnh (Sage):** *Quốc Sư*. Kỹ năng: *Sấm Ký Tiên Tri* (mở tầm nhìn xuyên sương mù bán kính 4 ô, báo trước viện binh địch).
 3. **Đào Cam Mộc (Tactician/Bard):** *Thái Sư*. Kỹ năng: *Biện Sĩ Thuyết Khách* (giảm -20% phòng thủ/sĩ khí địch và thuyết phục từ xa 2 ô).
 4. **Lê Phụng Hiểu (Berserker/Hero):** *Võ Vệ Tướng Quân*. Kỹ năng: *Thần Lực Băng Sơn* (+50% STR khi đánh địch có giáp cao hơn).
@@ -254,7 +254,7 @@
 1. **Lê Lợi (Lord):** *Bình Định Vương* -> *Lê Thái Tổ Hoàng Đế*. Vũ khí: Kiếm Thuận Thiên & Thương. Kỹ năng: *Chí Lớn Lam Sơn*, *Thuận Thiên Kiếm Khí* (xuyên 50% giáp).
 2. **Nguyễn Trãi (Grand Tactician):** *Tuyên Phụng Đại Phu*. Kỹ năng: *Tâm Công* (gửi thư chiêu hàng tướng giữ thành dưới 60% HP mà không cần giao chiến), *Bình Ngô Sách*.
 3. **Lê Lai (Jagen):** *Tướng Hộ Vệ*. Hấp thụ 100% sát thương thay Lê Lợi khi đứng cạnh; nhân vật chính màn *Lê Lai cứu chúa*.
-4. **Trần Nguyên Hãn (Legacy Paladin – Gia nhập Chương 4):** Kế thừa từ Phần 7. Kỹ năng: *Hào Khí Đông A Phục Sinh*.
+4. **Trần Nguyên Hãn (Legacy Paladin – Gia nhập Chương 4):** ✎ Có mặt từ Phần 7 (Di sản nhân vật, không kế thừa chỉ số). Kỹ năng: *Hào Khí Đông A Phục Sinh*.
 5. **Nguyễn Xí (Berserker):** *Tướng Cảm Tử*. Kỹ năng: *Đột Kích Thần Tốc* (+2 Movement trong rừng/đêm tối).
 6. **Đinh Lễ & Lý Triện (Twin Vanguards):** Bộ đôi lập công ở Tốt Động – Chúc Động, đòn đánh phối hợp thứ hai chắc chắn chí mạng.
 7. **Phạm Văn Xảo (Sniper):** *Tướng Chặn Viện*. Kỹ năng: *Bắn Chặn Sơn Cước* (khóa chân địch trên núi).

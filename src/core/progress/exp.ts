@@ -48,3 +48,6 @@ export function gainExp(rules: Rules, unit: UnitState, amount: number, rng: Rng)
   if (level >= p.maxLevel) exp = 0;
   return { unit: { ...unit, level, exp, stats, hp }, levelUps };
 }
+
+/** Cộng % EXP của Di sản Biên niên (làm tròn xuống). */
+export const withExpBonus = (amount: number, bonus = 0): number => Math.floor((amount * (100 + bonus)) / 100);

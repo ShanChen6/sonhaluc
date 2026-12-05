@@ -74,15 +74,17 @@ async function seedCleared(page: Page, name: string, n: number, difficulty = "no
 }
 
 
-test("thắng hết Phần I thì mở Phần II Đinh Bộ Lĩnh: chọn độ khó, vào Chương 1 có bãi lau", async ({ page }) => {
-  const cleared = Object.fromEntries(Array.from({ length: 12 }, (_, i) => [`p1-ch${String(i + 1).padStart(2, "0")}`, { bestTurns: 9, achieved: ["main"] }]));
-  const save = { version: 2, playerName: "Minh", cleared, difficulty: { "1": "normal" }, progress: { roster: {}, supports: {}, inventory: { convoy: [], materials: 0 } } };
+test("chiến dịch độc lập: chưa thắng chương nào vẫn nhảy thẳng sang Phần II, chọn độ khó, vào Chương 1 có bãi lau", async ({ page }) => {
+  const save = { version: 3, playerName: "Minh", cleared: {}, difficulty: { "1": "normal" }, campaigns: {} };
   await page.addInitScript((s) => window.localStorage.setItem("sonhaluc.save", s), JSON.stringify(save));
   await page.goto("/game");
   await page.getByRole("button", { name: "Tiếp tục (Minh)" }).click();
-  await expect(page.getByRole("heading", { name: "Phần II · Đinh Bộ Lĩnh" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Phần I · Ngô Quyền" })).toBeVisible();
+  await expect(page.getByTestId("legacy")).toContainText("Ấn Biên niên: 0/3");
+  await page.getByTestId("part-2").click();
   await page.getByRole("button", { name: /^Khó/ }).click();
-  await expect(page.getByTestId("part-1")).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Phần II · Đinh Bộ Lĩnh" })).toBeVisible();
+  await expect(page.getByTestId("part-3")).toBeVisible();
   await expect(page.getByTestId("chapter-p2-ch01")).toBeEnabled();
   await expect(page.getByTestId("chapter-p2-ch02")).toBeDisabled();
   await page.getByTestId("chapter-p2-ch01").click();

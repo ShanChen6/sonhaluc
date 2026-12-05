@@ -6,7 +6,7 @@ import { tideAt, tilesFor, type Tide, type TideRule } from "../environment/tide"
 import { manhattan, posKey, terrainAt, type Pos } from "../grid/grid";
 import { inRange, pathTo, reachable } from "../grid/pathfinding";
 import { evaluate, inArea, type Condition } from "../objectives/objectives";
-import { combatExp, gainExp, type StatGains } from "../progress/exp";
+import { combatExp, gainExp, withExpBonus, type StatGains } from "../progress/exp";
 import { pairId, supportBonus, type SupportLink } from "../progress/support";
 import { has, isShielded, SKILL, SKILL_NUM, skillDamageBonus, skillReduction, supplyRelief, turnStartMorale, type SkillView } from "../skills/skills";
 import { applyMorale, supplyCost, tickSupply, upkeepOf } from "../resources/resources";
@@ -48,6 +48,8 @@ export interface BattleSetup {
   fire?: FireRule;
   /** Người nhận EXP phụ: EXP mà quân đồng hành (`transient`, không ở lại đội hình) kiếm được trong trận chuyển cho đơn vị này. */
   expHeir?: string;
+  /** Di sản Biên niên: % EXP cộng thêm cho phe ta (0 nếu thiếu). */
+  expBonus?: number;
 }
 
 export type Wind = "n" | "s" | "e" | "w";
@@ -810,7 +812,7 @@ export function applyCommand(setup: BattleSetup, prev: BattleState, cmd: Command
       ] as const) {
         if (me.faction !== "player" || me.hp <= 0 || me.surrendered) continue;
         const hit = result.strikes.some((st) => st.by === by && st.hit);
-        const amount = combatExp(setup.set.rules, me, foe, { hit, killed: downed.has(foe.id) });
+        const amount = withExpBonus(combatExp(setup.set.rules, me, foe, { hit, killed: downed.has(foe.id) }), setup.expBonus);
         // Quân đồng hành không ở lại đội hình: EXP chuyển cho người nhận EXP phụ đã chọn ở màn chuẩn bị.
         const heir = me.transient && setup.expHeir ? s.units.find((x) => x.id === setup.expHeir && x.faction === "player" && !x.transient && x.hp > 0 && !x.gone) : undefined;
         const who = heir ?? me;

@@ -12,4 +12,5 @@
 | 7 | Tên miền và đường dẫn trong ShanVerse (nhúng iframe như Cờ Lau?) | Trước bản chơi thử công khai (M2) | Deploy riêng trên Vercel, ShanVerse nhúng màn chơi thử |
 | 8 | Giới hạn kích thước bản đồ và ngân sách hiệu năng trên điện thoại tầm trung | M2 | Đo ở màn mẫu Bạch Đằng |
 | 10 | Cấu trúc phần theo nhân vật chính (đã chốt: chơi lần lượt, không chọn nhân vật): phần Ngô Quyền dừng ở năm 944 và giai đoạn loạn nhà Ngô chuyển sang phần Đinh Bộ Lĩnh; số chương mỗi phần linh hoạt; chia thời Trần theo Trần Thái Tông (1258) và Trần Quốc Tuấn (1285, 1288) | Trước khi chia lại Phần I, II trong code | Mở lần lượt; số chương theo lượng trận sử chép, không ép 12 |
+| 11 | Con số và danh sách thưởng của Di sản gián tiếp: +10% EXP mỗi Ấn Biên niên (trần 30%), +1 chỉ số cho nhân vật đi qua hai phần; có thêm thưởng nào khác (trang Thư viện, tranh, vật liệu đầu phần) | M6 (cân bằng) | Theo [di-san.md](../design/v10/di-san.md); giữ thưởng nhỏ để phần nào cũng thắng được khi chơi trước |
 | 9 | Nguồn ngoài nhà Nguyễn để cân lại góc nhìn Phần VII (*Cương mục*, *Tây Sơn thuật lược*) | M5 | Bổ sung khi Shan có tài liệu |

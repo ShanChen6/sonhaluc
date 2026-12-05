@@ -46,7 +46,7 @@ import libraryP3 from "../../content/library/part-3.json";
 import classesP1 from "../../content/classes/part-1.json";
 import classesP2 from "../../content/classes/part-2.json";
 import type { ClassDef } from "../core/progress/classes";
-import { applyRoster, emptyProgress, linksFor, type Progress } from "../core/progress/campaign";
+import { applyRoster, chronicleExpBonus, emptyProgress, legacyBoost, linksFor, type Progress } from "../core/progress/campaign";
 import type { Difficulty } from "../core/types";
 import { RULESET, weapon } from "./rules";
 import { chapterSchema, classFileSchema, libraryFileSchema, storyFileSchema, supportFileSchema, unitFileSchema, type ChapterDef, type LibraryPage, type StoryScene, type SupportPairDef, type UnitDef } from "./schema";
@@ -75,19 +75,37 @@ export const PARTS: PartInfo[] = [
 export const partInfo = (part: number): PartInfo => PARTS.find((p) => p.part === part)!;
 export const chaptersOf = (part: number): ChapterDef[] => CHAPTERS.filter((c) => c.part === part);
 
-/** Phần mở khi đã thắng chương cuối đã có của phần trước (Phần I luôn mở). */
-export function partUnlocked(part: number, cleared: Readonly<Record<string, unknown>>): boolean {
-  if (part === 1) return true;
-  const prev = chaptersOf(part - 1);
-  return prev.length > 0 && chaptersOf(part).length > 0 && prev.at(-1)!.id in cleared;
+/** Mười phần là chiến dịch độc lập: phần nào đã có chương thì mở ngay, chơi theo thứ tự nào cũng được. */
+export function partUnlocked(part: number): boolean {
+  return chaptersOf(part).length > 0;
 }
 
-/** Chương mở theo thứ tự: chương đầu luôn mở; chương khác mở khi chương liền trước đã thắng (hoặc chính nó đã thắng). */
+/** Chương mở theo thứ tự trong phần: chương đầu mỗi phần luôn mở; chương khác mở khi chương liền trước cùng phần đã thắng. */
 export function chapterUnlocked(id: string, cleared: Readonly<Record<string, unknown>>): boolean {
-  const i = CHAPTERS.findIndex((c) => c.id === id);
-  if (i < 0) return false;
-  return i === 0 || id in cleared || CHAPTERS[i - 1]!.id in cleared;
+  const c = CHAPTERS.find((x) => x.id === id);
+  if (!c) return false;
+  const list = chaptersOf(c.part);
+  const i = list.indexOf(c);
+  return i === 0 || id in cleared || list[i - 1]!.id in cleared;
 }
+
+/** Ấn Biên niên: phần đã thắng chương cuối (của các chương đã có). */
+export function partSealed(part: number, cleared: Readonly<Record<string, unknown>>): boolean {
+  const list = chaptersOf(part);
+  return list.length > 0 && list.at(-1)!.id in cleared;
+}
+
+/** Số Ấn Biên niên của các phần khác `part`. */
+export const sealsBesides = (part: number, cleared: Readonly<Record<string, unknown>>): number => PARTS.filter((p) => p.part !== part && partSealed(p.part, cleared)).length;
+
+/** Di sản nhân vật: nhân vật có mặt ở một phần trước và phần ấy đã có Ấn Biên niên. */
+export function hasLegacy(unitId: string, part: number, cleared: Readonly<Record<string, unknown>>): boolean {
+  const d = unitDef(unitId);
+  if (!d || d.transient || d.structure) return false;
+  const parts = new Set([d.part, ...(d.chapters ?? []).map((id) => Number(/^p(\d+)-/.exec(id)![1]))]);
+  return [...parts].some((p) => p < part && partSealed(p, cleared));
+}
+
 export const STORY: StoryScene[] = [storyP1, storyP2, storyP3].flatMap((f) => storyFileSchema.parse(f).scenes);
 /** Cặp Support theo phần. */
 export const SUPPORTS: Record<number, SupportPairDef[]> = { 1: supportFileSchema.parse(supportP1).pairs, 2: supportFileSchema.parse(supportP2).pairs, 3: supportFileSchema.parse(supportP3).pairs };
@@ -190,6 +208,8 @@ export interface LoadedChapter {
   setup: BattleSetup;
   objectives: Objectives;
   initial: () => BattleState;
+  /** Đơn vị phe ta nhận Di sản nhân vật lần đầu trong trận này (ghi vào đội hình khi thắng). */
+  legacy: Set<string>;
 }
 
 export interface LoadOptions {
@@ -199,6 +219,8 @@ export interface LoadOptions {
   deploy?: Record<string, string>;
   /** Người nhận EXP phụ từ quân đồng hành (id đơn vị phe ta). */
   expHeir?: string;
+  /** Chương đã thắng (mọi phần), để tính Di sản. */
+  cleared?: Readonly<Record<string, unknown>>;
 }
 
 /** Ô đặt quân phe ta mà người chơi được đổi người. */
@@ -259,24 +281,35 @@ export function loadChapter(id: string, opts: LoadOptions = {}): LoadedChapter {
     ...(def.fire ? { fire: def.fire } : {}),
     ...(opts.expHeir ? { expHeir: opts.expHeir } : {}),
   };
+  const cleared = opts.cleared ?? {};
+  const expBonus = chronicleExpBonus(RULESET.rules, sealsBesides(def.part, cleared));
+  if (expBonus > 0) setup.expBonus = expBonus;
   const placements = def.player.map((p) => {
     const key = opts.deploy?.[p.id];
     const r = key ? progress.roster[key] : undefined;
     if (!key || !r?.unitId || def.deployment.forced.includes(p.id) || !canStandAt(def, p, r.unitId)) return p;
     return { id: key, unitId: r.unitId, at: p.at };
   });
+  const legacy = new Set<string>();
   const players = applyRoster(
     placements.map((p) => instantiate(p, "player", areas, def.practice)),
     progress.roster,
     weapon,
     fixedWeaponIds(def),
-  );
+  ).map((u) => {
+    const uid = progress.roster[u.id]?.unitId ?? placementUnitId(def, u.id);
+    if (u.transient || u.structure || progress.roster[u.id]?.legacy || !uid || !hasLegacy(uid, def.part, cleared)) return u;
+    legacy.add(u.id);
+    const stats = legacyBoost(u.stats, RULESET.rules.progress.legacyStat);
+    return { ...u, stats, hp: stats.hp };
+  });
   setup.supports = linksFor(SUPPORTS[def.part] ?? [], progress, players.map((u) => u.id));
   const units = [...players, ...def.enemies.map((p) => instantiate(p, "enemy", areas, def.practice))];
   return {
     def,
     setup,
     objectives: def.objectives,
+    legacy,
     initial: () => createBattle(units, { seed: def.seed, morale: def.startingMorale, playerSupply: def.startingSupply }, setup),
   };
 }

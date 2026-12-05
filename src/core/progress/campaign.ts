@@ -3,7 +3,7 @@
 
 import type { BattleSetup, BattleState } from "../turn/battle";
 import type { Rules, Stats, SupportRank, UnitState, WeaponDef } from "../types";
-import { gainExp, type StatGains } from "./exp";
+import { gainExp, withExpBonus, type StatGains } from "./exp";
 import { nextRankReady, type SupportLink } from "./support";
 import { createRng } from "../rng";
 
@@ -22,6 +22,8 @@ export interface RosterEntry {
   classId?: string;
   /** Vũ khí đang cầm, mang theo Độ bền giữa các chương. */
   weapon?: WeaponItem;
+  /** Đã nhận Di sản nhân vật trong phần này (chỉ cộng một lần). */
+  legacy?: boolean;
 }
 
 export interface Inventory {
@@ -110,14 +112,14 @@ export function settleVictory(
   setup: BattleSetup,
   initial: BattleState,
   final: BattleState,
-  opts: { fixedWeapon?: ReadonlySet<string>; unitIdOf?: (id: string) => string | undefined; rewards?: Reward[]; weaponOf?: (id: string) => WeaponDef } = {},
+  opts: { legacy?: ReadonlySet<string>; fixedWeapon?: ReadonlySet<string>; unitIdOf?: (id: string) => string | undefined; rewards?: Reward[]; weaponOf?: (id: string) => WeaponDef } = {},
 ): VictoryReport {
   const rng = createRng(final.rngState ^ 0x5a17);
   const roster = { ...progress.roster };
   const units: UnitReport[] = [];
   for (const u of final.units.filter((x) => x.faction === "player" && !x.structure && !x.transient)) {
     const start = initial.units.find((x) => x.id === u.id);
-    const clearExp = rules.progress.expChapterClear;
+    const clearExp = withExpBonus(rules.progress.expChapterClear, setup.expBonus);
     const r = gainExp(rules, u, clearExp, rng);
     const prev = progress.roster[u.id];
     const keepWeapon = opts.fixedWeapon?.has(u.id);
@@ -128,6 +130,7 @@ export function settleVictory(
       exp: r.unit.exp ?? 0,
       stats: { ...r.unit.stats },
       weapon: keepWeapon ? prev?.weapon : { weaponId: u.weapon.id, durability: u.durability },
+      ...(prev?.legacy || opts.legacy?.has(u.id) ? { legacy: true } : {}),
     };
     units.push({ unitId: u.id, name: u.name, levelBefore: start?.level ?? 1, level: r.unit.level ?? 1, exp: r.unit.exp ?? 0, clearExp, levelUps: r.levelUps });
   }
@@ -224,3 +227,13 @@ export function rankUp(progress: Progress, ref: ConversationRef): Progress {
   const prev = progress.supports[ref.pairId] ?? { points: 0, rank: null };
   return { ...progress, supports: { ...progress.supports, [ref.pairId]: { ...prev, rank: ref.rank } } };
 }
+
+/** Di sản nhân vật: cộng `amount` vào chỉ số chiến đấu cao nhất (không tính HP, Di chuyển; hòa thì lấy chỉ số đứng trước). */
+export function legacyBoost(stats: Stats, amount: number): Stats {
+  const keys = ["atk", "def", "res", "dex", "spd", "lck"] as const;
+  const top = keys.reduce((a, k) => (stats[k] > stats[a] ? k : a), keys[0]);
+  return { ...stats, [top]: stats[top] + amount };
+}
+
+/** Di sản Biên niên: % EXP cộng thêm theo số Ấn Biên niên của các phần khác. */
+export const chronicleExpBonus = (rules: Rules, seals: number): number => Math.min(rules.progress.legacyExpMax, seals * rules.progress.legacyExpPerSeal);

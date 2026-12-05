@@ -94,7 +94,10 @@
     "expChapterClear": 20,
     "expMin": 1,
     "expMax": 100,
-    "repairCost": 1
+    "repairCost": 1,
+    "legacyExpPerSeal": 10,
+    "legacyExpMax": 30,
+    "legacyStat": 1
   },
   "support": {
     "$comment": "combat-spec.md mục Support. Số tạm.",

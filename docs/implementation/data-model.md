@@ -188,11 +188,11 @@ Mười chương còn lại của Phần I cần thêm các trường sau. Tất
 - **Chương** thêm `vision` (trận đêm: giao diện chỉ hiện quân địch trong bán kính này quanh quân ta; AI không bị ảnh hưởng).
 - **Điều kiện nhiệm vụ mới**: `turn-reached` (cầm cự đủ lượt), `area-reached` (quân ta bất kỳ tới vùng), `units-in-area` (mọi quân ta, hoặc danh sách, đang ở trong vùng), `counter-at-most`, `morale-min-at-least` (Sĩ khí thấp nhất cả trận), `supply-used-at-most`, `supply-extra-at-most` (tiêu hao vượt mức cơ bản do địa hình), `feat-at-least` (chiến tích: `attack`, `hit`, `kill`, `followup`, `hit-on:<địa hình>`), `adjacent-turns`, `adjacent`, `not`.
 - **Địa hình mới** (`content/terrain/terrain.json`): `rampart` (lũy đất, leo được), `citadel-wall` (tường thành, không qua được), `gate`, `gate-closed`, `cave`, `cave-sealed`, `cliff`, `ferry`, `dike`, `palace`.
-- **Mở chương**: theo thứ tự trong `CHAPTERS`; chương đầu luôn mở, chương sau mở khi chương liền trước đã thắng (`chapterUnlocked`). Bản lưu cũ đã thắng Ch.6 vẫn chơi lại được Ch.6.
+- **Mở chương**: theo thứ tự trong phần; chương đầu mỗi phần luôn mở, chương sau mở khi chương liền trước đã thắng (`chapterUnlocked`). Bản lưu cũ đã thắng Ch.6 vẫn chơi lại được Ch.6.
 
 ### Bổ sung ở Phần II
 
-- **Nhiều phần**: `PARTS` trong `src/data/chapters.ts` (tên, năm, nhân vật chính `hero` của phần). Chương đầu một phần mở khi đã thắng chương cuối phần trước; màn chuẩn bị chỉ cho đổi quân cùng phần.
+- **Nhiều phần**: `PARTS` trong `src/data/chapters.ts` (tên, năm, nhân vật chính `hero` của phần). Mọi phần có chương đều mở ngay (chiến dịch độc lập, xem mục bổ sung bên dưới); màn chuẩn bị chỉ cho đổi quân cùng phần.
 - **Đặt quân** thêm `onZeroHp: "surrender"` (về 0 HP thì sang phe ta với nửa HP, không nhận EXP, không vào đội sau trận; bộ đếm `surrender:<id>`). Điều kiện `defeat-unit` tính cả đơn vị đầu hàng.
 - **Hành vi AI** thêm `march`: đi về `goalArea`, không đánh ai, không rời bản đồ (dùng cho Hầu Nhân Bảo tiến vào nhận hàng).
 - **Hiệu ứng kịch bản** thêm `set-vision { value }` (đổi tầm nhìn giữa trận, `null` = hết đêm), `reveal { units }` (luôn thấy đơn vị này dù tối) và `remove { units, text? }` (đơn vị rời bản đồ theo kịch bản, tính là "rút").
@@ -207,6 +207,16 @@ Mười chương còn lại của Phần I cần thêm các trường sau. Tất
 - `UnitDef.chapters` nay là danh sách id chương (`"p2-ch03"`, `"p3-ch01"`…), để một nhân vật như Lê Hoàn vào đội ở cả hai phần. Không có `chapters` thì chỉ vào đội trong phần `part` của mình.
 - `dialogues.pre`/`post` của chương nhận một id hoặc một danh sách id, chiếu lần lượt (ví dụ trước Phần III Chương 2: `p3-ch02-yen` rồi `p3-ch02-pre`).
 - Bỏ `isAvatar`, `ClassDef.avatar`, `Progress.heirlooms`, `Progress.avatarClass`, kỹ năng `ghi-vao-su-sach` (lệnh `mark`). Tên người chơi chỉ dùng để đánh dấu bản lưu.
+
+### Bổ sung chiến dịch độc lập
+
+Theo [v10/di-san.md](../design/v10/di-san.md) (05/12/2026):
+
+- `SaveData.campaigns: Record<string, Progress>` thay `progress`: mỗi phần một `Progress` riêng (đội hình, Support, kho). `campaignOf(save, part)` và `withCampaign(save, part, progress)` ở `src/lib/save.ts`. Bản lưu lên **v3**; bản v2 chép tiến trình chung sang mọi phần đã có chương thắng.
+- `partUnlocked(part)`: phần có chương là mở. `chapterUnlocked` xét chương liền trước **trong cùng phần**.
+- `partSealed(part, cleared)`: Ấn Biên niên. `sealsBesides(part, cleared)` đếm ấn của phần khác; `chronicleExpBonus(rules, seals)` ra % EXP, gán vào `BattleSetup.expBonus` (áp cho EXP giao tranh và EXP hoàn thành chương qua `withExpBonus`).
+- `hasLegacy(unitId, part, cleared)`: UnitDef có mặt ở một phần trước (theo `part` và `chapters`) đã có ấn. `loadChapter` cộng `legacyBoost` (`rules.progress.legacyStat`) cho đơn vị chưa có `RosterEntry.legacy`, trả về `LoadedChapter.legacy`; `settleVictory(..., { legacy })` ghi `legacy: true` để không cộng lần hai.
+- Hằng số: `progress.legacyExpPerSeal`, `legacyExpMax`, `legacyStat` trong `content/rules/constants.json` (số tạm).
 
 ## Nhiệm vụ 4 tầng
 

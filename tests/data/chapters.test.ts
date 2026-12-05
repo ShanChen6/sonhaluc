@@ -5,7 +5,7 @@ import { posKey } from "../../src/core/grid/grid";
 import { reachable } from "../../src/core/grid/pathfinding";
 import type { Condition } from "../../src/core/objectives/objectives";
 import { applyCommand, type BattleState } from "../../src/core/turn/battle";
-import { benchFor, canStandAt, chapterById, CHAPTERS, loadChapter, openSlots, PARTS, rewardsFor, sceneById, sceneIds } from "../../src/data/chapters";
+import { benchFor, canStandAt, chapterById, chaptersOf, CHAPTERS, chapterUnlocked, hasLegacy, loadChapter, openSlots, PARTS, partSealed, partUnlocked, rewardsFor, sceneById, sceneIds, sealsBesides } from "../../src/data/chapters";
 
 test("mỗi chương nạp được, có người phải bảo vệ, không còn quân sư", () => {
   for (const c of CHAPTERS) {
@@ -136,4 +136,38 @@ test("Phần III Lê Hoàn: 7 chương, nhân vật chính có mặt và phải 
   const p3 = CHAPTERS.filter((c) => c.part === 3);
   assert.equal(p3.length, 7);
   for (const c of p3) assert.ok(loadChapter(c.id).initial().units.find((u) => u.id === "le-hoan")?.isProtected, `${c.id}: Lê Hoàn`);
+});
+
+test("chiến dịch độc lập: mọi phần có chương đều mở, chương đầu mỗi phần mở sẵn", () => {
+  for (const p of PARTS) {
+    assert.equal(partUnlocked(p.part), true);
+    assert.equal(chapterUnlocked(chaptersOf(p.part)[0]!.id, {}), true);
+    if (chaptersOf(p.part).length > 1) assert.equal(chapterUnlocked(chaptersOf(p.part)[1]!.id, {}), false);
+  }
+  assert.equal(partUnlocked(9), false);
+});
+
+test("Di sản: Ấn Biên niên của phần khác cộng % EXP, nhân vật đi trọn phần trước được cộng chỉ số một lần", () => {
+  const rec = { bestTurns: 1, achieved: [] };
+  const cleared = Object.fromEntries(chaptersOf(2).map((c) => [c.id, rec]));
+  assert.equal(partSealed(2, cleared), true);
+  assert.equal(sealsBesides(3, cleared), 1);
+  assert.equal(sealsBesides(2, cleared), 0);
+  assert.equal(hasLegacy("le-hoan", 3, cleared), true);
+  assert.equal(hasLegacy("le-hoan", 3, {}), false);
+  assert.equal(hasLegacy("le-hoan", 2, cleared), false);
+
+  const id = chaptersOf(3)[0]!.id;
+  const plain = loadChapter(id);
+  const boosted = loadChapter(id, { cleared });
+  assert.equal(boosted.setup.expBonus, 10);
+  assert.equal(plain.setup.expBonus, undefined);
+  const hero = (l: typeof plain) => l.initial().units.find((u) => u.id === "le-hoan")!;
+  const sum = (u: ReturnType<typeof hero>) => Object.values(u.stats).reduce((a, b) => a + b, 0);
+  assert.equal(sum(hero(boosted)) - sum(hero(plain)), 1);
+  assert.ok(boosted.legacy.has("le-hoan"));
+  // Đã nhận rồi thì không cộng lần nữa.
+  const again = loadChapter(id, { cleared, progress: { roster: { "le-hoan": { level: 1, exp: 0, stats: hero(boosted).stats, legacy: true } }, supports: {}, inventory: { convoy: [], materials: 0 } } });
+  assert.equal(again.legacy.has("le-hoan"), false);
+  assert.equal(sum(hero(again)), sum(hero(boosted)));
 });

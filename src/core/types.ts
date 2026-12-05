@@ -150,6 +150,11 @@ export interface Rules {
     expMax: number;
     /** Vật liệu rèn để sửa một vũ khí về Độ bền tối đa. */
     repairCost: number;
+    /** Di sản Biên niên: % EXP cộng thêm cho mỗi Ấn Biên niên của phần khác, và mức trần. */
+    legacyExpPerSeal: number;
+    legacyExpMax: number;
+    /** Di sản nhân vật: điểm cộng vào chỉ số cao nhất khi nhân vật đã đi trọn một phần trước. */
+    legacyStat: number;
   };
   support: {
     range: number;
