@@ -200,6 +200,18 @@ Mười chương còn lại của Phần I cần thêm các trường sau. Tất
 - **Địa hình mới** (`content/terrain/terrain.json`): `rampart` (lũy đất, leo được), `citadel-wall` (tường thành, không qua được), `gate`, `gate-closed`, `cave`, `cave-sealed`, `cliff`, `ferry`, `dike`, `palace`.
 - **Mở chương**: theo thứ tự trong `CHAPTERS`; chương đầu luôn mở, chương sau mở khi chương liền trước đã thắng (`chapterUnlocked`). Bản lưu cũ đã thắng Ch.6 vẫn chơi lại được Ch.6.
 
+### Bổ sung ở Phần II
+
+- **Nhiều phần**: `PARTS` trong `src/data/chapters.ts` (tên, năm, quân sư của phần). Chương đầu một phần mở khi đã thắng chương cuối phần trước; màn chuẩn bị chỉ cho đổi quân cùng phần.
+- **Báu vật gia truyền** (`Progress.heirlooms`): khi chọn độ khó cho phần mới, quân sư đời trước để lại +1 vào chỉ số cao nhất của mình (`atk`, `def`, `res`, `dex`, `spd`, `lck`). Cộng vào quân sư mỗi phần sau.
+- **Đặt quân** thêm `onZeroHp: "surrender"` (về 0 HP thì sang phe ta với nửa HP, không nhận EXP, không vào đội sau trận; bộ đếm `surrender:<id>`). Điều kiện `defeat-unit` tính cả đơn vị đầu hàng.
+- **Hành vi AI** thêm `march`: đi về `goalArea`, không đánh ai, không rời bản đồ (dùng cho Hầu Nhân Bảo tiến vào nhận hàng).
+- **Hiệu ứng kịch bản** thêm `set-vision { value }` (đổi tầm nhìn giữa trận, `null` = hết đêm), `reveal { units }` (luôn thấy đơn vị này dù tối) và `remove { units, text? }` (đơn vị rời bản đồ theo kịch bản, tính là "rút").
+- **Chương** thêm `practice` (diễn tập: không mất Độ bền, ai về 0 HP thì rời sân, người cần bảo vệ rời sân không làm thua) và `fire { damage, winds }` (cho phép lệnh *Hỏa công*; chiều gió theo lượt, lặp lại khi hết danh sách).
+- **Bộ đếm mới**: `down-by:<người hạ>:<người gục>`, `burned`, `fire-max` (số thuyền cháy nhiều nhất trong một đợt), `used:hoa-cong:<id>`.
+- **Địa hình mới**: `reeds` (bãi lau, thẻ `conceal`: đơn vị đứng trong lau chỉ bị đánh từ ô kề), `bridge` (cầu tre, thuyền nhẹ chui qua được).
+- **Cảnh giữa trận** có thể đặt tên thay cho số lượt, ví dụ `p2-ch12-cong` (cảnh khi cổng thành vỡ).
+
 ## Nhiệm vụ 4 tầng
 
 ```ts

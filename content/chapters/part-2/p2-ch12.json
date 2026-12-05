@@ -1,0 +1,411 @@
+{
+  "id": "p2-ch12",
+  "part": 2,
+  "stage": 3,
+  "number": 12,
+  "title": "Đánh Chiêm Thành — Khép lại thời Đinh – Lê",
+  "context": "Năm 982, sứ giả Từ Mục và Ngô Tử Canh sang Chiêm Thành bị bắt giữ. Lê Hoàn đóng chiến thuyền, tự làm tướng đi đánh, chém vua Chiêm Bế Mi Thuế tại trận.",
+  "seed": 3212,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "h": "hill",
+      "f": "forest",
+      "v": "village",
+      "R": "river",
+      "w": "shallow-water",
+      "W": "citadel-wall",
+      "G": "gate",
+      "P": "palace"
+    },
+    "rows": [
+      "RRRRww....f...WWWWWWWW",
+      "RRRRww..h.....W......W",
+      "RRRRRww.......W.....PW",
+      "RRRRRww...f...W......W",
+      "RRRRRww.......G...P..W",
+      "RRRRRww...v...W......W",
+      "RRRRww....f...W......W",
+      "RRRRww...h....W.....PW",
+      "RRRRRww.......WWWWWWWW",
+      "RRRRRRww...f..h...f..."
+    ]
+  },
+  "areas": {
+    "truoc-cong": {
+      "rect": [
+        11,
+        3,
+        13,
+        5
+      ]
+    }
+  },
+  "turnLimit": 18,
+  "startingSupply": 70,
+  "startingMorale": 65,
+  "player": [
+    {
+      "id": "quan-su-p2",
+      "unitId": "quan-su-p2",
+      "at": [
+        7,
+        5
+      ]
+    },
+    {
+      "id": "le-hoan",
+      "unitId": "le-hoan",
+      "at": [
+        8,
+        4
+      ]
+    },
+    {
+      "id": "pham-cu-lang",
+      "unitId": "pham-cu-lang",
+      "at": [
+        8,
+        3
+      ]
+    },
+    {
+      "id": "td-bo-1",
+      "unitId": "quan-thap-dao-bo",
+      "at": [
+        7,
+        3
+      ]
+    },
+    {
+      "id": "td-bo-2",
+      "unitId": "quan-thap-dao-bo",
+      "at": [
+        8,
+        6
+      ]
+    },
+    {
+      "id": "td-cung-1",
+      "unitId": "quan-thap-dao-cung",
+      "at": [
+        7,
+        4
+      ]
+    },
+    {
+      "id": "td-ky-1",
+      "unitId": "quan-thap-dao-ky",
+      "at": [
+        7,
+        2
+      ]
+    },
+    {
+      "id": "thuy-1",
+      "unitId": "thuy-quan-dai-co-viet",
+      "at": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "thuy-2",
+      "unitId": "thuy-quan-dai-co-viet",
+      "at": [
+        3,
+        5
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "cong-thanh",
+      "unitId": "cong-thanh-chiem",
+      "at": [
+        14,
+        4
+      ]
+    },
+    {
+      "id": "chiem-1",
+      "unitId": "quan-chiem",
+      "at": [
+        11,
+        2
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "chiem-2",
+      "unitId": "quan-chiem",
+      "at": [
+        11,
+        6
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "chiem-3",
+      "unitId": "quan-chiem",
+      "at": [
+        12,
+        4
+      ],
+      "behavior": "guard-area",
+      "guardArea": "truoc-cong"
+    },
+    {
+      "id": "chiem-cung-1",
+      "unitId": "cung-chiem",
+      "at": [
+        13,
+        2
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "chiem-cung-2",
+      "unitId": "cung-chiem",
+      "at": [
+        13,
+        6
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "chiem-thuyen-1",
+      "unitId": "thuyen-chien-chiem",
+      "at": [
+        1,
+        1
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "chiem-thuyen-2",
+      "unitId": "thuyen-chien-chiem",
+      "at": [
+        1,
+        8
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "be-mi-thue",
+      "unitId": "be-mi-thue",
+      "at": [
+        19,
+        4
+      ],
+      "behavior": "hold",
+      "isBoss": true
+    },
+    {
+      "id": "ve-1",
+      "unitId": "quan-chiem",
+      "at": [
+        17,
+        3
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "ve-2",
+      "unitId": "quan-chiem",
+      "at": [
+        17,
+        5
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "trong-cung",
+      "unitId": "cung-chiem",
+      "at": [
+        16,
+        4
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "nguc-1",
+      "unitId": "nguc-chiem",
+      "at": [
+        16,
+        2
+      ]
+    },
+    {
+      "id": "nguc-2",
+      "unitId": "nguc-chiem",
+      "at": [
+        16,
+        6
+      ]
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "pha-cong",
+      "trigger": {
+        "defeated": "cong-thanh"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p2-ch12-cong"
+        },
+        {
+          "type": "notice",
+          "text": "Cổng thành Chiêm đã vỡ. Bế Mi Thuế ra đánh."
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "be-mi-thue",
+            "ve-1",
+            "ve-2"
+          ],
+          "behavior": "charge"
+        },
+        {
+          "type": "morale",
+          "faction": "player",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "id": "cuu-1",
+      "trigger": {
+        "defeated": "nguc-1"
+      },
+      "effects": [
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "tu-muc",
+              "unitId": "su-gia-bi-giu",
+              "at": [
+                16,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "type": "counter",
+          "name": "cuu-su",
+          "add": 1
+        },
+        {
+          "type": "notice",
+          "text": "Đã cứu sứ giả Từ Mục."
+        }
+      ]
+    },
+    {
+      "id": "cuu-2",
+      "trigger": {
+        "defeated": "nguc-2"
+      },
+      "effects": [
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "ngo-tu-canh",
+              "unitId": "su-gia-bi-giu",
+              "at": [
+                16,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "type": "counter",
+          "name": "cuu-su",
+          "add": 1
+        },
+        {
+          "type": "notice",
+          "text": "Đã cứu sứ giả Ngô Tử Canh."
+        }
+      ]
+    }
+  ],
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Phá cổng thành Chiêm và hạ Bế Mi Thuế",
+      "condition": {
+        "type": "defeat-unit",
+        "unitId": "be-mi-thue"
+      }
+    },
+    "secondary": [
+      {
+        "id": "cuu-su",
+        "text": "Phá ngục, cứu cả hai sứ giả Từ Mục và Ngô Tử Canh",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "cuu-su",
+          "value": 2
+        },
+        "reward": {
+          "materials": 3
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "ven-toan",
+        "text": "Không mất đơn vị nào",
+        "condition": {
+          "type": "no-unit-lost"
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "si-khi",
+        "text": "Thắng với Sĩ khí từ 75 trở lên",
+        "condition": {
+          "type": "morale-at-least",
+          "value": 75
+        },
+        "reward": {
+          "weapons": [
+            "dai-dao"
+          ]
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Thành Chiêm chỉ có một cổng ở phía tây; phải phá cổng mới vào được. Cung thủ bắn được qua tường thành.",
+    "Hai ngục giữ sứ giả nằm ở góc bắc và góc nam trong thành.",
+    "Thuyền chiến Chiêm ở ngoài biển sẽ đánh vào sườn quân đổ bộ."
+  ],
+  "deployment": {
+    "forced": [
+      "quan-su-p2",
+      "le-hoan",
+      "pham-cu-lang"
+    ]
+  },
+  "dialogues": {
+    "pre": "p2-ch12-pre",
+    "post": "p2-ch12-post"
+  }
+}

@@ -1,0 +1,631 @@
+{
+  "id": "p2-ch09",
+  "part": 2,
+  "stage": 3,
+  "number": 9,
+  "title": "Áo long cổn — Chuẩn bị đón giặc",
+  "context": "Năm 980, nhà Tống chia đường sang đánh. Các tướng do Phạm Cự Lạng đứng đầu tôn Thập đạo tướng quân Lê Hoàn làm Thiên tử; Thái hậu lấy áo long cổn khoác cho ông. Lê Hoàn sai dựng phòng tuyến trên sông và đường núi, và sai sứ mang thư giả danh Đinh Toàn xin phong để hoãn binh Tống.",
+  "seed": 2909,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "=": "road",
+      "h": "hill",
+      "f": "forest",
+      "M": "mountain",
+      "v": "village",
+      "R": "river",
+      "T": "mudflat"
+    },
+    "rows": [
+      "MMMhMMMMhMMMMhMM....",
+      "M..=====..MM====....",
+      "M..=MMM=..MM=MM=MMMM",
+      "...=MhM====.=hM.f..M",
+      "v..=...f....=...f...",
+      ".==============.....",
+      "TTTTTTTTTTTTTTTTTTTT",
+      "RRRRRRRRRRRRRRRRRRRR",
+      "RRRRRRRRRRRRRRRRRRRR",
+      "TTTTTTTTTTTTTTTTTTTT",
+      "..f..v....f....h...."
+    ]
+  },
+  "areas": {
+    "deo-a": {
+      "rect": [
+        4,
+        1,
+        6,
+        1
+      ]
+    },
+    "deo-b": {
+      "rect": [
+        8,
+        3,
+        10,
+        3
+      ]
+    },
+    "deo-c": {
+      "rect": [
+        13,
+        1,
+        15,
+        1
+      ]
+    },
+    "song-a": {
+      "rect": [
+        3,
+        7,
+        5,
+        8
+      ]
+    },
+    "song-b": {
+      "rect": [
+        9,
+        7,
+        11,
+        8
+      ]
+    },
+    "song-c": {
+      "rect": [
+        15,
+        7,
+        17,
+        8
+      ]
+    },
+    "bien-gioi": {
+      "rect": [
+        16,
+        0,
+        19,
+        1
+      ]
+    },
+    "loi-ve": {
+      "rect": [
+        19,
+        3,
+        19,
+        5
+      ]
+    }
+  },
+  "turnLimit": 12,
+  "startingSupply": 60,
+  "startingMorale": 55,
+  "player": [
+    {
+      "id": "quan-su-p2",
+      "unitId": "quan-su-p2",
+      "at": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": "le-hoan",
+      "unitId": "le-hoan",
+      "at": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "pham-cu-lang",
+      "unitId": "pham-cu-lang",
+      "at": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "td-bo-1",
+      "unitId": "quan-thap-dao-bo",
+      "at": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "td-cung-1",
+      "unitId": "quan-thap-dao-cung",
+      "at": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": "td-ky-1",
+      "unitId": "quan-thap-dao-ky",
+      "at": [
+        1,
+        5
+      ]
+    },
+    {
+      "id": "thuy-1",
+      "unitId": "thuy-quan-dai-co-viet",
+      "at": [
+        1,
+        7
+      ]
+    },
+    {
+      "id": "thuy-2",
+      "unitId": "thuy-quan-dai-co-viet",
+      "at": [
+        1,
+        8
+      ]
+    },
+    {
+      "id": "thuy-3",
+      "unitId": "thuy-quan-dai-co-viet",
+      "at": [
+        2,
+        7
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "tham-0",
+      "unitId": "tham-bao-tong",
+      "at": [
+        17,
+        4
+      ],
+      "behavior": "in-range",
+      "tag": "tham-bao"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "ao-long-con",
+      "trigger": {
+        "turn": 1
+      },
+      "effects": [
+        {
+          "type": "morale",
+          "faction": "player",
+          "value": 10
+        },
+        {
+          "type": "notice",
+          "text": "Áo long cổn: quân sĩ hô vạn tuế, Sĩ khí toàn quân tăng."
+        }
+      ]
+    },
+    {
+      "id": "thu",
+      "trigger": {
+        "turn": 4
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Thư giả danh Vệ Vương đã viết xong. Sứ giả lên đường tới biên giới."
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "su-gia",
+              "unitId": "su-gia-mang-thu",
+              "at": [
+                0,
+                5
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dung-deo-a",
+      "trigger": {
+        "counter": "presence:deo-a",
+        "atLeast": 3
+      },
+      "effects": [
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "dung-deo-a",
+              "unitId": "chot-nui",
+              "at": [
+                3,
+                0
+              ],
+              "tag": "phong-tuyen"
+            }
+          ]
+        },
+        {
+          "type": "counter",
+          "name": "dung",
+          "add": 1
+        },
+        {
+          "type": "morale",
+          "faction": "player",
+          "value": 2
+        },
+        {
+          "type": "notice",
+          "text": "Chốt đường núi thứ nhất đã dựng."
+        }
+      ]
+    },
+    {
+      "id": "dung-deo-b",
+      "trigger": {
+        "counter": "presence:deo-b",
+        "atLeast": 3
+      },
+      "effects": [
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "dung-deo-b",
+              "unitId": "chot-nui",
+              "at": [
+                5,
+                3
+              ],
+              "tag": "phong-tuyen"
+            }
+          ]
+        },
+        {
+          "type": "counter",
+          "name": "dung",
+          "add": 1
+        },
+        {
+          "type": "morale",
+          "faction": "player",
+          "value": 2
+        },
+        {
+          "type": "notice",
+          "text": "Chốt giữa đèo đã dựng."
+        }
+      ]
+    },
+    {
+      "id": "dung-deo-c",
+      "trigger": {
+        "counter": "presence:deo-c",
+        "atLeast": 3
+      },
+      "effects": [
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "dung-deo-c",
+              "unitId": "chot-nui",
+              "at": [
+                13,
+                0
+              ],
+              "tag": "phong-tuyen"
+            }
+          ]
+        },
+        {
+          "type": "counter",
+          "name": "dung",
+          "add": 1
+        },
+        {
+          "type": "morale",
+          "faction": "player",
+          "value": 2
+        },
+        {
+          "type": "notice",
+          "text": "Chốt đầu đèo phía bắc đã dựng."
+        }
+      ]
+    },
+    {
+      "id": "dung-song-a",
+      "trigger": {
+        "counter": "presence:song-a",
+        "atLeast": 3
+      },
+      "effects": [
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "dung-song-a",
+              "unitId": "coc-song",
+              "at": [
+                4,
+                8
+              ],
+              "tag": "phong-tuyen",
+              "moveType": "amphibious"
+            }
+          ]
+        },
+        {
+          "type": "counter",
+          "name": "dung",
+          "add": 1
+        },
+        {
+          "type": "morale",
+          "faction": "player",
+          "value": 2
+        },
+        {
+          "type": "notice",
+          "text": "Bãi cọc thứ nhất đã đóng."
+        }
+      ]
+    },
+    {
+      "id": "dung-song-b",
+      "trigger": {
+        "counter": "presence:song-b",
+        "atLeast": 3
+      },
+      "effects": [
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "dung-song-b",
+              "unitId": "coc-song",
+              "at": [
+                10,
+                8
+              ],
+              "tag": "phong-tuyen",
+              "moveType": "amphibious"
+            }
+          ]
+        },
+        {
+          "type": "counter",
+          "name": "dung",
+          "add": 1
+        },
+        {
+          "type": "morale",
+          "faction": "player",
+          "value": 2
+        },
+        {
+          "type": "notice",
+          "text": "Bãi cọc giữa sông đã đóng."
+        }
+      ]
+    },
+    {
+      "id": "dung-song-c",
+      "trigger": {
+        "counter": "presence:song-c",
+        "atLeast": 3
+      },
+      "effects": [
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "dung-song-c",
+              "unitId": "coc-song",
+              "at": [
+                16,
+                8
+              ],
+              "tag": "phong-tuyen",
+              "moveType": "amphibious"
+            }
+          ]
+        },
+        {
+          "type": "counter",
+          "name": "dung",
+          "add": 1
+        },
+        {
+          "type": "morale",
+          "faction": "player",
+          "value": 2
+        },
+        {
+          "type": "notice",
+          "text": "Bãi cọc phía đông đã đóng."
+        }
+      ]
+    },
+    {
+      "id": "tham-bao",
+      "trigger": {
+        "turn": 7,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p2-ch09-t7"
+        },
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "tham-1",
+              "unitId": "tham-bao-tong",
+              "at": [
+                18,
+                4
+              ],
+              "behavior": "raid",
+              "tag": "tham-bao"
+            },
+            {
+              "id": "tham-2",
+              "unitId": "tham-bao-tong",
+              "at": [
+                17,
+                5
+              ],
+              "behavior": "raid",
+              "tag": "tham-bao"
+            },
+            {
+              "id": "tham-3",
+              "unitId": "tham-bao-tong",
+              "at": [
+                18,
+                3
+              ],
+              "behavior": "raid",
+              "tag": "tham-bao"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tham-ve",
+      "trigger": {
+        "turn": 10,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Thám báo Tống quay đầu chạy về báo tin."
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "tham-0",
+            "tham-1",
+            "tham-2",
+            "tham-3"
+          ],
+          "behavior": "flee",
+          "goalArea": "loi-ve"
+        }
+      ]
+    }
+  ],
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Dựng đủ 6 chốt và bãi cọc (đứng ở mỗi chỗ 3 lượt), và đưa sứ giả mang thư (lên đường từ lượt 4) tới biên giới",
+      "condition": {
+        "type": "all",
+        "of": [
+          {
+            "type": "counter-at-least",
+            "counter": "dung",
+            "value": 6
+          },
+          {
+            "type": "reach-tile",
+            "unitId": "su-gia",
+            "area": "bien-gioi"
+          }
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "tham-bao",
+        "text": "Diệt cả bốn kỵ thám báo Tống, không để tên nào chạy về báo tin",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "counter-at-most",
+              "counter": "escaped:tham-bao",
+              "value": 0
+            },
+            {
+              "type": "counter-at-least",
+              "counter": "down:tham-bao",
+              "value": 4
+            }
+          ]
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "hoan-lang",
+        "text": "Lê Hoàn và Phạm Cự Lạng đứng kề nhau khi hết lượt ít nhất 2 lượt",
+        "condition": {
+          "type": "adjacent-turns",
+          "a": "le-hoan",
+          "b": "pham-cu-lang",
+          "turns": 2
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "si-khi",
+        "text": "Thắng với Sĩ khí từ 75 trở lên",
+        "condition": {
+          "type": "morale-at-least",
+          "value": 75
+        },
+        "reward": {
+          "weapons": [
+            "no-cung"
+          ]
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Mỗi chỗ dựng chốt hay đóng cọc cần quân ta đứng trong vùng ấy 3 lượt. Ba bãi cọc ở trên sông: phải dùng thuyền.",
+    "Lượt 4 thư xin phong viết xong; sứ giả đi theo đường núi lên biên giới phía đông bắc. Sứ giả gục là thua.",
+    "Lượt 7 thám báo Tống kéo tới; lượt 10 chúng quay về báo tin."
+  ],
+  "deployment": {
+    "forced": [
+      "quan-su-p2",
+      "le-hoan",
+      "pham-cu-lang"
+    ]
+  },
+  "dialogues": {
+    "pre": "p2-ch09-pre",
+    "post": "p2-ch09-post"
+  }
+}

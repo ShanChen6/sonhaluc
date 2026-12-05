@@ -160,3 +160,21 @@ Mã ở `src/core/skills/skills.ts`; mọi số là số tạm. Kỹ năng bị 
 | Ghi vào sử sách | Quân sư | Lệnh một lần mỗi trận: ghi tên một đồng minh khác. Nếu người đó hạ boss, phe ta nhận thêm một lần Sĩ khí "hạ chỉ huy" (+10) và cộng bộ đếm `ghi-vao-su-sach`. | Khi "hoàn thành mục tiêu"; mở mục mới trong Sơn Hà Lục. |
 
 Lệnh kỹ năng là `{ kind: "skill", skill: "recruit" | "mark", targetId }` trong `act`; số lần đã dùng lưu ở bộ đếm `used:<id kỹ năng>`, người được ghi tên ở `BattleState.marked`.
+
+## Ghi chú triển khai: kỹ năng riêng Phần II (M5, 05/12/2026)
+
+Cùng cách làm với Phần I; mọi số là số tạm.
+
+| Kỹ năng | Ai | Bản M5 làm gì |
+| --- | --- | --- |
+| Vạn thắng vương | Đinh Bộ Lĩnh | Mỗi lần ông hạ một địch, phe ta nhận thêm một lần Sĩ khí "hạ địch". |
+| Trụ cột triều cương | Nguyễn Bặc | Đứng trên ô `fortification` nhận ít hơn 1 sát thương. Đầu lượt có đồng minh đứng kề thì Sĩ khí +2. |
+| Con trưởng cùng gian khổ | Đinh Liễn | Đứng kề Đinh Bộ Lĩnh thì +2 sát thương. |
+| Nghĩa phụ | Trần Lãm | Đầu lượt ta, nếu Sĩ khí dưới mức khởi đầu thì +3. |
+| Thân vệ | Phạm Phòng Át | Đứng kề một đơn vị `lord` nhận ít hơn 2 sát thương. |
+| Thập đạo gánh sơn hà | Lê Hoàn | Khi Sĩ khí dưới ngưỡng cao (70) hoặc đang thiếu Lương thảo: +2 sát thương và nhận ít hơn 2. |
+| Vách đá Hoa Lư | Phạm Hạp | Đứng trên núi, đầm lầy, vách đá hay cửa động nhận ít hơn 2 sát thương. |
+| Nghĩa lớn trước danh phận | Phạm Cự Lạng | Đứng kề chủ tướng hoặc người cần bảo vệ, hay trên ô cổng hoặc ô hẹp: +1 sát thương và nhận ít hơn 1. |
+| Hỏa công (lệnh) | Đơn vị cầm cung hoặc nỏ, chỉ ở chương có `fire` | Mỗi đơn vị một lần mỗi trận: bắn lửa vào một thuyền địch trong tầm. Lửa gây `fire.damage` rồi lan sang thuyền địch kề theo chiều gió của lượt. |
+
+Lệnh *Hỏa công* là `{ kind: "skill", skill: "fire", targetId }`. Thuyền Chiêm ở Ch.8 bị bão đánh đắm theo kịch bản, không cần đánh.

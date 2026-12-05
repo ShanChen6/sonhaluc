@@ -96,7 +96,7 @@ test("thắng hết Phần I thì mở Phần II: nhận báu vật gia truyền
   await skipToBattle(page);
   await expect(page.getByTestId("objectives")).toContainText("người chú giữ sách Bông");
   const tap = await tapper(page, 16, 10);
-  await tap(11, 3);
+  await tap(9, 4);
   await expect(page.getByTestId("unit-card")).toContainText("Minh");
 });
 

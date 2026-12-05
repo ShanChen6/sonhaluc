@@ -197,3 +197,88 @@
 * *(Ghi chú: Toàn thư chép Lê Hoàn kể tội rồi chém Nguyễn Bặc; Phạm Hạp chạy về hương Cát Lợi, bị bắt sống. Lời Nguyễn Bặc là viết thêm.)*
 * **Quân sư:** Tôi chép cả hai. Lời Phó Vương kể tội, và lời người chép sử đời sau nói hai ông một lòng phù nhà Đinh.
 * **Lê Hoàn:** Tiên sinh cứ chép. Ta không cấm sách nói thật.
+
+## p2-ch09-pre — Áo long cổn
+* **Bối cảnh:** Năm Canh Thìn (980), ở Hoa Lư. Tin báo nhà Tống sắp chia đường sang đánh. Dương Thái hậu hỏi các tướng ai có thể đi đánh giặc.
+* **Phạm Cự Lạng:** Thưởng phạt không rõ thì quân lính không chịu gắng sức. Vua còn nhỏ, chúng tôi liều chết lập được chút công, ai biết cho? Chi bằng tôn Thập đạo tướng quân làm Thiên tử rồi hãy ra quân.
+* *(Ghi chú: phỏng theo lời Phạm Cự Lạng trong Toàn thư, năm Canh Thìn [980]. Toàn thư chép quân sĩ đều hô vạn tuế, Thái hậu thấy mọi người vui lòng bèn lấy áo long cổn khoác lên người Lê Hoàn, mời lên ngôi.)*
+* **Dương Thái hậu:** Ý quân sĩ đã vậy. Thập đạo tướng quân, khanh nhận áo này.
+* **Lê Hoàn:** Thần nhận áo, cũng nhận cả việc giữ nước. Vệ Vương sẽ được đối đãi tử tế.
+* *(Ghi chú: Toàn thư chép Lê Hoàn lên ngôi, đổi niên hiệu Thiên Phúc, giáng Đinh Toàn làm Vệ Vương. Lời hứa của Lê Hoàn là viết thêm.)*
+* **Quân sư:** Giặc chưa tới. Ta còn vài ngày để đóng cọc trên sông và dựng chốt trên đường núi.
+* **Lê Hoàn:** Và một lá thư. Viết dưới tên Vệ Vương, xin nhà Tống phong. Thư đi được bao xa thì giặc chậm được bấy nhiêu.
+* *(Ghi chú: Toàn thư chép Lê Hoàn sai sứ đưa thư giả danh Đinh Toàn xin phong. Việc dựng chốt và đóng cọc trong năm 980 là chi tiết lối chơi.)*
+
+## p2-ch09-t7 — Thám báo
+* **Bối cảnh:** Lượt 7. Trên đường núi phía đông xuất hiện mấy kỵ binh lạ, cờ Tống.
+* **Phạm Cự Lạng:** Thám báo. Để chúng về được thì giặc biết hết chỗ ta đóng cọc.
+* *(Ghi chú: toán thám báo Tống là chi tiết lối chơi, Toàn thư không chép.)*
+* **Lê Hoàn:** Đừng để con nào chạy thoát.
+
+## p2-ch09-post — Thư và giáo
+* **Bối cảnh:** Phòng tuyến đã dựng xong. Sứ giả đã qua biên giới.
+* **Quân sư:** Nhà Tống đáp thư rồi. Họ đòi cha con họ Đinh sang chầu; không thì sẽ đem quân sang.
+* *(Ghi chú: Toàn thư chép vua Tống gửi thư trách, đòi Đinh Toàn sang chầu và dọa sẽ đem quân đánh. Câu chữ ở đây là tóm lược, không trích nguyên văn.)*
+* **Lê Hoàn:** Thì để họ đến. Cọc đã đóng, chốt đã dựng.
+* **Phạm Cự Lạng:** Bệ hạ. Tôi là người đầu tiên xin tôn bệ hạ. Trận này tôi xin đi trước.
+* **Lê Hoàn:** Ông đi trước. Ta đi ngay sau lưng ông.
+
+## p2-ch10-pre — Lạng Sơn
+* **Bối cảnh:** Mùa xuân năm Tân Tỵ (981). Hầu Nhân Bảo và Tôn Toàn Hưng đem quân Tống tới Lạng Sơn. Lê Hoàn tự làm tướng đi chặn.
+* **Lê Hoàn:** Quân Tống đông, đánh thẳng thì ta thiệt. Nhưng Nhân Bảo muốn lập công trước, y sẽ tham.
+* *(Ghi chú: Toàn thư chép năm Tân Tỵ [981], Hầu Nhân Bảo, Tôn Toàn Hưng đến Lạng Sơn; vua tự làm tướng đi chặn, sai quân sĩ trá hàng để dụ Nhân Bảo rồi bắt chém.)*
+* **Quân sư:** Đường vào đây chỉ có một thung lũng giữa hai dãy núi. Ai dựng cờ hàng ở đó, Nhân Bảo sẽ tự vào nhận.
+* **Phạm Cự Lạng:** Tôi giữ đèo phía tây. Chừng nào cờ hàng chưa dựng thì không một tên Tống nào qua được.
+* *(Ghi chú: Toàn thư không chép người trá hàng là ai; trong game đó là một người lính không tên.)*
+
+## p2-ch10-t4 — Cờ hàng
+* **Bối cảnh:** Lượt 4. Trong thung lũng, một người lính Đại Cồ Việt giương cờ trắng.
+* **Hầu Nhân Bảo:** Giặc Giao Chỉ xin hàng rồi. Theo ta vào nhận hàng! Công đầu là của ta.
+* *(Ghi chú: lời Hầu Nhân Bảo là viết thêm.)*
+* **Lê Hoàn:** Chờ y vào hẳn trong thung lũng. Chưa ai được động.
+
+## p2-ch10-post — Chém Nhân Bảo
+* **Bối cảnh:** Hầu Nhân Bảo đã bị chém. Quân Tống ở Lạng Sơn tan vỡ.
+* **Quân sư:** Tôi chép: “Sai quân trá hàng, dụ Nhân Bảo rồi chém.” Chừng ấy chữ. Người lính cầm cờ trắng không có tên.
+* **Lê Hoàn:** Thì tiên sinh chép thêm một dòng: người ấy đứng giữa thung lũng mà không run.
+* **Phạm Cự Lạng:** Ở Bạch Đằng còn Lưu Trừng, ở Tây Kết còn Trần Khâm Tộ.
+* *(Ghi chú: Toàn thư chép cùng năm, Trần Khâm Tộ đến Tây Kết, Lưu Trừng đến sông Bạch Đằng. Tôn Toàn Hưng về sau bị nhà Tống xử tội vì thua trận; game cho ông rút lui.)*
+
+## p2-ch11-pre — Bạch Đằng lần thứ hai
+* **Bối cảnh:** Năm 981. Thủy quân Tống của Lưu Trừng tiến vào sông Bạch Đằng.
+* **Quân sư:** Bốn mươi ba năm trước, ông tổ nhà tôi đứng ở bờ sông này nhìn thuyền Nam Hán mắc cọc. Sách nhà tôi còn ghi giờ nước rút.
+* *(Ghi chú: Toàn thư chép Lê Hoàn sai đóng cọc ngăn sông ở “Chi Lăng”; vị trí còn tranh luận. Game đặt bãi cọc ở Bạch Đằng, nơi thủy quân Lưu Trừng tiến vào. Xem trang Sơn Hà Lục của chương.)*
+* **Lê Hoàn:** Vậy tiên sinh nói khi nào nước rút. Thuyền nhẹ nhử chúng vào bãi cọc, bộ binh chờ trên bờ.
+* **Phạm Cự Lạng:** Xong trên sông, còn Trần Khâm Tộ ở Tây Kết. Y nghe tin thủy quân thua thì thế nào cũng chạy.
+
+## p2-ch11-t7 — Đuổi theo Khâm Tộ
+* **Bối cảnh:** Lượt 7. Quân Tống ở Tây Kết nhổ trại rút đi.
+* **Lê Hoàn:** Đuổi! Bắt sống được tướng thì đưa về Hoa Lư.
+* *(Ghi chú: Toàn thư chép Trần Khâm Tộ nghe tin thủy quân thua thì rút; vua đuổi đánh, quân Tống chết quá nửa, bắt được tướng Quách Quân Biện, Triệu Phụng Huân đưa về Hoa Lư.)*
+
+## p2-ch11-post — Hai tướng bị bắt
+* **Bối cảnh:** Quách Quân Biện và Triệu Phụng Huân bị giải về Hoa Lư.
+* **Phạm Cự Lạng:** Hai người này, chém hay giữ?
+* **Lê Hoàn:** Giữ. Rồi sẽ trả về. Đánh xong thì phải nói chuyện được với nhà Tống.
+* *(Ghi chú: Toàn thư chép về sau Lê Hoàn sai sứ sang Tống, trả Quân Biện và Phụng Huân để giữ hòa hiếu. Lời Lê Hoàn ở đây là viết thêm.)*
+* **Quân sư:** Tôi chép trận này cạnh trận năm 938. Hai trang cách nhau bốn mươi ba năm, cùng một con sông.
+
+## p2-ch12-pre — Hai sứ giả
+* **Bối cảnh:** Năm Nhâm Ngọ (982). Sứ giả Từ Mục và Ngô Tử Canh sang Chiêm Thành bị giữ lại. Lê Hoàn đóng chiến thuyền, tự làm tướng đi đánh.
+* **Lê Hoàn:** Năm 979 thuyền Chiêm theo Ngô Nhật Khánh đến tận cửa biển nước ta. Nay lại giữ sứ của ta.
+* *(Ghi chú: Toàn thư chép năm Nhâm Ngọ [982], vua đánh Chiêm Thành vì Chiêm giữ sứ giả Từ Mục, Ngô Tử Canh.)*
+* **Quân sư:** Thành Chiêm chỉ có một cổng ở phía tây. Hai sứ giả bị giam trong thành.
+* **Phạm Cự Lạng:** Phá cổng trước. Vào được rồi mới tính chuyện cứu người.
+
+## p2-ch12-cong — Cổng vỡ
+* **Bối cảnh:** Cổng thành Chiêm vỡ. Vua Chiêm Bế Mi Thuế dẫn thân binh ra đánh.
+* **Lê Hoàn:** Đó là vua Chiêm. Theo ta!
+* *(Ghi chú: Toàn thư chép Bế Mi Thuế bị chém tại trận. Diễn biến phá cổng là chi tiết lối chơi.)*
+
+## p2-ch12-post — Chương cuối của một đời sách
+* **Bối cảnh:** Bế Mi Thuế đã bị chém. Quân Đại Cồ Việt ở lại đất Chiêm.
+* **Phạm Cự Lạng:** Quân ta đã san phẳng thành trì, phá hủy tông miếu của họ. Bệ hạ muốn chép thế nào?
+* *(Ghi chú: Toàn thư chép quân ta chém Bế Mi Thuế, bắt quân sĩ rất nhiều, “san phẳng thành trì, phá hủy tông miếu”, một năm thì về.)*
+* **Lê Hoàn:** Chép như đã làm.
+* **Quân sư:** Tôi chép đủ. Sơn Hà Lục chép cả trận Bạch Đằng lẫn thành Chiêm bị phá. Người đọc sau này tự xét.
+* **Quân sư:** *(viết)* Từ ngọn cờ lau bên sông tới thành Chiêm, mười lăm năm. Tôi dừng bút ở đây. Trang sau là của người khác trong nhà.

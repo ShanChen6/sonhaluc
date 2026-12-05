@@ -37,7 +37,8 @@ test("vùng của nhiệm vụ chính đi tới được (sau khi áp mọi thay
     const grid = { ...setup.grid, tiles };
     for (const t of primaryTargets(c.objectives.primary.condition)) {
       const area = setup.areas![t.area]!;
-      const who = s.units.filter((u) => u.faction === "player" && !u.structure && (!t.unitId || u.id === t.unitId));
+      const spawned = (setup.script ?? []).flatMap((ev) => ev.effects.flatMap((e) => (e.type === "spawn" ? e.units : [])));
+      const who = [...s.units, ...spawned].filter((u) => u.faction === "player" && !u.structure && (!t.unitId || u.id === t.unitId));
       assert.ok(who.length > 0, `${c.id}: có quân để tới ${t.area}`);
       const reaches = (u: (typeof who)[number]) => {
         const free = { ...u, stats: { ...u.stats, mov: 999 } };

@@ -78,7 +78,7 @@ Chọn hai chương đối lập để kiểm chứng hệ thống:
 - [x] Chọn độ khó Dễ / Bình thường / Khó trước khi vào mỗi phần (Shan thêm 05/12/2026).
 - [x] Kéo và phóng to bàn cờ (việc còn thiếu của M2).
 
-**Trạng thái (05/12/2026):** xong EXP, lên cấp, Support, độ khó, bản lưu v2, Thư viện, thăng cấp, kho đồ (vũ khí giữ Độ bền qua chương, vật liệu rèn, đổi và sửa vũ khí), chọn quân. Còn: báu vật gia truyền (cần khi sang Phần II), lưu giữa chương. Theo Shan: làm lối chơi trước, cân bằng sau.
+**Trạng thái (05/12/2026):** xong EXP, lên cấp, Support, độ khó, bản lưu v2, Thư viện, thăng cấp, kho đồ (vũ khí giữ Độ bền qua chương, vật liệu rèn, đổi và sửa vũ khí), chọn quân. Còn: lưu giữa chương. Báu vật gia truyền đã làm cùng Phần II. Theo Shan: làm lối chơi trước, cân bằng sau.
 
 ## M4 — Trọn Phần I
 
@@ -109,6 +109,15 @@ Mỗi phần là một bản phát hành nhỏ, cơ chế mới đi kèm:
 | V – Hồ | Công sự đá có HP, pháo/hỏa khí, tuyến tiếp tế bị chia cắt, màn rút lui |
 | VI – Hậu Lê | Khởi nghĩa từ rừng núi, phục kích đường đèo, vây thành, chặn viện binh |
 | VII – Tây Sơn | Hành quân thần tốc nhiều chặng, thủy chiến cửa sông, hỏa công, thành lũy liên hoàn |
+
+### Phần II (05/12/2026)
+
+- [x] 12 chương chơi được, mở lần lượt sau khi thắng Phần I; màn chọn chương có thẻ theo phần.
+- [x] Cơ chế mới: bãi lau che quân, địch đầu hàng ở 0 HP (sang phe ta), hành vi `march`, đổi tầm nhìn và lộ diện giữa trận, rút quân khỏi bản đồ theo kịch bản, trận diễn tập, *Hỏa công* theo chiều gió, cầu tre. Xem [data-model.md](data-model.md#bổ-sung-ở-phần-ii).
+- [x] Kỹ năng riêng của nhân vật Phần II. Xem [combat-spec.md](combat-spec.md#ghi-chú-triển-khai-kỹ-năng-riêng-phần-ii-m5-05122026).
+- [x] Báu vật gia truyền: sang phần mới, quân sư đời sau nhận +1 vào chỉ số cao nhất của quân sư đời trước.
+- [x] Binh chủng Phần II (thập đạo bộ, cung, kỵ; *Hoàng đế Tiền Lê* bậc 3).
+- [ ] Cân bằng. Bot thử thô thắng được cả 12 chương ở mức Bình thường, nhưng Ch.3, Ch.5 và Ch.8 bot thắng dưới một nửa số lần; Ch.9, Ch.10, Ch.12 lại thắng quá nhanh.
 
 GDD và kịch bản Support đã tách xong Phần VI và VII, xem [content-pipeline.md](content-pipeline.md#tách-phần-vi-hậu-lê-và-phần-vii-tây-sơn).
 
