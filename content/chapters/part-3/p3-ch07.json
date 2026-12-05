@@ -1,8 +1,8 @@
 {
-  "id": "p2-ch12",
-  "part": 2,
-  "stage": 3,
-  "number": 12,
+  "id": "p3-ch07",
+  "part": 3,
+  "stage": 2,
+  "number": 7,
   "title": "Đánh Chiêm Thành — Khép lại thời Đinh – Lê",
   "context": "Năm 982, sứ giả Từ Mục và Ngô Tử Canh sang Chiêm Thành bị bắt giữ. Lê Hoàn đóng chiến thuyền, tự làm tướng đi đánh, chém vua Chiêm Bế Mi Thuế tại trận.",
   "seed": 3212,
@@ -45,14 +45,6 @@
   "startingSupply": 70,
   "startingMorale": 65,
   "player": [
-    {
-      "id": "quan-su-p2",
-      "unitId": "quan-su-p2",
-      "at": [
-        7,
-        5
-      ]
-    },
     {
       "id": "le-hoan",
       "unitId": "le-hoan",
@@ -255,7 +247,7 @@
       "effects": [
         {
           "type": "scene",
-          "id": "p2-ch12-cong"
+          "id": "p3-ch07-cong"
         },
         {
           "type": "notice",
@@ -399,13 +391,12 @@
   ],
   "deployment": {
     "forced": [
-      "quan-su-p2",
       "le-hoan",
       "pham-cu-lang"
     ]
   },
   "dialogues": {
-    "pre": "p2-ch12-pre",
-    "post": "p2-ch12-post"
+    "pre": "p3-ch07-pre",
+    "post": "p3-ch07-post"
   }
 }

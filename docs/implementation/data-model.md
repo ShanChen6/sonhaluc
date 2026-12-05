@@ -46,20 +46,10 @@ interface UnitDef {
   rotationGroup?: string;             // nhân vật cùng nhóm có thể xoay tua, ví dụ "p1-flanker-water"
   supports: string[];                 // id của SupportPair
   isHistorical: boolean;              // false cho đơn vị không định danh (Nghĩa sĩ Lam Sơn, Dân binh…)
-  isAvatar?: boolean;                 // true cho quân sư do người chơi điều khiển
 }
 ```
 
-**Quân sư (avatar):** mỗi phần có một `UnitDef` riêng với `isAvatar: true`, `isHistorical: false`, id dạng `quan-su-p1` … `quan-su-p7`. Tên hiển thị lấy từ save, không lấy từ `name`. Trong kịch bản Support, tên nhân vật ghi là **Quân sư** và được thay khi hiển thị.
-
-```ts
-interface AvatarState {               // lưu trong save, đi qua các phần
-  playerName: string;                 // tên người chơi đặt ở Phần I, có thể đổi mỗi phần
-  heirloomId: string;                 // báu vật gia truyền
-  inheritedBonus: Partial<Stats>;     // ví dụ +1 chỉ số cao nhất của đời trước
-  bookEntries: string[];              // các trang Sơn Hà Lục đã mở (id ghi chú lịch sử)
-}
-```
+*(Đơn vị quân sư `isAvatar` và `AvatarState` đã bỏ ngày 05/12/2026: nhân vật chính mỗi phần là người lịch sử.)*
 
 Điều kiện thua mặc định của mọi chương gồm `{ type: "protect-unit", unitId: "quan-su-pN" }` bên cạnh điều kiện bảo vệ chủ tướng.
 
@@ -182,7 +172,7 @@ interface ChapterDef {
 - `player`, `enemies`: danh sách đặt quân `{ id, unitId, at, behavior?, guardArea?, isBoss?, moveType?, weaponId? }`. `moveType`/`weaponId` ghi đè đơn vị gốc (Ngô Quyền đi thuyền ở Ch.6).
 - `items`: rương `{ id, tag, name, at, supply? }`, nhặt khi đi vào ô.
 - `startingSupply`, `startingMorale`, `seed`, `hints`, `dialogues: { pre?, post? }`, `supportsUnlocked` nằm ở gốc; chưa có `deployment` và `events` (để M3).
-- Điều kiện thua chưa khai báo: luôn là đơn vị `isProtected` gục (quân sư, chủ tướng), hết quân, hoặc quá `turnLimit`.
+- Điều kiện thua chưa khai báo: luôn là đơn vị `isProtected` gục (nhân vật chính, người cần bảo vệ), hết quân, hoặc quá `turnLimit`.
 
 ### Bổ sung ở M4 (kịch bản trong trận)
 
@@ -202,15 +192,21 @@ Mười chương còn lại của Phần I cần thêm các trường sau. Tất
 
 ### Bổ sung ở Phần II
 
-- **Nhiều phần**: `PARTS` trong `src/data/chapters.ts` (tên, năm, quân sư của phần). Chương đầu một phần mở khi đã thắng chương cuối phần trước; màn chuẩn bị chỉ cho đổi quân cùng phần.
-- **Báu vật gia truyền** (`Progress.heirlooms`): khi chọn độ khó cho phần mới, quân sư đời trước để lại +1 vào chỉ số cao nhất của mình (`atk`, `def`, `res`, `dex`, `spd`, `lck`). Cộng vào quân sư mỗi phần sau.
+- **Nhiều phần**: `PARTS` trong `src/data/chapters.ts` (tên, năm, nhân vật chính `hero` của phần). Chương đầu một phần mở khi đã thắng chương cuối phần trước; màn chuẩn bị chỉ cho đổi quân cùng phần.
 - **Đặt quân** thêm `onZeroHp: "surrender"` (về 0 HP thì sang phe ta với nửa HP, không nhận EXP, không vào đội sau trận; bộ đếm `surrender:<id>`). Điều kiện `defeat-unit` tính cả đơn vị đầu hàng.
 - **Hành vi AI** thêm `march`: đi về `goalArea`, không đánh ai, không rời bản đồ (dùng cho Hầu Nhân Bảo tiến vào nhận hàng).
 - **Hiệu ứng kịch bản** thêm `set-vision { value }` (đổi tầm nhìn giữa trận, `null` = hết đêm), `reveal { units }` (luôn thấy đơn vị này dù tối) và `remove { units, text? }` (đơn vị rời bản đồ theo kịch bản, tính là "rút").
 - **Chương** thêm `practice` (diễn tập: không mất Độ bền, ai về 0 HP thì rời sân, người cần bảo vệ rời sân không làm thua) và `fire { damage, winds }` (cho phép lệnh *Hỏa công*; chiều gió theo lượt, lặp lại khi hết danh sách).
 - **Bộ đếm mới**: `down-by:<người hạ>:<người gục>`, `burned`, `fire-max` (số thuyền cháy nhiều nhất trong một đợt), `used:hoa-cong:<id>`.
 - **Địa hình mới**: `reeds` (bãi lau, thẻ `conceal`: đơn vị đứng trong lau chỉ bị đánh từ ô kề), `bridge` (cầu tre, thuyền nhẹ chui qua được).
-- **Cảnh giữa trận** có thể đặt tên thay cho số lượt, ví dụ `p2-ch12-cong` (cảnh khi cổng thành vỡ).
+- **Cảnh giữa trận** có thể đặt tên thay cho số lượt, ví dụ `p3-ch07-cong` (cảnh khi cổng thành vỡ).
+
+### Bổ sung khi tách Phần III
+
+- Chương 6–12 cũ của Phần II nay ở `content/chapters/part-3/` (`p3-ch01`…`p3-ch07`). `parseSave` đổi id `p2-ch06`…`p2-ch12` đã thắng sang id mới.
+- `UnitDef.chapters` nay là danh sách id chương (`"p2-ch03"`, `"p3-ch01"`…), để một nhân vật như Lê Hoàn vào đội ở cả hai phần. Không có `chapters` thì chỉ vào đội trong phần `part` của mình.
+- `dialogues.pre`/`post` của chương nhận một id hoặc một danh sách id, chiếu lần lượt (ví dụ trước Phần III Chương 2: `p3-ch02-yen` rồi `p3-ch02-pre`).
+- Bỏ `isAvatar`, `ClassDef.avatar`, `Progress.heirlooms`, `Progress.avatarClass`, kỹ năng `ghi-vao-su-sach` (lệnh `mark`). Tên người chơi chỉ dùng để đánh dấu bản lưu.
 
 ## Nhiệm vụ 4 tầng
 

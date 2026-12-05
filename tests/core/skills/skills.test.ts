@@ -225,38 +225,4 @@ describe("kỹ năng riêng Phần I", () => {
     );
   });
 
-  it("Ghi vào sử sách: người được ghi tên hạ boss thì Sĩ khí tăng thêm", () => {
-    const units = (marked: boolean): Units => [
-      mkUnit("q", "player", [0, 4], { skills: marked ? [SKILL.ghiSu] : [] }),
-      mkUnit("a", "player", [0, 0], { stats: { atk: 60, dex: 60 } }),
-      mkUnit("boss", "enemy", [1, 1], {
-        isBoss: true,
-        behavior: "hold",
-        stats: { hp: 1, spd: 0, lck: 0 },
-      }),
-      mkUnit("x", "enemy", [4, 4], { behavior: "hold" }),
-    ];
-    const run = (marked: boolean) => {
-      let s = battle(open, units(marked));
-      s = applyCommand(open, s, {
-        type: "act",
-        unitId: "q",
-        to: [0, 4],
-        action: marked
-          ? { kind: "skill", skill: "mark", targetId: "a" }
-          : { kind: "wait" },
-      }).state;
-      return applyCommand(open, s, {
-        type: "act",
-        unitId: "a",
-        to: [0, 1],
-        action: { kind: "attack", targetId: "boss" },
-      }).state;
-    };
-    const plain = run(false);
-    const marked = run(true);
-    assert.equal(marked.marked, "a");
-    assert.equal(marked.morale.player, plain.morale.player + 10);
-    assert.equal(marked.counters[SKILL.ghiSu], 1);
-  });
 });

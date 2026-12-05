@@ -50,7 +50,6 @@ type Mode =
 
 const SKILL_BUTTON: Record<SkillAction, { label: string; hint: string }> = {
   recruit: { label: "Chiêu dụ", hint: "Chạm vào một đơn vị địch đứng kề có viền đỏ để chiêu dụ về phe ta." },
-  mark: { label: "Ghi vào sử sách", hint: "Chạm vào một đồng minh có viền đỏ để ghi tên người đó." },
   fire: { label: "Hỏa công", hint: "Chạm vào một thuyền địch có viền đỏ để bắn tên lửa; lửa lan sang thuyền đứng xuôi chiều gió." },
 };
 const WIND_LABEL: Record<Wind, string> = { n: "bắc", s: "nam", e: "đông", w: "tây" };
@@ -76,7 +75,6 @@ interface Props {
   onExit?: () => void;
   /** Tra cảnh hội thoại giữa trận theo id (sự kiện kịch bản). */
   sceneOf?: (id: string) => StoryScene | undefined;
-  playerName?: string;
 }
 
 const TIER_LABEL: Record<Exclude<keyof Objectives, "primary">, string> = {
@@ -140,8 +138,6 @@ function describe(e: BattleEvent, s: BattleState): string | null {
           return `${name(e.unitId)} phát Hiệu lệnh Bạch Đằng: sĩ khí +5`;
         case SKILL.quayGiao:
           return `${name(e.unitId)} dùng Quay giáo Từ Liêm`;
-        case SKILL.ghiSu:
-          return s.marked === e.unitId ? `Công của ${name(e.unitId)} được ghi vào sử sách: sĩ khí tăng thêm` : `Quân sư ghi tên ${name(s.marked ?? e.unitId)} vào sử sách`;
         case SKILL.vanThang:
           return `${name(e.unitId)} thêm một trận thắng: sĩ khí tăng`;
         case SKILL.truCot:
@@ -172,7 +168,7 @@ function describe(e: BattleEvent, s: BattleState): string | null {
   }
 }
 
-export default function BattleScreen({ setup, initial, title, objectives, hints, onFinish, onExit, sceneOf, playerName }: Props) {
+export default function BattleScreen({ setup, initial, title, objectives, hints, onFinish, onExit, sceneOf }: Props) {
   const [state, setState] = useState<BattleState>(initial);
   /** Số cảnh giữa trận đã xem; cảnh mới (state.scenes dài hơn) hiện đè lên bàn cờ và tạm dừng lượt địch. */
   const [seenScenes, setSeenScenes] = useState(0);
@@ -444,7 +440,7 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
                 Đánh
               </button>
             )}
-            {(["recruit", "mark", "fire"] as const)
+            {(["recruit", "fire"] as const)
               .filter((k) => skillTargets(setup, state, selected, cmdPos, k).length > 0)
               .map((k) => (
                 <button key={k} className="btn" data-testid={`skill-${k}`} onClick={() => setMode({ k: "skill", id: selected.id, to: cmdPos, skill: k })}>
@@ -517,7 +513,7 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
 
       {pendingScene && (
         <div className="fixed inset-0 z-20 overflow-y-auto bg-giay" role="dialog" aria-modal="true" aria-label="Hội thoại giữa trận">
-          <Dialogue key={`${seenScenes}-${pendingScene.id}`} scene={pendingScene} playerName={playerName ?? "Quân sư"} onDone={() => setSeenScenes((n) => n + 1)} />
+          <Dialogue key={`${seenScenes}-${pendingScene.id}`} scene={pendingScene} onDone={() => setSeenScenes((n) => n + 1)} />
         </div>
       )}
 

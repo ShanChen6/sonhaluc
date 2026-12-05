@@ -1,6 +1,5 @@
 "use client";
 
-import { useState } from "react";
 
 // Các màn ngoài trận của bản chơi thử: chọn độ khó, chuẩn bị trận, tổng kết sau trận, Thư viện.
 
@@ -20,57 +19,24 @@ const RANKS: SupportRank[] = ["C", "B", "A"];
 export function DifficultySelect({
   part,
   partName,
-  note,
-  classes,
   onPick,
   onBack,
 }: {
   part: number;
   partName: string;
-  /** Lời dẫn khi sang phần mới (trao sách, báu vật gia truyền). */
-  note?: string;
-  /** Binh chủng khởi đầu quân sư chọn được (chỉ khi quân sư đời này chưa ra trận). */
-  classes?: { id: string; name: string; text: string; start: Partial<Stats> }[];
-  onPick: (d: Difficulty, classId?: string) => void;
+  onPick: (d: Difficulty) => void;
   onBack: () => void;
 }) {
-  const [cls, setCls] = useState(classes?.[0]?.id);
   return (
     <main className="mx-auto flex min-h-dvh max-w-xl flex-col justify-center gap-6 px-6 py-12">
       <h1 className="text-3xl font-bold text-son">
-        Phần {["", "I", "II", "III", "IV", "V", "VI", "VII"][part]} · {partName}
+        Phần {["", "I", "II", "III", "IV", "V", "VI", "VII", "VIII"][part]} · {partName}
       </h1>
-      {note && (
-        <p className="rounded border border-son/40 bg-white/40 p-3 leading-relaxed" data-testid="heirloom">
-          {note}
-        </p>
-      )}
-      {classes && classes.length > 0 && (
-        <fieldset className="flex flex-col gap-2">
-          <legend className="mb-1 font-semibold">Quân sư đời này theo nghề gì?</legend>
-          {classes.map((c) => (
-            <label key={c.id} className={`flex cursor-pointer gap-3 rounded border p-3 ${cls === c.id ? "border-son bg-white/50" : "border-dam/40"}`} data-testid={`class-${c.id}`}>
-              <input type="radio" name="avatar-class" value={c.id} checked={cls === c.id} onChange={() => setCls(c.id)} className="mt-1 accent-son" />
-              <span className="flex flex-col gap-0.5">
-                <span className="font-semibold">{c.name}</span>
-                <span className="text-sm text-dam">{c.text}</span>
-                {Object.keys(c.start).length > 0 && (
-                  <span className="text-xs text-dam">
-                    {Object.entries(c.start)
-                      .map(([k, v]) => `${STAT_LABEL[k as keyof Stats]} ${v! > 0 ? "+" : ""}${v}`)
-                      .join(" · ")}
-                  </span>
-                )}
-              </span>
-            </label>
-          ))}
-        </fieldset>
-      )}
       <p>Chọn độ khó cho phần này. Độ khó chỉ đổi cách địch tính nước đi, không đổi chỉ số của địch, và giữ nguyên tới hết phần.</p>
       <ul className="flex flex-col gap-3" aria-label="Độ khó">
         {(["easy", "normal", "hard"] as const).map((d) => (
           <li key={d}>
-            <button className="flex w-full flex-col gap-1 rounded border border-dam/40 p-4 text-left hover:border-son focus-visible:outline-2 focus-visible:outline-son" onClick={() => onPick(d, classes?.length ? cls : undefined)} autoFocus={d === "normal"}>
+            <button className="flex w-full flex-col gap-1 rounded border border-dam/40 p-4 text-left hover:border-son focus-visible:outline-2 focus-visible:outline-son" onClick={() => onPick(d)} autoFocus={d === "normal"}>
               <span className="text-lg font-semibold">{DIFFICULTY_LABEL[d].name}</span>
               <span className="text-sm text-dam">{DIFFICULTY_LABEL[d].text}</span>
             </button>
@@ -123,7 +89,7 @@ function rankText(p: { points: number; rank: SupportRank | null }): string {
   return next ? `${cur} · ${p.points}/${RULESET.rules.support.thresholds[next]} điểm tới ${next}` : `${cur} · ${p.points} điểm`;
 }
 
-function SupportList({ pairIds, progress, available, playerName, onView }: { pairIds: string[]; progress: Progress; available: ConversationRef[]; playerName: string; onView: (r: ConversationRef) => void }) {
+function SupportList({ pairIds, progress, available, onView }: { pairIds: string[]; progress: Progress; available: ConversationRef[]; onView: (r: ConversationRef) => void }) {
   if (pairIds.length === 0) return null;
   return (
     <section aria-labelledby="support-h" className="flex flex-col gap-2">
@@ -134,7 +100,7 @@ function SupportList({ pairIds, progress, available, playerName, onView }: { pai
         {pairIds.map((id) => {
           const pair = supportPair(id);
           if (!pair) return null;
-          const names = pair.names.map((n) => (n === "Quân sư" ? playerName : n)).join(" ↔ ");
+          const names = pair.names.join(" ↔ ");
           const ready = available.find((a) => a.pairId === id);
           const sp = progress.supports[id] ?? { points: 0, rank: null };
           const next = nextRankReady(RULESET.rules, sp.rank, sp.points);
@@ -176,7 +142,6 @@ export function Prep({
   pairIds,
   progress,
   available,
-  playerName,
   onView,
   onPromote,
   onRepair,
@@ -202,7 +167,6 @@ export function Prep({
   pairIds: string[];
   progress: Progress;
   available: ConversationRef[];
-  playerName: string;
   onView: (r: ConversationRef) => void;
   onPromote: (unitId: string) => void;
   onRepair: (unitId: string) => void;
@@ -223,7 +187,7 @@ export function Prep({
           <h2 id="xuat-tran" className="text-xl font-semibold">
             Xuất trận
           </h2>
-          <p className="text-sm text-dam">Chủ tướng, quân sư và người có nhiệm vụ riêng luôn xuất trận. Các ô dưới đây đổi được người từ đội hình dự bị.</p>
+          <p className="text-sm text-dam">Nhân vật chính và người có nhiệm vụ riêng luôn xuất trận. Các ô dưới đây đổi được người từ đội hình dự bị.</p>
           <ul className="flex flex-col gap-2">
             {slots.map((sl, i) => (
               <li key={sl.slotId} className="flex flex-wrap items-center gap-2">
@@ -312,7 +276,7 @@ export function Prep({
           </select>
         </section>
       )}
-      <SupportList pairIds={pairIds} progress={progress} available={available} playerName={playerName} onView={onView} />
+      <SupportList pairIds={pairIds} progress={progress} available={available} onView={onView} />
       <div className="flex flex-wrap gap-2">
         <button className="btn" onClick={onStart} autoFocus>
           Vào trận
@@ -330,7 +294,6 @@ export function Report({
   progress,
   available,
   newPage,
-  playerName,
   onView,
   onContinue,
 }: {
@@ -339,7 +302,6 @@ export function Report({
   progress: Progress;
   available: ConversationRef[];
   newPage?: LibraryPage;
-  playerName: string;
   onView: (r: ConversationRef) => void;
   onContinue: () => void;
 }) {
@@ -374,7 +336,6 @@ export function Report({
           pairIds={report.supportGains.map((g) => g.pairId)}
           progress={progress}
           available={available}
-          playerName={playerName}
           onView={onView}
         />
       )}

@@ -8,7 +8,7 @@ test("slug bỏ dấu, đ → d", () => {
   assert.equal(slug("Trần Quốc Toản"), "tran-quoc-toan");
 });
 
-test("parseSupports: gộp một cặp qua các giai đoạn, quân sư mang id theo phần", () => {
+test("parseSupports: gộp một cặp qua các giai đoạn, phần đọc từ tiêu đề", () => {
   const md = [
     "## Phần I: Nhà Ngô (Thế kỷ X)",
     "### Giai đoạn 1: Chương 1–4 — X",
@@ -24,10 +24,10 @@ test("parseSupports: gộp một cặp qua các giai đoạn, quân sư mang id 
     "* **Đinh Công Trứ:** Ừ.",
     "## Trục xuyên suốt",
     "### Phần I: Nhà Ngô",
-    "#### 1. Quân sư ↔ Ngô Quyền *(Trục B)*",
+    "#### 1. Dương Tam Kha ↔ Ngô Quyền *(Trục B)*",
     "##### Support C — Chương 1: Sách",
     "* **Bối cảnh:** Lửa.",
-    "* **Quân sư:** Viết.",
+    "* **Dương Tam Kha:** Viết.",
   ].join("\n");
   const pairs = parseSupports(md).get(1)!;
   assert.equal(pairs.length, 2);
@@ -36,7 +36,7 @@ test("parseSupports: gộp một cặp qua các giai đoạn, quân sư mang id 
   assert.equal(a!.axis, "Trục A");
   assert.deepEqual(a!.conversations.map((c) => [c.rank, c.chapterRange]), [["C", [1, 2]], ["B", [7, 7]]]);
   assert.equal(a!.conversations[0]!.lines[0]!.note, "thật.");
-  assert.equal(b!.id, "ngo-quyen--quan-su-p1");
+  assert.equal(b!.id, "duong-tam-kha--ngo-quyen");
 });
 
 test("parseStory và parseLibrary báo lỗi định dạng", () => {

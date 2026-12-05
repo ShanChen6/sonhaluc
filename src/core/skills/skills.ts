@@ -20,8 +20,6 @@ export const SKILL = {
   dongDich: "dong-dich-truong",
   /** Ngô Xương Văn: một lần mỗi trận, chiêu dụ một địch thường đứng kề khi Sĩ khí ta đủ cao. */
   quayGiao: "quay-giao-tu-liem",
-  /** Quân sư: một lần mỗi trận, ghi tên một đồng minh; người đó hạ chỉ huy địch thì Sĩ khí tăng thêm. */
-  ghiSu: "ghi-vao-su-sach",
   // Phần II
   /** Đinh Bộ Lĩnh: hạ địch thì Sĩ khí tăng thêm. */
   vanThang: "van-thang-vuong",

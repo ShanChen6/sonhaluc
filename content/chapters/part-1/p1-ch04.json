@@ -173,14 +173,6 @@
   "startingMorale": 65,
   "player": [
     {
-      "id": "quan-su-p1",
-      "unitId": "quan-su-p1",
-      "at": [
-        0,
-        6
-      ]
-    },
-    {
       "id": "ngo-quyen",
       "unitId": "ngo-quyen",
       "at": [
@@ -530,7 +522,6 @@
   },
   "deployment": {
     "forced": [
-      "quan-su-p1",
       "ngo-quyen",
       "dinh-cong-tru",
       "duong-tam-kha"

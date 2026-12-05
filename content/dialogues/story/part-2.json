@@ -4,16 +4,16 @@
     {
       "id": "p2-ch01-pre",
       "title": "Cờ lau ở sách Đào Áo",
-      "setting": "Thuở nhỏ của Đinh Bộ Lĩnh, ở động Hoa Lư. Năm ấy người giữ sách đời sau còn là đứa trẻ chăn trâu cùng xóm, chưa cầm tới cuốn *Sơn Hà Lục*.",
+      "setting": "Thuở nhỏ của Đinh Bộ Lĩnh, ở động Hoa Lư. Trẻ chăn trâu trong động tụ lại bên bờ sông.",
       "lines": [
         {
-          "speaker": "Quân sư",
+          "speaker": "Nguyễn Bặc",
           "text": "Cha cậu là quan lớn ở Hoan Châu, sao cậu lại đi chăn trâu như bọn tôi?"
         },
         {
           "speaker": "Đinh Bộ Lĩnh",
           "text": "Cha tôi mất rồi. Mẹ đem tôi về ở cạnh đền sơn thần trong động. Ở đây ai chẳng chăn trâu.",
-          "note": "Toàn thư chép Bộ Lĩnh là con Đinh Công Trứ; cha mất sớm, mẹ họ Đàm đem về ở cạnh đền sơn thần trong động Hoa Lư; lúc nhỏ chăn trâu cùng trẻ trong thôn. Toàn thư không ghi năm. Việc quân sư đời sau là bạn chăn trâu là hư cấu."
+          "note": "Toàn thư chép Bộ Lĩnh là con Đinh Công Trứ; cha mất sớm, mẹ họ Đàm đem về ở cạnh đền sơn thần trong động Hoa Lư; lúc nhỏ chăn trâu cùng trẻ trong thôn. Toàn thư không ghi năm."
         },
         {
           "speaker": "Nguyễn Bặc",
@@ -25,7 +25,7 @@
           "note": "chuyện trẻ chăn trâu lấy hoa lau làm cờ là Toàn thư chép. Nguyễn Bặc cùng chơi từ nhỏ là theo truyền thống địa phương Hoa Lư; Toàn thư chỉ chép ông từ năm 971."
         },
         {
-          "speaker": "Quân sư",
+          "speaker": "Nguyễn Bặc",
           "text": "Người lớn sách Bông cũng kéo theo kìa. Có cả ông chú của cậu."
         },
         {
@@ -49,12 +49,8 @@
           "text": "*(dưới bùn)* Không sao! Bùn chỉ tới ngực."
         },
         {
-          "speaker": "Quân sư",
-          "text": "Ông chú cậu đứng ngay trên bờ, giáo trong tay mà sao không đâm?"
-        },
-        {
           "speaker": "Nguyễn Bặc",
-          "text": "Ông ấy lùi lại rồi. Như là thấy cái gì đó.",
+          "text": "Ông chú cậu đứng ngay trên bờ, giáo trong tay mà không đâm. Ông ấy lùi lại rồi, như là thấy cái gì đó.",
           "note": "Toàn thư chép người chú toan đâm thì thấy hai con rồng vàng hộ vệ nên sợ mà lui. Đây là **truyền thuyết**; game không vẽ rồng, chỉ giữ lời kể."
         },
         {
@@ -77,7 +73,7 @@
           "text": "Theo tôi thì phải theo lệ: đánh thì cùng đánh, được thì cùng chia."
         },
         {
-          "speaker": "Quân sư",
+          "speaker": "Nguyễn Bặc",
           "text": "Bà con trong động kể với nhau chuyện con rồng dưới cầu. Mai kia không chừng thành chuyện người ta kể cả trăm năm."
         },
         {
@@ -110,7 +106,7 @@
           "text": "Đường sang chỉ có một con đê hẹp. Quân Đằng Châu đứng chặn hai đầu."
         },
         {
-          "speaker": "Quân sư",
+          "speaker": "Đinh Bộ Lĩnh",
           "text": "Đưa sứ giả tới tận trại thì Phòng Át phải nghe. Đánh y tới mức y biết không giữ nổi thì y sẽ hàng."
         }
       ]
@@ -147,10 +143,6 @@
         {
           "speaker": "Đinh Bộ Lĩnh",
           "text": "Minh Công còn đó thì quân này vẫn là của Minh Công."
-        },
-        {
-          "speaker": "Quân sư",
-          "text": "Tôi xin chép một dòng: Phạm Phòng Át về hàng ở Đằng Châu, không mất một người tướng nào."
         }
       ]
     },
@@ -186,8 +178,8 @@
           "text": "Cổng làng để tôi đứng."
         },
         {
-          "speaker": "Quân sư",
-          "text": "Đỗ Động là đất của Đỗ Cảnh Thạc. Sách nhà tôi chép ông ấy từng theo Nam Tấn Vương quay giáo ở Từ Liêm. Nay ông ấy là một trong mười hai sứ quân."
+          "speaker": "Đinh Liễn",
+          "text": "Đỗ Động là đất của Đỗ Cảnh Thạc. Ông ấy từng theo Nam Tấn Vương rồi quay giáo ở Từ Liêm. Nay ông ấy là một trong mười hai sứ quân."
         }
       ]
     },
@@ -218,11 +210,7 @@
         },
         {
           "speaker": "Đinh Bộ Lĩnh",
-          "text": "Đất đã lấy, người đã lui. Đuổi tới cùng thì vùng này thành đất oán."
-        },
-        {
-          "speaker": "Quân sư",
-          "text": "Sách nhà tôi không biết chép kết cục của ông ấy thế nào. Sử chỉ chép từ đó không bộ lạc nào không hàng phục.",
+          "text": "Đất đã lấy, người đã lui. Đuổi tới cùng thì vùng này thành đất oán.",
           "note": "Toàn thư không chép rõ kết cục riêng của Đỗ Cảnh Thạc, nên trong game ông chỉ rút lui."
         }
       ]
@@ -238,8 +226,8 @@
           "note": "Toàn thư chép Ngô Nhật Khánh, hiệu Ngô Lãm Công, giữ Đường Lâm, là một trong mười hai sứ quân."
         },
         {
-          "speaker": "Quân sư",
-          "text": "Tổ tiên nhà tôi theo Ngô Vương ở Bạch Đằng. Nhưng nhà Ngô đã hết người giữ nước rồi. Ai giữ được nước thì sách chép người ấy."
+          "speaker": "Lê Hoàn",
+          "text": "Cha ông ta theo Ngô Vương ở Bạch Đằng. Nhưng nhà Ngô đã hết người giữ nước rồi. Ai giữ được nước thì người ta theo người ấy."
         },
         {
           "speaker": "Lê Hoàn",
@@ -270,13 +258,9 @@
           "text": "Y cười nói như không có chuyện gì."
         },
         {
-          "speaker": "Quân sư",
-          "text": "Tôi chép lại cả nụ cười ấy. Sử cũng chép y bề ngoài cười nói như không.",
-          "note": "phỏng theo Toàn thư. Năm 979 Ngô Nhật Khánh dẫn thuyền Chiêm Thành vào đánh Hoa Lư, gặp bão mà chết; xem Chương 8."
-        },
-        {
           "speaker": "Đinh Bộ Lĩnh",
-          "text": "Chép thì chép. Ta không giết người đã hàng."
+          "text": "Cười hay không là việc của y. Ta không giết người đã hàng.",
+          "note": "Toàn thư chép Khánh bề ngoài cười nói như không. Năm 979 Ngô Nhật Khánh dẫn thuyền Chiêm Thành vào đánh Hoa Lư, gặp bão mà chết; xem Phần III, Chương 3."
         }
       ]
     },
@@ -295,7 +279,7 @@
           "text": "Thì đánh cả hai cùng lúc. Quân chia hai cánh, cánh nào xong trước thì kéo sang giúp cánh kia."
         },
         {
-          "speaker": "Quân sư",
+          "speaker": "Đinh Liễn",
           "text": "Giữa đồng có ba chốt chứa lương của sứ quân. Lấy được sớm thì quân ta không phải lo đói."
         },
         {
@@ -327,458 +311,12 @@
           "text": "Không lạ. Ngày ấy bệ hạ đã đánh như người làm vua rồi."
         },
         {
-          "speaker": "Quân sư",
-          "text": "Hôm nay tôi chép tên nước mới. Sách nhà tôi có thêm một trang đầu."
+          "speaker": "Đinh Liễn",
+          "text": "Đại Cồ Việt. Từ nay tên nước này là của mọi người đứng đây."
         },
         {
           "speaker": "Đinh Bộ Lĩnh",
-          "text": "Tiên sinh chép cả tên người đứng cạnh ta. Không có họ thì không có trang ấy."
-        }
-      ]
-    },
-    {
-      "id": "p2-ch06-pre",
-      "title": "Mười đạo quân",
-      "setting": "Mùa xuân năm 974, dưới chân núi Hoa Lư. Triều đình vừa định quân mười đạo; Thập đạo tướng quân Lê Hoàn cho các đạo diễn tập.",
-      "lines": [
-        {
-          "speaker": "Lê Hoàn",
-          "text": "Hôm nay không có giặc. Phạm Hạp giữ cửa ngõ, ta đánh. Ai bị gậy gỗ chạm ngực thì ra khỏi sân.",
-          "note": "Toàn thư chép năm 971 định giai phẩm văn võ, Lê Hoàn làm Thập đạo tướng quân, Nguyễn Bặc làm Định quốc công; mùa xuân năm 974 định quân mười đạo. Toàn thư không chép trận đánh nào năm 968–978; buổi diễn tập này là **hư cấu** để giới thiệu quân thập đạo."
-        },
-        {
-          "speaker": "Phạm Hạp",
-          "text": "Thập đạo tướng quân đừng trách nếu tôi giữ cửa quá chặt."
-        },
-        {
-          "speaker": "Nguyễn Bặc",
-          "text": "Hạp, giữ thì giữ cho thật. Diễn tập mà nương tay thì đến lúc có giặc chẳng ai biết mình yếu ở đâu."
-        },
-        {
-          "speaker": "Quân sư",
-          "text": "Bộ, cung, kỵ mỗi thứ một việc. Kỵ binh chạy nhanh trên đường cái, vào núi thì chậm như người đi bộ."
-        },
-        {
-          "speaker": "Lê Hoàn",
-          "text": "Bệ hạ và Nam Việt Vương đang đứng trên gò xem. Đừng để ta mất mặt.",
-          "note": "Đinh Liễn được phong Nam Việt Vương; năm 972 ông đi sứ nhà Tống, năm 973 nhà Tống phong vương cho cha con họ Đinh. Đinh Tiên Hoàng và Đinh Liễn đứng xem là chi tiết viết thêm."
-        }
-      ]
-    },
-    {
-      "id": "p2-ch06-post",
-      "title": "Thái tử Hạng Lang",
-      "setting": "Buổi diễn tập đã xong. Trên đường về cung, các tướng nói chuyện năm tháng sau.",
-      "lines": [
-        {
-          "speaker": "Nguyễn Bặc",
-          "text": "Quân mười đạo thế là thành hình. Từ nay giữ nước không phải trông vào mấy ông sứ quân nữa."
-        },
-        {
-          "speaker": "Phạm Hạp",
-          "text": "Tôi thua mà vui. Cửa ngõ ấy, có giặc thật thì tôi biết phải sửa chỗ nào."
-        },
-        {
-          "speaker": "Quân sư",
-          "text": "Tôi nghe năm nay bệ hạ định lập con nhỏ là Hạng Lang làm thái tử.",
-          "note": "Toàn thư chép năm Mậu Dần [978] vua lập con nhỏ là Hạng Lang làm hoàng thái tử, bỏ con trưởng là Nam Việt Vương Liễn. Cảnh này đặt câu chuyện sớm hơn để báo trước biến cố năm 979."
-        },
-        {
-          "speaker": "Lê Hoàn",
-          "text": "Việc nhà vua, kẻ làm tướng không nên bàn. Chỉ mong trong cung đừng có chuyện."
-        },
-        {
-          "speaker": "Nguyễn Bặc",
-          "text": "Nam Việt Vương theo vua từ ngày cờ lau. Ông ấy sẽ nghĩ gì?"
-        }
-      ]
-    },
-    {
-      "id": "p2-ch07-pre",
-      "title": "Đêm ở cung Hoa Lư",
-      "setting": "Mùa đông năm Kỷ Mão (979). Vua và Nam Việt Vương Liễn vừa bị Chi hậu nội nhân Đỗ Thích giết khi vua say nằm ở sân cung. Đỗ Thích biến mất trong cung.",
-      "lines": [
-        {
-          "speaker": "Nguyễn Bặc",
-          "text": "Đóng hết bốn cổng. Không ai được ra, không ai được vào.",
-          "note": "Toàn thư chép mùa xuân năm 979 Nam Việt Vương Liễn sai người giết thái tử Hạng Lang; mùa đông, Đỗ Thích giết vua và Liễn khi vua say rượu nằm trong sân cung. Cảnh vua bị hại chỉ được kể, không chơi được."
-        },
-        {
-          "speaker": "Lê Hoàn",
-          "text": "Vệ Vương còn nhỏ. Phải giữ người cho bằng được. Mất Vệ Vương là mất cả nhà Đinh."
-        },
-        {
-          "speaker": "Phạm Hạp",
-          "text": "Trong cung tối như mực. Thắp đuốc thì kẻ gian thấy ta trước."
-        },
-        {
-          "speaker": "Quân sư",
-          "text": "Năm năm trước trong cung có lời đồn: Đỗ Thích nằm mơ thấy sao rơi vào miệng, lại có câu “Đỗ Thích thí Đinh Đinh”.",
-          "note": "Toàn thư chép lời sấm năm 974 và giấc mơ của Đỗ Thích. Game kể lại như lời đồn trong cung và ghi rõ là **sấm truyền**."
-        },
-        {
-          "speaker": "Nguyễn Bặc",
-          "text": "Lời đồn thì để sau. Lục từng hành lang, từng máng nước. Y không ra khỏi cung được đâu."
-        }
-      ]
-    },
-    {
-      "id": "p2-ch07-t9",
-      "title": "Mưa",
-      "setting": "Lượt 9. Trời đổ mưa. Ở một góc cung có bàn tay thò ra khỏi máng nước hứng nước mưa.",
-      "lines": [
-        {
-          "speaker": "Phạm Hạp",
-          "text": "Kia! Trong máng nước có người.",
-          "note": "Toàn thư chép Đỗ Thích núp trong máng nước của cung ba ngày; trời mưa, y khát, thò tay hứng nước uống thì bị cung nữ trông thấy."
-        },
-        {
-          "speaker": "Nguyễn Bặc",
-          "text": "Đỗ Thích! Bắt sống. Ta phải hỏi y trước mặt cả triều."
-        }
-      ]
-    },
-    {
-      "id": "p2-ch07-post",
-      "title": "Rước Vệ Vương",
-      "setting": "Đỗ Thích đã bị bắt và xử tội. Nguyễn Bặc, Đinh Điền và Lê Hoàn rước Vệ Vương Đinh Toàn lên ngôi. Dương Thái hậu ngồi sau rèm.",
-      "lines": [
-        {
-          "speaker": "Dương Thái hậu",
-          "text": "Con ta mới sáu tuổi. Các khanh là bề tôi cũ của tiên đế, xin hết lòng giúp nó.",
-          "note": "Toàn thư chép Nguyễn Bặc bắt được Đỗ Thích và xử tội; Bặc, Đinh Điền, Lê Hoàn rước Vệ Vương Toàn, sáu tuổi, lên ngôi; mẹ là Dương Thị được tôn làm hoàng thái hậu. Tên Dương Vân Nga là theo truyền thống dân gian."
-        },
-        {
-          "speaker": "Lê Hoàn",
-          "text": "Thần xin đem thân này giữ ngôi cho Vệ Vương."
-        },
-        {
-          "speaker": "Nguyễn Bặc",
-          "text": "*(khẽ, với Phạm Hạp)* Lời ấy hay. Để xem việc làm có như lời không."
-        },
-        {
-          "speaker": "Quân sư",
-          "text": "Tôi chép đêm nay vào sách mà tay còn run. Một nhà dựng nước mười năm, mất trong một đêm."
-        }
-      ]
-    },
-    {
-      "id": "p2-ch08-pre",
-      "title": "Hai lời trước trận",
-      "setting": "Cuối năm 979. Lê Hoàn nhiếp chính, xưng Phó Vương. Nguyễn Bặc, Đinh Điền, Phạm Hạp cất quân theo hai đường thủy bộ tiến về kinh.",
-      "lines": [
-        {
-          "speaker": "Nguyễn Bặc",
-          "text": "Hạp, Hoàn đã xưng Phó Vương. Vua nhỏ trong tay y. Ta khởi binh không phải làm loạn, mà là giữ ngôi cho nhà Đinh.",
-          "note": "Toàn thư chép Bặc, Điền, Hạp ngờ Lê Hoàn sẽ làm điều bất lợi cho vua nhỏ nên khởi binh. Sử thần Ngô Sĩ Liên bàn rằng hai ông khởi binh không phải làm loạn mà một lòng phù tá nhà Đinh. Cuộc nói chuyện này là viết thêm."
-        },
-        {
-          "speaker": "Phạm Hạp",
-          "text": "Tôi theo ông từ khi còn đánh nhau bằng gậy gỗ ở chân núi. Đi đâu tôi cũng theo."
-        },
-        {
-          "speaker": "Dương Thái hậu",
-          "text": "*(ở Hoa Lư)* Bọn Bặc kéo quân tới, mẹ con ta biết trông vào ai?"
-        },
-        {
-          "speaker": "Lê Hoàn",
-          "text": "Thần sẽ đảm đương việc này. Xin Thái hậu yên lòng.",
-          "note": "phỏng theo Toàn thư: Thái hậu lo sợ hỏi kế, Lê Hoàn đáp sẽ đảm đương."
-        },
-        {
-          "speaker": "Quân sư",
-          "text": "Bên kia là những người tôi từng chép tên bằng mực đỏ. Hôm nay tôi chép họ ở trang bên kia."
-        }
-      ]
-    },
-    {
-      "id": "p2-ch08-t6",
-      "title": "Ra sông",
-      "setting": "Lượt 6. Đinh Điền và Nguyễn Bặc thua trên bộ, rút xuống thuyền đánh ra sông.",
-      "lines": [
-        {
-          "speaker": "Lê Hoàn",
-          "text": "Gió đang đổi. Cung thủ lên bờ, tẩm dầu đầu tên. Chờ gió thổi về phía thuyền chúng.",
-          "note": "Toàn thư chép Lê Hoàn nhân chiều gió phóng lửa đốt thuyền, chém Đinh Điền tại trận, bắt Nguyễn Bặc."
-        },
-        {
-          "speaker": "Quân sư",
-          "text": "Thuyền chúng đậu sát nhau. Một chiếc bén lửa thì chiếc bên cạnh cũng khó thoát."
-        }
-      ]
-    },
-    {
-      "id": "p2-ch08-t8",
-      "title": "Thuyền Chiêm ngoài cửa biển",
-      "setting": "Lượt 8. Ngoài cửa sông xuất hiện một đoàn thuyền lạ, cờ hiệu Chiêm Thành.",
-      "lines": [
-        {
-          "speaker": "Quân sư",
-          "text": "Ngô Nhật Khánh dẫn thuyền Chiêm theo cửa biển định đánh Hoa Lư. Mây ngoài khơi đen kịt.",
-          "note": "Toàn thư chép Ngô Nhật Khánh dẫn hơn nghìn chiến thuyền Chiêm Thành theo cửa Đại Ác, Tiểu Khang định đánh Hoa Lư; gặp gió bão, thuyền đắm, Khánh chết, chỉ thuyền vua Chiêm thoát được. Bão là chuyện sử chép, không phải công của quân ta."
-        },
-        {
-          "speaker": "Lê Hoàn",
-          "text": "Mặc chúng. Việc trước mắt là trên sông này."
-        }
-      ]
-    },
-    {
-      "id": "p2-ch08-post",
-      "title": "Hai cách chép",
-      "setting": "Đinh Điền đã tử trận, Nguyễn Bặc bị bắt. Phạm Hạp chạy về hương Cát Lợi rồi cũng bị bắt sống.",
-      "lines": [
-        {
-          "speaker": "Lê Hoàn",
-          "text": "Bặc, ông khởi binh đánh vào kinh, làm kinh sợ vua nhỏ. Tội ấy không tha được."
-        },
-        {
-          "speaker": "Nguyễn Bặc",
-          "text": "Tôi chết vì nhà Đinh. Còn ông, rồi sử chép ông vì ai?",
-          "note": "Toàn thư chép Lê Hoàn kể tội rồi chém Nguyễn Bặc; Phạm Hạp chạy về hương Cát Lợi, bị bắt sống. Lời Nguyễn Bặc là viết thêm."
-        },
-        {
-          "speaker": "Quân sư",
-          "text": "Tôi chép cả hai. Lời Phó Vương kể tội, và lời người chép sử đời sau nói hai ông một lòng phù nhà Đinh."
-        },
-        {
-          "speaker": "Lê Hoàn",
-          "text": "Tiên sinh cứ chép. Ta không cấm sách nói thật."
-        }
-      ]
-    },
-    {
-      "id": "p2-ch09-pre",
-      "title": "Áo long cổn",
-      "setting": "Năm Canh Thìn (980), ở Hoa Lư. Tin báo nhà Tống sắp chia đường sang đánh. Dương Thái hậu hỏi các tướng ai có thể đi đánh giặc.",
-      "lines": [
-        {
-          "speaker": "Phạm Cự Lạng",
-          "text": "Thưởng phạt không rõ thì quân lính không chịu gắng sức. Vua còn nhỏ, chúng tôi liều chết lập được chút công, ai biết cho? Chi bằng tôn Thập đạo tướng quân làm Thiên tử rồi hãy ra quân.",
-          "note": "phỏng theo lời Phạm Cự Lạng trong Toàn thư, năm Canh Thìn [980]. Toàn thư chép quân sĩ đều hô vạn tuế, Thái hậu thấy mọi người vui lòng bèn lấy áo long cổn khoác lên người Lê Hoàn, mời lên ngôi."
-        },
-        {
-          "speaker": "Dương Thái hậu",
-          "text": "Ý quân sĩ đã vậy. Thập đạo tướng quân, khanh nhận áo này."
-        },
-        {
-          "speaker": "Lê Hoàn",
-          "text": "Thần nhận áo, cũng nhận cả việc giữ nước. Vệ Vương sẽ được đối đãi tử tế.",
-          "note": "Toàn thư chép Lê Hoàn lên ngôi, đổi niên hiệu Thiên Phúc, giáng Đinh Toàn làm Vệ Vương. Lời hứa của Lê Hoàn là viết thêm."
-        },
-        {
-          "speaker": "Quân sư",
-          "text": "Giặc chưa tới. Ta còn vài ngày để đóng cọc trên sông và dựng chốt trên đường núi."
-        },
-        {
-          "speaker": "Lê Hoàn",
-          "text": "Và một lá thư. Viết dưới tên Vệ Vương, xin nhà Tống phong. Thư đi được bao xa thì giặc chậm được bấy nhiêu.",
-          "note": "Toàn thư chép Lê Hoàn sai sứ đưa thư giả danh Đinh Toàn xin phong. Việc dựng chốt và đóng cọc trong năm 980 là chi tiết lối chơi."
-        }
-      ]
-    },
-    {
-      "id": "p2-ch09-t7",
-      "title": "Thám báo",
-      "setting": "Lượt 7. Trên đường núi phía đông xuất hiện mấy kỵ binh lạ, cờ Tống.",
-      "lines": [
-        {
-          "speaker": "Phạm Cự Lạng",
-          "text": "Thám báo. Để chúng về được thì giặc biết hết chỗ ta đóng cọc.",
-          "note": "toán thám báo Tống là chi tiết lối chơi, Toàn thư không chép."
-        },
-        {
-          "speaker": "Lê Hoàn",
-          "text": "Đừng để con nào chạy thoát."
-        }
-      ]
-    },
-    {
-      "id": "p2-ch09-post",
-      "title": "Thư và giáo",
-      "setting": "Phòng tuyến đã dựng xong. Sứ giả đã qua biên giới.",
-      "lines": [
-        {
-          "speaker": "Quân sư",
-          "text": "Nhà Tống đáp thư rồi. Họ đòi cha con họ Đinh sang chầu; không thì sẽ đem quân sang.",
-          "note": "Toàn thư chép vua Tống gửi thư trách, đòi Đinh Toàn sang chầu và dọa sẽ đem quân đánh. Câu chữ ở đây là tóm lược, không trích nguyên văn."
-        },
-        {
-          "speaker": "Lê Hoàn",
-          "text": "Thì để họ đến. Cọc đã đóng, chốt đã dựng."
-        },
-        {
-          "speaker": "Phạm Cự Lạng",
-          "text": "Bệ hạ. Tôi là người đầu tiên xin tôn bệ hạ. Trận này tôi xin đi trước."
-        },
-        {
-          "speaker": "Lê Hoàn",
-          "text": "Ông đi trước. Ta đi ngay sau lưng ông."
-        }
-      ]
-    },
-    {
-      "id": "p2-ch10-pre",
-      "title": "Lạng Sơn",
-      "setting": "Mùa xuân năm Tân Tỵ (981). Hầu Nhân Bảo và Tôn Toàn Hưng đem quân Tống tới Lạng Sơn. Lê Hoàn tự làm tướng đi chặn.",
-      "lines": [
-        {
-          "speaker": "Lê Hoàn",
-          "text": "Quân Tống đông, đánh thẳng thì ta thiệt. Nhưng Nhân Bảo muốn lập công trước, y sẽ tham.",
-          "note": "Toàn thư chép năm Tân Tỵ [981], Hầu Nhân Bảo, Tôn Toàn Hưng đến Lạng Sơn; vua tự làm tướng đi chặn, sai quân sĩ trá hàng để dụ Nhân Bảo rồi bắt chém."
-        },
-        {
-          "speaker": "Quân sư",
-          "text": "Đường vào đây chỉ có một thung lũng giữa hai dãy núi. Ai dựng cờ hàng ở đó, Nhân Bảo sẽ tự vào nhận."
-        },
-        {
-          "speaker": "Phạm Cự Lạng",
-          "text": "Tôi giữ đèo phía tây. Chừng nào cờ hàng chưa dựng thì không một tên Tống nào qua được.",
-          "note": "Toàn thư không chép người trá hàng là ai; trong game đó là một người lính không tên."
-        }
-      ]
-    },
-    {
-      "id": "p2-ch10-t4",
-      "title": "Cờ hàng",
-      "setting": "Lượt 4. Trong thung lũng, một người lính Đại Cồ Việt giương cờ trắng.",
-      "lines": [
-        {
-          "speaker": "Hầu Nhân Bảo",
-          "text": "Giặc Giao Chỉ xin hàng rồi. Theo ta vào nhận hàng! Công đầu là của ta.",
-          "note": "lời Hầu Nhân Bảo là viết thêm."
-        },
-        {
-          "speaker": "Lê Hoàn",
-          "text": "Chờ y vào hẳn trong thung lũng. Chưa ai được động."
-        }
-      ]
-    },
-    {
-      "id": "p2-ch10-post",
-      "title": "Chém Nhân Bảo",
-      "setting": "Hầu Nhân Bảo đã bị chém. Quân Tống ở Lạng Sơn tan vỡ.",
-      "lines": [
-        {
-          "speaker": "Quân sư",
-          "text": "Tôi chép: “Sai quân trá hàng, dụ Nhân Bảo rồi chém.” Chừng ấy chữ. Người lính cầm cờ trắng không có tên."
-        },
-        {
-          "speaker": "Lê Hoàn",
-          "text": "Thì tiên sinh chép thêm một dòng: người ấy đứng giữa thung lũng mà không run."
-        },
-        {
-          "speaker": "Phạm Cự Lạng",
-          "text": "Ở Bạch Đằng còn Lưu Trừng, ở Tây Kết còn Trần Khâm Tộ.",
-          "note": "Toàn thư chép cùng năm, Trần Khâm Tộ đến Tây Kết, Lưu Trừng đến sông Bạch Đằng. Tôn Toàn Hưng về sau bị nhà Tống xử tội vì thua trận; game cho ông rút lui."
-        }
-      ]
-    },
-    {
-      "id": "p2-ch11-pre",
-      "title": "Bạch Đằng lần thứ hai",
-      "setting": "Năm 981. Thủy quân Tống của Lưu Trừng tiến vào sông Bạch Đằng.",
-      "lines": [
-        {
-          "speaker": "Quân sư",
-          "text": "Bốn mươi ba năm trước, ông tổ nhà tôi đứng ở bờ sông này nhìn thuyền Nam Hán mắc cọc. Sách nhà tôi còn ghi giờ nước rút.",
-          "note": "Toàn thư chép Lê Hoàn sai đóng cọc ngăn sông ở “Chi Lăng”; vị trí còn tranh luận. Game đặt bãi cọc ở Bạch Đằng, nơi thủy quân Lưu Trừng tiến vào. Xem trang Sơn Hà Lục của chương."
-        },
-        {
-          "speaker": "Lê Hoàn",
-          "text": "Vậy tiên sinh nói khi nào nước rút. Thuyền nhẹ nhử chúng vào bãi cọc, bộ binh chờ trên bờ."
-        },
-        {
-          "speaker": "Phạm Cự Lạng",
-          "text": "Xong trên sông, còn Trần Khâm Tộ ở Tây Kết. Y nghe tin thủy quân thua thì thế nào cũng chạy."
-        }
-      ]
-    },
-    {
-      "id": "p2-ch11-t7",
-      "title": "Đuổi theo Khâm Tộ",
-      "setting": "Lượt 7. Quân Tống ở Tây Kết nhổ trại rút đi.",
-      "lines": [
-        {
-          "speaker": "Lê Hoàn",
-          "text": "Đuổi! Bắt sống được tướng thì đưa về Hoa Lư.",
-          "note": "Toàn thư chép Trần Khâm Tộ nghe tin thủy quân thua thì rút; vua đuổi đánh, quân Tống chết quá nửa, bắt được tướng Quách Quân Biện, Triệu Phụng Huân đưa về Hoa Lư."
-        }
-      ]
-    },
-    {
-      "id": "p2-ch11-post",
-      "title": "Hai tướng bị bắt",
-      "setting": "Quách Quân Biện và Triệu Phụng Huân bị giải về Hoa Lư.",
-      "lines": [
-        {
-          "speaker": "Phạm Cự Lạng",
-          "text": "Hai người này, chém hay giữ?"
-        },
-        {
-          "speaker": "Lê Hoàn",
-          "text": "Giữ. Rồi sẽ trả về. Đánh xong thì phải nói chuyện được với nhà Tống.",
-          "note": "Toàn thư chép về sau Lê Hoàn sai sứ sang Tống, trả Quân Biện và Phụng Huân để giữ hòa hiếu. Lời Lê Hoàn ở đây là viết thêm."
-        },
-        {
-          "speaker": "Quân sư",
-          "text": "Tôi chép trận này cạnh trận năm 938. Hai trang cách nhau bốn mươi ba năm, cùng một con sông."
-        }
-      ]
-    },
-    {
-      "id": "p2-ch12-pre",
-      "title": "Hai sứ giả",
-      "setting": "Năm Nhâm Ngọ (982). Sứ giả Từ Mục và Ngô Tử Canh sang Chiêm Thành bị giữ lại. Lê Hoàn đóng chiến thuyền, tự làm tướng đi đánh.",
-      "lines": [
-        {
-          "speaker": "Lê Hoàn",
-          "text": "Năm 979 thuyền Chiêm theo Ngô Nhật Khánh đến tận cửa biển nước ta. Nay lại giữ sứ của ta.",
-          "note": "Toàn thư chép năm Nhâm Ngọ [982], vua đánh Chiêm Thành vì Chiêm giữ sứ giả Từ Mục, Ngô Tử Canh."
-        },
-        {
-          "speaker": "Quân sư",
-          "text": "Thành Chiêm chỉ có một cổng ở phía tây. Hai sứ giả bị giam trong thành."
-        },
-        {
-          "speaker": "Phạm Cự Lạng",
-          "text": "Phá cổng trước. Vào được rồi mới tính chuyện cứu người."
-        }
-      ]
-    },
-    {
-      "id": "p2-ch12-cong",
-      "title": "Cổng vỡ",
-      "setting": "Cổng thành Chiêm vỡ. Vua Chiêm Bế Mi Thuế dẫn thân binh ra đánh.",
-      "lines": [
-        {
-          "speaker": "Lê Hoàn",
-          "text": "Đó là vua Chiêm. Theo ta!",
-          "note": "Toàn thư chép Bế Mi Thuế bị chém tại trận. Diễn biến phá cổng là chi tiết lối chơi."
-        }
-      ]
-    },
-    {
-      "id": "p2-ch12-post",
-      "title": "Chương cuối của một đời sách",
-      "setting": "Bế Mi Thuế đã bị chém. Quân Đại Cồ Việt ở lại đất Chiêm.",
-      "lines": [
-        {
-          "speaker": "Phạm Cự Lạng",
-          "text": "Quân ta đã san phẳng thành trì, phá hủy tông miếu của họ. Bệ hạ muốn chép thế nào?",
-          "note": "Toàn thư chép quân ta chém Bế Mi Thuế, bắt quân sĩ rất nhiều, “san phẳng thành trì, phá hủy tông miếu”, một năm thì về."
-        },
-        {
-          "speaker": "Lê Hoàn",
-          "text": "Chép như đã làm."
-        },
-        {
-          "speaker": "Quân sư",
-          "text": "Tôi chép đủ. Sơn Hà Lục chép cả trận Bạch Đằng lẫn thành Chiêm bị phá. Người đọc sau này tự xét."
-        },
-        {
-          "speaker": "Quân sư",
-          "text": "*(viết)* Từ ngọn cờ lau bên sông tới thành Chiêm, mười lăm năm. Tôi dừng bút ở đây. Trang sau là của người khác trong nhà."
+          "text": "Nhớ lấy tên những người đứng cạnh ta. Không có họ thì không có ngày hôm nay."
         }
       ]
     }

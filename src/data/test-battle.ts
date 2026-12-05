@@ -48,7 +48,6 @@ interface Spec {
   weaponId: string;
   pos: [number, number];
   isProtected?: boolean;
-  isAvatar?: boolean;
   isBoss?: boolean;
   behavior?: Behavior;
   guardArea?: [number, number][];
@@ -70,7 +69,6 @@ function unit(s: Spec): UnitState {
     pos: s.pos,
     acted: false,
     isProtected: s.isProtected,
-    isAvatar: s.isAvatar,
     isBoss: s.isBoss,
     behavior: s.behavior,
     guardArea: s.guardArea,
@@ -86,7 +84,7 @@ function area(x0: number, y0: number, x1: number, y1: number): [number, number][
 const FORT_AREA = area(9, 0, 13, 4);
 
 export const TEST_UNITS: UnitState[] = [
-  unit({ id: "quan-su", name: "Quân sư", label: "QS", faction: "player", archetypes: ["tactician"], stats: stats(18, 4, 3, 6, 7, 7, 8, 5), weaponId: "quat-lenh", pos: [1, 8], isProtected: true, isAvatar: true }),
+  unit({ id: "quan-su", name: "Quân sư", label: "QS", faction: "player", archetypes: ["tactician"], stats: stats(18, 4, 3, 6, 7, 7, 8, 5), weaponId: "quat-lenh", pos: [1, 8], isProtected: true }),
   unit({ id: "chu-tuong", name: "Chủ tướng", label: "Tướng", faction: "player", archetypes: ["lord"], stats: stats(24, 7, 5, 2, 7, 8, 6, 5), weaponId: "kiem-sat", pos: [2, 8], isProtected: true }),
   unit({ id: "giao-binh", name: "Giáo binh", label: "Giáo", faction: "player", archetypes: ["vanguard"], stats: stats(22, 7, 6, 1, 5, 5, 3, 5), weaponId: "giao-sat", pos: [3, 7] }),
   unit({ id: "ky-binh", name: "Kỵ binh", label: "Kỵ", faction: "player", archetypes: ["flanker"], moveType: "cavalry", stats: stats(21, 7, 5, 1, 6, 9, 4, 7), weaponId: "giao-ky", pos: [1, 9] }),

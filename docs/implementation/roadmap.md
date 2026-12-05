@@ -112,12 +112,12 @@ Mỗi phần là một bản phát hành nhỏ, cơ chế mới đi kèm:
 
 ### Phần II (05/12/2026)
 
-- [x] 12 chương chơi được, mở lần lượt sau khi thắng Phần I; màn chọn chương có thẻ theo phần.
+- [x] 12 chương chơi được, mở lần lượt sau khi thắng Phần I; màn chọn chương có thẻ theo phần. Ngày 05/12/2026 tách thành Phần II Đinh Bộ Lĩnh (Ch.1–5) và Phần III Lê Hoàn (Ch.1–7).
 - [x] Cơ chế mới: bãi lau che quân, địch đầu hàng ở 0 HP (sang phe ta), hành vi `march`, đổi tầm nhìn và lộ diện giữa trận, rút quân khỏi bản đồ theo kịch bản, trận diễn tập, *Hỏa công* theo chiều gió, cầu tre. Xem [data-model.md](data-model.md#bổ-sung-ở-phần-ii).
 - [x] Kỹ năng riêng của nhân vật Phần II. Xem [combat-spec.md](combat-spec.md#ghi-chú-triển-khai-kỹ-năng-riêng-phần-ii-m5-05122026).
-- [x] Báu vật gia truyền: sang phần mới, quân sư đời sau nhận +1 vào chỉ số cao nhất của quân sư đời trước.
+- [x] ~~Báu vật gia truyền~~ (đã bỏ cùng quân sư, 05/12/2026).
 - [x] Binh chủng Phần II (thập đạo bộ, cung, kỵ; *Hoàng đế Tiền Lê* bậc 3).
-- [ ] Cân bằng. Bot thử thô thắng được cả 12 chương ở mức Bình thường, nhưng Ch.3, Ch.5 và Ch.8 bot thắng dưới một nửa số lần; Ch.9, Ch.10, Ch.12 lại thắng quá nhanh.
+- [ ] Cân bằng. Bot thử thô thắng được cả 12 chương ở mức Bình thường, nhưng Ch.3, Ch.5 (Phần II) và Ch.3 (Phần III) bot thắng dưới một nửa số lần; Phần III Ch.4, 5, 7 lại thắng quá nhanh. Số liệu này đo khi còn quân sư.
 
 GDD và kịch bản Support đã tách xong Phần VI và VII, xem [content-pipeline.md](content-pipeline.md#tách-phần-vi-hậu-lê-và-phần-vii-tây-sơn).
 

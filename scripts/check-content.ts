@@ -164,7 +164,7 @@ function checkChapter(f: string, c: ChapterDef): void {
     for (const u of refs.units) if (!ids.has(u)) err(`nhiệm vụ ${o.id}: không có quân ${u}`);
     for (const a of refs.areas) if (!(a in c.areas)) err(`nhiệm vụ ${o.id}: không có vùng ${a}`);
   }
-  for (const s of [c.dialogues.pre, c.dialogues.post]) if (s && !sceneIds.has(s)) err(`không có cảnh hội thoại ${s}`);
+  for (const s of [c.dialogues.pre, c.dialogues.post].flat()) if (s && !sceneIds.has(s)) err(`không có cảnh hội thoại ${s}`);
   for (const o of objs) {
     const refs = { units: [] as string[], areas: [] as string[], loose: [] as string[] };
     conditionRefs(o.condition, refs);

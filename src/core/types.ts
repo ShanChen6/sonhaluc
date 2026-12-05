@@ -69,10 +69,9 @@ export interface UnitState {
   durability: number;
   pos: [number, number];
   acted: boolean;
-  /** Gục thì thua (chủ tướng, quân sư). */
+  /** Gục thì thua (nhân vật chính, người cần bảo vệ). */
   isProtected?: boolean;
   isBoss?: boolean;
-  isAvatar?: boolean;
   /** Hành vi AI (chỉ phe địch). */
   behavior?: Behavior;
   /** Vùng kích hoạt của `guard-area`. */

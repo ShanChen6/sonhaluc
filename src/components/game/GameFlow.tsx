@@ -1,6 +1,6 @@
 "use client";
 
-// Luồng màn của bản chơi thử (ui-ux.md mục 1): tiêu đề → đặt tên quân sư → chọn độ khó của phần →
+// Luồng màn của bản chơi thử (ui-ux.md mục 1): tiêu đề → đặt tên người chơi → chọn độ khó của phần →
 // chọn chương → hội thoại trước trận → chuẩn bị trận → trận → tổng kết → hội thoại sau trận.
 
 import Link from "next/link";
@@ -13,8 +13,6 @@ import {
   applyPromotion,
   availableConversations,
   equip,
-  heirloomStat,
-  inheritHeirloom,
   rankUp,
   repair,
   settleVictory,
@@ -25,24 +23,13 @@ import {
 } from "@/core/progress/campaign";
 import { promotedStats, promotionTarget } from "@/core/progress/classes";
 import type { Difficulty } from "@/core/types";
-import { STAT_LABEL } from "@/components/labels";
-import { benchFor, canStandAt, chaptersOf, chapterUnlocked, CHAPTERS, AVATAR_CLASSES, classById, classIdOf, partInfo, PARTS, partUnlocked, fixedWeaponIds, LIBRARY, loadChapter, openSlots, placementUnitId, rewardsFor, sceneById, supportPair, SUPPORTS, unitDef } from "@/data/chapters";
+import { benchFor, canStandAt, chaptersOf, chapterUnlocked, CHAPTERS, classById, classIdOf, partInfo, PARTS, partUnlocked, fixedWeaponIds, LIBRARY, loadChapter, openSlots, placementUnitId, rewardsFor, sceneById, sceneIds, supportPair, SUPPORTS, unitDef } from "@/data/chapters";
 import { RULESET, weapon } from "@/data/rules";
 import type { StoryScene } from "@/data/schema";
 import { clearSave, cleanName, loadSave, NAME_MAX, newSave, recordClear, writeSave, type SaveData } from "@/lib/save";
 
 /** Phần mới nhất đã mở trong bản lưu. */
 const latestPart = (s: SaveData | null): number => (s ? Math.max(...PARTS.filter((p) => partUnlocked(p.part, s.cleared)).map((p) => p.part)) : 1);
-
-/** Lời dẫn đầu phần mới: sách sang đời sau, kèm báu vật gia truyền nếu quân sư đời trước đã ra trận. */
-function heirloomNote(save: SaveData, part: number): string | undefined {
-  if (part <= 1) return undefined;
-  const prev = save.progress.roster[partInfo(part - 1).avatar];
-  const head = `Cuốn Sơn Hà Lục sang tay người đời sau của dòng họ, vẫn mang tên ${save.playerName}.`;
-  if (!prev) return head;
-  const stat = heirloomStat(prev.stats);
-  return `${head} Kèm theo sách là báu vật gia truyền của đời trước: quân sư mới nhận thêm +1 ${STAT_LABEL[stat]}.`;
-}
 
 type Screen =
   | { k: "loading" }
@@ -51,11 +38,11 @@ type Screen =
   | { k: "difficulty" }
   | { k: "chapters" }
   | { k: "library" }
-  | { k: "pre"; id: string }
+  | { k: "pre"; id: string; i?: number }
   | { k: "prep"; id: string }
   | { k: "battle"; id: string }
   | { k: "report"; id: string; report: VictoryReport }
-  | { k: "post"; id: string }
+  | { k: "post"; id: string; i?: number }
   | { k: "support"; ref: ConversationRef; back: Screen };
 
 const chapter = (id: string) => CHAPTERS.find((c) => c.id === id)!;
@@ -97,8 +84,8 @@ export default function GameFlow() {
   const startChapter = (id: string) => {
     setDeploy({});
     setExpHeir(undefined);
-    const pre = chapter(id).dialogues.pre;
-    setScreen(pre && sceneById(pre) ? { k: "pre", id } : { k: "prep", id });
+    const pre = sceneIds(chapter(id).dialogues.pre);
+    setScreen(pre.some((x) => sceneById(x)) ? { k: "pre", id } : { k: "prep", id });
   };
 
   const available = (n: number) => (save ? availableConversations(RULESET.rules, SUPPORTS[part] ?? [], save.progress, n) : []);
@@ -125,13 +112,9 @@ export default function GameFlow() {
         <DifficultySelect
           part={part}
           partName={partInfo(part).name}
-          note={heirloomNote(save!, part)}
-          classes={save!.progress.roster[partInfo(part).avatar] ? undefined : AVATAR_CLASSES.map((c) => ({ id: c.id, name: c.name, text: c.avatar!.text, start: c.avatar!.start }))}
           onBack={() => setScreen({ k: "title" })}
-          onPick={(d, classId) => {
-            let progress = part > 1 ? inheritHeirloom(save!.progress, part, partInfo(part - 1).avatar) : save!.progress;
-            if (classId) progress = { ...progress, avatarClass: { ...progress.avatarClass, [String(part)]: classId } };
-            update({ ...save!, progress, difficulty: { ...save!.difficulty, [String(part)]: d } });
+          onPick={(d) => {
+            update({ ...save!, difficulty: { ...save!.difficulty, [String(part)]: d } });
             setScreen({ k: "chapters" });
           }}
         />
@@ -153,10 +136,13 @@ export default function GameFlow() {
     case "pre":
     case "post": {
       const ch = chapter(screen.id);
-      const scene = sceneById((screen.k === "pre" ? ch.dialogues.pre : ch.dialogues.post) ?? "");
-      const done = () => setScreen(screen.k === "pre" ? { k: "prep", id: screen.id } : { k: "chapters" });
+      const ids = sceneIds(screen.k === "pre" ? ch.dialogues.pre : ch.dialogues.post);
+      const i = screen.i ?? 0;
+      const scene = sceneById(ids[i] ?? "");
+      const done = () =>
+        i + 1 < ids.length ? setScreen({ ...screen, i: i + 1 }) : setScreen(screen.k === "pre" ? { k: "prep", id: screen.id } : { k: "chapters" });
       if (!scene) return <SkipTo onDone={done} />;
-      return <Dialogue key={scene.id} scene={scene} playerName={save!.playerName} onDone={done} />;
+      return <Dialogue key={scene.id} scene={scene} onDone={done} />;
     }
     case "support": {
       const scene = supportScene(screen.ref);
@@ -165,12 +151,12 @@ export default function GameFlow() {
         setScreen(screen.back);
       };
       if (!scene) return <SkipTo onDone={() => setScreen(screen.back)} />;
-      return <Dialogue key={scene.id} scene={scene} playerName={save!.playerName} onDone={done} />;
+      return <Dialogue key={scene.id} scene={scene} onDone={done} />;
     }
     case "prep": {
       const def = chapter(screen.id);
       const progress = save!.progress;
-      const loaded = loadChapter(screen.id, { playerName: save!.playerName, progress, difficulty, deploy });
+      const loaded = loadChapter(screen.id, { progress, difficulty, deploy });
       const players = loaded.initial().units.filter((u) => u.faction === "player" && !u.structure && !u.transient);
       const fixed = fixedWeaponIds(def);
       const cleared = new Set(Object.keys(save!.cleared));
@@ -229,7 +215,7 @@ export default function GameFlow() {
           ],
         };
       });
-      const heir = players.some((u) => u.id === expHeir) ? expHeir! : (players.find((u) => u.isProtected && !u.isAvatar) ?? players[0])?.id;
+      const heir = players.some((u) => u.id === expHeir) ? expHeir! : (players.find((u) => u.isProtected) ?? players[0])?.id;
       return (
         <Prep
           title={shortTitle(screen.id)}
@@ -245,7 +231,6 @@ export default function GameFlow() {
           pairIds={(loaded.setup.supports ?? []).map((l) => l.id)}
           progress={progress}
           available={available(def.number)}
-          playerName={save!.playerName}
           onView={(ref) => setScreen({ k: "support", ref, back: screen })}
           onPromote={(id) => {
             const pr = withEntry(progress, id);
@@ -297,7 +282,6 @@ export default function GameFlow() {
           progress={save!.progress}
           available={available(chapter(screen.id).number)}
           newPage={LIBRARY.find((p) => p.chapterId === screen.id)}
-          playerName={save!.playerName}
           onView={(ref) => setScreen({ k: "support", ref, back: screen })}
           onContinue={() => setScreen(post ? { k: "post", id: screen.id } : { k: "chapters" })}
         />
@@ -324,7 +308,7 @@ function ChapterBattle({
   onExit: () => void;
 }) {
   // Nạp một lần khi vào trận; tiến trình đổi sau khi thắng không làm dựng lại trận đang mở.
-  const [loaded] = useState(() => loadChapter(id, { playerName: save.playerName, progress: save.progress, difficulty, deploy, expHeir }));
+  const [loaded] = useState(() => loadChapter(id, { progress: save.progress, difficulty, deploy, expHeir }));
   const startProgress = useMemo(() => save.progress, [loaded]); // eslint-disable-line react-hooks/exhaustive-deps
   return (
     <BattleScreen
@@ -348,7 +332,6 @@ function ChapterBattle({
       }
       onExit={onExit}
       sceneOf={sceneById}
-      playerName={save.playerName}
     />
   );
 }
@@ -383,10 +366,10 @@ function NameForm({ initial, onSubmit, onBack }: { initial: string; onSubmit: (n
   const [error, setError] = useState<string | null>(null);
   return (
     <main className="mx-auto flex min-h-dvh max-w-xl flex-col justify-center gap-6 px-6 py-12">
-      <h1 className="text-3xl font-bold text-son">Quân sư của Sơn Hà Lục</h1>
+      <h1 className="text-3xl font-bold text-son">Mở sách Sơn Hà Lục</h1>
       <p className="leading-relaxed">
-        Dòng họ bạn đời đời giữ cuốn sách <em>Sơn Hà Lục</em>. Năm 938, người mang sách là một quân sư trẻ ở Ái Châu,
-        theo Ngô Quyền. Quân sư là nhân vật hư cấu: chỉ bày mưu, không đổi được kết cục lịch sử.
+        Mỗi phần theo một nhân vật lịch sử: Ngô Quyền, Đinh Bộ Lĩnh, Lê Hoàn… Bạn cầm quân cùng họ qua những trận đánh mà sử đã chép.
+        Tên dưới đây chỉ dùng để đánh dấu bản lưu.
       </p>
       <form
         className="flex flex-col gap-2"
@@ -397,11 +380,11 @@ function NameForm({ initial, onSubmit, onBack }: { initial: string; onSubmit: (n
           onSubmit(n);
         }}
       >
-        <label htmlFor="ten-quan-su" className="font-semibold">
-          Tên quân sư
+        <label htmlFor="ten-nguoi-choi" className="font-semibold">
+          Tên người chơi
         </label>
         <input
-          id="ten-quan-su"
+          id="ten-nguoi-choi"
           className="rounded border border-dam/50 bg-white/60 px-3 py-2 text-lg"
           value={value}
           maxLength={NAME_MAX}
@@ -456,7 +439,7 @@ function ChapterSelect({
           Phần {info.roman} · {info.name}
         </h1>
         <span className="text-sm text-dam">
-          Quân sư {save.playerName} · Độ khó {DIFFICULTY_LABEL[difficulty].name}
+          {save.playerName} · Độ khó {DIFFICULTY_LABEL[difficulty].name}
         </span>
       </header>
       {parts.length > 1 && (

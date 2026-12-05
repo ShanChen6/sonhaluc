@@ -101,15 +101,13 @@ export interface BattleState {
   supplyExtra: number;
   feats: Record<string, number>;
   present: Record<string, string[]>;
-  /** Đồng minh được quân sư ghi tên (Ghi vào sử sách). */
-  marked?: string;
   /** Tầm nhìn do kịch bản đổi (null = thấy hết); undefined = theo `setup.vision`. */
   vision?: number | null;
   log: Command[];
 }
 
-/** `skill`: kỹ năng chủ động. `recruit` = Chiêu dụ (Ngô Xương Văn), `mark` = Ghi vào sử sách (quân sư), `fire` = Hỏa công. */
-export type SkillAction = "recruit" | "mark" | "fire";
+/** `skill`: kỹ năng chủ động. `recruit` = Chiêu dụ (Ngô Xương Văn), `fire` = Hỏa công. */
+export type SkillAction = "recruit" | "fire";
 export type Action = { kind: "wait" } | { kind: "attack"; targetId: string } | { kind: "skill"; skill: SkillAction; targetId: string };
 
 export type Command =
@@ -321,16 +319,10 @@ function onDefeated(setup: BattleSetup, s: BattleState, dead: UnitState, events:
     events.push({ type: "skill", unitId: killer.id, skill: SKILL.vanThang });
     bump(s, SKILL.vanThang);
   }
-  if (dead.isBoss && killer && killer.id === s.marked && killer.faction === "player") {
-    // Được ghi vào sử sách: Sĩ khí tăng thêm một lần như hạ chỉ huy.
-    shiftMorale(setup, s, "player", "defeatCommander", events);
-    events.push({ type: "skill", unitId: killer.id, skill: SKILL.ghiSu });
-    bump(s, SKILL.ghiSu);
-  }
 }
 
 /** Kiểm tra kỹ năng chủ động. `to`: ô người dùng đứng sau khi đi. */
-const SKILL_OF: Record<SkillAction, string> = { recruit: SKILL.quayGiao, mark: SKILL.ghiSu, fire: SKILL.hoaCong };
+const SKILL_OF: Record<SkillAction, string> = { recruit: SKILL.quayGiao, fire: SKILL.hoaCong };
 const usedKey = (u: UnitState, skill: SkillAction) => (skill === "fire" ? `used:${SKILL.hoaCong}:${u.id}` : `used:${SKILL_OF[skill]}`);
 const isBoat = (u: UnitState) => u.moveType === "boat-light" || u.moveType === "boat-heavy";
 
@@ -347,14 +339,10 @@ function checkSkill(setup: BattleSetup, s: BattleState, u: UnitState, to: Pos, s
   }
   const id = SKILL_OF[skill];
   if (!has(u, id)) throw new CommandError(`${u.name} không có kỹ năng này`);
-  if (skill === "recruit") {
-    if (target.faction === u.faction || target.isBoss || target.isProtected || target.structure || target.passive)
-      throw new CommandError("Không chiêu dụ được mục tiêu này");
-    if (manhattan(to, target.pos) !== 1) throw new CommandError("Phải đứng kề mục tiêu");
-    if (s.morale[u.faction] < SKILL_NUM.quayGiaoMorale) throw new CommandError(`Sĩ khí cần từ ${SKILL_NUM.quayGiaoMorale}`);
-  } else if (target.faction !== u.faction || target.id === u.id || target.structure) {
-    throw new CommandError("Chỉ ghi tên một đồng minh khác");
-  }
+  if (target.faction === u.faction || target.isBoss || target.isProtected || target.structure || target.passive)
+    throw new CommandError("Không chiêu dụ được mục tiêu này");
+  if (manhattan(to, target.pos) !== 1) throw new CommandError("Phải đứng kề mục tiêu");
+  if (s.morale[u.faction] < SKILL_NUM.quayGiaoMorale) throw new CommandError(`Sĩ khí cần từ ${SKILL_NUM.quayGiaoMorale}`);
 }
 
 /** Mục tiêu hợp lệ của kỹ năng chủ động nếu `u` đứng ở `to` (rỗng nếu không có kỹ năng hoặc đã dùng). */
@@ -394,13 +382,10 @@ function runSkill(setup: BattleSetup, s: BattleState, u: UnitState, skill: Skill
     return;
   }
   events.push({ type: "skill", unitId: u.id, skill: id });
-  if (skill === "recruit") {
-    Object.assign(target, { faction: u.faction, acted: true, transient: true, triggered: true, behavior: undefined, guardArea: undefined });
-    bump(s, id);
-    events.push({ type: "switch", unitIds: [target.id], faction: u.faction });
-  } else {
-    s.marked = target.id;
-  }
+  // Chiêu dụ: địch đổi phe, thành quân tạm.
+  Object.assign(target, { faction: u.faction, acted: true, transient: true, triggered: true, behavior: undefined, guardArea: undefined });
+  bump(s, id);
+  events.push({ type: "switch", unitIds: [target.id], faction: u.faction });
 }
 
 function markReached(setup: BattleSetup, s: BattleState): void {

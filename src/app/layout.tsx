@@ -3,7 +3,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Sơn Hà Lục",
-  description: "Game chiến thuật theo lượt về lịch sử Việt Nam: 7 phần, 84 chương, từ Ngô Quyền đến Quang Trung.",
+  description: "Game chiến thuật theo lượt về lịch sử Việt Nam: mỗi phần theo một nhân vật lịch sử, từ Ngô Quyền đến Quang Trung.",
 };
 
 export const viewport: Viewport = {

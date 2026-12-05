@@ -59,14 +59,6 @@
   "startingMorale": 55,
   "player": [
     {
-      "id": "quan-su-p2",
-      "unitId": "quan-su-p2",
-      "at": [
-        9,
-        4
-      ]
-    },
-    {
       "id": "dinh-bo-linh",
       "unitId": "dinh-bo-linh",
       "at": [
@@ -364,7 +356,6 @@
   ],
   "deployment": {
     "forced": [
-      "quan-su-p2",
       "dinh-bo-linh"
     ]
   },

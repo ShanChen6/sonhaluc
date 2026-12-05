@@ -64,7 +64,7 @@ score = W_damage   × sát thương dự kiến (đã nhân Hit)
 
 Độ ưu tiên mục tiêu (cộng dồn):
 
-- **Chủ tướng hoặc quân sư:** `+3`, vì hạ họ là thắng trận.
+- **Chủ tướng hoặc người cần bảo vệ:** `+3`, vì hạ họ là thắng trận.
 - **Đơn vị Support hoặc Tactician:** `+2`.
 - **Đơn vị bị khắc chế bởi binh chủng của AI:** `+1`.
 - **Đơn vị HP dưới 30%:** `+1`.

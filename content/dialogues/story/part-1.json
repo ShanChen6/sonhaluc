@@ -16,16 +16,12 @@
           "note": "Toàn thư chép Ngô Quyền là con rể Dương Đình Nghệ, đang quản Ái Châu; Kiều Công Tiễn giết Đình Nghệ năm 937 và cầu viện Nam Hán."
         },
         {
-          "speaker": "Quân sư",
+          "speaker": "Dương Tam Kha",
           "text": "Đường ra Đại La phải qua mấy chốt canh. Bọn giữ chốt chưa biết quân ta đã đi."
         },
         {
           "speaker": "Ngô Quyền",
-          "text": "Tiên sinh là người của nhà giữ sách, theo ta từ hôm nào mà đã biết đường như người bản xứ?"
-        },
-        {
-          "speaker": "Quân sư",
-          "text": "Nhà tôi chép chuyện đất này đã mấy đời. Biết đường là việc đầu tiên của người chép sử."
+          "text": "Thì đánh lúc chúng chưa biết. Đi chậm một ngày là Công Tiễn có thêm một ngày chờ quân Hán."
         },
         {
           "speaker": "Đinh Công Trứ",
@@ -56,12 +52,12 @@
           "text": "Người ta không theo ta. Người ta theo cái lẽ phải đòi nợ máu cho Dương công."
         },
         {
-          "speaker": "Quân sư",
-          "text": "Hôm nay tôi chép một dòng: năm Mậu Tuất, Ngô Quyền cất quân từ Ái Châu."
+          "speaker": "Dương Tam Kha",
+          "text": "Năm Mậu Tuất, quân Ái Châu cất bước. Người đời sau sẽ nhớ ngày này."
         },
         {
           "speaker": "Ngô Quyền",
-          "text": "Chép ngắn thôi, tiên sinh. Đường tới Đại La còn dài."
+          "text": "Để người đời sau nhớ thì phải tới được Đại La đã. Đường còn dài."
         }
       ]
     },
@@ -79,7 +75,7 @@
           "text": "Đèo này hẹp, đứng trên đỉnh một người giữ được mười. Công Tiễn biết chọn chỗ."
         },
         {
-          "speaker": "Quân sư",
+          "speaker": "Đinh Công Trứ",
           "text": "Đường cái lên đèo ít dốc, đi nhanh mà đỡ tốn lương. Đi tắt qua đồi thì gần hơn nhưng lương hao gấp rưỡi."
         },
         {
@@ -135,12 +131,8 @@
         },
         {
           "speaker": "Đinh Công Trứ",
-          "text": "Tôi đứng cạnh tướng quân vì cùng một món nợ. Nợ ấy trả xong thì mỗi người về việc của mình."
-        },
-        {
-          "speaker": "Quân sư",
-          "text": "Tôi chép: quân Hoan Châu hội với quân Ái Châu ở đèo. Sử không chép, nhưng sách nhà tôi thì có.",
-          "note": "câu cuối là lời của nhân vật hư cấu; Toàn thư chỉ chép Đinh Công Trứ là nha tướng của Dương Đình Nghệ, quyền thứ sử Hoan Châu, về sau theo Ngô Vương."
+          "text": "Tôi đứng cạnh tướng quân vì cùng một món nợ. Nợ ấy trả xong thì mỗi người về việc của mình.",
+          "note": "Toàn thư chỉ chép Đinh Công Trứ là nha tướng của Dương Đình Nghệ, quyền thứ sử Hoan Châu, về sau theo Ngô Vương. Việc quân Hoan Châu hội quân ở đèo là hư cấu."
         }
       ]
     },
@@ -158,7 +150,7 @@
           "text": "Thuyền lương là mạch máu của thành. Chặt được thì Công Tiễn ngồi trong thành cũng đói."
         },
         {
-          "speaker": "Quân sư",
+          "speaker": "Dương Tam Kha",
           "text": "Bộ binh chỉ lội qua được ở khúc nước nông giữa sông. Thuyền của ta nhẹ, đuổi kịp thuyền lương."
         },
         {
@@ -178,7 +170,7 @@
       "setting": "Bến đò đã chiếm. Thủy tướng ven sông kéo thuyền vào bờ.",
       "lines": [
         {
-          "speaker": "Quân sư",
+          "speaker": "Đinh Công Trứ",
           "text": "Tôi đứng xem thủy tướng đánh. Họ không nhìn thuyền địch, họ nhìn mặt nước."
         },
         {
@@ -194,8 +186,8 @@
           "text": "Công Tiễn đã sai người sang Nam Hán. Quân Hán mà tới thì tới bằng thuyền."
         },
         {
-          "speaker": "Quân sư",
-          "text": "Vậy tôi chép thêm một mục: giờ nước lên xuống ở các cửa sông."
+          "speaker": "Ngô Quyền",
+          "text": "Từ nay hỏi dân chài cho kỹ: giờ nước lên xuống ở từng cửa sông."
         }
       ]
     },
@@ -218,7 +210,7 @@
           "text": "Người trong thành đồn có bắt giam mấy nghĩa sĩ không chịu theo Công Tiễn. Ngục ở sườn thành phía nam."
         },
         {
-          "speaker": "Quân sư",
+          "speaker": "Đinh Công Trứ",
           "text": "Đánh trong thành, giáo kiếm hao nhanh. Tướng quân đừng để vũ khí gãy giữa chừng."
         },
         {
@@ -254,8 +246,8 @@
           "text": "Người nhà cũng có kẻ đứng trước, kẻ đứng sau."
         },
         {
-          "speaker": "Quân sư",
-          "text": "*(viết, không nói)* Hôm nay Tam Kha hỏi một câu mà tướng quân không trả lời.",
+          "speaker": "Ngô Quyền",
+          "text": "*(im lặng một lúc lâu)* Đêm đã khuya. Ông về nghỉ đi.",
           "note": "Toàn thư chép Tam Kha là anh, có sách chép là em, của Dương hậu và là gia thần của Ngô Quyền. Cuộc trò chuyện này là viết thêm, báo trước việc ông cướp ngôi năm 944."
         }
       ]
@@ -271,12 +263,12 @@
           "note": "Toàn thư chép Ngô Quyền cho đóng cọc lớn vạt nhọn bịt sắt ở hai bên cửa biển."
         },
         {
-          "speaker": "Quân sư",
-          "text": "Tôi đã tính: triều lên ba ngày đầu, rút hai ngày. Cọc phải ngập khi nước lên và nhô khi nước rút, nên phải đóng đúng chỗ bãi bồi gặp lòng sông."
+          "speaker": "Ngô Quyền",
+          "text": "Dân chài nói triều lên ba ngày đầu, rút hai ngày. Cọc phải ngập khi nước lên và nhô khi nước rút, nên phải đóng đúng chỗ bãi bồi gặp lòng sông."
         },
         {
-          "speaker": "Ngô Quyền",
-          "text": "Tiên sinh tính giờ triều, ta tính lòng người. Hai thứ ấy mà khớp thì Hoằng Tháo không có đường ra."
+          "speaker": "Đinh Công Trứ",
+          "text": "Người tính giờ triều có rồi. Chỉ còn lòng người. Hai thứ ấy mà khớp thì Hoằng Tháo không có đường ra."
         },
         {
           "speaker": "Dương Tam Kha",
@@ -295,20 +287,20 @@
       "setting": "Trời hửng sáng. Nước bắt đầu lên, cọc chìm dần.",
       "lines": [
         {
-          "speaker": "Quân sư",
+          "speaker": "Dương Tam Kha",
           "text": "Ba cụm đã xong. Nước lên thì không ai thấy."
         },
         {
           "speaker": "Ngô Quyền",
-          "text": "Tiên sinh đã ngồi trên bãi suốt đêm. Sổ ghi giờ triều của tiên sinh ướt hết rồi."
+          "text": "Quân đứng dưới nước suốt đêm, áo ướt hết rồi."
         },
         {
-          "speaker": "Quân sư",
-          "text": "Sổ ướt thì chép lại. Cọc mà đóng sai chỗ thì không ai chép lại được."
+          "speaker": "Dương Tam Kha",
+          "text": "Áo ướt thì phơi lại. Cọc mà đóng sai chỗ thì không ai sửa được."
         },
         {
           "speaker": "Ngô Quyền",
-          "text": "Tiên sinh nói hay đấy. Khi nào yên, ta muốn đọc cuốn sách nhà tiên sinh."
+          "text": "Cho quân nghỉ nửa ngày. Khi nước lên lần nữa, chúng ta ra cửa sông."
         }
       ]
     },
@@ -327,7 +319,7 @@
           "note": "Toàn thư chép Ngô Quyền sai đóng cọc lớn vạt nhọn bịt sắt ở cửa biển, rồi nhân triều lên dùng thuyền nhẹ khiêu chiến, giả thua để dụ địch đuổi theo."
         },
         {
-          "speaker": "Quân sư",
+          "speaker": "Đinh Công Trứ",
           "text": "Nước lên ba lượt rồi rút. Thuyền nhẹ phải nhử chúng vào đúng bãi cọc trước khi nước rút."
         },
         {
@@ -364,12 +356,12 @@
           "text": "Chúng sẽ nhớ con nước ở đây. Chúng ta cũng phải nhớ."
         },
         {
-          "speaker": "Quân sư",
-          "text": "Tôi sẽ chép cả lịch con nước hôm nay vào sách. Đời sau có giặc theo đường này, người giữ nước sẽ biết phải làm gì."
+          "speaker": "Dương Tam Kha",
+          "text": "Phải ghi lại lịch con nước hôm nay. Đời sau có giặc theo đường này, người giữ nước sẽ biết phải làm gì."
         },
         {
           "speaker": "Ngô Quyền",
-          "text": "Chép đi, tiên sinh. Chép cho kỹ."
+          "text": "Ghi đi. Ghi cho kỹ."
         }
       ]
     },
@@ -391,7 +383,7 @@
           "text": "Đánh trận này để luyện quân thì vừa."
         },
         {
-          "speaker": "Quân sư",
+          "speaker": "Ngô Quyền",
           "text": "Đi đường bằng thì đỡ hao lương. Trận nhỏ mà tốn lương như trận lớn thì không đáng.",
           "note": "Toàn thư không chép trận dẹp dư đảng nào sau Bạch Đằng. Chương này là trận luyện quân hư cấu, đối thủ không có tên."
         }
@@ -415,8 +407,8 @@
           "text": "Họ cũng biết ai sẽ ngồi trên đầu họ sau này. Ta mong họ mang cơm vì lòng, không phải vì sợ."
         },
         {
-          "speaker": "Quân sư",
-          "text": "Trong sách nhà tôi, những năm dân mang cơm cho quân đều là những năm đất nước giữ được."
+          "speaker": "Đinh Công Trứ",
+          "text": "Ở Hoan Châu, những năm dân mang cơm cho quân đều là những năm đất ấy giữ được."
         }
       ]
     },
@@ -444,7 +436,7 @@
           "text": "Có tin một toán người lạ áp sát thành, định phá tháp canh ngay trong ngày lễ."
         },
         {
-          "speaker": "Quân sư",
+          "speaker": "Ngô Quyền",
           "text": "Giữ các tháp canh và cổng. Chúng không đông, nhưng làm rối ngày lễ thì lòng người dao động.",
           "note": "Toàn thư không chép cuộc tập kích nào vào Loa Thành năm 939. Trận giữ thành ở chương này là hư cấu."
         }
@@ -452,33 +444,25 @@
     },
     {
       "id": "p1-ch08-post",
-      "title": "Đặt tên cho sách",
-      "setting": "Lễ xong. Đêm ở Loa Thành, Ngô Quyền gọi quân sư vào.",
+      "title": "Lời gửi gắm",
+      "setting": "Lễ xong. Đêm ở Loa Thành, Ngô Quyền gọi Dương Tam Kha vào.",
       "lines": [
         {
           "speaker": "Ngô Quyền",
-          "text": "Tiên sinh chép bao nhiêu năm rồi mà sách nhà tiên sinh chưa có tên?"
-        },
-        {
-          "speaker": "Quân sư",
-          "text": "Nhà tôi chỉ gọi là cuốn sách. Chép núi, chép sông, chép người giữ núi sông."
-        },
-        {
-          "speaker": "Ngô Quyền",
-          "text": "Vậy gọi là *Sơn Hà Lục*. Núi sông còn thì sách còn."
+          "text": "Từ Ái Châu tới đây, ông đứng cạnh ta trong mọi trận."
         },
         {
           "speaker": "Dương Tam Kha",
-          "text": "*(đứng ngoài cửa)* Núi sông còn. Người thì không ai còn mãi."
+          "text": "Thần là người nhà. Người nhà thì đứng cạnh."
         },
         {
           "speaker": "Ngô Quyền",
-          "text": "Tam Kha, nếu một ngày ta không còn, ông giúp các con ta."
+          "text": "Các con ta còn nhỏ. Nếu một ngày ta không còn, ông giúp chúng."
         },
         {
           "speaker": "Dương Tam Kha",
           "text": "Thần nhớ.",
-          "note": "Toàn thư chép Ngô Quyền khi bệnh nặng có di chúc giao Tam Kha giúp con. Ở đây lời gửi gắm được đặt sớm hơn để nối sang Giai đoạn 3; tên *Sơn Hà Lục* là hư cấu."
+          "note": "Toàn thư chép Ngô Quyền khi bệnh nặng có di chúc giao Tam Kha giúp con. Ở đây lời gửi gắm được đặt sớm hơn."
         }
       ]
     },

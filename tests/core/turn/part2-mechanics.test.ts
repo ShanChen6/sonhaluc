@@ -3,13 +3,12 @@ import { describe, it } from "node:test";
 import { nextEnemyCommand } from "../../../src/core/ai/ai";
 import { forecast } from "../../../src/core/combat/combat";
 import { gridFromRows } from "../../../src/core/grid/grid";
-import { heirloomStat, inheritHeirloom, emptyProgress, withHeirlooms } from "../../../src/core/progress/campaign";
 import { SKILL } from "../../../src/core/skills/skills";
 import { alive, applyCommand, combatContext, createBattle, evaluateOutcome, unitById, visibleEnemies, type BattleSetup, type Command } from "../../../src/core/turn/battle";
 import { evaluate } from "../../../src/core/objectives/objectives";
 import type { ScriptEvent } from "../../../src/core/turn/script";
 import { RULESET } from "../../../src/data/rules";
-import { baseStats, LEGEND, mkSetup, mkUnit, OPEN_5X5 } from "../../helpers/units";
+import { LEGEND, mkSetup, mkUnit, OPEN_5X5 } from "../../helpers/units";
 
 type Units = Parameters<typeof createBattle>[0];
 const battle = (setup: BattleSetup, units: Units, morale = 60) => createBattle(units, { seed: 7, morale, playerSupply: 50 }, setup);
@@ -138,15 +137,6 @@ describe("cơ chế mới Phần II", () => {
     assert.equal(s.morale.player, 43);
   });
 
-  it("báu vật gia truyền: +1 chỉ số cao nhất của quân sư đời trước, chỉ nhận một lần mỗi phần", () => {
-    const pr = { ...emptyProgress(), roster: { "quan-su-p1": { unitId: "quan-su-p1", level: 9, exp: 0, stats: baseStats({ res: 12, lck: 11 }) } } };
-    assert.equal(heirloomStat(pr.roster["quan-su-p1"].stats), "res");
-    const once = inheritHeirloom(pr, 2, "quan-su-p1");
-    assert.deepEqual(once.heirlooms, [{ part: 2, stat: "res", from: "quan-su-p1" }]);
-    assert.equal(inheritHeirloom(once, 2, "quan-su-p1"), once);
-    assert.equal(withHeirlooms(baseStats(), once.heirlooms).res, baseStats().res + 1);
-    assert.equal(inheritHeirloom(emptyProgress(), 2, "quan-su-p1").heirlooms, undefined);
-  });
 
   it("điều kiện defeat-unit tính cả đơn vị đã chịu hàng", () => {
     assert.equal(evaluate({ units: [{ id: "b", faction: "player", hp: 5, pos: [0, 0], surrendered: true }] } as never, { type: "defeat-unit", unitId: "b" }), true);

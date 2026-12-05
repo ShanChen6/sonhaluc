@@ -1,8 +1,8 @@
 {
-  "id": "p2-ch08",
-  "part": 2,
-  "stage": 2,
-  "number": 8,
+  "id": "p3-ch03",
+  "part": 3,
+  "stage": 1,
+  "number": 3,
   "title": "Tây Đô và ngọn lửa trên sông",
   "context": "Cuối năm 979, Nguyễn Bặc, Đinh Điền, Phạm Hạp ngờ Lê Hoàn sẽ bất lợi cho vua nhỏ, chia đường thủy bộ tiến về kinh. Lê Hoàn đánh ở Tây Đô; Điền, Bặc thua, đem quân thủy ra đánh.",
   "seed": 2808,
@@ -69,14 +69,6 @@
   "startingSupply": 70,
   "startingMorale": 55,
   "player": [
-    {
-      "id": "quan-su-p2",
-      "unitId": "quan-su-p2",
-      "at": [
-        2,
-        3
-      ]
-    },
     {
       "id": "le-hoan",
       "unitId": "le-hoan",
@@ -204,7 +196,7 @@
       "effects": [
         {
           "type": "scene",
-          "id": "p2-ch08-t6"
+          "id": "p3-ch03-t6"
         },
         {
           "type": "notice",
@@ -340,7 +332,7 @@
       "effects": [
         {
           "type": "scene",
-          "id": "p2-ch08-t8"
+          "id": "p3-ch03-t8"
         },
         {
           "type": "spawn",
@@ -478,14 +470,13 @@
   ],
   "deployment": {
     "forced": [
-      "quan-su-p2",
       "le-hoan",
       "td-cung-1",
       "td-cung-2"
     ]
   },
   "dialogues": {
-    "pre": "p2-ch08-pre",
-    "post": "p2-ch08-post"
+    "pre": "p3-ch03-pre",
+    "post": "p3-ch03-post"
   }
 }

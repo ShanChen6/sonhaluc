@@ -60,7 +60,7 @@
       "promotesTo": {
         "classId": "hoang-de-tien-le",
         "minLevel": 1,
-        "requires": "cleared:p2-ch08"
+        "requires": "cleared:p3-ch03"
       },
       "promotionBonus": {
         "hp": 3,

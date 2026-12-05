@@ -13,7 +13,7 @@ Nền tảng phát hành: **web, responsive** (máy tính, máy tính bảng, đ
 | Tài liệu | Nội dung |
 | :--- | :--- |
 | [Game Design Document](docs/design/game-design-document.md) | Kiến trúc các phần, công thức chiến đấu, tài nguyên, nhân vật, đặc tả từng chương |
-| [Kịch bản hội thoại Support](docs/design/support-dialogues.md) | Hội thoại Support C/B/A theo từng phần (còn dùng số phần cũ; trục Quân sư đã bỏ) |
+| [Kịch bản hội thoại Support](docs/design/support-dialogues.md) | Hội thoại Support C/B/A theo từng phần (Phần I–III theo cấu trúc mới; trục Quân sư đã bỏ) |
 | [Ghi chú đối chiếu lịch sử](docs/design/history-notes/README.md) | Đối chiếu từng phần với Toàn thư, Hoàng Lê nhất thống chí và Đại Nam thực lục |
 | [Hội thoại cốt truyện](docs/design/chapter-dialogues/part-1.md) | Hội thoại trước và sau trận theo chương (Phần I–III) |
 | [Thư viện Sơn Hà Lục](docs/design/library/part-1.md) | Trang ghi chép lịch sử mở sau mỗi chương (Phần I–III) |
@@ -40,7 +40,7 @@ Hướng dẫn cho AI làm việc trong repo: [AGENTS.md](AGENTS.md).
 
 ## Trạng thái
 
-Dự án đang ở **M4 (trọn Phần I)**: `/game` chơi được đủ 12 chương Nhà Ngô (938–951), mở lần lượt, với chọn độ khó, đặt tên quân sư, hội thoại trước, sau và giữa trận, nhiệm vụ 4 tầng, EXP và lên cấp, thăng cấp binh chủng, chọn quân, kho vũ khí, Support và Thư viện *Sơn Hà Lục*; trận thử lõi ở `/game/test`. Số liệu cân bằng vẫn là số tạm.
+Dự án đang ở **M5**: `/game` chơi được Phần I Ngô Quyền (12 chương, Ch.9–12 đang chờ quyết định), Phần II Đinh Bộ Lĩnh (5 chương) và Phần III Lê Hoàn (7 chương), mở lần lượt, với chọn độ khó, hội thoại trước, sau và giữa trận, nhiệm vụ 4 tầng, EXP và lên cấp, thăng cấp binh chủng, chọn quân, kho vũ khí, Support và Thư viện *Sơn Hà Lục*; trận thử lõi ở `/game/test`. Số liệu cân bằng vẫn là số tạm.
 
 ## Chạy trên máy
 

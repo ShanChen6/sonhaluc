@@ -157,9 +157,8 @@ Mã ở `src/core/skills/skills.ts`; mọi số là số tạm. Kỹ năng bị 
 | Che chở dòng chính | Phạm Lệnh Công | Đồng minh đứng kề ông (không gồm chính ông) không bị nhắm đánh: lệnh đánh bị từ chối, AI bỏ khỏi danh sách mục tiêu nhưng vẫn áp sát. Hiệu lực liên tục khi còn đứng kề, không giới hạn 1 lượt. | Giảm sụt Sĩ khí khi rút qua núi, động. |
 | Dòng đích trưởng | Ngô Xương Ngập | Đồng minh đứng kề nhận ít hơn 1 sát thương (thay cho "+Def", cùng tác dụng). | Không chịu phạt Sĩ khí khi rút lui. |
 | Quay giáo Từ Liêm | Ngô Xương Văn | Lệnh "Chiêu dụ", một lần mỗi trận, khi Sĩ khí ta từ 60: một địch đứng kề (không phải boss, nhân vật được bảo vệ, công trình hay đơn vị bị động) sang phe ta, đã hành động lượt này, `transient` (không vào đội sau trận). Cộng bộ đếm `quay-giao-tu-liem`. | — |
-| Ghi vào sử sách | Quân sư | Lệnh một lần mỗi trận: ghi tên một đồng minh khác. Nếu người đó hạ boss, phe ta nhận thêm một lần Sĩ khí "hạ chỉ huy" (+10) và cộng bộ đếm `ghi-vao-su-sach`. | Khi "hoàn thành mục tiêu"; mở mục mới trong Sơn Hà Lục. |
 
-Lệnh kỹ năng là `{ kind: "skill", skill: "recruit" | "mark", targetId }` trong `act`; số lần đã dùng lưu ở bộ đếm `used:<id kỹ năng>`, người được ghi tên ở `BattleState.marked`.
+Lệnh kỹ năng là `{ kind: "skill", skill: "recruit", targetId }` trong `act`; số lần đã dùng lưu ở bộ đếm `used:<id kỹ năng>`. (*Ghi vào sử sách* của quân sư đã bỏ ngày 05/12/2026.)
 
 ## Ghi chú triển khai: kỹ năng riêng Phần II (M5, 05/12/2026)
 
@@ -177,12 +176,11 @@ Cùng cách làm với Phần I; mọi số là số tạm.
 | Nghĩa lớn trước danh phận | Phạm Cự Lạng | Đứng kề chủ tướng hoặc người cần bảo vệ, hay trên ô cổng hoặc ô hẹp: +1 sát thương và nhận ít hơn 1. |
 | Hỏa công (lệnh) | Đơn vị cầm cung hoặc nỏ, chỉ ở chương có `fire` | Mỗi đơn vị một lần mỗi trận: bắn lửa vào một thuyền địch trong tầm. Lửa gây `fire.damage` rồi lan sang thuyền địch kề theo chiều gió của lượt. |
 
-Lệnh *Hỏa công* là `{ kind: "skill", skill: "fire", targetId }`. Thuyền Chiêm ở Ch.8 bị bão đánh đắm theo kịch bản, không cần đánh.
+Lệnh *Hỏa công* là `{ kind: "skill", skill: "fire", targetId }`. Thuyền Chiêm ở Phần III Ch.3 bị bão đánh đắm theo kịch bản, không cần đánh.
 
-## Ghi chú triển khai: ra lệnh tại chỗ và nghề của quân sư (05/12/2026)
+## Ghi chú triển khai: ra lệnh tại chỗ (05/12/2026)
 
 - Chọn một quân phe ta thì bảng lệnh hiện ngay cho chỗ đang đứng (Đánh nếu có địch trong tầm, kỹ năng, Chờ). Địch đánh được từ chỗ đứng có viền đỏ; chạm vào là xem dự báo. Chạm ô xanh vẫn đi như cũ.
-- Nghề khởi đầu của quân sư là binh chủng có khối `avatar { start, weaponId, text }` trong `content/classes/part-1.json`. Lựa chọn lưu ở `Progress.avatarClass` theo phần; khi quân sư đời ấy chưa có trong đội hình, `loadChapter` cộng `start` vào chỉ số gốc và đổi vũ khí. Binh chủng hiện tại tra bằng `classIdOf`.
 
 ## Ghi chú triển khai: EXP phụ (05/12/2026)
 

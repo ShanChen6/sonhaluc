@@ -1,8 +1,8 @@
 {
-  "id": "p2-ch11",
-  "part": 2,
-  "stage": 3,
-  "number": 11,
+  "id": "p3-ch06",
+  "part": 3,
+  "stage": 2,
+  "number": 6,
   "title": "Bạch Đằng và Tây Kết",
   "context": "Năm 981, Lưu Trừng đem thủy quân Tống vào sông Bạch Đằng, Trần Khâm Tộ đem quân bộ đến Tây Kết. Thủy quân Tống thua; Khâm Tộ nghe tin thì rút, bị quân ta đuổi đánh, chết quá nửa; tướng Quách Quân Biện, Triệu Phụng Huân bị bắt đưa về Hoa Lư.",
   "seed": 3111,
@@ -62,14 +62,6 @@
   "startingSupply": 70,
   "startingMorale": 65,
   "player": [
-    {
-      "id": "quan-su-p2",
-      "unitId": "quan-su-p2",
-      "at": [
-        2,
-        1
-      ]
-    },
     {
       "id": "le-hoan",
       "unitId": "le-hoan",
@@ -209,7 +201,7 @@
       "effects": [
         {
           "type": "scene",
-          "id": "p2-ch11-t7"
+          "id": "p3-ch06-t7"
         },
         {
           "type": "notice",
@@ -364,13 +356,12 @@
   ],
   "deployment": {
     "forced": [
-      "quan-su-p2",
       "le-hoan",
       "pham-cu-lang"
     ]
   },
   "dialogues": {
-    "pre": "p2-ch11-pre",
-    "post": "p2-ch11-post"
+    "pre": "p3-ch06-pre",
+    "post": "p3-ch06-post"
   }
 }

@@ -16,9 +16,8 @@ export const unitDefSchema = z
     id: z.string().regex(/^[a-z0-9-]+$/),
     name: z.string().min(1),
     label: z.string().min(1).max(6),
-    part: z.number().int().min(1).max(7),
+    part: z.number().int().min(1).max(8),
     isHistorical: z.boolean(),
-    isAvatar: z.boolean().optional(),
     isProtected: z.boolean().optional(),
     archetypes: z.array(archetype).min(1),
     moveType,
@@ -34,7 +33,7 @@ export const unitDefSchema = z
     /** Không ghi vào đội hình (dân thường, cận thần). */
     transient: z.boolean().optional(),
     /** Các chương nhân vật có mặt ở phe ta (đổi quân ở màn chuẩn bị chỉ đưa ra được trong các chương này). */
-    chapters: z.array(z.number().int().min(1).max(12)).optional(),
+    chapters: z.array(z.string().regex(/^p[1-8]-ch(0[1-9]|1[0-2])$/)).optional(),
     stats,
     growthRates: stats.optional(),
   })
@@ -121,8 +120,8 @@ const tide = z.enum(["high", "low"]);
 
 export const chapterSchema = z
   .object({
-    id: z.string().regex(/^p[1-7]-ch(0[1-9]|1[0-2])$/),
-    part: z.number().int().min(1).max(7),
+    id: z.string().regex(/^p[1-8]-ch(0[1-9]|1[0-2])$/),
+    part: z.number().int().min(1).max(8),
     stage: z.union([z.literal(1), z.literal(2), z.literal(3)]),
     number: z.number().int().min(1).max(12),
     title: z.string().min(1),
@@ -168,7 +167,8 @@ export const chapterSchema = z
     rewards: reward.optional(),
     /** id đặt quân bắt buộc xuất trận; các ô còn lại người chơi đổi quân được ở màn chuẩn bị. */
     deployment: z.object({ forced: z.array(z.string()) }).strict(),
-    dialogues: z.object({ pre: z.string().optional(), post: z.string().optional() }).strict(),
+    /** Cảnh trước/sau trận; một danh sách thì chiếu lần lượt. */
+    dialogues: z.object({ pre: z.union([z.string(), z.array(z.string()).min(1)]).optional(), post: z.union([z.string(), z.array(z.string()).min(1)]).optional() }).strict(),
   })
   .strict();
 
@@ -186,12 +186,8 @@ export const classFileSchema = z
           name: z.string().min(1),
           tier: z.union([z.literal(1), z.literal(2), z.literal(3)]),
           weaponTypes: z.array(weaponType).min(1),
-          promotesTo: z.object({ classId: z.string(), minLevel: z.number().int().min(1), requires: z.string().regex(/^cleared:p[1-7]-ch\d{2}$/).optional() }).strict().optional(),
+          promotesTo: z.object({ classId: z.string(), minLevel: z.number().int().min(1), requires: z.string().regex(/^cleared:p[1-8]-ch\d{2}$/).optional() }).strict().optional(),
           promotionBonus: z.object(Object.fromEntries(Object.keys(statsShape).map((k) => [k, z.number().int().optional()]))).strict().optional(),
-          avatar: z
-            .object({ start: z.object(Object.fromEntries(Object.keys(statsShape).map((k) => [k, z.number().int().optional()]))).strict(), weaponId: z.string(), text: z.string().min(1) })
-            .strict()
-            .optional(),
         })
         .strict(),
     ),
@@ -220,7 +216,7 @@ const dialogueLine = z.object({ speaker: z.string(), text: z.string(), note: z.s
 export const supportFileSchema = z
   .object({
     $comment: z.string().optional(),
-    part: z.number().int().min(1).max(7),
+    part: z.number().int().min(1).max(8),
     pairs: z.array(
       z
         .object({

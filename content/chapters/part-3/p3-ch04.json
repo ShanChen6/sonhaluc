@@ -1,8 +1,8 @@
 {
-  "id": "p2-ch09",
-  "part": 2,
-  "stage": 3,
-  "number": 9,
+  "id": "p3-ch04",
+  "part": 3,
+  "stage": 2,
+  "number": 4,
   "title": "Áo long cổn — Chuẩn bị đón giặc",
   "context": "Năm 980, nhà Tống chia đường sang đánh. Các tướng do Phạm Cự Lạng đứng đầu tôn Thập đạo tướng quân Lê Hoàn làm Thiên tử; Thái hậu lấy áo long cổn khoác cho ông. Lê Hoàn sai dựng phòng tuyến trên sông và đường núi, và sai sứ mang thư giả danh Đinh Toàn xin phong để hoãn binh Tống.",
   "seed": 2909,
@@ -101,14 +101,6 @@
   "startingSupply": 60,
   "startingMorale": 55,
   "player": [
-    {
-      "id": "quan-su-p2",
-      "unitId": "quan-su-p2",
-      "at": [
-        1,
-        4
-      ]
-    },
     {
       "id": "le-hoan",
       "unitId": "le-hoan",
@@ -471,7 +463,7 @@
       "effects": [
         {
           "type": "scene",
-          "id": "p2-ch09-t7"
+          "id": "p3-ch04-t7"
         },
         {
           "type": "spawn",
@@ -619,13 +611,12 @@
   ],
   "deployment": {
     "forced": [
-      "quan-su-p2",
       "le-hoan",
       "pham-cu-lang"
     ]
   },
   "dialogues": {
-    "pre": "p2-ch09-pre",
-    "post": "p2-ch09-post"
+    "pre": "p3-ch04-pre",
+    "post": "p3-ch04-post"
   }
 }

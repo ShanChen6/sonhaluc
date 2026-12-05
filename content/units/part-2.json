@@ -2,48 +2,6 @@
   "$comment": "Nhân vật phe ta Phần II (GDD 4.2). Chỉ số và growth là số tạm, cân bằng ở M6.",
   "units": [
     {
-      "id": "quan-su-p2",
-      "name": "Quân sư",
-      "label": "QS",
-      "part": 2,
-      "isHistorical": false,
-      "isAvatar": true,
-      "isProtected": true,
-      "archetypes": [
-        "tactician"
-      ],
-      "moveType": "foot",
-      "classId": "chap-but",
-      "weaponId": "quat-lenh",
-      "skills": [
-        "ghi-vao-su-sach"
-      ],
-      "personalSkill": {
-        "name": "Ghi vào sử sách",
-        "text": "Một lần mỗi trận, ghi tên một đồng minh khác. Nếu người đó hạ chỉ huy địch, Sĩ khí phe ta tăng thêm 10."
-      },
-      "stats": {
-        "hp": 18,
-        "atk": 4,
-        "def": 3,
-        "res": 6,
-        "dex": 7,
-        "spd": 7,
-        "lck": 8,
-        "mov": 5
-      },
-      "growthRates": {
-        "hp": 50,
-        "atk": 25,
-        "def": 25,
-        "res": 50,
-        "dex": 50,
-        "spd": 45,
-        "lck": 55,
-        "mov": 0
-      }
-    },
-    {
       "id": "dinh-bo-linh",
       "name": "Đinh Bộ Lĩnh",
       "label": "Lĩnh",
@@ -64,12 +22,12 @@
         "text": "Mỗi lần hạ một đơn vị địch, Sĩ khí phe ta tăng thêm một lần."
       },
       "chapters": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6
+        "p2-ch01",
+        "p2-ch02",
+        "p2-ch03",
+        "p2-ch04",
+        "p2-ch05",
+        "p3-ch01"
       ],
       "stats": {
         "hp": 22,
@@ -113,13 +71,13 @@
         "text": "Đứng trên công sự nhận ít hơn 1 sát thương. Đầu lượt, nếu có đồng minh đứng kề, Sĩ khí phe ta +2."
       },
       "chapters": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7
+        "p2-ch01",
+        "p2-ch02",
+        "p2-ch03",
+        "p2-ch04",
+        "p2-ch05",
+        "p3-ch01",
+        "p3-ch02"
       ],
       "stats": {
         "hp": 24,
@@ -163,11 +121,11 @@
       },
       "level": 2,
       "chapters": [
-        2,
-        3,
-        4,
-        5,
-        6
+        "p2-ch02",
+        "p2-ch03",
+        "p2-ch04",
+        "p2-ch05",
+        "p3-ch01"
       ],
       "stats": {
         "hp": 21,
@@ -212,7 +170,7 @@
       },
       "level": 6,
       "chapters": [
-        2
+        "p2-ch02"
       ],
       "stats": {
         "hp": 24,
@@ -256,10 +214,10 @@
       },
       "level": 5,
       "chapters": [
-        3,
-        4,
-        5,
-        6
+        "p2-ch03",
+        "p2-ch04",
+        "p2-ch05",
+        "p3-ch01"
       ],
       "stats": {
         "hp": 26,
@@ -305,16 +263,16 @@
       },
       "level": 3,
       "chapters": [
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
+        "p2-ch03",
+        "p2-ch04",
+        "p2-ch05",
+        "p3-ch01",
+        "p3-ch02",
+        "p3-ch03",
+        "p3-ch04",
+        "p3-ch05",
+        "p3-ch06",
+        "p3-ch07"
       ],
       "stats": {
         "hp": 24,
@@ -341,7 +299,7 @@
       "id": "pham-hap",
       "name": "Phạm Hạp",
       "label": "Hạp",
-      "part": 2,
+      "part": 3,
       "isHistorical": true,
       "archetypes": [
         "wall"
@@ -358,7 +316,7 @@
       },
       "level": 6,
       "chapters": [
-        7
+        "p3-ch02"
       ],
       "stats": {
         "hp": 27,
@@ -385,7 +343,7 @@
       "id": "pham-cu-lang",
       "name": "Phạm Cự Lạng",
       "label": "Lạng",
-      "part": 2,
+      "part": 3,
       "isHistorical": true,
       "archetypes": [
         "vanguard",
@@ -403,10 +361,10 @@
       },
       "level": 8,
       "chapters": [
-        9,
-        10,
-        11,
-        12
+        "p3-ch04",
+        "p3-ch05",
+        "p3-ch06",
+        "p3-ch07"
       ],
       "stats": {
         "hp": 29,
@@ -466,7 +424,7 @@
       "id": "quan-thap-dao-bo",
       "name": "Bộ binh thập đạo",
       "label": "Bộ",
-      "part": 2,
+      "part": 3,
       "isHistorical": false,
       "archetypes": [
         "wall"
@@ -499,7 +457,7 @@
       "id": "quan-thap-dao-cung",
       "name": "Cung thủ thập đạo",
       "label": "Cung",
-      "part": 2,
+      "part": 3,
       "isHistorical": false,
       "archetypes": [
         "ranged"
@@ -532,7 +490,7 @@
       "id": "quan-thap-dao-ky",
       "name": "Kỵ binh thập đạo",
       "label": "Kỵ",
-      "part": 2,
+      "part": 3,
       "isHistorical": false,
       "archetypes": [
         "flanker"
@@ -565,7 +523,7 @@
       "id": "thuy-quan-dai-co-viet",
       "name": "Thủy quân Đại Cồ Việt",
       "label": "Thủy",
-      "part": 2,
+      "part": 3,
       "isHistorical": false,
       "archetypes": [
         "flanker"
@@ -607,7 +565,7 @@
       "classId": "muc-dong",
       "weaponId": "gay-tre",
       "chapters": [
-        1
+        "p2-ch01"
       ],
       "stats": {
         "hp": 15,
@@ -681,7 +639,7 @@
       "id": "ve-vuong-dinh-toan",
       "name": "Vệ Vương Đinh Toàn",
       "label": "Toàn",
-      "part": 2,
+      "part": 3,
       "isHistorical": true,
       "isProtected": true,
       "archetypes": [
@@ -706,7 +664,7 @@
       "id": "su-gia-mang-thu",
       "name": "Sứ giả mang thư",
       "label": "Thư",
-      "part": 2,
+      "part": 3,
       "isHistorical": false,
       "isProtected": true,
       "archetypes": [
@@ -730,7 +688,7 @@
       "id": "quan-tra-hang",
       "name": "Lính trá hàng",
       "label": "Hàng",
-      "part": 2,
+      "part": 3,
       "isHistorical": false,
       "archetypes": [
         "support"
@@ -753,7 +711,7 @@
       "id": "coc-song",
       "name": "Bãi cọc đã đóng",
       "label": "Cọc",
-      "part": 2,
+      "part": 3,
       "isHistorical": false,
       "archetypes": [
         "wall"
@@ -778,7 +736,7 @@
       "id": "chot-nui",
       "name": "Chốt đường núi",
       "label": "Chốt",
-      "part": 2,
+      "part": 3,
       "isHistorical": false,
       "archetypes": [
         "wall"
@@ -802,7 +760,7 @@
       "id": "su-gia-bi-giu",
       "name": "Sứ giả bị giữ",
       "label": "Sứ",
-      "part": 2,
+      "part": 3,
       "isHistorical": true,
       "archetypes": [
         "support"

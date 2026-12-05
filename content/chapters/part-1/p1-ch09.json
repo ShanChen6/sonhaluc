@@ -74,14 +74,6 @@
   "startingMorale": 65,
   "player": [
     {
-      "id": "quan-su-p1",
-      "unitId": "quan-su-p1",
-      "at": [
-        7,
-        5
-      ]
-    },
-    {
       "id": "ngo-xuong-ngap",
       "unitId": "ngo-xuong-ngap",
       "at": [
@@ -342,7 +334,6 @@
   ],
   "deployment": {
     "forced": [
-      "quan-su-p1",
       "ngo-xuong-ngap",
       "can-than-1",
       "can-than-2"

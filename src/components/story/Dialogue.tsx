@@ -8,19 +8,15 @@ import type { StoryScene } from "@/data/schema";
 
 interface Props {
   scene: StoryScene;
-  /** Tên người chơi đặt cho quân sư; thay cho "Quân sư" trong kịch bản. */
-  playerName: string;
   onDone: () => void;
 }
 
-export const AVATAR_SPEAKER = "Quân sư";
-
-export default function Dialogue({ scene, playerName, onDone }: Props) {
+export default function Dialogue({ scene, onDone }: Props) {
   const [i, setI] = useState(0);
   const [showNote, setShowNote] = useState(false);
   const line = scene.lines[i]!;
   const last = i === scene.lines.length - 1;
-  const speaker = line.speaker === AVATAR_SPEAKER ? playerName : line.speaker;
+  const speaker = line.speaker;
 
   const next = useCallback(() => {
     setShowNote(false);

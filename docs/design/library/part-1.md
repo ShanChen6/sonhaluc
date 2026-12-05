@@ -81,7 +81,7 @@ Mùa xuân năm Kỷ Hợi (939), Ngô Quyền xưng vương, đóng đô ở Lo
 Năm Giáp Thìn (944), Ngô Vương mất, thọ 47 tuổi.
 
 * **Nguồn:** *Đại Việt sử ký toàn thư*, Ngoại kỷ, Kỷ nhà Ngô, các năm Kỷ Hợi [939] và Giáp Thìn [944].
-* **Trong game:** cuộc tập kích Loa Thành ở Chương 8 là hư cấu. Tên *Sơn Hà Lục* do Ngô Quyền đặt cũng là hư cấu.
+* **Trong game:** cuộc tập kích Loa Thành ở Chương 8 là hư cấu. Lời Ngô Quyền gửi gắm các con cho Dương Tam Kha được đặt sớm hơn; Toàn thư chép việc này lúc ông bệnh nặng.
 
 ## p1-ch09 — Dương Tam Kha cướp ngôi
 

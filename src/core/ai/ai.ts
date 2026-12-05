@@ -27,7 +27,7 @@ function killChance(dmg: number, hit: number, strikes: number, hp: number): numb
 
 function priorityOf(setup: BattleSetup, me: UnitState, t: UnitState): number {
   let p = 0;
-  if (t.isProtected || t.isAvatar || t.archetypes.includes("lord")) p += 3;
+  if (t.isProtected || t.archetypes.includes("lord")) p += 3;
   if (t.archetypes.includes("support") || t.archetypes.includes("tactician")) p += 2;
   if (triangleSign(setup.set, me, t) > 0) p += 1;
   if (t.hp < t.stats.hp * 0.3) p += 1;

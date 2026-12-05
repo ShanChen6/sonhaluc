@@ -2,7 +2,7 @@
 
 > Trạng thái: **bản nháp** (05/12/2026). Chương 1 và 6 viết cho M2; các chương còn lại viết cho M4. Cảnh có đuôi `-t<lượt>` hiện giữa trận, khi sự kiện của chương kích hoạt. Đây là nguồn của `content/dialogues/story/part-1.json`; sửa ở đây rồi chạy `pnpm story:build`.
 >
-> Lời thoại là viết thêm, khớp với [ghi chú lịch sử Phần I](../history-notes/part-1-ngo.md) và không tạo sự kiện mới. Tên **Quân sư** được thay bằng tên người chơi khi hiển thị. Dòng `*(Ghi chú: …)*` gắn vào câu thoại ngay trước nó; trong game, người chơi bấm nút “Ghi chú lịch sử” để mở.
+> Lời thoại là viết thêm, khớp với [ghi chú lịch sử Phần I](../history-notes/part-1-ngo.md) và không tạo sự kiện mới. Dòng `*(Ghi chú: …)*` gắn vào câu thoại ngay trước nó; trong game, người chơi bấm nút “Ghi chú lịch sử” để mở.
 
 Định dạng:
 
@@ -18,9 +18,8 @@
 * **Dương Tam Kha:** Công Tiễn giết chủ để đoạt chức. Nay hắn còn sai người sang Nam Hán xin quân.
 * **Ngô Quyền:** Ông nhạc ta chết dưới tay kẻ dưới. Ta không ra quân thì còn ai ra?
 * *(Ghi chú: Toàn thư chép Ngô Quyền là con rể Dương Đình Nghệ, đang quản Ái Châu; Kiều Công Tiễn giết Đình Nghệ năm 937 và cầu viện Nam Hán.)*
-* **Quân sư:** Đường ra Đại La phải qua mấy chốt canh. Bọn giữ chốt chưa biết quân ta đã đi.
-* **Ngô Quyền:** Tiên sinh là người của nhà giữ sách, theo ta từ hôm nào mà đã biết đường như người bản xứ?
-* **Quân sư:** Nhà tôi chép chuyện đất này đã mấy đời. Biết đường là việc đầu tiên của người chép sử.
+* **Dương Tam Kha:** Đường ra Đại La phải qua mấy chốt canh. Bọn giữ chốt chưa biết quân ta đã đi.
+* **Ngô Quyền:** Thì đánh lúc chúng chưa biết. Đi chậm một ngày là Công Tiễn có thêm một ngày chờ quân Hán.
 * **Đinh Công Trứ:** Quân Hoan Châu đã sẵn sàng. Tướng quân chỉ cần dựng cờ.
 * *(Ghi chú: Toàn thư chép Đinh Công Trứ là nha tướng của Dương Đình Nghệ, quyền thứ sử Hoan Châu, về sau theo Ngô Vương. Việc ông có mặt ở trận này là suy diễn.)*
 * **Ngô Quyền:** Vậy thì đi. Trước hết lấy điểm tập kết ở làng phía bắc, rồi phá chốt canh. Tam Kha, giữ gò đất giữa đường cho ta.
@@ -30,14 +29,14 @@
 * **Bối cảnh:** Chốt canh đã phá. Quân các làng quanh đó kéo đến xin theo.
 * **Đinh Công Trứ:** Mới qua một chốt mà người theo đã đông gấp đôi.
 * **Ngô Quyền:** Người ta không theo ta. Người ta theo cái lẽ phải đòi nợ máu cho Dương công.
-* **Quân sư:** Hôm nay tôi chép một dòng: năm Mậu Tuất, Ngô Quyền cất quân từ Ái Châu.
-* **Ngô Quyền:** Chép ngắn thôi, tiên sinh. Đường tới Đại La còn dài.
+* **Dương Tam Kha:** Năm Mậu Tuất, quân Ái Châu cất bước. Người đời sau sẽ nhớ ngày này.
+* **Ngô Quyền:** Để người đời sau nhớ thì phải tới được Đại La đã. Đường còn dài.
 
 ## p1-ch02-pre — Đèo đá trên đường ra Bắc
 * **Bối cảnh:** Năm 938, quân Ái Châu vừa qua chốt canh đầu tiên. Phía trước là con đèo hẹp, trên đỉnh có chốt của Kiều Công Tiễn.
 * **Đinh Công Trứ:** Quân Hoan Châu của tôi còn đi đường núi phía sau, chậm một ngày. Tôi đi trước với mấy người thân tín.
 * **Ngô Quyền:** Đèo này hẹp, đứng trên đỉnh một người giữ được mười. Công Tiễn biết chọn chỗ.
-* **Quân sư:** Đường cái lên đèo ít dốc, đi nhanh mà đỡ tốn lương. Đi tắt qua đồi thì gần hơn nhưng lương hao gấp rưỡi.
+* **Đinh Công Trứ:** Đường cái lên đèo ít dốc, đi nhanh mà đỡ tốn lương. Đi tắt qua đồi thì gần hơn nhưng lương hao gấp rưỡi.
 * **Dương Tam Kha:** Lương mang theo không nhiều. Đánh nhanh thì hơn.
 * **Ngô Quyền:** Hai trạm gác dưới dốc phải nhổ trước. Để chúng sau lưng thì lên tới đỉnh cũng không yên.
 * *(Ghi chú: Toàn thư không chép trận nào trên đường từ Ái Châu ra Bắc. Đèo, trạm gác và tướng trấn đèo ở chương này là hư cấu; việc Đinh Công Trứ theo về Ngô Quyền là suy diễn từ Toàn thư.)*
@@ -55,25 +54,24 @@
 * **Đinh Công Trứ:** Còn sông. Từ đây về Đại La phải qua mấy bến đò.
 * **Ngô Quyền:** Ông Trứ, nãy giờ ông đứng cạnh ta suốt trận. Dương công có ông là có thêm một cánh tay, nay ta cũng vậy.
 * **Đinh Công Trứ:** Tôi đứng cạnh tướng quân vì cùng một món nợ. Nợ ấy trả xong thì mỗi người về việc của mình.
-* **Quân sư:** Tôi chép: quân Hoan Châu hội với quân Ái Châu ở đèo. Sử không chép, nhưng sách nhà tôi thì có.
-* *(Ghi chú: câu cuối là lời của nhân vật hư cấu; Toàn thư chỉ chép Đinh Công Trứ là nha tướng của Dương Đình Nghệ, quyền thứ sử Hoan Châu, về sau theo Ngô Vương.)*
+* *(Ghi chú: Toàn thư chỉ chép Đinh Công Trứ là nha tướng của Dương Đình Nghệ, quyền thứ sử Hoan Châu, về sau theo Ngô Vương. Việc quân Hoan Châu hội quân ở đèo là hư cấu.)*
 
 ## p1-ch03-pre — Bến đò giữ đường vào thành
 * **Bối cảnh:** Năm 938, quân Ngô Quyền tới một ngã sông. Cánh quân của Kiều Công Tiễn giữ bến đò phía bắc, có thuyền chiến tuần trên sông.
 * **Dương Tam Kha:** Bến bên kia có đồn. Trên sông còn thuyền chở lương về Đại La.
 * **Ngô Quyền:** Thuyền lương là mạch máu của thành. Chặt được thì Công Tiễn ngồi trong thành cũng đói.
-* **Quân sư:** Bộ binh chỉ lội qua được ở khúc nước nông giữa sông. Thuyền của ta nhẹ, đuổi kịp thuyền lương.
+* **Dương Tam Kha:** Bộ binh chỉ lội qua được ở khúc nước nông giữa sông. Thuyền của ta nhẹ, đuổi kịp thuyền lương.
 * **Đinh Công Trứ:** Dân chài ở đây nói thuyền nhẹ đi theo dòng nước thì như cá. Thuyền chở nặng chỉ biết xuôi một đường.
 * **Ngô Quyền:** Vậy thủy quân chặn sông, bộ binh qua chỗ nước nông lấy bến.
 * *(Ghi chú: Toàn thư không chép trận này. Bến đò, đồn và chỉ huy giữ bến là hư cấu, không có tên.)*
 
 ## p1-ch03-post — Đọc dòng nước
 * **Bối cảnh:** Bến đò đã chiếm. Thủy tướng ven sông kéo thuyền vào bờ.
-* **Quân sư:** Tôi đứng xem thủy tướng đánh. Họ không nhìn thuyền địch, họ nhìn mặt nước.
+* **Đinh Công Trứ:** Tôi đứng xem thủy tướng đánh. Họ không nhìn thuyền địch, họ nhìn mặt nước.
 * **Ngô Quyền:** Người sống trên sông biết nước đang lên hay xuống chỉ bằng màu nước. Ta cần những người ấy hơn cần thêm giáo.
 * **Dương Tam Kha:** Sao tướng quân lo chuyện sông nước? Công Tiễn ở trong thành đất.
 * **Ngô Quyền:** Công Tiễn đã sai người sang Nam Hán. Quân Hán mà tới thì tới bằng thuyền.
-* **Quân sư:** Vậy tôi chép thêm một mục: giờ nước lên xuống ở các cửa sông.
+* **Ngô Quyền:** Từ nay hỏi dân chài cho kỹ: giờ nước lên xuống ở từng cửa sông.
 
 ## p1-ch04-pre — Trước thành Đại La
 * **Bối cảnh:** Cuối năm 938. Kiều Công Tiễn cố thủ trong thành Đại La, chờ viện binh Nam Hán.
@@ -81,7 +79,7 @@
 * **Ngô Quyền:** Thuyền Nam Hán chưa tới. Phải lấy thành trước khi chúng tới, để chúng tới nơi không còn ai làm nội ứng.
 * *(Ghi chú: Toàn thư chép khi Hoằng Tháo đem chiến thuyền vào thì Ngô Quyền đã giết Kiều Công Tiễn rồi.)*
 * **Đinh Công Trứ:** Người trong thành đồn có bắt giam mấy nghĩa sĩ không chịu theo Công Tiễn. Ngục ở sườn thành phía nam.
-* **Quân sư:** Đánh trong thành, giáo kiếm hao nhanh. Tướng quân đừng để vũ khí gãy giữa chừng.
+* **Đinh Công Trứ:** Đánh trong thành, giáo kiếm hao nhanh. Tướng quân đừng để vũ khí gãy giữa chừng.
 * **Ngô Quyền:** Tam Kha giữ lũy khi đã leo lên. Ông Trứ theo sát ta. Công Tiễn phải chết dưới tay chúng ta, trước mặt mọi người.
 * *(Ghi chú: Toàn thư chỉ chép Ngô Quyền giết Kiều Công Tiễn, không chép trận vây thành. Cổng, tháp nỏ, ngục giam và nghĩa sĩ ở chương này là hư cấu.)*
 
@@ -92,32 +90,32 @@
 * **Dương Tam Kha:** Đánh xong rồi thì sao? Người đứng cạnh tướng quân hôm nay, mai sau đứng ở đâu?
 * **Ngô Quyền:** Ông là anh của vợ ta. Ông đứng ở chỗ mà người nhà đứng.
 * **Dương Tam Kha:** Người nhà cũng có kẻ đứng trước, kẻ đứng sau.
-* **Quân sư:** *(viết, không nói)* Hôm nay Tam Kha hỏi một câu mà tướng quân không trả lời.
+* **Ngô Quyền:** *(im lặng một lúc lâu)* Đêm đã khuya. Ông về nghỉ đi.
 * *(Ghi chú: Toàn thư chép Tam Kha là anh, có sách chép là em, của Dương hậu và là gia thần của Ngô Quyền. Cuộc trò chuyện này là viết thêm, báo trước việc ông cướp ngôi năm 944.)*
 
 ## p1-ch05-pre — Đêm đóng cọc
 * **Bối cảnh:** Đêm trước trận Bạch Đằng. Cửa sông tối, chỉ có tiếng nước.
 * **Ngô Quyền:** Cọc phải đóng xong ba cụm trước khi trời sáng. Mỗi cụm cần người đứng làm cả hai canh.
 * *(Ghi chú: Toàn thư chép Ngô Quyền cho đóng cọc lớn vạt nhọn bịt sắt ở hai bên cửa biển.)*
-* **Quân sư:** Tôi đã tính: triều lên ba ngày đầu, rút hai ngày. Cọc phải ngập khi nước lên và nhô khi nước rút, nên phải đóng đúng chỗ bãi bồi gặp lòng sông.
-* **Ngô Quyền:** Tiên sinh tính giờ triều, ta tính lòng người. Hai thứ ấy mà khớp thì Hoằng Tháo không có đường ra.
+* **Ngô Quyền:** Dân chài nói triều lên ba ngày đầu, rút hai ngày. Cọc phải ngập khi nước lên và nhô khi nước rút, nên phải đóng đúng chỗ bãi bồi gặp lòng sông.
+* **Đinh Công Trứ:** Người tính giờ triều có rồi. Chỉ còn lòng người. Hai thứ ấy mà khớp thì Hoằng Tháo không có đường ra.
 * **Dương Tam Kha:** Trong đêm có thuyền lạ dò vào cửa sông. Nếu chúng thấy cọc rồi chạy về báo thì công cốc.
 * **Ngô Quyền:** Không để thuyền nào thấy cọc mà về được.
 * *(Ghi chú: Toàn thư không chép việc đóng cọc diễn ra ban đêm hay có thuyền do thám. Hai chi tiết này là hư cấu để dựng màn chơi.)*
 
 ## p1-ch05-post — Trời sáng ở cửa sông
 * **Bối cảnh:** Trời hửng sáng. Nước bắt đầu lên, cọc chìm dần.
-* **Quân sư:** Ba cụm đã xong. Nước lên thì không ai thấy.
-* **Ngô Quyền:** Tiên sinh đã ngồi trên bãi suốt đêm. Sổ ghi giờ triều của tiên sinh ướt hết rồi.
-* **Quân sư:** Sổ ướt thì chép lại. Cọc mà đóng sai chỗ thì không ai chép lại được.
-* **Ngô Quyền:** Tiên sinh nói hay đấy. Khi nào yên, ta muốn đọc cuốn sách nhà tiên sinh.
+* **Dương Tam Kha:** Ba cụm đã xong. Nước lên thì không ai thấy.
+* **Ngô Quyền:** Quân đứng dưới nước suốt đêm, áo ướt hết rồi.
+* **Dương Tam Kha:** Áo ướt thì phơi lại. Cọc mà đóng sai chỗ thì không ai sửa được.
+* **Ngô Quyền:** Cho quân nghỉ nửa ngày. Khi nước lên lần nữa, chúng ta ra cửa sông.
 
 ## p1-ch06-pre — Cọc dưới sông Bạch Đằng
 * **Bối cảnh:** Cuối năm 938. Kiều Công Tiễn đã bị giết ở Đại La; thuyền Nam Hán do Lưu Hoằng Tháo cầm đầu đang theo sông Bạch Đằng vào.
 * **Dương Tam Kha:** Thuyền chúng cao như nhà, trên có lầu. Thuyền ta đánh tay đôi không lại.
 * **Ngô Quyền:** Vì thế mới cần cọc. Cọc đã đóng ngầm ở cửa biển, đầu vạt nhọn, bịt sắt. Nước lên thì cọc chìm, thuyền chúng không thấy.
 * *(Ghi chú: Toàn thư chép Ngô Quyền sai đóng cọc lớn vạt nhọn bịt sắt ở cửa biển, rồi nhân triều lên dùng thuyền nhẹ khiêu chiến, giả thua để dụ địch đuổi theo.)*
-* **Quân sư:** Nước lên ba lượt rồi rút. Thuyền nhẹ phải nhử chúng vào đúng bãi cọc trước khi nước rút.
+* **Đinh Công Trứ:** Nước lên ba lượt rồi rút. Thuyền nhẹ phải nhử chúng vào đúng bãi cọc trước khi nước rút.
 * **Ngô Quyền:** Hoằng Tháo còn trẻ, đem quân từ xa tới, quân đã mệt. Nội ứng là Công Tiễn thì đã chết. Hắn mất vía trước khi giao chiến rồi.
 * *(Ghi chú: phỏng theo lời Ngô Quyền bàn với các tướng, chép trong Toàn thư năm Mậu Tuất [938].)*
 * **Đinh Công Trứ:** Còn quân trên bờ?
@@ -129,15 +127,15 @@
 * *(Ghi chú: Toàn thư chép quân Nam Hán thua to, bắt được Hoằng Tháo và giết đi; vua Nam Hán là Lưu Cung thương khóc, thu nhặt quân còn sót rồi rút về.)*
 * **Đinh Công Trứ:** Từ nay chúng sẽ còn dám vào sông này nữa không?
 * **Ngô Quyền:** Chúng sẽ nhớ con nước ở đây. Chúng ta cũng phải nhớ.
-* **Quân sư:** Tôi sẽ chép cả lịch con nước hôm nay vào sách. Đời sau có giặc theo đường này, người giữ nước sẽ biết phải làm gì.
-* **Ngô Quyền:** Chép đi, tiên sinh. Chép cho kỹ.
+* **Dương Tam Kha:** Phải ghi lại lịch con nước hôm nay. Đời sau có giặc theo đường này, người giữ nước sẽ biết phải làm gì.
+* **Ngô Quyền:** Ghi đi. Ghi cho kỹ.
 
 ## p1-ch07-pre — Tàn quân sau trận lớn
 * **Bối cảnh:** Sau trận Bạch Đằng. Một số toán tàn quân còn chiếm các chốt nhỏ và kho lương ven sông.
 * **Đinh Công Trứ:** Không còn tướng, không còn cờ, chỉ là những kẻ chạy lạc. Nhưng dân ven sông vẫn khổ vì chúng.
 * **Ngô Quyền:** Chia hai cánh. Lấy lại các chốt và kho lương, đừng để toán nào lọt qua bến.
 * **Dương Tam Kha:** Đánh trận này để luyện quân thì vừa.
-* **Quân sư:** Đi đường bằng thì đỡ hao lương. Trận nhỏ mà tốn lương như trận lớn thì không đáng.
+* **Ngô Quyền:** Đi đường bằng thì đỡ hao lương. Trận nhỏ mà tốn lương như trận lớn thì không đáng.
 * *(Ghi chú: Toàn thư không chép trận dẹp dư đảng nào sau Bạch Đằng. Chương này là trận luyện quân hư cấu, đối thủ không có tên.)*
 
 ## p1-ch07-post — Bên bếp lửa
@@ -145,7 +143,7 @@
 * **Đinh Công Trứ:** Dân mang cơm cho quân mình mà không ai bắt. Lâu lắm tôi mới thấy.
 * **Dương Tam Kha:** Họ biết ai vừa đuổi giặc đi.
 * **Ngô Quyền:** Họ cũng biết ai sẽ ngồi trên đầu họ sau này. Ta mong họ mang cơm vì lòng, không phải vì sợ.
-* **Quân sư:** Trong sách nhà tôi, những năm dân mang cơm cho quân đều là những năm đất nước giữ được.
+* **Đinh Công Trứ:** Ở Hoan Châu, những năm dân mang cơm cho quân đều là những năm đất ấy giữ được.
 
 ## p1-ch08-pre — Mùa xuân ở Loa Thành
 * **Bối cảnh:** Mùa xuân năm 939. Ngô Quyền xưng vương, đóng đô ở Loa Thành.
@@ -155,18 +153,16 @@
 * **Ngô Quyền:** Ông giữ chức cũ ở Hoan Châu. Phương nam có ông thì ta yên.
 * *(Ghi chú: Toàn thư chép Đinh Công Trứ theo về Ngô Vương và được giữ chức cũ.)*
 * **Dương Tam Kha:** Có tin một toán người lạ áp sát thành, định phá tháp canh ngay trong ngày lễ.
-* **Quân sư:** Giữ các tháp canh và cổng. Chúng không đông, nhưng làm rối ngày lễ thì lòng người dao động.
+* **Ngô Quyền:** Giữ các tháp canh và cổng. Chúng không đông, nhưng làm rối ngày lễ thì lòng người dao động.
 * *(Ghi chú: Toàn thư không chép cuộc tập kích nào vào Loa Thành năm 939. Trận giữ thành ở chương này là hư cấu.)*
 
-## p1-ch08-post — Đặt tên cho sách
-* **Bối cảnh:** Lễ xong. Đêm ở Loa Thành, Ngô Quyền gọi quân sư vào.
-* **Ngô Quyền:** Tiên sinh chép bao nhiêu năm rồi mà sách nhà tiên sinh chưa có tên?
-* **Quân sư:** Nhà tôi chỉ gọi là cuốn sách. Chép núi, chép sông, chép người giữ núi sông.
-* **Ngô Quyền:** Vậy gọi là *Sơn Hà Lục*. Núi sông còn thì sách còn.
-* **Dương Tam Kha:** *(đứng ngoài cửa)* Núi sông còn. Người thì không ai còn mãi.
-* **Ngô Quyền:** Tam Kha, nếu một ngày ta không còn, ông giúp các con ta.
+## p1-ch08-post — Lời gửi gắm
+* **Bối cảnh:** Lễ xong. Đêm ở Loa Thành, Ngô Quyền gọi Dương Tam Kha vào.
+* **Ngô Quyền:** Từ Ái Châu tới đây, ông đứng cạnh ta trong mọi trận.
+* **Dương Tam Kha:** Thần là người nhà. Người nhà thì đứng cạnh.
+* **Ngô Quyền:** Các con ta còn nhỏ. Nếu một ngày ta không còn, ông giúp chúng.
 * **Dương Tam Kha:** Thần nhớ.
-* *(Ghi chú: Toàn thư chép Ngô Quyền khi bệnh nặng có di chúc giao Tam Kha giúp con. Ở đây lời gửi gắm được đặt sớm hơn để nối sang Giai đoạn 3; tên *Sơn Hà Lục* là hư cấu.)*
+* *(Ghi chú: Toàn thư chép Ngô Quyền khi bệnh nặng có di chúc giao Tam Kha giúp con. Ở đây lời gửi gắm được đặt sớm hơn.)*
 
 ## p1-ch09-pre — Đêm ở Loa Thành, năm 944
 * **Bối cảnh:** Năm 944. Ngô Vương vừa mất. Trong đêm, quân của Dương Tam Kha chiếm dần các cổng Loa Thành.

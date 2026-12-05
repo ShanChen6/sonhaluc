@@ -28,11 +28,22 @@ const DIFFICULTIES: readonly Difficulty[] = ["easy", "normal", "hard"];
 
 export const NAME_MAX = 16;
 
-/** Chuẩn hóa tên quân sư: bỏ khoảng trắng thừa, tối đa 16 ký tự. Rỗng thì trả về null. */
+/** Chuẩn hóa tên người chơi: bỏ khoảng trắng thừa, tối đa 16 ký tự. Rỗng thì trả về null. */
 export function cleanName(raw: string): string | null {
   const n = raw.normalize("NFC").replace(/\s+/g, " ").trim();
   if (!n) return null;
   return [...n].slice(0, NAME_MAX).join("");
+}
+
+/** Chương 6–12 cũ của Phần II nay là Phần III, Chương 1–7 (05/12/2026). */
+function renameCleared(cleared: SaveData["cleared"]): SaveData["cleared"] {
+  return Object.fromEntries(
+    Object.entries(cleared).map(([id, v]) => {
+      const m = /^p2-ch(\d{2})$/.exec(id);
+      const n = m ? Number(m[1]) : 0;
+      return [n >= 6 ? `p3-ch${String(n - 5).padStart(2, "0")}` : id, v];
+    }),
+  );
 }
 
 export function parseSave(text: string | null): SaveData | null {
@@ -40,7 +51,7 @@ export function parseSave(text: string | null): SaveData | null {
   try {
     const d = JSON.parse(text) as Record<string, unknown>;
     if (typeof d.playerName !== "string" || typeof d.cleared !== "object" || d.cleared === null) return null;
-    const base = { version: SAVE_VERSION as typeof SAVE_VERSION, playerName: d.playerName, cleared: d.cleared as SaveData["cleared"] };
+    const base = { version: SAVE_VERSION as typeof SAVE_VERSION, playerName: d.playerName, cleared: renameCleared(d.cleared as SaveData["cleared"]) };
     if (d.version === 1) return { ...base, difficulty: {}, progress: emptyProgress() };
     if (d.version !== SAVE_VERSION) return null;
     const diff = (typeof d.difficulty === "object" && d.difficulty ? d.difficulty : {}) as Record<string, unknown>;
@@ -52,8 +63,6 @@ export function parseSave(text: string | null): SaveData | null {
         roster: progress?.roster ?? {},
         supports: progress?.supports ?? {},
         inventory: { convoy: progress?.inventory?.convoy ?? [], materials: progress?.inventory?.materials ?? 0 },
-        ...(progress?.heirlooms ? { heirlooms: progress.heirlooms } : {}),
-        ...(progress?.avatarClass ? { avatarClass: progress.avatarClass } : {}),
       },
     };
   } catch {

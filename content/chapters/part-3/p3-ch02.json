@@ -1,8 +1,8 @@
 {
-  "id": "p2-ch07",
-  "part": 2,
-  "stage": 2,
-  "number": 7,
+  "id": "p3-ch02",
+  "part": 3,
+  "stage": 1,
+  "number": 2,
   "title": "Đêm máu ở Hoa Lư — Truy bắt Đỗ Thích",
   "context": "Mùa đông năm 979, Chi hậu nội nhân Đỗ Thích giết Đinh Tiên Hoàng và Đinh Liễn. Lệnh lùng bắt rất gấp. Nguyễn Bặc, Đinh Điền và Lê Hoàn giữ cung, rước Vệ Vương Đinh Toàn sáu tuổi.",
   "seed": 2707,
@@ -75,14 +75,6 @@
   "startingSupply": 50,
   "startingMorale": 45,
   "player": [
-    {
-      "id": "quan-su-p2",
-      "unitId": "quan-su-p2",
-      "at": [
-        7,
-        3
-      ]
-    },
     {
       "id": "ve-vuong",
       "unitId": "ve-vuong-dinh-toan",
@@ -257,7 +249,7 @@
       "effects": [
         {
           "type": "scene",
-          "id": "p2-ch07-t9"
+          "id": "p3-ch02-t9"
         },
         {
           "type": "spawn",
@@ -351,7 +343,6 @@
   ],
   "deployment": {
     "forced": [
-      "quan-su-p2",
       "ve-vuong",
       "nguyen-bac",
       "pham-hap",
@@ -359,7 +350,10 @@
     ]
   },
   "dialogues": {
-    "pre": "p2-ch07-pre",
-    "post": "p2-ch07-post"
+    "pre": [
+      "p3-ch02-yen",
+      "p3-ch02-pre"
+    ],
+    "post": "p3-ch02-post"
   }
 }

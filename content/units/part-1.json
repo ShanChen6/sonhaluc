@@ -2,48 +2,6 @@
   "$comment": "Nhân vật phe ta Phần I (GDD 4.1). Chỉ số và growth là số tạm, cân bằng ở M6.",
   "units": [
     {
-      "id": "quan-su-p1",
-      "name": "Quân sư",
-      "label": "QS",
-      "part": 1,
-      "isHistorical": false,
-      "isAvatar": true,
-      "isProtected": true,
-      "archetypes": [
-        "tactician"
-      ],
-      "moveType": "foot",
-      "classId": "chap-but",
-      "weaponId": "quat-lenh",
-      "stats": {
-        "hp": 18,
-        "atk": 4,
-        "def": 3,
-        "res": 6,
-        "dex": 7,
-        "spd": 7,
-        "lck": 8,
-        "mov": 5
-      },
-      "growthRates": {
-        "hp": 50,
-        "atk": 25,
-        "def": 25,
-        "res": 50,
-        "dex": 50,
-        "spd": 45,
-        "lck": 55,
-        "mov": 0
-      },
-      "skills": [
-        "ghi-vao-su-sach"
-      ],
-      "personalSkill": {
-        "name": "Ghi vào sử sách",
-        "text": "Một lần mỗi trận, ghi tên một đồng minh khác. Nếu người đó hạ chỉ huy địch, Sĩ khí phe ta tăng thêm 10."
-      }
-    },
-    {
       "id": "ngo-quyen",
       "name": "Ngô Quyền",
       "label": "Quyền",
@@ -84,14 +42,14 @@
         "mov": 0
       },
       "chapters": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8
+        "p1-ch01",
+        "p1-ch02",
+        "p1-ch03",
+        "p1-ch04",
+        "p1-ch05",
+        "p1-ch06",
+        "p1-ch07",
+        "p1-ch08"
       ]
     },
     {
@@ -127,14 +85,14 @@
         "mov": 0
       },
       "chapters": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8
+        "p1-ch01",
+        "p1-ch02",
+        "p1-ch03",
+        "p1-ch04",
+        "p1-ch05",
+        "p1-ch06",
+        "p1-ch07",
+        "p1-ch08"
       ],
       "skills": [
         "giu-thanh-co-thu"
@@ -177,14 +135,14 @@
         "mov": 0
       },
       "chapters": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8
+        "p1-ch01",
+        "p1-ch02",
+        "p1-ch03",
+        "p1-ch04",
+        "p1-ch05",
+        "p1-ch06",
+        "p1-ch07",
+        "p1-ch08"
       ],
       "skills": [
         "quan-hoan-chau"
@@ -283,9 +241,9 @@
       "classId": "vuong-tu-truong",
       "weaponId": "kiem-sat",
       "chapters": [
-        9,
-        10,
-        12
+        "p1-ch09",
+        "p1-ch10",
+        "p1-ch12"
       ],
       "level": 4,
       "personalSkill": {
@@ -331,8 +289,8 @@
       "classId": "vuong-tu-thu",
       "weaponId": "giao-sat",
       "chapters": [
-        11,
-        12
+        "p1-ch11",
+        "p1-ch12"
       ],
       "level": 6,
       "personalSkill": {
@@ -377,8 +335,8 @@
       "classId": "hao-truong",
       "weaponId": "giao-sat",
       "chapters": [
-        10,
-        12
+        "p1-ch10",
+        "p1-ch12"
       ],
       "level": 5,
       "personalSkill": {
@@ -422,8 +380,8 @@
       "classId": "chi-huy-su",
       "weaponId": "giao-sat",
       "chapters": [
-        11,
-        12
+        "p1-ch11",
+        "p1-ch12"
       ],
       "level": 7,
       "stats": {
@@ -460,8 +418,8 @@
       "classId": "chi-huy-su",
       "weaponId": "kiem-sat",
       "chapters": [
-        11,
-        12
+        "p1-ch11",
+        "p1-ch12"
       ],
       "level": 7,
       "stats": {

@@ -77,7 +77,7 @@ function buildStory(): [string, string][] {
     });
 }
 
-const ROMAN: Record<string, number> = { I: 1, II: 2, III: 3, IV: 4, V: 5, VI: 6, VII: 7 };
+const ROMAN: Record<string, number> = { I: 1, II: 2, III: 3, IV: 4, V: 5, VI: 6, VII: 7, VIII: 8 };
 
 /** Tên tiếng Việt → id kebab-case không dấu ("Đinh Công Trứ" → "dinh-cong-tru"). */
 export function slug(name: string): string {
@@ -105,13 +105,13 @@ interface SupportPairOut {
   conversations: SupportConv[];
 }
 
-/** Phân tích kịch bản Support; trả về các cặp theo phần. Quân sư mang id `quan-su-p<phần>`. */
+/** Phân tích kịch bản Support; trả về các cặp theo phần. */
 export function parseSupports(md: string, file = SUPPORT_SRC): Map<number, SupportPairOut[]> {
   const parts = new Map<number, SupportPairOut[]>();
   let part = 0;
   let pair: SupportPairOut | undefined;
   let conv: SupportConv | undefined;
-  const idOf = (name: string) => (name === "Quân sư" ? `quan-su-p${part}` : slug(name));
+  const idOf = slug;
   md.split("\n").forEach((raw, i) => {
     const line = raw.trimEnd();
     const where = `${file}:${i + 1}`;
