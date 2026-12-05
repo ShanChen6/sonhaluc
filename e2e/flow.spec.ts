@@ -80,7 +80,7 @@ test("chiến dịch độc lập: chưa thắng chương nào vẫn nhảy th�
   await page.goto("/game");
   await page.getByRole("button", { name: "Tiếp tục (Minh)" }).click();
   await expect(page.getByRole("heading", { name: "Phần I · Ngô Quyền" })).toBeVisible();
-  await expect(page.getByTestId("legacy")).toContainText("Ấn Biên niên: 0/3");
+  await expect(page.getByTestId("legacy")).toContainText("Ấn Biên niên: 0/4");
   await page.getByTestId("part-2").click();
   await page.getByRole("button", { name: /^Khó/ }).click();
   await expect(page.getByRole("heading", { name: "Phần II · Đinh Bộ Lĩnh" })).toBeVisible();
@@ -93,6 +93,19 @@ test("chiến dịch độc lập: chưa thắng chương nào vẫn nhảy th�
   const tap = await tapper(page, 16, 10);
   await tap(3, 4);
   await expect(page.getByTestId("unit-card")).toContainText("Đinh Bộ Lĩnh");
+});
+
+test("Phần 4 Lý Công Uẩn: vào Chương 1, mục tiêu giữ Thái tử Long Việt", async ({ page }) => {
+  const save = { version: 5, playerName: "Minh", cleared: {}, difficulty: { "1": "normal" }, campaigns: {} };
+  await page.addInitScript((s) => window.localStorage.setItem("sonhaluc.save", s), JSON.stringify(save));
+  await page.goto("/game");
+  await page.getByRole("button", { name: "Tiếp tục (Minh)" }).click();
+  await page.getByTestId("part-4").click();
+  await page.getByRole("button", { name: /^Bình thường/ }).click();
+  await expect(page.getByRole("heading", { name: "Phần IV · Lý Công Uẩn" })).toBeVisible();
+  await page.getByTestId("chapter-p4-ch01").click();
+  await skipToBattle(page);
+  await expect(page.getByTestId("objectives")).toContainText("Thái tử Long Việt");
 });
 
 test("Phần 2 đã thắng 10 chương: mở Chương 11, hai cảnh trước trận chiếu lần lượt", async ({ page }) => {

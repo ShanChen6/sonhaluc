@@ -45,6 +45,15 @@ export const SKILL = {
   // Phần 3
   /** Hồng Hiến: còn trên bàn cờ thì bảng trận báo trước hướng gió 2 lượt tới. */
   thienVan: "thien-van",
+  // Phần 4
+  /** Lý Công Uẩn (bản tạm của Thiên Đô Chiếu): mỗi đồng minh đứng trong 2 ô bớt 1 Lương thảo tiêu hao mỗi lượt. */
+  thienDo: "thien-do-chieu",
+  /** Vạn Hạnh: trận đêm, sương mù thì nhìn thấy địch trong ít nhất 4 ô quanh mình. */
+  samKy: "sam-ky",
+  /** Lê Phụng Hiểu: đánh địch có Phòng thủ cao hơn mình thì gây thêm sát thương (cả công trình). */
+  banSon: "than-luc-bang-son",
+  /** Lý Phật Mã: mở giao tranh với tướng địch (boss) thì gây thêm sát thương. */
+  khaiThien: "khai-thien",
 } as const;
 
 export const SKILL_NUM = {
@@ -63,6 +72,10 @@ export const SKILL_NUM = {
   vachDaReduce: 2,
   nghiaLonBonus: 1,
   anDanHeal: 8,
+  thienDoRange: 2,
+  samKyVision: 4,
+  banSonDamage: 3,
+  khaiThienDamage: 2,
 } as const;
 
 /** Đồng đội mà kỹ năng cần đứng kề (theo id đặt quân). */
@@ -105,6 +118,8 @@ export function skillDamageBonus(v: SkillView, me: UnitState, myPos: Pos, foe: U
   if (has(me, SKILL.conTruong) && adjacentAllies(v.units, me, myPos).some((o) => o.id === PARTNER[SKILL.conTruong])) b += SKILL_NUM.conTruongDamage;
   if (has(me, SKILL.thapDao) && thapDaoActive(v, me)) b += SKILL_NUM.thapDaoBonus;
   if (has(me, SKILL.nghiaLon) && nghiaLonActive(v, me, myPos)) b += SKILL_NUM.nghiaLonBonus;
+  if (has(me, SKILL.banSon) && foe.stats.def > me.stats.def) b += SKILL_NUM.banSonDamage;
+  if (initiating && has(me, SKILL.khaiThien) && foe.isBoss) b += SKILL_NUM.khaiThienDamage;
   return b;
 }
 
@@ -128,11 +143,12 @@ export function isShielded(units: readonly UnitState[], u: UnitState): boolean {
   return living(units).some((p) => p.id !== u.id && p.faction === u.faction && has(p, SKILL.cheCho) && manhattan(p.pos, u.pos) === 1);
 }
 
-/** Lương thảo bớt đi mỗi lượt nhờ Quân Hoan Châu: mỗi đồng minh đứng kề Đinh Công Trứ bớt 1. */
+/** Lương thảo bớt đi mỗi lượt nhờ Quân Hoan Châu (mỗi đồng minh đứng kề Đinh Công Trứ bớt 1) và Thiên Đô Chiếu (mỗi đồng minh trong 2 ô quanh Lý Công Uẩn bớt 1). */
 export function supplyRelief(units: readonly UnitState[], faction: Faction): number {
   const mine = living(units).filter((u) => u.faction === faction);
   let n = 0;
   for (const c of mine.filter((u) => has(u, SKILL.hoanChau))) n += adjacentAllies(units, c).length * SKILL_NUM.hoanChauSupplyRelief;
+  for (const c of mine.filter((u) => has(u, SKILL.thienDo))) n += mine.filter((o) => o.id !== c.id && manhattan(o.pos, c.pos) <= SKILL_NUM.thienDoRange).length;
   return n;
 }
 

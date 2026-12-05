@@ -42,3 +42,29 @@ Nguồn: Toàn thư, Kỷ nhà Lý, các năm 1009–1028 và 1069–1077.
 
 ### Không định danh
 - *Cấm quân nhà Lý*, *Thủy quân nhà Lý*. Không có Support.
+
+## Phần 4 (thiết kế 10 phần): Lý Công Uẩn 1005–1028
+
+> Đối chiếu ngày 06/12/2026 với *Đại Việt sử ký toàn thư* (bản dịch, Bản kỷ quyển I Kỷ nhà Lê và quyển II Kỷ nhà Lý, Thái Tổ). Chỉ ghi ý và trích rất ngắn. Đặc tả chương ở [phan-4.md](../v10/phan-4.md).
+
+| Chương | Sự kiện trong game | Toàn thư chép | Xử lý |
+| :--- | :--- | :--- | :--- |
+| 1 | Giữ Thái tử Long Việt trong loạn tranh ngôi năm 1005 | Các con Đại Hành tranh ngôi 8 tháng; Đông Thành Vương thua chạy vào Cử Long; Long Việt lên ngôi 3 ngày thì bị Long Đĩnh giết; Lý Công Uẩn ôm xác mà khóc | Trận giữ cung là hư cấu; kết chương theo đúng sử (cảnh sau trận) |
+| 2 | Cứu 3 trung thần khỏi ngục | Ngọa Triều tàn bạo; Lý Công Uẩn thăng tới Tả thân vệ điện tiền chỉ huy sứ | Hư cấu, không định danh |
+| 3 | Đọc bài sấm Cổ Pháp | Cây gạo hương Diên Uẩn bị sét đánh hiện bài sấm; Vạn Hạnh giảng chữ Lê, chữ Lý; Công Uẩn giấu Vạn Hạnh ở Tiêu Sơn; Ngọa Triều tìm giết người họ Lý | Bốn bia đá là hư cấu |
+| 4 | Đêm lên ngôi | Công Uẩn và Nguyễn Đê mỗi người đem 500 quân vào túc vệ; Đào Cam Mộc nói khích hai lần; triều thần dìu Công Uẩn lên chính điện | Các chốt canh là hư cấu; mục tiêu hạ ít người vì sử chép việc lên ngôi êm |
+| 5 | Dời đô bằng thuyền | Chiếu dời đô (1010); tháng 7 dời ra Đại La, rồng vàng hiện ở thuyền ngự, đổi tên Thăng Long | Ghềnh xoáy, cướp thủy là hư cấu |
+| 6 | Dựng kinh thành | Dựng điện Càn Nguyên, cung Thúy Hoa, kho tàng, đắp thành, đào hào, chùa Hưng Thiên; tha thuế 3 năm | GDD ghi "đắp đê": đổi thành đắp thành đất (đê Cơ Xá năm 1108 mới là đê đầu tiên sử chép) |
+| 7 | Dẹp Cử Long | 1011: sáu quân đánh giặc Cử Long ở Ái Châu, đốt bộ lạc, bắt đầu sỏ | Đầu sỏ không định danh |
+| 8 | Đánh Diễn Châu | 1012: vua thân đánh Diễn Châu; về đến Vũng Biện gặp gió sấm, vua khấn trời | Tù trưởng và bãi lội là hư cấu; gió sấm dời vào cuối trận |
+| 9 | Vị Long, quân Man | 1013 Vị Long phản, Hà Án Tuấn trốn; 1014 Dương Trường Huệ, Đoàn Kính Chí đóng ở Kim Hoa, Dực Thánh Vương phá; 1015 bắt Hà Án Tuấn | Gộp ba năm; đốt cỏ là hư cấu |
+| 10 | Loạn ba vương | 1028: ba vương phục binh; Lý Nhân Nghĩa khuyên đánh; Lê Phụng Hiểu chém Vũ Đức Vương ở cửa Quảng Phúc; Đông Chinh, Dực Thánh chạy thoát | Theo sử |
+
+**Nhân vật.**
+
+- **Lý Phật Mã** sinh năm 1000. GDD cho gia nhập ở Ch.7 (1011, lúc 11 tuổi); trận đầu sử chép là năm 1020 (đánh Chiêm ở Bố Chính). Game chỉ cho ra trận ở Ch.10.
+- **Lê Phụng Hiểu**: Toàn thư chép người hương Băng Sơn, Ái Châu, chuyện tranh ruộng Cổ Bi, Đàm Xá; Thái Tổ nghe danh dùng làm tướng, tới Vũ vệ tướng quân. Không chép năm gia nhập; game cho gặp ở Ch.4 (suy diễn).
+- **Lý Nhân Nghĩa**: viên ngoại lang đi sứ Tống năm 1011; nội thị năm 1028. Ra trận là suy diễn.
+- **Đào Cam Mộc**: Chi hậu; được gả công chúa An Quốc, phong Nghĩa Tín Hầu; mất tháng giêng năm 1015, tặng Thái sư á vương.
+- **Vạn Hạnh**: sư chùa Lục Tổ; năm 1009 đã ngoài 70; mất năm 1025. Theo quân là suy diễn.
+- **Hà Án Tuấn**: Cương mục chép Hà Trắc Tuấn (như GDD).

@@ -146,7 +146,7 @@
 3. **Đào Cam Mộc (Tactician/Bard):** *Thái Sư*. Kỹ năng: *Biện Sĩ Thuyết Khách* (giảm -20% phòng thủ/sĩ khí địch và thuyết phục từ xa 2 ô).
 4. **Lê Phụng Hiểu (Berserker/Hero):** *Võ Vệ Tướng Quân*. Kỹ năng: *Thần Lực Băng Sơn* (+50% STR khi đánh địch có giáp cao hơn).
 5. **Lý Nhân Nghĩa (Paladin):** *Thân Vệ Kỵ Binh*. Kỹ năng: *Trung Quân Ái Quốc* (đỡ đòn chí tử cho Lý Công Uẩn và Vạn Hạnh).
-6. **Lý Phật Mã (Est – Gia nhập Chương 7):** *Khai Thiên Vương*. Hoàng tử trẻ tuổi dũng mãnh.
+6. **Lý Phật Mã (Est – Gia nhập Chương 7):** *Khai Thiên Vương*. Hoàng tử trẻ tuổi dũng mãnh. ✎ Ông sinh năm 1000, năm 1011 mới 11 tuổi; trận đầu sử chép là năm 1020. Game chỉ cho ra trận ở Chương 10 (xem [phan-4.md](phan-4.md)).
 
 ### II. Danh Sách 10 Chương
 | Chương | Tên màn chơi | Mục tiêu chính | Cơ chế Giải đố & Chiến thuật | Nhiệm vụ phụ |
@@ -156,7 +156,7 @@
 | **3** | **Giải Mã Sấm Ký Cổ Pháp** | Kích hoạt đúng thứ tự 4 bia đá cổ tại chùa Cổ Pháp. | Giải đố cổ tự và trận pháp trong rừng thiêng sương mù (không giao chiến lớn). | Hoàn thành trong vòng 7 lượt. |
 | **4** | **Đêm Lên Ngôi Hoa Lư (1009)** | Khống chế 4 chốt gác ngoại thích, **không giết quá 2 địch**. | Giải đố chế ngự không đổ máu bằng đòn làm choáng và kỹ năng của Đào Cam Mộc. | Thu phục **Lê Phụng Hiểu**. |
 | **5** | **Hành Quân Dời Đô (1010)** | Hộ tống 4 thuyền hoàng gia cập bến thành Đại La an toàn. | Giải đố đường thủy từ Hoa Lư ra Thăng Long: né bãi cạn, xoáy nước và cướp thủy. | Giữ 4 thuyền trên 70% độ bền. |
-| **6** | **Rồng Bay Trên Thành Đại La** | Quy hoạch 5 công trình trọng điểm kinh đô **Thăng Long**. | Giải đố kiến trúc & đắp đê ngăn lũ sông Hồng trong 10 lượt. | Xây xong đê trước cơn lũ lượt thứ 7. |
+| **6** | **Rồng Bay Trên Thành Đại La** | Quy hoạch 5 công trình trọng điểm kinh đô **Thăng Long**. | Giải đố kiến trúc & đắp ~~đê~~ **thành đất** ngăn nước sông lên trong 10 lượt. ✎ Đê đầu tiên sử chép là đê Cơ Xá năm 1108; năm 1010 Toàn thư chép đắp thành, đào hào. | Đắp xong thành đất trước lượt thứ 7. |
 | **7** | **Dẹp Loạn Cử Long (1011)** | Hạ thủ lĩnh phản loạn vùng Cử Long (Thanh Hóa). | Phá đá chắn đường bằng Lê Phụng Hiểu và đánh bọc hậu trên núi với **Lý Phật Mã**. | Lý Phật Mã hạ ít nhất 2 tướng địch. |
 | **8** | **Chinh Phạt Diễn Châu – Đô Lương** | Vượt sông Lam và thu phục 3 tù trưởng miền Trung. | Tính toán nhịp dòng nước sông Lam đổi chiều mỗi 2 lượt để bảo vệ sứ giả. | Giữ 3 ngôi làng ven sông an toàn. |
 | **9** | **Biên Giới Vị Long (1013)** | Đánh tan liên quân Hà Trắc Tuấn và Nam Chiếu ở Hà Giang. | Dùng hỏa công đốt cỏ khô theo hướng gió ép địch rời khỏi đỉnh núi hiểm trở. | Thu hồi *Ấn Tín Biên Ải*. |

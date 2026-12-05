@@ -3,181 +3,65 @@
   "part": 5,
   "pairs": [
     {
-      "id": "tran-thai-tong--tran-thu-do",
+      "id": "ly-thanh-tong--ly-thuong-kiet",
       "units": [
-        "tran-thai-tong",
-        "tran-thu-do"
+        "ly-thanh-tong",
+        "ly-thuong-kiet"
       ],
       "names": [
-        "Trần Thái Tông",
-        "Trần Thủ Độ"
+        "Lý Thánh Tông",
+        "Lý Thường Kiệt"
       ],
-      "axis": "Trục ông vua trẻ & người dựng ngôi",
+      "axis": "Trục thiên tử & nghĩa đệ",
       "conversations": [
         {
           "rank": "C",
           "chapterRange": [
-            2,
-            2
+            5,
+            5
           ],
-          "title": "Mạn thuyền Thiên Mạc",
-          "setting": "Năm 1258, vừa rời thuyền Trần Nhật Hiệu, Thái Tông sang thuyền Thái sư.",
+          "title": "Châu Cư Liên",
+          "setting": "Năm 1069, quân rút về đến Cư Liên sau những trận đánh thành Chiêm không thành.",
           "lines": [
             {
-              "speaker": "Trần Thái Tông",
-              "text": "Nhật Hiệu bảo trẫm sang nhờ nhà Tống. Thái sư nghĩ sao?"
+              "speaker": "Lý Thánh Tông",
+              "text": "Khanh làm tiên phong, mà trẫm thì phải lui. Khanh có trách trẫm không?"
             },
             {
-              "speaker": "Trần Thủ Độ",
-              "text": "Đầu thần chưa rơi xuống đất, bệ hạ đừng lo gì khác."
+              "speaker": "Lý Thường Kiệt",
+              "text": "Thần chỉ trách mình chưa mở được cửa thành."
             },
             {
-              "speaker": "Trần Thái Tông",
-              "text": "Thái sư nói như thể đầu mình là bức tường thành."
+              "speaker": "Lý Thánh Tông",
+              "text": "Người từ kinh đến báo, Nguyên phi giữ việc trong nước, dân yên, gọi bà là Quan Âm."
             },
             {
-              "speaker": "Trần Thủ Độ",
-              "text": "Thần đã đưa bệ hạ lên ngôi. Thần không để ai đưa bệ hạ đi ở nhờ nước khác."
+              "speaker": "Lý Thánh Tông",
+              "text": "Đàn bà còn làm được như thế. Trẫm là nam nhi lại chẳng được việc gì sao?"
             },
             {
-              "speaker": "Trần Thái Tông",
-              "text": "Có những việc Thái sư làm năm xưa, trẫm vẫn chưa nguôi."
+              "speaker": "Lý Thường Kiệt",
+              "text": "Vậy xin bệ hạ cho thần đi trước lần nữa."
             },
             {
-              "speaker": "Trần Thủ Độ",
-              "text": "Bệ hạ cứ giữ cái giận ấy. Nhưng hôm nay hãy giữ nước trước."
-            }
-          ]
-        },
-        {
-          "rank": "B",
-          "chapterRange": [
-            3,
-            3
-          ],
-          "title": "Lâu thuyền Đông Bộ Đầu",
-          "setting": "Đêm trước khi lâu thuyền tiến ra Đông Bộ Đầu.",
-          "lines": [
-            {
-              "speaker": "Trần Thái Tông",
-              "text": "Thái tử đi cùng trẫm. Nếu thua, nhà Trần mất cả hai đời vua."
-            },
-            {
-              "speaker": "Trần Thủ Độ",
-              "text": "Nếu không đi, quân sẽ nghĩ nhà Trần chỉ biết lui."
-            },
-            {
-              "speaker": "Trần Thái Tông",
-              "text": "Giặc lấy được Vân Nam rồi tràn xuống, cướp rồi đi. Chúng không có ý ở lâu."
-            },
-            {
-              "speaker": "Trần Thủ Độ",
-              "text": "Vậy càng phải đánh lúc chúng mỏi. Đánh một trận cho chúng nhớ đường về."
-            },
-            {
-              "speaker": "Trần Thái Tông",
-              "text": "Thái sư già rồi mà vẫn nói như người cầm giáo."
-            },
-            {
-              "speaker": "Trần Thủ Độ",
-              "text": "Thần già, nhưng nước thì còn trẻ."
+              "speaker": "Lý Thánh Tông",
+              "text": "Đi đi. Lần này mang Chế Củ về."
             }
           ]
         }
       ]
     },
     {
-      "id": "tran-quoc-tuan--yet-kieu",
+      "id": "ly-thuong-kiet--tong-dan",
       "units": [
-        "tran-quoc-tuan",
-        "yet-kieu"
+        "ly-thuong-kiet",
+        "tong-dan"
       ],
       "names": [
-        "Trần Quốc Tuấn",
-        "Yết Kiêu"
+        "Lý Thường Kiệt",
+        "Tông Đản"
       ],
-      "axis": "Trục chủ và gia nô – sáu trụ cánh",
-      "conversations": [
-        {
-          "rank": "C",
-          "chapterRange": [
-            4,
-            4
-          ],
-          "title": "Bến Bãi Tân",
-          "setting": "Cuối năm 1284, thủy quân tan cả; Hưng Đạo Vương đến Bãi Tân và thấy chỉ còn thuyền của Yết Kiêu.",
-          "lines": [
-            {
-              "speaker": "Trần Quốc Tuấn",
-              "text": "Cả thủy quân đã tan. Sao ngươi còn ở đây?"
-            },
-            {
-              "speaker": "Yết Kiêu",
-              "text": "Đại Vương chưa tới, tôi không dời thuyền."
-            },
-            {
-              "speaker": "Trần Quốc Tuấn",
-              "text": "Dã Tượng cũng nói thế. Ta tưởng hắn nói cho ta yên lòng."
-            },
-            {
-              "speaker": "Yết Kiêu",
-              "text": "Dã Tượng không biết nói dối. Tôi cũng không."
-            },
-            {
-              "speaker": "Trần Quốc Tuấn",
-              "text": "Chim hồng hộc muốn bay cao phải nhờ sáu trụ cánh. Không có thì cũng chim thường thôi."
-            },
-            {
-              "speaker": "Yết Kiêu",
-              "text": "Vậy xin Đại Vương lên thuyền. Kỵ binh giặc sắp tới."
-            }
-          ]
-        },
-        {
-          "rank": "B",
-          "chapterRange": [
-            11,
-            11
-          ],
-          "title": "Dưới nước Bạch Đằng",
-          "setting": "Năm 1288, lúc triều bắt đầu xuống.",
-          "lines": [
-            {
-              "speaker": "Yết Kiêu",
-              "text": "Người ta đồn tôi lặn được cả ngày dưới nước, đục thủng thuyền giặc."
-            },
-            {
-              "speaker": "Trần Quốc Tuấn",
-              "text": "Ngươi có làm được không?"
-            },
-            {
-              "speaker": "Yết Kiêu",
-              "text": "Tôi bơi giỏi. Còn chuyện cả ngày dưới nước thì để người đời kể."
-            },
-            {
-              "speaker": "Trần Quốc Tuấn",
-              "text": "Ta không cần chuyện kể. Ta cần ngươi giữ thuyền cho chắc như ở Bãi Tân."
-            },
-            {
-              "speaker": "Yết Kiêu",
-              "text": "Đại Vương chưa rời sông, tôi chưa rời thuyền.",
-              "note": "chuyện Yết Kiêu lặn đục thuyền là truyền thuyết; Toàn thư chỉ chép ông dự công dẹp Ô Mã Nhi, Toa Đô."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "tran-nhat-duat--tran-quang-khai",
-      "units": [
-        "tran-nhat-duat",
-        "tran-quang-khai"
-      ],
-      "names": [
-        "Trần Nhật Duật",
-        "Trần Quang Khải"
-      ],
-      "axis": "Trục Hàm Tử – Chương Dương",
+      "axis": "Trục tiên phong biên thùy",
       "conversations": [
         {
           "rank": "C",
@@ -185,32 +69,28 @@
             6,
             6
           ],
-          "title": "Người hiểu tiếng giặc",
-          "setting": "Tháng 4 năm 1285, trong doanh trại ven sông, trước khi hai cánh quân chia đường.",
+          "title": "Trước giờ vượt biên",
+          "setting": "Năm 1075, bên bản đồ biên giới, hai người chia nhau đường tiến.",
           "lines": [
             {
-              "speaker": "Trần Quang Khải",
-              "text": "Nghe nói chú đọc được thư của giặc mà không cần thông ngôn."
+              "speaker": "Tông Đản",
+              "text": "Tướng quân đánh Khâm, Liêm bằng đường biển. Tôi lên đường núi vây Ung."
             },
             {
-              "speaker": "Trần Nhật Duật",
-              "text": "Người Tống chạy sang ta nhiều. Tôi thu nạp họ, học tiếng họ. Triệu Trung theo tôi làm gia tướng."
+              "speaker": "Lý Thường Kiệt",
+              "text": "Họ đóng thuyền, tập thủy chiến, cấm chợ với ta. Ngồi đợi họ sang thì đã muộn."
             },
             {
-              "speaker": "Trần Nhật Duật",
-              "text": "Hiểu tiếng người thì đoán được lòng người, đánh hay hòa đều dễ hơn."
+              "speaker": "Tông Đản",
+              "text": "Đánh trước để chặn mũi nhọn, tôi hiểu. Nhưng đánh vào đất người, đời sau sẽ nói gì?"
             },
             {
-              "speaker": "Trần Quang Khải",
-              "text": "Giữa lúc này, hiểu lòng người là việc khó nhất. Ích Tắc, Trần Lộng, Trần Kiện đã ra hàng giặc."
+              "speaker": "Lý Thường Kiệt",
+              "text": "Sẽ nói ta đánh để họ không đánh ta. Còn đánh xong mà ở lại thì mới là sai."
             },
             {
-              "speaker": "Trần Nhật Duật",
-              "text": "Có người hàng thì cũng có người ở lại. Ta đánh cho thắng, kẻ dao động sẽ tự quay về."
-            },
-            {
-              "speaker": "Trần Quang Khải",
-              "text": "Vậy chú đánh Hàm Tử, ta lo Chương Dương."
+              "speaker": "Tông Đản",
+              "text": "Vậy hẹn gặp ở dưới thành Ung."
             }
           ]
         },
@@ -220,227 +100,68 @@
             8,
             8
           ],
-          "title": "Sau Tây Kết",
-          "setting": "Sau khi Toa Đô bị chém, tin các vương hầu đầu hàng vẫn còn làm lòng quân xao động.",
+          "title": "Khói trên thành Ung",
+          "setting": "Sau khi thành Ung vỡ, Tô Giám và cả nhà tự thiêu.",
           "lines": [
             {
-              "speaker": "Trần Nhật Duật",
-              "text": "Thắng ba trận lớn, vậy mà ngoài doanh vẫn có người bàn về những kẻ đã bỏ đi."
+              "speaker": "Tông Đản",
+              "text": "Bốn mươi ngày. Người trong thành không một ai hàng."
             },
             {
-              "speaker": "Trần Quang Khải",
-              "text": "Phản bội của người thân đau hơn mũi tên của giặc."
+              "speaker": "Lý Thường Kiệt",
+              "text": "Tô Giám là kẻ địch đáng kính. Ta không vui vì cái chết ấy."
             },
             {
-              "speaker": "Trần Quang Khải",
-              "text": "Nhưng nếu để nỗi đau ấy làm mềm tay, thì công của bao người đã chết thành vô ích."
+              "speaker": "Tông Đản",
+              "text": "Quân ta cũng mất nhiều. Đánh đến đây là đủ chưa?"
             },
             {
-              "speaker": "Trần Nhật Duật",
-              "text": "Thượng hoàng cởi áo ngự đắp cho xác Toa Đô. Người ta bảo vua thương cả giặc."
+              "speaker": "Lý Thường Kiệt",
+              "text": "Đủ rồi. Ta đến để phá thế chuẩn bị của họ, không phải để giữ đất này. Rút quân, đưa dân ba châu về."
             },
             {
-              "speaker": "Trần Quang Khải",
-              "text": "Vua thương người biết chết vì chủ. Thứ đáng thương ấy, giặc có mà kẻ hàng giặc thì không."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "tran-quang-khai--tran-quoc-toan",
-      "units": [
-        "tran-quoc-toan",
-        "tran-quang-khai"
-      ],
-      "names": [
-        "Trần Quốc Toản",
-        "Trần Quang Khải"
-      ],
-      "axis": "Trục cờ thêu sáu chữ",
-      "conversations": [
-        {
-          "rank": "C",
-          "chapterRange": [
-            7,
-            7
-          ],
-          "title": "Bến Chương Dương",
-          "setting": "Năm 1285, trước trận Chương Dương, Quang Khải nhìn lá cờ của Hoài Văn hầu.",
-          "lines": [
-            {
-              "speaker": "Trần Quang Khải",
-              "text": "“Phá cường địch, báo hoàng ân.” Cờ của cháu to hơn cờ của ta."
+              "speaker": "Tông Đản",
+              "text": "Họ sẽ sang báo thù."
             },
             {
-              "speaker": "Trần Quốc Toản",
-              "text": "Năm ở Bình Than, cháu nhỏ tuổi không được dự bàn. Cháu về nhà gọi gia nô, may lá cờ này."
-            },
-            {
-              "speaker": "Trần Quang Khải",
-              "text": "Ta nghe nói cháu tức quá, bóp nát quả cam vua ban mà không biết."
-            },
-            {
-              "speaker": "Trần Quốc Toản",
-              "text": "Chuyện ấy người ta kể nhiều hơn cháu nhớ."
-            },
-            {
-              "speaker": "Trần Quang Khải",
-              "text": "Hôm nay không ai còn chê cháu nhỏ. Đánh xong Chương Dương, cháu dự bàn bên cạnh ta.",
-              "note": "Toàn thư chép Quốc Toản bóp nát quả cam vua ban ở Bình Than năm 1282."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "pham-ngu-lao--tran-quoc-tuan",
-      "units": [
-        "tran-quoc-tuan",
-        "pham-ngu-lao"
-      ],
-      "names": [
-        "Trần Quốc Tuấn",
-        "Phạm Ngũ Lão"
-      ],
-      "axis": "Trục chủ tướng & môn khách",
-      "conversations": [
-        {
-          "rank": "C",
-          "chapterRange": [
-            9,
-            9
-          ],
-          "title": "Đường lên Tư Minh",
-          "setting": "Năm 1285, khi quân ta đuổi theo ống đồng của Thoát Hoan.",
-          "lines": [
-            {
-              "speaker": "Phạm Ngũ Lão",
-              "text": "Thoát Hoan chui vào ống đồng mà chạy. Đường đường thái tử nước lớn."
-            },
-            {
-              "speaker": "Trần Quốc Tuấn",
-              "text": "Đừng cười kẻ chạy. Năm trước ta cũng chạy về Bãi Tân."
-            },
-            {
-              "speaker": "Phạm Ngũ Lão",
-              "text": "Đại Vương chạy để quay lại đánh. Hắn chạy để không bao giờ quay lại."
-            },
-            {
-              "speaker": "Trần Quốc Tuấn",
-              "text": "Hắn sẽ quay lại. Vua Nguyên không chịu thua hai lần."
-            },
-            {
-              "speaker": "Phạm Ngũ Lão",
-              "text": "Vậy lần sau tôi đứng ở đầu đường hắn chạy."
+              "speaker": "Lý Thường Kiệt",
+              "text": "Thì ta đón họ ở sông nhà mình."
             }
           ]
         },
         {
-          "rank": "B",
-          "chapterRange": [
-            12,
-            12
-          ],
-          "title": "Trượng phu chí lớn",
-          "setting": "Năm 1288, trên đường núi về Tư Minh, quân Nguyên lại tháo chạy.",
-          "lines": [
-            {
-              "speaker": "Phạm Ngũ Lão",
-              "text": "Đại Vương nói đúng, hắn quay lại thật. Và lại chạy thật."
-            },
-            {
-              "speaker": "Trần Quốc Tuấn",
-              "text": "Ta nói năm nay đánh giặc nhàn. Không nhàn lắm, nhưng xong rồi."
-            },
-            {
-              "speaker": "Phạm Ngũ Lão",
-              "text": "Tôi chỉ là môn khách. Đại Vương cho tôi cầm giáo bên cạnh vương hầu."
-            },
-            {
-              "speaker": "Trần Quốc Tuấn",
-              "text": "Ta không chọn người theo dòng họ. Quân quý ở tinh nhuệ, không quý ở số đông.",
-              "note": "hai câu “năm nay đánh giặc nhàn” và “quân quý ở tinh nhuệ” là lời Hưng Đạo Vương được Toàn thư chép năm 1287."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "tran-khanh-du--tran-quoc-tuan",
-      "units": [
-        "tran-quoc-tuan",
-        "tran-khanh-du"
-      ],
-      "names": [
-        "Trần Quốc Tuấn",
-        "Trần Khánh Dư"
-      ],
-      "axis": "Trục người có tội & người tin dùng",
-      "conversations": [
-        {
-          "rank": "C",
-          "chapterRange": [
-            10,
-            10
-          ],
-          "title": "Xiềng ở Vân Đồn",
-          "setting": "Cuối năm 1287, trung sứ vừa đến xiềng Khánh Dư; Hưng Đạo Vương sai người đến hỏi.",
-          "lines": [
-            {
-              "speaker": "Trần Khánh Dư",
-              "text": "Đại Vương giao biên thùy cho tôi, tôi để giặc qua. Tội ấy tôi nhận."
-            },
-            {
-              "speaker": "Trần Quốc Tuấn",
-              "text": "Ngươi xin khất hai ba ngày. Ngươi định làm gì?"
-            },
-            {
-              "speaker": "Trần Khánh Dư",
-              "text": "Chiến thuyền qua rồi, thuyền lương ắt theo sau. Chúng nặng, chậm, hộ tống thưa."
-            },
-            {
-              "speaker": "Trần Quốc Tuấn",
-              "text": "Nếu ngươi sai?"
-            },
-            {
-              "speaker": "Trần Khánh Dư",
-              "text": "Thì tôi về chịu búa rìu, không oán ai."
-            },
-            {
-              "speaker": "Trần Quốc Tuấn",
-              "text": "Đi đi. Ta không cần ngươi chết. Ta cần thuyền lương của giặc."
-            }
-          ]
-        },
-        {
-          "rank": "B",
+          "rank": "A",
           "chapterRange": [
             11,
             11
           ],
-          "title": "Nón Ma Lôi",
-          "setting": "Trước trận Bạch Đằng, Hưng Đạo Vương nhắc chuyện Khánh Dư buôn nón ở Vân Đồn.",
+          "title": "Bến Như Nguyệt",
+          "setting": "Sau khi Quách Quỳ lui quân, hai người đứng bên chiến lũy dọc sông.",
           "lines": [
             {
-              "speaker": "Trần Quốc Tuấn",
-              "text": "Người ta kể ngươi ra lệnh quân đội nón Ma Lôi, mà thuyền nón của nhà ngươi đã đậu sẵn trong cảng."
+              "speaker": "Tông Đản",
+              "text": "Giặc lui rồi, nhưng lại lấy mất Quảng Nguyên trên đường về."
             },
             {
-              "speaker": "Trần Khánh Dư",
-              "text": "Lệnh ấy đúng. Quân đội nón phương Bắc thì lúc vội khó phân biệt ta với giặc."
+              "speaker": "Lý Thường Kiệt",
+              "text": "Thắng ở sông, mất ở núi. Ta sẽ không giấu điều ấy."
             },
             {
-              "speaker": "Trần Quốc Tuấn",
-              "text": "Lệnh đúng, lòng tham cũng thật. Cả hai, sử sẽ chép."
+              "speaker": "Tông Đản",
+              "text": "Đánh tiếp lên Quảng Nguyên?"
             },
             {
-              "speaker": "Trần Khánh Dư",
-              "text": "Đại Vương vẫn dùng tôi."
+              "speaker": "Lý Thường Kiệt",
+              "text": "Quân đã mỏi. Đất ấy, có khi phải lấy về bằng sứ chứ không bằng giáo."
             },
             {
-              "speaker": "Trần Quốc Tuấn",
-              "text": "Vì ngươi biết đánh. Còn lòng tham của ngươi, ta để cho sử phán."
+              "speaker": "Tông Đản",
+              "text": "Tướng quân là người đánh phủ đầu, mà giờ lại nói chuyện sứ."
+            },
+            {
+              "speaker": "Lý Thường Kiệt",
+              "text": "Biết lúc đánh, cũng phải biết lúc dừng. Đó mới là tiên phát chế nhân.",
+              "note": "Toàn thư không chép tên Tông Đản ở Như Nguyệt; sự có mặt của ông ở đây là suy diễn."
             }
           ]
         }

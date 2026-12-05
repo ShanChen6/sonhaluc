@@ -33,6 +33,9 @@ Nhân vật cũng lệch: ví dụ Phần 1 của cây thăng cấp có Đỗ C�
 | P3 Ch.5 | Ngô Tử Canh, Từ Mục trá hàng ở Lạng Sơn (981) | Hai người là sứ giả bị Chiêm giữ năm 982; người trá hàng năm 981 không có tên | Người trá hàng là lính không tên; hai sứ giả chỉ ở Ch.8 |
 | P3 Ch.9–10 | Lý Công Uẩn gia nhập năm 982 | Lý Công Uẩn sinh năm 974, lúc ấy 8 tuổi | Cho gia nhập ở Ch.11 (năm 1001) hoặc làm khách mời không chiến đấu |
 | P4 Ch.1 | Bảo vệ Thái tử Lê Long Việt sống sót 9 lượt | Long Việt lên ngôi 3 ngày thì bị Long Đĩnh giết | Được, miễn kết chương không đổi kết cục |
+| P4 Ch.6 | Đắp đê ngăn lũ sông Hồng năm 1010 | Đê đầu tiên sử chép là đê Cơ Xá (1108); năm 1010 chép đắp thành, đào hào | Đã sửa (06/12/2026): đắp thành đất |
+| P4 Ch.7 | Lý Phật Mã gia nhập năm 1011 | Phật Mã sinh năm 1000; trận đầu sử chép năm 1020 | Đã sửa (06/12/2026): chỉ ra trận ở Ch.10 |
+| P4 Ch.4 | Khống chế chốt gác ngoại thích | Sử chép việc lên ngôi êm, không có giao tranh | Giữ là hư cấu, mục tiêu hạ ít người |
 | P6 Ex | Huyền Trân, Trần Khắc Chung | Có ghi chép; chi tiết "giàn hỏa thiêu" là tục Chiêm, cần ghi nguồn | Giữ, ghi nguồn |
 | P7 Ch.8–10 | Trần Nguyên Hãn được Trần Khát Chân đưa thoát năm 1399 | Trần Nguyên Hãn sinh khoảng 1390 (*cần đối chiếu*); không có ghi chép liên hệ với vụ Đốn Sơn | Ghi là hư cấu, hoặc bỏ mối nối này |
 | P7 Ch.5 | Hồ Nguyên Trừng theo Trần Khát Chân | Con trưởng Hồ Quý Ly; cùng đánh Chiêm năm 1390 là có thể, nhưng Đốn Sơn thì đứng phía bên kia | Giữ đến Ch.7, rời đội trước Ch.8 |

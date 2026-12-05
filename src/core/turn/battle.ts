@@ -228,7 +228,7 @@ export function visibleEnemies(setup: BattleSetup, s: BattleState): Set<string> 
   const v = visionOf(setup, s);
   if (v === undefined) return null;
   const eyes = alive(s, "player");
-  return new Set(alive(s, "enemy").filter((e) => e.revealed || eyes.some((p) => manhattan(p.pos, e.pos) <= v)).map((e) => e.id));
+  return new Set(alive(s, "enemy").filter((e) => e.revealed || eyes.some((p) => manhattan(p.pos, e.pos) <= (has(p, SKILL.samKy) ? Math.max(v, SKILL_NUM.samKyVision) : v))).map((e) => e.id));
 }
 
 /** Lưới địa hình đang có hiệu lực (đã áp thủy triều). */

@@ -1,0 +1,420 @@
+{
+  "id": "p4-ch08",
+  "part": 4,
+  "stage": 3,
+  "number": 8,
+  "title": "Chinh Phạt Diễn Châu (1012)",
+  "context": "Năm 1012 Lý Thái Tổ thân đi đánh Diễn Châu; khi về đến Vũng Biện gặp trời tối sầm, gió sấm dữ dội, vua đốt hương khấn trời thì gió sấm yên (Toàn thư). Ba tù trưởng và bãi lội trên sông là chi tiết của game; trận gió sấm được dời vào cuối trận.",
+  "seed": 4108,
+  "map": {
+    "legend": {
+      "f": "forest",
+      "h": "hill",
+      ".": "plain",
+      "v": "village",
+      "R": "river",
+      "L": "ford-lam",
+      "=": "road"
+    },
+    "rows": [
+      "ff...h...RRR....h...ff",
+      "f..v.....RRR..f...v..f",
+      "...f.....LLL..........",
+      "........=RRR=.........",
+      ".....f...RRR...f......",
+      "..h......RRR.....h....",
+      ".........LLL.....v....",
+      "f..f.....RRR....f....f",
+      "ff....v..RRR.......hff",
+      "ff...hh..RRR.....hhfff"
+    ],
+    "environment": {
+      "kind": "tide",
+      "pattern": [
+        "high",
+        "high",
+        "low",
+        "low"
+      ],
+      "startTurn": 1,
+      "overrides": {
+        "ford-lam": {
+          "high": "river",
+          "low": "shallow-water"
+        }
+      },
+      "trapTile": "ford-lam",
+      "trapMoveTypes": [],
+      "trapDamagePct": 0
+    }
+  },
+  "areas": {
+    "lam": {
+      "rect": [
+        8,
+        0,
+        12,
+        9
+      ]
+    }
+  },
+  "turnLimit": 15,
+  "startingSupply": 70,
+  "startingMorale": 65,
+  "player": [
+    {
+      "id": "ly-cong-uan",
+      "unitId": "ly-cong-uan-p4",
+      "at": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "dao-cam-moc",
+      "unitId": "dao-cam-moc",
+      "at": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": "van-hanh",
+      "unitId": "van-hanh",
+      "at": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "le-phung-hieu",
+      "unitId": "le-phung-hieu",
+      "at": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "ly-nhan-nghia",
+      "unitId": "ly-nhan-nghia",
+      "at": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "dt-bo-1",
+      "unitId": "quan-dien-tien",
+      "at": [
+        3,
+        5
+      ]
+    },
+    {
+      "id": "dt-cung-1",
+      "unitId": "cung-dien-tien",
+      "at": [
+        2,
+        5
+      ]
+    },
+    {
+      "id": "dt-ky-1",
+      "unitId": "ky-dien-tien",
+      "at": [
+        1,
+        5
+      ]
+    },
+    {
+      "id": "lang-1",
+      "unitId": "lang-ven-de",
+      "at": [
+        18,
+        1
+      ],
+      "tag": "lang"
+    },
+    {
+      "id": "lang-2",
+      "unitId": "lang-ven-de",
+      "at": [
+        17,
+        6
+      ],
+      "tag": "lang"
+    },
+    {
+      "id": "lang-3",
+      "unitId": "lang-ven-de",
+      "at": [
+        6,
+        8
+      ],
+      "tag": "lang"
+    }
+  ],
+  "enemies": [
+    {
+      "id": "dau-so",
+      "unitId": "dau-so-dien-chau",
+      "at": [
+        20,
+        4
+      ],
+      "behavior": "hold",
+      "isBoss": true
+    },
+    {
+      "id": "ve-1",
+      "unitId": "quan-dien-chau",
+      "at": [
+        19,
+        3
+      ],
+      "behavior": "guard-area",
+      "guardArea": "lam"
+    },
+    {
+      "id": "ve-2",
+      "unitId": "cung-dien-chau",
+      "at": [
+        19,
+        5
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "tu-1",
+      "unitId": "tu-truong-dien-chau",
+      "at": [
+        14,
+        2
+      ],
+      "behavior": "hold",
+      "tag": "tu-1"
+    },
+    {
+      "id": "tu-1-b",
+      "unitId": "quan-dien-chau",
+      "at": [
+        15,
+        2
+      ],
+      "behavior": "hold",
+      "tag": "tu-1"
+    },
+    {
+      "id": "tu-2",
+      "unitId": "tu-truong-dien-chau",
+      "at": [
+        13,
+        5
+      ],
+      "behavior": "hold",
+      "tag": "tu-2"
+    },
+    {
+      "id": "tu-2-b",
+      "unitId": "quan-dien-chau",
+      "at": [
+        14,
+        5
+      ],
+      "behavior": "hold",
+      "tag": "tu-2"
+    },
+    {
+      "id": "tu-3",
+      "unitId": "tu-truong-dien-chau",
+      "at": [
+        14,
+        8
+      ],
+      "behavior": "hold",
+      "tag": "tu-3"
+    },
+    {
+      "id": "tu-3-b",
+      "unitId": "cung-dien-chau",
+      "at": [
+        15,
+        8
+      ],
+      "behavior": "hold",
+      "tag": "tu-3"
+    },
+    {
+      "id": "cuop-1",
+      "unitId": "quan-dien-chau",
+      "at": [
+        3,
+        9
+      ],
+      "behavior": "raid"
+    },
+    {
+      "id": "cuop-2",
+      "unitId": "quan-dien-chau",
+      "at": [
+        4,
+        9
+      ],
+      "behavior": "raid"
+    },
+    {
+      "id": "cuop-3",
+      "unitId": "quan-dien-chau",
+      "at": [
+        20,
+        0
+      ],
+      "behavior": "raid"
+    },
+    {
+      "id": "cuop-4",
+      "unitId": "quan-dien-chau",
+      "at": [
+        20,
+        7
+      ],
+      "behavior": "raid"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "bao",
+      "trigger": {
+        "turn": 9
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p4-ch08-bao"
+        },
+        {
+          "type": "damage",
+          "area": "lam",
+          "value": 5,
+          "text": "Trời đất tối sầm, gió sấm dữ dội trên sông."
+        }
+      ]
+    },
+    {
+      "id": "khan",
+      "trigger": {
+        "turn": 10
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p4-ch08-khan"
+        },
+        {
+          "type": "morale",
+          "faction": "player",
+          "value": 10
+        }
+      ]
+    }
+  ],
+  "talks": [
+    {
+      "by": "dao-cam-moc",
+      "target": "tu-1",
+      "tag": "tu-1",
+      "scene": "p4-ch08-tu-truong"
+    },
+    {
+      "by": "dao-cam-moc",
+      "target": "tu-2",
+      "tag": "tu-2",
+      "scene": "p4-ch08-tu-truong"
+    },
+    {
+      "by": "dao-cam-moc",
+      "target": "tu-3",
+      "tag": "tu-3",
+      "scene": "p4-ch08-tu-truong"
+    }
+  ],
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Hạ đầu sỏ Diễn Châu",
+      "condition": {
+        "type": "defeat-unit",
+        "unitId": "dau-so"
+      }
+    },
+    "secondary": [
+      {
+        "id": "lang",
+        "text": "Giữ 3 làng không bị phá",
+        "condition": {
+          "type": "counter-at-most",
+          "counter": "down:lang",
+          "value": 0
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "thuyet",
+        "text": "Đào Cam Mộc thuyết được cả 3 tù trưởng",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "talked",
+          "value": 3
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không ai gục, xong trong 12 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 12
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "chien-ma-lenh": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Hai hàng bãi lội giữa sông chỉ lội qua được lúc nước ròng: 2 lượt nước lên, 2 lượt nước ròng (ròng ở lượt 3–4, 7–8…).",
+    "Đào Cam Mộc đứng kề một tù trưởng thì Đối thoại: cả toán thôi đánh. Toán cướp nhắm vào làng."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "ly-cong-uan"
+    ]
+  },
+  "dialogues": {
+    "pre": "p4-ch08-pre",
+    "post": "p4-ch08-post"
+  }
+}

@@ -299,7 +299,7 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 * *(Ghi chú: Lưu Cơ người Đại Hữu, Toàn thư chép năm 971 làm Đô hộ phủ sĩ sư. Trịnh Tú là công thần nhà Đinh theo truyền thống "Tứ trụ triều Đinh". Vai mưu sĩ, trinh sát là suy diễn.)*
 * **Trịnh Tú:** Còn tôi chỉ hay khi có người biết dùng điều ấy.
 
-##### Support B — Chương 10: Sĩ sư
+##### Support B — Chương 10–11: Sĩ sư
 * **Bối cảnh:** Những năm đầu nhà Đinh, Lưu Cơ coi việc hình án ở kinh.
 * **Trịnh Tú:** Vạc dầu, chuồng hổ ở sân triều. Ông là người xử án, ông nghĩ sao?
 * **Lưu Cơ:** Uy thì có. Nhưng án mà xử sai một lần, vạc dầu thành vạc oan.
@@ -446,42 +446,150 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 
 ---
 
-## Phần IV: Nhà Lý (Thế kỷ XI – đầu XIII)
+## Phần IV: Lý Công Uẩn (1005–1028)
 
-### Giai đoạn 1: Chương 1–4 — Dời đô Thăng Long & Giữ ngôi nhà Lý
+### Chương 1–10 — Chiếu dời đô khai sáng
 
-#### 1. Lý Công Uẩn ↔ Lê Phụng Hiểu *(Trục người nhổ cây & người dựng đô)*
+#### 1. Lý Công Uẩn ↔ Đào Cam Mộc *(Trục người thuyết & người được thuyết)*
 
-##### Support C — Chương 2: Ruộng Cổ Bi
-* **Bối cảnh:** Trên đường đánh Cử Long, Thái Tổ hỏi viên tướng trẻ người Băng Sơn về lời đồn quanh ông.
+##### Support C — Chương 2–3: Chi hậu
+* **Bối cảnh:** Những năm Ngọa Triều trị vì, sau đêm cứu người ở ngục Hoa Lư.
+* **Lý Công Uẩn:** Ông là Chi hậu, ngày ngày đứng gần vua. Sao lại liều mạng vì ba người tù?
+* **Đào Cam Mộc:** Vì đứng gần vua nên tôi thấy rõ hơn ai hết: triều này không sống lâu được.
+* *(Ghi chú: Đào Cam Mộc giữ chức Chi hậu dưới triều Ngọa Triều (Toàn thư). Lời thoại là viết thêm.)*
+* **Lý Công Uẩn:** Câu ấy mà lọt ra ngoài thì ông mất đầu.
+* **Đào Cam Mộc:** Tôi chỉ nói với người không đem nó đi tâu.
+
+##### Support B — Chương 4: Lời thử
+* **Bối cảnh:** Năm 1009, sáng hôm sau đêm lên ngôi.
+* **Đào Cam Mộc:** Hôm qua bệ hạ quát đòi bắt tôi nộp quan. Tôi tưởng mình chết thật.
+* **Lý Công Uẩn:** Ta phải thử. Người nói khích ta lên ngôi, nếu không thật lòng, thì là người muốn ta chết.
+* *(Ghi chú: Toàn thư chép Công Uẩn giả cách mắng Đào Cam Mộc vì còn ngờ ông có mưu khác.)*
+* **Đào Cam Mộc:** Thử như thế là phải. Làm vua thì phải biết ngờ.
+* **Lý Công Uẩn:** Ngờ thì biết. Còn tin ai, ta phải học. Ta bắt đầu từ ông.
+
+##### Support A — Chương 9: Ngôi phải định sớm
+* **Bối cảnh:** Năm 1014, ở trại quân sau trận Vị Long. Đào Cam Mộc ho nhiều.
+* **Lý Công Uẩn:** Ông theo ta từ ngục Hoa Lư tới biên giới. Về kinh rồi nghỉ đi.
+* **Đào Cam Mộc:** Thần sẽ nghỉ, và có lẽ không dậy nữa. Chỉ xin bệ hạ một điều: các hoàng tử nhiều, quân phủ của các vương mạnh. Ngôi phải định cho rõ.
+* *(Ghi chú: Toàn thư chép Đào Cam Mộc mất tháng giêng năm 1015, được tặng Thái sư á vương. Lời dặn là **viết thêm**; năm 1028 ba vương quả có làm loạn.)*
+* **Lý Công Uẩn:** Phật Mã là con trưởng, ta đã lập làm thái tử.
+* **Đào Cam Mộc:** Lập thì đã lập. Còn giữ được hay không, là ở người đứng cạnh thái tử ngày bệ hạ không còn.
+
+#### 2. Lý Công Uẩn ↔ Vạn Hạnh *(Trục thầy & trò – lời sấm & lòng dân)*
+
+##### Support C — Chương 3: Đứa bé ở chùa Lục Tổ
+* **Bối cảnh:** Năm 1009, trong rừng Cổ Pháp, giữa hai tấm bia.
+* **Vạn Hạnh:** Ngày ông còn nhỏ đi học, ta đã nói đứa bé này không phải người thường.
+* *(Ghi chú: Toàn thư chép lúc Công Uẩn còn nhỏ, sư Vạn Hạnh ở chùa Lục Tổ thấy và khen như vậy.)*
+* **Lý Công Uẩn:** Thầy nói với mọi đứa trẻ như thế chăng?
+* **Vạn Hạnh:** Không. Chỉ với đứa trẻ ba tuổi đã phải làm con nuôi nhà người khác mà vẫn cười.
+* *(Ghi chú: Toàn thư chép Công Uẩn mới 3 tuổi, mẹ ẵm đến nhà Lý Khánh Văn, Khánh Văn nhận làm con nuôi.)*
+
+##### Support B — Chương 5–6: Tám ngôi chùa
+* **Bối cảnh:** Năm 1010, ở Thăng Long, khi vua xuống chiếu dựng tám chùa ở phủ Thiên Đức.
+* **Vạn Hạnh:** Bệ hạ dựng chùa cho quê thầy, thầy mừng. Nhưng thầy cũng nghe dân nói tiền kho hai vạn quan là mồ hôi của họ.
+* *(Ghi chú: Toàn thư chép năm 1010 phát tiền kho 2 vạn quan thuê thợ làm 8 chùa ở phủ Thiên Đức; Lê Văn Hưu chê việc này.)*
+* **Lý Công Uẩn:** Thầy là người tu, mà lại khuyên trẫm bớt dựng chùa?
+* **Vạn Hạnh:** Người tu mà không nghe tiếng dân thì tu cho ai? Năm nay bệ hạ tha thuế ba năm, thế mới là việc phúc.
+
+##### Support A — Chương 8: Gió lặng
+* **Bối cảnh:** Năm 1012, sau lời khấn ở Vũng Biện.
+* **Lý Công Uẩn:** Thầy bảo trời nghe lời trẫm khấn. Trẫm không tin trời dễ dãi thế.
+* **Vạn Hạnh:** Ta cũng không tin. Gió lặng vì đến lúc lặng. Nhưng quân sĩ thấy vua tự nhận lỗi thay họ, thì lòng họ lặng trước gió.
+* **Lý Công Uẩn:** Vậy lời sấm năm ấy cũng thế sao?
+* **Vạn Hạnh:** Lời sấm chỉ nói họ Lý sẽ lên. Lên rồi giữ được bao lâu, sấm không nói. Đó là phần của ông.
+* *(Ghi chú: Toàn thư chép Vạn Hạnh mất năm 1025 (năm Ất Sửu), không bệnh mà mất. Lời thoại là viết thêm.)*
+
+#### 3. Lý Công Uẩn ↔ Lê Phụng Hiểu *(Trục người nhổ cây & người dựng đô)*
+
+##### Support C — Chương 4–5: Ruộng Cổ Bi
+* **Bối cảnh:** Trên đường thủy ra Đại La năm 1010, Thái Tổ hỏi viên tướng trẻ người Băng Sơn về lời đồn quanh ông.
 * **Lý Công Uẩn:** Người ta kể khanh nhổ cây mà đánh cả thôn Đàm Xá để đòi ruộng cho thôn Cổ Bi.
 * **Lê Phụng Hiểu:** Thần ăn của họ một bữa cơm, thì phải trả họ một trận.
+* *(Ghi chú: theo lời chú về Lê Phụng Hiểu trong Toàn thư, năm 1028.)*
 * **Lý Công Uẩn:** Sức ấy dùng để giành ruộng thì phí. Dùng để giữ nước thì vừa.
 * **Lê Phụng Hiểu:** Vậy xin bệ hạ chỉ cho thần chỗ cần đánh.
-* **Lý Công Uẩn:** Trước mặt là giặc Cử Long. Hai triều trước không dẹp nổi. Ta muốn xem sức khanh.
 
-##### Support B — Chương 3: Hai vương ở Vị Long
-* **Bối cảnh:** Sau khi bắt được Hà Án Tuấn, Lê Phụng Hiểu về Thăng Long tâu việc.
-* **Lê Phụng Hiểu:** Dực Thánh Vương và Vũ Đức Vương đánh giỏi. Quân phủ của hai vương rất mạnh.
-* **Lý Công Uẩn:** Khanh nói “rất mạnh” như người lo hơn là người khen.
-* **Lê Phụng Hiểu:** Thần là vũ vệ tướng quân. Việc của thần là thấy chỗ cần giữ.
+##### Support B — Chương 7: Khe đá Cử Long
+* **Bối cảnh:** Năm 1011, sau khi đập vỡ tảng đá chắn khe núi.
+* **Lê Phụng Hiểu:** Đá thì đập được. Còn người Cử Long trong bản, bệ hạ dặn để yên, thần giữ đúng.
+* **Lý Công Uẩn:** Khanh mạnh mà biết dừng tay. Hiếm.
+* **Lê Phụng Hiểu:** Mẹ thần dặn: tay to thì phải biết chỗ đặt.
+* *(Ghi chú: lời mẹ dặn là **viết thêm**.)*
+
+##### Support A — Chương 9: Lời gửi
+* **Bối cảnh:** Năm 1014, sau khi Dực Thánh Vương và Vũ Đức Vương phá quân Man.
 * **Lý Công Uẩn:** Ta có nhiều con. Ngôi chỉ có một. Khi ta không còn, khanh hãy giữ lấy người nối ngôi.
 * **Lê Phụng Hiểu:** Thần xin lấy thân mình mà giữ.
-* *(Ghi chú: lời dặn này là viết thêm; Toàn thư không chép Thái Tổ dặn riêng ông.)*
+* *(Ghi chú: lời dặn là **viết thêm**; Toàn thư không chép Thái Tổ dặn riêng ông. Năm 1028 ông chém Vũ Đức Vương, giữ ngôi cho Thái tử.)*
 
-#### 2. Lý Phật Mã ↔ Lê Phụng Hiểu *(Trục thái tử & thanh gươm)*
+#### 4. Lý Công Uẩn ↔ Lý Nhân Nghĩa *(Trục vua & sứ thần)*
 
-##### Support C — Chương 4: Trước linh cữu
-* **Bối cảnh:** Sau khi ba vương thua chạy, Lê Phụng Hiểu mặc áo trận vào báo tin thắng trận trước linh cữu Thái Tổ.
-* **Lý Phật Mã:** Ta muốn ba vương tự rút quân để giữ tình cốt nhục. Rốt cuộc vẫn phải có máu.
-* **Lê Phụng Hiểu:** Điện hạ nhân từ, nên phải có người làm việc không nhân từ thay điện hạ.
-* **Lý Phật Mã:** Ta từng đọc sử Đường, nghĩ đời sau không ai bằng Uất Trì Kính Đức. Hôm nay mới biết khanh hơn ông ấy.
-* **Lê Phụng Hiểu:** Đức của điện hạ cảm cả trời đất. Kẻ mưu đồ khác thì trời đất giết đi, thần có công gì.
-* *(Ghi chú: hai câu cuối theo ý lời đối đáp Toàn thư chép năm 1028.)*
+##### Support C — Chương 5–6: Trước chuyến sứ
+* **Bối cảnh:** Năm 1010–1011, ở Thăng Long, khi Lý Nhân Nghĩa được chọn sang Tống đáp lễ.
+* **Lý Công Uẩn:** Khanh sang Tống, họ sẽ hỏi vì sao họ Lý thay họ Lê.
+* **Lý Nhân Nghĩa:** Thần sẽ nói: họ Lê tự đổ, họ Lý chỉ đỡ lấy cho khỏi vỡ.
+* *(Ghi chú: Toàn thư chép năm 1011 sai viên ngoại lang Lý Nhân Nghĩa và Đào Khánh Văn sang Tống đáp lễ. Lời thoại là viết thêm.)*
+* **Lý Công Uẩn:** Câu ấy khéo. Đừng khéo quá, kẻo họ không tin.
+
+##### Support B — Chương 7–8: Người không về
+* **Bối cảnh:** Năm 1011–1012, sau khi Lý Nhân Nghĩa đi sứ về.
+* **Lý Nhân Nghĩa:** Đào Khánh Văn trốn ở lại nước Tống. Người Tống bắt trả về, đã bị đánh trượng chết.
+* *(Ghi chú: theo Toàn thư năm 1011.)*
+* **Lý Công Uẩn:** Khanh có trách mình không?
+* **Lý Nhân Nghĩa:** Có. Thần đi cùng mà không thấy lòng người đi cùng mình. Từ nay thần xin ở gần bệ hạ, việc gì cũng tự mắt thấy.
+
+#### 5. Lý Nhân Nghĩa ↔ Lê Phụng Hiểu *(Trục lời & gươm – hai người giữ cửa)*
+
+##### Support C — Chương 6: Hai cách giữ cửa
+* **Bối cảnh:** Năm 1010, trên tường thành đất mới đắp ở Thăng Long.
+* **Lê Phụng Hiểu:** Ông giữ cửa bằng lời, tôi giữ cửa bằng đao. Không biết bên nào bền hơn.
+* **Lý Nhân Nghĩa:** Lời mở được cửa không cần phá. Đao thì để khi lời hết đường.
+* **Lê Phụng Hiểu:** Vậy ông nói trước. Ông nói không xong thì gọi tôi.
+
+##### Support B — Chương 10: Đêm Quảng Phúc
+* **Bối cảnh:** Năm 1028, trong điện Càn Nguyên, trước khi mở cửa ra đánh.
+* **Lý Nhân Nghĩa:** Ta đã nói hết lời với Thái tử. Giờ đến lượt đao của ông.
+* **Lê Phụng Hiểu:** Ông nói đúng mười tám năm trước: lời hết đường thì gọi tôi.
+* **Lý Nhân Nghĩa:** Nhớ, đây là anh em ruột của Thái tử. Đánh để giữ ngôi, đừng đánh vì hận.
+* **Lê Phụng Hiểu:** Kẻ nào đã quên di mệnh tiên đế, thì tôi không nhớ hắn là ai nữa.
+* *(Ghi chú: Toàn thư chép Lý Nhân Nghĩa khuyên Thái tử đánh, Lê Phụng Hiểu chém Vũ Đức Vương. Lời thoại là viết thêm.)*
+
+#### 6. Lý Phật Mã ↔ Lê Phụng Hiểu *(Trục thái tử & thanh gươm)*
+
+##### Support C — Chương 10: Con trưởng
+* **Bối cảnh:** Năm 1028, trong điện Càn Nguyên, khi phủ binh ba vương bắt đầu vây.
+* **Lý Phật Mã:** Ta từng đánh Chiêm ở Bố Chính, đánh Phong Châu, Diễn Châu. Chưa bao giờ phải đánh anh em mình.
+* *(Ghi chú: Toàn thư chép Khai Thiên Vương Phật Mã đánh Chiêm Thành ở trại Bố Chính năm 1020, đánh Phong Châu năm 1024, Diễn Châu năm 1026, Thất Nguyên năm 1027.)*
+* **Lê Phụng Hiểu:** Thì điện hạ cứ đứng hầu tiên đế. Việc phải đánh, để thần.
+* **Lý Phật Mã:** Ngươi không sợ đời sau nói ngươi giết vương tôn?
+* **Lê Phụng Hiểu:** Đời sau sẽ nói thần giữ di mệnh. Nếu họ nói khác, thần cũng chịu.
+
+#### 7. Vạn Hạnh ↔ Đào Cam Mộc *(Trục hai người cùng một ý)*
+
+##### Support C — Chương 3–4: Không khác gì ý của Vạn Hạnh
+* **Bối cảnh:** Năm 1009, ở Hoa Lư, trước đêm lên ngôi.
+* **Đào Cam Mộc:** Thân vệ bảo lời tôi không khác gì ý của thầy. Hóa ra thầy nói trước tôi.
+* *(Ghi chú: Toàn thư chép Công Uẩn nói với Cam Mộc: "Tôi đã hiểu rõ ý ông, không khác gì ý của Vạn Hạnh".)*
+* **Vạn Hạnh:** Ta nói bằng sấm, ông nói bằng thời thế. Người nghe thì chỉ một.
+* **Đào Cam Mộc:** Sấm thì có thể sai. Thời thế thì không chờ ai.
+* **Vạn Hạnh:** Vậy ta để sấm cho dân bàn, còn thời thế để ông lo.
+
+##### Support B — Chương 6: Người tu & người làm quan
+* **Bối cảnh:** Năm 1010, ở Thăng Long, khi Đào Cam Mộc được gả công chúa An Quốc, phong Nghĩa Tín Hầu.
+* **Vạn Hạnh:** Chi hậu thành phò mã, thành hầu. Ông vui chứ?
+* *(Ghi chú: Toàn thư chép vua gả con gái trưởng là công chúa An Quốc cho Đào Cam Mộc, phong Nghĩa Tín Hầu.)*
+* **Đào Cam Mộc:** Vui. Nhưng tôi sợ người ta nói tôi khuyên vua lên ngôi để được cái này.
+* **Vạn Hạnh:** Người ta sẽ nói. Ông chỉ cần nhớ đêm ấy ông đã không biết mình sống hay chết.
 
 ---
 
-### Giai đoạn 2: Chương 5–8 — Bình Chiêm & Đánh phủ đầu
+## Phần V: Lý Thường Kiệt (1069–1077)
+
+> Chưa rà theo thiết kế 10 phần: các cặp dưới đây là bản cũ của phần nhà Lý, giữ lại để viết lại khi làm Phần 5.
+
+### Giai đoạn 2: Chương 5–8 — Bình Chiêm & Đánh phủ đầu *(số chương theo bản 8 phần cũ)*
 
 #### 1. Lý Thánh Tông ↔ Lý Thường Kiệt *(Trục thiên tử & nghĩa đệ)*
 
@@ -531,7 +639,9 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 
 ---
 
-## Phần V: Nhà Trần (Thế kỷ XIII – XIV)
+## Phần VI: Nhà Trần (Thế kỷ XIII – XIV)
+
+> Chưa rà theo thiết kế 10 phần (số phần đã đổi theo thiết kế mới; số chương vẫn theo bản 8 phần cũ).
 
 ### Giai đoạn 1: Chương 1–4 — Năm 1258 & Chuẩn bị năm 1285
 
@@ -654,7 +764,9 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 
 ---
 
-## Phần VI: Nhà Hồ (Đầu thế kỷ XV)
+## Phần VII: Nhà Hồ (Đầu thế kỷ XV)
+
+> Chưa rà theo thiết kế 10 phần (số phần đã đổi theo thiết kế mới; số chương vẫn theo bản 8 phần cũ).
 
 ### Giai đoạn 1: Chương 1–4 — Thành đá & Những cuộc đánh Chiêm
 
@@ -752,7 +864,9 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 
 ---
 
-## Phần VII: Nhà Hậu Lê — Khởi nghĩa Lam Sơn (Đầu thế kỷ XV)
+## Phần VIII: Nhà Hậu Lê — Khởi nghĩa Lam Sơn (Đầu thế kỷ XV)
+
+> Chưa rà theo thiết kế 10 phần (số phần đã đổi theo thiết kế mới; số chương vẫn theo bản 8 phần cũ).
 
 ### Giai đoạn 1: Chương 1–4 — Dựng cờ Lam Sơn & Những năm gian khổ
 
@@ -948,7 +1062,9 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 * *(Ghi chú: câu “trăm trận đánh được cả trăm không phải là điều hay” theo lời Lê Lợi được Toàn thư chép khi kể cái chết của Lê Lễ ở My Động, đầu năm 1427.)*
 ---
 
-## Phần VIII: Nhà Tây Sơn (Cuối thế kỷ XVIII)
+## Phần X: Nhà Tây Sơn (Cuối thế kỷ XVIII)
+
+> Chưa rà theo thiết kế 10 phần (số phần đã đổi theo thiết kế mới; số chương vẫn theo bản 8 phần cũ).
 
 ### Giai đoạn 1: Chương 1–4 — Dựng cờ Tây Sơn & Hạ thành Quy Nhơn
 

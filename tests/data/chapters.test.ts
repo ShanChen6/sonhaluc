@@ -131,11 +131,22 @@ test("rewardsFor: thưởng chương và thưởng của nhiệm vụ đã đạ
 test("Phần 3 Lê Hoàn: 11 chương, nhân vật chính có mặt và phải bảo vệ", () => {
   assert.deepEqual(
     PARTS.map((p) => p.hero),
-    ["ngo-quyen", "dinh-bo-linh", "le-hoan"],
+    ["ngo-quyen", "dinh-bo-linh", "le-hoan", "ly-cong-uan"],
   );
   const p3 = CHAPTERS.filter((c) => c.part === 3);
   assert.equal(p3.length, 11);
   for (const c of p3) assert.ok(loadChapter(c.id).initial().units.find((u) => u.id === "le-hoan")?.isProtected, `${c.id}: Lê Hoàn`);
+});
+
+test("Phần 4 Lý Công Uẩn: 10 chương; Lý Công Uẩn giữ tới Ch.9, Ch.10 giữ Thái tử Phật Mã", () => {
+  const p4 = chaptersOf(4);
+  assert.equal(p4.length, 10);
+  for (const c of p4.slice(0, 9)) assert.ok(loadChapter(c.id).initial().units.find((u) => u.id === "ly-cong-uan")?.isProtected, `${c.id}: Lý Công Uẩn`);
+  const last = loadChapter("p4-ch10").initial().units;
+  assert.ok(last.find((u) => u.id === "ly-phat-ma")?.isProtected);
+  assert.equal(last.some((u) => u.id === "ly-cong-uan"), false, "Thái Tổ đã băng");
+  const sealed3 = Object.fromEntries(chaptersOf(3).map((c) => [c.id, { bestTurns: 1, achieved: [] }]));
+  assert.equal(hasLegacy("ly-cong-uan-p4", 4, sealed3), true, "Lý Công Uẩn có mặt ở Phần 3");
 });
 
 test("chiến dịch độc lập: mọi phần có chương đều mở, chương đầu mỗi phần mở sẵn", () => {

@@ -74,6 +74,18 @@ for (const f of under("units")) {
 const sceneIds = new Set<string>();
 for (const f of under("dialogues/story")) for (const s of validate(f, storyFileSchema)?.scenes ?? []) sceneIds.add(s.id);
 
+/** Phần → số chương → id đặt quân phe ta (kể cả quân vào giữa trận và người được thuyết theo). */
+const rosterByChapter = new Map<number, Map<number, Set<string>>>();
+for (const f of under("chapters")) {
+  const c = chapterSchema.safeParse(JSON.parse(readFileSync(f, "utf8")));
+  if (!c.success) continue;
+  const ids = new Set(c.data.player.map((u) => u.id));
+  for (const e of c.data.events ?? []) for (const x of e.effects) if (x.type === "spawn" && x.faction === "player") for (const u of x.units) ids.add(u.id);
+  for (const t of c.data.talks ?? []) if (t.join) ids.add(t.target);
+  if (!rosterByChapter.has(c.data.part)) rosterByChapter.set(c.data.part, new Map());
+  rosterByChapter.get(c.data.part)!.set(c.data.number, ids);
+}
+
 let conversations = 0;
 for (const f of under("dialogues/support")) {
   const file = validate(f, supportFileSchema);
@@ -86,8 +98,13 @@ for (const f of under("dialogues/support")) {
       conversations++;
       if (c.chapterRange[0] > c.chapterRange[1]) errors.push(`${rel(f)}: ${p.id} ${c.rank}: khoảng chương ngược`);
     }
-    // Phần I đã có dữ liệu đơn vị tới giai đoạn 2: cặp mở trước Chương 9 phải trỏ tới đơn vị có thật.
-    if (file && file.part === 1) for (const u of p.units) if (!unitIds.has(u) && p.conversations.some((c) => c.chapterRange[0] <= 8)) errors.push(`${rel(f)}: ${p.id}: không có đơn vị ${u}`);
+    // Phần đã có chương: mỗi hội thoại phải có ít nhất một chương trong khoảng mà cả hai người cùng ở phe ta.
+    const byNumber = rosterByChapter.get(file?.part ?? 0);
+    if (byNumber)
+      for (const c of p.conversations) {
+        const ok = Array.from({ length: c.chapterRange[1] - c.chapterRange[0] + 1 }, (_, i) => byNumber.get(c.chapterRange[0] + i)).some((ids) => ids && p.units.every((u) => ids.has(u)));
+        if (!ok) errors.push(`${rel(f)}: ${p.id} ${c.rank}: không chương nào trong ${c.chapterRange.join("–")} có đủ hai người`);
+      }
   }
 }
 

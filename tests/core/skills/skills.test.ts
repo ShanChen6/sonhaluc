@@ -7,9 +7,10 @@ import {
   combatContext,
   createBattle,
   unitById,
+  visibleEnemies,
   type BattleSetup,
 } from "../../../src/core/turn/battle";
-import { SKILL } from "../../../src/core/skills/skills";
+import { SKILL, SKILL_NUM, supplyRelief } from "../../../src/core/skills/skills";
 import { mkSetup, mkUnit, OPEN_5X5 } from "../../helpers/units";
 
 type Units = Parameters<typeof createBattle>[0];
@@ -268,5 +269,38 @@ describe("kỹ năng riêng Phần I", () => {
     const max = unitById(r.state, "hurt").stats.hp;
     const s1 = { ...s0, units: s0.units.map((u) => (u.id === "hurt" ? { ...u, hp: max - 2 } : u)) };
     assert.equal(unitById(applyCommand(open, s1, { type: "act", unitId: "ngoc", to: [0, 0], action: { kind: "skill", skill: "heal", targetId: "hurt" } }).state, "hurt").hp, max);
+  });
+});
+
+describe("kỹ năng riêng Phần 4", () => {
+  it("Thần Lực Băng Sơn: đánh địch Phòng thủ cao hơn thì thêm sát thương", () => {
+    const hit = (def: number, skills?: string[]) =>
+      dmg(open, [mkUnit("h", "player", [0, 0], { skills, stats: { atk: 16, def: 4 } }), mkUnit("e", "enemy", [1, 0], { stats: { def } })], "h", [0, 0], "e");
+    assert.equal(hit(6, [SKILL.banSon]), hit(6) + SKILL_NUM.banSonDamage);
+    assert.equal(hit(3, [SKILL.banSon]), hit(3), "địch giáp mỏng hơn thì không cộng");
+  });
+
+  it("Khai Thiên: mở giao tranh với tướng địch thì thêm sát thương", () => {
+    const hit = (isBoss: boolean, skills?: string[]) =>
+      dmg(open, [mkUnit("m", "player", [0, 0], { skills, stats: { atk: 14 } }), mkUnit("e", "enemy", [1, 0], { isBoss })], "m", [0, 0], "e");
+    assert.equal(hit(true, [SKILL.khaiThien]), hit(true) + SKILL_NUM.khaiThienDamage);
+    assert.equal(hit(false, [SKILL.khaiThien]), hit(false));
+  });
+
+  it("Thiên Đô Chiếu: mỗi đồng minh trong 2 ô bớt 1 Lương thảo", () => {
+    const units = [
+      mkUnit("u", "player", [0, 0], { skills: [SKILL.thienDo] }),
+      mkUnit("a", "player", [1, 1]),
+      mkUnit("b", "player", [0, 2]),
+      mkUnit("c", "player", [3, 3]),
+    ];
+    assert.equal(supplyRelief(units, "player"), 2);
+  });
+
+  it("Sấm Ký: trận sương mù thấy địch xa hơn tầm nhìn chung", () => {
+    const setup = { ...open, vision: 2 };
+    const seen = (skills?: string[]) => visibleEnemies(setup, battle(setup, [mkUnit("v", "player", [0, 0], { skills }), mkUnit("e", "enemy", [4, 0])]))!.has("e");
+    assert.equal(seen(), false);
+    assert.equal(seen([SKILL.samKy]), true);
   });
 });

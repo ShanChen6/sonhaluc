@@ -1,0 +1,426 @@
+{
+  "id": "p4-ch05",
+  "part": 4,
+  "stage": 2,
+  "number": 5,
+  "title": "Hành Quân Dời Đô (1010)",
+  "context": "Mùa thu năm 1010, Lý Thái Tổ dời đô từ Hoa Lư ra thành Đại La; thuyền ngự tạm đỗ dưới thành thì có rồng vàng hiện lên, nhân đó đổi tên là Thăng Long (Toàn thư). Ghềnh xoáy và cướp thủy dọc đường là chi tiết của game.",
+  "seed": 4105,
+  "map": {
+    "legend": {
+      "f": "forest",
+      "h": "hill",
+      ".": "plain",
+      "v": "village",
+      "w": "shallow-water",
+      "R": "river",
+      "T": "mudflat",
+      "x": "ferry",
+      "=": "road"
+    },
+    "rows": [
+      "ff..h...v.....f...hh..",
+      "...f......ff......v...",
+      "ww....www......ww...==",
+      "RRRRRRRTTRRRRRRwRRRRxx",
+      "RRRRRRRRwwRRTTRRRRRRxx",
+      "RRRRTTRRRRRRRRRwRTRRxx",
+      "RRRRRRwRRRTRRRRRRRRRxx",
+      "ww...www.....ww...ww==",
+      "....f.......f....v....",
+      "ff....hh.....ff.....ff"
+    ]
+  },
+  "areas": {
+    "ben": {
+      "rect": [
+        20,
+        3,
+        21,
+        6
+      ]
+    },
+    "ghenh": {
+      "tiles": [
+        [
+          15,
+          3
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          15,
+          5
+        ],
+        [
+          6,
+          6
+        ]
+      ]
+    }
+  },
+  "turnLimit": 14,
+  "startingSupply": 70,
+  "startingMorale": 65,
+  "player": [
+    {
+      "id": "ngu-1",
+      "unitId": "thuyen-ngu",
+      "at": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": "ngu-2",
+      "unitId": "thuyen-ngu",
+      "at": [
+        0,
+        4
+      ]
+    },
+    {
+      "id": "ngu-3",
+      "unitId": "thuyen-ngu",
+      "at": [
+        0,
+        5
+      ]
+    },
+    {
+      "id": "ngu-4",
+      "unitId": "thuyen-ngu",
+      "at": [
+        0,
+        6
+      ]
+    },
+    {
+      "id": "thuy-1",
+      "unitId": "thuy-quan-ly",
+      "at": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "thuy-2",
+      "unitId": "thuy-quan-ly",
+      "at": [
+        1,
+        6
+      ]
+    },
+    {
+      "id": "ly-cong-uan",
+      "unitId": "ly-cong-uan-p4",
+      "at": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "dao-cam-moc",
+      "unitId": "dao-cam-moc",
+      "at": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "dt-cung-1",
+      "unitId": "cung-dien-tien",
+      "at": [
+        2,
+        1
+      ]
+    },
+    {
+      "id": "le-phung-hieu",
+      "unitId": "le-phung-hieu",
+      "at": [
+        2,
+        8
+      ]
+    },
+    {
+      "id": "ly-nhan-nghia",
+      "unitId": "ly-nhan-nghia",
+      "at": [
+        1,
+        8
+      ]
+    },
+    {
+      "id": "van-hanh",
+      "unitId": "van-hanh",
+      "at": [
+        0,
+        8
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "cuop-1",
+      "unitId": "thuyen-cuop",
+      "at": [
+        9,
+        3
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "cuop-2",
+      "unitId": "thuyen-cuop",
+      "at": [
+        11,
+        6
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "cuop-3",
+      "unitId": "thuyen-cuop",
+      "at": [
+        14,
+        4
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "cuop-4",
+      "unitId": "thuyen-cuop",
+      "at": [
+        17,
+        3
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "dau-so",
+      "unitId": "dau-so-cuop-thuy",
+      "at": [
+        18,
+        5
+      ],
+      "behavior": "hold",
+      "isBoss": true
+    },
+    {
+      "id": "bo-1",
+      "unitId": "cung-cuop-dai-la",
+      "at": [
+        9,
+        1
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "bo-2",
+      "unitId": "cung-cuop-dai-la",
+      "at": [
+        12,
+        8
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "bo-3",
+      "unitId": "giac-cuop-dai-la",
+      "at": [
+        15,
+        1
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "bo-4",
+      "unitId": "giac-cuop-dai-la",
+      "at": [
+        16,
+        8
+      ],
+      "behavior": "charge"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 4,
+      "units": [
+        {
+          "id": "cuop-5",
+          "unitId": "thuyen-cuop",
+          "at": [
+            21,
+            3
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "cuop-6",
+          "unitId": "thuyen-cuop",
+          "at": [
+            21,
+            6
+          ],
+          "behavior": "charge"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "units": [
+        {
+          "id": "bo-5",
+          "unitId": "giac-cuop-dai-la",
+          "at": [
+            21,
+            8
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "bo-6",
+          "unitId": "giac-cuop-dai-la",
+          "at": [
+            21,
+            1
+          ],
+          "behavior": "charge"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "xoay",
+      "trigger": {
+        "turn": 1,
+        "every": 1
+      },
+      "effects": [
+        {
+          "type": "damage",
+          "area": "ghenh",
+          "value": 4,
+          "text": "Nước xoáy ở ghềnh quăng quật thuyền bè."
+        }
+      ]
+    },
+    {
+      "id": "rong",
+      "trigger": {
+        "reached": "ben",
+        "unitId": "ngu-1"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p4-ch05-rong"
+        },
+        {
+          "type": "morale",
+          "faction": "player",
+          "value": 10
+        }
+      ]
+    }
+  ],
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Đưa cả 4 thuyền ngự vào bến Đại La",
+      "condition": {
+        "type": "units-in-area",
+        "area": "ben",
+        "units": [
+          "ngu-1",
+          "ngu-2",
+          "ngu-3",
+          "ngu-4"
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "nhanh",
+        "text": "Xong trong 12 lượt",
+        "condition": {
+          "type": "turns-at-most",
+          "value": 12
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "phung-hieu",
+        "text": "Lê Phụng Hiểu hạ ít nhất 2 địch",
+        "condition": {
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "le-phung-hieu"
+          ],
+          "value": 2
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không đơn vị nào gục, hạ đầu sỏ cướp thủy",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "defeat-unit",
+              "unitId": "dau-so"
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "binh-phu": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Ô nước nông giữa sông là ghềnh xoáy: thuyền nào đứng đó đầu lượt mất 4 HP. Bãi cạn giữa sông thuyền không qua được.",
+    "Thuyền ngự gục là thua. Quân bộ đi hai bờ dẹp cung thủ cướp."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "ngu-1",
+      "ngu-2",
+      "ngu-3",
+      "ngu-4",
+      "ly-cong-uan"
+    ]
+  },
+  "dialogues": {
+    "pre": "p4-ch05-pre",
+    "post": "p4-ch05-post"
+  }
+}

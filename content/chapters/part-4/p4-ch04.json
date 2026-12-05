@@ -1,0 +1,578 @@
+{
+  "id": "p4-ch04",
+  "part": 4,
+  "stage": 2,
+  "number": 4,
+  "title": "Đêm Lên Ngôi Hoa Lư (1009)",
+  "context": "Cuối năm 1009 Ngọa Triều mất, con nối còn bé. Lý Công Uẩn và Nguyễn Đê mỗi người đem 500 quân vào túc vệ; Chi hậu Đào Cam Mộc khuyên Công Uẩn nhận ngôi, triều thần cùng dìu ông lên chính điện (Toàn thư). Các chốt canh và trận đêm là hư cấu: sử chép việc lên ngôi diễn ra êm.",
+  "seed": 4104,
+  "map": {
+    "legend": {
+      "M": "mountain",
+      "#": "citadel-wall",
+      "P": "palace",
+      ".": "plain",
+      "G": "gate",
+      "=": "road"
+    },
+    "rows": [
+      "MM##################MM",
+      "MM#....PPPPPPPP....#MM",
+      "MM#..#..........#..#MM",
+      "MM#..#####GG#####..#MM",
+      "MM#................#MM",
+      "MM#.##....=.....##.#MM",
+      "MM#.##....=.....##.#MM",
+      "MM#.......=........#MM",
+      "MM#####...=....#####MM",
+      "MM.......=========..MM"
+    ]
+  },
+  "areas": {
+    "chinh-dien": {
+      "rect": [
+        7,
+        1,
+        14,
+        1
+      ]
+    }
+  },
+  "turnLimit": 12,
+  "startingSupply": 50,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "ly-cong-uan",
+      "unitId": "ly-cong-uan-p4",
+      "at": [
+        10,
+        9
+      ]
+    },
+    {
+      "id": "dao-cam-moc",
+      "unitId": "dao-cam-moc",
+      "at": [
+        9,
+        9
+      ]
+    },
+    {
+      "id": "van-hanh",
+      "unitId": "van-hanh",
+      "at": [
+        11,
+        9
+      ]
+    },
+    {
+      "id": "ly-nhan-nghia",
+      "unitId": "ly-nhan-nghia",
+      "at": [
+        13,
+        9
+      ]
+    },
+    {
+      "id": "dt-bo-1",
+      "unitId": "quan-dien-tien",
+      "at": [
+        8,
+        9
+      ]
+    },
+    {
+      "id": "dt-bo-2",
+      "unitId": "quan-dien-tien",
+      "at": [
+        12,
+        9
+      ]
+    },
+    {
+      "id": "dt-cung-1",
+      "unitId": "cung-dien-tien",
+      "at": [
+        7,
+        9
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "doi-1",
+      "unitId": "doi-truong-canh",
+      "at": [
+        10,
+        3
+      ],
+      "behavior": "hold",
+      "onZeroHp": "capture",
+      "tag": "chot-1"
+    },
+    {
+      "id": "canh-1-1",
+      "unitId": "linh-canh-cung",
+      "at": [
+        9,
+        4
+      ],
+      "behavior": "hold",
+      "tag": "chot-1"
+    },
+    {
+      "id": "canh-1-2",
+      "unitId": "linh-canh-cung",
+      "at": [
+        12,
+        4
+      ],
+      "behavior": "hold",
+      "tag": "chot-1"
+    },
+    {
+      "id": "doi-2",
+      "unitId": "doi-truong-canh",
+      "at": [
+        3,
+        6
+      ],
+      "behavior": "hold",
+      "onZeroHp": "capture",
+      "tag": "chot-2"
+    },
+    {
+      "id": "canh-2-1",
+      "unitId": "linh-canh-cung",
+      "at": [
+        3,
+        5
+      ],
+      "behavior": "hold",
+      "tag": "chot-2"
+    },
+    {
+      "id": "canh-2-2",
+      "unitId": "linh-canh-cung",
+      "at": [
+        3,
+        7
+      ],
+      "behavior": "hold",
+      "tag": "chot-2"
+    },
+    {
+      "id": "doi-3",
+      "unitId": "doi-truong-canh",
+      "at": [
+        18,
+        6
+      ],
+      "behavior": "hold",
+      "onZeroHp": "capture",
+      "tag": "chot-3"
+    },
+    {
+      "id": "canh-3-1",
+      "unitId": "linh-canh-cung",
+      "at": [
+        18,
+        5
+      ],
+      "behavior": "hold",
+      "tag": "chot-3"
+    },
+    {
+      "id": "canh-3-2",
+      "unitId": "linh-canh-cung",
+      "at": [
+        18,
+        7
+      ],
+      "behavior": "hold",
+      "tag": "chot-3"
+    },
+    {
+      "id": "doi-4",
+      "unitId": "doi-truong-canh",
+      "at": [
+        10,
+        8
+      ],
+      "behavior": "hold",
+      "onZeroHp": "capture",
+      "tag": "chot-4"
+    },
+    {
+      "id": "canh-4-1",
+      "unitId": "linh-canh-cung",
+      "at": [
+        8,
+        8
+      ],
+      "behavior": "hold",
+      "tag": "chot-4"
+    },
+    {
+      "id": "canh-4-2",
+      "unitId": "linh-canh-cung",
+      "at": [
+        13,
+        8
+      ],
+      "behavior": "hold",
+      "tag": "chot-4"
+    },
+    {
+      "id": "le-phung-hieu",
+      "unitId": "le-phung-hieu",
+      "at": [
+        15,
+        4
+      ],
+      "behavior": "hold",
+      "onZeroHp": "retreat"
+    },
+    {
+      "id": "ve-1",
+      "unitId": "ve-binh-ngoa-trieu",
+      "at": [
+        6,
+        2
+      ],
+      "behavior": "guard-area",
+      "guardArea": "chinh-dien"
+    },
+    {
+      "id": "ve-2",
+      "unitId": "ve-binh-ngoa-trieu",
+      "at": [
+        16,
+        1
+      ],
+      "behavior": "guard-area",
+      "guardArea": "chinh-dien"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "giet-1-1",
+      "trigger": {
+        "defeated": "canh-1-1"
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "giet",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "giet-1-2",
+      "trigger": {
+        "defeated": "canh-1-2"
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "giet",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "giet-2-1",
+      "trigger": {
+        "defeated": "canh-2-1"
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "giet",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "giet-2-2",
+      "trigger": {
+        "defeated": "canh-2-2"
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "giet",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "giet-3-1",
+      "trigger": {
+        "defeated": "canh-3-1"
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "giet",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "giet-3-2",
+      "trigger": {
+        "defeated": "canh-3-2"
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "giet",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "giet-4-1",
+      "trigger": {
+        "defeated": "canh-4-1"
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "giet",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "giet-4-2",
+      "trigger": {
+        "defeated": "canh-4-2"
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "giet",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "qua-tay",
+      "trigger": {
+        "counter": "giet",
+        "atLeast": 3
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Máu đã đổ quá nhiều trong cung. Triều thần sẽ không theo người mở đầu bằng giết chóc."
+        }
+      ]
+    }
+  ],
+  "vision": 4,
+  "talks": [
+    {
+      "by": "dao-cam-moc",
+      "target": "doi-1",
+      "tag": "chot-1",
+      "scene": "p4-ch04-thuyet"
+    },
+    {
+      "by": "dao-cam-moc",
+      "target": "doi-2",
+      "tag": "chot-2",
+      "scene": "p4-ch04-thuyet"
+    },
+    {
+      "by": "dao-cam-moc",
+      "target": "doi-3",
+      "tag": "chot-3",
+      "scene": "p4-ch04-thuyet"
+    },
+    {
+      "by": "dao-cam-moc",
+      "target": "doi-4",
+      "tag": "chot-4",
+      "scene": "p4-ch04-thuyet"
+    },
+    {
+      "by": "ly-cong-uan",
+      "target": "le-phung-hieu",
+      "join": true,
+      "scene": "p4-ch04-phung-hieu"
+    }
+  ],
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Khống chế 4 chốt canh (thuyết hoặc bắt đội trưởng), hạ không quá 2 lính canh, đưa Lý Công Uẩn lên chính điện",
+      "condition": {
+        "type": "all",
+        "of": [
+          {
+            "type": "any",
+            "of": [
+              {
+                "type": "counter-at-least",
+                "counter": "talk:doi-1",
+                "value": 1
+              },
+              {
+                "type": "defeat-unit",
+                "unitId": "doi-1"
+              }
+            ]
+          },
+          {
+            "type": "any",
+            "of": [
+              {
+                "type": "counter-at-least",
+                "counter": "talk:doi-2",
+                "value": 1
+              },
+              {
+                "type": "defeat-unit",
+                "unitId": "doi-2"
+              }
+            ]
+          },
+          {
+            "type": "any",
+            "of": [
+              {
+                "type": "counter-at-least",
+                "counter": "talk:doi-3",
+                "value": 1
+              },
+              {
+                "type": "defeat-unit",
+                "unitId": "doi-3"
+              }
+            ]
+          },
+          {
+            "type": "any",
+            "of": [
+              {
+                "type": "counter-at-least",
+                "counter": "talk:doi-4",
+                "value": 1
+              },
+              {
+                "type": "defeat-unit",
+                "unitId": "doi-4"
+              }
+            ]
+          },
+          {
+            "type": "counter-at-most",
+            "counter": "giet",
+            "value": 2
+          },
+          {
+            "type": "reach-tile",
+            "unitId": "ly-cong-uan",
+            "area": "chinh-dien"
+          }
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "phung-hieu",
+        "text": "Thu phục Lê Phụng Hiểu",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "talk:le-phung-hieu",
+          "value": 1
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "thuyet",
+        "text": "Đào Cam Mộc thuyết được cả 4 đội trưởng",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "counter-at-least",
+              "counter": "talk:doi-1",
+              "value": 1
+            },
+            {
+              "type": "counter-at-least",
+              "counter": "talk:doi-2",
+              "value": 1
+            },
+            {
+              "type": "counter-at-least",
+              "counter": "talk:doi-3",
+              "value": 1
+            },
+            {
+              "type": "counter-at-least",
+              "counter": "talk:doi-4",
+              "value": 1
+            }
+          ]
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "khong-mau",
+        "text": "Không hạ lính canh nào, không ai gục",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "counter-at-most",
+              "counter": "giet",
+              "value": 0
+            },
+            {
+              "type": "no-unit-lost"
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "an-trien": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Đào Cam Mộc đứng kề đội trưởng một chốt thì dùng Đối thoại: cả chốt hạ giáo. Đánh đội trưởng về 0 HP thì bắt sống.",
+    "Hạ quá 2 lính canh là thua. Người đứng canh gần sân giữa là Lê Phụng Hiểu: Lý Công Uẩn nói chuyện được với ông."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "ly-cong-uan",
+      "dao-cam-moc"
+    ]
+  },
+  "dialogues": {
+    "pre": "p4-ch04-pre",
+    "post": "p4-ch04-post"
+  }
+}

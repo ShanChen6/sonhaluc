@@ -166,6 +166,7 @@ Lệnh mới cho thiết kế 10 phần (05/12/2026):
 - **An Dân** (Dương Như Ngọc, kỹ năng `an-dan`) `{ kind: "skill", skill: "heal", targetId }`: hồi `SKILL_NUM.anDanHeal` (8, số tạm) HP cho một đồng minh bị thương đứng kề, không quá HP tối đa. Dùng mỗi lượt; cộng bộ đếm `healed`.
 - **Thiên Văn** (Hồng Hiến, kỹ năng `thien-van`, Phần 3): không phải lệnh. Khi ông còn trên bàn cờ ở trận có `fire`, bảng trận hiện hướng gió của 2 lượt tới (`windAt(setup, state, ahead)`).
 - **Bão** (hiệu ứng kịch bản `damage { area, value, faction?, text? }`, Phần 3 Ch.3): mọi đơn vị (của `faction` nếu có) đứng trên các ô của vùng mất `value` HP nhưng còn ít nhất 1. Không tính là bị hạ, không cộng bộ đếm.
+- **Kỹ năng Phần 4** (06/12/2026, số tạm): *Thiên Đô Chiếu* (Lý Công Uẩn, `thien-do-chieu`) làm **bản tạm**: mỗi đồng minh đứng trong 2 ô bớt 1 Lương thảo tiêu hao mỗi lượt (cộng vào `supplyRelief`). Bản GDD (+2 Di chuyển và bỏ qua địa hình xấu cho cả đội trong 1 lượt) cần lệnh chủ động một lần mỗi trận và cộng Di chuyển trong tìm đường; chưa làm. *Sấm Ký* (Vạn Hạnh, `sam-ky`): trận có `vision`, ông nhìn thấy địch trong ít nhất 4 ô. *Thần Lực Băng Sơn* (Lê Phụng Hiểu, `than-luc-bang-son`): đánh địch có Phòng thủ cao hơn mình thì +3 sát thương. *Khai Thiên* (Lý Phật Mã, `khai-thien`): mở giao tranh với boss thì +2 sát thương. Lý Nhân Nghĩa dùng lại `dong-dich-truong` (đồng minh đứng kề nhận ít hơn 1).
 
 ## Ghi chú triển khai: kỹ năng riêng Phần II (M5, 05/12/2026)
 

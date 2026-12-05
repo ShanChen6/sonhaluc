@@ -16,7 +16,7 @@ export const unitDefSchema = z
     id: z.string().regex(/^[a-z0-9-]+$/),
     name: z.string().min(1),
     label: z.string().min(1).max(6),
-    part: z.number().int().min(1).max(8),
+    part: z.number().int().min(1).max(10),
     isHistorical: z.boolean(),
     isProtected: z.boolean().optional(),
     archetypes: z.array(archetype).min(1),
@@ -35,7 +35,7 @@ export const unitDefSchema = z
     /** Cùng một nhân vật lịch sử ở phần khác (id UnitDef gốc), để tính Di sản nhân vật. */
     legacyOf: z.string().optional(),
     /** Các chương nhân vật có mặt ở phe ta (đổi quân ở màn chuẩn bị chỉ đưa ra được trong các chương này). */
-    chapters: z.array(z.string().regex(/^p[1-8]-ch(0[1-9]|1[0-2])$/)).optional(),
+    chapters: z.array(z.string().regex(/^p([1-9]|10)-ch(0[1-9]|1[0-5])$/)).optional(),
     stats,
     growthRates: stats.optional(),
   })
@@ -124,10 +124,10 @@ const tide = z.enum(["high", "low"]);
 
 export const chapterSchema = z
   .object({
-    id: z.string().regex(/^p[1-8]-ch(0[1-9]|1[0-2])$/),
-    part: z.number().int().min(1).max(8),
+    id: z.string().regex(/^p([1-9]|10)-ch(0[1-9]|1[0-5])$/),
+    part: z.number().int().min(1).max(10),
     stage: z.union([z.literal(1), z.literal(2), z.literal(3)]),
-    number: z.number().int().min(1).max(12),
+    number: z.number().int().min(1).max(15),
     title: z.string().min(1),
     context: z.string().min(1),
     seed: z.number().int(),
@@ -192,7 +192,7 @@ export const classFileSchema = z
           name: z.string().min(1),
           tier: z.union([z.literal(1), z.literal(2), z.literal(3)]),
           weaponTypes: z.array(weaponType).min(1),
-          promotesTo: z.array(z.object({ classId: z.string(), minLevel: z.number().int().min(1), requires: z.string().regex(/^cleared:p[1-8]-ch\d{2}$/).optional(), item: promotionItem.optional(), units: z.array(z.string()).min(1).optional() }).strict()).min(1).optional(),
+          promotesTo: z.array(z.object({ classId: z.string(), minLevel: z.number().int().min(1), requires: z.string().regex(/^cleared:p([1-9]|10)-ch\d{2}$/).optional(), item: promotionItem.optional(), units: z.array(z.string()).min(1).optional() }).strict()).min(1).optional(),
           promotionBonus: z.object(Object.fromEntries(Object.keys(statsShape).map((k) => [k, z.number().int().optional()]))).strict().optional(),
         })
         .strict(),
@@ -222,7 +222,7 @@ const dialogueLine = z.object({ speaker: z.string(), text: z.string(), note: z.s
 export const supportFileSchema = z
   .object({
     $comment: z.string().optional(),
-    part: z.number().int().min(1).max(8),
+    part: z.number().int().min(1).max(10),
     pairs: z.array(
       z
         .object({
@@ -235,7 +235,7 @@ export const supportFileSchema = z
               z
                 .object({
                   rank: z.enum(["C", "B", "A"]),
-                  chapterRange: z.tuple([z.number().int().min(1).max(12), z.number().int().min(1).max(12)]),
+                  chapterRange: z.tuple([z.number().int().min(1).max(15), z.number().int().min(1).max(15)]),
                   title: z.string(),
                   setting: z.string().min(1),
                   lines: z.array(dialogueLine).min(1),

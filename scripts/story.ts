@@ -39,7 +39,7 @@ export function parseStory(md: string, file = "story.md"): Scene[] {
       return;
     }
     if (inCode) return;
-    const h = line.match(/^## (p\d-ch\d{2}-(?:pre|post|t\d{1,2}|[a-z]+(?:-[a-z0-9]+)*)) — (.+)$/);
+    const h = line.match(/^## (p\d+-ch\d{2}-(?:pre|post|t\d{1,2}|[a-z]+(?:-[a-z0-9]+)*)) — (.+)$/);
     if (h) {
       cur = { id: h[1]!, title: h[2]!, setting: "", lines: [] };
       scenes.push(cur);
@@ -69,7 +69,7 @@ export function parseStory(md: string, file = "story.md"): Scene[] {
 /** Trả về [đường dẫn JSON, nội dung] cho mọi file hội thoại cốt truyện. */
 function buildStory(): [string, string][] {
   return readdirSync(SRC_DIR)
-    .filter((f) => /^part-\d\.md$/.test(f))
+    .filter((f) => /^part-\d+\.md$/.test(f))
     .map((f) => {
       const scenes = parseStory(readFileSync(path.join(SRC_DIR, f), "utf8"), f);
       const json = { $comment: `Sinh từ ${SRC_DIR}/${f} bằng pnpm story:build. Không sửa tay.`, scenes };
@@ -77,7 +77,7 @@ function buildStory(): [string, string][] {
     });
 }
 
-const ROMAN: Record<string, number> = { I: 1, II: 2, III: 3, IV: 4, V: 5, VI: 6, VII: 7, VIII: 8 };
+const ROMAN: Record<string, number> = { I: 1, II: 2, III: 3, IV: 4, V: 5, VI: 6, VII: 7, VIII: 8, IX: 9, X: 10 };
 
 /** Tên tiếng Việt → id kebab-case không dấu ("Đinh Công Trứ" → "dinh-cong-tru"). */
 export function slug(name: string): string {
@@ -196,7 +196,7 @@ export function parseLibrary(md: string, file = "library.md"): LibraryPage[] {
       return;
     }
     if (inCode || line.startsWith(">") || line.startsWith("# ")) return;
-    const h = line.match(/^## (p\d-ch\d{2}) — (.+)$/);
+    const h = line.match(/^## (p\d+-ch\d{2}) — (.+)$/);
     if (h) {
       cur = { chapterId: h[1]!, title: h[2]!, paragraphs: [], source: "", inGame: "" };
       pages.push(cur);
@@ -218,7 +218,7 @@ export function parseLibrary(md: string, file = "library.md"): LibraryPage[] {
 
 function buildLibrary(): [string, string][] {
   return readdirSync(LIBRARY_DIR)
-    .filter((f) => /^part-\d\.md$/.test(f))
+    .filter((f) => /^part-\d+\.md$/.test(f))
     .map((f) => {
       const pages = parseLibrary(readFileSync(path.join(LIBRARY_DIR, f), "utf8"), f);
       const json = { $comment: `Sinh từ ${LIBRARY_DIR}/${f} bằng pnpm story:build. Không sửa tay.`, pages };

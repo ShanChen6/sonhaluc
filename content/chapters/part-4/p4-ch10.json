@@ -1,0 +1,404 @@
+{
+  "id": "p4-ch10",
+  "part": 4,
+  "stage": 3,
+  "number": 10,
+  "title": "Loạn Tam Vương (1028)",
+  "context": "Tháng 3 năm 1028 Lý Thái Tổ băng. Ba vương Đông Chinh, Dực Thánh, Vũ Đức đem quân phủ phục sẵn trong cấm thành chờ đánh úp Thái tử. Lê Phụng Hiểu xông tới cửa Quảng Phúc chém Vũ Đức Vương; hai vương kia chạy thoát (Toàn thư).",
+  "seed": 4110,
+  "map": {
+    "legend": {
+      "#": "citadel-wall",
+      ".": "plain",
+      "f": "forest",
+      "P": "palace",
+      "G": "gate",
+      "=": "road"
+    },
+    "rows": [
+      "######################",
+      "#.....f....###.....f.#",
+      "#..f.......#P#.......#",
+      "#....##.........##...#",
+      "#....#...PPPP....#...#",
+      "G....=...PPPP....=...G",
+      "#....#...........#...#",
+      "#....##.........##...#",
+      "#..f.......f.........#",
+      "######################"
+    ]
+  },
+  "areas": {
+    "quang-phuc": {
+      "rect": [
+        0,
+        3,
+        4,
+        7
+      ]
+    },
+    "can-nguyen": {
+      "rect": [
+        9,
+        4,
+        12,
+        5
+      ]
+    }
+  },
+  "turnLimit": 14,
+  "startingSupply": 60,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "ly-phat-ma",
+      "unitId": "ly-phat-ma",
+      "at": [
+        11,
+        5
+      ]
+    },
+    {
+      "id": "ly-nhan-nghia",
+      "unitId": "ly-nhan-nghia",
+      "at": [
+        12,
+        4
+      ]
+    },
+    {
+      "id": "le-phung-hieu",
+      "unitId": "le-phung-hieu",
+      "at": [
+        10,
+        5
+      ]
+    },
+    {
+      "id": "dt-bo-1",
+      "unitId": "quan-dien-tien",
+      "at": [
+        9,
+        4
+      ]
+    },
+    {
+      "id": "dt-bo-2",
+      "unitId": "quan-dien-tien",
+      "at": [
+        9,
+        6
+      ]
+    },
+    {
+      "id": "dt-cung-1",
+      "unitId": "cung-dien-tien",
+      "at": [
+        12,
+        6
+      ]
+    },
+    {
+      "id": "dt-bo-3",
+      "unitId": "quan-dien-tien",
+      "at": [
+        13,
+        5
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "vu-duc-vuong",
+      "unitId": "vu-duc-vuong",
+      "at": [
+        2,
+        5
+      ],
+      "behavior": "guard-area",
+      "guardArea": "quang-phuc",
+      "isBoss": true
+    },
+    {
+      "id": "duc-thanh-vuong",
+      "unitId": "duc-thanh-vuong",
+      "at": [
+        2,
+        3
+      ],
+      "behavior": "charge",
+      "onZeroHp": "retreat"
+    },
+    {
+      "id": "dong-chinh-vuong",
+      "unitId": "dong-chinh-vuong",
+      "at": [
+        12,
+        2
+      ],
+      "behavior": "charge",
+      "onZeroHp": "retreat"
+    },
+    {
+      "id": "pb-1",
+      "unitId": "phu-binh-tam-vuong",
+      "at": [
+        3,
+        4
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "pb-2",
+      "unitId": "phu-binh-tam-vuong",
+      "at": [
+        3,
+        6
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "pb-3",
+      "unitId": "phu-binh-tam-vuong",
+      "at": [
+        4,
+        5
+      ],
+      "behavior": "guard-area",
+      "guardArea": "quang-phuc"
+    },
+    {
+      "id": "pbc-1",
+      "unitId": "cung-phu-binh",
+      "at": [
+        1,
+        7
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "pb-4",
+      "unitId": "phu-binh-tam-vuong",
+      "at": [
+        10,
+        2
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "pb-5",
+      "unitId": "phu-binh-tam-vuong",
+      "at": [
+        14,
+        2
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "pbc-2",
+      "unitId": "cung-phu-binh",
+      "at": [
+        7,
+        1
+      ],
+      "behavior": "in-range"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 3,
+      "units": [
+        {
+          "id": "pb-6",
+          "unitId": "phu-binh-tam-vuong",
+          "at": [
+            1,
+            2
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "pb-7",
+          "unitId": "phu-binh-tam-vuong",
+          "at": [
+            1,
+            8
+          ],
+          "behavior": "charge"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "units": [
+        {
+          "id": "pb-8",
+          "unitId": "phu-binh-tam-vuong",
+          "at": [
+            8,
+            1
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "pbc-3",
+          "unitId": "cung-phu-binh",
+          "at": [
+            15,
+            1
+          ],
+          "behavior": "in-range"
+        },
+        {
+          "id": "pb-9",
+          "unitId": "phu-binh-tam-vuong",
+          "at": [
+            4,
+            8
+          ],
+          "behavior": "charge"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "vu-duc",
+      "trigger": {
+        "defeated": "vu-duc-vuong"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p4-ch10-quang-phuc"
+        },
+        {
+          "type": "morale",
+          "faction": "enemy",
+          "value": -20
+        }
+      ]
+    },
+    {
+      "id": "chinh-chay",
+      "trigger": {
+        "defeated": "dong-chinh-vuong"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Đông Chinh Vương bỏ chạy khỏi cấm thành."
+        }
+      ]
+    },
+    {
+      "id": "thanh-chay",
+      "trigger": {
+        "defeated": "duc-thanh-vuong"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Dực Thánh Vương bỏ chạy khỏi cấm thành."
+        }
+      ]
+    }
+  ],
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Giữ Thái tử Phật Mã, hạ Vũ Đức Vương",
+      "condition": {
+        "type": "all",
+        "of": [
+          {
+            "type": "protect-unit",
+            "unitId": "ly-phat-ma"
+          },
+          {
+            "type": "defeat-unit",
+            "unitId": "vu-duc-vuong"
+          }
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "hai-vuong",
+        "text": "Đẩy lui cả Đông Chinh Vương và Dực Thánh Vương",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "defeat-unit",
+              "unitId": "dong-chinh-vuong"
+            },
+            {
+              "type": "defeat-unit",
+              "unitId": "duc-thanh-vuong"
+            }
+          ]
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "phung-hieu",
+        "text": "Lê Phụng Hiểu tự tay hạ Vũ Đức Vương",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "down-by:le-phung-hieu:vu-duc-vuong",
+          "value": 1
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không ai gục, xong trong 10 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 10
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "thien-menh-an": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Vũ Đức Vương giữ quanh cửa Quảng Phúc phía tây. Đông Chinh Vương đánh từ Long Thành phía bắc.",
+    "Đông Chinh Vương và Dực Thánh Vương về 0 HP thì chạy thoát, đúng như sử chép."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "ly-phat-ma",
+      "le-phung-hieu",
+      "ly-nhan-nghia"
+    ]
+  },
+  "dialogues": {
+    "pre": "p4-ch10-pre",
+    "post": "p4-ch10-post"
+  }
+}
