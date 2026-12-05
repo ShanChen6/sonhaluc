@@ -1,20 +1,23 @@
-# Tài liệu Thiết kế Game (GDD) — Series Chiến Thuật Theo Lượt Lịch Sử Việt Nam (7 Phần Triều Đại)
+# Tài liệu Thiết kế Game (GDD) — Series Chiến Thuật Theo Lượt Lịch Sử Việt Nam (Theo tuyến nhân vật lịch sử)
 
-**Cảm hứng cốt lõi:** Dòng *tactical RPG* chiến thuật theo lượt kiểu *Hỏa Ấn* (*Fire Emblem*), kết hợp bối cảnh lịch sử, địa hình, thủy văn, binh khí và tinh thần văn hóa Việt Nam xuyên suốt 7 phần triều đại.
+**Cảm hứng cốt lõi:** Dòng *tactical RPG* chiến thuật theo lượt kiểu *Hỏa Ấn* (*Fire Emblem*), kết hợp bối cảnh lịch sử, địa hình, thủy văn, binh khí và tinh thần văn hóa Việt Nam xuyên suốt các phần, mỗi phần theo một nhân vật lịch sử.
 
-**Cấu trúc tổng thể:** 7 Phần triều đại, mỗi phần **12 chương** (tổng 84 chương) chia thành 3 giai đoạn (4 chương/giai đoạn), tích hợp hệ thống nhiệm vụ 4 tầng, cơ chế khắc chế binh chủng/thủy quân, địa hình & thời tiết, **Sĩ khí**, **Lương thảo**, **Độ bền vũ khí**, hệ thống lên cấp/thăng cấp binh chủng, **Support**, và **xoay tua nhân vật cùng chức năng**.
+**Cấu trúc tổng thể:** Mỗi phần xoay quanh **một nhân vật chính có thật trong lịch sử** và vài nhân vật phụ, chơi lần lượt theo thời gian (Shan chốt 05/12/2026). Số chương mỗi phần **linh hoạt**, theo số trận sử có chép, không ép đủ 12. Game tích hợp hệ thống nhiệm vụ 4 tầng, cơ chế khắc chế binh chủng/thủy quân, địa hình & thời tiết, **Sĩ khí**, **Lương thảo**, **Độ bền vũ khí**, hệ thống lên cấp/thăng cấp binh chủng, **Support**, và **xoay tua nhân vật cùng chức năng**.
 
-## 1. Kiến trúc tổng thể 7 phần triều đại
+> **Đang chuyển cấu trúc (05/12/2026):** Phần I–III đã viết lại theo nhân vật chính. Từ Phần IV trở đi nội dung vẫn là bản cũ (còn nhắc *quân sư*, còn 12 chương); sẽ viết lại khi chốt cách chia thời Trần (câu hỏi mở số 10). Các tài liệu khác trong `docs/design/` (kịch bản Support, ghi chú lịch sử) vẫn dùng số phần cũ: Phần III cũ = Phần IV mới (Lý), IV cũ = V (Trần), V cũ = VI (Hồ), VI cũ = VII (Lam Sơn), VII cũ = VIII (Tây Sơn).
+
+## 1. Kiến trúc tổng thể các phần
 
 | Phần | Triều đại / Giai đoạn | Số chương & Nhịp 3 giai đoạn | Trọng tâm cốt truyện | Địa hình & Cơ chế bàn cờ nổi bật |
 | :--- | :--- | :--- | :--- | :--- |
-| **Phần I** | **Nhà Ngô** *(Thế kỷ X)* | **12 chương** *(Tập hợp & Hạ Đại La → Bạch Đằng & Dựng triều Ngô → Biến cố Cổ Loa & Khởi đầu phân tranh)* | Khởi nghĩa giành quyền tự chủ, hạ thành Đại La, đại thắng Bạch Đằng, xưng vương ở Cổ Loa và biến cố dẫn tới chia rẽ cát cứ | Cửa sông – bãi cọc ngầm – chu kỳ thủy triều, thuyền nhẹ dụ mồi vs lâu thuyền lớn, thành cổ nhiều vòng lũy, biến cố nội bộ |
-| **Phần II** | **Nhà Đinh – Tiền Lê** *(Thế kỷ X)* | **12 chương** *(Cờ lau & Dẹp 12 sứ quân → Dựng Đại Cồ Việt & Biến cố Hoa Lư → Phá Tống bình Chiêm)* | Đinh Bộ Lĩnh dẹp các sứ quân (967), lập Đại Cồ Việt ở Hoa Lư (968), biến cố năm 979, Lê Hoàn lên ngôi, phá Tống ở Lạng Sơn – Bạch Đằng – Tây Kết (981) và đánh Chiêm (982) | Đầm lầy – núi đá vôi Tràng An/Hoa Lư, sương mù/mưa xuân, bến sông cửa biển, bãi cọc sông Bạch Đằng (chống Tống), đèo núi biên ải |
-| **Phần III** | **Nhà Lý** *(Thế kỷ XI – đầu XIII)* | **12 chương** *(Dời đô Thăng Long & Giữ ngôi nhà Lý → Bình Chiêm & Đánh phủ đầu → Như Nguyệt & Giữ bờ cõi)* | Dời đô về Thăng Long (1010), dẹp loạn Tam vương (1028), đánh Chiêm (1069), đánh phủ đầu Khâm – Liêm – Ung (1075–1076), phòng tuyến Như Nguyệt (1077) và đòi lại đất biên giới | Sông Hồng – các ngã sông lớn, đầm trũng/lũy đất vùng ven, thành lũy tiền tiêu, hải đảo ven bờ, đèo núi biên cương |
-| **Phần IV** | **Nhà Trần** *(Thế kỷ XIII – XIV)* | **12 chương** *(Năm 1258 & Chuẩn bị năm 1285 → Kháng chiến năm 1285 → Vạn Kiếp, Vân Đồn & Bạch Đằng)* | Ba lần kháng chiến chống Mông – Nguyên: Bình Lệ Nguyên và Đông Bộ Đầu (1258), rút lui rồi phản công Hàm Tử – Chương Dương – Tây Kết (1285), Vân Đồn và Bạch Đằng (1288) | Làng mạc/kho lương tiêu thổ, đầm lầy/bãi lau phục kích, ngã ba sông & cầu phao, bãi cọc trên sông lớn, đại bản doanh nhiều mũi |
-| **Phần V** | **Nhà Hồ** *(Đầu thế kỷ XV)* | **12 chương** *(Thành đá & Những cuộc đánh Chiêm → Quân Minh sang → Năm 1407: Cửa Muộn, Hàm Tử, Kỳ La)* | Xây thành Tây Đô (1397), các cuộc đánh Chiêm (1400–1403), quân Minh sang (1406): Chi Lăng, Đa Bang; năm 1407 cửa Muộn, Hàm Tử, Lỗi Giang và kết cục ở Kỳ La | Thành lũy đá kiên cố, ụ hỏa lực/pháo binh sơ khai, hào lũy & đường tiếp tế bị chia cắt, đường núi rút lui gian nan |
-| **Phần VI** | **Nhà Hậu Lê** *(Đầu thế kỷ XV)* | **12 chương** *(Dựng cờ Lam Sơn & Những năm gian khổ → Tiến vào Nghệ An & Mở rộng vùng giải phóng → Tốt Động, Chi Lăng & Bình Ngô)* | Khởi nghĩa Lam Sơn 10 năm: từ những ngày bị vây ở núi Chí Linh, Lê Lai cứu chúa, chuyển hướng vào Nghệ An, tới Tốt Động – Chúc Động, vây Đông Quan, Chi Lăng – Xương Giang và Hội thề Đông Quan | Rừng núi thượng du, vòng vây & cạn lương, đánh úp ban đêm, nghi binh bên sông, ruộng lầy phục kích, vây thành & *Tâm công*, ải hẹp chặn đầu khóa đuôi |
-| **Phần VII** | **Nhà Tây Sơn** *(Cuối thế kỷ XVIII)* | **12 chương** *(Dựng cờ Tây Sơn & Hạ thành Quy Nhơn → Nam chinh & Bắc tiến → Thần tốc ra Bắc & Đại phá Ngọc Hồi – Đống Đa)* | Ba anh em dựng cờ ở Tây Sơn thượng đạo, hạ phủ Quy Nhơn (1773), Cần Giờ (1782), Rạch Gầm – Xoài Mút (1785), Phú Xuân (1786), rạn nứt huynh đệ, Quang Trung lên ngôi và đại phá quân Thanh ở Ngọc Hồi – Đống Đa (Tết Kỷ Dậu 1789) | Cao nguyên & làng quê, kho lương chia cho dân, gió mùa trên biển, dòng chảy sông & mai phục trong rạch, hành quân nhiều chặng, đồn lũy liên hoàn, mộc bản & voi chiến, kỳ binh |
+| **Phần I** | **Ngô Quyền** *(931–944)* | **8 chương** *(Tập hợp & Hạ Đại La → Bạch Đằng & Dựng triều Ngô)* | Theo Ngô Quyền từ khi là nha tướng của Dương Đình Nghệ: hạ thành Đại La, đại thắng Bạch Đằng (938), xưng vương ở Cổ Loa (939). Kết phần bằng cảnh ông mất năm 944 | Cửa sông – bãi cọc ngầm – chu kỳ thủy triều, thuyền nhẹ dụ mồi vs lâu thuyền lớn, thành cổ nhiều vòng lũy |
+| **Phần II** | **Đinh Bộ Lĩnh** *(thuở cờ lau – 968)* | **5–6 chương** *(Cờ lau → Dẹp sứ quân → Lên ngôi)* | Từ đứa trẻ chăn trâu ở Đào Áo, nương Trần Minh Công, dẹp các sứ quân, tới khi lên ngôi hoàng đế, đặt quốc hiệu Đại Cồ Việt ở Hoa Lư (968). Phần dừng ở lễ lên ngôi | Đầm lầy – núi đá vôi Hoa Lư, bãi lau che quân, sương mù/mưa xuân, chiêu hàng sứ quân |
+| **Phần III** | **Lê Hoàn** *(974–982)* | **7 chương** *(Mười đạo quân & Biến cố Hoa Lư → Phá Tống bình Chiêm)* | Lê Hoàn từ Thập đạo tướng quân: biến cố năm 979, nhiếp chính, dẹp Nguyễn Bặc – Đinh Điền, khoác áo long cổn, phá Tống ở Lạng Sơn – Bạch Đằng – Tây Kết (981), đánh Chiêm (982) | Phòng tuyến (cọc trên sông, chốt đường núi), trá hàng – phục binh, hỏa công theo chiều gió, đổ bộ đánh thành |
+| **Phần IV** | **Nhà Lý** *(Thế kỷ XI – đầu XIII)* | **12 chương** *(Dời đô Thăng Long & Giữ ngôi nhà Lý → Bình Chiêm & Đánh phủ đầu → Như Nguyệt & Giữ bờ cõi)* | Dời đô về Thăng Long (1010), dẹp loạn Tam vương (1028), đánh Chiêm (1069), đánh phủ đầu Khâm – Liêm – Ung (1075–1076), phòng tuyến Như Nguyệt (1077) và đòi lại đất biên giới | Sông Hồng – các ngã sông lớn, đầm trũng/lũy đất vùng ven, thành lũy tiền tiêu, hải đảo ven bờ, đèo núi biên cương |
+| **Phần V** | **Nhà Trần** *(dự kiến tách theo nhân vật)* *(Thế kỷ XIII – XIV)* | **12 chương** *(Năm 1258 & Chuẩn bị năm 1285 → Kháng chiến năm 1285 → Vạn Kiếp, Vân Đồn & Bạch Đằng)* | Ba lần kháng chiến chống Mông – Nguyên: Bình Lệ Nguyên và Đông Bộ Đầu (1258), rút lui rồi phản công Hàm Tử – Chương Dương – Tây Kết (1285), Vân Đồn và Bạch Đằng (1288) | Làng mạc/kho lương tiêu thổ, đầm lầy/bãi lau phục kích, ngã ba sông & cầu phao, bãi cọc trên sông lớn, đại bản doanh nhiều mũi |
+| **Phần VI** | **Nhà Hồ** *(Đầu thế kỷ XV)* | **12 chương** *(Thành đá & Những cuộc đánh Chiêm → Quân Minh sang → Năm 1407: Cửa Muộn, Hàm Tử, Kỳ La)* | Xây thành Tây Đô (1397), các cuộc đánh Chiêm (1400–1403), quân Minh sang (1406): Chi Lăng, Đa Bang; năm 1407 cửa Muộn, Hàm Tử, Lỗi Giang và kết cục ở Kỳ La | Thành lũy đá kiên cố, ụ hỏa lực/pháo binh sơ khai, hào lũy & đường tiếp tế bị chia cắt, đường núi rút lui gian nan |
+| **Phần VII** | **Nhà Hậu Lê** *(Đầu thế kỷ XV)* | **12 chương** *(Dựng cờ Lam Sơn & Những năm gian khổ → Tiến vào Nghệ An & Mở rộng vùng giải phóng → Tốt Động, Chi Lăng & Bình Ngô)* | Khởi nghĩa Lam Sơn 10 năm: từ những ngày bị vây ở núi Chí Linh, Lê Lai cứu chúa, chuyển hướng vào Nghệ An, tới Tốt Động – Chúc Động, vây Đông Quan, Chi Lăng – Xương Giang và Hội thề Đông Quan | Rừng núi thượng du, vòng vây & cạn lương, đánh úp ban đêm, nghi binh bên sông, ruộng lầy phục kích, vây thành & *Tâm công*, ải hẹp chặn đầu khóa đuôi |
+| **Phần VIII** | **Nhà Tây Sơn** *(Cuối thế kỷ XVIII)* | **12 chương** *(Dựng cờ Tây Sơn & Hạ thành Quy Nhơn → Nam chinh & Bắc tiến → Thần tốc ra Bắc & Đại phá Ngọc Hồi – Đống Đa)* | Ba anh em dựng cờ ở Tây Sơn thượng đạo, hạ phủ Quy Nhơn (1773), Cần Giờ (1782), Rạch Gầm – Xoài Mút (1785), Phú Xuân (1786), rạn nứt huynh đệ, Quang Trung lên ngôi và đại phá quân Thanh ở Ngọc Hồi – Đống Đa (Tết Kỷ Dậu 1789) | Cao nguyên & làng quê, kho lương chia cho dân, gió mùa trên biển, dòng chảy sông & mai phục trong rạch, hành quân nhiều chặng, đồn lũy liên hoàn, mộc bản & voi chiến, kỳ binh |
 
 ## 2. Cơ chế chiến đấu, công thức & tài nguyên cốt lõi
 
@@ -90,9 +93,6 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
 
   | Binh chủng (bậc 1) | Ai dùng | Thăng lên (bậc 2) | Điều kiện | Mở thêm vũ khí |
   | :--- | :--- | :--- | :--- | :--- |
-  | *Chấp Bút* (quạt lệnh, cung) | Quân sư (chọn ở đầu phần) | *Sử Quân Sư* | `Lv.10` | Nỏ |
-  | *Thư Kiếm* (kiếm) | Quân sư (chọn ở đầu phần) | *Thư Kiếm Tướng* | `Lv.10` | Cung |
-  | *Trì Giáo* (giáo) | Quân sư (chọn ở đầu phần) | *Hộ Thư Tướng* | `Lv.10` | Rìu |
   | *Nha tướng Ái Châu* | Ngô Quyền | *Ngô Vương* | Sự kiện cốt truyện: thắng Chương 8 (xưng vương ở Cổ Loa, năm 939) | Giáo |
   | *Phủ việt* | Dương Tam Kha | *Trấn thủ* | `Lv.10` | Giáo |
   | *Giáo binh* | Đinh Công Trứ | *Giáo tướng* | `Lv.10` | Kiếm |
@@ -113,23 +113,21 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
 
 ## 4. Hệ thống nhân vật chi tiết & cơ chế xoay tua theo từng phần
 
-### 4.0. Nhân vật chính xuyên suốt: Người giữ *Sơn Hà Lục*
+### 4.0. Nhân vật chính theo từng phần
 
-* **Ý tưởng:** Một dòng họ không có trong sử sách, đời đời giữ cuốn sách *Sơn Hà Lục*, ghi lại những trận đánh giữ nước. Mỗi phần, người chơi điều khiển **một hậu duệ mới** của dòng họ này. Nhân vật đứng bên cạnh chủ tướng lịch sử của thời đó với vai **quân sư**. Vì 7 phần trải dài gần 850 năm (938–1789), mô hình dòng tộc giữ được tính liền mạch mà không cần nhân vật bất tử.
-* **Tên gọi:** Người chơi đặt tên ở Phần I; các đời sau mặc định mang cùng tên đệm của dòng họ, người chơi có thể đổi. Nhân vật lịch sử gọi là *tiên sinh* hoặc *quân sư*; nhân vật gọi chủ tướng là *chúa công*.
-* **Binh chủng:** *Chấp Bút* *(Tactician — Bút lệnh & Cung/Nỏ nhẹ)*. **Kỹ năng riêng – Ghi vào sử sách:** Một lần mỗi trận, đánh dấu một đồng minh. Nếu đồng minh đó hạ chỉ huy địch hoặc hoàn thành mục tiêu, toàn quân tăng *Sĩ khí* và mở một mục mới trong *Sơn Hà Lục*. Thăng cấp: *Chấp Bút* → *Sử Quân Sư*. **Chọn nghề (Shan chốt 05/12/2026):** đầu mỗi phần, quân sư đời mới chọn một trong ba nghề khởi đầu. *Chấp Bút* chỉ số cân bằng, Kháng và May mắn cao. *Thư Kiếm* cầm kiếm, Công, Kỹ, Tốc cao hơn nhưng Kháng và May mắn thấp hơn; thăng lên *Thư Kiếm Tướng*. *Trì Giáo* cầm giáo, HP và Thủ cao hơn nhưng chậm hơn; thăng lên *Hộ Thư Tướng*. Kỹ năng *Ghi vào sử sách* giữ nguyên ở cả ba nghề. Số chỉ số là số tạm.
-* **Nguyên tắc với lịch sử:** Quân sư **không thay đổi kết cục lịch sử**. Các trận thắng, thua và biến cố lớn giữ nguyên. Lựa chọn của người chơi chỉ ảnh hưởng đến nhánh hội thoại, số người sống sót trong các nhân vật không định danh, và nội dung được ghi vào sách.
-* **Gục ngã:** Nếu quân sư gục, trận thua ngay (tương đương chủ tướng gục).
-* **Chuyển đời giữa các phần:** Cuối mỗi phần, quân sư viết chương kết vào *Sơn Hà Lục* và trao sách cho đời sau. Đầu phần mới, người chơi nhận lại một báu vật gia truyền mang theo một chỉ số nhỏ được thừa kế (ví dụ +1 chỉ số cao nhất của đời trước).
-* **Support:** Mỗi phần có thêm một trục **Quân sư ↔ chủ tướng**: Ngô Quyền (I), Lê Hoàn (II), Lý Thường Kiệt (III), Trần Quốc Tuấn (IV), Hồ Quý Ly (V), Lê Lợi (VI), Nguyễn Huệ (VII). Kịch bản đủ C/B/A cho cả 7 phần nằm ở mục *Trục xuyên suốt* cuối file kịch bản Support. Không có trục phụ với nhân vật không định danh (Shan, 05/12/2026).
-* **Phần III (1009–1077):** Vì phần này dài gần 70 năm, ở Giai đoạn 1 người chơi điều khiển ông nội của quân sư; từ Chương 5 người cháu kế nghiệp và nhận sách.
-* **Sơn Hà Lục trong game:** Đóng vai trò thư viện. Sau mỗi chương, sách mở thêm trang ghi chú lịch sử thật (lấy từ `docs/design/history-notes/`), và chỉ rõ chi tiết nào là truyền thuyết hoặc hư cấu.
+* **Nguyên tắc (Shan chốt 05/12/2026):** Mỗi phần có **một nhân vật chính là người có thật**: Ngô Quyền (I), Đinh Bộ Lĩnh (II), Lê Hoàn (III); các phần sau chốt khi viết lại. Không có nhân vật hư cấu do người chơi điều khiển, không có màn chọn nhân vật chính hay chọn nghề: các phần chơi lần lượt theo thời gian.
+* **Gục ngã:** Nhân vật chính gục thì thua trận.
+* **Kết cục lịch sử giữ nguyên:** Các trận thắng, thua và biến cố lớn đúng như sử chép. Lời nói riêng của nhân vật là viết thêm và phải khớp với điều sử chép; chi tiết truyền thuyết ghi rõ là truyền thuyết.
+* **Phần dừng ở đỉnh cao hoặc cái chết của nhân vật chính:** cảnh kết không chơi được. Nhân vật chính của phần sau thường đã xuất hiện ở phần trước (Lê Hoàn theo Đinh Bộ Lĩnh từ Phần II), để chuyển phần không bị hụt.
+* **EXP phụ:** Ở màn chuẩn bị trận, người chơi chọn một người trong đội hình nhận EXP phụ; EXP mà quân đồng hành (sứ giả, quân chiêu dụ, quân phục binh…) kiếm được trong trận chuyển cho người ấy.
+* **Sơn Hà Lục trong game:** Là tên game và là thư viện. Sau mỗi chương, sách mở thêm trang ghi chú lịch sử thật (lấy từ `docs/design/history-notes/`), chỉ rõ chi tiết nào là truyền thuyết hoặc hư cấu. Không có người kể chuyện hư cấu; ghi chú là lời của game.
+* **Đã bỏ (05/12/2026):** dòng họ quân sư giữ sách, quân sư do người chơi đặt tên, nghề *Chấp Bút / Thư Kiếm / Trì Giáo*, kỹ năng *Ghi vào sử sách*, báu vật gia truyền, trục Support *Quân sư ↔ chủ tướng*.
 
-### 4.1. Phần I: Nhà Ngô
+### 4.1. Phần I: Ngô Quyền
 
 *Nhóm nhân vật phe ta*
 
-* **Ngô Quyền** *(Lord — Kiếm & Thủy chiến)* *(Chương 1–8)*: **Hiệu lệnh Bạch Đằng** — Đồng minh trong phạm vi `2` ô tăng *Sĩ khí* và giảm sát thương thuyền lớn khi thủy triều đổi. Thăng cấp: *Nha tướng Ái Châu* → *Ngô Vương*.
+* **Ngô Quyền** *(Nhân vật chính — Lord, Kiếm & Thủy chiến)* *(Chương 1–8)*: **Hiệu lệnh Bạch Đằng** — Đồng minh trong phạm vi `2` ô tăng *Sĩ khí* và giảm sát thương thuyền lớn khi thủy triều đổi. Thăng cấp: *Nha tướng Ái Châu* → *Ngô Vương*.
 * **Dương Tam Kha** *(Wall — Phủ việt & Trấn thủ)* *(Phe ta Chương 1–8; đối thủ Chương 9–11)*: **Giữ thành cố thủ** — Tăng phòng thủ trên ô thành/lũy/chốt và không bị đẩy lùi (*Push*). Anh (có sách chép là em) của Dương hậu, gia thần của Ngô Quyền; được di chúc giao giúp con vua nhưng cướp ngôi năm 944, bị Ngô Xương Văn truất năm 950 và tha chết.
 * **Đinh Công Trứ** *(Vanguard — Giáo & Hoan Châu)* *(Chương 1–8)*: **Quân Hoan Châu** — Tăng sát thương khi mở giao tranh trên địa hình đồi/trung du; đồng minh đứng kề giảm tiêu hao *Lương thảo*. Nha tướng của Dương Đình Nghệ, quyền thứ sử Hoan Châu, theo về Ngô Quyền và được giữ chức cũ; cha của Đinh Bộ Lĩnh (Phần II). *Sử không chép ông dự từng trận cụ thể; vai trò trong các trận năm 938 là suy diễn từ việc ông theo về Ngô Vương.*
 * **Phạm Lệnh Công** *(Support — Hào trưởng Trà Hương)* *(Chương 10 và 12)*: **Che chở dòng chính** — Đơn vị đồng minh đứng kề được ẩn khỏi tầm nhắm của địch `1` lượt; giảm sụt *Sĩ khí* khi rút lui qua địa hình núi/hang động. Giấu Ngô Xương Ngập trong động núi, ba lần quân Tam Kha đến bắt đều không được.
@@ -148,48 +146,62 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
 * **Dương Cát Lợi, Đỗ Cảnh Thạc** *(Boss Chương 10; phe ta Chương 11–12)*: Hai chỉ huy sứ của Dương Tam Kha, ba lần đến nhà Phạm Lệnh Công bắt Ngô Xương Ngập; năm 950 theo Ngô Xương Văn quay quân. Đỗ Cảnh Thạc về sau là một trong 12 sứ quân (Đỗ Động Giang).
 * **Đinh Bộ Lĩnh** *(Đối thủ Chương 12, không thể bị hạ)*: Cố thủ Hoa Lư năm 951, không chịu thần phục hai vương nhà Ngô.
 
-* **Trục Support Phần I:** *Quân sư ↔ Ngô Quyền*, *Ngô Quyền ↔ Đinh Công Trứ*, *Ngô Quyền ↔ Dương Tam Kha*, *Phạm Lệnh Công ↔ Ngô Xương Ngập*, *Ngô Xương Văn ↔ Đỗ Cảnh Thạc*, *Ngô Xương Văn ↔ Ngô Xương Ngập*.
+* **Trục Support Phần I:** *Ngô Quyền ↔ Đinh Công Trứ*, *Ngô Quyền ↔ Dương Tam Kha*, *Phạm Lệnh Công ↔ Ngô Xương Ngập*, *Ngô Xương Văn ↔ Đỗ Cảnh Thạc*, *Ngô Xương Văn ↔ Ngô Xương Ngập*.
 * **Ghi chú lịch sử Phần I:** Toàn thư không chép tên tướng nào của Ngô Quyền năm 938 ngoài Dương Tam Kha; *Lã Xử Bình* đã bỏ khỏi Phần I (không có trong Toàn thư), *Đỗ Cảnh Thạc* chuyển về đúng vai chỉ huy sứ của Tam Kha. Xem `docs/design/history-notes/part-1-ngo.md`.
 
-### 4.2. Phần II: Nhà Đinh – Tiền Lê
+### 4.2. Phần II: Đinh Bộ Lĩnh
 
 *Nhóm nhân vật phe ta*
 
-* **Đinh Bộ Lĩnh (Đinh Tiên Hoàng)** *(Lord — Cờ lau & Kiếm/Giáo)* *(Chương 1–6)*: **Vạn thắng vương** — Hạ địch tăng nhẹ *Sĩ khí* toàn quân và khích lệ đơn vị dân binh gần kề. Thăng cấp: *Thủ lĩnh Đào Áo* → *Hoàng đế Đại Cồ Việt*. Con Đinh Công Trứ (Phần I); bị Đỗ Thích giết mùa đông năm 979.
-* **Nguyễn Bặc** *(Wall / Tactician — Phủ việt & Kỷ cương)* *(Phe ta Chương 1–7; đối thủ Chương 8)*: **Trụ cột triều cương** — Giữ chốt vững đồng thời tăng *Sĩ khí* quanh mình. Định quốc công năm 971; bắt và xử Đỗ Thích năm 979; cùng Đinh Điền, Phạm Hạp khởi binh chống Lê Hoàn, bị bắt và chém. *Toàn thư chỉ chép ông từ năm 971; việc ông theo Đinh Bộ Lĩnh từ thuở cờ lau (Ch.1–4) là theo truyền thống địa phương Hoa Lư.*
-* **Đinh Liễn** *(Vanguard — Giáo & Tiên phong)* *(Chương 2–6)*: **Con trưởng cùng gian khổ** — Tăng sát thương khi đứng kề **Đinh Bộ Lĩnh**. Theo cha đến nương Trần Minh Công năm 967; Nam Việt Vương, đi sứ Tống năm 972; năm 979 sai người giết thái tử Hạng Lang, rồi bị Đỗ Thích giết cùng cha.
-* **Trần Lãm (Trần Minh Công)** *(Support / Tactician — Sứ quân Bố Hải Khẩu)* *(Chương 2)*: **Nghĩa phụ** — Tăng hồi phục *Sĩ khí* cho đơn vị khởi đầu và hỗ trợ thu phục lực lượng địa phương. Có đức mà không có con nối, nhận Đinh Bộ Lĩnh làm con nuôi và giao cho coi quân; mất đầu Chương 3.
-* **Phạm Phòng Át (Phạm Bạch Hổ)** *(Vanguard — Sứ quân Đằng Châu)* *(Boss Chương 2; phe ta Chương 3–6)*: **Thân vệ** — Đứng kề Lord thì tăng *Def*. Đem quân về hàng năm 967; dưới triều Đinh làm Thân vệ tướng quân. *Sử không chép ông dự trận cụ thể nào sau khi hàng; vai trò ở Ch.3–6 là suy diễn từ chức Thân vệ tướng quân.*
-* **Lê Hoàn (Lê Đại Hành)** *(Lord / Vanguard — Đao & Thủy bộ)* *(Chương 3–12)*: **Thập đạo gánh sơn hà** — Tăng công/thủ khi *Lương thảo* hoặc *Sĩ khí* toàn quân ở mức trung bình/thấp. Thăng cấp: *Tướng coi nghìn quân* → *Thập đạo tướng quân* → *Hoàng đế Tiền Lê*. Người Ái Châu, theo giúp Đinh Liễn, được giao coi nghìn quân. *Toàn thư không chép ông ở trận dẹp sứ quân nào cụ thể; có mặt Ch.3–5 là suy diễn từ việc ông theo Đinh Liễn.*
-* **Phạm Hạp** *(Wall — Trường giáo & Trấn thủ)* *(Phe ta Chương 6–7; đối thủ Chương 8)*: **Vách đá Hoa Lư** — Tăng phòng thủ trên núi đá/đầm lầy. Vệ úy nhà Đinh; năm 979 khởi binh cùng Nguyễn Bặc, chạy về hương Cát Lợi (Bắc Giang) và bị bắt sống.
-* **Phạm Cự Lạng** *(Vanguard / Support — Phủ việt & Cận vệ)* *(Chương 9–12)*: **Nghĩa lớn trước danh phận** — Tăng sát thương/phòng thủ khi bảo vệ chủ tướng hoặc giữ cửa ngõ. Đại tướng quân năm 980, cùng các tướng xin tôn Lê Hoàn lên ngôi. *Sử không chép ông ở trận đánh Chiêm năm 982; có mặt Ch.12 là suy diễn.*
-* **Quân thập đạo** *(nhân vật không định danh, không có Support)*: Lính thường của mười đạo quân, dùng để xoay tua từ Chương 6.
+* **Đinh Bộ Lĩnh** *(Nhân vật chính — Lord, Cờ lau & Kiếm/Giáo)* *(Chương 1–5)*: **Vạn thắng vương** — Hạ địch tăng nhẹ *Sĩ khí* toàn quân. Thăng cấp: *Thủ lĩnh Đào Áo* → *Hoàng đế Đại Cồ Việt*. Con Đinh Công Trứ (Phần I).
+* **Nguyễn Bặc** *(Wall / Tactician — Phủ việt & Kỷ cương)* *(Chương 1–5)*: **Trụ cột triều cương** — Giữ chốt vững đồng thời tăng *Sĩ khí* quanh mình. *Toàn thư chỉ chép ông từ năm 971; việc ông theo Đinh Bộ Lĩnh từ thuở cờ lau là theo truyền thống địa phương Hoa Lư.* Gặp lại ở Phần III.
+* **Đinh Liễn** *(Vanguard — Giáo & Tiên phong)* *(Chương 2–5)*: **Con trưởng cùng gian khổ** — Tăng sát thương khi đứng kề **Đinh Bộ Lĩnh**. Theo cha đến nương Trần Minh Công năm 967.
+* **Trần Lãm (Trần Minh Công)** *(Support / Tactician — Sứ quân Bố Hải Khẩu)* *(Chương 2)*: **Nghĩa phụ** — Tăng hồi phục *Sĩ khí*. Có đức mà không có con nối, nhận Đinh Bộ Lĩnh làm con nuôi và giao cho coi quân; mất đầu Chương 3.
+* **Phạm Phòng Át (Phạm Bạch Hổ)** *(Vanguard — Sứ quân Đằng Châu)* *(Boss Chương 2; phe ta Chương 3–5)*: **Thân vệ** — Đứng kề Lord thì nhận ít sát thương hơn. Đem quân về hàng năm 967; dưới triều Đinh làm Thân vệ tướng quân. *Vai trò ở Ch.3–5 là suy diễn từ chức Thân vệ tướng quân.*
+* **Lê Hoàn** *(Vanguard — Đao)* *(Chương 3–5)*: **Thập đạo gánh sơn hà** (xem Phần III). Người Ái Châu, theo giúp Đinh Liễn, được giao coi nghìn quân; nhân vật chính của Phần III. *Toàn thư không chép ông ở trận dẹp sứ quân nào cụ thể; có mặt Ch.3–5 là suy diễn từ việc ông theo Đinh Liễn.*
 * **Trẻ chăn trâu Đào Áo** *(nhân vật không định danh, không có Support, chỉ Chương 1)*: Bạn chăn trâu cầm hoa lau làm cờ.
-
-*Nhân vật không ra trận* (chỉ xuất hiện trong hội thoại chương, không đứng trên bàn cờ)
-
-* **Dương Thái hậu** *(Chương 7–9)*: Mẹ Vệ Vương Đinh Toàn, được tôn Hoàng thái hậu năm 979; năm 980 lấy áo long cổn khoác cho Lê Hoàn. Toàn thư chỉ gọi là *Dương Thị / Thái hậu*; tên **Dương Vân Nga** là theo truyền thống dân gian, chỉ nhắc trong *Sơn Hà Lục*. Hiệu ứng toàn trận Ch.9: *Áo long cổn* (+*Sĩ khí* khởi đầu).
-* **Vệ Vương Đinh Toàn** *(Chương 7–8)*: Vua 6 tuổi, là mục tiêu cần bảo vệ trong Ch.7.
-* **Đinh Điền** *(Chương 7)*: Ngoại giáp, cùng Nguyễn Bặc và Lê Hoàn rước Vệ Vương lên ngôi; đối thủ ở Ch.8.
-* **Ngô Phó sứ** *(Chương 3)*: Người làng Ô Man, đánh lui hơn 500 con em họ Ngô từ Đỗ Động; xuất hiện như sự kiện đồng minh.
 
 *Đối thủ và boss*
 
 * **Người chú giữ sách Bông** *(Boss Chương 1)*: Chú của Đinh Bộ Lĩnh, chống lại cậu; sử không chép tên, nên chỉ dùng danh xưng này.
-* **Phạm Phòng Át** *(Boss Chương 2)*: xem trên; hàng khi HP về `0`, không bị hạ.
-* **Đỗ Cảnh Thạc (Đỗ Cảnh Công)** *(Boss Chương 3)*: Sứ quân Đỗ Động Giang (gặp lại từ Phần I). Toàn thư không chép rõ kết cục của ông, nên ông rút lui khi HP về `0`.
-* **Ngô Nhật Khánh (Ngô Lãm Công)** *(Boss Chương 4; boss sự kiện Chương 8)*: Sứ quân Đường Lâm, cháu Ngô Quyền; hàng Đinh Bộ Lĩnh ở Ch.4. Năm 979 dẫn hơn nghìn thuyền Chiêm Thành vào đánh Hoa Lư, gặp bão đắm thuyền mà chết.
-* **Kiều Công Hãn (Kiều Tam Chế), Lý Khuê (Lý Lãng Công)** *(Boss Chương 5)*: Sứ quân Phong Châu và Siêu Loại. Toàn thư chỉ chép Đinh Bộ Lĩnh “một phen cất quân là dẹp yên”; kết cục riêng của từng người không có trong Toàn thư, nên cả hai rút lui khi HP về `0`.
-* **Đỗ Thích** *(Boss Chương 7)*: Chi hậu nội nhân, giết Đinh Tiên Hoàng và Đinh Liễn; phải bắt sống.
-* **Đinh Điền, Nguyễn Bặc, Phạm Hạp** *(Boss Chương 8)*: Đinh Điền tử trận; Nguyễn Bặc bị bắt; Phạm Hạp rút chạy rồi bị bắt.
-* **Hầu Nhân Bảo** *(Boss Chương 10)*: Tri Ung Châu, người dâng kế đánh Đại Cồ Việt; bị dụ bằng kế trá hàng rồi bị chém. **Tôn Toàn Hưng** là phó tướng cánh bộ (rút lui).
-* **Lưu Trừng, Trần Khâm Tộ** *(Boss Chương 11)*: Lưu Trừng chỉ huy cánh thủy Bạch Đằng, Trần Khâm Tộ cánh bộ ở Tây Kết; cả hai rút chạy. **Quách Quân Biện, Triệu Phụng Huân** bị bắt sống đưa về Hoa Lư.
-* **Bế Mi Thuế** *(Boss Chương 12)*: Vua Chiêm Thành, bị chém tại trận năm 982.
+* **Phạm Phòng Át** *(Boss Chương 2)*: xem trên; hàng khi HP về `0`.
+* **Đỗ Cảnh Thạc (Đỗ Cảnh Công)** *(Boss Chương 3)*: Sứ quân Đỗ Động Giang (gặp lại từ Phần I); rút lui khi HP về `0` vì Toàn thư không chép rõ kết cục.
+* **Ngô Nhật Khánh (Ngô Lãm Công)** *(Boss Chương 4)*: Sứ quân Đường Lâm, cháu Ngô Quyền; hàng Đinh Bộ Lĩnh.
+* **Kiều Công Hãn (Kiều Tam Chế), Lý Khuê (Lý Lãng Công)** *(Boss Chương 5)*: Sứ quân Phong Châu và Siêu Loại; rút lui khi HP về `0`.
 
-* **Trục Support Phần II:** *Quân sư ↔ Lê Hoàn*, *Trần Lãm ↔ Đinh Bộ Lĩnh*, *Đinh Bộ Lĩnh ↔ Đinh Liễn*, *Đinh Bộ Lĩnh ↔ Lê Hoàn*, *Nguyễn Bặc ↔ Phạm Hạp*, *Lê Hoàn ↔ Phạm Cự Lạng*.
-* **Ghi chú lịch sử Phần II:** Toàn thư không chép trận đánh nào trong những năm 968–978, nên Ch.6 là buổi diễn tập mười đạo quân (năm 974), không phải trận có thật. Trục *Lê Hoàn ↔ Dương Vân Nga* cũ đã bỏ vì Thái hậu không ra trận; cuộc trò chuyện giữa hai người năm 979–980 nay là hội thoại chương ở Ch.8–9, dựa trên lời Thái hậu và Lê Hoàn mà Toàn thư chép. Xem `docs/design/history-notes/part-2-dinh-tien-le.md`.
+* **Trục Support Phần II:** *Trần Lãm ↔ Đinh Bộ Lĩnh*, *Đinh Bộ Lĩnh ↔ Đinh Liễn*, *Đinh Bộ Lĩnh ↔ Lê Hoàn*.
+* **Ghi chú lịch sử Phần II:** Phần dừng ở lễ lên ngôi năm 968. Cái chết của Đinh Tiên Hoàng năm 979 thuộc Phần III, kể qua lời nhân vật, không chơi được. Xem `docs/design/history-notes/part-2-dinh-tien-le.md`.
 
-### 4.3. Phần III: Nhà Lý
+### 4.3. Phần III: Lê Hoàn
+
+*Nhóm nhân vật phe ta*
+
+* **Lê Hoàn (Lê Đại Hành)** *(Nhân vật chính — Lord, Đao & Thủy bộ)* *(Chương 1–7)*: **Thập đạo gánh sơn hà** — Tăng công/thủ khi *Lương thảo* hoặc *Sĩ khí* toàn quân ở mức trung bình/thấp. Thăng cấp: *Tướng coi nghìn quân* (Phần II) → *Thập đạo tướng quân* → *Hoàng đế Tiền Lê* (sau Chương 3).
+* **Nguyễn Bặc** *(Wall)* *(Phe ta Chương 1–2; đối thủ Chương 3)*: Định quốc công năm 971; bắt và xử Đỗ Thích năm 979; cùng Đinh Điền, Phạm Hạp khởi binh chống Lê Hoàn, bị bắt và chém.
+* **Phạm Hạp** *(Wall — Trường giáo & Trấn thủ)* *(Phe ta Chương 1–2; đối thủ Chương 3)*: **Vách đá Hoa Lư** — Tăng phòng thủ trên núi đá/đầm lầy. Vệ úy nhà Đinh; năm 979 khởi binh cùng Nguyễn Bặc, chạy về hương Cát Lợi (Bắc Giang) và bị bắt sống.
+* **Phạm Cự Lạng** *(Vanguard / Support — Phủ việt & Cận vệ)* *(Chương 4–7)*: **Nghĩa lớn trước danh phận** — Tăng sát thương/phòng thủ khi bảo vệ chủ tướng hoặc giữ cửa ngõ. Đại tướng quân năm 980, cùng các tướng xin tôn Lê Hoàn lên ngôi. *Sử không chép ông ở trận đánh Chiêm năm 982; có mặt Ch.7 là suy diễn.*
+* **Quân thập đạo** *(nhân vật không định danh, không có Support)*: Lính thường của mười đạo quân, dùng để xoay tua từ Chương 1.
+
+*Nhân vật không ra trận* (chỉ xuất hiện trong hội thoại chương)
+
+* **Đinh Tiên Hoàng, Đinh Liễn** *(Chương 1)*: Đứng xem buổi diễn tập; bị Đỗ Thích giết mùa đông năm 979 (kể, không chơi được).
+* **Dương Thái hậu** *(Chương 2–4)*: Mẹ Vệ Vương Đinh Toàn, được tôn Hoàng thái hậu năm 979; năm 980 lấy áo long cổn khoác cho Lê Hoàn. Toàn thư chỉ gọi là *Dương Thị / Thái hậu*; tên **Dương Vân Nga** là theo truyền thống dân gian. Hiệu ứng toàn trận Ch.4: *Áo long cổn* (+*Sĩ khí*).
+* **Vệ Vương Đinh Toàn** *(Chương 2–3)*: Vua 6 tuổi, là mục tiêu cần bảo vệ trong Ch.2.
+* **Đinh Điền** *(Chương 2)*: Ngoại giáp, cùng Nguyễn Bặc và Lê Hoàn rước Vệ Vương lên ngôi; đối thủ ở Ch.3.
+
+*Đối thủ và boss*
+
+* **Đỗ Thích** *(Boss Chương 2)*: Chi hậu nội nhân, giết Đinh Tiên Hoàng và Đinh Liễn; phải bắt sống.
+* **Đinh Điền, Nguyễn Bặc, Phạm Hạp** *(Boss Chương 3)*: Đinh Điền tử trận; Nguyễn Bặc bị bắt; Phạm Hạp rút chạy rồi bị bắt.
+* **Ngô Nhật Khánh** *(sự kiện Chương 3)*: Năm 979 dẫn thuyền Chiêm Thành vào đánh Hoa Lư, gặp bão đắm thuyền mà chết.
+* **Hầu Nhân Bảo** *(Boss Chương 5)*: Tri Ung Châu, bị dụ bằng kế trá hàng rồi bị chém. **Tôn Toàn Hưng** là phó tướng (rút lui).
+* **Lưu Trừng, Trần Khâm Tộ** *(Boss Chương 6)*: cả hai rút chạy. **Quách Quân Biện, Triệu Phụng Huân** bị bắt sống đưa về Hoa Lư.
+* **Bế Mi Thuế** *(Boss Chương 7)*: Vua Chiêm Thành, bị chém tại trận năm 982.
+
+* **Trục Support Phần III:** *Nguyễn Bặc ↔ Phạm Hạp*, *Lê Hoàn ↔ Phạm Cự Lạng*.
+* **Ghi chú lịch sử Phần III:** Toàn thư không chép trận đánh nào trong những năm 968–978, nên Ch.1 là buổi diễn tập mười đạo quân (năm 974), không phải trận có thật. Các trận dẹp loạn trong những năm Lê Hoàn làm vua (983–1005) có thể thêm sau khi đối chiếu Toàn thư. Xem `docs/design/history-notes/part-2-dinh-tien-le.md`.
+
+### 4.4. Phần IV: Nhà Lý
 
 *Nhóm nhân vật phe ta*
 
@@ -219,10 +231,10 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
 * **Tô Giám** *(Boss Chương 8)*: Tri châu Ung, cố thủ hơn 40 ngày rồi tự thiêu; không thể bị hạ bằng giao chiến.
 * **Quách Quỳ, Triệu Tiết** *(Boss Chương 10–11)*: Chiêu thảo sứ và phó; rút lui khi HP về `0`. **Triệu Tiết** trở lại ở Ch.12.
 
-* **Trục Support Phần III:** *Quân sư ↔ Lý Thường Kiệt*, *Lý Công Uẩn ↔ Lê Phụng Hiểu*, *Lý Phật Mã ↔ Lê Phụng Hiểu*, *Lý Thánh Tông ↔ Lý Thường Kiệt*, *Lý Thường Kiệt ↔ Tông Đản*.
+* **Trục Support Phần IV:** *Lý Công Uẩn ↔ Lê Phụng Hiểu*, *Lý Phật Mã ↔ Lê Phụng Hiểu*, *Lý Thánh Tông ↔ Lý Thường Kiệt*, *Lý Thường Kiệt ↔ Tông Đản*.
 * **Ghi chú lịch sử Phần III:** Đã bỏ khỏi đội hình *Hoàng Kim Mãn, Lưu Kỷ* (Toàn thư không chép) và *Lê Văn Thịnh* (không đánh trận). Ỷ Lan, Đào Cam Mộc không ra trận. Toàn thư chép trận Như Nguyệt vào năm Bính Thìn (1076); sử liệu khác ghi 1077. Bài *Nam quốc sơn hà* được Toàn thư ghi là “người đời truyền rằng”. Xem `docs/design/history-notes/part-3-ly.md`.
 
-### 4.4. Phần IV: Nhà Trần
+### 4.5. Phần V: Nhà Trần
 
 *Nhóm nhân vật phe ta*
 
@@ -261,10 +273,10 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
 * **Phàn Tiếp, Tích Lệ Cơ** *(Boss Chương 11)*: Bị bắt ở Bạch Đằng (Toàn thư chép “Tích Lệ Cơ Ngọc”; chú thích bản dịch cho rằng chữ “Ngọc” chép lầm từ “Vương”).
 * **A Thai, Áo Lỗ Xích** *(Boss Chương 12)*: Cùng Thoát Hoan chạy về Tư Minh năm 1288. Toàn thư có chỗ chép Nguyễn Khoái bắt sống Áo Lỗ Xích ở Bạch Đằng, nhưng chú thích bản dịch ghi ông thực ra trốn thoát; game theo chú thích.
 
-* **Trục Support Phần IV:** *Quân sư ↔ Trần Quốc Tuấn*, *Trần Thái Tông ↔ Trần Thủ Độ*, *Trần Quốc Tuấn ↔ Yết Kiêu*, *Trần Nhật Duật ↔ Trần Quang Khải*, *Trần Quốc Toản ↔ Trần Quang Khải*, *Trần Quốc Tuấn ↔ Trần Khánh Dư*, *Trần Quốc Tuấn ↔ Phạm Ngũ Lão*.
+* **Trục Support Phần V:** *Trần Thái Tông ↔ Trần Thủ Độ*, *Trần Quốc Tuấn ↔ Yết Kiêu*, *Trần Nhật Duật ↔ Trần Quang Khải*, *Trần Quốc Toản ↔ Trần Quang Khải*, *Trần Quốc Tuấn ↔ Trần Khánh Dư*, *Trần Quốc Tuấn ↔ Phạm Ngũ Lão*.
 * **Ghi chú lịch sử Phần IV:** 12 chương nay gắn với từng trận có năm trong Toàn thư: 1258 (Ch.1–3), 1284–1285 (Ch.4–9), 1287–1288 (Ch.10–12). Trần Thủ Độ mất năm 1264 nên chỉ có mặt năm 1258. Xem `docs/design/history-notes/part-4-tran.md`.
 
-### 4.5. Phần V: Nhà Hồ
+### 4.6. Phần VI: Nhà Hồ
 
 *Nhóm nhân vật phe ta*
 
@@ -301,10 +313,10 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
 * **Thái Phúc, Trần Tuấn** *(Boss phụ Chương 8)*.
 * **Nguyễn Đại** *(Boss Chương 12)*: Từng thờ họ Hồ, phản lại, dẫn quân Minh vào Kỳ La.
 
-* **Trục Support Phần V:** *Quân sư ↔ Hồ Quý Ly*, *Hồ Quý Ly ↔ Hồ Nguyên Trừng*, *Hồ Nguyên Trừng ↔ Hồ Vấn*, *Hồ Xạ ↔ Trần Đĩnh*, *Hồ Quý Ly ↔ Hồ Hán Thương*.
+* **Trục Support Phần VI:** *Hồ Quý Ly ↔ Hồ Nguyên Trừng*, *Hồ Nguyên Trừng ↔ Hồ Vấn*, *Hồ Xạ ↔ Trần Đĩnh*, *Hồ Quý Ly ↔ Hồ Hán Thương*.
 * **Ghi chú lịch sử Phần V:** Các nhân vật đại diện cũ (*Công binh trưởng, Chỉ huy tiền tuyến, Quan văn cải cách viên, Tướng trấn giữ cửa ải*) đã thay bằng người thật Toàn thư chép. Giai đoạn 1 gắn với các chiến dịch đánh Chiêm 1400–1403. Xem `docs/design/history-notes/part-5-ho.md`.
 
-### 4.6. Phần VI: Nhà Hậu Lê (Khởi nghĩa Lam Sơn)
+### 4.7. Phần VII: Nhà Hậu Lê (Khởi nghĩa Lam Sơn)
 
 * **Lê Lợi** *(Lord — Kiếm & Chỉ huy)*: **Ngọn cờ Lam Sơn** — Hạ địch hoặc chiếm mục tiêu tăng *Sĩ khí* cho đồng minh cấp thấp hơn trong phạm vi `2` ô; khi *Sĩ khí* toàn quân `< 30`, giảm một nửa mức sụt *Sĩ khí* trong lượt. Thăng cấp: *Bình Định Vương* → *Lê Thái Tổ*.
 * **Nguyễn Trãi** *(Tactician / Support — Mưu lược & Tâm công)* *(Chương 4–12; năm ông về với Lê Lợi các sách chép khác nhau)*: **Tâm công** — Thay vì tấn công, có thể *Chiêu dụ* một đơn vị/thành địch đứng kề: giảm *Sĩ khí* phe địch và có tỉ lệ khiến đơn vị thường rời trận; tăng *Hit* cho đồng minh lân cận và phát hiện phục kích trong phạm vi `3` ô.
@@ -315,7 +327,7 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
 * **Trần Nguyên Hãn** *(Siege / Ranged — Công thành & Thủy bộ)*: **Hạ thành không đổ máu** — Tăng sát thương lên công sự/tường thành; giảm tiêu hao *Độ bền* khi đánh công sự nếu đã có đồng minh vây kín cổng.
 * **Nguyễn Chích** *(Tactician / Flanker — Trinh sát & Mở đường)* *(Xoay tua cùng Nguyễn Trãi ở giai đoạn 2)*: **Kế vào Nghệ An** — Tiết lộ một phần bản đồ bị sương mù che, giảm phạt *Lương thảo* khi hành quân đường dài.
 * **Nghĩa sĩ Lam Sơn** *(Support / Flanker — nhân vật không định danh, không có Support)*: **Gốc rễ lòng dân** — Tăng thu thập *Lương thảo*/vật phẩm trên bản đồ và tăng *Sĩ khí* gần làng mạc/dân cư.
-* **Trục Support Phần VI:** *Quân sư ↔ Lê Lợi*, *Lê Lợi ↔ Nguyễn Trãi*, *Lê Lợi ↔ Lê Lai*, *Lê Sát ↔ Lưu Nhân Chú*, *Trần Nguyên Hãn ↔ Nguyễn Trãi*, *Lê Lợi ↔ Lê Lễ*.
+* **Trục Support Phần VII:** *Lê Lợi ↔ Nguyễn Trãi*, *Lê Lợi ↔ Lê Lai*, *Lê Sát ↔ Lưu Nhân Chú*, *Trần Nguyên Hãn ↔ Nguyễn Trãi*, *Lê Lợi ↔ Lê Lễ*.
 
 *Đối thủ và boss*
 
@@ -330,7 +342,7 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
 * **Liễu Thăng, Lương Minh** *(Boss Chương 11)*: Bị chém ở Mã Yên. **Thôi Tụ, Hoàng Phúc** bị bắt ở Xương Giang.
 * **Mộc Thạnh** *(Boss Chương 12)*: Vỡ trận ở Lê Hoa khi thấy ấn tín của Liễu Thăng.
 
-### 4.7. Phần VII: Nhà Tây Sơn
+### 4.8. Phần VIII: Nhà Tây Sơn
 
 *Nhóm nhân vật phe ta*
 
@@ -367,12 +379,12 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
 * **Sầm Nghi Đống** *(Boss Chương 12)*: Tri phủ Điền Châu, thắt cổ chết khi trại Khương Thượng vỡ (gò Đống Đa theo *Cương mục*).
 * **Tôn Sĩ Nghị** *(Boss Chương 12, không thể bị hạ, bỏ chạy qua cầu phao)*: Tổng đốc Lưỡng Quảng, chỉ huy toàn quân Thanh.
 
-* **Trục Support Phần VII:** *Quân sư ↔ Nguyễn Huệ*, *Nguyễn Huệ ↔ Nguyễn Nhạc*, *Nguyễn Huệ ↔ Nguyễn Lữ*, *Nguyễn Huệ ↔ Võ Văn Nhậm*, *Nguyễn Huệ ↔ Ngô Thì Nhậm*, *Ngô Văn Sở ↔ Phan Văn Lân*.
+* **Trục Support Phần VIII:** *Nguyễn Huệ ↔ Nguyễn Nhạc*, *Nguyễn Huệ ↔ Nguyễn Lữ*, *Nguyễn Huệ ↔ Võ Văn Nhậm*, *Nguyễn Huệ ↔ Ngô Thì Nhậm*, *Ngô Văn Sở ↔ Phan Văn Lân*.
 * **Ghi chú lịch sử Phần VII:** Bùi Thị Xuân, Trần Quang Diệu và Võ Văn Dũng đã rút khỏi đội hình vì sử không chép họ ở các trận 1771–1789; “Thủy tướng Tây Sơn” thay bằng **Nguyễn Lữ**. Quân voi ở Ngọc Hồi – Đống Đa theo *Hoàng Lê nhất thống chí*: Quang Trung cưỡi voi đốc chiến ở Ngọc Hồi, quân voi của đô đốc Bảo đến từ Đại Áng. Đối chiếu ở `history-notes/part-7-tay-son.md`.
 
-## 5. Chi tiết 84 chương (7 phần × 12 chương) & hệ thống nhiệm vụ
+## 5. Chi tiết các chương theo từng phần & hệ thống nhiệm vụ
 
-### 5.1. Phần I: Nhà Ngô (12 Chương)
+### 5.1. Phần I: Ngô Quyền
 
 #### Giai đoạn 1 — Tập hợp & Hạ thành Đại La (Chương 1–4)
 
@@ -386,7 +398,7 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
   * *Thử thách:* Hoàn thành trong `<= 8` lượt và giữ *Sĩ khí* `>= 65`.
 * **Luồng sự kiện & Nhịp lượt:** Lượt 1–2 mở đường qua chốt tiền tiêu; Lượt 3–4 xuất hiện toán quân viện trợ nhỏ từ sườn đồi; hạ chỉ huy kết thúc màn.
 * **Gợi ý xoay tua & Tài nguyên:** Ưu tiên *Vanguard* và *Flanker* mở đường nhanh; tránh dồn toàn bộ đòn đánh nặng vào một vũ khí duy nhất ngay đầu trận.
-* **Ghi chú hội thoại / Support:** Hội thoại mở đầu giữa **Ngô Quyền**, **Dương Tam Kha** và quân sư về việc đòi nợ máu cho Dương Đình Nghệ. Mở *Support C* Quân sư ↔ Ngô Quyền.
+* **Ghi chú hội thoại / Support:** Hội thoại mở đầu giữa **Ngô Quyền** và **Dương Tam Kha** về việc đòi nợ máu cho Dương Đình Nghệ.
 
 ##### Chương 2: Vượt đèo, phá chốt kiểm soát & Tập hợp nghĩa quân
 * **Bối cảnh & Thời điểm:** Trên đường ra Bắc, quân Hoan Châu của **Đinh Công Trứ** (quyền thứ sử Hoan Châu, nha tướng cũ của Dương Đình Nghệ) theo đường núi tới hội với Ngô Quyền. *Bản M4: Công Trứ đi trước cùng Ngô Quyền từ Chương 1; quân Hoan Châu tới ở lượt 2.*
@@ -410,7 +422,7 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
   * *Thử thách:* Không để *Sĩ khí* rơi xuống dưới `55`.
 * **Luồng sự kiện & Nhịp lượt:** Giao tranh giành bến ở nửa đầu bản đồ; Lượt 4 thuyền địch tiến vào luồng giữa sông; dứt điểm chỉ huy để mở đường tiến thẳng về Đại La.
 * **Gợi ý xoay tua & Tài nguyên:** Thủy tướng ven sông và Nghĩa binh Ái Châu là đơn vị xoay tua; dùng thủy tướng để dẫn dụ, nghĩa binh để giữ bến.
-* **Ghi chú hội thoại / Support:** Quân sư quan sát cách quân thủy đọc dòng chảy, chuẩn bị cho Bạch Đằng.
+* **Ghi chú hội thoại / Support:** Ngô Quyền quan sát cách quân thủy đọc dòng chảy, chuẩn bị cho Bạch Đằng.
 
 ##### Chương 4: Công hạ thành Đại La & Bước ngoặt làm chủ trung tâm
 * **Bối cảnh & Thời điểm:** Đánh vào Đại La, nơi Kiều Công Tiễn cố thủ chờ viện binh Nam Hán. Ngô Quyền giết được Công Tiễn trước khi hạm đội Hoằng Tháo kịp tới, khiến địch mất nội ứng.
@@ -436,7 +448,7 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
   * *Thử thách:* Không để bất kỳ cụm cọc trọng yếu nào bị phá hủy.
 * **Luồng sự kiện & Nhịp lượt:** Lượt 1–4 triển khai đội hình và dựng cọc; Lượt 5–6 toán thuyền do thám địch tiến vào vùng cửa sông; xử lý gọn gàng trước bình minh.
 * **Gợi ý xoay tua & Tài nguyên:** Ưu tiên đơn vị cơ động nhanh và trinh sát; giữ *Sĩ khí* ổn định để chuẩn bị cho trận lớn.
-* **Ghi chú hội thoại / Support:** Mở *Support B* Quân sư ↔ Ngô Quyền (tính giờ triều cho bãi cọc).
+* **Ghi chú hội thoại / Support:** Ngô Quyền cùng các thủy tướng tính giờ triều cho bãi cọc.
 
 ##### Chương 6: Đại thắng Bạch Đằng — Thủy triều, bãi cọc & Hạm đội xâm lược
 * **Bối cảnh & Thời điểm:** Cuối năm 938, Lưu Hoằng Tháo (con vua Nam Hán) đem chiến thuyền theo sông Bạch Đằng vào. Ngô Quyền cho đóng cọc lớn vạt nhọn bịt sắt ở cửa sông, dùng thuyền nhẹ khiêu chiến lúc triều lên rồi giả thua dụ địch vào bãi cọc; triều rút, thuyền địch mắc cọc lật úp, Hoằng Tháo bị giết.
@@ -448,7 +460,7 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
   * *Thử thách:* Giữ *Sĩ khí* toàn quân `>= 75` khi kết thúc trận.
 * **Luồng sự kiện & Nhịp lượt:** Giai đoạn đầu thuyền nhẹ nhử địch tiến sâu; giữa trận thủy triều đổi chiều làm lộ cọc và bẻ gãy đội hình địch; cuối trận tổng lực hạ chủ tướng.
 * **Gợi ý xoay tua & Tài nguyên:** Kết hợp thuyền nhẹ cơ động, đơn vị tầm xa/hỏa công và lực lượng giữ bến; chú ý nhịp lượt đổi thủy triều.
-* **Ghi chú hội thoại / Support:** Cao trào của Giai đoạn 2: **Ngô Quyền**, **Dương Tam Kha**, **Đinh Công Trứ** và quân sư cùng chứng kiến thủy triều rút.
+* **Ghi chú hội thoại / Support:** Cao trào của Giai đoạn 2: **Ngô Quyền**, **Dương Tam Kha** và **Đinh Công Trứ** cùng chứng kiến thủy triều rút.
 
 ##### Chương 7: Dẹp dư đảng & Củng cố bờ cõi sau chiến thắng
 * **Bối cảnh & Thời điểm:** Sau đại thắng Bạch Đằng, tàn quân và các thế lực quấy nhiễu còn sót lại gây rối ở vùng ven sông/biên giới.
@@ -472,13 +484,13 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
   * *Thử thách:* Đạt mức *Sĩ khí* `>= 80` vào cuối màn.
 * **Luồng sự kiện & Nhịp lượt:** Mở màn bằng lễ/thế trận củng cố thành lũy; giữa trận xuất hiện đợt tập kích thăm dò; giữ vững thành trì kết thúc Giai đoạn 2.
 * **Gợi ý xoay tua & Tài nguyên:** Tận dụng lợi thế phòng thủ của thành cổ và xoay tua các tướng giữ chốt.
-* **Ghi chú hội thoại / Support:** Mở *Support A* Ngô Quyền ↔ Đinh Công Trứ (ông về lại Hoan Châu, rời đội hình sau chương này), *Support B* Ngô Quyền ↔ Dương Tam Kha (lời gửi gắm) và *Support A* Quân sư ↔ Ngô Quyền (đặt tên *Sơn Hà Lục*).
+* **Ghi chú hội thoại / Support:** Mở *Support A* Ngô Quyền ↔ Đinh Công Trứ (ông về lại Hoan Châu, rời đội hình sau chương này), *Support B* Ngô Quyền ↔ Dương Tam Kha (lời gửi gắm).
 
 #### Giai đoạn 3 — Biến cố Cổ Loa & Khởi đầu phân tranh (Chương 9–12)
 
 ##### Chương 9: Ngô Vương băng hà — Bình Vương cướp ngôi
 * **Bối cảnh & Thời điểm:** Năm 944, Ngô Quyền mất, di chúc giao Dương Tam Kha giúp con. Tam Kha cướp ngôi, xưng Bình Vương, nhận con thứ Ngô Xương Văn làm con nuôi; con trưởng Ngô Xương Ngập phải bỏ chạy.
-* **Bản đồ & Cơ chế đặc thù:** Loa Thành ban đêm, nhiều cổng và hành lang; quân của Tam Kha chiếm dần các cổng theo lượt. Nhóm ta chỉ có **Ngô Xương Ngập**, quân sư và vài nghĩa binh.
+* **Bản đồ & Cơ chế đặc thù:** Loa Thành ban đêm, nhiều cổng và hành lang; quân của Tam Kha chiếm dần các cổng theo lượt. Nhóm ta chỉ có **Ngô Xương Ngập** và vài nghĩa binh.
 * **Hệ thống nhiệm vụ:**
   * *Chính:* Hộ tống **Ngô Xương Ngập** ra khỏi Loa Thành tới bến sông phía Đông trước khi các cổng bị khóa.
   * *Phụ:* Không để mục tiêu dân sự/cận thần bị hạ gục.
@@ -510,7 +522,7 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
   * *Thử thách:* Hoàn thành trong `<= 10` lượt.
 * **Luồng sự kiện & Nhịp lượt:** Lượt 1 hội thoại ở Từ Liêm, **Dương Cát Lợi** và **Đỗ Cảnh Thạc** đổi sang phe ta; Lượt 3–6 hành quân về; Lượt 7 Tam Kha phát hiện và đóng cổng; bắt Tam Kha kết thúc màn.
 * **Gợi ý xoay tua & Tài nguyên:** Đây là lần đầu dùng **Ngô Xương Văn**, **Dương Cát Lợi** và **Đỗ Cảnh Thạc** ở phe ta.
-* **Ghi chú hội thoại / Support:** Lê Văn Hưu chê Xương Văn tha Tam Kha là “lầm to”; Ngô Sĩ Liên lại khen là nhân. Quân sư ghi cả hai lời vào *Sơn Hà Lục*.
+* **Ghi chú hội thoại / Support:** Lê Văn Hưu chê Xương Văn tha Tam Kha là “lầm to”; Ngô Sĩ Liên lại khen là nhân. *Sơn Hà Lục* ghi cả hai lời.
 
 ##### Chương 12: Hoa Lư không hạ — Khúc vĩ thanh triều Ngô
 * **Bối cảnh & Thời điểm:** Năm 951, hai vương Ngô Xương Văn và Ngô Xương Ngập cùng trị vì, đem quân đánh **Đinh Bộ Lĩnh** ở Hoa Lư vì không chịu thần phục. Bộ Lĩnh đưa con là Đinh Liễn làm con tin; hai vương treo Liễn trên ngọn sào ép hàng, Bộ Lĩnh vẫn sai bắn. Đánh hơn một tháng không được, hai vương rút quân. Phần kết: Xương Ngập mất (954); năm 965 Xương Văn trúng tên phục binh ở thôn Đường, Nguyễn mà chết; các hào trưởng nổi lên thành 12 sứ quân.
@@ -522,11 +534,11 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
   * *Thử thách:* Thắng với *Sĩ khí* `>= 70` và không mất đơn vị chủ chốt nào.
 * **Luồng sự kiện & Nhịp lượt:** Lượt 1–4 áp sát; Lượt 5 cảnh ngọn sào; Lượt 6–12 cầm cự trước tay nỏ và đợt đánh ra của quân Hoa Lư; Lượt 13 lệnh rút quân. Sau trận là đoạn kết kể năm 954 và 965.
 * **Gợi ý xoay tua & Tài nguyên:** Màn này không thể “thắng” theo nghĩa hạ thành, vì sử chép hai vương rút về. Thử thách là rút quân gọn gàng.
-* **Ghi chú hội thoại / Support:** Dư âm: quân sư ghi rằng đứa trẻ trên ngọn sào và người cha bắn tên ấy về sau sẽ dựng nên Đại Cồ Việt. Nối sang Phần II.
+* **Ghi chú hội thoại / Support:** Dư âm: *Sơn Hà Lục* ghi rằng đứa trẻ trên ngọn sào và người cha bắn tên ấy về sau sẽ dựng nên Đại Cồ Việt. Nối sang Phần II.
 
-### 5.2. Phần II: Nhà Đinh – Tiền Lê (12 Chương)
+### 5.2. Phần II: Đinh Bộ Lĩnh
 
-#### Giai đoạn 1 — Cờ lau & Dẹp 12 sứ quân (Chương 1–4)
+#### Cờ lau & Dẹp sứ quân (Chương 1–5)
 
 ##### Chương 1: Cờ lau Đào Áo — Cầu gãy Đàm Gia Nương Loan
 * **Bối cảnh & Thời điểm:** Thuở nhỏ, Đinh Bộ Lĩnh mồ côi cha, cùng trẻ chăn trâu cầm hoa lau làm cờ rước, đánh trẻ các thôn khác. Phụ lão các sách đem con em theo, lập cậu làm trưởng ở sách Đào Áo. Người chú giữ sách Bông đem quân chống lại.
@@ -574,9 +586,7 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
   * *Thử thách:* Giữ *Sĩ khí* toàn quân `>= 75`.
 * **Luồng sự kiện & Nhịp lượt:** Giai đoạn 1 vượt lũy ngoài; Giai đoạn 2 Nhật Khánh phản kích bằng quân làng; Giai đoạn 3 ông hàng.
 * **Gợi ý xoay tua & Tài nguyên:** Phối hợp **Đinh Liễn** (tiên phong) và **Lê Hoàn** (giữ sườn).
-* **Ghi chú hội thoại / Support:** Kết chương, Nhật Khánh “bề ngoài cười nói như không” (Toàn thư). Đây là mầm của biến cố năm 979 ở Ch.8.
-
-#### Giai đoạn 2 — Dựng Đại Cồ Việt & Biến cố Hoa Lư (Chương 5–8)
+* **Ghi chú hội thoại / Support:** Kết chương, Nhật Khánh “bề ngoài cười nói như không” (Toàn thư). Đây là mầm của biến cố năm 979 ở Phần III.
 
 ##### Chương 5: Một phen cất quân — Lập nước ở Hoa Lư
 * **Bối cảnh & Thời điểm:** Năm 968, Đinh Bộ Lĩnh dẹp nốt các sứ quân, trong đó có **Kiều Công Hãn** (Phong Châu) và **Lý Khuê** (Siêu Loại), rồi lên ngôi, đặt quốc hiệu Đại Cồ Việt, đóng đô ở Hoa Lư.
@@ -584,25 +594,29 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
 * **Hệ thống nhiệm vụ:**
   * *Chính:* Buộc cả **Kiều Công Hãn** và **Lý Khuê** rút lui (HP về `0`).
   * *Phụ:* Chiếm 3 chốt tiếp tế trước Lượt 8.
-  * *Nhân vật/Support:* Mở *Support C* Quân sư ↔ Lê Hoàn.
+  * *Nhân vật/Support:* Mở *Support B* Đinh Bộ Lĩnh ↔ Lê Hoàn và *Support B* Đinh Bộ Lĩnh ↔ Đinh Liễn.
   * *Thử thách:* Thắng trong `<= 12` lượt.
 * **Luồng sự kiện & Nhịp lượt:** Hai boss hành động độc lập; khi một cánh thắng, cánh đó được tiếp viện sang cánh kia. Kết chương là lễ lên ngôi ở Hoa Lư (cảnh hội thoại).
 * **Gợi ý xoay tua & Tài nguyên:** Chia đội theo binh chủng; giữ dự bị cho cánh yếu.
 * **Ghi chú hội thoại / Support:** Toàn thư không chép từng trận với từng sứ quân, chỉ chép “một phen cất quân là dẹp yên”. Vì thế chương này không có chi tiết riêng về kết cục của hai sứ quân.
 
-##### Chương 6: Mười đạo quân — Diễn tập dưới chân Hoa Lư
+### 5.3. Phần III: Lê Hoàn
+
+#### Mười đạo quân & Biến cố Hoa Lư (Chương 1–3)
+
+##### Chương 1: Mười đạo quân — Diễn tập dưới chân Hoa Lư
 * **Bối cảnh & Thời điểm:** Năm 971, Lê Hoàn làm Thập đạo tướng quân, Nguyễn Bặc làm Định quốc công. Mùa xuân năm 974, triều đình định quân mười đạo. Chương này là **buổi diễn tập**, không phải trận có thật: Toàn thư không chép trận đánh nào trong những năm 968–978.
 * **Bản đồ & Cơ chế đặc thù:** Núi đá vôi, khe hẹp và cửa ngõ Hoa Lư. Hai phe đều là quân ta, binh khí gỗ: đơn vị về `0` HP chỉ bị loại khỏi màn, không mất *Độ bền vũ khí*.
 * **Hệ thống nhiệm vụ:**
   * *Chính:* Phe **Lê Hoàn** chiếm cửa ngõ do phe **Phạm Hạp** giữ trong `10` lượt.
   * *Phụ:* Không đơn vị nào của ta bị loại.
-  * *Nhân vật/Support:* Mở *Support B* Đinh Bộ Lĩnh ↔ Lê Hoàn, *Support C* Nguyễn Bặc ↔ Phạm Hạp, *Support B* Đinh Bộ Lĩnh ↔ Đinh Liễn.
+  * *Nhân vật/Support:* Mở *Support C* Nguyễn Bặc ↔ Phạm Hạp.
   * *Thử thách:* Dùng đủ cả ba binh chủng mới của *Quân thập đạo*.
 * **Luồng sự kiện & Nhịp lượt:** Chương hướng dẫn cách xoay tua đội hình lớn. Đinh Tiên Hoàng và Đinh Liễn đứng xem trên gò, không tham chiến.
 * **Gợi ý xoay tua & Tài nguyên:** Giới thiệu *Quân thập đạo* làm đơn vị xoay tua.
 * **Ghi chú hội thoại / Support:** Năm 972 Đinh Liễn đi sứ Tống, năm 973 nhà Tống phong vương cho cha con họ Đinh. Hội thoại cuối chương nhắc việc năm 978 Tiên Hoàng lập con nhỏ Hạng Lang làm thái tử.
 
-##### Chương 7: Đêm máu ở Hoa Lư — Truy bắt Đỗ Thích
+##### Chương 2: Đêm máu ở Hoa Lư — Truy bắt Đỗ Thích
 * **Bối cảnh & Thời điểm:** Mùa xuân năm 979, Đinh Liễn sai người giết thái tử Hạng Lang. Mùa đông, Chi hậu nội nhân **Đỗ Thích** giết Đinh Tiên Hoàng và Đinh Liễn khi vua say rượu nằm trong sân cung. Lệnh lùng bắt rất gấp; Đỗ Thích núp trong máng nước của cung ba ngày, bị cung nữ trông thấy. **Nguyễn Bặc** bắt và xử tội. Nguyễn Bặc, Đinh Điền và Lê Hoàn rước Vệ Vương Đinh Toàn (6 tuổi) lên ngôi.
 * **Bản đồ & Cơ chế đặc thù:** Cung thành Hoa Lư ban đêm, hành lang, cổng và máng nước; *Sương mù chiến trường* che phần lớn bản đồ.
 * **Hệ thống nhiệm vụ:**
@@ -611,24 +625,24 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
   * *Nhân vật/Support:* Đơn vị bắt được Đỗ Thích phải là **Nguyễn Bặc**. Mở *Support B* Nguyễn Bặc ↔ Phạm Hạp.
   * *Thử thách:* Giữ *Sĩ khí* trên mức cảnh báo.
 * **Luồng sự kiện & Nhịp lượt:** Màn mở bằng cảnh vua và Nam Việt Vương bị hại (không chơi được); Lượt 1–8 lục soát; Lượt 9 mưa xuống; kết chương là lễ rước Vệ Vương.
-* **Gợi ý xoay tua & Tài nguyên:** Từ chương này Đinh Bộ Lĩnh và Đinh Liễn rời đội hình.
+* **Gợi ý xoay tua & Tài nguyên:** Vệ Vương là người cần bảo vệ; Lê Hoàn vẫn là nhân vật chính, gục là thua.
 * **Ghi chú hội thoại / Support:** Dương Thái hậu xuất hiện lần đầu. Lời sấm năm 974 “Đỗ Thích thí Đinh Đinh” được kể như lời đồn trong cung, ghi rõ là **sấm truyền**.
 
-##### Chương 8: Tây Đô và ngọn lửa trên sông
+##### Chương 3: Tây Đô và ngọn lửa trên sông
 * **Bối cảnh & Thời điểm:** Cuối năm 979, Lê Hoàn nhiếp chính, xưng Phó Vương. **Nguyễn Bặc, Đinh Điền, Phạm Hạp** ngờ Hoàn sẽ làm điều bất lợi cho vua nhỏ, chia hai đường thủy bộ tiến về kinh. Thái hậu lo sợ hỏi kế; Lê Hoàn đáp sẽ đảm đương. Hoàn đánh ở Tây Đô (Ái Châu); Điền, Bặc thua, đem quân thủy ra đánh; Hoàn nhân chiều gió phóng lửa đốt thuyền, chém Điền tại trận, bắt Bặc. Phạm Hạp chạy về hương Cát Lợi (Bắc Giang) và bị bắt sống. Cùng lúc, **Ngô Nhật Khánh** dẫn hơn nghìn thuyền Chiêm Thành theo cửa Đại Ác, Tiểu Khang định đánh Hoa Lư.
 * **Bản đồ & Cơ chế đặc thù:** Hai pha. Pha 1 trên bộ ở Tây Đô. Pha 2 trên sông, chiều gió đổi theo lượt; *Hỏa công* theo chiều gió gây sát thương lan sang thuyền kề. Ở rìa bản đồ, hạm đội Chiêm của Nhật Khánh xuất hiện ở Lượt 8 rồi bị bão đánh đắm ở Lượt 10 (sự kiện cố định, người chơi không cần đánh).
 * **Hệ thống nhiệm vụ:**
   * *Chính:* Pha 1: đẩy lui **Nguyễn Bặc** và **Đinh Điền** khỏi Tây Đô. Pha 2: hạ **Đinh Điền**, bắt **Nguyễn Bặc**; **Phạm Hạp** rút chạy khi HP về `0`.
   * *Phụ:* Đốt ít nhất 4 thuyền bằng một đợt *Hỏa công*.
-  * *Nhân vật/Support:* Trước trận mở hội thoại cuối giữa **Nguyễn Bặc** và **Phạm Hạp** (hai người là tướng địch). Mở *Support B* Quân sư ↔ Lê Hoàn sau trận.
+  * *Nhân vật/Support:* Trước trận mở hội thoại cuối giữa **Nguyễn Bặc** và **Phạm Hạp** (hai người là tướng địch).
   * *Thử thách:* Không mất đơn vị chủ chốt nào.
 * **Luồng sự kiện & Nhịp lượt:** Lượt 1–5 pha bộ; Lượt 6 chuyển sang sông; Lượt 8 hạm đội Chiêm xuất hiện, Lượt 10 bão nổi.
 * **Gợi ý xoay tua & Tài nguyên:** Dồn *Lương thảo* cho pha thủy; giữ đơn vị tầm xa cho *Hỏa công*.
 * **Ghi chú hội thoại / Support:** Sử thần Ngô Sĩ Liên cho rằng Nguyễn Bặc, Đinh Điền “khởi binh không phải làm loạn, mà là một lòng phù tá nhà Đinh”. *Sơn Hà Lục* chép cả lời ấy lẫn lời Lê Hoàn kể tội Bặc. Bão đánh đắm hạm đội Chiêm là chuyện Toàn thư chép, không phải công của quân ta.
 
-#### Giai đoạn 3 — Phá Tống bình Chiêm (Chương 9–12)
+#### Phá Tống bình Chiêm (Chương 4–7)
 
-##### Chương 9: Áo long cổn — Chuẩn bị đón giặc
+##### Chương 4: Áo long cổn — Chuẩn bị đón giặc
 * **Bối cảnh & Thời điểm:** Năm 980, Tri Ung Châu **Hầu Nhân Bảo** dâng kế đánh Đại Cồ Việt; nhà Tống sai Tôn Toàn Hưng, Hác Thủ Tuấn, Trần Khâm Tộ, Lưu Trừng và các tướng chia đường tiến sang. Thái hậu sai Lê Hoàn chọn người đi đánh; đại tướng quân **Phạm Cự Lạng** cùng các tướng xin tôn Thập đạo tướng quân làm Thiên tử, Thái hậu lấy áo long cổn khoác cho Lê Hoàn. Lê Hoàn sai sứ đưa thư giả danh Đinh Toàn xin phong để hoãn binh Tống.
 * **Bản đồ & Cơ chế đặc thù:** Màn dựng phòng tuyến có hạn lượt: đặt cọc trên sông, dựng chốt trên đường núi trước khi thám báo Tống tới. Không có tướng địch định danh, chỉ có toán thám báo.
 * **Hệ thống nhiệm vụ:**
@@ -640,31 +654,31 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
 * **Gợi ý xoay tua & Tài nguyên:** Đây là chương đầu Lê Hoàn làm vua (thăng cấp *Hoàng đế Tiền Lê*).
 * **Ghi chú hội thoại / Support:** Hội thoại chương giữa Lê Hoàn và Dương Thái hậu. Thông tin về thám báo là chi tiết gameplay, Toàn thư không chép.
 
-##### Chương 10: Lạng Sơn — Kế trá hàng
+##### Chương 5: Lạng Sơn — Kế trá hàng
 * **Bối cảnh & Thời điểm:** Mùa xuân năm 981, **Hầu Nhân Bảo** và Tôn Toàn Hưng tiến đến Lạng Sơn. Lê Hoàn tự làm tướng đi chặn, sai quân sĩ trá hàng để dụ Nhân Bảo rồi chém.
 * **Bản đồ & Cơ chế đặc thù:** Đèo núi Lạng Sơn, đường hẹp và thung lũng phục binh. Cơ chế *Trá hàng*: một đơn vị ta giương cờ hàng; nếu Hầu Nhân Bảo tiến tới nhận hàng, ông rơi vào vòng phục kích.
 * **Hệ thống nhiệm vụ:**
   * *Chính:* Dụ **Hầu Nhân Bảo** vào thung lũng và hạ ông.
   * *Phụ:* Đẩy lui phó tướng **Tôn Toàn Hưng** (rút lui khi HP về `0`).
-  * *Nhân vật/Support:* Cho **Phạm Cự Lạng** chặn ở điểm hẹp then chốt. Mở *Support A* Quân sư ↔ Lê Hoàn sau trận.
+  * *Nhân vật/Support:* Cho **Phạm Cự Lạng** chặn ở điểm hẹp then chốt. Mở *Support B* Lê Hoàn ↔ Phạm Cự Lạng sau trận.
   * *Thử thách:* Đơn vị trá hàng không bị hạ.
 * **Luồng sự kiện & Nhịp lượt:** Lượt 1–3 quân Tống đông áp sát; Lượt 4 dựng cờ hàng; Hầu Nhân Bảo tiến vào; phục binh khép lại.
 * **Gợi ý xoay tua & Tài nguyên:** Kết hợp *Wall* giữ đèo và *Ranged* trên sườn núi.
 * **Ghi chú hội thoại / Support:** Toàn thư không chép người trá hàng là ai, nên đó là đơn vị không định danh.
 
-##### Chương 11: Bạch Đằng và Tây Kết
+##### Chương 6: Bạch Đằng và Tây Kết
 * **Bối cảnh & Thời điểm:** Cùng năm 981, **Lưu Trừng** đem thủy quân vào sông Bạch Đằng, **Trần Khâm Tộ** đem quân đến Tây Kết. Quân thủy Tống thua; Khâm Tộ nghe tin thì rút, bị quân ta đuổi đánh, chết quá nửa; tướng **Quách Quân Biện, Triệu Phụng Huân** bị bắt đưa về Hoa Lư.
 * **Bản đồ & Cơ chế đặc thù:** Hai pha. Pha 1 trên sông Bạch Đằng với bãi cọc (lần thứ hai trong *Sơn Hà Lục*), thủy triều đổi theo lượt. Pha 2 đuổi đánh trên bộ ở Tây Kết.
 * **Hệ thống nhiệm vụ:**
   * *Chính:* Pha 1: đẩy lui **Lưu Trừng**. Pha 2: bắt sống **Quách Quân Biện** và **Triệu Phụng Huân**; **Trần Khâm Tộ** rút chạy khi HP về `0`.
   * *Phụ:* Đánh chìm ít nhất 3 thuyền Tống.
-  * *Nhân vật/Support:* Mở *Support B/A* Lê Hoàn ↔ Phạm Cự Lạng.
+  * *Nhân vật/Support:* Mở *Support A* Lê Hoàn ↔ Phạm Cự Lạng.
   * *Thử thách:* Không mất thuyền đồng minh nào.
 * **Luồng sự kiện & Nhịp lượt:** Lượt 1–6 thủy chiến, triều rút ở Lượt 4; Lượt 7 trở đi đuổi theo Khâm Tộ.
 * **Gợi ý xoay tua & Tài nguyên:** Theo dõi *Độ bền vũ khí* của thủy quân trước khi sang pha bộ.
 * **Ghi chú hội thoại / Support:** Toàn thư chép việc đóng cọc ngăn sông “Chi Lăng” (vị trí còn tranh luận); game đặt bãi cọc ở Bạch Đằng nơi thủy quân Lưu Trừng tiến vào và ghi chú điều này trong *Sơn Hà Lục*.
 
-##### Chương 12: Đánh Chiêm Thành — Khép lại thời Đinh – Lê
+##### Chương 7: Đánh Chiêm Thành — Khép lại thời Đinh – Lê
 * **Bối cảnh & Thời điểm:** Năm 982, sứ giả Từ Mục, Ngô Tử Canh sang Chiêm Thành bị bắt giữ. Lê Hoàn đóng chiến thuyền, tự làm tướng đi đánh, chém vua Chiêm **Bế Mi Thuế** tại trận.
 * **Bản đồ & Cơ chế đặc thù:** Bờ biển, cửa sông và thành Chiêm; thủy quân đổ bộ rồi đánh thành.
 * **Hệ thống nhiệm vụ:**
@@ -674,9 +688,9 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
   * *Thử thách:* Thắng với *Sĩ khí* `>= 75`.
 * **Luồng sự kiện & Nhịp lượt:** Giai đoạn 1 đổ bộ; Giai đoạn 2 phá cổng; Giai đoạn 3 hạ vua Chiêm.
 * **Gợi ý xoay tua & Tài nguyên:** Dùng các đơn vị đã thăng cấp; xoay tua giữa thủy và bộ.
-* **Ghi chú hội thoại / Support:** Toàn thư chép quân ta “san phẳng thành trì, phá hủy tông miếu”; *Sơn Hà Lục* chép đủ, không tô đẹp. Quân sư viết chương kết Phần II và trao sách cho đời sau.
+* **Ghi chú hội thoại / Support:** Toàn thư chép quân ta “san phẳng thành trì, phá hủy tông miếu”; *Sơn Hà Lục* chép đủ, không tô đẹp. Kết phần bằng cảnh Lê Hoàn trở về Hoa Lư.
 
-### 5.3. Phần III: Nhà Lý (12 Chương)
+### 5.4. Phần IV: Nhà Lý (12 Chương)
 
 #### Giai đoạn 1 — Dời đô Thăng Long & Giữ ngôi nhà Lý (Chương 1–4)
 
@@ -750,7 +764,7 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
 * **Hệ thống nhiệm vụ:**
   * *Chính:* Chiếm thành châu Khâm và châu Liêm (hai mục tiêu trên một bản đồ). Tướng giữ thành chỉ ghi chức danh vì Toàn thư không chép tên.
   * *Phụ:* Phá kho thuyền chiến của Tống trước Lượt 8.
-  * *Nhân vật/Support:* Kích hoạt **Tiên phát chế nhân**. Mở *Support C* Lý Thường Kiệt ↔ Tông Đản và *Support C* Quân sư ↔ Lý Thường Kiệt.
+  * *Nhân vật/Support:* Kích hoạt **Tiên phát chế nhân**. Mở *Support C* Lý Thường Kiệt ↔ Tông Đản.
   * *Thử thách:* Thắng trong `<= 12` lượt.
 * **Luồng sự kiện & Nhịp lượt:** Lượt 1–3 đổ bộ; Lượt 4–8 đánh thành Khâm; Lượt 9 trở đi đánh Liêm.
 * **Gợi ý xoay tua & Tài nguyên:** Chia đội thủy và bộ.
@@ -774,7 +788,7 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
 * **Hệ thống nhiệm vụ:**
   * *Chính:* Lên được mặt thành và chiếm cổng chính. **Tô Giám** không bị hạ; khi cổng mất, ông rút vào phủ và chương kết thúc bằng cảnh tự thiêu.
   * *Phụ:* Giữ *Lương thảo* trên ngưỡng cảnh báo suốt trận (vây dài ngày).
-  * *Nhân vật/Support:* Mở *Support B* Lý Thường Kiệt ↔ Tông Đản và *Support B* Quân sư ↔ Lý Thường Kiệt.
+  * *Nhân vật/Support:* Mở *Support B* Lý Thường Kiệt ↔ Tông Đản.
   * *Thử thách:* Lên thành trong `<= 14` lượt.
 * **Luồng sự kiện & Nhịp lượt:** Mỗi lượt trong chương tương ứng ba ngày vây; Lượt 8 quân trong thành phá vây một lần.
 * **Gợi ý xoay tua & Tài nguyên:** Xoay tua đơn vị mệt.
@@ -800,7 +814,7 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
 * **Hệ thống nhiệm vụ:**
   * *Chính:* Giữ các bến vượt qua `10` lượt.
   * *Phụ:* Không để địch đặt chân lên bờ nam quá 2 lượt liền ở bất cứ bến nào.
-  * *Nhân vật/Support:* **Lý Thường Kiệt** đứng ở chốt trọng yếu. Mở *Support A* Quân sư ↔ Lý Thường Kiệt.
+  * *Nhân vật/Support:* **Lý Thường Kiệt** đứng ở chốt trọng yếu.
   * *Thử thách:* Không mất chiến lũy nào.
 * **Luồng sự kiện & Nhịp lượt:** Lượt 1–3 thăm dò; Lượt 4–7 vượt sông quy mô lớn; Lượt 8 tiếng ngâm *Nam quốc sơn hà* từ đền ven sông (+*Sĩ khí*).
 * **Gợi ý xoay tua & Tài nguyên:** *Wall* ở bến, *Ranged* sau chiến lũy.
@@ -830,7 +844,7 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
 * **Gợi ý xoay tua & Tài nguyên:** Dùng đơn vị đã thăng cấp.
 * **Ghi chú hội thoại / Support:** Quân sư viết chương kết Phần III: giữ được nước bằng gươm, lấy lại đất bằng sứ.
 
-### 5.4. Phần IV: Nhà Trần (12 Chương)
+### 5.5. Phần V: Nhà Trần (12 Chương)
 
 #### Giai đoạn 1 — Năm 1258 & Chuẩn bị năm 1285 (Chương 1–4)
 
@@ -840,7 +854,7 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
 * **Hệ thống nhiệm vụ:**
   * *Chính:* Đưa **Trần Thái Tông** xuống thuyền ở sông Lô. **Ngột Lương Hợp Thai** không thể bị hạ.
   * *Phụ:* Không để Lê Phụ Trần gục.
-  * *Nhân vật/Support:* Dùng kỹ năng *Ván thuyền che tên* của **Lê Phụ Trần**. Mở *Support C* Quân sư ↔ Trần Quốc Tuấn.
+  * *Nhân vật/Support:* Dùng kỹ năng *Ván thuyền che tên* của **Lê Phụ Trần**.
   * *Thử thách:* Lên thuyền trước Lượt 8.
 * **Luồng sự kiện & Nhịp lượt:** Lượt 1–2 vua đốc chiến (không thể rút); Lượt 3 Lê Phụ Trần can vua, lệnh lui được mở.
 * **Gợi ý xoay tua & Tài nguyên:** Chương dạy cách rút lui có tổ chức.
@@ -876,7 +890,7 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
 * **Hệ thống nhiệm vụ:**
   * *Chính:* Đưa **Trần Quốc Tuấn** tới thuyền Yết Kiêu ở Bãi Tân. **Thoát Hoan** không thể bị hạ.
   * *Phụ:* Đưa thêm 3 đơn vị khác lên thuyền.
-  * *Nhân vật/Support:* **Dã Tượng** đi cùng Trần Quốc Tuấn. Mở *Support B* Quân sư ↔ Trần Quốc Tuấn (bản thảo hịch, trước trận) và *Support C* Trần Quốc Tuấn ↔ Yết Kiêu (sau trận).
+  * *Nhân vật/Support:* **Dã Tượng** đi cùng Trần Quốc Tuấn. Mở *Support C* Trần Quốc Tuấn ↔ Yết Kiêu (sau trận).
   * *Thử thách:* Không đơn vị nào bị bắt.
 * **Luồng sự kiện & Nhịp lượt:** Màn mở bằng hai cảnh ngắn: duyệt binh và hội Diên Hồng. Lượt 1–3 giữ ải; Lượt 4 ải vỡ, lệnh rút.
 * **Gợi ý xoay tua & Tài nguyên:** Từ chương này *Sĩ khí* có thêm hiệu ứng *Sát Thát* (chữ thích trên tay quân sĩ).
@@ -964,7 +978,7 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
 * **Hệ thống nhiệm vụ:**
   * *Chính:* Dụ hạm đội vào bãi cọc khi triều lên, rồi bắt **Ô Mã Nhi**, **Phàn Tiếp**, **Tích Lệ Cơ** khi triều xuống.
   * *Phụ:* **Nguyễn Khoái** dẫn quân Thánh dực hạ ít nhất 4 thuyền.
-  * *Nhân vật/Support:* Mở *Support B* Trần Quốc Tuấn ↔ Yết Kiêu, *Support B* Trần Quốc Tuấn ↔ Trần Khánh Dư, *Support A* Quân sư ↔ Trần Quốc Tuấn.
+  * *Nhân vật/Support:* Mở *Support B* Trần Quốc Tuấn ↔ Yết Kiêu, *Support B* Trần Quốc Tuấn ↔ Trần Khánh Dư.
   * *Thử thách:* Không mất thuyền đồng minh nào.
 * **Luồng sự kiện & Nhịp lượt:** Lượt 1–3 khiêu chiến và giả thua; Lượt 4 triều rút, cọc lộ; Lượt 5 trở đi bắt tướng.
 * **Gợi ý xoay tua & Tài nguyên:** **Yết Kiêu** dùng được kỹ năng lặn phá thuyền, được game ghi rõ là theo truyền thuyết.
@@ -982,7 +996,7 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
 * **Gợi ý xoay tua & Tài nguyên:** Dùng đơn vị đã thăng cấp.
 * **Ghi chú hội thoại / Support:** Toàn thư chép Thoát Hoan, A Thai “trốn về Tư Minh” rồi thổ quan Hoàng Nghệ bắt được đem dâng, nhưng chú thích bản dịch ghi Thoát Hoan đã thoát được; game theo chú thích. Toàn thư không chép tên tướng ta chặn đường. Quân sư viết chương kết Phần IV.
 
-### 5.5. Phần V: Nhà Hồ (12 Chương)
+### 5.6. Phần VI: Nhà Hồ (12 Chương)
 
 #### Giai đoạn 1 — Thành đá & Những cuộc đánh Chiêm (Chương 1–4)
 
@@ -992,7 +1006,7 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
 * **Hệ thống nhiệm vụ:**
   * *Chính:* Mở đủ 6 trang ghi chép trước hội thề.
   * *Phụ:* Nói chuyện với **Trần Khát Chân** trước hội thề (mở thêm một trang về trận phá Chiêm năm 1390).
-  * *Nhân vật/Support:* Mở *Support C* Quân sư ↔ Hồ Quý Ly và *Support C* Hồ Quý Ly ↔ Hồ Nguyên Trừng.
+  * *Nhân vật/Support:* Mở *Support C* Hồ Quý Ly ↔ Hồ Nguyên Trừng.
   * *Thử thách:* Không có.
 * **Luồng sự kiện & Nhịp lượt:** Không tính lượt; chương kết thúc sau cảnh hội thề và danh sách người bị giết.
 * **Gợi ý xoay tua & Tài nguyên:** Giới thiệu *Vật liệu* và ô công sự đá.
@@ -1004,7 +1018,6 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
 * **Hệ thống nhiệm vụ:**
   * *Chính:* Đưa cánh quân bộ của **Hồ Tùng** về gặp thủy quân của **Đỗ Mãn** ở bờ biển.
   * *Phụ:* Không đơn vị nào hết sạch *Lương thảo*.
-  * *Nhân vật/Support:* Mở *Support B* Quân sư ↔ Hồ Quý Ly (sau chương, về việc lên ngôi).
   * *Thử thách:* Về đến bờ biển trước Lượt 14.
 * **Luồng sự kiện & Nhịp lượt:** Quân Chiêm chỉ là toán chặn đường không định danh; trở ngại chính là lũ. Kết chương Hồ Tùng bị giáng làm xã binh.
 * **Gợi ý xoay tua & Tài nguyên:** Chương dạy quản lý *Lương thảo* khắt khe.
@@ -1128,13 +1141,13 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
 * **Hệ thống nhiệm vụ:**
   * *Chính:* Giữ chốt cửa biển `8` lượt và hạ **Nguyễn Đại**. Ba cha con họ Hồ bị bắt ở cuối chương dù kết quả thế nào (kết cục lịch sử).
   * *Phụ:* Đưa *Sơn Hà Lục* (vật phẩm do quân sư mang) ra khỏi bản đồ.
-  * *Nhân vật/Support:* Mở *Support A* Hồ Quý Ly ↔ Hồ Hán Thương và *Support A* Quân sư ↔ Hồ Quý Ly.
+  * *Nhân vật/Support:* Mở *Support A* Hồ Quý Ly ↔ Hồ Hán Thương.
   * *Thử thách:* Quân sư thoát khỏi bản đồ.
 * **Luồng sự kiện & Nhịp lượt:** Lượt 1 Nguyễn Đại dẫn quân vào; Lượt 8 vòng vây khép; cảnh bắt giữ và cảnh Ngô Miễn.
 * **Gợi ý xoay tua & Tài nguyên:** Chương cuối có chủ đích bi kịch.
 * **Ghi chú hội thoại / Support:** Toàn thư chép một phụ lão khuyên đừng dừng ở Kỳ La và bị Quý Ly chém. Quân sư viết chương kết Phần V khi đã ra khỏi vòng vây.
 
-### 5.6. Phần VI: Nhà Hậu Lê — Khởi nghĩa Lam Sơn (12 Chương)
+### 5.7. Phần VII: Nhà Hậu Lê — Khởi nghĩa Lam Sơn (12 Chương)
 
 #### Giai đoạn 1 — Dựng cờ Lam Sơn & Những năm gian khổ (Chương 1–4)
 
@@ -1286,7 +1299,7 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
 * **Gợi ý xoay tua & Tài nguyên:** Giữ *Sĩ khí* cao để các đơn vị không tự ý tấn công.
 * **Ghi chú hội thoại / Support:** **Nguyễn Trãi** soạn *Bình Ngô đại cáo*; dư âm về giá trị nhân nghĩa và hòa bình.
 
-### 5.7. Phần VII: Nhà Tây Sơn (12 Chương)
+### 5.8. Phần VIII: Nhà Tây Sơn (12 Chương)
 
 #### Giai đoạn 1 — Dựng cờ Tây Sơn & Hạ thành Quy Nhơn (Chương 1–4)
 

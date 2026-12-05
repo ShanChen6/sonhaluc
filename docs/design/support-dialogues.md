@@ -1,10 +1,12 @@
-# Kịch Bản Hội Thoại Support (C → B → A) — Series Chiến Thuật Theo Lượt Lịch Sử Việt Nam (7 Phần Triều Đại)
+# Kịch Bản Hội Thoại Support (C → B → A) — Sơn Hà Lục
 
-Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** chi tiết từng câu xuyên suốt **7 Phần triều đại**, bám sát tuyến truyện, nhịp 3 giai đoạn (*Giai đoạn 1: Chương 1–4*, *Giai đoạn 2: Chương 5–8*, *Giai đoạn 3: Chương 9–12*) và các trục nhân vật cốt lõi của từng phần.
+Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** chi tiết từng câu theo từng phần, bám sát tuyến truyện và các trục nhân vật cốt lõi của từng phần.
+
+> **05/12/2026:** Phần I–III đã theo cấu trúc mới (mỗi phần một nhân vật chính). Trục *Quân sư ↔ chủ tướng* đã bỏ cùng nhân vật quân sư. Ba hội thoại Support cũ của Đinh Tiên Hoàng sau năm 968 đã chuyển thành cảnh hội thoại chương ở Phần III. Từ Phần IV trở đi là bản cũ, đã đổi số phần (Lý IV, Trần V, Hồ VI, Hậu Lê VII, Tây Sơn VIII) nhưng số chương bên trong chưa đổi.
 
 ---
 
-## Phần I: Nhà Ngô (Thế kỷ X)
+## Phần I: Ngô Quyền (931–944)
 
 ### Giai đoạn 1: Chương 1–4 — Tập hợp & Hạ thành Đại La
 
@@ -131,9 +133,9 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 
 ---
 
-## Phần II: Nhà Đinh – Tiền Lê (Thế kỷ X)
+## Phần II: Đinh Bộ Lĩnh (thuở cờ lau – 968)
 
-### Giai đoạn 1: Chương 1–4 — Cờ lau & Dẹp 12 sứ quân
+### Chương 1–5 — Cờ lau & Dẹp sứ quân
 
 #### 1. Trần Lãm ↔ Đinh Bộ Lĩnh *(Trục nghĩa phụ – người có đức & người có khí lượng)*
 
@@ -178,44 +180,13 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 
 ---
 
-### Giai đoạn 2: Chương 5–8 — Dựng Đại Cồ Việt & Biến cố Hoa Lư
+## Phần III: Lê Hoàn (974–982)
 
-#### 1. Đinh Bộ Lĩnh ↔ Lê Hoàn *(tiếp theo)*
+### Chương 1–3 — Mười đạo quân & Biến cố Hoa Lư
 
-##### Support B — Chương 6: Ấn Thập đạo tướng quân
-* **Bối cảnh:** Sau buổi diễn tập mười đạo quân dưới chân Hoa Lư, Đinh Tiên Hoàng nhắc lại việc trao chức Thập đạo tướng quân năm 971.
-* **Đinh Bộ Lĩnh:** Mười đạo quân của Đại Cồ Việt, từ nay ở trong tay khanh.
-* **Lê Hoàn:** Thần là người Ái Châu, không phải họ Đinh. Bệ hạ không sợ người ngoài cầm binh quyền sao?
-* **Đinh Bộ Lĩnh:** Ta dẹp mười hai sứ quân, đã thấy đủ người cùng họ phản nhau, người khác họ giữ nghĩa.
-* **Đinh Bộ Lĩnh:** Ta trao binh quyền cho người biết giữ nước, chứ không trao cho dòng họ.
-* **Lê Hoàn:** Vậy thần xin lấy kỷ luật mà giữ mười đạo quân, để không đạo nào trở thành quân riêng của ai.
-* **Đinh Bộ Lĩnh:** Tốt. Nước mới dựng, giặc ngoài chưa tới thì lòng người bên trong là thứ dễ vỡ nhất.
+#### 1. Nguyễn Bặc ↔ Phạm Hạp *(Trục trụ cột triều chính – kỷ cương & thế thủ Hoa Lư)*
 
-##### Support A — Chương 7 (trước trận): Đêm yến cuối cùng
-* **Bối cảnh:** Mùa đông năm 979, vài tháng sau khi thái tử Hạng Lang bị Đinh Liễn sai người giết. Đêm yến ở Hoa Lư, trước khi Đỗ Thích ra tay.
-* **Đinh Bộ Lĩnh:** Hạng Lang chết rồi. Liễn là con trưởng, cùng ta chịu khổ từ thuở hàn vi. Ta không nỡ xử nó.
-* **Đinh Bộ Lĩnh:** Ta lập con nhỏ, con lớn giết em. Lỗi ấy là của ta trước.
-* **Lê Hoàn:** Bệ hạ, việc nhà họ Đinh thần không dám bàn. Thần chỉ giữ cho bờ cõi không mất một tấc đất.
-* **Đinh Bộ Lĩnh:** Còn ngôi báu?
-* **Lê Hoàn:** Ngôi báu là của người giữ được nước. Thần chỉ biết giữ nước.
-* **Đinh Bộ Lĩnh:** Câu ấy, có người nghe sẽ cho là trung, có người sẽ cho là nguy hiểm.
-* **Đinh Bộ Lĩnh:** Ta thì cho là thật lòng. Giữ lấy nó, dù sau này người ta nói gì về khanh.
-
-#### 2. Đinh Bộ Lĩnh ↔ Đinh Liễn *(tiếp theo)*
-
-##### Support B — Chương 6: Chiếu phong của nhà Tống
-* **Bối cảnh:** Năm 973, Đinh Liễn đi sứ Tống về, mang theo chiếu phong. Năm 978, Tiên Hoàng lập con nhỏ Hạng Lang làm thái tử.
-* **Đinh Liễn:** Nhà Tống phong con làm Tiết độ sứ, gọi con là người nối dõi họ Đinh. Từ nay sứ sang Tống đều lấy con làm chủ.
-* **Đinh Bộ Lĩnh:** Con làm tốt. Sứ đi về không mất lễ, không mất đất.
-* **Đinh Liễn:** Vậy sao cha lập Hạng Lang làm thái tử?
-* **Đinh Bộ Lĩnh:** Hạng Lang là con ta. Con cũng là con ta.
-* **Đinh Liễn:** Cha nói không quên người cùng chịu đói ở Bố Hải.
-* **Đinh Bộ Lĩnh:** Liễn, đừng để lòng con đi xa hơn lời con nói.
-* *(Ghi chú: mùa xuân năm 979, Đinh Liễn sai người giết Hạng Lang. Toàn thư chép việc này; lời thoại trên là viết thêm.)*
-
-#### 3. Nguyễn Bặc ↔ Phạm Hạp *(Trục trụ cột triều chính – kỷ cương & thế thủ Hoa Lư)*
-
-##### Support C — Chương 6: Núi đá vôi & Kỷ cương tân triều
+##### Support C — Chương 1: Núi đá vôi & Kỷ cương tân triều
 * **Bối cảnh:** Sau buổi diễn tập, Định quốc công Nguyễn Bặc tìm vệ úy Phạm Hạp bên vách đá Hoa Lư.
 * **Nguyễn Bặc:** Cậu giữ cửa ngõ khá lắm. Lê Hoàn phải mất trọn mười lượt mới vào được.
 * **Phạm Hạp:** Núi cao đầm sâu, Hoa Lư là thế đất hiểm. Nhưng thành lũy tự nhiên không thay được phép nước.
@@ -223,7 +194,7 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 * **Phạm Hạp:** Tôi lo phần canh giữ cung cấm, còn việc triều cương nhờ anh quán xuyến.
 * **Nguyễn Bặc:** Hai ta cùng gánh một vai, hễ thấy chỗ nào lỏng lẻo thì nhắc nhau ngay.
 
-##### Support B — Chương 7: Máng nước trong cung
+##### Support B — Chương 2: Máng nước trong cung
 * **Bối cảnh:** Sau khi bắt được Đỗ Thích, hai người đứng ở sân cung nơi Tiên Hoàng bị hại.
 * **Phạm Hạp:** Tôi giữ cung cấm mà để một tên lại lẻn vào giết cả vua lẫn Nam Việt Vương.
 * **Nguyễn Bặc:** Lỗi ấy cả triều cùng gánh. Giờ việc của ta là giữ vua nhỏ.
@@ -232,13 +203,11 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 * **Phạm Hạp:** Chưa có. Nhưng nếu có, anh sẽ làm gì?
 * **Nguyễn Bặc:** Thì ta sẽ làm điều một bề tôi họ Đinh phải làm, dù sống hay chết.
 
----
+### Chương 4–7 — Phá Tống bình Chiêm
 
-### Giai đoạn 3: Chương 9–12 — Phá Tống bình Chiêm
+#### 2. Lê Hoàn ↔ Phạm Cự Lạng *(Trục nghĩa lớn – danh phận & giữ vững cửa ngõ)*
 
-#### 1. Lê Hoàn ↔ Phạm Cự Lạng *(Trục nghĩa lớn – danh phận & giữ vững cửa ngõ)*
-
-##### Support C — Chương 9: Trước cửa nội phủ
+##### Support C — Chương 4: Trước cửa nội phủ
 * **Bối cảnh:** Năm 980, sau khi Phạm Cự Lạng cùng các tướng mặc áo trận vào nội phủ xin tôn Thập đạo tướng quân lên ngôi.
 * **Lê Hoàn:** Khanh không sợ người đời gọi ta là kẻ cướp ngôi, gọi khanh là kẻ tiếp tay sao?
 * **Phạm Cự Lạng:** Chúa thượng còn nhỏ. Chúng thần liều chết đánh giặc, may có chút công, ai biết cho?
@@ -247,7 +216,7 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 * **Phạm Cự Lạng:** Thần không cần ai che. Thần chỉ cần ngài thắng.
 * *(Ghi chú: ý câu thứ hai của Phạm Cự Lạng theo lời ông được Toàn thư chép năm 980.)*
 
-##### Support B — Chương 10–11: Sau đèo Lạng Sơn
+##### Support B — Chương 5: Sau đèo Lạng Sơn
 * **Bối cảnh:** Sau khi Hầu Nhân Bảo bị chém, trước khi quân ta xuống Bạch Đằng.
 * **Phạm Cự Lạng:** Kế trá hàng thắng gọn. Nhưng người lính giương cờ hàng suýt chết dưới giáo giặc.
 * **Lê Hoàn:** Ta biết. Tên người ấy phải được ghi trong sổ công.
@@ -255,7 +224,7 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 * **Lê Hoàn:** Ta từng là đứa trẻ mồ côi úp cối mà ngủ. Không ai sinh ra đã là tướng.
 * **Phạm Cự Lạng:** Vậy cửa ngõ phía Bạch Đằng, xin để thần giữ.
 
-##### Support A — Chương 11–12: Khúc ca giữ bờ cõi Đại Cồ Việt
+##### Support A — Chương 6–7: Khúc ca giữ bờ cõi Đại Cồ Việt
 * **Bối cảnh:** Trên bờ sông sau khi Trần Khâm Tộ rút chạy, Quách Quân Biện và Triệu Phụng Huân bị giải về Hoa Lư.
 * **Lê Hoàn:** Sóng nước đã lắng lại, nhưng dấu vết chiến trận vẫn còn đó.
 * **Lê Hoàn:** Giữ được nước đã khó, giữ cho nước mãi yên còn khó hơn.
@@ -265,7 +234,7 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 
 ---
 
-## Phần III: Nhà Lý (Thế kỷ XI – đầu XIII)
+## Phần IV: Nhà Lý (Thế kỷ XI – đầu XIII)
 
 ### Giai đoạn 1: Chương 1–4 — Dời đô Thăng Long & Giữ ngôi nhà Lý
 
@@ -350,7 +319,7 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 
 ---
 
-## Phần IV: Nhà Trần (Thế kỷ XIII – XIV)
+## Phần V: Nhà Trần (Thế kỷ XIII – XIV)
 
 ### Giai đoạn 1: Chương 1–4 — Năm 1258 & Chuẩn bị năm 1285
 
@@ -473,7 +442,7 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 
 ---
 
-## Phần V: Nhà Hồ (Đầu thế kỷ XV)
+## Phần VI: Nhà Hồ (Đầu thế kỷ XV)
 
 ### Giai đoạn 1: Chương 1–4 — Thành đá & Những cuộc đánh Chiêm
 
@@ -571,7 +540,7 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 
 ---
 
-## Phần VI: Nhà Hậu Lê — Khởi nghĩa Lam Sơn (Đầu thế kỷ XV)
+## Phần VII: Nhà Hậu Lê — Khởi nghĩa Lam Sơn (Đầu thế kỷ XV)
 
 ### Giai đoạn 1: Chương 1–4 — Dựng cờ Lam Sơn & Những năm gian khổ
 
@@ -767,7 +736,7 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 * *(Ghi chú: câu “trăm trận đánh được cả trăm không phải là điều hay” theo lời Lê Lợi được Toàn thư chép khi kể cái chết của Lê Lễ ở My Động, đầu năm 1427.)*
 ---
 
-## Phần VII: Nhà Tây Sơn (Cuối thế kỷ XVIII)
+## Phần VIII: Nhà Tây Sơn (Cuối thế kỷ XVIII)
 
 ### Giai đoạn 1: Chương 1–4 — Dựng cờ Tây Sơn & Hạ thành Quy Nhơn
 
@@ -942,246 +911,3 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 * **Phan Văn Lân:** Chuyện Võ Văn Nhậm?
 * **Ngô Văn Sở:** ...Hôm nay là Tết. Để chuyện ấy cho người đời sau phán xét.
 * *(Ghi chú: Hoàng Lê nhất thống chí chép trận Như Nguyệt của Phan Văn Lân và việc Sở giấu tin bại trận khi rút quân. Đại Nam thực lục chép Sở mật báo Nhậm làm phản. Lời thoại là viết thêm.)*
-
----
-
-## Trục xuyên suốt: Quân sư ↔ Chủ tướng (7 phần)
-
-Mỗi phần có 3 hội thoại (C/B/A), tổng cộng 21. *Quân sư* là nhân vật chính do người chơi đặt tên (xem GDD mục 4.0). Mỗi phần là một hậu duệ khác nhau của dòng họ giữ sách *Sơn Hà Lục*. Trong kịch bản, tên nhân vật được ghi là **Quân sư**; khi vào game, hệ thống thay bằng tên người chơi đặt.
-
-### Phần I: Nhà Ngô
-
-#### 1. Quân sư ↔ Ngô Quyền *(Trục người cầm bút & người cầm gươm)*
-
-##### Support C — Chương 1–2: Cuốn sách trắng
-* **Bối cảnh:** Đêm đầu tiên sau khi rời Ái Châu, Ngô Quyền thấy quân sư ngồi viết bên đống lửa.
-* **Ngô Quyền:** Quân đang mỏi mệt mà tiên sinh còn ngồi viết. Viết gì vậy?
-* **Quân sư:** Tên những người đã theo ngài từ Ái Châu, và lý do họ theo.
-* **Ngô Quyền:** Chép những thứ ấy để làm gì? Trận còn chưa đánh.
-* **Quân sư:** Người thắng thì sử sách tự chép. Còn người ngã xuống trước ngày thắng, nếu không ai chép thì sẽ không ai nhớ.
-* **Ngô Quyền:** Cuốn sách ấy có tên chưa?
-* **Quân sư:** Chưa. Tôi đợi xem nó sẽ chép những gì.
-* **Ngô Quyền:** Vậy thì hãy chép cho đầy. Ta không muốn ai theo ta mà bị quên.
-
-##### Support B — Chương 5: Bãi cọc trong đêm
-* **Bối cảnh:** Ven sông Bạch Đằng, quân sĩ đang cắm cọc vạt nhọn bịt sắt trong bóng tối.
-* **Ngô Quyền:** Tiên sinh đã tính giờ nước lên, nước xuống mấy lần rồi?
-* **Quân sư:** Bảy đêm liền. Triều rút nhanh nhất là sau giờ Ngọ ba khắc.
-* **Ngô Quyền:** Chỉ cần lệch nửa canh giờ, thuyền nhẹ của ta sẽ mắc cọc trước thuyền giặc.
-* **Quân sư:** Vì thế tôi đã viết giờ triều lên tay áo của từng người lái thuyền dẫn dụ.
-* **Ngô Quyền:** Ha! Người cầm bút mà tính chuyện đánh thủy còn kỹ hơn tướng cầm quân.
-* **Quân sư:** Bút chỉ chép lại được những gì đã tính đúng. Tính sai thì chẳng còn ai để chép.
-* **Ngô Quyền:** Sau trận này, hãy đặt tên cho cuốn sách của tiên sinh.
-
-##### Support A — Chương 8: Sơn Hà Lục
-* **Bối cảnh:** Năm 939 ở Loa Thành, sau lễ xưng vương, Ngô Quyền tìm gặp quân sư ở góc thư phòng.
-* **Ngô Quyền:** Tiên sinh đã đặt tên cho cuốn sách chưa?
-* **Quân sư:** Rồi. *Sơn Hà Lục*, sách chép chuyện giữ núi sông.
-* **Ngô Quyền:** Cái tên hay. Nhưng một đời người chép được bao nhiêu trang?
-* **Quân sư:** Đời tôi chép phần của ngài. Con cháu tôi sẽ chép phần của những người đến sau.
-* **Ngô Quyền:** Ta có linh cảm mình không giữ ngai này được lâu. Triều đình còn nhiều lòng, các tướng chưa hẳn phục nhau.
-* **Ngô Quyền:** Nếu sau này có biến, tiên sinh hãy chép cho thật. Đừng vì ai mà sửa một chữ.
-* **Quân sư:** Tôi xin hứa. Đó cũng là lời thề đầu tiên của dòng họ tôi.
-* **Ngô Quyền:** Vậy là núi sông này đã có người giữ trí nhớ cho nó.
-
----
-
-### Phần II: Nhà Đinh – Tiền Lê
-
-#### 1. Quân sư ↔ Lê Hoàn *(Trục người giữ sách & người gánh sơn hà)*
-
-##### Support C — Chương 5–6: Người Ái Châu
-* **Bối cảnh:** Ở Hoa Lư, quân sư đến trình diện Thập đạo tướng quân với cuốn *Sơn Hà Lục* trên tay.
-* **Lê Hoàn:** Nghe nói nhà tiên sinh giữ một cuốn sách từ thời Tiền Ngô Vương.
-* **Quân sư:** Ông nội tôi theo Ngô Vương ra từ Ái Châu. Tướng quân cũng là người Ái Châu.
-* **Lê Hoàn:** Vậy trong sách có chép gì về đất ấy?
-* **Quân sư:** Chép rằng từ Ái Châu từng có người ra giữ nước. Và chép cả việc sau đó triều Ngô tan vì lòng người chia rẽ.
-* **Lê Hoàn:** Sách nhà tiên sinh không chỉ chép chuyện vui.
-* **Quân sư:** Chỉ chép chuyện vui thì đời sau không biết tránh chỗ sai.
-* **Lê Hoàn:** Tốt. Ta cần một người dám nói chỗ sai.
-
-##### Support B — Chương 8: Lửa trên mặt sông
-* **Bối cảnh:** Sau trận đốt thuyền của Đinh Điền và Nguyễn Bặc, Lê Hoàn đứng nhìn khói còn bốc trên sông.
-* **Lê Hoàn:** Tiên sinh sẽ chép trận hôm nay thế nào? Là ta dẹp loạn, hay ta giết trung thần nhà Đinh?
-* **Quân sư:** Tôi sẽ chép điều đã xảy ra: họ khởi binh vì ngờ ngài cướp ngôi, và họ đã thua.
-* **Lê Hoàn:** Còn họ đúng hay sai?
-* **Quân sư:** Phần đó để người đời sau phán xét. Tôi chỉ hứa không chép bớt, không chép thêm.
-* **Lê Hoàn:** Có lúc ta cũng không biết mình đúng hay sai.
-* **Lê Hoàn:** Ta chỉ biết nếu triều đình còn chia rẽ, giặc phương Bắc sẽ tràn sang.
-* **Quân sư:** Vậy thì việc của ngài là chứng minh bằng cách giữ được nước. Việc của tôi là chép cho thật.
-
-##### Support A — Chương 10: Bản tin thắng trận
-* **Bối cảnh:** Sau khi Hầu Nhân Bảo bị chém và quân Tống rút, Lê Hoàn tìm quân sư bên doanh trại.
-* **Lê Hoàn:** Trận này, tiên sinh chép rồi chứ?
-* **Quân sư:** Chép rồi. Cả kế trá hàng, cả những người lính đã đóng cọc dưới sông lạnh.
-* **Lê Hoàn:** Ngày tiên sinh hỏi ta có dám nghe chỗ sai, ta không ngờ sẽ có ngày cần sách ấy đến thế.
-* **Lê Hoàn:** Có người gọi ta là kẻ cướp ngôi. Có người gọi ta là người giữ nước. Ta muốn đời sau đọc cả hai.
-* **Quân sư:** Sách nhà tôi sẽ giữ cả hai. Và giữ cả trận hôm nay.
-* **Lê Hoàn:** Nếu một ngày tiên sinh không chép được nữa thì sao?
-* **Quân sư:** Thì con tôi sẽ chép. Lời thề của dòng họ không dừng ở một đời người.
-
----
-
-### Phần III: Nhà Lý
-
-#### 1. Quân sư ↔ Lý Thường Kiệt *(Trục bản đồ & mũi giáo)*
-
-*Ghi chú: Phần III kéo dài từ năm 1009 đến 1077. Ở Giai đoạn 1 (thời Lý Công Uẩn), người chơi điều khiển ông nội của quân sư đời này. Từ Chương 5, người cháu kế nghiệp và nhận sách; trục Support dưới đây bắt đầu từ đó.*
-
-##### Support C — Chương 6: Những trang về Lý Thái Tổ
-* **Bối cảnh:** Trước chiến dịch đánh phủ đầu, Lý Thường Kiệt mượn đọc *Sơn Hà Lục*.
-* **Lý Thường Kiệt:** Ông nội tiên sinh chép chuyện dời đô kỹ thật. Đến cả lời bàn của Đào Cam Mộc cũng có.
-* **Quân sư:** Ông tôi bảo: chép việc dựng nước thì phải chép cả người đứng sau việc ấy.
-* **Lý Thường Kiệt:** Vậy lần này tiên sinh định chép ta thế nào? Đem quân đánh sang đất người, đời sau có trách không?
-* **Quân sư:** Tôi sẽ chép lý do ngài đi: giặc đang tích quân, đóng thuyền, cấm chợ để sang đánh ta.
-* **Lý Thường Kiệt:** Ngồi yên đợi giặc đến, chi bằng đem quân ra trước để chặn mũi nhọn của giặc.
-* **Quân sư:** Câu ấy, tôi sẽ chép nguyên văn.
-
-##### Support B — Chương 8: Thành Ung Châu
-* **Bối cảnh:** Sau hơn 40 ngày vây, thành Ung Châu bị hạ; quân sư nhìn khói từ nơi Tô Giám tự thiêu.
-* **Quân sư:** Tô Giám không chịu hàng, cả nhà ông ta tự thiêu. Người trong thành cũng không ai chịu hàng.
-* **Lý Thường Kiệt:** Ông ta là kẻ địch đáng kính. Ta không vui vì cái chết ấy.
-* **Quân sư:** Tôi sẽ chép cả lòng trung của Tô Giám. Sách nhà tôi không chỉ chép người phe mình.
-* **Lý Thường Kiệt:** Tiên sinh không sợ người đời nói sách thiên vị giặc sao?
-* **Quân sư:** Chép thật về kẻ địch thì người đời mới tin phần chép về ta.
-* **Lý Thường Kiệt:** Được. Giờ hãy giúp ta vẽ bản đồ đường rút. Thắng rồi phải biết dừng.
-
-##### Support A — Chương 10: Đêm bên sông Như Nguyệt
-* **Bối cảnh:** Đêm trước trận quyết chiến, từ phía đền thờ ven sông vang lên tiếng ngâm thơ.
-* **Lý Thường Kiệt:** Tiên sinh có nghe không? Quân sĩ đồn đó là thần sông đọc thơ.
-* **Quân sư:** “Sông núi nước Nam, vua Nam ở.” Dù ai đọc, câu ấy đã làm quân ta đứng thẳng lưng.
-* **Lý Thường Kiệt:** Tiên sinh sẽ chép đó là thần hay là người?
-* **Quân sư:** Tôi sẽ chép rằng người đời truyền như thế. Còn bốn câu thơ, tôi chép không sót một chữ.
-* **Lý Thường Kiệt:** Thật thà quá. Nhưng chính vì thế mà sách nhà tiên sinh đáng giữ.
-* **Quân sư:** Ngày mai, xin ngài cho tôi đứng trên chiến lũy. Có những trang phải tận mắt nhìn mới chép được.
-* **Lý Thường Kiệt:** Đứng sau lưng ta. Ta muốn trang ấy có kết thúc đẹp.
-
----
-
-### Phần IV: Nhà Trần
-
-#### 1. Quân sư ↔ Trần Quốc Tuấn *(Trục hịch tướng sĩ & sách giữ nước)*
-
-##### Support C — Chương 1–2: Ba trang cuối
-* **Bối cảnh:** Trên đường tản quân, Trần Quốc Tuấn hỏi về những trang cuối của *Sơn Hà Lục*.
-* **Trần Quốc Tuấn:** Sách nhà tiên sinh chép đến đâu rồi?
-* **Quân sư:** Đến trận Như Nguyệt thời Lý, rồi một khoảng trống dài. Thời bình, nhà tôi ít có gì để chép.
-* **Trần Quốc Tuấn:** Giờ thì trang trắng ấy sẽ đầy nhanh lắm. Giặc lần này mạnh hơn mọi đời trước.
-* **Quân sư:** Ngài định lùi?
-* **Trần Quốc Tuấn:** Lùi để giữ quân, bỏ thành không để giặc có lương. Đó không phải chạy trốn.
-* **Quân sư:** Tôi sẽ chép rõ điều đó, để đời sau không ai gọi đây là hèn.
-
-##### Support B — Chương 4: Bản thảo hịch văn
-* **Bối cảnh:** Trước ngày quân sĩ tụ hội, Trần Quốc Tuấn đưa cho quân sư đọc bản thảo một bài hịch.
-* **Trần Quốc Tuấn:** Tiên sinh đọc thử xem. Có chỗ nào nặng lời quá không?
-* **Quân sư:** “Ta thường tới bữa quên ăn, nửa đêm vỗ gối…” Không nặng. Là thật.
-* **Trần Quốc Tuấn:** Ta mắng tướng sĩ ham chọi gà, mê đánh bạc. Họ có giận không?
-* **Quân sư:** Người bị mắng vì được tin cậy thì không giận lâu. Họ sẽ giận giặc hơn.
-* **Trần Quốc Tuấn:** Nếu ta thua, bài hịch này sẽ thành lời khoác lác.
-* **Quân sư:** Thì tôi vẫn chép nó, kèm theo việc ngài đã đánh đến cùng. Nhưng tôi tin sẽ không phải chép trang ấy.
-
-##### Support A — Chương 11: Bãi cọc lần thứ ba
-* **Bối cảnh:** Năm 1288, trên bờ Bạch Đằng, nước triều bắt đầu rút, cọc gỗ nhô dần lên mặt sông.
-* **Trần Quốc Tuấn:** Tiên sinh có thấy không? Cùng một dòng sông, cùng một kế bãi cọc.
-* **Quân sư:** Ngô Vương làm năm 938, Đại Hành hoàng đế dùng cọc năm 981. Hôm nay là lần thứ ba trong sách nhà tôi.
-* **Trần Quốc Tuấn:** Có phải vì ta đã đọc sách của tiên sinh?
-* **Quân sư:** Ngài đọc nhiều sách hơn tôi. Nhưng tôi mừng vì có một trang trong đó là của nhà tôi.
-* **Trần Quốc Tuấn:** Sau hôm nay, hãy viết thêm một dòng: dân đồng lòng thì giặc mạnh mấy cũng thua.
-* **Quân sư:** Dòng ấy, tôi sẽ viết ở trang đầu cho đời sau đọc trước.
-
----
-
-### Phần V: Nhà Hồ
-
-#### 1. Quân sư ↔ Hồ Quý Ly *(Trục canh tân & sự thật)*
-
-##### Support C — Chương 1: Thành đá Tây Đô
-* **Bối cảnh:** Trên công trường Tây Đô, Hồ Quý Ly chỉ cho quân sư những khối đá lớn.
-* **Hồ Quý Ly:** Thành đất thì mưa lũ làm lở, thành đá thì nghìn năm còn đó. Sách nhà khanh có thành nào như thế chưa?
-* **Quân sư:** Chưa có. Nhưng sách có chép những trận thắng không cần thành, nhờ dân đồng lòng.
-* **Hồ Quý Ly:** Khanh muốn nói ta xây thành mà quên dân?
-* **Quân sư:** Tôi muốn nói thành đá giữ được cổng, còn lòng dân mới giữ được nước.
-* **Hồ Quý Ly:** Khanh to gan. Nhưng ta cần người to gan hơn là người khen.
-* **Quân sư:** Vậy xin để tôi chép cả những điều ngài làm đúng lẫn điều ngài làm vội.
-
-##### Support B — Chương 2: Ngai vàng và cuốn sách
-* **Bối cảnh:** Sau khi họ Hồ thay họ Trần, Hồ Quý Ly gọi quân sư đến và hỏi về trang sách mới nhất.
-* **Hồ Quý Ly:** Khanh chép việc ta lên ngôi thế nào?
-* **Quân sư:** Chép đúng như đã xảy ra: nhà Trần mất ngôi, họ Hồ lên thay, và nhiều người trong triều không phục.
-* **Hồ Quý Ly:** Nếu ta ra lệnh sửa trang ấy?
-* **Quân sư:** Thì tôi sẽ chép thêm rằng ngài đã ra lệnh sửa. Nhà tôi đã thề như vậy từ thời Ngô Vương.
-* **Hồ Quý Ly:** ...Thôi được. Không sửa. Nhưng hãy chép cả những cải cách của ta, đừng chỉ chép chuyện ngai vàng.
-* **Quân sư:** Tôi sẽ chép đủ. Tiền giấy, phép hạn điền, thành đá, cả súng mới của Hồ Nguyên Trừng.
-
-##### Support A — Chương 12: Trang cuối ở Kỳ La
-* **Bối cảnh:** Ở cửa biển Kỳ La, quân Minh đang áp sát, Hồ Quý Ly đưa cho quân sư một bọc vải.
-* **Hồ Quý Ly:** Đây là bản chép các cải cách của ta. Khanh đem đi, đừng để chúng bị đốt.
-* **Quân sư:** Tôi không bỏ ngài lại một mình.
-* **Hồ Quý Ly:** Ta thua rồi. Không phải vì thành không đủ dày, mà vì lòng người không theo. Khanh đã nói từ ngày đầu.
-* **Hồ Quý Ly:** Hãy chép cho thật, cả cái sai của ta. Đời sau đừng ai lặp lại.
-* **Quân sư:** Tôi sẽ chép cả cái sai, và cả những gì ngài đã muốn làm cho đất nước.
-* **Hồ Quý Ly:** Đi đi. Cuốn sách ấy còn phải sống lâu hơn triều đại của ta.
-
----
-
-### Phần VI: Nhà Hậu Lê
-
-#### 1. Quân sư ↔ Lê Lợi *(Trục mười năm nếm mật nằm gai)*
-
-##### Support C — Chương 2: Trên núi Chí Linh
-* **Bối cảnh:** Trong hang đá trên núi Chí Linh, quân sư giấu cuốn *Sơn Hà Lục* trong ống tre cho khỏi ẩm.
-* **Lê Lợi:** Đói đến mức phải giết voi, mà tiên sinh vẫn ôm khư khư ống tre ấy.
-* **Quân sư:** Trong này có chuyện Ngô Vương, Đại Hành, Hưng Đạo Vương. Nếu nó mất, các đời ấy cũng mất theo.
-* **Lê Lợi:** Đọc cho ta nghe một đoạn. Quân sĩ cần nghe rằng người xưa cũng từng khốn khó.
-* **Quân sư:** “Hưng Đạo Vương lui quân, bỏ thành, để giặc không có lương…” Ngài muốn nghe tiếp không?
-* **Lê Lợi:** Muốn. Đọc to lên, cho cả hang cùng nghe.
-
-##### Support B — Chương 6: Lửa trại giả
-* **Bối cảnh:** Đêm trước trận Khả Lưu, quân sư giúp đếm số lửa trại cần đốt để đánh lừa giặc.
-* **Quân sư:** Ba mươi đống lửa, mỗi đống cách nhau hai mươi bước. Giặc sẽ tưởng cả đại quân còn ở đây.
-* **Lê Lợi:** Tiên sinh học được kế này từ sách?
-* **Quân sư:** Sách chép nhiều kế nghi binh. Nhưng chưa trang nào chép kế nghi binh bằng lửa trại bên sông Lam. Trang ấy là của ngài.
-* **Lê Lợi:** Nếu thua thì sao?
-* **Quân sư:** Thì tôi chép là thua, và chép vì sao. Đời sau sẽ tránh được.
-* **Lê Lợi:** Không. Đêm nay, hãy chuẩn bị chép trận thắng.
-
-##### Support A — Chương 12: Hội thề Đông Quan
-* **Bối cảnh:** Sau Hội thề Đông Quan, Nguyễn Trãi soạn *Bình Ngô đại cáo*, còn quân sư ngồi chép những dòng cuối cho mười năm kháng chiến.
-* **Lê Lợi:** Nguyễn Trãi viết bài cáo cho thiên hạ đọc. Còn tiên sinh viết cho ai?
-* **Quân sư:** Cho con cháu tôi. Và cho những ai muốn biết mười năm này đã trả giá thế nào.
-* **Lê Lợi:** Hãy chép tên Lê Lai. Chép tên những người chết đói trên núi Chí Linh.
-* **Quân sư:** Tôi đã chép. Có những người tôi chỉ biết tên làng, không biết họ tên.
-* **Lê Lợi:** Thì chép tên làng. Làng ấy đã sinh ra người giữ nước.
-* **Quân sư:** Tôi xin hứa. Trang này sẽ dài hơn mọi trang trước.
-
----
-
-### Phần VII: Nhà Tây Sơn
-
-#### 1. Quân sư ↔ Nguyễn Huệ *(Trục thần tốc & trang sách cuối)*
-
-##### Support C — Chương 1: Tây Sơn thượng đạo
-* **Bối cảnh:** Ở An Khê, Nguyễn Huệ bắt gặp một người lạ đang đọc sách cho trẻ em trong buôn nghe.
-* **Nguyễn Huệ:** Tiên sinh đọc chuyện gì mà bọn trẻ ngồi im thế?
-* **Quân sư:** Chuyện Ngô Vương cắm cọc trên sông Bạch Đằng. Sách nhà tôi chép đã hơn tám trăm năm.
-* **Nguyễn Huệ:** Tám trăm năm mà vẫn còn người muốn nghe.
-* **Quân sư:** Vì chuyện ấy chưa xong. Đời nào có giặc, đời ấy lại có người phải giữ nước.
-* **Nguyễn Huệ:** Vậy thì theo ta. Ta sẽ cho tiên sinh có chuyện mới để chép.
-
-##### Support B — Chương 6: Rạch Gầm – Xoài Mút
-* **Bối cảnh:** Sau trận mai phục trên sông Tiền, quân sư đang vẽ lại sơ đồ khúc sông.
-* **Nguyễn Huệ:** Tiên sinh vẽ kỹ quá. Định để cho ai đọc?
-* **Quân sư:** Cho người đời sau. Nhà tôi đã chép ba trận bãi cọc trên Bạch Đằng. Hôm nay là một kiểu thủy chiến khác: mai phục trong rạch, dựa vào dòng chảy.
-* **Nguyễn Huệ:** Người xưa dùng triều, ta dùng dòng chảy. Cũng là đọc sông nước.
-* **Quân sư:** Ngài đọc sông nhanh hơn bất cứ ai trong sách nhà tôi.
-* **Nguyễn Huệ:** Đừng khen. Trận còn dài, còn phía Bắc.
-
-##### Support A — Chương 12: Mùa xuân ở Thăng Long
-* **Bối cảnh:** Chiều mùng 5 Tết Kỷ Dậu, trong Thăng Long vừa giải phóng, quân sư mở trang cuối của *Sơn Hà Lục*.
-* **Nguyễn Huệ:** Chiến bào của ta đen hết khói súng. Tiên sinh định chép hôm nay ra sao?
-* **Quân sư:** Chép rằng ngài hẹn mùng 7, mà mùng 5 đã vào thành.
-* **Nguyễn Huệ:** Rồi sao nữa? Sách nhà tiên sinh sẽ chép tiếp đến bao giờ?
-* **Quân sư:** Đến khi nào không còn ai phải giữ nước bằng máu. Có lẽ không phải đời tôi.
-* **Nguyễn Huệ:** Vậy hãy viết một dòng cho người đời sau, những người sẽ đọc sách này khi đất nước đã yên.
-* **Quân sư:** “Núi sông này đã được giữ qua bao triều đại. Đến lượt các người giữ nó, không bằng gươm giáo, mà bằng việc nhớ.”
-* **Nguyễn Huệ:** Dòng ấy hay. Đóng sách lại đi, tiên sinh. Hôm nay là Tết.

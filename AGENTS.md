@@ -1,6 +1,6 @@
 # Hướng dẫn cho AI làm việc trong repo Sơn Hà Lục
 
-Game chiến thuật theo lượt về lịch sử Việt Nam, 7 phần / 84 chương, chỉ chạy trên web. Đọc [README.md](README.md) trước.
+Game chiến thuật theo lượt về lịch sử Việt Nam, mỗi phần theo một nhân vật lịch sử (Ngô Quyền, Đinh Bộ Lĩnh, Lê Hoàn…), chỉ chạy trên web. Đọc [README.md](README.md) trước.
 
 ## Tài liệu
 
