@@ -11,4 +11,5 @@
 | 5 | Có bản tiếng Anh không | Trước M5 | Chỉ tiếng Việt; nếu có tiếng Anh thì tách chuỗi giao diện từ M2 |
 | 7 | Tên miền và đường dẫn trong ShanVerse (nhúng iframe như Cờ Lau?) | Trước bản chơi thử công khai (M2) | Deploy riêng trên Vercel, ShanVerse nhúng màn chơi thử |
 | 8 | Giới hạn kích thước bản đồ và ngân sách hiệu năng trên điện thoại tầm trung | M2 | Đo ở màn mẫu Bạch Đằng |
+| 10 | Cấu trúc phần theo nhân vật chính: người chơi chọn nhân vật tự do hay mở lần lượt; phần Ngô Quyền dừng ở năm 944 và giai đoạn loạn nhà Ngô chuyển sang phần Đinh Bộ Lĩnh; số chương mỗi phần linh hoạt; chia thời Trần theo Trần Thái Tông (1258) và Trần Quốc Tuấn (1285, 1288) | Trước khi chia lại Phần I, II trong code | Mở lần lượt; số chương theo lượng trận sử chép, không ép 12 |
 | 9 | Nguồn ngoài nhà Nguyễn để cân lại góc nhìn Phần VII (*Cương mục*, *Tây Sơn thuật lược*) | M5 | Bổ sung khi Shan có tài liệu |

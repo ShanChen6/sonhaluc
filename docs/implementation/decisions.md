@@ -6,6 +6,7 @@ Ngày theo giờ Việt Nam (UTC+7).
 
 | Ngày | Quyết định | Chi tiết |
 | :--- | :--- | :--- |
+| 05/12/2026 | **Nhân vật chính là người lịch sử**, mỗi phần theo một người (Ngô Quyền, Đinh Bộ Lĩnh, Lê Hoàn…). **Bỏ hẳn quân sư hư cấu**; lời ghi chú lịch sử thành chú thích của game. Phần Đinh Bộ Lĩnh dừng ở việc lên ngôi (968), Lê Hoàn tách thành phần riêng; thời Trần cân nhắc chia nhỏ. Thay quyết định 04/12 về quân sư và quyết định chọn nghề cho quân sư cùng ngày. Cấu trúc phần chi tiết còn mở (câu 10) | GDD mục 1 và 4.0 (cần viết lại) |
 | 05/12/2026 | **Quân sư chọn nghề** ở đầu mỗi phần (Chấp Bút, Thư Kiếm, Trì Giáo), thay vì cố định Chấp Bút | GDD mục 3.3 và 4.0 |
 | 05/12/2026 | Chọn quân xong là **ra lệnh ngay tại chỗ** được (đánh, kỹ năng, chờ) mà không cần đi | [combat-spec.md](combat-spec.md) |
 | 05/12/2026 | Giữ **Lương thảo** (GDD 2.3) dù game cùng thể loại thường không có: Lương thảo và Sĩ khí làm áp lực thời gian mềm thay cho chỉ dựa vào giới hạn lượt | [combat-spec.md](combat-spec.md) |
