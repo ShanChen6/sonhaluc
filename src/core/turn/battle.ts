@@ -8,7 +8,7 @@ import { inRange, pathTo, reachable } from "../grid/pathfinding";
 import { evaluate, inArea, type Condition } from "../objectives/objectives";
 import { combatExp, gainExp, withExpBonus, type StatGains } from "../progress/exp";
 import { pairId, supportBonus, type SupportLink } from "../progress/support";
-import { has, isShielded, SKILL, SKILL_NUM, skillDamageBonus, skillReduction, supplyRelief, turnStartMorale, type SkillView } from "../skills/skills";
+import { blocksCounter, has, isShielded, SKILL, SKILL_NUM, skillDamageBonus, skillReduction, supplyRelief, turnMoveBonus, turnStartMorale, type SkillView } from "../skills/skills";
 import { applyMorale, supplyCost, tickSupply, upkeepOf } from "../resources/resources";
 import { createRng } from "../rng";
 import type { Difficulty, Faction, Grid, MoraleEvent, RuleSet, UnitState } from "../types";
@@ -189,6 +189,8 @@ export function createBattle(
     log: [],
   };
   for (const u of s.units) if (u.passive) u.acted = true;
+  const movBonus = turnMoveBonus(s.units, "player", 1);
+  if (movBonus) for (const u of s.units) if (u.faction === "player") u.movBonus = movBonus;
   if (setup?.environment) s.tide = tideAt(setup.environment, 1);
   if (setup) {
     refreshTiles(setup, s);
@@ -258,6 +260,7 @@ export function combatContext(setup: BattleSetup, s: BattleState): CombatContext
         ? HIEU_LENH.reduceVsBoatWar
         : 0) + skillReduction(view, defender, defPos),
     bonus: (me, myPos, foe, initiating) => skillDamageBonus(view, me, myPos, foe, initiating),
+    noCounter: (attacker, from) => blocksCounter(view, attacker, from),
     support: setup.supports?.length ? (u, pos) => supportBonus(setup.set.rules, setup.supports!, s.units, u, pos) : undefined,
   };
 }
@@ -341,6 +344,22 @@ function onDefeated(setup: BattleSetup, s: BattleState, dead: UnitState, events:
 const SKILL_OF: Record<SkillAction, string> = { recruit: SKILL.quayGiao, fire: SKILL.hoaCong, talk: "talk", heal: SKILL.anDan };
 const usedKey = (u: UnitState, skill: SkillAction) => (skill === "fire" ? `used:${SKILL.hoaCong}:${u.id}` : `used:${SKILL_OF[skill]}`);
 const isBoat = (u: UnitState) => u.moveType === "boat-light" || u.moveType === "boat-heavy";
+
+/** Bá Chủ Sông Nước: đẩy thuyền `target` lùi 1 ô theo hướng từ `u` tới nó (chỉ khi thẳng hàng, ô sau trống và thuyền đi được). */
+function pushBack(setup: BattleSetup, s: BattleState, u: UnitState, target: UnitState, events: BattleEvent[]): void {
+  const dx = Math.sign(target.pos[0] - u.pos[0]);
+  const dy = Math.sign(target.pos[1] - u.pos[1]);
+  if (dx !== 0 && dy !== 0) return;
+  const to: Pos = [target.pos[0] + dx, target.pos[1] + dy];
+  const board = boardOf(setup, s);
+  if (to[1] < 0 || to[1] >= board.height || to[0] < 0 || to[0] >= board.width) return;
+  if (terrainAt(board, setup.set, to[0], to[1]).moveCost[target.moveType] == null) return;
+  if (alive(s).some((o) => o.pos[0] === to[0] && o.pos[1] === to[1])) return;
+  events.push({ type: "move", unitId: target.id, path: [[target.pos[0], target.pos[1]], to] });
+  target.pos = to;
+  events.push({ type: "skill", unitId: u.id, skill: SKILL.baChu });
+  bump(s, SKILL.baChu);
+}
 
 const talkOf = (setup: BattleSetup, u: UnitState, target: UnitState) => setup.talks?.find((t) => t.by === u.id && t.target === target.id);
 
@@ -650,6 +669,8 @@ function startTurn(setup: BattleSetup, s: BattleState, f: Faction, events: Battl
   s.phase = f;
   s.attackedBy = {};
   for (const u of s.units) if (u.faction === f) u.acted = !!u.passive;
+  const movBonus = turnMoveBonus(s.units, f, s.turn);
+  for (const u of s.units) if (u.faction === f) u.movBonus = movBonus || undefined;
   events.push({ type: "turn-start", faction: f, turn: s.turn });
   if (f === "player") applyEnvironment(setup, s, events);
 
@@ -861,6 +882,7 @@ export function applyCommand(setup: BattleSetup, prev: BattleState, cmd: Command
       const downed = new Set([u, target].filter((x) => x.hp <= 0).map((x) => x.id));
       if (target.hp <= 0) onDefeated(setup, s, target, events, u);
       if (u.hp <= 0) onDefeated(setup, s, u, events, target);
+      else if (target.hp > 0 && has(u, SKILL.baChu) && isBoat(target)) pushBack(setup, s, u, target, events);
       awardSameTarget(setup, s, u, target);
       for (const [me, foe, by] of [
         [u, target, "attacker"],

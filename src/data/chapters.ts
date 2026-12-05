@@ -12,6 +12,8 @@ import enemiesP2 from "../../content/units/enemies-part-2.json";
 import unitsP2 from "../../content/units/part-2.json";
 import enemiesP4 from "../../content/units/enemies-part-4.json";
 import unitsP4 from "../../content/units/part-4.json";
+import enemiesP5 from "../../content/units/enemies-part-5.json";
+import unitsP5 from "../../content/units/part-5.json";
 import ch01 from "../../content/chapters/part-1/p1-ch01.json";
 import ch02 from "../../content/chapters/part-1/p1-ch02.json";
 import ch03 from "../../content/chapters/part-1/p1-ch03.json";
@@ -54,18 +56,31 @@ import p4ch07 from "../../content/chapters/part-4/p4-ch07.json";
 import p4ch08 from "../../content/chapters/part-4/p4-ch08.json";
 import p4ch09 from "../../content/chapters/part-4/p4-ch09.json";
 import p4ch10 from "../../content/chapters/part-4/p4-ch10.json";
+import p5ch01 from "../../content/chapters/part-5/p5-ch01.json";
+import p5ch02 from "../../content/chapters/part-5/p5-ch02.json";
+import p5ch03 from "../../content/chapters/part-5/p5-ch03.json";
+import p5ch04 from "../../content/chapters/part-5/p5-ch04.json";
+import p5ch05 from "../../content/chapters/part-5/p5-ch05.json";
+import p5ch06 from "../../content/chapters/part-5/p5-ch06.json";
+import p5ch07 from "../../content/chapters/part-5/p5-ch07.json";
+import p5ch08 from "../../content/chapters/part-5/p5-ch08.json";
+import p5ch09 from "../../content/chapters/part-5/p5-ch09.json";
+import p5ch10 from "../../content/chapters/part-5/p5-ch10.json";
 import storyP1 from "../../content/dialogues/story/part-1.json";
 import storyP2 from "../../content/dialogues/story/part-2.json";
 import storyP3 from "../../content/dialogues/story/part-3.json";
 import storyP4 from "../../content/dialogues/story/part-4.json";
+import storyP5 from "../../content/dialogues/story/part-5.json";
 import supportP1 from "../../content/dialogues/support/part-1.json";
 import supportP2 from "../../content/dialogues/support/part-2.json";
 import supportP3 from "../../content/dialogues/support/part-3.json";
 import supportP4 from "../../content/dialogues/support/part-4.json";
+import supportP5 from "../../content/dialogues/support/part-5.json";
 import libraryP1 from "../../content/library/part-1.json";
 import libraryP2 from "../../content/library/part-2.json";
 import libraryP3 from "../../content/library/part-3.json";
 import libraryP4 from "../../content/library/part-4.json";
+import libraryP5 from "../../content/library/part-5.json";
 import classTree from "../../content/classes/tree.json";
 import type { ClassDef } from "../core/progress/classes";
 import { applyRoster, chronicleExpBonus, emptyProgress, legacyBoost, linksFor, type Progress } from "../core/progress/campaign";
@@ -74,9 +89,9 @@ import { RULESET, weapon } from "./rules";
 import { chapterSchema, classFileSchema, libraryFileSchema, storyFileSchema, supportFileSchema, unitFileSchema, type ChapterDef, type LibraryPage, type StoryScene, type SupportPairDef, type UnitDef } from "./schema";
 
 // Parse bằng Zod khi nạp: JSON nhập vào không mang kiểu tuple, và lỗi nội dung lộ ra ngay.
-export const UNIT_DEFS: UnitDef[] = [unitsP1, enemiesP1, unitsP2, enemiesP2, unitsP4, enemiesP4].flatMap((f) => unitFileSchema.parse(f).units);
+export const UNIT_DEFS: UnitDef[] = [unitsP1, enemiesP1, unitsP2, enemiesP2, unitsP4, enemiesP4, unitsP5, enemiesP5].flatMap((f) => unitFileSchema.parse(f).units);
 /** Mọi chương đã có, theo thứ tự chơi (hết phần này sang phần sau). */
-export const CHAPTERS: ChapterDef[] = [ch01, ch02, ch03, ch04, ch05, ch06, ch07, ch08, ch09, ch10, p2ch01, p2ch02, p2ch03, p2ch04, p2ch05, p2ch06, p2ch07, p2ch08, p2ch09, p2ch10, p2ch11, p3ch01, p3ch02, p3ch03, p3ch04, p3ch05, p3ch06, p3ch07, p3ch08, p3ch09, p3ch10, p3ch11, p4ch01, p4ch02, p4ch03, p4ch04, p4ch05, p4ch06, p4ch07, p4ch08, p4ch09, p4ch10].map((c) => chapterSchema.parse(c));
+export const CHAPTERS: ChapterDef[] = [ch01, ch02, ch03, ch04, ch05, ch06, ch07, ch08, ch09, ch10, p2ch01, p2ch02, p2ch03, p2ch04, p2ch05, p2ch06, p2ch07, p2ch08, p2ch09, p2ch10, p2ch11, p3ch01, p3ch02, p3ch03, p3ch04, p3ch05, p3ch06, p3ch07, p3ch08, p3ch09, p3ch10, p3ch11, p4ch01, p4ch02, p4ch03, p4ch04, p4ch05, p4ch06, p4ch07, p4ch08, p4ch09, p4ch10, p5ch01, p5ch02, p5ch03, p5ch04, p5ch05, p5ch06, p5ch07, p5ch08, p5ch09, p5ch10].map((c) => chapterSchema.parse(c));
 
 export interface PartInfo {
   part: number;
@@ -93,6 +108,7 @@ export const PARTS: PartInfo[] = [
   { part: 2, roman: "II", name: "Đinh Bộ Lĩnh", years: "thuở cờ lau – 979", hero: "dinh-bo-linh" },
   { part: 3, roman: "III", name: "Lê Hoàn", years: "979–1001", hero: "le-hoan" },
   { part: 4, roman: "IV", name: "Lý Công Uẩn", years: "1005–1028", hero: "ly-cong-uan" },
+  { part: 5, roman: "V", name: "Lý Thường Kiệt", years: "1069–1077", hero: "ly-thuong-kiet" },
 ];
 
 export const partInfo = (part: number): PartInfo => PARTS.find((p) => p.part === part)!;
@@ -131,11 +147,11 @@ export function hasLegacy(unitId: string, part: number, cleared: Readonly<Record
   return [...parts].some((p) => p < part && partSealed(p, cleared));
 }
 
-export const STORY: StoryScene[] = [storyP1, storyP2, storyP3, storyP4].flatMap((f) => storyFileSchema.parse(f).scenes);
+export const STORY: StoryScene[] = [storyP1, storyP2, storyP3, storyP4, storyP5].flatMap((f) => storyFileSchema.parse(f).scenes);
 /** Cặp Support theo phần. */
-export const SUPPORTS: Record<number, SupportPairDef[]> = { 1: supportFileSchema.parse(supportP1).pairs, 2: supportFileSchema.parse(supportP2).pairs, 3: supportFileSchema.parse(supportP3).pairs, 4: supportFileSchema.parse(supportP4).pairs };
+export const SUPPORTS: Record<number, SupportPairDef[]> = { 1: supportFileSchema.parse(supportP1).pairs, 2: supportFileSchema.parse(supportP2).pairs, 3: supportFileSchema.parse(supportP3).pairs, 4: supportFileSchema.parse(supportP4).pairs, 5: supportFileSchema.parse(supportP5).pairs };
 
-export const LIBRARY: LibraryPage[] = [libraryP1, libraryP2, libraryP3, libraryP4].flatMap((f) => libraryFileSchema.parse(f).pages);
+export const LIBRARY: LibraryPage[] = [libraryP1, libraryP2, libraryP3, libraryP4, libraryP5].flatMap((f) => libraryFileSchema.parse(f).pages);
 export const CLASSES: ClassDef[] = classFileSchema.parse(classTree).classes as ClassDef[];
 
 export const classById = (id: string | undefined): ClassDef | undefined => CLASSES.find((c) => c.id === id);

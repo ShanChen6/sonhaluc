@@ -171,8 +171,8 @@
 2. **Tông Đản (Berserker):** *Tù Trưởng Châu Quảng Nguyên*. Kỹ năng: *Sơn Cước Mãnh Tướng* (+25% sát thương/né tránh trên đồi núi).
 3. **Thân Cảnh Phúc (Bow Knight):** *Phò Mã / Kỵ Xạ Rừng Sâu*. Kỹ năng: *Bóng Ma Rừng Động Giáp* (tấn công từ bụi rậm không bị phản công).
 4. **Lý Kế Nguyên (Admiral):** *Thủy Quân Đô Đốc*. Kỹ năng: *Bá Chủ Sông Nước* (kéo lùi thuyền địch 1 ô).
-5. **Hoàng Kim Mãn & Lưu Kỷ (Twin Guardians):** Bộ đôi Phiên thần biên giới, tăng +4 Phòng thủ khi đứng cạnh nhau.
-6. **Vua Lý Nhân Tông (Buffer):** *Thiếu Niên Hoàng Đế*. Xóa giảm sĩ khí và tăng chí mạng cho đồng minh xung quanh.
+5. **Hoàng Kim Mãn & Lưu Kỷ (Twin Guardians):** Bộ đôi Phiên thần biên giới, tăng +4 Phòng thủ khi đứng cạnh nhau. ✎ Hai người chỉ có trong sách Tống, và sách Tống chép cả hai hàng Tống cuối năm 1076. Game chỉ cho theo đội ở Chương 2–4 (xem [phan-5.md](phan-5.md)).
+6. **Vua Lý Nhân Tông (Buffer):** *Thiếu Niên Hoàng Đế*. Xóa giảm sĩ khí và tăng chí mạng cho đồng minh xung quanh. ✎ Nhân Tông sinh năm 1066, năm 1076 mới 10 tuổi; game không cho ra trận, chỉ nhắc trong hội thoại.
 
 ### II. Danh Sách 10 Chương
 | Chương | Tên màn chơi | Mục tiêu chính | Cơ chế Giải đố & Chiến thuật | Nhiệm vụ phụ |
@@ -183,9 +183,9 @@
 | **4** | **Vây Hãm Thành Ung Châu (1076)** | Hạ thành Ung Châu và đánh bại tướng Tống Tô Giám. | Giải đố công thành: thu thập bao tải đất đắp lũy cao ngang tường thành. | Hoàn thành trong vòng 12 lượt. |
 | **5** | **Phòng Tuyến Như Nguyệt** | Xây dựng 4 lớp phòng thủ bờ Nam sông Như Nguyệt. | Giải đố kiến trúc: bố trí bãi cọc ngầm, lũy tre và hố chông chặn địch đổ bộ. | Bố trí hoàn hảo không lãng phí tài nguyên. |
 | **6** | **Du Kích Rừng Sâu Chi Lăng** | Tiêu diệt 5 đoàn xe tải lương của đại quân Quách Quỳ. | Đánh tiêu hao du kích với Thân Cảnh Phúc rồi rút vào bóng tối. | Không thành viên du kích nào bị hạ. |
-| **7** | **Thủy Chiến Sông Đông Kênh** | Chặn đứng hạm đội tiếp viện của tướng Tống Hòa Mâu. | Dùng thuyền lửa gây cháy lan và kéo lùi thuyền địch mắc cạn. | Đánh chìm soái hạm địch trước lượt 9. |
+| **7** | **Thủy Chiến Sông Đông Kênh** | Chặn đứng hạm đội tiếp viện của tướng Tống Hòa Mâu. | Dùng thuyền lửa gây cháy lan và kéo lùi thuyền địch mắc cạn. | Đánh lui soái hạm địch trước lượt 9. ✎ Sách Tống chép tướng thủy quân là Hòa Mân, không chết trận; game để soái hạm rút chạy. |
 | **8** | **Tử Thủ Bờ Nam Như Nguyệt** | Bảo vệ 3 chiến lũy trung tâm trong 12 lượt. | Tower Defense theo lượt: bắn cháy dây néo cầu phao nhấn chìm lính Tống. | Giữ 3 chiến lũy trên 50% độ bền. |
-| **9** | **Đêm Thiêng: Nam Quốc Sơn Hà** | Kích hoạt bài thơ thần tại đền Trương Hống – Trương Hát và tập kích địch. | Đột nhập ban đêm phát động bài thơ làm sụp đổ sĩ khí quân Tống rồi vượt sông. | Hạ 3 phó tướng địch trong 2 lượt đầu. |
+| **9** | **Đêm Thiêng: Nam Quốc Sơn Hà** | Kích hoạt bài thơ thần tại đền Trương Hống – Trương Hát và tập kích địch. ✎ Bài thơ là truyền thuyết (Toàn thư: "người đời truyền rằng"). | Đột nhập ban đêm phát động bài thơ làm sụp đổ sĩ khí quân Tống rồi vượt sông. | Hạ 3 phó tướng địch trong 2 lượt đầu. |
 | **10** | **"Dùng Biện Sĩ Bàn Hòa" (1077)** | Đưa sứ giả đàm phán nghị hòa với **Quách Quỳ** trong 8 lượt. | Giải đố ngoại giao: chọn lập luận sắc bén buộc quân Tống rút quân. | Hoàn thành đàm phán **không giết Quách Quỳ**. |
 
 ---

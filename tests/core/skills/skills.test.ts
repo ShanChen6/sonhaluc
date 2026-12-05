@@ -304,3 +304,67 @@ describe("kỹ năng riêng Phần 4", () => {
     assert.equal(seen([SKILL.samKy]), true);
   });
 });
+
+describe("kỹ năng riêng Phần 5", () => {
+  it("Tiên Phát Chế Nhân: ba lượt đầu cả đội +1 Di chuyển, lượt 4 thì hết", () => {
+    const setup = mkSetup(["........", "........", "........"], { type: "turn-reached", value: 9 });
+    let s = battle(setup, [
+      mkUnit("k", "player", [0, 0], { skills: [SKILL.tienPhat], stats: { mov: 3 } }),
+      mkUnit("a", "player", [0, 2], { stats: { mov: 3 } }),
+      mkUnit("e", "enemy", [7, 2], { behavior: "hold" }),
+    ]);
+    assert.equal(unitById(s, "a").movBonus, SKILL_NUM.tienPhatMove);
+    s = applyCommand(setup, s, { type: "act", unitId: "a", to: [4, 2], action: { kind: "wait" } }).state;
+    while (s.turn < 4) s = applyCommand(setup, s, { type: "end-turn" }).state;
+    assert.equal(s.turn, 4);
+    assert.equal(unitById(s, "a").movBonus, undefined);
+  });
+
+  it("Sơn Cước Mãnh Tướng: trên đồi đánh mạnh hơn và chịu đòn ít hơn", () => {
+    const setup = mkSetup(["h....", ".....", ".....", ".....", "....."], { type: "turn-reached", value: 9 });
+    const out = (skills?: string[]) => dmg(setup, [mkUnit("t", "player", [0, 0], { skills, stats: { atk: 14 } }), mkUnit("e", "enemy", [1, 0])], "t", [0, 0], "e");
+    assert.equal(out([SKILL.sonCuoc]), out() + SKILL_NUM.sonCuocDamage);
+    const taken = (skills?: string[]) => dmg(setup, [mkUnit("e", "enemy", [1, 0], { stats: { atk: 15 } }), mkUnit("t", "player", [0, 0], { skills })], "e", [1, 0], "t");
+    assert.equal(taken([SKILL.sonCuoc]), taken() - SKILL_NUM.sonCuocReduce);
+    assert.equal(dmg(open, [mkUnit("t", "player", [0, 0], { skills: [SKILL.sonCuoc], stats: { atk: 14 } }), mkUnit("e", "enemy", [1, 0])], "t", [0, 0], "e"), dmg(open, [mkUnit("t", "player", [0, 0], { stats: { atk: 14 } }), mkUnit("e", "enemy", [1, 0])], "t", [0, 0], "e"), "đất bằng thì không cộng");
+  });
+
+  it("Bóng Ma Rừng Động Giáp: bắn từ rừng thì địch không phản đòn", () => {
+    const setup = mkSetup(["f.....", "......"], { type: "turn-reached", value: 9 });
+    const counter = (skills: string[] | undefined, from: [number, number]) => {
+      const s = battle(setup, [mkUnit("p", "player", from, { skills, weaponId: "kiem-sat" }), mkUnit("e", "enemy", [from[0] + 1, from[1]])]);
+      return forecast(combatContext(setup, s), unitById(s, "p"), from, unitById(s, "e")).defender.canStrike;
+    };
+    assert.equal(counter([SKILL.bongMa], [0, 0]), false);
+    assert.equal(counter(undefined, [0, 0]), true);
+    assert.equal(counter([SKILL.bongMa], [0, 1]), true, "ngoài rừng thì vẫn bị phản đòn");
+  });
+
+  it("Bá Chủ Sông Nước: đánh thuyền còn nổi thì đẩy lùi 1 ô", () => {
+    const setup = mkSetup(["RRRRR", "RRRRR"], { type: "turn-reached", value: 9 });
+    const s0 = battle(setup, [
+      mkUnit("k", "player", [0, 0], { skills: [SKILL.baChu], moveType: "boat-light", weaponId: "thuyen-nhe", stats: { atk: 8 } }),
+      mkUnit("b", "enemy", [2, 0], { moveType: "boat-light", weaponId: "thuyen-nhe", stats: { hp: 60, def: 2 }, behavior: "hold" }),
+    ]);
+    const s = applyCommand(setup, s0, { type: "act", unitId: "k", to: [1, 0], action: { kind: "attack", targetId: "b" } }).state;
+    assert.ok(unitById(s, "b").hp > 0);
+    assert.deepEqual(unitById(s, "b").pos, [3, 0]);
+    assert.equal(s.counters[SKILL.baChu], 1);
+  });
+
+  it("Phiên Thần Biên Giới: Hoàng Kim Mãn đứng kề Lưu Kỷ thì chịu đòn ít hơn", () => {
+    const taken = (partner: boolean) =>
+      dmg(
+        open,
+        [
+          mkUnit("e", "enemy", [0, 0], { stats: { atk: 15 } }),
+          mkUnit("hoang-kim-man", "player", [1, 0], { skills: [SKILL.phienThan] }),
+          mkUnit(partner ? "luu-ky" : "linh", "player", [2, 0], { skills: [SKILL.phienThan] }),
+        ],
+        "e",
+        [0, 0],
+        "hoang-kim-man",
+      );
+    assert.equal(taken(true), taken(false) - SKILL_NUM.phienThanReduce);
+  });
+});

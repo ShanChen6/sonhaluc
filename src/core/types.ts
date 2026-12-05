@@ -80,6 +80,8 @@ export interface UnitState {
   triggered?: boolean;
   /** Mắc kẹt (ví dụ thuyền lớn mắc cọc khi nước rút): không di chuyển được. */
   stuck?: boolean;
+  /** Di chuyển cộng thêm trong lượt này (ví dụ Tiên Phát Chế Nhân). */
+  movBonus?: number;
   /** Kỹ năng riêng, ví dụ "hieu-lenh-bach-dang". */
   skills?: string[];
   /** Cấp và EXP (mặc định cấp 1, 0 EXP). */

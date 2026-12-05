@@ -18,7 +18,7 @@ function occupancy(units: readonly UnitState[]): Map<number, UnitState> {
  * Vùng đi của `mover` (Dijkstra theo chi phí địa hình).
  * Đi xuyên qua đồng đội được, không xuyên qua địch; không dừng trên ô đã có người.
  */
-export function reachable(grid: Grid, set: RuleSet, units: readonly UnitState[], mover: UnitState, budget = mover.stuck ? 0 : mover.stats.mov): Reach {
+export function reachable(grid: Grid, set: RuleSet, units: readonly UnitState[], mover: UnitState, budget = mover.stuck ? 0 : mover.stats.mov + (mover.movBonus ?? 0)): Reach {
   const occ = occupancy(units);
   const best = new Map<number, number>();
   const prev = new Map<number, number>();

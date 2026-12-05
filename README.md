@@ -12,7 +12,7 @@ Nền tảng phát hành: **web, responsive** (máy tính, máy tính bảng, đ
 
 | Tài liệu | Nội dung |
 | :--- | :--- |
-| [Thiết kế 10 phần (thay thế)](docs/design/v10/gdd-10-phan.md) | Tài liệu Shan gửi 05/12/2026: 10 phần, 109 chương, cây thăng cấp hai nhánh ([cay-thang-cap.md](docs/design/v10/cay-thang-cap.md)); rà soát lịch sử ở [ra-soat.md](docs/design/v10/ra-soat.md); chiến dịch độc lập và Di sản ở [di-san.md](docs/design/v10/di-san.md); đặc tả Phần 1 ở [phan-1.md](docs/design/v10/phan-1.md), Phần 2 ở [phan-2.md](docs/design/v10/phan-2.md), Phần 3 ở [phan-3.md](docs/design/v10/phan-3.md), Phần 4 ở [phan-4.md](docs/design/v10/phan-4.md) |
+| [Thiết kế 10 phần (thay thế)](docs/design/v10/gdd-10-phan.md) | Tài liệu Shan gửi 05/12/2026: 10 phần, 109 chương, cây thăng cấp hai nhánh ([cay-thang-cap.md](docs/design/v10/cay-thang-cap.md)); rà soát lịch sử ở [ra-soat.md](docs/design/v10/ra-soat.md); chiến dịch độc lập và Di sản ở [di-san.md](docs/design/v10/di-san.md); đặc tả Phần 1 ở [phan-1.md](docs/design/v10/phan-1.md), Phần 2 ở [phan-2.md](docs/design/v10/phan-2.md), Phần 3 ở [phan-3.md](docs/design/v10/phan-3.md), Phần 4 ở [phan-4.md](docs/design/v10/phan-4.md), Phần 5 ở [phan-5.md](docs/design/v10/phan-5.md) |
 | [Game Design Document](docs/design/game-design-document.md) | Kiến trúc các phần, công thức chiến đấu, tài nguyên, nhân vật, đặc tả từng chương |
 | [Kịch bản hội thoại Support](docs/design/support-dialogues.md) | Hội thoại Support C/B/A theo từng phần (Phần I–III theo cấu trúc mới; trục Quân sư đã bỏ) |
 | [Ghi chú đối chiếu lịch sử](docs/design/history-notes/README.md) | Đối chiếu từng phần với Toàn thư, Hoàng Lê nhất thống chí và Đại Nam thực lục |
@@ -41,7 +41,7 @@ Hướng dẫn cho AI làm việc trong repo: [AGENTS.md](AGENTS.md).
 
 ## Trạng thái
 
-Dự án đang ở **M5**: `/game` chơi được Phần 1 Ngô Quyền (10 chương), Phần 2 Đinh Bộ Lĩnh (11 chương), Phần 3 Lê Hoàn (11 chương) và Phần 4 Lý Công Uẩn (10 chương) theo thiết kế 10 phần; các phần là chiến dịch độc lập, chương trong phần mở lần lượt. Có chọn độ khó, hội thoại trước, sau và giữa trận, nhiệm vụ 4 tầng, EXP và lên cấp, thăng cấp binh chủng hai nhánh, chọn quân, kho vũ khí, Support và Thư viện *Sơn Hà Lục*; trận thử lõi ở `/game/test`. Số liệu cân bằng vẫn là số tạm.
+Dự án đang ở **M5**: `/game` chơi được Phần 1 Ngô Quyền (10 chương), Phần 2 Đinh Bộ Lĩnh (11 chương), Phần 3 Lê Hoàn (11 chương) Phần 4 Lý Công Uẩn (10 chương) và Phần 5 Lý Thường Kiệt (10 chương) theo thiết kế 10 phần; các phần là chiến dịch độc lập, chương trong phần mở lần lượt. Có chọn độ khó, hội thoại trước, sau và giữa trận, nhiệm vụ 4 tầng, EXP và lên cấp, thăng cấp binh chủng hai nhánh, chọn quân, kho vũ khí, Support và Thư viện *Sơn Hà Lục*; trận thử lõi ở `/game/test`. Số liệu cân bằng vẫn là số tạm.
 
 ## Chạy trên máy
 

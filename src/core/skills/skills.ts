@@ -54,6 +54,17 @@ export const SKILL = {
   banSon: "than-luc-bang-son",
   /** Lý Phật Mã: mở giao tranh với tướng địch (boss) thì gây thêm sát thương. */
   khaiThien: "khai-thien",
+  // Phần 5
+  /** Lý Thường Kiệt: ba lượt đầu, mọi quân ta +1 Di chuyển. */
+  tienPhat: "tien-phat-che-nhan",
+  /** Tông Đản: đứng trên đồi, núi thì gây thêm sát thương và nhận ít sát thương hơn. */
+  sonCuoc: "son-cuoc-manh-tuong",
+  /** Thân Cảnh Phúc: mở giao tranh từ ô rừng, lau sậy thì địch không phản đòn được. */
+  bongMa: "bong-ma-rung-dong-giap",
+  /** Lý Kế Nguyên: đánh thuyền địch mà thuyền còn nổi thì đẩy nó lùi 1 ô (nếu ô sau lưng trống, thuyền đi được). */
+  baChu: "ba-chu-song-nuoc",
+  /** Hoàng Kim Mãn, Lưu Kỷ: đứng kề người kia thì nhận ít sát thương hơn. */
+  phienThan: "phien-than-bien-gioi",
 } as const;
 
 export const SKILL_NUM = {
@@ -76,10 +87,18 @@ export const SKILL_NUM = {
   samKyVision: 4,
   banSonDamage: 3,
   khaiThienDamage: 2,
+  tienPhatTurns: 3,
+  tienPhatMove: 1,
+  sonCuocDamage: 2,
+  sonCuocReduce: 1,
+  phienThanReduce: 2,
 } as const;
 
 /** Đồng đội mà kỹ năng cần đứng kề (theo id đặt quân). */
 const PARTNER: Record<string, string> = { [SKILL.conTruong]: "dinh-bo-linh" };
+/** Cặp Phiên thần biên giới (theo id đặt quân). */
+const PHIEN_THAN: Record<string, string> = { "hoang-kim-man": "luu-ky", "luu-ky": "hoang-kim-man" };
+const HIGH = new Set(["hill", "mountain"]);
 
 export const has = (u: UnitState, skill: string): boolean => !!u.skills?.includes(skill);
 
@@ -120,6 +139,7 @@ export function skillDamageBonus(v: SkillView, me: UnitState, myPos: Pos, foe: U
   if (has(me, SKILL.nghiaLon) && nghiaLonActive(v, me, myPos)) b += SKILL_NUM.nghiaLonBonus;
   if (has(me, SKILL.banSon) && foe.stats.def > me.stats.def) b += SKILL_NUM.banSonDamage;
   if (initiating && has(me, SKILL.khaiThien) && foe.isBoss) b += SKILL_NUM.khaiThienDamage;
+  if (has(me, SKILL.sonCuoc) && HIGH.has(tagsAt(v, myPos).id)) b += SKILL_NUM.sonCuocDamage;
   return b;
 }
 
@@ -133,6 +153,8 @@ export function skillReduction(v: SkillView, defender: UnitState, defPos: Pos): 
   if (has(defender, SKILL.thanVe) && adjacentAllies(v.units, defender, defPos).some((o) => o.archetypes.includes("lord"))) r += SKILL_NUM.thanVeReduce;
   if (has(defender, SKILL.thapDao) && thapDaoActive(v, defender)) r += SKILL_NUM.thapDaoBonus;
   if (has(defender, SKILL.nghiaLon) && nghiaLonActive(v, defender, defPos)) r += SKILL_NUM.nghiaLonBonus;
+  if (has(defender, SKILL.sonCuoc) && HIGH.has(t.id)) r += SKILL_NUM.sonCuocReduce;
+  if (has(defender, SKILL.phienThan) && adjacentAllies(v.units, defender, defPos).some((o) => o.id === PHIEN_THAN[defender.id])) r += SKILL_NUM.phienThanReduce;
   const heir = living(v.units).some((u) => u.id !== defender.id && u.faction === defender.faction && has(u, SKILL.dongDich) && manhattan(u.pos, defPos) === 1);
   if (heir) r += SKILL_NUM.dongDichReduce;
   return r;
@@ -160,4 +182,16 @@ export function turnStartMorale(units: readonly UnitState[], faction: Faction, m
     if (has(u, SKILL.nghiaPhu) && morale < start) out.push([u.id, SKILL.nghiaPhu, SKILL_NUM.nghiaPhuMorale]);
   }
   return out;
+}
+
+/** Thân Cảnh Phúc mở giao tranh từ rừng, lau sậy: địch không phản đòn. */
+export function blocksCounter(v: SkillView, attacker: UnitState, from: Pos): boolean {
+  const id = tagsAt(v, from).id;
+  return has(attacker, SKILL.bongMa) && (id === "forest" || id === "reeds");
+}
+
+/** Di chuyển cộng thêm cho quân phe `faction` ở lượt `turn` (Tiên Phát Chế Nhân: ba lượt đầu, khi Lý Thường Kiệt còn trên bàn cờ). */
+export function turnMoveBonus(units: readonly UnitState[], faction: Faction, turn: number): number {
+  if (turn > SKILL_NUM.tienPhatTurns) return 0;
+  return living(units).some((u) => u.faction === faction && has(u, SKILL.tienPhat)) ? SKILL_NUM.tienPhatMove : 0;
 }

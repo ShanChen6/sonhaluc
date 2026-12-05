@@ -36,6 +36,10 @@ Nhân vật cũng lệch: ví dụ Phần 1 của cây thăng cấp có Đỗ C�
 | P4 Ch.6 | Đắp đê ngăn lũ sông Hồng năm 1010 | Đê đầu tiên sử chép là đê Cơ Xá (1108); năm 1010 chép đắp thành, đào hào | Đã sửa (06/12/2026): đắp thành đất |
 | P4 Ch.7 | Lý Phật Mã gia nhập năm 1011 | Phật Mã sinh năm 1000; trận đầu sử chép năm 1020 | Đã sửa (06/12/2026): chỉ ra trận ở Ch.10 |
 | P4 Ch.4 | Khống chế chốt gác ngoại thích | Sử chép việc lên ngôi êm, không có giao tranh | Giữ là hư cấu, mục tiêu hạ ít người |
+| P5 nhân vật | Hoàng Kim Mãn, Lưu Kỷ là bộ đôi hộ vệ suốt phần | Chỉ có trong sách Tống; cả hai hàng Tống cuối năm 1076 | Đã sửa (06/12/2026): chỉ theo đội Ch.2–4 |
+| P5 nhân vật | Lý Nhân Tông ra trận làm Buffer | Sinh năm 1066, năm 1076 mới 10 tuổi | Đã sửa (06/12/2026): chỉ nhắc trong hội thoại |
+| P5 Ch.6–8 | Chi Lăng, Đông Kênh, cầu phao | Toàn thư không chép; có trong sách Tống (qua Hoàng Xuân Hãn) | Giữ, ghi nguồn; chưa đối chiếu bản gốc |
+| P5 Ch.9 | Bài thơ *Nam quốc sơn hà* | Toàn thư chép là lời truyền | Giữ, ghi rõ truyền thuyết |
 | P6 Ex | Huyền Trân, Trần Khắc Chung | Có ghi chép; chi tiết "giàn hỏa thiêu" là tục Chiêm, cần ghi nguồn | Giữ, ghi nguồn |
 | P7 Ch.8–10 | Trần Nguyên Hãn được Trần Khát Chân đưa thoát năm 1399 | Trần Nguyên Hãn sinh khoảng 1390 (*cần đối chiếu*); không có ghi chép liên hệ với vụ Đốn Sơn | Ghi là hư cấu, hoặc bỏ mối nối này |
 | P7 Ch.5 | Hồ Nguyên Trừng theo Trần Khát Chân | Con trưởng Hồ Quý Ly; cùng đánh Chiêm năm 1390 là có thể, nhưng Đốn Sơn thì đứng phía bên kia | Giữ đến Ch.7, rời đội trước Ch.8 |

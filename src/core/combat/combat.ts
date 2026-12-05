@@ -18,6 +18,8 @@ export interface CombatContext {
   support?: (unit: UnitState, pos: Pos) => SupportBonus;
   /** Sát thương cộng thêm do kỹ năng; `initiating` = bên mở giao tranh. */
   bonus?: (me: UnitState, myPos: Pos, foe: UnitState, initiating: boolean) => number;
+  /** Bên bị đánh không được phản đòn (ví dụ Bóng Ma Rừng Động Giáp). */
+  noCounter?: (attacker: UnitState, from: Pos, defender: UnitState) => boolean;
 }
 
 export function triangleClassOf(u: UnitState): TriangleClass | null {
@@ -153,7 +155,7 @@ export function forecast(ctx: CombatContext, attacker: UnitState, from: Pos, def
   const dTile = terrainAt(ctx.grid, ctx.set, defender.pos[0], defender.pos[1]);
   const isRanged = defender.weapon.type === "bow" || defender.weapon.type === "crossbow";
   const cornered = isRanged && manhattan(from, defender.pos) === 1 && ctx.set.rules.rangedPenalty.narrowTerrainTags.some((t) => dTile.tags.includes(t));
-  if (cornered || defender.passive) return { attacker: atk, defender: { ...def, canStrike: false, strikes: 0 } };
+  if (cornered || defender.passive || ctx.noCounter?.(attacker, from, defender)) return { attacker: atk, defender: { ...def, canStrike: false, strikes: 0 } };
   return { attacker: atk, defender: def };
 }
 

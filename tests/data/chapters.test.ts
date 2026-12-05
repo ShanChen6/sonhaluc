@@ -131,7 +131,7 @@ test("rewardsFor: thưởng chương và thưởng của nhiệm vụ đã đạ
 test("Phần 3 Lê Hoàn: 11 chương, nhân vật chính có mặt và phải bảo vệ", () => {
   assert.deepEqual(
     PARTS.map((p) => p.hero),
-    ["ngo-quyen", "dinh-bo-linh", "le-hoan", "ly-cong-uan"],
+    ["ngo-quyen", "dinh-bo-linh", "le-hoan", "ly-cong-uan", "ly-thuong-kiet"],
   );
   const p3 = CHAPTERS.filter((c) => c.part === 3);
   assert.equal(p3.length, 11);
@@ -181,4 +181,19 @@ test("Di sản: Ấn Biên niên của phần khác cộng % EXP, nhân vật đ
   const again = loadChapter(id, { cleared, progress: { roster: { "le-hoan": { level: 1, exp: 0, stats: hero(boosted).stats, legacy: true } }, supports: {}, inventory: { convoy: [], materials: 0 } } });
   assert.equal(again.legacy.has("le-hoan"), false);
   assert.equal(sum(hero(again)), sum(hero(boosted)));
+});
+
+test("Phần 5 Lý Thường Kiệt: 10 chương; Lý Thường Kiệt giữ mọi chương trừ Ch.6, Ch.6 giữ Thân Cảnh Phúc", () => {
+  const p5 = chaptersOf(5);
+  assert.equal(p5.length, 10);
+  for (const c of p5) {
+    const units = loadChapter(c.id).initial().units;
+    const key = c.id === "p5-ch06" ? "than-canh-phuc" : "ly-thuong-kiet";
+    assert.ok(units.find((u) => u.id === key)?.isProtected, `${c.id}: ${key}`);
+  }
+  const ch10 = loadChapter("p5-ch10").initial().units;
+  assert.ok(ch10.find((u) => u.id === "su-gia")?.isProtected, "sứ giả cần bảo vệ");
+  const ch4 = CHAPTERS.find((c) => c.id === "p5-ch04")!;
+  assert.ok(ch4.player.some((p) => p.id === "luu-ky") && ch4.player.some((p) => p.id === "hoang-kim-man"), "hai phiên thần còn ở Ch.4");
+  assert.equal(chaptersOf(5).slice(4).some((c) => c.player.some((p) => p.id === "luu-ky" || p.id === "hoang-kim-man")), false, "sau Ch.4 hai người đã hàng Tống");
 });

@@ -1,0 +1,366 @@
+{
+  "id": "p5-ch07",
+  "part": 5,
+  "stage": 2,
+  "number": 7,
+  "title": "Thủy Chiến Sông Đông Kênh (1076)",
+  "context": "Thủy quân Tống do Dương Tùng Tiên, Hòa Mân chỉ huy định vào sông để tiếp ứng đại quân Quách Quỳ. Lý Kế Nguyên chặn đánh hơn mười trận; ở sông Đông Kênh thủy quân Tống thua to, phải lui ra cửa biển (sách sử Tống, theo Hoàng Xuân Hãn; Toàn thư không chép). GDD ghi tên là Hòa Mâu. Bãi lầy và hướng gió là chi tiết của game.",
+  "seed": 5107,
+  "map": {
+    "legend": {
+      "f": "forest",
+      "h": "hill",
+      ".": "plain",
+      "v": "village",
+      "w": "shallow-water",
+      "R": "river",
+      "s": "swamp"
+    },
+    "rows": [
+      "ffhh..ff...v....ff..hh",
+      "..wwwwwRRRRRRRwwwww...",
+      "wwRRRRRRRRRRRRRRRRRwww",
+      "RRRRRRRRRssRRRRRRRRRRR",
+      "RRRRRRRRRRRRRRRRssRRRR",
+      "RRRRRRssRRRRRRRRRRRRRR",
+      "RRRRRRRRRRRRRRRRRRRRRR",
+      "wwRRRRRRRRRRRssRRRRwww",
+      "..wwwwwRRRRRRRwwwwww..",
+      "ff..v...ff..hh...v..ff"
+    ]
+  },
+  "areas": {},
+  "turnLimit": 14,
+  "startingSupply": 60,
+  "startingMorale": 65,
+  "player": [
+    {
+      "id": "ly-ke-nguyen",
+      "unitId": "ly-ke-nguyen",
+      "at": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "ly-thuong-kiet",
+      "unitId": "ly-thuong-kiet",
+      "at": [
+        1,
+        9
+      ]
+    },
+    {
+      "id": "thuy-1",
+      "unitId": "thuy-quan-p5",
+      "at": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "thuy-2",
+      "unitId": "thuy-quan-p5",
+      "at": [
+        2,
+        6
+      ]
+    },
+    {
+      "id": "tien-1",
+      "unitId": "thuyen-cung-ly",
+      "at": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": "tien-2",
+      "unitId": "thuyen-cung-ly",
+      "at": [
+        1,
+        5
+      ]
+    },
+    {
+      "id": "thuy-3",
+      "unitId": "thuy-quan-p5",
+      "at": [
+        3,
+        5
+      ]
+    },
+    {
+      "id": "cung-1",
+      "unitId": "cung-thu-ly",
+      "at": [
+        0,
+        8
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "hoa-man",
+      "unitId": "hoa-man",
+      "at": [
+        20,
+        4
+      ],
+      "behavior": "hold",
+      "isBoss": true,
+      "onZeroHp": "retreat"
+    },
+    {
+      "id": "duong-tung-tien",
+      "unitId": "duong-tung-tien",
+      "at": [
+        16,
+        6
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "lt-1",
+      "unitId": "lau-thuyen-tong-p5",
+      "at": [
+        18,
+        3
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "lt-2",
+      "unitId": "lau-thuyen-tong-p5",
+      "at": [
+        18,
+        5
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "tt-1",
+      "unitId": "thuyen-tong",
+      "at": [
+        13,
+        3
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "tt-2",
+      "unitId": "thuyen-tong",
+      "at": [
+        13,
+        4
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "tt-3",
+      "unitId": "thuyen-tong",
+      "at": [
+        14,
+        5
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "tt-4",
+      "unitId": "thuyen-tong",
+      "at": [
+        12,
+        6
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "bo-1",
+      "unitId": "cung-tong-p5",
+      "at": [
+        15,
+        0
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "bo-2",
+      "unitId": "cung-tong-p5",
+      "at": [
+        16,
+        9
+      ],
+      "behavior": "in-range"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 5,
+      "units": [
+        {
+          "id": "tt-5",
+          "unitId": "thuyen-tong",
+          "at": [
+            21,
+            2
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "tt-6",
+          "unitId": "thuyen-tong",
+          "at": [
+            21,
+            6
+          ],
+          "behavior": "charge"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "som",
+      "trigger": {
+        "defeated": "hoa-man"
+      },
+      "if": {
+        "type": "not",
+        "of": {
+          "type": "turn-reached",
+          "value": 9
+        }
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "man-som",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "lui",
+      "trigger": {
+        "defeated": "hoa-man"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p5-ch07-lui"
+        }
+      ]
+    },
+    {
+      "id": "tien",
+      "trigger": {
+        "defeated": "duong-tung-tien"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Thuyền chỉ huy của Dương Tùng Tiên lùi ra xa."
+        }
+      ]
+    }
+  ],
+  "fire": {
+    "damage": 9,
+    "winds": [
+      "e",
+      "s",
+      "e",
+      "e",
+      "n",
+      "e",
+      "e",
+      "w",
+      "e",
+      "s",
+      "e",
+      "e",
+      "e",
+      "n"
+    ]
+  },
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Đánh lui soái hạm của Hòa Mân",
+      "condition": {
+        "type": "defeat-unit",
+        "unitId": "hoa-man"
+      }
+    },
+    "secondary": [
+      {
+        "id": "som",
+        "text": "Đánh lui soái hạm trước lượt 9",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "man-som",
+          "value": 1
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "ba-chu",
+        "text": "Lý Kế Nguyên đẩy lùi thuyền địch ít nhất 3 lần",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "ba-chu-song-nuoc",
+          "value": 3
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "hoa-cong",
+        "text": "Một mũi tên lửa đốt cùng lúc từ 3 thuyền, không ai gục",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "counter-at-least",
+              "counter": "fire-max",
+              "value": 3
+            },
+            {
+              "type": "no-unit-lost"
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "an-trien": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Thuyền cung ta dùng \"Hỏa công\": lửa lan sang thuyền địch đứng xuôi gió. Hướng gió từng lượt hiện ở bảng trận.",
+    "Lý Kế Nguyên đánh thuyền mà thuyền còn nổi thì đẩy nó lùi 1 ô; đẩy vào bãi lầy thì thuyền đi chậm hẳn."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "ly-ke-nguyen",
+      "ly-thuong-kiet"
+    ]
+  },
+  "dialogues": {
+    "pre": "p5-ch07-pre",
+    "post": "p5-ch07-post"
+  }
+}

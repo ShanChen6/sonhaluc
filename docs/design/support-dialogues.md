@@ -587,55 +587,134 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 
 ## Phần V: Lý Thường Kiệt (1069–1077)
 
-> Chưa rà theo thiết kế 10 phần: các cặp dưới đây là bản cũ của phần nhà Lý, giữ lại để viết lại khi làm Phần 5.
+### Chương 1–10 — Nam quốc sơn hà
 
-### Giai đoạn 2: Chương 5–8 — Bình Chiêm & Đánh phủ đầu *(số chương theo bản 8 phần cũ)*
+#### 1. Lý Thường Kiệt ↔ Tông Đản *(Trục hai cánh tiên phong)*
 
-#### 1. Lý Thánh Tông ↔ Lý Thường Kiệt *(Trục thiên tử & nghĩa đệ)*
-
-##### Support C — Chương 5: Châu Cư Liên
-* **Bối cảnh:** Năm 1069, quân rút về đến Cư Liên sau những trận đánh thành Chiêm không thành.
-* **Lý Thánh Tông:** Khanh làm tiên phong, mà trẫm thì phải lui. Khanh có trách trẫm không?
-* **Lý Thường Kiệt:** Thần chỉ trách mình chưa mở được cửa thành.
-* **Lý Thánh Tông:** Người từ kinh đến báo, Nguyên phi giữ việc trong nước, dân yên, gọi bà là Quan Âm.
-* **Lý Thánh Tông:** Đàn bà còn làm được như thế. Trẫm là nam nhi lại chẳng được việc gì sao?
-* **Lý Thường Kiệt:** Vậy xin bệ hạ cho thần đi trước lần nữa.
-* **Lý Thánh Tông:** Đi đi. Lần này mang Chế Củ về.
-
-#### 2. Lý Thường Kiệt ↔ Tông Đản *(Trục tiên phong biên thùy)*
-
-##### Support C — Chương 6: Trước giờ vượt biên
-* **Bối cảnh:** Năm 1075, bên bản đồ biên giới, hai người chia nhau đường tiến.
+##### Support C — Chương 3–4: Hai đường tiến
+* **Bối cảnh:** Cuối năm 1075, bên bản đồ biên giới, hai người chia nhau đường tiến.
 * **Tông Đản:** Tướng quân đánh Khâm, Liêm bằng đường biển. Tôi lên đường núi vây Ung.
+* *(Ghi chú: Toàn thư năm 1075 chép Lý Thường Kiệt đánh Khâm, Liêm; Tông Đản vây Ung.)*
 * **Lý Thường Kiệt:** Họ đóng thuyền, tập thủy chiến, cấm chợ với ta. Ngồi đợi họ sang thì đã muộn.
-* **Tông Đản:** Đánh trước để chặn mũi nhọn, tôi hiểu. Nhưng đánh vào đất người, đời sau sẽ nói gì?
-* **Lý Thường Kiệt:** Sẽ nói ta đánh để họ không đánh ta. Còn đánh xong mà ở lại thì mới là sai.
-* **Tông Đản:** Vậy hẹn gặp ở dưới thành Ung.
+* **Tông Đản:** Đánh vào đất người, đời sau sẽ nói gì?
+* **Lý Thường Kiệt:** Sẽ nói ta đánh để họ không đánh ta. Đánh xong mà ở lại thì mới là sai.
 
-##### Support B — Chương 8: Khói trên thành Ung
-* **Bối cảnh:** Sau khi thành Ung vỡ, Tô Giám và cả nhà tự thiêu.
+##### Support B — Chương 5: Khói trên thành Ung
+* **Bối cảnh:** Năm 1076, ở bờ nam sông Như Nguyệt, hai người nhắc lại trận thành Ung.
 * **Tông Đản:** Bốn mươi ngày. Người trong thành không một ai hàng.
 * **Lý Thường Kiệt:** Tô Giám là kẻ địch đáng kính. Ta không vui vì cái chết ấy.
-* **Tông Đản:** Quân ta cũng mất nhiều. Đánh đến đây là đủ chưa?
-* **Lý Thường Kiệt:** Đủ rồi. Ta đến để phá thế chuẩn bị của họ, không phải để giữ đất này. Rút quân, đưa dân ba châu về.
-* **Tông Đản:** Họ sẽ sang báo thù.
-* **Lý Thường Kiệt:** Thì ta đón họ ở sông nhà mình.
+* *(Ghi chú: Toàn thư chép Tô Giám cho người nhà chết trước rồi tự thiêu; nhà Tống tặng ông tên thụy Trung Dũng.)*
+* **Tông Đản:** Giờ đến lượt họ sang báo thù.
+* **Lý Thường Kiệt:** Thì ta đón họ ở sông nhà mình. Ở đây, người giữ thành là chúng ta.
 
----
-
-### Giai đoạn 3: Chương 9–12 — Như Nguyệt & Giữ bờ cõi
-
-#### 1. Lý Thường Kiệt ↔ Tông Đản *(tiếp theo)*
-
-##### Support A — Chương 11: Bến Như Nguyệt
-* **Bối cảnh:** Sau khi Quách Quỳ lui quân, hai người đứng bên chiến lũy dọc sông.
-* **Tông Đản:** Giặc lui rồi, nhưng lại lấy mất Quảng Nguyên trên đường về.
+##### Support A — Chương 8–9: Bến Như Nguyệt
+* **Bối cảnh:** Năm 1077, đêm ở chiến lũy bờ nam, sau khi cầu phao của Tống bị phá.
+* **Tông Đản:** Giặc không qua được sông, nhưng ở mạn ngược, Quảng Nguyên đã mất.
 * **Lý Thường Kiệt:** Thắng ở sông, mất ở núi. Ta sẽ không giấu điều ấy.
-* **Tông Đản:** Đánh tiếp lên Quảng Nguyên?
-* **Lý Thường Kiệt:** Quân đã mỏi. Đất ấy, có khi phải lấy về bằng sứ chứ không bằng giáo.
-* **Tông Đản:** Tướng quân là người đánh phủ đầu, mà giờ lại nói chuyện sứ.
-* **Lý Thường Kiệt:** Biết lúc đánh, cũng phải biết lúc dừng. Đó mới là tiên phát chế nhân.
-* *(Ghi chú: Toàn thư không chép tên Tông Đản ở Như Nguyệt; sự có mặt của ông ở đây là suy diễn.)*
+* **Tông Đản:** Tướng quân là người đánh phủ đầu, mà giờ lại không muốn đánh tiếp?
+* **Lý Thường Kiệt:** Biết lúc đánh, cũng phải biết lúc dừng. Có đất phải lấy về bằng sứ chứ không bằng giáo.
+* *(Ghi chú: Toàn thư chỉ chép Tông Đản trong chiến dịch năm 1075; ông có mặt ở Như Nguyệt là **suy diễn**. Năm 1079 nhà Tống trả Quảng Nguyên sau khi Đại Việt sai sứ xin (Toàn thư).)*
+
+#### 2. Lý Thường Kiệt ↔ Lý Kế Nguyên *(Trục quân bộ & quân thủy)*
+
+##### Support C — Chương 3: Gió thuận
+* **Bối cảnh:** Cuối năm 1075, trên thuyền tiến về cửa Khâm.
+* **Lý Kế Nguyên:** Tướng quân đứng mũi thuyền cả buổi. Say sóng thì xuống khoang nằm.
+* **Lý Thường Kiệt:** Ta không say sóng. Ta đang đếm xem bao nhiêu thuyền của họ còn nằm trong xưởng.
+* **Lý Kế Nguyên:** Đốt xưởng thì họ đóng lại được. Đốt người đóng thuyền thì không.
+* **Lý Thường Kiệt:** Ta không đốt người. Ta chỉ cần họ hiểu rằng biển này không phải đường dễ đi.
+* *(Ghi chú: Lý Kế Nguyên có trong sách Tống với vai chỉ huy thủy quân năm 1076–1077; ông dự trận Khâm năm 1075 là **suy diễn**.)*
+
+##### Support B — Chương 5–7: Cọc và thuyền
+* **Bối cảnh:** Năm 1076, ở bến bờ nam sông Như Nguyệt.
+* **Lý Kế Nguyên:** Tôi cắm cọc chặn bến lội, rồi lại phải ra cửa sông chặn thuyền họ. Một người hai việc.
+* **Lý Thường Kiệt:** Vì chỉ có một người làm được cả hai.
+* **Lý Kế Nguyên:** Nếu thủy quân họ vào được sông thì sao?
+* **Lý Thường Kiệt:** Thì cầu phao của Quách Quỳ không cần bắc nữa. Ông giữ cửa sông, tức là giữ cả bờ nam này.
+
+##### Support A — Chương 8–9: Thuyền không về
+* **Bối cảnh:** Năm 1077, sau khi thủy quân Tống lui ra cửa biển.
+* **Lý Kế Nguyên:** Thuyền họ đợi ở cửa biển cả tháng, không vào được. Đại quân bờ bắc không có thuyền.
+* *(Ghi chú: sách Tống chép thủy quân Tống bị chặn, không tiếp ứng được đại quân.)*
+* **Lý Thường Kiệt:** Người ta sẽ nhớ trận Như Nguyệt. Ít ai nhớ trận ở cửa sông.
+* **Lý Kế Nguyên:** Tôi không cần ai nhớ. Chỉ cần sang năm dân bến này còn chèo đò ra chợ.
+
+#### 3. Lý Thường Kiệt ↔ Thân Cảnh Phúc *(Trục Thái úy & phò mã biên trấn)*
+
+##### Support C — Chương 2: Người giữ cửa ngõ
+* **Bối cảnh:** Năm 1075, ở trại biên giới Lạng Châu.
+* **Lý Thường Kiệt:** Họ Thân giữ Lạng Châu bao đời. Đường từ Ung xuống kinh đều qua đất ông.
+* **Thân Cảnh Phúc:** Vậy nên tôi biết rõ: giặc sang thì đất tôi cháy trước.
+* *(Ghi chú: Thân Cảnh Phúc là phò mã, châu mục Lạng Châu (Đại Việt sử lược, sách Tống). Toàn thư chép châu mục Lạng Châu đời trước là Thân Thiệu Thái (năm 1060).)*
+* **Lý Thường Kiệt:** Vì thế ta đánh sang trước. Để đất ông cháy ít hơn.
+* **Thân Cảnh Phúc:** Tôi tin tướng quân. Nhưng xin tướng quân nhớ, người miền núi đánh giỏi nhất ở trong rừng của mình.
+
+##### Support B — Chương 4: Bắn rồi đi
+* **Bối cảnh:** Đầu năm 1076, dưới chân thành Ung.
+* **Lý Thường Kiệt:** Kỵ binh của ông bắn rồi biến mất. Lính Tống gọi ông là ma rừng.
+* **Thân Cảnh Phúc:** Ma thì không ai đánh lại được, vì không ai thấy.
+* **Lý Thường Kiệt:** Nếu quân Tống sang, ta không đủ người giữ các ải. Ông giữ được không?
+* **Thân Cảnh Phúc:** Giữ ải thì không. Nhưng ải mất rồi, đường lương sau lưng giặc vẫn là của tôi.
+
+#### 4. Hoàng Kim Mãn ↔ Lưu Kỷ *(Trục hai phiên thần biên giới)*
+
+##### Support C — Chương 2: Hai châu kề nhau
+* **Bối cảnh:** Năm 1075, đêm trước khi vào trại Tống.
+* **Lưu Kỷ:** Môn Châu với Quảng Nguyên cách nhau mấy ngọn núi, mà mấy năm nay chúng ta mới đứng cạnh nhau.
+* **Hoàng Kim Mãn:** Vì mấy năm nay người Tống mới nhìn sang núi của chúng ta.
+* *(Ghi chú: Lưu Kỷ là thủ lĩnh Quảng Nguyên, Hoàng Kim Mãn là thủ lĩnh Môn Châu (sách Tống). Toàn thư không chép hai người. Lời thoại là viết thêm.)*
+* **Lưu Kỷ:** Đứng cạnh ta thì đừng lùi. Tôi không quen nhìn sau lưng.
+
+##### Support B — Chương 3: Khiên chồng khiên
+* **Bối cảnh:** Cuối năm 1075, sau trận Liêm.
+* **Hoàng Kim Mãn:** Hôm nay khiên ông đỡ cho tôi hai lần.
+* **Lưu Kỷ:** Ông đỡ cho tôi ba lần. Tôi đếm.
+* **Hoàng Kim Mãn:** Người miền xuôi đánh giỏi trên thuyền. Người miền núi chúng ta chỉ có một cách: đứng sát vào nhau.
+
+##### Support A — Chương 4: Núi nhà
+* **Bối cảnh:** Đầu năm 1076, trên dốc đất dưới chân thành Ung.
+* **Lưu Kỷ:** Đánh xong Ung, quân triều về kinh. Còn chúng ta về núi.
+* **Hoàng Kim Mãn:** Và nếu người Tống sang, châu của chúng ta là chỗ họ đi qua đầu tiên.
+* **Lưu Kỷ:** Lúc ấy ông định làm gì?
+* **Hoàng Kim Mãn:** Tôi không biết. Hôm nay thì đứng cạnh ông. Ngày mai, để ngày mai tính.
+* *(Ghi chú: sách Tống chép cuối năm 1076, khi quân Quách Quỳ vào cõi, Lưu Kỷ và Hoàng Kim Mãn hàng Tống. Đoạn này không nói trước điều ấy; game chỉ cho hai người theo đội tới Ch.4.)*
+
+#### 5. Tông Đản ↔ Lý Kế Nguyên *(Trục núi & sông)*
+
+##### Support C — Chương 3–5: Người không biết bơi
+* **Bối cảnh:** Năm 1075–1076, trên bến thuyền.
+* **Lý Kế Nguyên:** Ông đánh trên núi giỏi thế, sao lên thuyền lại bám mạn như trẻ con?
+* **Tông Đản:** Núi đứng yên. Thuyền thì không.
+* **Lý Kế Nguyên:** Ở sông, cái gì cũng chạy. Phải chạy cùng nó.
+* **Tông Đản:** Vậy ông lo sông. Tôi lo đất. Gặp nhau ở bờ.
+
+##### Support B — Chương 8: Đầu cầu
+* **Bối cảnh:** Năm 1077, sau khi cầu phao thứ nhất bị cắt.
+* **Tông Đản:** Lính Tống rơi xuống sông, thuyền ông vớt được bao nhiêu?
+* **Lý Kế Nguyên:** Ai còn sống thì vớt. Ông muốn giết họ à?
+* **Tông Đản:** Không. Tôi chỉ muốn biết ông có giống tôi không.
+
+##### Support A — Chương 9: Bến đò đêm
+* **Bối cảnh:** Năm 1077, đêm vượt sông sang bờ bắc.
+* **Lý Kế Nguyên:** Đò này đưa ông sang. Có đưa ông về được không, là tùy ông.
+* **Tông Đản:** Ông cứ giữ bến. Tôi về chậm thì ông đợi.
+* **Lý Kế Nguyên:** Tôi đợi tới khi trời sáng. Sáng rồi thì quân Tống thấy thuyền tôi.
+* **Tông Đản:** Thế thì trời sáng tôi đã ở bên này rồi.
+
+#### 6. Thân Cảnh Phúc ↔ Lưu Kỷ *(Trục người trong rừng)*
+
+##### Support C — Chương 2: Đường mòn
+* **Bối cảnh:** Năm 1075, trên đường mòn tới trại Tống.
+* **Thân Cảnh Phúc:** Ông đi không gãy một cành khô.
+* **Lưu Kỷ:** Người Quảng Nguyên đi săn từ năm sáu tuổi. Ông cưỡi ngựa trong rừng còn lạ hơn.
+* **Thân Cảnh Phúc:** Ngựa của tôi cũng sinh ra ở rừng.
+
+##### Support B — Chương 4: Mỗi người một núi
+* **Bối cảnh:** Đầu năm 1076, nghỉ chân dưới chân thành Ung.
+* **Lưu Kỷ:** Lạng Châu của ông ở ngay trên đường lớn. Quảng Nguyên của tôi ở tận đầu nguồn.
+* **Thân Cảnh Phúc:** Đường lớn thì giặc đi nhiều. Đầu nguồn thì không ai tới cứu.
+* **Lưu Kỷ:** Vậy ai khổ hơn?
+* **Thân Cảnh Phúc:** Không ai. Mỗi người giữ núi của mình, cho đến khi không giữ được nữa.
 
 ---
 

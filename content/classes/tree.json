@@ -96,6 +96,14 @@
           "units": [
             "ly-phat-ma"
           ]
+        },
+        {
+          "classId": "thai-uy-dai-tuong-quan",
+          "minLevel": 1,
+          "requires": "cleared:p5-ch03",
+          "units": [
+            "ly-thuong-kiet"
+          ]
         }
       ]
     },
@@ -145,6 +153,22 @@
           "item": "binh-phu",
           "units": [
             "le-phung-hieu"
+          ]
+        },
+        {
+          "classId": "manh-tuong-son-lam",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "tong-dan"
+          ]
+        },
+        {
+          "classId": "du-ky-cung-thu",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "tong-dan"
           ]
         }
       ]
@@ -314,6 +338,38 @@
           "item": "binh-phu",
           "units": [
             "nguyen-bac"
+          ]
+        },
+        {
+          "classId": "thiet-giap-tuong-quan",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "hoang-kim-man"
+          ]
+        },
+        {
+          "classId": "than-thuong-tuong",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "hoang-kim-man"
+          ]
+        },
+        {
+          "classId": "thiet-giap-tuong-quan",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "luu-ky"
+          ]
+        },
+        {
+          "classId": "than-thuong-tuong",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "luu-ky"
           ]
         }
       ]
@@ -555,6 +611,22 @@
           "units": [
             "pham-cu-lang"
           ]
+        },
+        {
+          "classId": "tran-bien-phien-than",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "hoang-kim-man"
+          ]
+        },
+        {
+          "classId": "tran-bien-phien-than",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "luu-ky"
+          ]
         }
       ],
       "promotionBonus": {
@@ -586,6 +658,22 @@
           "requires": "cleared:p4-ch02",
           "units": [
             "ly-cong-uan-p4"
+          ]
+        },
+        {
+          "classId": "tran-bien-phien-than",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "hoang-kim-man"
+          ]
+        },
+        {
+          "classId": "tran-bien-phien-than",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "luu-ky"
           ]
         }
       ],
@@ -620,6 +708,14 @@
           "item": "thien-menh-an",
           "units": [
             "le-phung-hieu"
+          ]
+        },
+        {
+          "classId": "khe-dong-do-thong",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "tong-dan"
           ]
         }
       ],
@@ -712,6 +808,22 @@
           "item": "thien-menh-an",
           "units": [
             "trinh-tu"
+          ]
+        },
+        {
+          "classId": "khe-dong-do-thong",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "tong-dan"
+          ]
+        },
+        {
+          "classId": "pho-ma-du-kich-tuong",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "than-canh-phuc"
           ]
         }
       ],
@@ -902,6 +1014,14 @@
           "units": [
             "nguyen-tat-to"
           ]
+        },
+        {
+          "classId": "thuy-su-do-doc",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "ly-ke-nguyen"
+          ]
         }
       ],
       "promotionBonus": {
@@ -926,6 +1046,14 @@
           "item": "thien-menh-an",
           "units": [
             "nguyen-tat-to"
+          ]
+        },
+        {
+          "classId": "thuy-su-do-doc",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "ly-ke-nguyen"
           ]
         }
       ],
@@ -1555,6 +1683,22 @@
           "classId": "thuy-quan-doi-truong",
           "minLevel": 10,
           "item": "an-trien"
+        },
+        {
+          "classId": "do-doc-thuy-su",
+          "minLevel": 10,
+          "item": "an-trien",
+          "units": [
+            "ly-ke-nguyen"
+          ]
+        },
+        {
+          "classId": "yet-kieu-thuy-quy",
+          "minLevel": 10,
+          "item": "an-trien",
+          "units": [
+            "ly-ke-nguyen"
+          ]
         }
       ]
     },
@@ -1653,6 +1797,117 @@
         "def": 2,
         "dex": 1,
         "spd": 1
+      }
+    },
+    {
+      "id": "thai-uy-dai-tuong-quan",
+      "name": "Thái úy đại tướng quân",
+      "tier": 2,
+      "weaponTypes": [
+        "sword",
+        "spear",
+        "boat-light"
+      ],
+      "promotionBonus": {
+        "hp": 3,
+        "atk": 2,
+        "def": 1,
+        "dex": 1,
+        "spd": 1
+      },
+      "promotesTo": [
+        {
+          "classId": "viet-quoc-cong",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "ly-thuong-kiet"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "viet-quoc-cong",
+      "name": "Việt quốc công",
+      "tier": 3,
+      "weaponTypes": [
+        "sword",
+        "spear",
+        "boat-light"
+      ],
+      "promotionBonus": {
+        "hp": 4,
+        "atk": 2,
+        "def": 2,
+        "res": 2,
+        "dex": 1,
+        "lck": 1,
+        "mov": 1
+      }
+    },
+    {
+      "id": "khe-dong-do-thong",
+      "name": "Khê động đô thống",
+      "tier": 3,
+      "weaponTypes": [
+        "axe",
+        "sword",
+        "bow"
+      ],
+      "promotionBonus": {
+        "hp": 5,
+        "atk": 3,
+        "def": 2,
+        "dex": 1
+      }
+    },
+    {
+      "id": "pho-ma-du-kich-tuong",
+      "name": "Phò mã du kích tướng",
+      "tier": 3,
+      "weaponTypes": [
+        "bow",
+        "sword"
+      ],
+      "promotionBonus": {
+        "hp": 4,
+        "atk": 2,
+        "def": 1,
+        "dex": 2,
+        "spd": 2
+      }
+    },
+    {
+      "id": "thuy-su-do-doc",
+      "name": "Thủy sư đô đốc",
+      "tier": 3,
+      "weaponTypes": [
+        "boat-light",
+        "spear",
+        "bow"
+      ],
+      "promotionBonus": {
+        "hp": 5,
+        "atk": 3,
+        "def": 2,
+        "dex": 1,
+        "spd": 1
+      }
+    },
+    {
+      "id": "tran-bien-phien-than",
+      "name": "Trấn biên phiên thần",
+      "tier": 3,
+      "weaponTypes": [
+        "spear",
+        "sword",
+        "axe"
+      ],
+      "promotionBonus": {
+        "hp": 6,
+        "atk": 2,
+        "def": 3,
+        "res": 1
       }
     }
   ]
