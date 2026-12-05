@@ -1,5 +1,7 @@
 "use client";
 
+import { useState } from "react";
+
 // Các màn ngoài trận của bản chơi thử: chọn độ khó, chuẩn bị trận, tổng kết sau trận, Thư viện.
 
 import { DIFFICULTY_LABEL, STAT_LABEL } from "@/components/labels";
@@ -19,6 +21,7 @@ export function DifficultySelect({
   part,
   partName,
   note,
+  classes,
   onPick,
   onBack,
 }: {
@@ -26,9 +29,12 @@ export function DifficultySelect({
   partName: string;
   /** Lời dẫn khi sang phần mới (trao sách, báu vật gia truyền). */
   note?: string;
-  onPick: (d: Difficulty) => void;
+  /** Binh chủng khởi đầu quân sư chọn được (chỉ khi quân sư đời này chưa ra trận). */
+  classes?: { id: string; name: string; text: string; start: Partial<Stats> }[];
+  onPick: (d: Difficulty, classId?: string) => void;
   onBack: () => void;
 }) {
+  const [cls, setCls] = useState(classes?.[0]?.id);
   return (
     <main className="mx-auto flex min-h-dvh max-w-xl flex-col justify-center gap-6 px-6 py-12">
       <h1 className="text-3xl font-bold text-son">
@@ -39,11 +45,32 @@ export function DifficultySelect({
           {note}
         </p>
       )}
+      {classes && classes.length > 0 && (
+        <fieldset className="flex flex-col gap-2">
+          <legend className="mb-1 font-semibold">Quân sư đời này theo nghề gì?</legend>
+          {classes.map((c) => (
+            <label key={c.id} className={`flex cursor-pointer gap-3 rounded border p-3 ${cls === c.id ? "border-son bg-white/50" : "border-dam/40"}`} data-testid={`class-${c.id}`}>
+              <input type="radio" name="avatar-class" value={c.id} checked={cls === c.id} onChange={() => setCls(c.id)} className="mt-1 accent-son" />
+              <span className="flex flex-col gap-0.5">
+                <span className="font-semibold">{c.name}</span>
+                <span className="text-sm text-dam">{c.text}</span>
+                {Object.keys(c.start).length > 0 && (
+                  <span className="text-xs text-dam">
+                    {Object.entries(c.start)
+                      .map(([k, v]) => `${STAT_LABEL[k as keyof Stats]} ${v! > 0 ? "+" : ""}${v}`)
+                      .join(" · ")}
+                  </span>
+                )}
+              </span>
+            </label>
+          ))}
+        </fieldset>
+      )}
       <p>Chọn độ khó cho phần này. Độ khó chỉ đổi cách địch tính nước đi, không đổi chỉ số của địch, và giữ nguyên tới hết phần.</p>
       <ul className="flex flex-col gap-3" aria-label="Độ khó">
         {(["easy", "normal", "hard"] as const).map((d) => (
           <li key={d}>
-            <button className="flex w-full flex-col gap-1 rounded border border-dam/40 p-4 text-left hover:border-son focus-visible:outline-2 focus-visible:outline-son" onClick={() => onPick(d)} autoFocus={d === "normal"}>
+            <button className="flex w-full flex-col gap-1 rounded border border-dam/40 p-4 text-left hover:border-son focus-visible:outline-2 focus-visible:outline-son" onClick={() => onPick(d, classes?.length ? cls : undefined)} autoFocus={d === "normal"}>
               <span className="text-lg font-semibold">{DIFFICULTY_LABEL[d].name}</span>
               <span className="text-sm text-dam">{DIFFICULTY_LABEL[d].text}</span>
             </button>

@@ -26,7 +26,7 @@ import {
 import { promotedStats, promotionTarget } from "@/core/progress/classes";
 import type { Difficulty } from "@/core/types";
 import { STAT_LABEL } from "@/components/labels";
-import { benchFor, canStandAt, chaptersOf, chapterUnlocked, CHAPTERS, classById, partInfo, PARTS, partUnlocked, fixedWeaponIds, LIBRARY, loadChapter, openSlots, placementUnitId, rewardsFor, sceneById, supportPair, SUPPORTS, unitDef } from "@/data/chapters";
+import { benchFor, canStandAt, chaptersOf, chapterUnlocked, CHAPTERS, AVATAR_CLASSES, classById, classIdOf, partInfo, PARTS, partUnlocked, fixedWeaponIds, LIBRARY, loadChapter, openSlots, placementUnitId, rewardsFor, sceneById, supportPair, SUPPORTS, unitDef } from "@/data/chapters";
 import { RULESET, weapon } from "@/data/rules";
 import type { StoryScene } from "@/data/schema";
 import { clearSave, cleanName, loadSave, NAME_MAX, newSave, recordClear, writeSave, type SaveData } from "@/lib/save";
@@ -124,9 +124,11 @@ export default function GameFlow() {
           part={part}
           partName={partInfo(part).name}
           note={heirloomNote(save!, part)}
+          classes={save!.progress.roster[partInfo(part).avatar] ? undefined : AVATAR_CLASSES.map((c) => ({ id: c.id, name: c.name, text: c.avatar!.text, start: c.avatar!.start }))}
           onBack={() => setScreen({ k: "title" })}
-          onPick={(d) => {
-            const progress = part > 1 ? inheritHeirloom(save!.progress, part, partInfo(part - 1).avatar) : save!.progress;
+          onPick={(d, classId) => {
+            let progress = part > 1 ? inheritHeirloom(save!.progress, part, partInfo(part - 1).avatar) : save!.progress;
+            if (classId) progress = { ...progress, avatarClass: { ...progress.avatarClass, [String(part)]: classId } };
             update({ ...save!, progress, difficulty: { ...save!.difficulty, [String(part)]: d } });
             setScreen({ k: "chapters" });
           }}
@@ -183,7 +185,7 @@ export default function GameFlow() {
       const setProgress = (pr: Progress) => update({ ...save!, progress: pr });
       const rows: RosterRow[] = players.map((u) => {
         const ud = unitDef(unitIdOf(u.id));
-        const cls = classById(progress.roster[u.id]?.classId ?? ud?.classId);
+        const cls = classById(classIdOf(progress, u.id, ud?.id));
         const target = classById(promotionTarget(cls, u.level ?? 1, cleared) ?? undefined);
         const isFixed = fixed.has(u.id);
         return {
@@ -242,7 +244,7 @@ export default function GameFlow() {
           onPromote={(id) => {
             const pr = withEntry(progress, id);
             const entry = pr.roster[id]!;
-            const cls = classById(entry.classId ?? unitDef(unitIdOf(id))?.classId);
+            const cls = classById(classIdOf(progress, id, unitIdOf(id)));
             const to = classById(promotionTarget(cls, entry.level, cleared) ?? undefined);
             if (to) setProgress(applyPromotion(pr, id, to.id, promotedStats(entry.stats, to)));
           }}

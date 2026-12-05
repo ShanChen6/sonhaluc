@@ -178,3 +178,8 @@ Cùng cách làm với Phần I; mọi số là số tạm.
 | Hỏa công (lệnh) | Đơn vị cầm cung hoặc nỏ, chỉ ở chương có `fire` | Mỗi đơn vị một lần mỗi trận: bắn lửa vào một thuyền địch trong tầm. Lửa gây `fire.damage` rồi lan sang thuyền địch kề theo chiều gió của lượt. |
 
 Lệnh *Hỏa công* là `{ kind: "skill", skill: "fire", targetId }`. Thuyền Chiêm ở Ch.8 bị bão đánh đắm theo kịch bản, không cần đánh.
+
+## Ghi chú triển khai: ra lệnh tại chỗ và nghề của quân sư (05/12/2026)
+
+- Chọn một quân phe ta thì bảng lệnh hiện ngay cho chỗ đang đứng (Đánh nếu có địch trong tầm, kỹ năng, Chờ). Địch đánh được từ chỗ đứng có viền đỏ; chạm vào là xem dự báo. Chạm ô xanh vẫn đi như cũ.
+- Nghề khởi đầu của quân sư là binh chủng có khối `avatar { start, weaponId, text }` trong `content/classes/part-1.json`. Lựa chọn lưu ở `Progress.avatarClass` theo phần; khi quân sư đời ấy chưa có trong đội hình, `loadChapter` cộng `start` vào chỉ số gốc và đổi vũ khí. Binh chủng hiện tại tra bằng `classIdOf`.

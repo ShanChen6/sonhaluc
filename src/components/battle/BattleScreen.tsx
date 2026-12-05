@@ -253,6 +253,7 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
       const at = attackTiles(grid, reach, selected.weapon.range);
       for (const k of v.moveTiles) at.delete(k);
       v.attackTiles = at;
+      v.targetIds = new Set(targetsFrom(selected, selected.pos).map((t) => t.id));
     } else if (selected && standPos) {
       v.selectedId = selected.id;
       v.previewPos = standPos;
@@ -362,7 +363,9 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
 
   const info = (selected && mode.k !== "idle" ? selected : inspectUnit) ?? undefined;
   const tile = inspect ? terrainAt(grid, setup.set, inspect[0], inspect[1]) : undefined;
-  const targets = selected && standPos ? targetsFrom(selected, standPos) : [];
+  // Ô ra lệnh: ô vừa chọn đi tới, hoặc chính chỗ đang đứng (đánh hay chờ tại chỗ, không cần đi).
+  const cmdPos: Pos | undefined = mode.k === "moved" ? mode.to : mode.k === "selected" && selected ? selected.pos : undefined;
+  const targets = selected && cmdPos ? targetsFrom(selected, cmdPos) : [];
 
   return (
     <div className="flex min-h-dvh flex-col lg:h-dvh lg:flex-row">
@@ -433,24 +436,25 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
           </section>
         )}
 
-        {mode.k === "moved" && selected && (
+        {mode.k === "selected" && selected && <p className="text-sm">Chạm một ô xanh để đi, hoặc ra lệnh ngay tại chỗ.</p>}
+        {cmdPos && selected && (
           <div className="flex flex-wrap gap-2" role="group" aria-label="Lệnh">
             {targets.length > 0 && (
-              <button className="btn" onClick={() => setMode({ k: "target", id: selected.id, to: mode.to })}>
+              <button className="btn" data-testid="cmd-attack" onClick={() => setMode({ k: "target", id: selected.id, to: cmdPos })}>
                 Đánh
               </button>
             )}
             {(["recruit", "mark", "fire"] as const)
-              .filter((k) => skillTargets(setup, state, selected, mode.to, k).length > 0)
+              .filter((k) => skillTargets(setup, state, selected, cmdPos, k).length > 0)
               .map((k) => (
-                <button key={k} className="btn" data-testid={`skill-${k}`} onClick={() => setMode({ k: "skill", id: selected.id, to: mode.to, skill: k })}>
+                <button key={k} className="btn" data-testid={`skill-${k}`} onClick={() => setMode({ k: "skill", id: selected.id, to: cmdPos, skill: k })}>
                   {SKILL_BUTTON[k].label}
                 </button>
               ))}
             <button
               className="btn"
               onClick={() => {
-                run({ type: "act", unitId: selected.id, to: mode.to, action: { kind: "wait" } });
+                run({ type: "act", unitId: selected.id, to: cmdPos, action: { kind: "wait" } });
                 setMode({ k: "idle" });
               }}
             >

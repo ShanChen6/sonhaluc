@@ -53,6 +53,25 @@ test("đặt tên, xem hội thoại Ch.1, vào trận thấy nhiệm vụ và t
   expect(errors).toEqual([]);
 });
 
+test("quân sư chọn nghề Thư Kiếm ở đầu phần; chọn quân là ra lệnh tại chỗ được, không cần đi", async ({ page }) => {
+  await page.goto("/game");
+  await page.getByRole("button", { name: "Bắt đầu" }).click();
+  await page.getByLabel("Tên quân sư").fill("Hà");
+  await page.getByRole("button", { name: "Vào truyện" }).click();
+  await expect(page.getByTestId("class-chap-but")).toBeVisible();
+  await page.getByTestId("class-thu-kiem").click();
+  await page.getByRole("button", { name: /^Bình thường/ }).click();
+  await page.getByRole("button", { name: /Chương 1:/ }).click();
+  await skipToBattle(page);
+  const tap = await tapper(page, 16, 10);
+  await tap(1, 9);
+  await expect(page.getByTestId("unit-card")).toContainText("Kiếm sắt");
+  const cmd = page.getByRole("group", { name: "Lệnh" });
+  await expect(cmd.getByRole("button", { name: "Chờ" })).toBeVisible();
+  await cmd.getByRole("button", { name: "Chờ" }).click();
+  await expect(cmd).toHaveCount(0);
+});
+
 /** Bản lưu đã thắng các chương trước `n` (để mở chương `n`). */
 async function seedCleared(page: Page, name: string, n: number, difficulty = "normal") {
   const cleared = Object.fromEntries(Array.from({ length: n - 1 }, (_, i) => [`p1-ch${String(i + 1).padStart(2, "0")}`, { bestTurns: 9, achieved: ["main"] }]));

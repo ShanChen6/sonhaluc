@@ -49,6 +49,8 @@ export interface Progress {
   inventory: Inventory;
   /** Báu vật gia truyền (GDD 4.0): mỗi lần sang phần mới, quân sư đời sau nhận +1 vào chỉ số cao nhất của đời trước. */
   heirlooms?: Heirloom[];
+  /** Binh chủng khởi đầu quân sư đã chọn, theo phần ("1", "2"…). */
+  avatarClass?: Record<string, string>;
 }
 
 export interface Heirloom {
@@ -75,6 +77,13 @@ export function inheritHeirloom(progress: Progress, part: number, fromId: string
 }
 
 /** Cộng mọi báu vật đã nhận vào chỉ số khởi đầu của quân sư đời mới (chỉ dùng khi đời này chưa có trong đội hình). */
+/** Chỉ số khởi đầu của quân sư theo binh chủng đã chọn (không xuống dưới 0, HP tối thiểu 1). */
+export function withAvatarStart(stats: Stats, start: Partial<Stats> = {}): Stats {
+  const out = { ...stats };
+  for (const [k, v] of Object.entries(start)) out[k as keyof Stats] = Math.max(k === "hp" ? 1 : 0, out[k as keyof Stats] + (v ?? 0));
+  return out;
+}
+
 export function withHeirlooms(stats: Stats, heirlooms: readonly Heirloom[] = []): Stats {
   const out = { ...stats };
   for (const h of heirlooms) out[h.stat] += 1;

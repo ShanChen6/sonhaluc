@@ -10,6 +10,8 @@ export interface ClassDef {
   promotesTo?: { classId: string; minLevel: number; /** "cleared:<id chương>" */ requires?: string };
   /** Chỉ số cộng thêm khi thăng lên binh chủng này. */
   promotionBonus?: Partial<Stats>;
+  /** Binh chủng khởi đầu quân sư chọn được ở đầu mỗi phần: chỉ số cộng/trừ so với gốc và vũ khí cầm lúc đầu. */
+  avatar?: { start: Partial<Stats>; weaponId: string; text: string };
 }
 
 /** Điều kiện cốt truyện đã thỏa chưa. Hiện chỉ có dạng "cleared:<id chương>". */

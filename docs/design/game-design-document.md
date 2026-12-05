@@ -90,7 +90,9 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
 
   | Binh chủng (bậc 1) | Ai dùng | Thăng lên (bậc 2) | Điều kiện | Mở thêm vũ khí |
   | :--- | :--- | :--- | :--- | :--- |
-  | *Chấp Bút* (quạt lệnh, cung) | Quân sư | *Sử Quân Sư* | `Lv.10` | Nỏ |
+  | *Chấp Bút* (quạt lệnh, cung) | Quân sư (chọn ở đầu phần) | *Sử Quân Sư* | `Lv.10` | Nỏ |
+  | *Thư Kiếm* (kiếm) | Quân sư (chọn ở đầu phần) | *Thư Kiếm Tướng* | `Lv.10` | Cung |
+  | *Trì Giáo* (giáo) | Quân sư (chọn ở đầu phần) | *Hộ Thư Tướng* | `Lv.10` | Rìu |
   | *Nha tướng Ái Châu* | Ngô Quyền | *Ngô Vương* | Sự kiện cốt truyện: thắng Chương 8 (xưng vương ở Cổ Loa, năm 939) | Giáo |
   | *Phủ việt* | Dương Tam Kha | *Trấn thủ* | `Lv.10` | Giáo |
   | *Giáo binh* | Đinh Công Trứ | *Giáo tướng* | `Lv.10` | Kiếm |
@@ -115,7 +117,7 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
 
 * **Ý tưởng:** Một dòng họ không có trong sử sách, đời đời giữ cuốn sách *Sơn Hà Lục*, ghi lại những trận đánh giữ nước. Mỗi phần, người chơi điều khiển **một hậu duệ mới** của dòng họ này. Nhân vật đứng bên cạnh chủ tướng lịch sử của thời đó với vai **quân sư**. Vì 7 phần trải dài gần 850 năm (938–1789), mô hình dòng tộc giữ được tính liền mạch mà không cần nhân vật bất tử.
 * **Tên gọi:** Người chơi đặt tên ở Phần I; các đời sau mặc định mang cùng tên đệm của dòng họ, người chơi có thể đổi. Nhân vật lịch sử gọi là *tiên sinh* hoặc *quân sư*; nhân vật gọi chủ tướng là *chúa công*.
-* **Binh chủng:** *Chấp Bút* *(Tactician — Bút lệnh & Cung/Nỏ nhẹ)*. **Kỹ năng riêng – Ghi vào sử sách:** Một lần mỗi trận, đánh dấu một đồng minh. Nếu đồng minh đó hạ chỉ huy địch hoặc hoàn thành mục tiêu, toàn quân tăng *Sĩ khí* và mở một mục mới trong *Sơn Hà Lục*. Thăng cấp: *Chấp Bút* → *Sử Quân Sư*.
+* **Binh chủng:** *Chấp Bút* *(Tactician — Bút lệnh & Cung/Nỏ nhẹ)*. **Kỹ năng riêng – Ghi vào sử sách:** Một lần mỗi trận, đánh dấu một đồng minh. Nếu đồng minh đó hạ chỉ huy địch hoặc hoàn thành mục tiêu, toàn quân tăng *Sĩ khí* và mở một mục mới trong *Sơn Hà Lục*. Thăng cấp: *Chấp Bút* → *Sử Quân Sư*. **Chọn nghề (Shan chốt 05/12/2026):** đầu mỗi phần, quân sư đời mới chọn một trong ba nghề khởi đầu. *Chấp Bút* chỉ số cân bằng, Kháng và May mắn cao. *Thư Kiếm* cầm kiếm, Công, Kỹ, Tốc cao hơn nhưng Kháng và May mắn thấp hơn; thăng lên *Thư Kiếm Tướng*. *Trì Giáo* cầm giáo, HP và Thủ cao hơn nhưng chậm hơn; thăng lên *Hộ Thư Tướng*. Kỹ năng *Ghi vào sử sách* giữ nguyên ở cả ba nghề. Số chỉ số là số tạm.
 * **Nguyên tắc với lịch sử:** Quân sư **không thay đổi kết cục lịch sử**. Các trận thắng, thua và biến cố lớn giữ nguyên. Lựa chọn của người chơi chỉ ảnh hưởng đến nhánh hội thoại, số người sống sót trong các nhân vật không định danh, và nội dung được ghi vào sách.
 * **Gục ngã:** Nếu quân sư gục, trận thua ngay (tương đương chủ tướng gục).
 * **Chuyển đời giữa các phần:** Cuối mỗi phần, quân sư viết chương kết vào *Sơn Hà Lục* và trao sách cho đời sau. Đầu phần mới, người chơi nhận lại một báu vật gia truyền mang theo một chỉ số nhỏ được thừa kế (ví dụ +1 chỉ số cao nhất của đời trước).

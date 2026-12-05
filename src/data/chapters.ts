@@ -43,7 +43,7 @@ import libraryP2 from "../../content/library/part-2.json";
 import classesP1 from "../../content/classes/part-1.json";
 import classesP2 from "../../content/classes/part-2.json";
 import type { ClassDef } from "../core/progress/classes";
-import { applyRoster, emptyProgress, linksFor, withHeirlooms, type Progress } from "../core/progress/campaign";
+import { applyRoster, emptyProgress, linksFor, withAvatarStart, withHeirlooms, type Progress } from "../core/progress/campaign";
 import type { Difficulty } from "../core/types";
 import { RULESET, weapon } from "./rules";
 import { chapterSchema, classFileSchema, libraryFileSchema, storyFileSchema, supportFileSchema, unitFileSchema, type ChapterDef, type LibraryPage, type StoryScene, type SupportPairDef, type UnitDef } from "./schema";
@@ -92,6 +92,8 @@ export const LIBRARY: LibraryPage[] = [libraryP1, libraryP2].flatMap((f) => libr
 export const CLASSES: ClassDef[] = [classesP1, classesP2].flatMap((f) => classFileSchema.parse(f).classes as ClassDef[]);
 
 export const classById = (id: string | undefined): ClassDef | undefined => CLASSES.find((c) => c.id === id);
+/** Binh chủng khởi đầu quân sư chọn được. */
+export const AVATAR_CLASSES: ClassDef[] = CLASSES.filter((c) => c.avatar);
 export const unitDef = (id: string | undefined): UnitDef | undefined => UNIT_DEFS.find((d) => d.id === id);
 
 export function supportPair(id: string): SupportPairDef | undefined {
@@ -261,8 +263,14 @@ export function loadChapter(id: string, opts: LoadOptions = {}): LoadedChapter {
   const players = applyRoster(
     placements.map((p) => {
       const u = instantiate(p, "player", areas, playerName, def.practice);
-      // Quân sư đời mới chưa có trong đội hình: cộng báu vật gia truyền vào chỉ số khởi đầu.
-      if (u.isAvatar && !progress.roster[u.id] && heirlooms.length) {
+      // Quân sư đời mới chưa có trong đội hình: áp binh chủng đã chọn và báu vật gia truyền vào chỉ số khởi đầu.
+      if (u.isAvatar && !progress.roster[u.id]) {
+        const cls = classById(progress.avatarClass?.[String(def.part)]);
+        if (cls?.avatar) {
+          u.stats = withAvatarStart(u.stats, cls.avatar.start);
+          u.weapon = weapon(cls.avatar.weaponId);
+          u.durability = u.weapon.durability;
+        }
         u.stats = withHeirlooms(u.stats, heirlooms);
         u.hp = u.stats.hp;
       }
@@ -280,4 +288,13 @@ export function loadChapter(id: string, opts: LoadOptions = {}): LoadedChapter {
     objectives: def.objectives,
     initial: () => createBattle(units, { seed: def.seed, morale: def.startingMorale, playerSupply: def.startingSupply }, setup),
   };
+}
+
+/** Binh chủng hiện tại của một đơn vị phe ta: theo đội hình, quân sư thì theo lựa chọn đầu phần, còn lại theo UnitDef. */
+export function classIdOf(progress: Progress, id: string, unitId: string | undefined): string | undefined {
+  const r = progress.roster[id];
+  if (r?.classId) return r.classId;
+  const ud = unitDef(r?.unitId ?? unitId ?? id);
+  if (ud?.isAvatar) return progress.avatarClass?.[String(ud.part)] ?? ud.classId;
+  return ud?.classId;
 }

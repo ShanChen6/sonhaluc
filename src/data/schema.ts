@@ -188,6 +188,10 @@ export const classFileSchema = z
           weaponTypes: z.array(weaponType).min(1),
           promotesTo: z.object({ classId: z.string(), minLevel: z.number().int().min(1), requires: z.string().regex(/^cleared:p[1-7]-ch\d{2}$/).optional() }).strict().optional(),
           promotionBonus: z.object(Object.fromEntries(Object.keys(statsShape).map((k) => [k, z.number().int().optional()]))).strict().optional(),
+          avatar: z
+            .object({ start: z.object(Object.fromEntries(Object.keys(statsShape).map((k) => [k, z.number().int().optional()]))).strict(), weaponId: z.string(), text: z.string().min(1) })
+            .strict()
+            .optional(),
         })
         .strict(),
     ),

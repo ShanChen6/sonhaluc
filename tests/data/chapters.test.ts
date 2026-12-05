@@ -5,7 +5,7 @@ import { posKey } from "../../src/core/grid/grid";
 import { reachable } from "../../src/core/grid/pathfinding";
 import type { Condition } from "../../src/core/objectives/objectives";
 import { applyCommand, type BattleState } from "../../src/core/turn/battle";
-import { benchFor, canStandAt, chapterById, CHAPTERS, loadChapter, openSlots, rewardsFor, sceneById } from "../../src/data/chapters";
+import { AVATAR_CLASSES, benchFor, canStandAt, chapterById, CHAPTERS, classIdOf, loadChapter, openSlots, rewardsFor, sceneById } from "../../src/data/chapters";
 
 test("mỗi chương nạp được, quân sư mang tên người chơi", () => {
   for (const c of CHAPTERS) {
@@ -127,4 +127,20 @@ test("rewardsFor: thưởng chương và thưởng của nhiệm vụ đã đạ
   const def = chapterById("p1-ch01");
   assert.deepEqual(rewardsFor(def, ["main"]), [def.rewards]);
   assert.equal(rewardsFor(def, ["main", "chests"]).length, 2);
+});
+
+test("quân sư chọn nghề đầu phần: đổi chỉ số khởi đầu, vũ khí và binh chủng", () => {
+  assert.deepEqual(
+    AVATAR_CLASSES.map((c) => c.id),
+    ["chap-but", "thu-kiem", "tri-giao"],
+  );
+  const base = loadChapter("p1-ch01").initial().units.find((u) => u.id === "quan-su-p1")!;
+  const progress = { roster: {}, supports: {}, inventory: { convoy: [], materials: 0 }, avatarClass: { "1": "thu-kiem" } };
+  const kiem = loadChapter("p1-ch01", { progress }).initial().units.find((u) => u.id === "quan-su-p1")!;
+  assert.equal(kiem.weapon.id, "kiem-sat");
+  assert.equal(kiem.stats.atk, base.stats.atk + 2);
+  assert.equal(kiem.stats.res, base.stats.res - 2);
+  assert.equal(classIdOf(progress, "quan-su-p1", "quan-su-p1"), "thu-kiem");
+  // Phần II chưa chọn thì vẫn là Chấp Bút.
+  assert.equal(classIdOf(progress, "quan-su-p2", "quan-su-p2"), "chap-but");
 });
