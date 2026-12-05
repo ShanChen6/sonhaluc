@@ -5,7 +5,7 @@ import { forecast } from "../../../src/core/combat/combat";
 import { gridFromRows } from "../../../src/core/grid/grid";
 import { heirloomStat, inheritHeirloom, emptyProgress, withHeirlooms } from "../../../src/core/progress/campaign";
 import { SKILL } from "../../../src/core/skills/skills";
-import { alive, applyCommand, combatContext, createBattle, unitById, visibleEnemies, type BattleSetup } from "../../../src/core/turn/battle";
+import { alive, applyCommand, combatContext, createBattle, evaluateOutcome, unitById, visibleEnemies, type BattleSetup } from "../../../src/core/turn/battle";
 import { evaluate } from "../../../src/core/objectives/objectives";
 import type { ScriptEvent } from "../../../src/core/turn/script";
 import { RULESET } from "../../../src/data/rules";
@@ -76,6 +76,12 @@ describe("cơ chế mới Phần II", () => {
     const r = applyCommand(setup, s0, { type: "act", unitId: "a", to: [0, 1], action: { kind: "attack", targetId: "e" } });
     assert.equal(unitById(r.state, "a").durability, unitById(s0, "a").durability);
     assert.equal(unitById(r.state, "e").durability, unitById(s0, "e").durability);
+  });
+
+  it("diễn tập: người cần bảo vệ rời sân không làm thua trận", () => {
+    const units = [mkUnit("a", "player", [0, 0], { isProtected: true, hp: 0 }), mkUnit("b", "player", [2, 2]), mkUnit("e", "enemy", [1, 1], { behavior: "hold" })];
+    assert.equal(evaluateOutcome(open({ practice: true }), battle(open({ practice: true }), units)), "ongoing");
+    assert.equal(evaluateOutcome(open(), battle(open(), units)), "defeat");
   });
 
   it("hành quân (march): địch đi về vùng đích, không đánh; tới nơi thì kích hoạt sự kiện theo id", () => {

@@ -1,0 +1,300 @@
+{
+  "id": "p2-ch06",
+  "part": 2,
+  "stage": 2,
+  "number": 6,
+  "title": "Mười đạo quân — Diễn tập dưới chân Hoa Lư",
+  "context": "Năm 971, Lê Hoàn làm Thập đạo tướng quân, Nguyễn Bặc làm Định quốc công. Mùa xuân năm 974, triều đình định quân mười đạo. Đây là buổi diễn tập, không phải trận có thật.",
+  "seed": 2606,
+  "practice": true,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "=": "road",
+      "h": "hill",
+      "f": "forest",
+      "M": "mountain",
+      "C": "cliff",
+      "c": "cave",
+      "G": "gate",
+      "s": "swamp",
+      "L": "rampart"
+    },
+    "rows": [
+      "MMCCMM....MMCCCMMM",
+      "M....M..h.M.....CM",
+      "C.....=====.....CC",
+      "C..f..=...=..s..LG",
+      "M.....=...=.....LM",
+      "MM....=.h.====..LM",
+      "C.....=.......=..C",
+      "C..s..=..f....=..C",
+      "M.....=====...=..M",
+      "M.h...........=.MM",
+      "MMCCMMMM..MMCCMMMM"
+    ]
+  },
+  "areas": {
+    "cua": {
+      "tiles": [
+        [
+          17,
+          3
+        ]
+      ]
+    },
+    "truoc-cua": {
+      "rect": [
+        14,
+        2,
+        17,
+        5
+      ]
+    }
+  },
+  "turnLimit": 10,
+  "startingSupply": 60,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "quan-su-p2",
+      "unitId": "quan-su-p2",
+      "at": [
+        2,
+        5
+      ]
+    },
+    {
+      "id": "le-hoan",
+      "unitId": "le-hoan",
+      "at": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "nguyen-bac",
+      "unitId": "nguyen-bac",
+      "at": [
+        3,
+        6
+      ]
+    },
+    {
+      "id": "td-bo-1",
+      "unitId": "quan-thap-dao-bo",
+      "at": [
+        4,
+        3
+      ]
+    },
+    {
+      "id": "td-bo-2",
+      "unitId": "quan-thap-dao-bo",
+      "at": [
+        4,
+        7
+      ]
+    },
+    {
+      "id": "td-cung-1",
+      "unitId": "quan-thap-dao-cung",
+      "at": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "td-cung-2",
+      "unitId": "quan-thap-dao-cung",
+      "at": [
+        2,
+        7
+      ]
+    },
+    {
+      "id": "td-ky-1",
+      "unitId": "quan-thap-dao-ky",
+      "at": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": "td-ky-2",
+      "unitId": "quan-thap-dao-ky",
+      "at": [
+        1,
+        6
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "pham-hap-dt",
+      "unitId": "pham-hap-dien-tap",
+      "at": [
+        16,
+        3
+      ],
+      "behavior": "hold",
+      "isBoss": true
+    },
+    {
+      "id": "dt-bo-1",
+      "unitId": "bo-dien-tap",
+      "at": [
+        15,
+        2
+      ],
+      "behavior": "guard-area",
+      "guardArea": "truoc-cua"
+    },
+    {
+      "id": "dt-bo-2",
+      "unitId": "bo-dien-tap",
+      "at": [
+        15,
+        4
+      ],
+      "behavior": "guard-area",
+      "guardArea": "truoc-cua"
+    },
+    {
+      "id": "dt-cung-1",
+      "unitId": "cung-dien-tap",
+      "at": [
+        15,
+        1
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "dt-cung-2",
+      "unitId": "cung-dien-tap",
+      "at": [
+        16,
+        5
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "dt-ky-1",
+      "unitId": "ky-dien-tap",
+      "at": [
+        11,
+        7
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "dt-bo-3",
+      "unitId": "bo-dien-tap",
+      "at": [
+        9,
+        3
+      ],
+      "behavior": "charge"
+    }
+  ],
+  "reinforcements": [],
+  "events": [],
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Phe Lê Hoàn chiếm cửa ngõ do phe Phạm Hạp giữ trong 10 lượt",
+      "condition": {
+        "type": "area-reached",
+        "area": "cua"
+      }
+    },
+    "secondary": [
+      {
+        "id": "ven-toan",
+        "text": "Không đơn vị nào của ta bị loại khỏi sân tập",
+        "condition": {
+          "type": "no-unit-lost"
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "hoan-hap",
+        "text": "Lê Hoàn tự tay đánh Phạm Hạp ra khỏi sân tập",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "down-by:le-hoan:pham-hap-dt",
+          "value": 1
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ba-binh",
+        "text": "Cả ba binh chủng thập đạo (bộ, cung, kỵ) đều ra đòn",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "feat-at-least",
+              "feat": "attack",
+              "units": [
+                "td-bo-1",
+                "td-bo-2"
+              ],
+              "value": 1
+            },
+            {
+              "type": "feat-at-least",
+              "feat": "attack",
+              "units": [
+                "td-cung-1",
+                "td-cung-2"
+              ],
+              "value": 1
+            },
+            {
+              "type": "feat-at-least",
+              "feat": "attack",
+              "units": [
+                "td-ky-1",
+                "td-ky-2"
+              ],
+              "value": 1
+            }
+          ]
+        },
+        "reward": {
+          "weapons": [
+            "giao-ky"
+          ]
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Diễn tập bằng binh khí gỗ: không mất Độ bền; ai về 0 HP chỉ rời sân.",
+    "Kỵ binh chạy nhanh trên đường cái nhưng chậm trong núi và đầm.",
+    "Cửa ngõ nằm sau ba lớp lũy; phe giữ cửa bắn tên từ trên lũy."
+  ],
+  "deployment": {
+    "forced": [
+      "quan-su-p2",
+      "le-hoan",
+      "td-bo-1",
+      "td-cung-1",
+      "td-ky-1"
+    ]
+  },
+  "dialogues": {
+    "pre": "p2-ch06-pre",
+    "post": "p2-ch06-post"
+  }
+}

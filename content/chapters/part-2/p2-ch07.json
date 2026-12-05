@@ -1,0 +1,365 @@
+{
+  "id": "p2-ch07",
+  "part": 2,
+  "stage": 2,
+  "number": 7,
+  "title": "Đêm máu ở Hoa Lư — Truy bắt Đỗ Thích",
+  "context": "Mùa đông năm 979, Chi hậu nội nhân Đỗ Thích giết Đinh Tiên Hoàng và Đinh Liễn. Lệnh lùng bắt rất gấp. Nguyễn Bặc, Đinh Điền và Lê Hoàn giữ cung, rước Vệ Vương Đinh Toàn sáu tuổi.",
+  "seed": 2707,
+  "vision": 2,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "=": "road",
+      "W": "citadel-wall",
+      "G": "gate",
+      "P": "palace",
+      "w": "shallow-water",
+      "f": "forest",
+      "M": "mountain",
+      "v": "village"
+    },
+    "rows": [
+      "M..f......f.....M.",
+      ".WWWWWWWGWWWWWWWW.",
+      ".W......=.......W.",
+      ".W.ww...=...ww..W.",
+      ".W..w..PPP..w...W.",
+      ".G=====PPP=====.G.",
+      ".W..w..PPP..w...W.",
+      ".W.ww...=...ww..W.",
+      ".W......=.......W.",
+      ".WWWWWWWGWWWWWWWW.",
+      "f....M.......f..M."
+    ]
+  },
+  "areas": {
+    "noi-cung": {
+      "rect": [
+        2,
+        2,
+        15,
+        8
+      ]
+    },
+    "dien": {
+      "rect": [
+        7,
+        4,
+        9,
+        6
+      ]
+    },
+    "cong": {
+      "tiles": [
+        [
+          8,
+          1
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          16,
+          5
+        ],
+        [
+          8,
+          9
+        ]
+      ]
+    }
+  },
+  "turnLimit": 14,
+  "startingSupply": 50,
+  "startingMorale": 45,
+  "player": [
+    {
+      "id": "quan-su-p2",
+      "unitId": "quan-su-p2",
+      "at": [
+        7,
+        3
+      ]
+    },
+    {
+      "id": "ve-vuong",
+      "unitId": "ve-vuong-dinh-toan",
+      "at": [
+        8,
+        5
+      ]
+    },
+    {
+      "id": "nguyen-bac",
+      "unitId": "nguyen-bac",
+      "at": [
+        9,
+        3
+      ]
+    },
+    {
+      "id": "le-hoan",
+      "unitId": "le-hoan",
+      "at": [
+        9,
+        7
+      ]
+    },
+    {
+      "id": "pham-hap",
+      "unitId": "pham-hap",
+      "at": [
+        7,
+        7
+      ]
+    },
+    {
+      "id": "td-bo-1",
+      "unitId": "quan-thap-dao-bo",
+      "at": [
+        8,
+        2
+      ]
+    },
+    {
+      "id": "td-bo-2",
+      "unitId": "quan-thap-dao-bo",
+      "at": [
+        8,
+        8
+      ]
+    },
+    {
+      "id": "td-cung-1",
+      "unitId": "quan-thap-dao-cung",
+      "at": [
+        6,
+        5
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "loan-0",
+      "unitId": "ke-thua-loan",
+      "at": [
+        15,
+        2
+      ],
+      "behavior": "in-range"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "loan-1",
+      "trigger": {
+        "turn": 2,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Ngoài thành có kẻ thừa lúc rối ren định lẻn vào cung."
+        },
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "loan-1",
+              "unitId": "ke-thua-loan",
+              "at": [
+                0,
+                4
+              ],
+              "behavior": "flee",
+              "goalArea": "dien",
+              "tag": "lan-vao"
+            },
+            {
+              "id": "loan-2",
+              "unitId": "ke-thua-loan",
+              "at": [
+                17,
+                6
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "loan-3",
+              "unitId": "ke-thua-loan",
+              "at": [
+                8,
+                0
+              ],
+              "behavior": "flee",
+              "goalArea": "dien",
+              "tag": "lan-vao"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loan-2",
+      "trigger": {
+        "turn": 5,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "loan-4",
+              "unitId": "ke-thua-loan",
+              "at": [
+                8,
+                10
+              ],
+              "behavior": "flee",
+              "goalArea": "dien",
+              "tag": "lan-vao"
+            },
+            {
+              "id": "loan-5",
+              "unitId": "ke-thua-loan",
+              "at": [
+                0,
+                6
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "loan-6",
+              "unitId": "ke-thua-loan",
+              "at": [
+                17,
+                4
+              ],
+              "behavior": "flee",
+              "goalArea": "dien",
+              "tag": "lan-vao"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mua",
+      "trigger": {
+        "turn": 9
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p2-ch07-t9"
+        },
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "do-thich",
+              "unitId": "do-thich",
+              "at": [
+                12,
+                7
+              ],
+              "behavior": "flee",
+              "goalArea": "cong",
+              "isBoss": true,
+              "onZeroHp": "capture"
+            }
+          ]
+        },
+        {
+          "type": "reveal",
+          "units": [
+            "do-thich"
+          ]
+        },
+        {
+          "type": "notice",
+          "text": "Trời đổ mưa. Đỗ Thích thò tay ra khỏi máng nước hứng nước uống, bị lộ chỗ nấp và tìm đường chạy ra cổng."
+        }
+      ]
+    }
+  ],
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Bảo vệ Vệ Vương Đinh Toàn và bắt sống Đỗ Thích",
+      "condition": {
+        "type": "defeat-unit",
+        "unitId": "do-thich"
+      }
+    },
+    "secondary": [
+      {
+        "id": "cong",
+        "text": "Không để kẻ thừa loạn nào lẻn tới điện giữa",
+        "condition": {
+          "type": "counter-at-most",
+          "counter": "escaped:lan-vao",
+          "value": 0
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "bac-bat",
+        "text": "Nguyễn Bặc là người bắt được Đỗ Thích",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "down-by:nguyen-bac:do-thich",
+          "value": 1
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "si-khi",
+        "text": "Giữ Sĩ khí phe ta không xuống dưới 30 trong cả trận",
+        "condition": {
+          "type": "morale-min-at-least",
+          "value": 30
+        },
+        "reward": {
+          "weapons": [
+            "no-cung"
+          ]
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Đêm tối: chỉ thấy người trong 2 ô quanh quân ta. Đỗ Thích đang nấp đâu đó trong cung; chưa ai tìm ra.",
+    "Lượt 9 trời mưa, Đỗ Thích lộ chỗ nấp và chạy ra một trong bốn cổng. Để y thoát thì không còn bắt được.",
+    "Kẻ lẻn vào nhắm tới điện giữa; người đứng chặn trên đường sẽ buộc chúng phải vòng."
+  ],
+  "deployment": {
+    "forced": [
+      "quan-su-p2",
+      "ve-vuong",
+      "nguyen-bac",
+      "pham-hap",
+      "le-hoan"
+    ]
+  },
+  "dialogues": {
+    "pre": "p2-ch07-pre",
+    "post": "p2-ch07-post"
+  }
+}

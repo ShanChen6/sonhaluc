@@ -1,0 +1,491 @@
+{
+  "id": "p2-ch08",
+  "part": 2,
+  "stage": 2,
+  "number": 8,
+  "title": "Tây Đô và ngọn lửa trên sông",
+  "context": "Cuối năm 979, Nguyễn Bặc, Đinh Điền, Phạm Hạp ngờ Lê Hoàn sẽ bất lợi cho vua nhỏ, chia đường thủy bộ tiến về kinh. Lê Hoàn đánh ở Tây Đô; Điền, Bặc thua, đem quân thủy ra đánh.",
+  "seed": 2808,
+  "fire": {
+    "damage": 9,
+    "winds": [
+      "w",
+      "w",
+      "n",
+      "w",
+      "s",
+      "e",
+      "e",
+      "e",
+      "s",
+      "e",
+      "e",
+      "e",
+      "n",
+      "e",
+      "e",
+      "e"
+    ]
+  },
+  "map": {
+    "legend": {
+      ".": "plain",
+      "=": "road",
+      "F": "fort",
+      "h": "hill",
+      "f": "forest",
+      "v": "village",
+      "x": "ferry",
+      "R": "river",
+      "w": "shallow-water",
+      "r": "reeds"
+    },
+    "rows": [
+      "..h..f.......h....f...",
+      ".FFF.....=========....",
+      ".FFF..h..=...v....=.h.",
+      "..=......=.....f..=...",
+      "..=====..=...h....=..v",
+      "......=====.......=...",
+      "r..x.....r....x.....r.",
+      "wwwwwwwwwwwwwwwwwwwwww",
+      "RRRRRRRRRRRRRRRRRRRRRR",
+      "RRRRRRRRRRRRRRRRRRRRRR",
+      "RRRRRRRRRRRRRRRRRRRRRR",
+      "wwwwwwwwwwwwwwwwwwwwww"
+    ]
+  },
+  "areas": {
+    "tay-do": {
+      "rect": [
+        1,
+        1,
+        3,
+        2
+      ]
+    }
+  },
+  "turnLimit": 16,
+  "startingSupply": 70,
+  "startingMorale": 55,
+  "player": [
+    {
+      "id": "quan-su-p2",
+      "unitId": "quan-su-p2",
+      "at": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "le-hoan",
+      "unitId": "le-hoan",
+      "at": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "td-bo-2",
+      "unitId": "quan-thap-dao-bo",
+      "at": [
+        3,
+        2
+      ]
+    },
+    {
+      "id": "td-bo-1",
+      "unitId": "quan-thap-dao-bo",
+      "at": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "td-cung-1",
+      "unitId": "quan-thap-dao-cung",
+      "at": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "td-cung-2",
+      "unitId": "quan-thap-dao-cung",
+      "at": [
+        3,
+        1
+      ]
+    },
+    {
+      "id": "td-ky-1",
+      "unitId": "quan-thap-dao-ky",
+      "at": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "td-ky-2",
+      "unitId": "quan-thap-dao-ky",
+      "at": [
+        3,
+        4
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "dinh-dien",
+      "unitId": "dinh-dien",
+      "at": [
+        11,
+        2
+      ],
+      "behavior": "charge",
+      "isBoss": true,
+      "onZeroHp": "retreat"
+    },
+    {
+      "id": "bac-bo",
+      "unitId": "nguyen-bac-khoi-binh",
+      "at": [
+        13,
+        4
+      ],
+      "behavior": "charge",
+      "isBoss": true,
+      "onZeroHp": "retreat"
+    },
+    {
+      "id": "kb-1",
+      "unitId": "quan-khoi-binh",
+      "at": [
+        9,
+        3
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "kb-2",
+      "unitId": "quan-khoi-binh",
+      "at": [
+        10,
+        5
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "kb-cung",
+      "unitId": "cung-khoi-binh",
+      "at": [
+        12,
+        1
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "kb-3",
+      "unitId": "quan-khoi-binh",
+      "at": [
+        15,
+        3
+      ],
+      "behavior": "charge"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "ra-song",
+      "trigger": {
+        "turn": 6
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p2-ch08-t6"
+        },
+        {
+          "type": "notice",
+          "text": "Điền, Bặc đem quân thủy ra sông. Thuyền ta xuống bến."
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "thuy-1",
+              "unitId": "thuy-quan-dai-co-viet",
+              "at": [
+                3,
+                7
+              ]
+            },
+            {
+              "id": "thuy-2",
+              "unitId": "thuy-quan-dai-co-viet",
+              "at": [
+                4,
+                7
+              ]
+            },
+            {
+              "id": "thuy-3",
+              "unitId": "thuy-quan-dai-co-viet",
+              "at": [
+                14,
+                7
+              ]
+            },
+            {
+              "id": "thuy-4",
+              "unitId": "thuy-quan-dai-co-viet",
+              "at": [
+                9,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "type": "remove",
+          "units": [
+            "dinh-dien",
+            "bac-bo"
+          ]
+        },
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "dien-thuyen",
+              "unitId": "thuyen-chi-huy-khoi-binh",
+              "at": [
+                12,
+                9
+              ],
+              "behavior": "charge",
+              "isBoss": true
+            },
+            {
+              "id": "bac-thuyen",
+              "unitId": "thuyen-chi-huy-khoi-binh",
+              "at": [
+                16,
+                9
+              ],
+              "behavior": "hold",
+              "isBoss": true,
+              "onZeroHp": "capture"
+            },
+            {
+              "id": "tkb-1",
+              "unitId": "thuyen-khoi-binh",
+              "at": [
+                10,
+                9
+              ],
+              "behavior": "in-range"
+            },
+            {
+              "id": "tkb-2",
+              "unitId": "thuyen-khoi-binh",
+              "at": [
+                11,
+                9
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "tkb-3",
+              "unitId": "thuyen-khoi-binh",
+              "at": [
+                13,
+                9
+              ],
+              "behavior": "in-range"
+            },
+            {
+              "id": "tkb-4",
+              "unitId": "thuyen-khoi-binh",
+              "at": [
+                14,
+                9
+              ],
+              "behavior": "hold"
+            },
+            {
+              "id": "pham-hap-kb",
+              "unitId": "pham-hap-khoi-binh",
+              "at": [
+                20,
+                4
+              ],
+              "behavior": "charge",
+              "isBoss": true,
+              "onZeroHp": "retreat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thuyen-chiem",
+      "trigger": {
+        "turn": 8,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p2-ch08-t8"
+        },
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "chiem-1",
+              "unitId": "thuyen-chiem",
+              "at": [
+                21,
+                8
+              ],
+              "tag": "chiem"
+            },
+            {
+              "id": "chiem-2",
+              "unitId": "thuyen-chiem",
+              "at": [
+                21,
+                9
+              ],
+              "tag": "chiem"
+            },
+            {
+              "id": "chiem-3",
+              "unitId": "thuyen-chiem",
+              "at": [
+                21,
+                10
+              ],
+              "tag": "chiem"
+            },
+            {
+              "id": "chiem-4",
+              "unitId": "thuyen-chiem",
+              "at": [
+                20,
+                10
+              ],
+              "tag": "chiem"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bao",
+      "trigger": {
+        "turn": 10
+      },
+      "effects": [
+        {
+          "type": "remove",
+          "units": [
+            "chiem-1",
+            "chiem-2",
+            "chiem-3",
+            "chiem-4"
+          ],
+          "text": "Bão nổi ngoài cửa biển. Thuyền Chiêm của Ngô Nhật Khánh đắm cả."
+        }
+      ]
+    }
+  ],
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Pha bộ: đẩy lui Đinh Điền và Nguyễn Bặc khỏi Tây Đô. Pha sông (từ lượt 6): hạ thuyền Đinh Điền, bắt Nguyễn Bặc; Phạm Hạp rút chạy",
+      "condition": {
+        "type": "all",
+        "of": [
+          {
+            "type": "defeat-unit",
+            "unitId": "dien-thuyen"
+          },
+          {
+            "type": "defeat-unit",
+            "unitId": "bac-thuyen"
+          },
+          {
+            "type": "defeat-unit",
+            "unitId": "pham-hap-kb"
+          }
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "hoa-cong",
+        "text": "Đốt ít nhất 4 thuyền bằng một đợt Hỏa công",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "fire-max",
+          "value": 4
+        },
+        "reward": {
+          "materials": 3
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "hoan-dien",
+        "text": "Lê Hoàn đánh chìm thuyền Đinh Điền",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "down-by:le-hoan:dien-thuyen",
+          "value": 1
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không mất đơn vị nào",
+        "condition": {
+          "type": "no-unit-lost"
+        },
+        "reward": {
+          "weapons": [
+            "thuyen-chi-huy"
+          ]
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Từ lượt 6 trận chuyển ra sông. Cung nỏ trên bờ dùng được Hỏa công một lần mỗi người.",
+    "Lửa lan sang thuyền địch đứng ngay xuôi chiều gió; xem ô Gió để canh lượt gió đông.",
+    "Lượt 8 thuyền Chiêm xuất hiện ngoài cửa sông, lượt 10 gặp bão. Không cần đánh."
+  ],
+  "deployment": {
+    "forced": [
+      "quan-su-p2",
+      "le-hoan",
+      "td-cung-1",
+      "td-cung-2"
+    ]
+  },
+  "dialogues": {
+    "pre": "p2-ch08-pre",
+    "post": "p2-ch08-post"
+  }
+}

@@ -542,7 +542,8 @@ function runScript(setup: BattleSetup, s: BattleState, events: BattleEvent[], tu
 }
 
 export function evaluateOutcome(setup: BattleSetup, s: BattleState): Outcome {
-  if (s.units.some((u) => u.faction === "player" && u.isProtected && u.hp <= 0)) return "defeat";
+  // Diễn tập: người cần bảo vệ bị đánh ra khỏi sân chỉ là rời sân, không thua.
+  if (!setup.practice && s.units.some((u) => u.faction === "player" && u.isProtected && u.hp <= 0)) return "defeat";
   if (alive(s, "player").length === 0) return "defeat";
   if (evaluate(s, setup.victory)) return "victory";
   if (setup.turnLimit !== undefined && s.turn > setup.turnLimit) return "defeat";

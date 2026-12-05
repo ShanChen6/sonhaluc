@@ -106,3 +106,94 @@
 * **Quân sư:** Tôi chép lại cả nụ cười ấy. Sử cũng chép y bề ngoài cười nói như không.
 * *(Ghi chú: phỏng theo Toàn thư. Năm 979 Ngô Nhật Khánh dẫn thuyền Chiêm Thành vào đánh Hoa Lư, gặp bão mà chết; xem Chương 8.)*
 * **Đinh Bộ Lĩnh:** Chép thì chép. Ta không giết người đã hàng.
+
+## p2-ch05-pre — Hai cánh sứ quân
+* **Bối cảnh:** Năm 968. Phần lớn các sứ quân đã hàng. Còn Kiều Công Hãn giữ Phong Châu và Lý Khuê giữ Siêu Loại.
+* **Đinh Bộ Lĩnh:** Hai nơi cách nhau một con sông. Đánh một nơi thì nơi kia kéo sang đánh sau lưng.
+* *(Ghi chú: Toàn thư kê Kiều Công Hãn (Kiều Tam Chế) giữ Phong Châu, Lý Khuê (Lý Lãng Công) giữ Siêu Loại trong mười hai sứ quân, và chép Bộ Lĩnh “một phen cất quân là dẹp yên”, không chép từng trận.)*
+* **Lê Hoàn:** Thì đánh cả hai cùng lúc. Quân chia hai cánh, cánh nào xong trước thì kéo sang giúp cánh kia.
+* **Quân sư:** Giữa đồng có ba chốt chứa lương của sứ quân. Lấy được sớm thì quân ta không phải lo đói.
+* **Nguyễn Bặc:** Tôi theo cánh trái. Đinh Liễn theo cánh phải.
+* **Đinh Bộ Lĩnh:** Đánh xong hai cánh này, đất này mới là một nhà.
+
+## p2-ch05-post — Lên ngôi ở Hoa Lư
+* **Bối cảnh:** Năm Mậu Thìn (968). Ở Hoa Lư, Đinh Bộ Lĩnh lên ngôi hoàng đế, đặt quốc hiệu là Đại Cồ Việt.
+* **Nguyễn Bặc:** Đất Hoa Lư hẹp, núi đá bọc quanh. Đóng đô ở đây thì giặc khó vào.
+* *(Ghi chú: Toàn thư chép năm Mậu Thìn [968] vua lên ngôi, đặt quốc hiệu Đại Cồ Việt, dời kinh về động Hoa Lư, dựng đô mới, đắp thành đào hào, xây cung điện, đặt triều nghi.)*
+* **Đinh Bộ Lĩnh:** Thằng bé cầm cờ lau ngày trước, nay ngồi chỗ này. Các ngươi có thấy lạ không?
+* **Lê Hoàn:** Không lạ. Ngày ấy bệ hạ đã đánh như người làm vua rồi.
+* **Quân sư:** Hôm nay tôi chép tên nước mới. Sách nhà tôi có thêm một trang đầu.
+* **Đinh Bộ Lĩnh:** Tiên sinh chép cả tên người đứng cạnh ta. Không có họ thì không có trang ấy.
+
+## p2-ch06-pre — Mười đạo quân
+* **Bối cảnh:** Mùa xuân năm 974, dưới chân núi Hoa Lư. Triều đình vừa định quân mười đạo; Thập đạo tướng quân Lê Hoàn cho các đạo diễn tập.
+* **Lê Hoàn:** Hôm nay không có giặc. Phạm Hạp giữ cửa ngõ, ta đánh. Ai bị gậy gỗ chạm ngực thì ra khỏi sân.
+* *(Ghi chú: Toàn thư chép năm 971 định giai phẩm văn võ, Lê Hoàn làm Thập đạo tướng quân, Nguyễn Bặc làm Định quốc công; mùa xuân năm 974 định quân mười đạo. Toàn thư không chép trận đánh nào năm 968–978; buổi diễn tập này là **hư cấu** để giới thiệu quân thập đạo.)*
+* **Phạm Hạp:** Thập đạo tướng quân đừng trách nếu tôi giữ cửa quá chặt.
+* **Nguyễn Bặc:** Hạp, giữ thì giữ cho thật. Diễn tập mà nương tay thì đến lúc có giặc chẳng ai biết mình yếu ở đâu.
+* **Quân sư:** Bộ, cung, kỵ mỗi thứ một việc. Kỵ binh chạy nhanh trên đường cái, vào núi thì chậm như người đi bộ.
+* **Lê Hoàn:** Bệ hạ và Nam Việt Vương đang đứng trên gò xem. Đừng để ta mất mặt.
+* *(Ghi chú: Đinh Liễn được phong Nam Việt Vương; năm 972 ông đi sứ nhà Tống, năm 973 nhà Tống phong vương cho cha con họ Đinh. Đinh Tiên Hoàng và Đinh Liễn đứng xem là chi tiết viết thêm.)*
+
+## p2-ch06-post — Thái tử Hạng Lang
+* **Bối cảnh:** Buổi diễn tập đã xong. Trên đường về cung, các tướng nói chuyện năm tháng sau.
+* **Nguyễn Bặc:** Quân mười đạo thế là thành hình. Từ nay giữ nước không phải trông vào mấy ông sứ quân nữa.
+* **Phạm Hạp:** Tôi thua mà vui. Cửa ngõ ấy, có giặc thật thì tôi biết phải sửa chỗ nào.
+* **Quân sư:** Tôi nghe năm nay bệ hạ định lập con nhỏ là Hạng Lang làm thái tử.
+* *(Ghi chú: Toàn thư chép năm Mậu Dần [978] vua lập con nhỏ là Hạng Lang làm hoàng thái tử, bỏ con trưởng là Nam Việt Vương Liễn. Cảnh này đặt câu chuyện sớm hơn để báo trước biến cố năm 979.)*
+* **Lê Hoàn:** Việc nhà vua, kẻ làm tướng không nên bàn. Chỉ mong trong cung đừng có chuyện.
+* **Nguyễn Bặc:** Nam Việt Vương theo vua từ ngày cờ lau. Ông ấy sẽ nghĩ gì?
+
+## p2-ch07-pre — Đêm ở cung Hoa Lư
+* **Bối cảnh:** Mùa đông năm Kỷ Mão (979). Vua và Nam Việt Vương Liễn vừa bị Chi hậu nội nhân Đỗ Thích giết khi vua say nằm ở sân cung. Đỗ Thích biến mất trong cung.
+* **Nguyễn Bặc:** Đóng hết bốn cổng. Không ai được ra, không ai được vào.
+* *(Ghi chú: Toàn thư chép mùa xuân năm 979 Nam Việt Vương Liễn sai người giết thái tử Hạng Lang; mùa đông, Đỗ Thích giết vua và Liễn khi vua say rượu nằm trong sân cung. Cảnh vua bị hại chỉ được kể, không chơi được.)*
+* **Lê Hoàn:** Vệ Vương còn nhỏ. Phải giữ người cho bằng được. Mất Vệ Vương là mất cả nhà Đinh.
+* **Phạm Hạp:** Trong cung tối như mực. Thắp đuốc thì kẻ gian thấy ta trước.
+* **Quân sư:** Năm năm trước trong cung có lời đồn: Đỗ Thích nằm mơ thấy sao rơi vào miệng, lại có câu “Đỗ Thích thí Đinh Đinh”.
+* *(Ghi chú: Toàn thư chép lời sấm năm 974 và giấc mơ của Đỗ Thích. Game kể lại như lời đồn trong cung và ghi rõ là **sấm truyền**.)*
+* **Nguyễn Bặc:** Lời đồn thì để sau. Lục từng hành lang, từng máng nước. Y không ra khỏi cung được đâu.
+
+## p2-ch07-t9 — Mưa
+* **Bối cảnh:** Lượt 9. Trời đổ mưa. Ở một góc cung có bàn tay thò ra khỏi máng nước hứng nước mưa.
+* **Phạm Hạp:** Kia! Trong máng nước có người.
+* *(Ghi chú: Toàn thư chép Đỗ Thích núp trong máng nước của cung ba ngày; trời mưa, y khát, thò tay hứng nước uống thì bị cung nữ trông thấy.)*
+* **Nguyễn Bặc:** Đỗ Thích! Bắt sống. Ta phải hỏi y trước mặt cả triều.
+
+## p2-ch07-post — Rước Vệ Vương
+* **Bối cảnh:** Đỗ Thích đã bị bắt và xử tội. Nguyễn Bặc, Đinh Điền và Lê Hoàn rước Vệ Vương Đinh Toàn lên ngôi. Dương Thái hậu ngồi sau rèm.
+* **Dương Thái hậu:** Con ta mới sáu tuổi. Các khanh là bề tôi cũ của tiên đế, xin hết lòng giúp nó.
+* *(Ghi chú: Toàn thư chép Nguyễn Bặc bắt được Đỗ Thích và xử tội; Bặc, Đinh Điền, Lê Hoàn rước Vệ Vương Toàn, sáu tuổi, lên ngôi; mẹ là Dương Thị được tôn làm hoàng thái hậu. Tên Dương Vân Nga là theo truyền thống dân gian.)*
+* **Lê Hoàn:** Thần xin đem thân này giữ ngôi cho Vệ Vương.
+* **Nguyễn Bặc:** *(khẽ, với Phạm Hạp)* Lời ấy hay. Để xem việc làm có như lời không.
+* **Quân sư:** Tôi chép đêm nay vào sách mà tay còn run. Một nhà dựng nước mười năm, mất trong một đêm.
+
+## p2-ch08-pre — Hai lời trước trận
+* **Bối cảnh:** Cuối năm 979. Lê Hoàn nhiếp chính, xưng Phó Vương. Nguyễn Bặc, Đinh Điền, Phạm Hạp cất quân theo hai đường thủy bộ tiến về kinh.
+* **Nguyễn Bặc:** Hạp, Hoàn đã xưng Phó Vương. Vua nhỏ trong tay y. Ta khởi binh không phải làm loạn, mà là giữ ngôi cho nhà Đinh.
+* *(Ghi chú: Toàn thư chép Bặc, Điền, Hạp ngờ Lê Hoàn sẽ làm điều bất lợi cho vua nhỏ nên khởi binh. Sử thần Ngô Sĩ Liên bàn rằng hai ông khởi binh không phải làm loạn mà một lòng phù tá nhà Đinh. Cuộc nói chuyện này là viết thêm.)*
+* **Phạm Hạp:** Tôi theo ông từ khi còn đánh nhau bằng gậy gỗ ở chân núi. Đi đâu tôi cũng theo.
+* **Dương Thái hậu:** *(ở Hoa Lư)* Bọn Bặc kéo quân tới, mẹ con ta biết trông vào ai?
+* **Lê Hoàn:** Thần sẽ đảm đương việc này. Xin Thái hậu yên lòng.
+* *(Ghi chú: phỏng theo Toàn thư: Thái hậu lo sợ hỏi kế, Lê Hoàn đáp sẽ đảm đương.)*
+* **Quân sư:** Bên kia là những người tôi từng chép tên bằng mực đỏ. Hôm nay tôi chép họ ở trang bên kia.
+
+## p2-ch08-t6 — Ra sông
+* **Bối cảnh:** Lượt 6. Đinh Điền và Nguyễn Bặc thua trên bộ, rút xuống thuyền đánh ra sông.
+* **Lê Hoàn:** Gió đang đổi. Cung thủ lên bờ, tẩm dầu đầu tên. Chờ gió thổi về phía thuyền chúng.
+* *(Ghi chú: Toàn thư chép Lê Hoàn nhân chiều gió phóng lửa đốt thuyền, chém Đinh Điền tại trận, bắt Nguyễn Bặc.)*
+* **Quân sư:** Thuyền chúng đậu sát nhau. Một chiếc bén lửa thì chiếc bên cạnh cũng khó thoát.
+
+## p2-ch08-t8 — Thuyền Chiêm ngoài cửa biển
+* **Bối cảnh:** Lượt 8. Ngoài cửa sông xuất hiện một đoàn thuyền lạ, cờ hiệu Chiêm Thành.
+* **Quân sư:** Ngô Nhật Khánh dẫn thuyền Chiêm theo cửa biển định đánh Hoa Lư. Mây ngoài khơi đen kịt.
+* *(Ghi chú: Toàn thư chép Ngô Nhật Khánh dẫn hơn nghìn chiến thuyền Chiêm Thành theo cửa Đại Ác, Tiểu Khang định đánh Hoa Lư; gặp gió bão, thuyền đắm, Khánh chết, chỉ thuyền vua Chiêm thoát được. Bão là chuyện sử chép, không phải công của quân ta.)*
+* **Lê Hoàn:** Mặc chúng. Việc trước mắt là trên sông này.
+
+## p2-ch08-post — Hai cách chép
+* **Bối cảnh:** Đinh Điền đã tử trận, Nguyễn Bặc bị bắt. Phạm Hạp chạy về hương Cát Lợi rồi cũng bị bắt sống.
+* **Lê Hoàn:** Bặc, ông khởi binh đánh vào kinh, làm kinh sợ vua nhỏ. Tội ấy không tha được.
+* **Nguyễn Bặc:** Tôi chết vì nhà Đinh. Còn ông, rồi sử chép ông vì ai?
+* *(Ghi chú: Toàn thư chép Lê Hoàn kể tội rồi chém Nguyễn Bặc; Phạm Hạp chạy về hương Cát Lợi, bị bắt sống. Lời Nguyễn Bặc là viết thêm.)*
+* **Quân sư:** Tôi chép cả hai. Lời Phó Vương kể tội, và lời người chép sử đời sau nói hai ông một lòng phù nhà Đinh.
+* **Lê Hoàn:** Tiên sinh cứ chép. Ta không cấm sách nói thật.
