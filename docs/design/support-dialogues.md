@@ -2,134 +2,138 @@
 
 Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** chi tiết từng câu theo từng phần, bám sát tuyến truyện và các trục nhân vật cốt lõi của từng phần.
 
-> **05/12/2026:** Phần I–III đã theo cấu trúc mới (mỗi phần một nhân vật chính). Trục *Quân sư ↔ chủ tướng* đã bỏ cùng nhân vật quân sư. Ba hội thoại Support cũ của Đinh Tiên Hoàng sau năm 968 đã chuyển thành cảnh hội thoại chương ở Phần III. Từ Phần IV trở đi là bản cũ, đã đổi số phần (Lý IV, Trần V, Hồ VI, Hậu Lê VII, Tây Sơn VIII) nhưng số chương bên trong chưa đổi.
+> **05/12/2026:** Phần I–III đã viết lại theo đội hình của thiết kế 10 phần ([phan-1.md](v10/phan-1.md), [phan-2.md](v10/phan-2.md), [phan-3.md](v10/phan-3.md)); số chương trong tiêu đề là số chương mới. Support cũ giai đoạn 944–951 cất ở [luu-tru-phan-1-cu.md](v10/luu-tru-phan-1-cu.md). Trục *Quân sư ↔ chủ tướng* đã bỏ cùng nhân vật quân sư. Ba hội thoại Support cũ của Đinh Tiên Hoàng sau năm 968 đã chuyển thành cảnh hội thoại chương ở Phần III. Từ Phần IV trở đi là bản cũ, đã đổi số phần (Lý IV, Trần V, Hồ VI, Hậu Lê VII, Tây Sơn VIII) nhưng số chương bên trong chưa đổi.
 
 ---
 
 ## Phần I: Ngô Quyền (931–944)
 
-### Giai đoạn 1: Chương 1–4 — Tập hợp & Hạ thành Đại La
+### Chương 1–10 — Từ Đường Lâm tới Cổ Loa
 
 #### 1. Ngô Quyền ↔ Đinh Công Trứ *(Trục hai nha tướng cũ của Dương Đình Nghệ)*
 
-##### Support C — Chương 1–2: Người từ Hoan Châu
-* **Bối cảnh:** Đinh Công Trứ, quyền thứ sử Hoan Châu, đem quân ra hội với Ngô Quyền trên đường từ Ái Châu ra Bắc.
-* **Đinh Công Trứ:** Ta với ông cùng làm nha tướng dưới trướng Dương công. Công Tiễn cũng vậy. Một người trong ba ta đã giết chủ.
-* **Ngô Quyền:** Vì thế ta phải là người đòi lại món nợ ấy. Ông chịu theo ta chứ?
-* **Đinh Công Trứ:** Ta theo vì Dương công. Nhưng ông cũng nên biết: Hoan Châu còn trống, ta không thể ở lại lâu.
-* **Ngô Quyền:** Ta chỉ cần ông đến lúc vào được Đại La. Sau đó, Hoan Châu vẫn là của ông giữ.
-* **Đinh Công Trứ:** Một lời hứa rõ ràng. Tốt, ta không ưa người hứa mập mờ.
+##### Support C — Chương 2–3: Người từ Hoan Châu
+* **Bối cảnh:** Năm 930–931, trong trại của Dương Đình Nghệ ở Ái Châu. Đinh Công Trứ ra đón người mới từ Đường Lâm.
+* **Đinh Công Trứ:** Người Đường Lâm? Nhà ông đời đời làm hào trưởng, sao lại vào tận đây theo Dương công?
+* **Ngô Quyền:** Nam Hán đã bắt Khúc Thừa Mỹ. Ở Giao Châu bây giờ, ai cầm quân đánh chúng thì tôi theo người ấy.
+* *(Ghi chú: Toàn thư chép năm 930 quân Nam Hán bắt Khúc Thừa Mỹ; năm 931 Dương Đình Nghệ đánh Đại La. Đinh Công Trứ là nha tướng của Đình Nghệ, giữ chức quyền thứ sử Hoan Châu.)*
+* **Đinh Công Trứ:** Nói gọn. Tốt, ta không ưa người hứa mập mờ.
+* **Ngô Quyền:** Còn ông? Hoan Châu ở xa, ông bỏ đất mà ra đây được bao lâu?
+* **Đinh Công Trứ:** Chừng nào Đại La còn trong tay Lý Tiến. Lấy được thành rồi, ta về giữ đất của ta.
 
-##### Support B — Chương 3–4: Đứa con ở nhà
-* **Bối cảnh:** Đêm trước trận Đại La, Đinh Công Trứ ngồi khắc một con trâu gỗ nhỏ bên lửa trại.
+##### Support B — Chương 4–5: Đứa con ở nhà
+* **Bối cảnh:** Những năm Ngô Quyền giữ Ái Châu. Đinh Công Trứ ghé qua, ngồi khắc một con trâu gỗ nhỏ bên lửa trại.
 * **Ngô Quyền:** Ông khắc cho ai vậy?
-* **Đinh Công Trứ:** Cho thằng con ở nhà, tên là Bộ Lĩnh. Nó chưa lớn, suốt ngày theo lũ trẻ chăn trâu, cầm bông lau làm cờ.
-* **Ngô Quyền:** Cờ lau à? Đứa trẻ ấy có chí đấy.
-* **Đinh Công Trứ:** Có chí thì cũng phải sống đến lúc lớn đã. Ông đánh trận này cho nhanh, để ta còn về kịp nhìn nó lớn.
-* **Ngô Quyền:** Ta hứa sẽ không để ông chết ở Đại La.
+* **Đinh Công Trứ:** Cho thằng con ở nhà, tên là Bộ Lĩnh. Nó còn nhỏ, suốt ngày theo lũ trẻ chăn trâu.
+* *(Ghi chú: Toàn thư chép Đinh Bộ Lĩnh là con Đinh Công Trứ. Con trâu gỗ là chi tiết viết thêm.)*
+* **Ngô Quyền:** Con nhà tướng mà chăn trâu?
+* **Đinh Công Trứ:** Chăn trâu thì biết đi trước đàn, biết lo cho con yếu. Làm tướng cũng chỉ thế.
+* **Ngô Quyền:** Vậy ông phải sống đến lúc nó lớn mà dạy nó.
 * **Đinh Công Trứ:** Đừng hứa điều ông không giữ được. Chỉ cần ông đánh đúng.
 
-#### 2. Ngô Quyền ↔ Dương Tam Kha *(Trục gia thần – lòng tin & mầm tham vọng)*
-
-##### Support C — Chương 2–4: Trước cổng Đại La
-* **Bối cảnh:** Đêm trước trận đánh Đại La, nơi Kiều Công Tiễn, kẻ đã giết Dương Đình Nghệ, đang cố thủ chờ viện binh Nam Hán.
-* **Dương Tam Kha:** Kiều Công Tiễn giết cha vợ của ngài, cũng là người nhà họ Dương ta. Món nợ ấy, ta muốn tự tay đòi.
-* **Ngô Quyền:** Ta hiểu. Nhưng đánh Đại La không phải để báo thù riêng.
-* **Ngô Quyền:** Công Tiễn đã sai sứ cầu cứu Nam Hán. Nếu ta chậm, chiến thuyền phương Bắc sẽ theo hắn mà vào.
-* **Dương Tam Kha:** Vậy càng phải đánh nhanh. Giao cổng thành cho ta, ta giữ chặt, không để một tên nào chạy thoát.
-* **Ngô Quyền:** Ngươi giữ cổng thì ta yên tâm. Nhà họ Dương với ta là một nhà.
-* **Dương Tam Kha:** Một nhà... Vậy sau khi thành hạ, ai sẽ ngồi ở Đại La?
-* **Ngô Quyền:** Người giữ được đất này trước sóng gió phía trước. Bây giờ, chỉ cần giữ cổng.
-* **Dương Tam Kha:** ...Tôi hiểu rồi. Cổng thành, tôi giữ.
-
----
-
-### Giai đoạn 2: Chương 5–8 — Bạch Đằng & Dựng triều Ngô
-
-#### 1. Ngô Quyền ↔ Đinh Công Trứ *(Trục hai nha tướng cũ của Dương Đình Nghệ)*
-
-##### Support A — Chương 6–8: Lời từ biệt ở Loa Thành
-* **Bối cảnh:** Sau lễ xưng vương ở Loa Thành, Đinh Công Trứ vào chào Ngô Vương để về lại Hoan Châu.
+##### Support A — Chương 9–10: Lời từ biệt ở Loa Thành
+* **Bối cảnh:** Năm 939, sau lễ xưng vương ở Loa Thành, Đinh Công Trứ vào chào Ngô Vương để về lại Hoan Châu.
 * **Ngô Quyền:** Ông không ở lại triều sao? Ta cần người như ông.
-* **Đinh Công Trứ:** Ngài đã giữ lời: Hoan Châu vẫn do ta giữ. Giờ đến lượt ta giữ lời với Hoan Châu.
-* **Ngô Quyền:** Vậy hãy giữ chức cũ, coi đất phía Nam cho ta.
+* **Đinh Công Trứ:** Hoan Châu vẫn do ta giữ. Giờ đến lượt ta giữ lời với Hoan Châu.
+* *(Ghi chú: Toàn thư chép Ngô Quyền vẫn cho Đinh Công Trứ giữ chức thứ sử Hoan Châu.)*
+* **Ngô Quyền:** Vậy hãy coi đất phía Nam cho ta.
 * **Đinh Công Trứ:** Xin vâng. Còn một việc: nếu một ngày ta không còn, mong ngài để mắt tới thằng Bộ Lĩnh.
-* **Ngô Quyền:** Đứa cầm cờ lau? Ta nhớ. Nếu nó có chí, đất này sẽ có chỗ cho nó.
+* **Ngô Quyền:** Đứa chăn trâu? Ta nhớ. Nếu nó có chí, đất này sẽ có chỗ cho nó.
 * **Đinh Công Trứ:** Có chí thì nó tự tìm chỗ. Ta chỉ mong nó đừng đứng nhầm phía.
 
 #### 2. Ngô Quyền ↔ Dương Tam Kha *(Trục gia thần – lòng tin & mầm tham vọng)*
 
-##### Support B — Chương 8: Lời gửi gắm
-* **Bối cảnh:** Ở Loa Thành, Ngô Vương đã lập Dương thị làm hoàng hậu; Dương Tam Kha được gọi vào hậu điện.
-* **Ngô Quyền:** Các con ta còn non. Nếu ta có mệnh hệ gì, ngươi sẽ là người đứng cạnh chúng.
-* **Dương Tam Kha:** Ngài còn khỏe, sao nói chuyện ấy?
+##### Support C — Chương 2–4: Con trai Dương công
+* **Bối cảnh:** Năm 931, trên đường ra Đại La. Dương Tam Kha, con trai Dương Đình Nghệ, đi cạnh Ngô Quyền.
+* **Dương Tam Kha:** Cha tôi khen ông nhiều. Ông mới tới mà đã được coi một cánh quân.
+* **Ngô Quyền:** Dương công cho tôi cầm quân thì tôi cầm quân. Ông là con Dương công, đứng đâu cũng là chủ.
+* **Dương Tam Kha:** Chủ hay không là ở cha tôi. Tôi chỉ muốn ra trận mà không ai nói tôi đứng sau lưng cha.
+* *(Ghi chú: Toàn thư chép Dương Tam Kha là con Dương Đình Nghệ. Lời thoại là viết thêm.)*
+* **Ngô Quyền:** Vậy trận này ông đi đầu, tôi giữ sườn cho ông.
+* **Dương Tam Kha:** Được. Nhớ lấy: tôi không quên người giữ sườn cho tôi.
+
+##### Support B — Chương 5–6: Trước cổng Đại La
+* **Bối cảnh:** Năm 938, đêm trước trận đánh Đại La, nơi Kiều Công Tiễn, kẻ đã giết Dương Đình Nghệ, đang cố thủ chờ viện binh Nam Hán.
+* **Dương Tam Kha:** Kiều Công Tiễn giết cha tôi. Món nợ ấy, tôi muốn tự tay đòi.
+* **Ngô Quyền:** Ta hiểu. Nhưng đánh Đại La không phải để báo thù riêng. Công Tiễn đã sai sứ cầu cứu Nam Hán; nếu ta chậm, chiến thuyền phương Bắc sẽ theo hắn mà vào.
+* *(Ghi chú: Toàn thư chép năm 937 Kiều Công Tiễn giết Dương Đình Nghệ, sai người cầu cứu Nam Hán; năm 938 Ngô Quyền giết Công Tiễn.)*
+* **Dương Tam Kha:** Vậy càng phải đánh nhanh. Giao cổng thành cho tôi, không để một tên nào chạy thoát.
+* **Ngô Quyền:** Ngươi giữ cổng thì ta yên tâm. Nhà họ Dương với ta là một nhà.
+* **Dương Tam Kha:** Một nhà... Vậy sau khi thành hạ, ai sẽ ngồi ở Đại La?
+* **Ngô Quyền:** Người giữ được đất này trước sóng gió phía trước. Bây giờ, chỉ cần giữ cổng.
+
+##### Support A — Chương 10: Lời gửi gắm
+* **Bối cảnh:** Năm 944, ở Loa Thành. Ngô Vương ốm nặng, cho gọi Dương Tam Kha vào hậu điện.
+* **Ngô Quyền:** Các con ta còn non. Ta không còn bao lâu nữa; ngươi sẽ là người đứng cạnh chúng.
+* *(Ghi chú: Toàn thư chép năm 944 Ngô Quyền mất, trước khi mất trăng trối gửi con cho Dương Tam Kha.)*
+* **Dương Tam Kha:** Ngài còn khỏe lại được.
 * **Ngô Quyền:** Người cầm quân phải tính trước ngày mình không cầm được nữa. Ta tin nhà họ Dương.
-* **Dương Tam Kha:** ...Tôi sẽ đứng cạnh các cậu ấy.
 * **Ngô Quyền:** Đứng cạnh, Tam Kha. Không phải đứng trước.
 * **Dương Tam Kha:** Tôi nhớ rồi.
+* *(Ghi chú: năm 945 Dương Tam Kha cướp ngôi, xưng Dương Bình Vương (Toàn thư). Phần 1 dừng ở năm 944.)*
 
----
+#### 3. Ngô Quyền ↔ Dương Như Ngọc *(Trục người giữ hậu phương – Ái Châu & Cổ Loa)*
 
-### Giai đoạn 3: Chương 9–12 — Biến cố Cổ Loa & Khởi đầu phân tranh
+##### Support C — Chương 4: Con gái Dương công
+* **Bối cảnh:** Ở Ái Châu, sau khi Dương Đình Nghệ gả con gái cho Ngô Quyền và giao ông giữ đất này.
+* **Dương Như Ngọc:** Cha tôi gả tôi cho ông, cũng là gửi Ái Châu cho ông. Ông định giữ đất này bằng gì?
+* *(Ghi chú: Toàn thư chép Dương Đình Nghệ gả con gái cho Ngô Quyền, cho giữ Ái Châu. Tên Dương Như Ngọc là theo truyền thống dân gian; Toàn thư gọi là Dương thị.)*
+* **Ngô Quyền:** Bằng quân. Và bằng lúa trong bồ của dân.
+* **Dương Như Ngọc:** Quân thì ông lo. Lúa thì để tôi lo. Người bị thương trong làng, tôi cũng lo.
+* **Ngô Quyền:** Nàng biết thuốc?
+* **Dương Như Ngọc:** Con nhà tướng, lớn lên giữa trại quân. Không biết băng vết thương thì biết làm gì.
 
-#### 1. Phạm Lệnh Công ↔ Ngô Xương Ngập *(Trục người che giấu – dòng chính nhà Ngô)*
+##### Support B — Chương 5–6: Tin dữ năm 937
+* **Bối cảnh:** Năm 937, tin Kiều Công Tiễn giết Dương Đình Nghệ về tới Ái Châu.
+* **Dương Như Ngọc:** Ông đừng nhìn tôi như thế. Tôi không khóc trước mặt quân lính.
+* **Ngô Quyền:** Ta sẽ ra Đại La.
+* **Dương Như Ngọc:** Ra để báo thù cho cha tôi, hay ra để giữ nước?
+* **Ngô Quyền:** Cả hai. Nhưng nếu phải chọn, ta chọn giữ nước. Công Tiễn đã gọi Nam Hán.
+* **Dương Như Ngọc:** Vậy thì đi. Cha tôi cũng sẽ chọn như thế.
 
-##### Support C — Chương 9–10: Khách lạ ở Trà Hương
-* **Bối cảnh:** Ngô Xương Ngập chạy về Nam Sách, gõ cửa nhà Phạm Lệnh Công ở Trà Hương lúc nửa đêm.
-* **Ngô Xương Ngập:** Ta là con trưởng của Ngô Vương. Bình Vương đã cướp ngôi, đang cho người tìm ta.
-* **Phạm Lệnh Công:** Tôi biết mặt cậu. Vào đi, đừng đứng ngoài sáng.
-* **Ngô Xương Ngập:** Ông không sợ sao? Che giấu ta là chống lại người đang ngồi trên ngai.
-* **Phạm Lệnh Công:** Người đang ngồi trên ngai là gia thần của cha cậu. Tôi chỉ biết một Ngô Vương.
-* **Ngô Xương Ngập:** Nếu họ đến thì sao?
-* **Phạm Lệnh Công:** Thì họ phải tìm được cậu trước đã.
+##### Support A — Chương 9: Hoàng hậu ở Cổ Loa
+* **Bối cảnh:** Năm 939, Ngô Quyền xưng vương, đóng đô ở Cổ Loa, lập Dương thị làm hoàng hậu.
+* **Dương Như Ngọc:** Ngày trước ở Ái Châu, tôi lo lúa cho một châu. Giờ phải lo cho cả nước sao?
+* *(Ghi chú: Toàn thư chép năm 939 Ngô Quyền xưng vương, lập Dương thị làm hoàng hậu, đặt trăm quan, chế định triều nghi.)*
+* **Ngô Quyền:** Không phải mình nàng. Nhưng nàng nhắc ta điều mà triều đình hay quên: lúa trong bồ của dân.
+* **Dương Như Ngọc:** Vậy tôi nhắc thêm một điều: anh tôi, Tam Kha, đứng gần ngai quá.
+* **Ngô Quyền:** Ta biết. Ta tin anh nàng.
+* **Dương Như Ngọc:** Tôi cũng muốn tin. Chỉ mong lòng tin ấy đúng chỗ.
 
-##### Support B — Chương 10: Động núi
-* **Bối cảnh:** Sau lần truy bắt thứ ba, Phạm Lệnh Công đưa Xương Ngập vào một động núi sau làng.
-* **Ngô Xương Ngập:** Ba lần rồi. Lần nào họ cũng đến sát cửa.
-* **Phạm Lệnh Công:** Và lần nào cũng về tay không. Lần này họ sẽ không tìm được lối vào đây.
-* **Ngô Xương Ngập:** Ông đã liều cả nhà vì ta. Ta lấy gì đền đáp?
-* **Phạm Lệnh Công:** Đừng đền tôi. Ngày nào cậu ra khỏi động này, hãy làm một người con xứng với cha.
-* **Ngô Xương Ngập:** Ta hứa.
-* **Phạm Lệnh Công:** Hứa thì dễ. Ngồi trên ngai rồi mới khó.
+#### 4. Dương Tam Kha ↔ Dương Như Ngọc *(Trục anh em họ Dương – nỗi đau chung, con đường riêng)*
 
-#### 2. Ngô Xương Văn ↔ Đỗ Cảnh Thạc *(Trục quay giáo ở Từ Liêm)*
+##### Support C — Chương 5–6: Mộ cha
+* **Bối cảnh:** Năm 937–938, hai anh em đứng trước nơi thờ Dương Đình Nghệ.
+* **Dương Tam Kha:** Cha cầm quân sáu năm, đuổi được Nam Hán. Rồi chết dưới tay chính nha tướng của mình.
+* **Dương Như Ngọc:** Đừng để cái chết của cha biến anh thành người chỉ biết đến thù.
+* **Dương Tam Kha:** Thù thì phải trả. Em lấy chồng rồi, nhà họ Dương còn mình anh.
+* **Dương Như Ngọc:** Nhà họ Dương còn em. Và còn người chồng em, người sắp đem quân ra Đại La.
+* *(Ghi chú: Toàn thư chép Dương Đình Nghệ cầm quyền sáu năm thì bị Kiều Công Tiễn giết. Lời thoại là viết thêm.)*
 
-##### Support C — Chương 11: Đến Từ Liêm
-* **Bối cảnh:** Năm 950, đạo quân Bình Vương sai đi đánh hai thôn Đường, Nguyễn dừng chân ở Từ Liêm. Xương Văn gọi riêng hai sứ họ Dương, họ Đỗ.
-* **Ngô Xương Văn:** Ông từng ba lần đi bắt anh ta ở Trà Hương. Giờ lại đi đánh những thôn không có tội. Ông thấy việc ấy có đúng không?
-* **Đỗ Cảnh Thạc:** Tôi là chỉ huy sứ. Có lệnh thì đi.
-* **Ngô Xương Văn:** Đức của tiên vương ta thấm khắp lòng dân. Bình Vương cướp ngôi của anh em ta, nay lại bắt các ông đánh dân. Nếu họ không phục thì sao?
-* **Đỗ Cảnh Thạc:** ...Thì quân ta mỏi, dân thì oán.
-* **Ngô Xương Văn:** Ta muốn quay quân về đánh úp Bình Vương, khôi phục cơ nghiệp của cha. Có nên chăng?
-* **Đỗ Cảnh Thạc:** Nên lắm. Lần này, tôi theo lệnh của ông.
+##### Support B — Chương 10: Anh và em
+* **Bối cảnh:** Năm 944, ngoài hậu điện Loa Thành, sau khi Ngô Vương trăng trối với Dương Tam Kha.
+* **Dương Như Ngọc:** Ngài gửi các cháu cho anh. Anh nhớ lấy lời ngài.
+* **Dương Tam Kha:** Đứng cạnh, không đứng trước. Anh nhớ.
+* **Dương Như Ngọc:** Anh nhớ bằng miệng hay bằng lòng?
+* **Dương Tam Kha:** ...Em hỏi nhiều quá.
+* *(Ghi chú: năm 945 Dương Tam Kha cướp ngôi của cháu, Ngô Xương Ngập phải chạy trốn (Toàn thư). Phần 1 không chơi tới đoạn này.)*
 
-##### Support B — Chương 12: Hào trưởng các nơi
-* **Bối cảnh:** Năm 954, Thiên Sách Vương mất, Nam Tấn Vương một mình giữ ngôi. Đỗ Cảnh Thạc vào bẩm việc quân.
-* **Ngô Xương Văn:** Anh ta mất rồi. Từ nay mọi việc đều đổ lên vai ta.
-* **Đỗ Cảnh Thạc:** Các hào trưởng ở các nơi đều đang nhìn xem ngài giữ nổi không.
-* **Ngô Xương Văn:** Năm ấy ở Từ Liêm, ông đã quay giáo vì ta. Bây giờ ông cũng đang nhìn sao?
-* **Đỗ Cảnh Thạc:** Năm ấy tôi quay giáo vì thấy đúng. Ngài cứ làm điều đúng, tôi không cần nhìn.
-* **Ngô Xương Văn:** Ông trả lời khéo quá.
-* **Đỗ Cảnh Thạc:** Thời này, người không khéo thì không giữ được đầu.
+#### 5. Ngô Quyền ↔ Nguyễn Tất Tố *(Trục người địa phương – sông nước Bạch Đằng)*
 
-#### 3. Ngô Xương Văn ↔ Ngô Xương Ngập *(Trục hai vương cùng trị)*
+##### Support C — Chương 6–7: Người dưới ngục
+* **Bối cảnh:** Năm 938, sau khi Nguyễn Tất Tố được cứu khỏi ngục của Kiều Công Tiễn.
+* **Nguyễn Tất Tố:** Tôi bị giam vì không chịu chở thuyền cho Công Tiễn. Ông phá ngục, tôi nợ ông một mạng.
+* *(Ghi chú: Nguyễn Tất Tố là nhân vật theo thần tích địa phương, Toàn thư không chép. Lời thoại là **truyền thuyết/viết thêm**.)*
+* **Ngô Quyền:** Ta không cần ai nợ. Ta cần người biết sông Bạch Đằng.
+* **Nguyễn Tất Tố:** Thì ông gặp đúng người. Tôi lớn lên ở cửa sông, biết từng con lạch.
 
-##### Support C — Chương 12: Đón anh về Kinh sư
-* **Bối cảnh:** Năm 951, sau khi truất Dương Tam Kha, Xương Văn sai người đón anh từ Trà Hương về Loa Thành.
-* **Ngô Xương Văn:** Anh về rồi. Ngai này vốn là của anh, em chỉ giữ hộ.
-* **Ngô Xương Ngập:** Em đã đánh đổ Tam Kha. Anh thì chỉ trốn trong động núi.
-* **Ngô Xương Văn:** Anh là con trưởng. Ta cùng trông coi việc nước.
-* **Ngô Xương Ngập:** Vậy anh cũng xưng vương. Em là Nam Tấn Vương, anh là Thiên Sách Vương.
-* **Ngô Xương Văn:** ...Được. Miễn là anh em mình chung một lòng.
-
-##### Support B — Chương 12: Đứa trẻ trên ngọn sào
-* **Bối cảnh:** Sau hơn một tháng đánh Hoa Lư không nổi, hai vương rút quân, mang theo Đinh Liễn, con tin của Đinh Bộ Lĩnh.
-* **Ngô Xương Ngập:** Treo con nó lên mà nó vẫn sai người bắn. Thằng Bộ Lĩnh không phải người thường.
-* **Ngô Xương Văn:** Ta đã bảo đừng treo đứa trẻ. Đánh nhau là việc của người lớn.
-* **Ngô Xương Ngập:** Em mềm lòng quá. Từ nay việc triều chính để anh lo.
-* **Ngô Xương Văn:** Anh lo hết thì em còn làm vua làm gì?
-* **Ngô Xương Ngập:** Làm em của anh.
-* **Ngô Xương Văn:** ...Vậy đừng giết đứa trẻ. Giữ nó lại, nuôi cho tử tế. Ít nhất việc ấy, để em quyết.
+##### Support B — Chương 8: Con nước
+* **Bối cảnh:** Năm 938, trên bờ Bạch Đằng, trước giờ nước triều lên.
+* **Nguyễn Tất Tố:** Nước lên tới gốc sú kia thì cọc chìm hẳn. Rút tới đây thì đầu cọc nhô.
+* **Ngô Quyền:** Ngươi đo được cả giờ?
+* **Nguyễn Tất Tố:** Dân chài không đo giờ. Dân chài nhìn nước.
+* *(Ghi chú: Toàn thư chép Ngô Quyền cho đóng cọc, chờ nước triều lên thì nhử thuyền giặc vào, nước rút thì thuyền mắc cọc. Việc Nguyễn Tất Tố chỉ con nước là **truyền thuyết**.)*
+* **Ngô Quyền:** Vậy hôm nay ta nhìn nước cùng ngươi.
 
 ---
 
@@ -140,7 +144,7 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 #### 1. Trần Lãm ↔ Đinh Bộ Lĩnh *(Trục nghĩa phụ – người có đức & người có khí lượng)*
 
 ##### Support C — Chương 3: Bến Bố Hải
-* **Bối cảnh:** Năm 967, Đinh Bộ Lĩnh dắt con là Liễn đến cửa sông Bố Hải xin nương nhờ Trần Minh Công.
+* **Bối cảnh:** Đinh Bộ Lĩnh dắt con là Liễn đến cửa sông Bố Hải xin nương nhờ Trần Minh Công.
 * **Trần Lãm:** Mười hai người xưng hùng, ai cũng muốn ta theo. Sao cậu lại đến đây theo ta?
 * **Đinh Bộ Lĩnh:** Người ta nói ông có đức. Kẻ có đức không bắt người theo, chỉ để người tự đến.
 * **Trần Lãm:** Còn cậu có gì?
@@ -153,11 +157,81 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 * **Trần Lãm:** Phòng Át không chịu hàng ta suốt mấy năm. Cậu đánh một trận là hắn về.
 * **Đinh Bộ Lĩnh:** Con không giết người của ông ấy. Người hàng rồi thì là người mình.
 * **Trần Lãm:** Thế nên ta muốn nhận cậu làm con. Từ nay quân Bố Hải là quân của cậu.
+* *(Ghi chú: Toàn thư chép Trần Minh Công nhận Bộ Lĩnh làm con nuôi, cho coi quân; Minh Công mất thì Bộ Lĩnh thay.)*
 * **Đinh Bộ Lĩnh:** Cha nuôi con như con đẻ, con không dám để quân này thành quân riêng.
 * **Trần Lãm:** Đừng hứa với ta. Hứa với những người sẽ phải sống dưới tay cậu sau này.
-* **Đinh Bộ Lĩnh:** Con xin nhớ.
 
-#### 2. Đinh Bộ Lĩnh ↔ Đinh Liễn *(Trục cha con – cùng chịu gian khổ)*
+#### 2. Đinh Bộ Lĩnh ↔ Nguyễn Bặc *(Trục bạn cờ lau – người cầm cờ & người giữ cờ)*
+
+##### Support C — Chương 1–2: Gậy tre
+* **Bối cảnh:** Thuở nhỏ ở động Hoa Lư, sau trận giả với trẻ làng bên.
+* **Nguyễn Bặc:** Cậu đứng đầu cầu mà không lùi một bước. Không sợ bị gõ vỡ đầu à?
+* **Đinh Bộ Lĩnh:** Sợ chứ. Nhưng tôi lùi thì cả bọn lùi.
+* **Nguyễn Bặc:** Thế thì từ nay tôi đứng cạnh cậu. Cậu cầm cờ, tôi cầm gậy che.
+* *(Ghi chú: Nguyễn Bặc cùng chơi với Bộ Lĩnh từ nhỏ là theo truyền thống địa phương Hoa Lư; Toàn thư chép ông từ năm 971.)*
+* **Đinh Bộ Lĩnh:** Gậy che thì phải chắc. Đừng để gãy như cái cầu tre.
+
+##### Support B — Chương 7: Vạn Thắng
+* **Bối cảnh:** Sau trận Tây Phù Liệt, quân sĩ hô "Vạn Thắng Vương".
+* **Nguyễn Bặc:** Ngày xưa cả bọn khiêng cậu như rước vua. Giờ người lớn cũng hô như thế.
+* **Đinh Bộ Lĩnh:** Ngày xưa là chơi. Giờ mỗi tiếng hô là một người đã đánh cho ta.
+* *(Ghi chú: Toàn thư chép trẻ chăn trâu khiêng Bộ Lĩnh như rước thiên tử, và về sau người đời gọi ông là Vạn Thắng Vương.)*
+* **Nguyễn Bặc:** Cậu nhớ thế là tốt. Có ngày người ta hô to quá, cậu quên mất ai khiêng mình.
+* **Đinh Bộ Lĩnh:** Thì cậu nhắc. Việc ấy tôi giao cho cậu.
+
+##### Support A — Chương 9: Định quốc công
+* **Bối cảnh:** Năm 971, ở Hoa Lư, sau khi định phẩm cấp văn võ.
+* **Đinh Bộ Lĩnh:** Định quốc công. Cái chức này ta nghĩ cả đêm mới đặt.
+* *(Ghi chú: Toàn thư chép năm 971 Nguyễn Bặc làm Định quốc công.)*
+* **Nguyễn Bặc:** Nghe to quá. Tôi vẫn chỉ là người cầm gậy che cho bệ hạ.
+* **Đinh Bộ Lĩnh:** Thì giờ gậy của ngươi phải che cho cả nước. Nhà ta, con ta, ngươi cũng phải che.
+* **Nguyễn Bặc:** Thần nhận. Sống thì che, chết cũng che.
+* *(Ghi chú: năm 979 Nguyễn Bặc bắt Đỗ Thích, rồi khởi binh vì lo cho vua nhỏ nhà Đinh, bị Lê Hoàn chém (Toàn thư).)*
+
+#### 3. Nguyễn Bặc ↔ Đinh Điền *(Trục hai người bạn – một lòng với nhà Đinh)*
+
+##### Support C — Chương 2: Bên hang núi
+* **Bối cảnh:** Thuở nhỏ, trong hang núi sau khi chạy thoát người chú.
+* **Đinh Điền:** Cậu kéo tôi lên khỏi bùn mà không hỏi gì cả.
+* **Nguyễn Bặc:** Hỏi gì? Cùng chạy thì cùng kéo nhau.
+* **Đinh Điền:** Thế thì tôi nợ cậu một lần. Lần sau cậu ngã, tôi kéo.
+* *(Ghi chú: Đinh Điền cùng chơi từ nhỏ là theo truyền thống địa phương; Toàn thư chép năm 971 ông làm Ngoại giáp.)*
+* **Nguyễn Bặc:** Nhớ đấy. Tôi nặng hơn cậu.
+
+##### Support B — Chương 8: Kiếm và khiên
+* **Bối cảnh:** Sau khi dẹp xong bốn thành của sứ quân.
+* **Đinh Điền:** Cậu đứng chặn, tôi lách vào đánh. Mười mấy năm vẫn đánh kiểu đó.
+* **Nguyễn Bặc:** Kiểu đó chưa thua lần nào.
+* **Đinh Điền:** Có lần thua đấy. Hồi ở cầu tre.
+* **Nguyễn Bặc:** Hồi đó là cầu thua, không phải ta thua.
+
+##### Support A — Chương 11: Sau đêm Đỗ Thích
+* **Bối cảnh:** Năm 979, sau khi bắt được Đỗ Thích, hai người đứng ở sân cung nơi tiên đế bị hại.
+* **Đinh Điền:** Tiên đế mất, Nam Việt Vương cũng mất. Vua mới sáu tuổi.
+* **Nguyễn Bặc:** Binh quyền nằm cả trong tay Thập đạo tướng quân.
+* **Đinh Điền:** Cậu ngờ Lê Hoàn?
+* **Nguyễn Bặc:** Tôi chưa ngờ ai. Tôi chỉ nhớ lời đã hứa với tiên đế: sống thì che, chết cũng che.
+* **Đinh Điền:** Thì tôi theo cậu. Như hồi ở hang núi.
+* *(Ghi chú: Toàn thư chép năm 979 Nguyễn Bặc, Đinh Điền ngờ Lê Hoàn bất lợi cho vua nhỏ nên khởi binh; Ngô Sĩ Liên bàn rằng hai ông một lòng phù nhà Đinh. Xem Phần 3, Chương 1–2.)*
+
+#### 4. Đinh Bộ Lĩnh ↔ Phạm Phòng Át *(Trục người hàng & người thu phục)*
+
+##### Support C — Chương 4–5: Bạch Hổ
+* **Bối cảnh:** Sau khi Phạm Bạch Hổ về hàng, ông tới gặp Đinh Bộ Lĩnh.
+* **Phạm Bạch Hổ:** Ông đốt kho lương của tôi, rồi lại không cho người giết tôi. Ông muốn gì ở tôi?
+* **Đinh Bộ Lĩnh:** Muốn ông đứng bên này.
+* *(Ghi chú: Toàn thư kê Phạm Phòng Át, còn gọi Phạm Bạch Hổ, giữ Đằng Châu, về hàng Đinh Bộ Lĩnh. Kho lương là hư cấu.)*
+* **Phạm Bạch Hổ:** Người ta gọi tôi là hổ trắng. Hổ không quen đứng sau người khác.
+* **Đinh Bộ Lĩnh:** Thì đứng cạnh. Đứng cạnh ta mà giữ cửa.
+
+##### Support B — Chương 8: Thân vệ
+* **Bối cảnh:** Năm 968, trước ngày Đinh Bộ Lĩnh lên ngôi.
+* **Đinh Bộ Lĩnh:** Sau này trong cung cần người giữ cửa. Ta nghĩ tới ông.
+* **Phạm Bạch Hổ:** Giữ cửa cho vua, tôi làm được. Nhưng tôi nói thẳng: cửa nào cũng có ngày bị gõ từ bên trong.
+* *(Ghi chú: Toàn thư chép Phạm Phòng Át làm Thân vệ tướng quân dưới triều Đinh.)*
+* **Đinh Bộ Lĩnh:** Thế nên ta mới cần người dám nói thẳng.
+
+#### 5. Đinh Bộ Lĩnh ↔ Đinh Liễn *(Trục cha con – cùng chịu gian khổ)*
 
 ##### Support C — Chương 6: Lễ cưới ở Đường Lâm
 * **Bối cảnh:** Sau khi Ngô Nhật Khánh hàng, Đinh Bộ Lĩnh định gả em gái Nhật Khánh cho Liễn.
@@ -168,17 +242,72 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 * **Đinh Liễn:** Vậy sau này cha cũng đừng quên điều ấy.
 * **Đinh Bộ Lĩnh:** Ta không quên.
 
-#### 3. Đinh Bộ Lĩnh ↔ Lê Hoàn *(Trục niềm tin chiến lược – dựng nền & gánh sơn hà)*
+##### Support B — Chương 10: Sứ về từ phương Bắc
+* **Bối cảnh:** Năm 973, Đinh Liễn đi sứ nhà Tống trở về.
+* **Đinh Liễn:** Nhà Tống phong con làm tiết độ sứ. Họ gọi nước ta là đất An Nam đô hộ.
+* *(Ghi chú: Toàn thư chép năm 972 Nam Việt Vương Liễn sang sứ nhà Tống; năm 973 nhà Tống phong Liễn chức tiết độ sứ, An Nam đô hộ.)*
+* **Đinh Bộ Lĩnh:** Họ gọi gì thì gọi. Trong nhà ta gọi là Đại Cồ Việt.
+* **Đinh Liễn:** Con đi một chuyến, giữ được hòa mà không mất đất. Cha có vừa lòng không?
+* **Đinh Bộ Lĩnh:** Vừa lòng. Con làm việc của người con trưởng.
+* **Đinh Liễn:** Người con trưởng... cha nhớ cho con câu ấy.
+
+#### 6. Đinh Bộ Lĩnh ↔ Lê Hoàn *(Trục niềm tin chiến lược – dựng nền & gánh sơn hà)*
 
 ##### Support C — Chương 8: Người coi nghìn quân
 * **Bối cảnh:** Trước trận bốn thành, Đinh Bộ Lĩnh hỏi Đinh Liễn về viên tướng trẻ người Ái Châu đi theo cậu.
 * **Đinh Bộ Lĩnh:** Liễn khen ngươi nhiều lắm. Ngươi từ đâu đến?
 * **Lê Hoàn:** Thần người Ái Châu, mồ côi từ nhỏ, được một viên quan sát họ Lê nuôi.
+* *(Ghi chú: Toàn thư chép Lê Hoàn mồ côi sớm, được quan sát họ Lê nhận nuôi; lớn lên theo Nam Việt Vương Liễn; Bộ Lĩnh khen là trung dũng, giao coi hai nghìn quân.)*
 * **Đinh Bộ Lĩnh:** Ta cũng mồ côi cha từ bé. Người mồ côi thường hoặc rất liều, hoặc rất cẩn thận. Ngươi là loại nào?
 * **Lê Hoàn:** Thần liều khi đã tính kỹ.
-* **Đinh Bộ Lĩnh:** Câu trả lời khéo. Từ nay ngươi coi một nghìn quân. Ta muốn xem ngươi tính kỹ đến đâu.
+* **Đinh Bộ Lĩnh:** Câu trả lời khéo. Từ nay ngươi coi hai nghìn quân. Ta muốn xem ngươi tính kỹ đến đâu.
 
-#### 4. Nguyễn Bặc ↔ Phạm Hạp *(Trục trụ cột triều chính – kỷ cương & thế thủ Hoa Lư)*
+##### Support B — Chương 9: Mười đạo
+* **Bối cảnh:** Năm 971, sau khi Lê Hoàn được phong Thập đạo tướng quân.
+* **Đinh Bộ Lĩnh:** Quân cả nước trong tay một người. Ngươi biết vì sao ta dám giao?
+* **Lê Hoàn:** Vì thần chưa từng xin gì.
+* **Đinh Bộ Lĩnh:** Vì ngươi theo Liễn từ thuở nó chưa là gì. Người trung với con ta lúc hàn vi thì sẽ trung với nhà ta.
+* *(Ghi chú: Toàn thư chép năm 971 Lê Hoàn làm Thập đạo tướng quân.)*
+* **Lê Hoàn:** Thần xin giữ mười đạo quân này cho Đại Cồ Việt.
+* **Đinh Bộ Lĩnh:** Cho Đại Cồ Việt. Nhớ lấy chữ ấy.
+
+#### 7. Đinh Liễn ↔ Lê Hoàn *(Trục chủ cũ & người theo hầu)*
+
+##### Support C — Chương 8: Người theo Liễn
+* **Bối cảnh:** Trên đường đánh bốn thành, Đinh Liễn và Lê Hoàn đi cạnh nhau.
+* **Đinh Liễn:** Ngày ngươi tới theo ta, ta còn chưa có nghìn quân để giao.
+* **Lê Hoàn:** Thần theo người, không theo quân.
+* *(Ghi chú: Toàn thư chép Lê Hoàn lớn lên theo hầu Nam Việt Vương Đinh Liễn.)*
+* **Đinh Liễn:** Giờ cha ta giao ngươi hai nghìn. Sau này còn nhiều hơn. Ngươi có quên ta không?
+* **Lê Hoàn:** Không quên người đã nhận thần lúc thần không có gì.
+
+##### Support B — Chương 10: Hạng Lang
+* **Bối cảnh:** Năm 978, sau khi Đinh Tiên Hoàng lập con nhỏ là Hạng Lang làm thái tử.
+* **Đinh Liễn:** Ta theo cha từ Bố Hải. Ngôi thái tử lại vào tay một đứa trẻ.
+* **Lê Hoàn:** Việc nhà họ Đinh, thần không dám bàn.
+* **Đinh Liễn:** Ngươi không dám bàn, hay không muốn đứng về phía ta?
+* **Lê Hoàn:** Thần chỉ xin người một điều: đừng làm việc không thể quay lại.
+* *(Ghi chú: Toàn thư chép năm 978 vua lập Hạng Lang làm thái tử; mùa xuân năm 979 Đinh Liễn sai người giết Hạng Lang. Lời Lê Hoàn là viết thêm.)*
+
+#### 8. Lưu Cơ ↔ Trịnh Tú *(Trục mưu sĩ & người dò đường)*
+
+##### Support C — Chương 5–6: Ba kho lương
+* **Bối cảnh:** Sau trận Đỗ Động Giang.
+* **Lưu Cơ:** Ngươi dò ra ba kho lương mà không ai trong động hay. Ngươi làm cách nào?
+* **Trịnh Tú:** Đi theo người gánh nước. Nơi nào nấu cơm nhiều, nơi ấy chứa lương.
+* **Lưu Cơ:** Kế của ta chỉ hay khi có người mang về điều thật. Từ nay ta cần ngươi.
+* *(Ghi chú: Lưu Cơ người Đại Hữu, Toàn thư chép năm 971 làm Đô hộ phủ sĩ sư. Trịnh Tú là công thần nhà Đinh theo truyền thống "Tứ trụ triều Đinh". Vai mưu sĩ, trinh sát là suy diễn.)*
+* **Trịnh Tú:** Còn tôi chỉ hay khi có người biết dùng điều ấy.
+
+##### Support B — Chương 10: Sĩ sư
+* **Bối cảnh:** Những năm đầu nhà Đinh, Lưu Cơ coi việc hình án ở kinh.
+* **Trịnh Tú:** Vạc dầu, chuồng hổ ở sân triều. Ông là người xử án, ông nghĩ sao?
+* **Lưu Cơ:** Uy thì có. Nhưng án mà xử sai một lần, vạc dầu thành vạc oan.
+* *(Ghi chú: Toàn thư chép năm 968 vua đặt vạc dầu, nuôi hổ để răn kẻ phạm tội; năm 971 Lưu Cơ làm Đô hộ phủ sĩ sư.)*
+* **Trịnh Tú:** Thì ông xử cho đúng.
+* **Lưu Cơ:** Thì ngươi dò cho thật. Như hồi ở Đỗ Động.
+
+#### 9. Nguyễn Bặc ↔ Phạm Hạp *(Trục trụ cột triều chính – kỷ cương & thế thủ Hoa Lư)*
 
 ##### Support C — Chương 10: Núi đá vôi & Kỷ cương tân triều
 * **Bối cảnh:** Sau khi dẹp các ổ giặc quanh kinh, Định quốc công Nguyễn Bặc tìm vệ úy Phạm Hạp bên vách đá Hoa Lư.
@@ -203,32 +332,104 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 
 ### Chương 1–11 — Phá Tống bình Chiêm
 
-#### 2. Lê Hoàn ↔ Phạm Cự Lạng *(Trục nghĩa lớn – danh phận & giữ vững cửa ngõ)*
+#### 1. Lê Hoàn ↔ Phạm Cự Lạng *(Trục nghĩa lớn – danh phận & giữ vững cửa ngõ)*
 
-##### Support C — Chương 4: Trước cửa nội phủ
+##### Support C — Chương 3–4: Trước cửa nội phủ
 * **Bối cảnh:** Năm 980, sau khi Phạm Cự Lạng cùng các tướng mặc áo trận vào nội phủ xin tôn Thập đạo tướng quân lên ngôi.
 * **Lê Hoàn:** Khanh không sợ người đời gọi ta là kẻ cướp ngôi, gọi khanh là kẻ tiếp tay sao?
 * **Phạm Cự Lạng:** Chúa thượng còn nhỏ. Chúng thần liều chết đánh giặc, may có chút công, ai biết cho?
+* *(Ghi chú: ý câu này theo lời Phạm Cự Lạng được Toàn thư chép năm 980.)*
 * **Phạm Cự Lạng:** Giặc sắp vào cõi. Quân cần biết mình đánh vì ai.
 * **Lê Hoàn:** Thái hậu đã khoác áo cho ta. Từ hôm nay, mọi lời gièm pha đều đổ lên đầu ta, không phải khanh.
 * **Phạm Cự Lạng:** Thần không cần ai che. Thần chỉ cần ngài thắng.
-* *(Ghi chú: ý câu thứ hai của Phạm Cự Lạng theo lời ông được Toàn thư chép năm 980.)*
 
-##### Support B — Chương 5: Sau đèo Lạng Sơn
-* **Bối cảnh:** Sau khi Hầu Nhân Bảo bị chém, trước khi quân ta xuống Bạch Đằng.
-* **Phạm Cự Lạng:** Kế trá hàng thắng gọn. Nhưng người lính giương cờ hàng suýt chết dưới giáo giặc.
+##### Support B — Chương 6: Sau ải Chi Lăng
+* **Bối cảnh:** Năm 981, sau khi Hầu Nhân Bảo bị chém, trước khi quân ta xuống Bạch Đằng.
+* **Phạm Cự Lạng:** Kế trá hàng thắng gọn. Nhưng người lính mang thư hàng suýt chết dưới giáo giặc.
 * **Lê Hoàn:** Ta biết. Tên người ấy phải được ghi trong sổ công.
 * **Phạm Cự Lạng:** Bệ hạ nhớ cả lính thường.
-* **Lê Hoàn:** Ta từng là đứa trẻ mồ côi úp cối mà ngủ. Không ai sinh ra đã là tướng.
+* **Lê Hoàn:** Ta từng là đứa trẻ mồ côi. Không ai sinh ra đã là tướng.
 * **Phạm Cự Lạng:** Vậy cửa ngõ phía Bạch Đằng, xin để thần giữ.
 
-##### Support A — Chương 6–7: Khúc ca giữ bờ cõi Đại Cồ Việt
+##### Support A — Chương 7: Khúc ca giữ bờ cõi Đại Cồ Việt
 * **Bối cảnh:** Trên bờ sông sau khi Trần Khâm Tộ rút chạy, Quách Quân Biện và Triệu Phụng Huân bị giải về Hoa Lư.
-* **Lê Hoàn:** Sóng nước đã lắng lại, nhưng dấu vết chiến trận vẫn còn đó.
 * **Lê Hoàn:** Giữ được nước đã khó, giữ cho nước mãi yên còn khó hơn.
 * **Phạm Cự Lạng:** Hôm nay ta giữ cửa ngõ, ngày mai con cháu sẽ tiếp bước.
 * **Phạm Cự Lạng:** Năm xưa thần xin tôn ngài lên ngôi. Hôm nay thần không hối hận.
 * **Lê Hoàn:** Cùng nhau giữ lời thề ấy, Phạm Cự Lạng. Đại Cồ Việt sẽ không khuất phục.
+
+#### 2. Lê Hoàn ↔ Dương Vân Nga *(Trục thái hậu & phó vương – giữ ngôi, giữ nước)*
+
+##### Support C — Chương 1–2: Mẹ của vua nhỏ
+* **Bối cảnh:** Năm 979, trong cung Hoa Lư, khi quân Nguyễn Bặc, Đinh Điền đang kéo về.
+* **Dương Vân Nga:** Họ là bề tôi cũ của tiên đế. Họ nói đánh khanh là để giữ ngôi cho con ta.
+* **Lê Hoàn:** Thần biết. Thần cũng nói giữ ngôi cho Vệ Vương. Thái hậu tin bên nào?
+* *(Ghi chú: Toàn thư chép Thái hậu lo sợ hỏi kế, Lê Hoàn đáp sẽ đảm đương. Tên Dương Vân Nga theo truyền thống dân gian; Toàn thư gọi Dương Thị.)*
+* **Dương Vân Nga:** Ta tin bên nào giữ được kinh thành qua đêm nay.
+* **Lê Hoàn:** Vậy xin Thái hậu cho thần đêm nay.
+
+##### Support B — Chương 3: Áo long cổn
+* **Bối cảnh:** Năm 980, sau khi Thái hậu khoác áo long cổn cho Lê Hoàn.
+* **Lê Hoàn:** Thái hậu trao áo cho thần trước mặt cả quân. Người đời sẽ nói gì về Thái hậu?
+* **Dương Vân Nga:** Người đời sẽ nói. Ta không trao áo cho người đời. Ta trao cho người đem quân ra chặn giặc Tống.
+* *(Ghi chú: Toàn thư chép Thái hậu thấy mọi người vui lòng bèn lấy áo long cổn khoác cho Lê Hoàn. Về sau bà được lập làm Đại Thắng Minh hoàng hậu.)*
+* **Lê Hoàn:** Thần xin hứa: Vệ Vương được đối đãi tử tế.
+* **Dương Vân Nga:** Lời hứa ấy, ta sẽ nhớ thay con ta.
+
+##### Support A — Chương 9–10: Đường về nam
+* **Bối cảnh:** Năm 982, trên đường nam chinh.
+* **Dương Vân Nga:** Hai đời chồng, hai đời đánh giặc. Ta đã thấy Hoa Lư dựng lên từ đá.
+* **Lê Hoàn:** Và thấy nó suýt sụp trong một đêm.
+* **Dương Vân Nga:** Thế nên ta không trao nó cho người chỉ biết thắng trận. Ta trao cho người biết giữ.
+* *(Ghi chú: Dương Thị là hoàng hậu của Đinh Tiên Hoàng, rồi được Lê Hoàn lập làm hoàng hậu (Toàn thư). Việc bà theo quân là chi tiết lối chơi.)*
+* **Lê Hoàn:** Thần sẽ giữ. Đánh xong Chiêm thì về giữ.
+
+#### 3. Lê Hoàn ↔ Hồng Hiến *(Trục quốc sư & phó vương – xem trời, xem người)*
+
+##### Support C — Chương 1: Người phương Bắc
+* **Bối cảnh:** Năm 979, trong trại của Lê Hoàn trước trận Tây Đô.
+* **Hồng Hiến:** Tôi là người phương Bắc mà ở lại đất này. Người ta hỏi ông vì sao tin tôi.
+* **Lê Hoàn:** Ông xem trời đúng ba lần. Lần thứ tư sai thì ta mới thôi tin.
+* *(Ghi chú: Hồng Hiến là Quốc sư theo GDD; game cho ông kỹ năng xem gió. Thân thế và lời thoại là viết thêm, cần đối chiếu Toàn thư.)*
+* **Hồng Hiến:** Trời thì dễ xem. Lòng người mới khó.
+* **Lê Hoàn:** Thế nên ta cần ông đứng cạnh. Một mình ta chỉ thấy được nửa.
+
+##### Support B — Chương 2–3: Gió
+* **Bối cảnh:** Năm 979, sau trận lửa trên sông.
+* **Lê Hoàn:** Gió đổi đúng lúc ông nói. Nhờ thế lửa mới lan.
+* **Hồng Hiến:** Gió đổi theo mùa, không theo ai. Tôi chỉ đọc được trước nó một chút.
+* **Lê Hoàn:** Đọc trước một chút là đủ để thắng.
+* **Hồng Hiến:** Cũng đủ để người ta nói ông được trời giúp. Ông đừng tin lời ấy. Trời không giúp ai.
+* *(Ghi chú: theo GDD, Hồng Hiến mất năm 980 (cần đối chiếu Toàn thư).)*
+
+#### 4. Ngô Tử Canh ↔ Từ Mục *(Trục hai sứ giả – lời nước & gậy tre)*
+
+##### Support C — Chương 8: Trong ngục
+* **Bối cảnh:** Năm 982, trong ngục Chiêm Thành, trước đêm vượt ngục.
+* **Từ Mục:** Ta đi sứ mang quốc thư, giờ ngồi trong ngục với hai cây gậy tre.
+* **Ngô Tử Canh:** Quốc thư còn trong điện. Sứ mất thư là mất lời của nước.
+* *(Ghi chú: Toàn thư chép năm 982 vua sai Từ Mục, Ngô Tử Canh sang Chiêm, bị Chiêm giữ lại. Cuộc vượt ngục và quốc thư là **hư cấu**.)*
+* **Từ Mục:** Thì ta lấy lại. Ra được thì ra cả hai, không ai bỏ ai.
+* **Ngô Tử Canh:** Không ai bỏ ai.
+
+##### Support B — Chương 10: Trước điện Chiêm
+* **Bối cảnh:** Năm 982, sau khi thành Chiêm bị phá.
+* **Ngô Tử Canh:** Ta từng đứng ở điện này đọc quốc thư. Giờ điện cháy rồi.
+* **Từ Mục:** Ông thương họ?
+* **Ngô Tử Canh:** Thương dân trong thành. Không thương người đã giữ sứ.
+* *(Ghi chú: Toàn thư chép quân ta chém Bế Mi Thuế, san phẳng thành trì, phá hủy tông miếu Chiêm.)*
+* **Từ Mục:** Lần sau đi sứ, mong người ta nhớ chuyện hôm nay mà đừng giữ sứ nữa.
+
+#### 5. Lê Hoàn ↔ Lý Công Uẩn *(Trục triều cũ & người của triều sau)*
+
+##### Support C — Chương 11: Chàng trai ở chùa Cổ Pháp
+* **Bối cảnh:** Năm 1001, sau trận Cử Long.
+* **Lê Hoàn:** Ngươi đánh như người đã ra trận nhiều năm. Học ở đâu?
+* **Lý Công Uẩn:** Thần lớn lên ở chùa. Sư thầy dạy chữ, còn đánh thì thần tự học.
+* *(Ghi chú: Toàn thư chép Lý Công Uẩn người châu Cổ Pháp, lúc nhỏ được nuôi ở chùa, theo học sư Vạn Hạnh. Việc ông theo Lê Hoàn đánh Cử Long là **suy diễn**.)*
+* **Lê Hoàn:** Người học chữ mà biết đánh thì hiếm. Giữ cả hai.
+* **Lý Công Uẩn:** Thần xin nhớ.
+* *(Ghi chú: năm 1009 Lý Công Uẩn lên ngôi, mở nhà Lý; xem Phần 4.)*
 
 ---
 

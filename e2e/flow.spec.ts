@@ -184,7 +184,7 @@ test("bản lưu có điểm Support: xem hội thoại C ở chuẩn bị trậ
   const pair = page.getByTestId("support-dinh-cong-tru--ngo-quyen");
   await expect(pair).toContainText("Đinh Công Trứ");
   await pair.getByRole("button", { name: "Xem hội thoại C" }).click();
-  await expect(page.getByTestId("dialogue")).toContainText("cùng làm nha tướng");
+  await expect(page.getByTestId("dialogue")).toContainText("Người Đường Lâm?");
   await page.getByRole("button", { name: "Bỏ qua" }).click();
   await expect(page.getByTestId("support-dinh-cong-tru--ngo-quyen")).toContainText("Bậc C");
   await expect(page.getByTestId("support-dinh-cong-tru--ngo-quyen").getByRole("button")).toHaveCount(0);

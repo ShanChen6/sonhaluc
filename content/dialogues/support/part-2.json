@@ -21,7 +21,7 @@
             3
           ],
           "title": "Bến Bố Hải",
-          "setting": "Năm 967, Đinh Bộ Lĩnh dắt con là Liễn đến cửa sông Bố Hải xin nương nhờ Trần Minh Công.",
+          "setting": "Đinh Bộ Lĩnh dắt con là Liễn đến cửa sông Bố Hải xin nương nhờ Trần Minh Công.",
           "lines": [
             {
               "speaker": "Trần Lãm",
@@ -68,7 +68,8 @@
             },
             {
               "speaker": "Trần Lãm",
-              "text": "Thế nên ta muốn nhận cậu làm con. Từ nay quân Bố Hải là quân của cậu."
+              "text": "Thế nên ta muốn nhận cậu làm con. Từ nay quân Bố Hải là quân của cậu.",
+              "note": "Toàn thư chép Trần Minh Công nhận Bộ Lĩnh làm con nuôi, cho coi quân; Minh Công mất thì Bộ Lĩnh thay."
             },
             {
               "speaker": "Đinh Bộ Lĩnh",
@@ -77,10 +78,272 @@
             {
               "speaker": "Trần Lãm",
               "text": "Đừng hứa với ta. Hứa với những người sẽ phải sống dưới tay cậu sau này."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dinh-bo-linh--nguyen-bac",
+      "units": [
+        "dinh-bo-linh",
+        "nguyen-bac"
+      ],
+      "names": [
+        "Đinh Bộ Lĩnh",
+        "Nguyễn Bặc"
+      ],
+      "axis": "Trục bạn cờ lau – người cầm cờ & người giữ cờ",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            1,
+            2
+          ],
+          "title": "Gậy tre",
+          "setting": "Thuở nhỏ ở động Hoa Lư, sau trận giả với trẻ làng bên.",
+          "lines": [
+            {
+              "speaker": "Nguyễn Bặc",
+              "text": "Cậu đứng đầu cầu mà không lùi một bước. Không sợ bị gõ vỡ đầu à?"
             },
             {
               "speaker": "Đinh Bộ Lĩnh",
-              "text": "Con xin nhớ."
+              "text": "Sợ chứ. Nhưng tôi lùi thì cả bọn lùi."
+            },
+            {
+              "speaker": "Nguyễn Bặc",
+              "text": "Thế thì từ nay tôi đứng cạnh cậu. Cậu cầm cờ, tôi cầm gậy che.",
+              "note": "Nguyễn Bặc cùng chơi với Bộ Lĩnh từ nhỏ là theo truyền thống địa phương Hoa Lư; Toàn thư chép ông từ năm 971."
+            },
+            {
+              "speaker": "Đinh Bộ Lĩnh",
+              "text": "Gậy che thì phải chắc. Đừng để gãy như cái cầu tre."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            7,
+            7
+          ],
+          "title": "Vạn Thắng",
+          "setting": "Sau trận Tây Phù Liệt, quân sĩ hô \"Vạn Thắng Vương\".",
+          "lines": [
+            {
+              "speaker": "Nguyễn Bặc",
+              "text": "Ngày xưa cả bọn khiêng cậu như rước vua. Giờ người lớn cũng hô như thế."
+            },
+            {
+              "speaker": "Đinh Bộ Lĩnh",
+              "text": "Ngày xưa là chơi. Giờ mỗi tiếng hô là một người đã đánh cho ta.",
+              "note": "Toàn thư chép trẻ chăn trâu khiêng Bộ Lĩnh như rước thiên tử, và về sau người đời gọi ông là Vạn Thắng Vương."
+            },
+            {
+              "speaker": "Nguyễn Bặc",
+              "text": "Cậu nhớ thế là tốt. Có ngày người ta hô to quá, cậu quên mất ai khiêng mình."
+            },
+            {
+              "speaker": "Đinh Bộ Lĩnh",
+              "text": "Thì cậu nhắc. Việc ấy tôi giao cho cậu."
+            }
+          ]
+        },
+        {
+          "rank": "A",
+          "chapterRange": [
+            9,
+            9
+          ],
+          "title": "Định quốc công",
+          "setting": "Năm 971, ở Hoa Lư, sau khi định phẩm cấp văn võ.",
+          "lines": [
+            {
+              "speaker": "Đinh Bộ Lĩnh",
+              "text": "Định quốc công. Cái chức này ta nghĩ cả đêm mới đặt.",
+              "note": "Toàn thư chép năm 971 Nguyễn Bặc làm Định quốc công."
+            },
+            {
+              "speaker": "Nguyễn Bặc",
+              "text": "Nghe to quá. Tôi vẫn chỉ là người cầm gậy che cho bệ hạ."
+            },
+            {
+              "speaker": "Đinh Bộ Lĩnh",
+              "text": "Thì giờ gậy của ngươi phải che cho cả nước. Nhà ta, con ta, ngươi cũng phải che."
+            },
+            {
+              "speaker": "Nguyễn Bặc",
+              "text": "Thần nhận. Sống thì che, chết cũng che.",
+              "note": "năm 979 Nguyễn Bặc bắt Đỗ Thích, rồi khởi binh vì lo cho vua nhỏ nhà Đinh, bị Lê Hoàn chém (Toàn thư)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dinh-dien--nguyen-bac",
+      "units": [
+        "nguyen-bac",
+        "dinh-dien"
+      ],
+      "names": [
+        "Nguyễn Bặc",
+        "Đinh Điền"
+      ],
+      "axis": "Trục hai người bạn – một lòng với nhà Đinh",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            2,
+            2
+          ],
+          "title": "Bên hang núi",
+          "setting": "Thuở nhỏ, trong hang núi sau khi chạy thoát người chú.",
+          "lines": [
+            {
+              "speaker": "Đinh Điền",
+              "text": "Cậu kéo tôi lên khỏi bùn mà không hỏi gì cả."
+            },
+            {
+              "speaker": "Nguyễn Bặc",
+              "text": "Hỏi gì? Cùng chạy thì cùng kéo nhau."
+            },
+            {
+              "speaker": "Đinh Điền",
+              "text": "Thế thì tôi nợ cậu một lần. Lần sau cậu ngã, tôi kéo.",
+              "note": "Đinh Điền cùng chơi từ nhỏ là theo truyền thống địa phương; Toàn thư chép năm 971 ông làm Ngoại giáp."
+            },
+            {
+              "speaker": "Nguyễn Bặc",
+              "text": "Nhớ đấy. Tôi nặng hơn cậu."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            8,
+            8
+          ],
+          "title": "Kiếm và khiên",
+          "setting": "Sau khi dẹp xong bốn thành của sứ quân.",
+          "lines": [
+            {
+              "speaker": "Đinh Điền",
+              "text": "Cậu đứng chặn, tôi lách vào đánh. Mười mấy năm vẫn đánh kiểu đó."
+            },
+            {
+              "speaker": "Nguyễn Bặc",
+              "text": "Kiểu đó chưa thua lần nào."
+            },
+            {
+              "speaker": "Đinh Điền",
+              "text": "Có lần thua đấy. Hồi ở cầu tre."
+            },
+            {
+              "speaker": "Nguyễn Bặc",
+              "text": "Hồi đó là cầu thua, không phải ta thua."
+            }
+          ]
+        },
+        {
+          "rank": "A",
+          "chapterRange": [
+            11,
+            11
+          ],
+          "title": "Sau đêm Đỗ Thích",
+          "setting": "Năm 979, sau khi bắt được Đỗ Thích, hai người đứng ở sân cung nơi tiên đế bị hại.",
+          "lines": [
+            {
+              "speaker": "Đinh Điền",
+              "text": "Tiên đế mất, Nam Việt Vương cũng mất. Vua mới sáu tuổi."
+            },
+            {
+              "speaker": "Nguyễn Bặc",
+              "text": "Binh quyền nằm cả trong tay Thập đạo tướng quân."
+            },
+            {
+              "speaker": "Đinh Điền",
+              "text": "Cậu ngờ Lê Hoàn?"
+            },
+            {
+              "speaker": "Nguyễn Bặc",
+              "text": "Tôi chưa ngờ ai. Tôi chỉ nhớ lời đã hứa với tiên đế: sống thì che, chết cũng che."
+            },
+            {
+              "speaker": "Đinh Điền",
+              "text": "Thì tôi theo cậu. Như hồi ở hang núi.",
+              "note": "Toàn thư chép năm 979 Nguyễn Bặc, Đinh Điền ngờ Lê Hoàn bất lợi cho vua nhỏ nên khởi binh; Ngô Sĩ Liên bàn rằng hai ông một lòng phù nhà Đinh. Xem Phần 3, Chương 1–2."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dinh-bo-linh--pham-phong-at",
+      "units": [
+        "dinh-bo-linh",
+        "pham-phong-at"
+      ],
+      "names": [
+        "Đinh Bộ Lĩnh",
+        "Phạm Phòng Át"
+      ],
+      "axis": "Trục người hàng & người thu phục",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            4,
+            5
+          ],
+          "title": "Bạch Hổ",
+          "setting": "Sau khi Phạm Bạch Hổ về hàng, ông tới gặp Đinh Bộ Lĩnh.",
+          "lines": [
+            {
+              "speaker": "Phạm Bạch Hổ",
+              "text": "Ông đốt kho lương của tôi, rồi lại không cho người giết tôi. Ông muốn gì ở tôi?"
+            },
+            {
+              "speaker": "Đinh Bộ Lĩnh",
+              "text": "Muốn ông đứng bên này.",
+              "note": "Toàn thư kê Phạm Phòng Át, còn gọi Phạm Bạch Hổ, giữ Đằng Châu, về hàng Đinh Bộ Lĩnh. Kho lương là hư cấu."
+            },
+            {
+              "speaker": "Phạm Bạch Hổ",
+              "text": "Người ta gọi tôi là hổ trắng. Hổ không quen đứng sau người khác."
+            },
+            {
+              "speaker": "Đinh Bộ Lĩnh",
+              "text": "Thì đứng cạnh. Đứng cạnh ta mà giữ cửa."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            8,
+            8
+          ],
+          "title": "Thân vệ",
+          "setting": "Năm 968, trước ngày Đinh Bộ Lĩnh lên ngôi.",
+          "lines": [
+            {
+              "speaker": "Đinh Bộ Lĩnh",
+              "text": "Sau này trong cung cần người giữ cửa. Ta nghĩ tới ông."
+            },
+            {
+              "speaker": "Phạm Bạch Hổ",
+              "text": "Giữ cửa cho vua, tôi làm được. Nhưng tôi nói thẳng: cửa nào cũng có ngày bị gõ từ bên trong.",
+              "note": "Toàn thư chép Phạm Phòng Át làm Thân vệ tướng quân dưới triều Đinh."
+            },
+            {
+              "speaker": "Đinh Bộ Lĩnh",
+              "text": "Thế nên ta mới cần người dám nói thẳng."
             }
           ]
         }
@@ -132,6 +395,38 @@
               "text": "Ta không quên."
             }
           ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            10,
+            10
+          ],
+          "title": "Sứ về từ phương Bắc",
+          "setting": "Năm 973, Đinh Liễn đi sứ nhà Tống trở về.",
+          "lines": [
+            {
+              "speaker": "Đinh Liễn",
+              "text": "Nhà Tống phong con làm tiết độ sứ. Họ gọi nước ta là đất An Nam đô hộ.",
+              "note": "Toàn thư chép năm 972 Nam Việt Vương Liễn sang sứ nhà Tống; năm 973 nhà Tống phong Liễn chức tiết độ sứ, An Nam đô hộ."
+            },
+            {
+              "speaker": "Đinh Bộ Lĩnh",
+              "text": "Họ gọi gì thì gọi. Trong nhà ta gọi là Đại Cồ Việt."
+            },
+            {
+              "speaker": "Đinh Liễn",
+              "text": "Con đi một chuyến, giữ được hòa mà không mất đất. Cha có vừa lòng không?"
+            },
+            {
+              "speaker": "Đinh Bộ Lĩnh",
+              "text": "Vừa lòng. Con làm việc của người con trưởng."
+            },
+            {
+              "speaker": "Đinh Liễn",
+              "text": "Người con trưởng... cha nhớ cho con câu ấy."
+            }
+          ]
         }
       ]
     },
@@ -162,7 +457,8 @@
             },
             {
               "speaker": "Lê Hoàn",
-              "text": "Thần người Ái Châu, mồ côi từ nhỏ, được một viên quan sát họ Lê nuôi."
+              "text": "Thần người Ái Châu, mồ côi từ nhỏ, được một viên quan sát họ Lê nuôi.",
+              "note": "Toàn thư chép Lê Hoàn mồ côi sớm, được quan sát họ Lê nhận nuôi; lớn lên theo Nam Việt Vương Liễn; Bộ Lĩnh khen là trung dũng, giao coi hai nghìn quân."
             },
             {
               "speaker": "Đinh Bộ Lĩnh",
@@ -174,7 +470,179 @@
             },
             {
               "speaker": "Đinh Bộ Lĩnh",
-              "text": "Câu trả lời khéo. Từ nay ngươi coi một nghìn quân. Ta muốn xem ngươi tính kỹ đến đâu."
+              "text": "Câu trả lời khéo. Từ nay ngươi coi hai nghìn quân. Ta muốn xem ngươi tính kỹ đến đâu."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            9,
+            9
+          ],
+          "title": "Mười đạo",
+          "setting": "Năm 971, sau khi Lê Hoàn được phong Thập đạo tướng quân.",
+          "lines": [
+            {
+              "speaker": "Đinh Bộ Lĩnh",
+              "text": "Quân cả nước trong tay một người. Ngươi biết vì sao ta dám giao?"
+            },
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Vì thần chưa từng xin gì."
+            },
+            {
+              "speaker": "Đinh Bộ Lĩnh",
+              "text": "Vì ngươi theo Liễn từ thuở nó chưa là gì. Người trung với con ta lúc hàn vi thì sẽ trung với nhà ta.",
+              "note": "Toàn thư chép năm 971 Lê Hoàn làm Thập đạo tướng quân."
+            },
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Thần xin giữ mười đạo quân này cho Đại Cồ Việt."
+            },
+            {
+              "speaker": "Đinh Bộ Lĩnh",
+              "text": "Cho Đại Cồ Việt. Nhớ lấy chữ ấy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dinh-lien--le-hoan",
+      "units": [
+        "dinh-lien",
+        "le-hoan"
+      ],
+      "names": [
+        "Đinh Liễn",
+        "Lê Hoàn"
+      ],
+      "axis": "Trục chủ cũ & người theo hầu",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            8,
+            8
+          ],
+          "title": "Người theo Liễn",
+          "setting": "Trên đường đánh bốn thành, Đinh Liễn và Lê Hoàn đi cạnh nhau.",
+          "lines": [
+            {
+              "speaker": "Đinh Liễn",
+              "text": "Ngày ngươi tới theo ta, ta còn chưa có nghìn quân để giao."
+            },
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Thần theo người, không theo quân.",
+              "note": "Toàn thư chép Lê Hoàn lớn lên theo hầu Nam Việt Vương Đinh Liễn."
+            },
+            {
+              "speaker": "Đinh Liễn",
+              "text": "Giờ cha ta giao ngươi hai nghìn. Sau này còn nhiều hơn. Ngươi có quên ta không?"
+            },
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Không quên người đã nhận thần lúc thần không có gì."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            10,
+            10
+          ],
+          "title": "Hạng Lang",
+          "setting": "Năm 978, sau khi Đinh Tiên Hoàng lập con nhỏ là Hạng Lang làm thái tử.",
+          "lines": [
+            {
+              "speaker": "Đinh Liễn",
+              "text": "Ta theo cha từ Bố Hải. Ngôi thái tử lại vào tay một đứa trẻ."
+            },
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Việc nhà họ Đinh, thần không dám bàn."
+            },
+            {
+              "speaker": "Đinh Liễn",
+              "text": "Ngươi không dám bàn, hay không muốn đứng về phía ta?"
+            },
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Thần chỉ xin người một điều: đừng làm việc không thể quay lại.",
+              "note": "Toàn thư chép năm 978 vua lập Hạng Lang làm thái tử; mùa xuân năm 979 Đinh Liễn sai người giết Hạng Lang. Lời Lê Hoàn là viết thêm."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luu-co--trinh-tu",
+      "units": [
+        "luu-co",
+        "trinh-tu"
+      ],
+      "names": [
+        "Lưu Cơ",
+        "Trịnh Tú"
+      ],
+      "axis": "Trục mưu sĩ & người dò đường",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            5,
+            6
+          ],
+          "title": "Ba kho lương",
+          "setting": "Sau trận Đỗ Động Giang.",
+          "lines": [
+            {
+              "speaker": "Lưu Cơ",
+              "text": "Ngươi dò ra ba kho lương mà không ai trong động hay. Ngươi làm cách nào?"
+            },
+            {
+              "speaker": "Trịnh Tú",
+              "text": "Đi theo người gánh nước. Nơi nào nấu cơm nhiều, nơi ấy chứa lương."
+            },
+            {
+              "speaker": "Lưu Cơ",
+              "text": "Kế của ta chỉ hay khi có người mang về điều thật. Từ nay ta cần ngươi.",
+              "note": "Lưu Cơ người Đại Hữu, Toàn thư chép năm 971 làm Đô hộ phủ sĩ sư. Trịnh Tú là công thần nhà Đinh theo truyền thống \"Tứ trụ triều Đinh\". Vai mưu sĩ, trinh sát là suy diễn."
+            },
+            {
+              "speaker": "Trịnh Tú",
+              "text": "Còn tôi chỉ hay khi có người biết dùng điều ấy."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            10,
+            10
+          ],
+          "title": "Sĩ sư",
+          "setting": "Những năm đầu nhà Đinh, Lưu Cơ coi việc hình án ở kinh.",
+          "lines": [
+            {
+              "speaker": "Trịnh Tú",
+              "text": "Vạc dầu, chuồng hổ ở sân triều. Ông là người xử án, ông nghĩ sao?"
+            },
+            {
+              "speaker": "Lưu Cơ",
+              "text": "Uy thì có. Nhưng án mà xử sai một lần, vạc dầu thành vạc oan.",
+              "note": "Toàn thư chép năm 968 vua đặt vạc dầu, nuôi hổ để răn kẻ phạm tội; năm 971 Lưu Cơ làm Đô hộ phủ sĩ sư."
+            },
+            {
+              "speaker": "Trịnh Tú",
+              "text": "Thì ông xử cho đúng."
+            },
+            {
+              "speaker": "Lưu Cơ",
+              "text": "Thì ngươi dò cho thật. Như hồi ở Đỗ Động."
             }
           ]
         }
