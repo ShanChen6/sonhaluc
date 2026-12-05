@@ -1,0 +1,341 @@
+{
+  "id": "p9-ch03",
+  "part": 9,
+  "stage": 1,
+  "number": 3,
+  "title": "Kế Trả Sắc Phong (1630)",
+  "context": "Cuối năm 1629 họ Trịnh mượn sắc vua Lê phong chúa Sãi làm Tiết chế và đòi ra Đông Đô. Đào Duy Từ khuyên tạm nhận, rồi bày kế đúc mâm đồng hai đáy giấu sắc bên trong, sai Văn Khuông đem dâng Trịnh Tráng. Văn Khuông ứng đối trôi chảy, dâng mâm rồi ngay hôm ấy lẻn ra khỏi thành, theo đường biển về; người Trịnh tách mâm thấy sắc và tờ thiếp bốn câu, Phùng Khắc Khoan đọc ra nghĩa \"ta chẳng nhận sắc\" (Đại Nam thực lục, Tiền biên). Toán tùy tùng, cuộc đuổi bắt và bản đồ bố phòng là hư cấu.",
+  "seed": 9103,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "f": "forest",
+      "W": "citadel-wall",
+      "P": "palace",
+      "G": "gate",
+      "v": "village",
+      "w": "shallow-water",
+      "R": "river"
+    },
+    "rows": [
+      "WWWWWWW.....f....wwRRR",
+      "WPPPPPW...v......wwRRR",
+      "WPPPPPW.....f...wwwRRR",
+      "WPPPPPG.....v...wwRRRR",
+      "WPPPPPW..f.......wRRRR",
+      "WWWWWWW.......f..wwRRR",
+      "..f......v.......wwRRR",
+      "....f........f...wwRRR",
+      ".......f..........wRRR",
+      "..v.......f.......wRRR"
+    ]
+  },
+  "areas": {
+    "ben": {
+      "rect": [
+        17,
+        6,
+        18,
+        9
+      ]
+    },
+    "phu": {
+      "rect": [
+        1,
+        1,
+        5,
+        4
+      ]
+    },
+    "gac-tuan-1": {
+      "rect": [
+        8,
+        0,
+        13,
+        4
+      ]
+    },
+    "gac-tuan-2": {
+      "rect": [
+        7,
+        5,
+        12,
+        9
+      ]
+    },
+    "gac-tuan-3": {
+      "rect": [
+        13,
+        3,
+        16,
+        8
+      ]
+    }
+  },
+  "turnLimit": 10,
+  "startingSupply": 40,
+  "startingMorale": 55,
+  "player": [
+    {
+      "id": "van-khuong",
+      "unitId": "van-khuong",
+      "at": [
+        4,
+        3
+      ]
+    },
+    {
+      "id": "tuy-1",
+      "unitId": "bo-binh-dang-trong",
+      "at": [
+        5,
+        2
+      ]
+    },
+    {
+      "id": "tuy-2",
+      "unitId": "bo-binh-dang-trong",
+      "at": [
+        5,
+        4
+      ]
+    },
+    {
+      "id": "tuy-3",
+      "unitId": "cung-thu-dang-trong",
+      "at": [
+        3,
+        2
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "cam-1",
+      "unitId": "cam-binh-trinh",
+      "at": [
+        2,
+        1
+      ],
+      "behavior": "hold",
+      "tag": "trinh"
+    },
+    {
+      "id": "cam-2",
+      "unitId": "cam-binh-trinh",
+      "at": [
+        2,
+        4
+      ],
+      "behavior": "hold",
+      "tag": "trinh"
+    },
+    {
+      "id": "tuan-1",
+      "unitId": "tuan-trinh",
+      "at": [
+        10,
+        2
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-tuan-1",
+      "tag": "trinh"
+    },
+    {
+      "id": "tuan-2",
+      "unitId": "tuan-trinh",
+      "at": [
+        9,
+        7
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-tuan-2",
+      "tag": "trinh"
+    },
+    {
+      "id": "tuan-3",
+      "unitId": "tuan-trinh",
+      "at": [
+        15,
+        5
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-tuan-3",
+      "tag": "trinh"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 3,
+      "units": [
+        {
+          "id": "duoi-1",
+          "unitId": "ky-trinh",
+          "at": [
+            6,
+            3
+          ],
+          "behavior": "charge",
+          "tag": "trinh"
+        },
+        {
+          "id": "duoi-2",
+          "unitId": "cam-binh-trinh",
+          "at": [
+            5,
+            3
+          ],
+          "behavior": "charge",
+          "tag": "trinh"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "units": [
+        {
+          "id": "duoi-3",
+          "unitId": "ky-trinh",
+          "at": [
+            6,
+            3
+          ],
+          "behavior": "charge",
+          "tag": "trinh"
+        },
+        {
+          "id": "duoi-4",
+          "unitId": "ky-trinh",
+          "at": [
+            7,
+            0
+          ],
+          "behavior": "charge",
+          "tag": "trinh"
+        },
+        {
+          "id": "duoi-5",
+          "unitId": "thuyen-trinh",
+          "at": [
+            20,
+            0
+          ],
+          "behavior": "charge",
+          "tag": "trinh"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "mam",
+      "trigger": {
+        "turn": 3,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p9-ch03-mam"
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "cam-1",
+            "cam-2"
+          ],
+          "behavior": "charge"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ban-do",
+      "tag": "ban-do",
+      "name": "Bản đồ bố phòng",
+      "at": [
+        2,
+        9
+      ]
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Đưa Văn Khuông ra bến phía đông trước khi bị bắt",
+      "condition": {
+        "type": "reach-tile",
+        "unitId": "van-khuong",
+        "area": "ben"
+      }
+    },
+    "secondary": [
+      {
+        "id": "ban-do",
+        "text": "Lấy bản đồ bố phòng ở làng phía nam",
+        "condition": {
+          "type": "collect",
+          "itemTag": "ban-do",
+          "count": 1
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "nhanh",
+        "text": "Văn Khuông tới bến trong 6 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "reach-tile",
+              "unitId": "van-khuong",
+              "area": "ben"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 6
+            }
+          ]
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không ai gục",
+        "condition": {
+          "type": "no-unit-lost"
+        },
+        "reward": {
+          "items": {
+            "chien-ma-lenh": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Lượt 3 người Trịnh mở mâm ra: cấm binh trong phủ và kỵ binh đuổi theo. Đi trước khi bị đuổi kịp.",
+    "Lính tuần chỉ đuổi khi bị chạm vùng canh. Văn Khuông gục là thua."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "van-khuong"
+    ]
+  },
+  "dialogues": {
+    "pre": "p9-ch03-pre",
+    "post": "p9-ch03-post"
+  }
+}

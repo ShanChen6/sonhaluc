@@ -1,0 +1,417 @@
+{
+  "$comment": "Sinh từ docs/design/chapter-dialogues/part-9.md bằng pnpm story:build. Không sửa tay.",
+  "scenes": [
+    {
+      "id": "p9-ch01-pre",
+      "title": "Bị gạt khỏi trường thi",
+      "setting": "Năm 1625, một đêm đông bên bờ sông, ở phía nam Thanh Hoa.",
+      "lines": [
+        {
+          "speaker": "Đào Duy Từ",
+          "text": "Quan bảo con nhà phường chèo không được thi. Học bao nhiêu năm, chỉ vì một chữ \"chèo\" mà bỏ.",
+          "note": "ĐNTL chép năm ấy thi hương ở Thanh Hoa, quan Hiến ty gạt ông vì là con nhà phường chèo."
+        },
+        {
+          "speaker": "Đào Duy Từ",
+          "text": "Nghe nói chúa ở phương Nam yêu dân, quý học trò. Ta đi.",
+          "note": "ĐNTL chép ông một mình vào Nam. Toán dân binh đi cùng trong chương này là **hư cấu**."
+        }
+      ]
+    },
+    {
+      "id": "p9-ch01-cuop",
+      "title": "Làng ven sông",
+      "setting": "Lửa bốc lên ở một làng bờ nam.",
+      "lines": [
+        {
+          "speaker": "Đào Duy Từ",
+          "text": "Cướp đốt làng. Ta đi trốn, nhưng không thể làm ngơ.",
+          "note": "**hư cấu**."
+        }
+      ]
+    },
+    {
+      "id": "p9-ch01-post",
+      "title": "Người chăn trâu",
+      "setting": "Ở xã Tùng Châu, Hoài Nhân, một người lạ xin chăn trâu cho phú ông.",
+      "lines": [
+        {
+          "speaker": "Đào Duy Từ",
+          "text": "Chăn trâu cũng được. Đọc sách thì đêm đọc.",
+          "note": "ĐNTL chép ông chăn trâu cho phú ông ở Tùng Châu; khám lý Trần Đức Hòa quý trọng, gả con gái, khen ông là \"Ngọa Long đời nay\"."
+        }
+      ]
+    },
+    {
+      "id": "p9-ch02-pre",
+      "title": "Áo trắng ở cửa nách",
+      "setting": "Năm 1627, Trần Đức Hòa đưa Đào Duy Từ tới ra mắt chúa Sãi.",
+      "lines": [
+        {
+          "speaker": "Đào Duy Từ",
+          "text": "(đứng lại ở ngưỡng cửa, không bước vào)",
+          "note": "ĐNTL chép chúa mặc áo trắng đứng chờ ở cửa nách; ông dừng lại không vào; chúa liền chỉnh tề áo mũ ra đón."
+        },
+        {
+          "speaker": "Nguyễn Hữu Dật",
+          "text": "Chúa đã đổi áo mũ ra đón ông. Chúa hỏi: sao ông đến muộn thế?",
+          "note": "câu \"Khanh sao đến muộn thế?\" là lời chúa trong ĐNTL; để Hữu Dật nhắc lại là cách kể của game."
+        },
+        {
+          "speaker": "Đào Duy Từ",
+          "text": "Xin cho tôi bày một sa bàn. Nói suông thì ai cũng nói được.",
+          "note": "sa bàn ba trận là **hư cấu**."
+        }
+      ]
+    },
+    {
+      "id": "p9-ch02-post",
+      "title": "Lộc Khê hầu",
+      "setting": "Ba trận trên sa bàn đều đã phá.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Hữu Dật",
+          "text": "Năm ngoái tôi theo quân ở Nhật Lệ. Đánh thật, nhưng chưa từng thấy ai nhìn trận như ông.",
+          "note": "ĐNTL chép tháng 3 năm 1627 Hữu Dật làm giám chiến ở Nhật Lệ, trước khi Duy Từ ra mắt chúa."
+        },
+        {
+          "speaker": "Đào Duy Từ",
+          "text": "Trận trên sa bàn dễ. Đất thật có bùn, có mưa, có người sợ chết.",
+          "note": "ĐNTL chép chúa phong ông Nha úy, tước Lộc Khê hầu."
+        }
+      ]
+    },
+    {
+      "id": "p9-ch03-pre",
+      "title": "Mâm đồng hai đáy",
+      "setting": "Năm 1630, trong phủ chúa Trịnh ở Đông Đô.",
+      "lines": [
+        {
+          "speaker": "Văn Khuông",
+          "text": "Mâm này đầy vàng bạc, dâng chúa Trịnh để tạ ơn. Còn đáy dưới thì chỉ người ở Thuận Hóa biết.",
+          "note": "ĐNTL chép Đào Duy Từ bày kế đúc mâm đồng hai đáy giấu sắc, sai Văn Khuông đi; ông còn soạn sẵn hơn mười câu đáp cho Văn Khuông."
+        },
+        {
+          "speaker": "Văn Khuông",
+          "text": "Dâng xong là đi ngay hôm nay. Chậm một đêm là không về được."
+        }
+      ]
+    },
+    {
+      "id": "p9-ch03-mam",
+      "title": "Bốn câu thiếp",
+      "setting": "Người Trịnh tách mâm, thấy đạo sắc và một tờ thiếp bốn câu.",
+      "lines": [
+        {
+          "speaker": "Phùng Khắc Khoan",
+          "text": "Bốn câu này là ẩn ngữ. Ghép chữ lại thành: \"ta chẳng nhận sắc\".",
+          "note": "ĐNTL chép thiếu úy Phùng Khắc Khoan đọc ra nghĩa ẩn ngữ; Trịnh Tráng giận, sai đuổi bắt Văn Khuông mà không kịp."
+        }
+      ]
+    },
+    {
+      "id": "p9-ch03-post",
+      "title": "Tử Phòng ngày nay",
+      "setting": "Văn Khuông về tới Thuận Hóa.",
+      "lines": [
+        {
+          "speaker": "Văn Khuông",
+          "text": "Chúa Trịnh hỏi tướng tá phương Nam thế nào. Tôi đáp: tài kiêm văn võ như Đào Duy Từ, Nguyễn Hữu Dật thì chẳng kém vài chục người.",
+          "note": "câu đáp của Văn Khuông và lời chúa khen \"Duy Từ thật là Tử Phòng\" đều theo ĐNTL."
+        }
+      ]
+    },
+    {
+      "id": "p9-ch04-pre",
+      "title": "Bản vẽ lũy",
+      "setting": "Năm 1630, chúa Sãi hỏi Đào Duy Từ vì sao khuyên thôi nộp thuế.",
+      "lines": [
+        {
+          "speaker": "Đào Duy Từ",
+          "text": "Không một lần khó nhọc thì không được nghỉ lâu dài. Xin đắp lũy từ chân núi Trường Dục xuống bãi cát Hạc Hải.",
+          "note": "ý lời can theo ĐNTL; ĐNTL chép lũy đắp hơn một tháng thì xong."
+        },
+        {
+          "speaker": "Mạc Cảnh Huống",
+          "text": "Lũy dựng đến đâu, tôi đứng giữ đến đó.",
+          "note": "Mạc Cảnh Huống có mặt là **suy diễn**."
+        }
+      ]
+    },
+    {
+      "id": "p9-ch04-post",
+      "title": "Lũy Trường Dục",
+      "setting": "Năm đoạn lũy nối liền.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Hữu Dật",
+          "text": "Lũy này mới là bước đầu. Cửa biển Nhật Lệ còn trống."
+        },
+        {
+          "speaker": "Đào Duy Từ",
+          "text": "Năm sau ta đắp tiếp từ cửa biển tới núi Đâu Mâu."
+        }
+      ]
+    },
+    {
+      "id": "p9-ch05-pre",
+      "title": "Giữ sông Gianh",
+      "setting": "Tháng 9 năm 1630, bên bờ nam sông Gianh.",
+      "lines": [
+        {
+          "speaker": "Đào Duy Từ",
+          "text": "Muốn giữ cõi Nam thì phải giữ sông Gianh. Muốn giữ sông Gianh thì phải lấy Nam Bố Chính trước.",
+          "note": "ĐNTL chép Duy Từ khuyên chúa đánh lấy châu Nam Bố Chính trước, giữ sông Gianh cho vững."
+        },
+        {
+          "speaker": "Nguyễn Đình Hùng",
+          "text": "Tôi đánh thẳng vào đồn. Các ông cứ theo sau."
+        }
+      ]
+    },
+    {
+      "id": "p9-ch05-post",
+      "title": "Dinh Bố Chính",
+      "setting": "Cờ Đàng Trong cắm trên đồn Nam Bố Chính.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Đình Hùng",
+          "text": "Châu này từ nay là dinh Bố Chính.",
+          "note": "ĐNTL chép Đình Hùng chém tướng giữ châu, lập dinh Bố Chính, đặt 24 đội thuyền, giao Trương Phúc Phấn trấn giữ."
+        }
+      ]
+    },
+    {
+      "id": "p9-ch06-pre",
+      "title": "Từ cửa biển tới núi Đâu Mâu",
+      "setting": "Năm 1631, Đào Duy Từ và Nguyễn Hữu Dật đi xem hình thế Quảng Bình.",
+      "lines": [
+        {
+          "speaker": "Đào Duy Từ",
+          "text": "Ngoài có nước khe, bùn lầy sâu, dùng làm hào. Trong thì đắp lũy.",
+          "note": "ý lời theo ĐNTL; chúa ngại khó, Duy Từ cáo ốm, làm thơ khích, chúa mới cho làm."
+        },
+        {
+          "speaker": "Nguyễn Hữu Tiến",
+          "text": "Tôi người Ngọc Sơn, cùng quê với ông. Xin theo ông giữ lũy.",
+          "note": "ĐNTL chép Duy Từ mộng thấy hổ đen mọc cánh, sáng ra Nguyễn Hữu Tiến tới; ông gả con gái và tiến cử Hữu Tiến. Giấc mộng là lời ĐNTL chép, nên kể như **giai thoại**."
+        }
+      ]
+    },
+    {
+      "id": "p9-ch06-thu-luy",
+      "title": "Thuyền ở cửa biển",
+      "setting": "Thuyền Trịnh hiện ra ngoài cửa biển Nhật Lệ.",
+      "lines": [
+        {
+          "speaker": "Đào Duy Từ",
+          "text": "Chúng tới thử lũy. Pháo lên đài, chưa bắn khi chưa vào tầm.",
+          "note": "trận thử lũy là **hư cấu**."
+        }
+      ]
+    },
+    {
+      "id": "p9-ch06-post",
+      "title": "Lũy Thầy",
+      "setting": "Lũy dài hơn 3.000 trượng, cách vài trượng một pháo đài.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Hữu Dật",
+          "text": "Dân gọi lũy này là Lũy Thầy.",
+          "note": "tên \"Lũy Thầy\" là tên dân gian; ĐNTL gọi là lũy Nhật Lệ, \"tức trường thành Quảng Bình\"."
+        }
+      ]
+    },
+    {
+      "id": "p9-ch07-pre",
+      "title": "Trịnh Tráng tới Nhật Lệ",
+      "setting": "Tháng 12 năm 1633, thuyền và quân Trịnh kéo tới trước lũy.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Hữu Dật",
+          "text": "Lũy chính dài mà sườn tây còn hở. Xin đắp thêm lũy Trường Sa che sườn."
+        },
+        {
+          "speaker": "Nguyễn Phúc Kiều",
+          "text": "Tôi cho đóng cọc gỗ chặn cửa biển.",
+          "note": "hai lời xin đều theo ĐNTL. Đào Duy Từ có mặt là **suy diễn**: ông còn sống, làm nội tán, nhưng ĐNTL không chép ông ở trận này."
+        }
+      ]
+    },
+    {
+      "id": "p9-ch07-tin-hieu",
+      "title": "Tiếng súng làm hiệu",
+      "setting": "Quân Trịnh bắn súng làm hiệu, rồi đứng yên chờ.",
+      "lines": [
+        {
+          "speaker": "Đào Duy Từ",
+          "text": "Chúng chờ nội ứng. Không ai ra cả. Cứ để chúng chờ cho chán.",
+          "note": "ĐNTL chép Trịnh Tráng hẹn hoàng tử Anh làm nội ứng; bắn súng làm hiệu không thấy ai, bèn lui xa lũy; hơn một tuần quân Trịnh chán nản."
+        }
+      ]
+    },
+    {
+      "id": "p9-ch07-post",
+      "title": "Chết quá nửa",
+      "setting": "Quân Trịnh vỡ chạy về bắc.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Hữu Tiến",
+          "text": "Lũy giữ được, lại đánh ra được. Lũy của ông không chỉ để nấp.",
+          "note": "ĐNTL chép quân ta xông ra, quân Trịnh vỡ chạy, chết quá nửa."
+        }
+      ]
+    },
+    {
+      "id": "p9-ch08-pre",
+      "title": "Bệnh",
+      "setting": "Năm 1634, mùa mưa, Đào Duy Từ ho ra máu trong trướng.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Hữu Dật",
+          "text": "Thầy nên về Phú Xuân nghỉ."
+        },
+        {
+          "speaker": "Đào Duy Từ",
+          "text": "Lũy còn đây thì ta còn đây.",
+          "note": "trận trong chương này là **hư cấu**; ĐNTL chỉ chép tháng 10 năm 1634 ông bệnh nặng rồi mất."
+        }
+      ]
+    },
+    {
+      "id": "p9-ch08-mua",
+      "title": "Mưa",
+      "setting": "Mưa xối xuống mặt lũy.",
+      "lines": [
+        {
+          "speaker": "Đào Duy Từ",
+          "text": "Mưa thì thuốc súng ẩm. Bọc kỹ, chỉ bắn khi giặc tới chân lũy."
+        }
+      ]
+    },
+    {
+      "id": "p9-ch08-binh-thu",
+      "title": "Hổ trướng khu cơ",
+      "setting": "Đào Duy Từ trao cho Nguyễn Hữu Dật một tập sách chép tay.",
+      "lines": [
+        {
+          "speaker": "Đào Duy Từ",
+          "text": "Những gì ta biết đều ở đây. Lũy chỉ là đất, người giữ lũy mới là lũy.",
+          "note": "ĐNTL chép tập sách Hổ trướng khu cơ của ông còn lưu truyền; cảnh trao sách là **hư cấu**."
+        }
+      ]
+    },
+    {
+      "id": "p9-ch08-post",
+      "title": "Lộc Khê hầu mất",
+      "setting": "Tháng 10 năm 1634, chúa Sãi tới thăm.",
+      "lines": [
+        {
+          "speaker": "Đào Duy Từ",
+          "text": "Thần gặp được chúa thánh minh, chưa báo đáp được chút nào. Nay bệnh đến thế này, còn nói gì nữa.",
+          "note": "ý lời cuối theo ĐNTL; ông mất năm ấy, 63 tuổi, táng ở Tùng Châu."
+        }
+      ]
+    },
+    {
+      "id": "p9-ch09-pre",
+      "title": "Phấn cô trì",
+      "setting": "Đầu năm 1648, quân Trịnh Đào vây lũy Trường Dục.",
+      "lines": [
+        {
+          "speaker": "Trương Phúc Phấn",
+          "text": "Lũy này thầy Đào đắp. Còn ta thì giặc không qua.",
+          "note": "ĐNTL chép Trương Phúc Phấn cùng con giữ lũy Trường Dục, quân Trịnh đánh dữ không được, người đời gọi là \"Phấn cô trì\"."
+        }
+      ]
+    },
+    {
+      "id": "p9-ch09-voi",
+      "title": "Đầu canh năm",
+      "setting": "Hơn trăm con voi đực đứng lặng trong bóng tối phía nam.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Phúc Tần",
+          "text": "Quân chúng đông mà ít người đánh giỏi, đi không hàng ngũ. Đêm nay đem voi xông vào, chúng ắt bỏ chạy.",
+          "note": "ý lời theo ĐNTL; Nguyễn Hữu Tiến đem hơn 100 voi đánh úp lúc đầu canh năm."
+        },
+        {
+          "speaker": "Nguyễn Hữu Tiến",
+          "text": "Voi đi trước. Người theo sau."
+        }
+      ]
+    },
+    {
+      "id": "p9-ch09-post",
+      "title": "Võ công bực nhất",
+      "setting": "Tướng Trịnh tên Gia, Lý bị trói giải tới.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Hữu Dật",
+          "text": "Hơn ba vạn tàn quân. Chúa muốn xử thế nào?"
+        },
+        {
+          "speaker": "Nguyễn Phúc Tần",
+          "text": "Cha ta định cho họ đi khai hoang đất phía nam. Không giết.",
+          "note": "ĐNTL chép chúa tha tướng Gia, Lý và tỳ tướng, chia tù binh đi khai khẩn đất từ Thăng Bình, Điện Bàn tới Phú Yên. ĐNTL gọi đây là trận thắng to nhất từ khi chia cõi."
+        }
+      ]
+    },
+    {
+      "id": "p9-ch10-pre",
+      "title": "Điệu hổ ly sơn",
+      "setting": "Năm 1655, Nguyễn Hữu Dật trình kế ba đạo.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Hữu Dật",
+          "text": "Thượng đạo đánh Phạm Tất Đồng. Trịnh Đào ắt bỏ Hà Trung đi cứu. Ta nhân lúc ấy lấy Hà Trung.",
+          "note": "ý kế theo ĐNTL, có câu \"điệu hổ ra khỏi rừng, dẫn rắn vào trong lỗ\"."
+        },
+        {
+          "speaker": "Nguyễn Hữu Tiến",
+          "text": "Lũy thầy đắp để giữ. Hôm nay ta dùng nó để đi."
+        }
+      ]
+    },
+    {
+      "id": "p9-ch10-tat-dong",
+      "title": "Phạm Tất Đồng",
+      "setting": "Phạm Tất Đồng đứng giữa toán quân đã tan.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Hữu Dật",
+          "text": "Viện binh không tới đâu. Ông đem châu ra hàng thì quân ông được sống.",
+          "note": "ĐNTL chép Tất Đồng đem châu ra hàng."
+        }
+      ]
+    },
+    {
+      "id": "p9-ch10-ha-trung",
+      "title": "Dinh Hà Trung",
+      "setting": "Quân ta tràn vào dinh Hà Trung.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Hữu Dật",
+          "text": "Trịnh Đào sẽ chạy theo đường núi. Ta đã phục ở gò Bạch Thạch.",
+          "note": "ĐNTL chép Hữu Dật phục ở gò Bạch Thạch, tự tay bắn trúng cánh tay trái Trịnh Đào."
+        }
+      ]
+    },
+    {
+      "id": "p9-ch10-post",
+      "title": "Bảy huyện",
+      "setting": "Cờ Đàng Trong tới bờ nam sông Lam.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Hữu Tiến",
+          "text": "Thầy Đào mất hai mươi năm rồi. Lũy của thầy còn đó."
+        },
+        {
+          "speaker": "Nguyễn Hữu Dật",
+          "text": "Lũy giữ được đất. Còn giữ được bao lâu là việc của người.",
+          "note": "quân Nguyễn giữ bảy huyện phía nam sông Lam tới năm 1660 thì rút về; sông Gianh vẫn là ranh giới hai miền."
+        }
+      ]
+    }
+  ]
+}

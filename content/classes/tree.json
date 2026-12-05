@@ -381,6 +381,22 @@
           "units": [
             "tran-nguyen-han"
           ]
+        },
+        {
+          "classId": "thiet-ky-xung-phong",
+          "minLevel": 10,
+          "item": "chien-ma-lenh",
+          "units": [
+            "nguyen-huu-tien"
+          ]
+        },
+        {
+          "classId": "than-thuong-tuong",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "nguyen-huu-tien"
+          ]
         }
       ]
     },
@@ -571,6 +587,14 @@
           "units": [
             "le-lai"
           ]
+        },
+        {
+          "classId": "thiet-giap-tuong-quan",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "mac-canh-huong"
+          ]
         }
       ]
     },
@@ -692,6 +716,30 @@
           "item": "binh-phu",
           "units": [
             "nguyen-trai"
+          ]
+        },
+        {
+          "classId": "loc-khe-hau",
+          "minLevel": 1,
+          "requires": "cleared:p9-ch02",
+          "units": [
+            "dao-duy-tu"
+          ]
+        },
+        {
+          "classId": "dai-quan-su",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "nguyen-huu-dat"
+          ]
+        },
+        {
+          "classId": "te-tuu",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "nguyen-huu-dat"
           ]
         }
       ]
@@ -1051,6 +1099,14 @@
           "units": [
             "pham-ngu-lao"
           ]
+        },
+        {
+          "classId": "tiet-che-dang-trong",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "nguyen-huu-tien"
+          ]
         }
       ],
       "promotionBonus": {
@@ -1182,6 +1238,14 @@
           "item": "thien-menh-an",
           "units": [
             "tran-nguyen-han"
+          ]
+        },
+        {
+          "classId": "tiet-che-dang-trong",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "nguyen-huu-tien"
           ]
         }
       ],
@@ -1382,6 +1446,14 @@
           "units": [
             "nguyen-trai"
           ]
+        },
+        {
+          "classId": "chieu-quan-cong",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "nguyen-huu-dat"
+          ]
         }
       ],
       "promotionBonus": {
@@ -1430,6 +1502,14 @@
           "item": "thien-menh-an",
           "units": [
             "nguyen-trai"
+          ]
+        },
+        {
+          "classId": "chieu-quan-cong",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "nguyen-huu-dat"
           ]
         }
       ],
@@ -2966,6 +3046,83 @@
         "atk": 2,
         "def": 2,
         "dex": 2
+      }
+    },
+    {
+      "id": "loc-khe-hau",
+      "name": "Lộc Khê Hầu",
+      "tier": 2,
+      "weaponTypes": [
+        "staff",
+        "sword"
+      ],
+      "promotionBonus": {
+        "hp": 3,
+        "atk": 1,
+        "def": 1,
+        "res": 3,
+        "dex": 2
+      },
+      "promotesTo": [
+        {
+          "classId": "ho-truong-to-su",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "dao-duy-tu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ho-truong-to-su",
+      "name": "Hổ Trướng Khu Cơ tổ sư",
+      "tier": 3,
+      "weaponTypes": [
+        "staff",
+        "sword",
+        "firearm"
+      ],
+      "promotionBonus": {
+        "hp": 4,
+        "atk": 2,
+        "def": 2,
+        "res": 3,
+        "dex": 2,
+        "lck": 1
+      }
+    },
+    {
+      "id": "chieu-quan-cong",
+      "name": "Chiêu Quận Công",
+      "tier": 3,
+      "weaponTypes": [
+        "staff",
+        "sword",
+        "firearm"
+      ],
+      "promotionBonus": {
+        "hp": 4,
+        "atk": 2,
+        "def": 1,
+        "res": 3,
+        "dex": 2
+      }
+    },
+    {
+      "id": "tiet-che-dang-trong",
+      "name": "Tiết chế Đàng Trong",
+      "tier": 3,
+      "weaponTypes": [
+        "spear",
+        "sword"
+      ],
+      "promotionBonus": {
+        "hp": 5,
+        "atk": 3,
+        "def": 2,
+        "dex": 1,
+        "spd": 1
       }
     }
   ]

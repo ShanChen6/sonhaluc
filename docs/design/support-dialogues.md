@@ -1159,6 +1159,85 @@ Tài liệu tổng hợp kịch bản hội thoại **Support (C → B → A)** 
 * **Đinh Lễ:** Thì cậu chạy về báo chủ tướng.
 * *(Ghi chú: Toàn thư chép Lê Lễ, Lê Xí đem hơn 500 Thiết đột đuổi giặc tới My Động; voi sa lầy, cả hai bị bắt; Lễ bị giết, Xí sau trốn về, vua kêu "Sống lại". Đoạn thoại trước trận là viết thêm.)*
 
+## Phần IX: Đào Duy Từ (1625–1660)
+
+> Viết mới cho đội hình Phần 9 (thiết kế 10 phần, 06/12/2026). Nguồn đối chiếu chính là *Đại Nam thực lục*, Tiền biên (ĐNTL). Dòng ghi chú nói rõ chỗ nào là ghi chép, chỗ nào là suy diễn hay hư cấu.
+
+### Chương 2–10 — Lũy ở Quảng Bình
+
+#### 1. Đào Duy Từ ↔ Nguyễn Hữu Dật *(Trục thầy & trò)*
+
+##### Support C — Chương 2: Người trẻ ở Nhật Lệ
+* **Bối cảnh:** Năm 1627, sau buổi sa bàn.
+* **Nguyễn Hữu Dật:** Năm tôi mười sáu tuổi, chúa mắng tôi cậy thông minh, cho về nhà học lại.
+* **Đào Duy Từ:** Bị mắng sớm là may. Người không bị mắng thì đến già vẫn cậy.
+* *(Ghi chú: ĐNTL chép năm 1623 Hữu Dật 16 tuổi lỡ lời trước chúa, bị cho về nhà để cha dạy bảo; năm 1626 được triệu lại.)*
+
+##### Support B — Chương 4–5: Đắp lũy
+* **Bối cảnh:** Năm 1630, trên công trường lũy Trường Dục.
+* **Nguyễn Hữu Dật:** Dân phu mệt rồi. Họ hỏi đắp lũy để làm gì, khi giặc còn chưa tới.
+* **Đào Duy Từ:** Lũy đắp khi giặc tới thì đã muộn. Nói với họ: đắp một tháng, nhà họ yên mười năm.
+
+##### Support A — Chương 8: Tập sách
+* **Bối cảnh:** Năm 1634, trong trướng, ngoài trời mưa.
+* **Đào Duy Từ:** Con giữ tập sách này. Đừng học thuộc, mà học vì sao ta viết thế.
+* **Nguyễn Hữu Dật:** Thầy còn sống thì con hỏi thầy.
+* **Đào Duy Từ:** Ta không sống mãi. Lũy cũng không đứng mãi.
+* *(Ghi chú: Hổ trướng khu cơ còn lưu truyền theo ĐNTL; cảnh trao sách là **hư cấu**.)*
+
+#### 2. Đào Duy Từ ↔ Nguyễn Hữu Tiến *(Trục người tiến cử & con rể)*
+
+##### Support C — Chương 6: Hổ đen
+* **Bối cảnh:** Năm 1631, sau khi Hữu Tiến tới ra mắt.
+* **Nguyễn Hữu Tiến:** Người ta đồn ông nằm mộng thấy hổ đen mọc cánh, sáng ra thì gặp tôi.
+* **Đào Duy Từ:** Mộng thì ai cũng có. Ta giữ anh lại vì anh trả lời ba câu hỏi về binh pháp không vấp câu nào.
+* *(Ghi chú: giấc mộng có trong ĐNTL, kể như **giai thoại**; lời đáp của Duy Từ là viết thêm.)*
+
+##### Support B — Chương 7: Chém người cầm cờ
+* **Bối cảnh:** Năm 1633, sau trận Nhật Lệ.
+* **Đào Duy Từ:** Anh chém người cầm cờ trong lúc tập đêm. Ta phải vào chúa xin tội cho anh.
+* **Nguyễn Hữu Tiến:** Quân không nghiêm thì lúc đánh thật chết nhiều hơn.
+* **Đào Duy Từ:** Ta biết. Nhưng lần sau báo ta trước.
+* *(Ghi chú: ĐNTL chép Hữu Tiến chém người Kỳ trưởng phạm luật lúc tập đêm; Duy Từ kể chuyện Tôn Vũ để xin tội, chúa nói "binh không đều thì giết có tội gì". Việc này ĐNTL chép trước năm 1633.)*
+
+##### Support A — Chương 8: Con gái tôi
+* **Bối cảnh:** Năm 1634, đêm cuối trận mưa.
+* **Đào Duy Từ:** Ta gả con gái cho anh, không phải để có rể làm tướng. Mà vì anh đi thì phải có người chờ anh về.
+* **Nguyễn Hữu Tiến:** Con sẽ về. Lũy của thầy còn thì con còn về được.
+* *(Ghi chú: ĐNTL chép Duy Từ gả con gái cho Hữu Tiến.)*
+
+#### 3. Nguyễn Hữu Dật ↔ Nguyễn Hữu Tiến *(Trục người bày kế & người cầm quân)*
+
+##### Support C — Chương 7: Hai học trò
+* **Bối cảnh:** Năm 1633, trên mặt lũy.
+* **Nguyễn Hữu Tiến:** Ông là học trò, tôi là con rể. Thầy thương ai hơn?
+* **Nguyễn Hữu Dật:** Thầy thương lũy hơn cả hai ta.
+
+##### Support B — Chương 9: Voi
+* **Bối cảnh:** Năm 1648, trước giờ đánh úp.
+* **Nguyễn Hữu Dật:** Hơn trăm con voi đi trong đêm. Nếu một con hoảng, cả đàn quay lại giẫm quân ta.
+* **Nguyễn Hữu Tiến:** Thì tôi cưỡi con đầu.
+
+##### Support A — Chương 10: Không đuổi
+* **Bối cảnh:** Năm 1655, sau khi Trịnh Đào chạy.
+* **Nguyễn Hữu Dật:** Ta đuổi tiếp thì bắt được hắn.
+* **Nguyễn Hữu Tiến:** Đuổi xa thì quân mỏi, đường lương dài. Giữ được Hà Trung đã là đủ.
+* **Nguyễn Hữu Dật:** Ông giống thầy. Còn tôi thì vẫn hay vội.
+* *(Ghi chú: ĐNTL chép Hữu Dật muốn thừa thắng đuổi, Hữu Tiến không nghe, họp quân ở Hà Trung; chúa dặn hai người phải bàn nhau, không được tự chuyên.)*
+
+#### 4. Đào Duy Từ ↔ Mạc Cảnh Huống *(Trục người mới tới & lão tướng)*
+
+##### Support C — Chương 4: Họ Mạc
+* **Bối cảnh:** Năm 1630, bên đoạn lũy mới đắp.
+* **Mạc Cảnh Huống:** Ông là người Thanh Hoa mới vào. Tôi là họ Mạc, vào đây từ lâu rồi. Cả hai ta đều là người từ phương Bắc tới.
+* **Đào Duy Từ:** Vào đây rồi thì là người ở đây.
+* *(Ghi chú: ĐNTL chép nguyên phi của chúa Sãi là con gái Mạc Kính Điển, theo chú là Mạc Cảnh Huống vào Nam. Lời thoại và các trận ông có mặt là **suy diễn**.)*
+
+##### Support B — Chương 5–7: Giữ cổng
+* **Bối cảnh:** Sau một trận giữ lũy.
+* **Mạc Cảnh Huống:** Tôi già rồi, chạy không nổi. Cứ để tôi đứng ở cổng.
+* **Đào Duy Từ:** Người đứng ở cổng là người quan trọng nhất. Ông đứng thì người sau mới dám đứng.
+
 ## Phần X: Nhà Tây Sơn (Cuối thế kỷ XVIII)
 
 > Chưa rà theo thiết kế 10 phần (số phần đã đổi theo thiết kế mới; số chương vẫn theo bản 8 phần cũ).

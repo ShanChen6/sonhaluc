@@ -1,0 +1,290 @@
+{
+  "$comment": "Sinh từ docs/design/support-dialogues.md bằng pnpm story:build. Không sửa tay.",
+  "part": 9,
+  "pairs": [
+    {
+      "id": "dao-duy-tu--nguyen-huu-dat",
+      "units": [
+        "dao-duy-tu",
+        "nguyen-huu-dat"
+      ],
+      "names": [
+        "Đào Duy Từ",
+        "Nguyễn Hữu Dật"
+      ],
+      "axis": "Trục thầy & trò",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            2,
+            2
+          ],
+          "title": "Người trẻ ở Nhật Lệ",
+          "setting": "Năm 1627, sau buổi sa bàn.",
+          "lines": [
+            {
+              "speaker": "Nguyễn Hữu Dật",
+              "text": "Năm tôi mười sáu tuổi, chúa mắng tôi cậy thông minh, cho về nhà học lại."
+            },
+            {
+              "speaker": "Đào Duy Từ",
+              "text": "Bị mắng sớm là may. Người không bị mắng thì đến già vẫn cậy.",
+              "note": "ĐNTL chép năm 1623 Hữu Dật 16 tuổi lỡ lời trước chúa, bị cho về nhà để cha dạy bảo; năm 1626 được triệu lại."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            4,
+            5
+          ],
+          "title": "Đắp lũy",
+          "setting": "Năm 1630, trên công trường lũy Trường Dục.",
+          "lines": [
+            {
+              "speaker": "Nguyễn Hữu Dật",
+              "text": "Dân phu mệt rồi. Họ hỏi đắp lũy để làm gì, khi giặc còn chưa tới."
+            },
+            {
+              "speaker": "Đào Duy Từ",
+              "text": "Lũy đắp khi giặc tới thì đã muộn. Nói với họ: đắp một tháng, nhà họ yên mười năm."
+            }
+          ]
+        },
+        {
+          "rank": "A",
+          "chapterRange": [
+            8,
+            8
+          ],
+          "title": "Tập sách",
+          "setting": "Năm 1634, trong trướng, ngoài trời mưa.",
+          "lines": [
+            {
+              "speaker": "Đào Duy Từ",
+              "text": "Con giữ tập sách này. Đừng học thuộc, mà học vì sao ta viết thế."
+            },
+            {
+              "speaker": "Nguyễn Hữu Dật",
+              "text": "Thầy còn sống thì con hỏi thầy."
+            },
+            {
+              "speaker": "Đào Duy Từ",
+              "text": "Ta không sống mãi. Lũy cũng không đứng mãi.",
+              "note": "Hổ trướng khu cơ còn lưu truyền theo ĐNTL; cảnh trao sách là **hư cấu**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dao-duy-tu--nguyen-huu-tien",
+      "units": [
+        "dao-duy-tu",
+        "nguyen-huu-tien"
+      ],
+      "names": [
+        "Đào Duy Từ",
+        "Nguyễn Hữu Tiến"
+      ],
+      "axis": "Trục người tiến cử & con rể",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            6,
+            6
+          ],
+          "title": "Hổ đen",
+          "setting": "Năm 1631, sau khi Hữu Tiến tới ra mắt.",
+          "lines": [
+            {
+              "speaker": "Nguyễn Hữu Tiến",
+              "text": "Người ta đồn ông nằm mộng thấy hổ đen mọc cánh, sáng ra thì gặp tôi."
+            },
+            {
+              "speaker": "Đào Duy Từ",
+              "text": "Mộng thì ai cũng có. Ta giữ anh lại vì anh trả lời ba câu hỏi về binh pháp không vấp câu nào.",
+              "note": "giấc mộng có trong ĐNTL, kể như **giai thoại**; lời đáp của Duy Từ là viết thêm."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            7,
+            7
+          ],
+          "title": "Chém người cầm cờ",
+          "setting": "Năm 1633, sau trận Nhật Lệ.",
+          "lines": [
+            {
+              "speaker": "Đào Duy Từ",
+              "text": "Anh chém người cầm cờ trong lúc tập đêm. Ta phải vào chúa xin tội cho anh."
+            },
+            {
+              "speaker": "Nguyễn Hữu Tiến",
+              "text": "Quân không nghiêm thì lúc đánh thật chết nhiều hơn."
+            },
+            {
+              "speaker": "Đào Duy Từ",
+              "text": "Ta biết. Nhưng lần sau báo ta trước.",
+              "note": "ĐNTL chép Hữu Tiến chém người Kỳ trưởng phạm luật lúc tập đêm; Duy Từ kể chuyện Tôn Vũ để xin tội, chúa nói \"binh không đều thì giết có tội gì\". Việc này ĐNTL chép trước năm 1633."
+            }
+          ]
+        },
+        {
+          "rank": "A",
+          "chapterRange": [
+            8,
+            8
+          ],
+          "title": "Con gái tôi",
+          "setting": "Năm 1634, đêm cuối trận mưa.",
+          "lines": [
+            {
+              "speaker": "Đào Duy Từ",
+              "text": "Ta gả con gái cho anh, không phải để có rể làm tướng. Mà vì anh đi thì phải có người chờ anh về."
+            },
+            {
+              "speaker": "Nguyễn Hữu Tiến",
+              "text": "Con sẽ về. Lũy của thầy còn thì con còn về được.",
+              "note": "ĐNTL chép Duy Từ gả con gái cho Hữu Tiến."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nguyen-huu-dat--nguyen-huu-tien",
+      "units": [
+        "nguyen-huu-dat",
+        "nguyen-huu-tien"
+      ],
+      "names": [
+        "Nguyễn Hữu Dật",
+        "Nguyễn Hữu Tiến"
+      ],
+      "axis": "Trục người bày kế & người cầm quân",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            7,
+            7
+          ],
+          "title": "Hai học trò",
+          "setting": "Năm 1633, trên mặt lũy.",
+          "lines": [
+            {
+              "speaker": "Nguyễn Hữu Tiến",
+              "text": "Ông là học trò, tôi là con rể. Thầy thương ai hơn?"
+            },
+            {
+              "speaker": "Nguyễn Hữu Dật",
+              "text": "Thầy thương lũy hơn cả hai ta."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            9,
+            9
+          ],
+          "title": "Voi",
+          "setting": "Năm 1648, trước giờ đánh úp.",
+          "lines": [
+            {
+              "speaker": "Nguyễn Hữu Dật",
+              "text": "Hơn trăm con voi đi trong đêm. Nếu một con hoảng, cả đàn quay lại giẫm quân ta."
+            },
+            {
+              "speaker": "Nguyễn Hữu Tiến",
+              "text": "Thì tôi cưỡi con đầu."
+            }
+          ]
+        },
+        {
+          "rank": "A",
+          "chapterRange": [
+            10,
+            10
+          ],
+          "title": "Không đuổi",
+          "setting": "Năm 1655, sau khi Trịnh Đào chạy.",
+          "lines": [
+            {
+              "speaker": "Nguyễn Hữu Dật",
+              "text": "Ta đuổi tiếp thì bắt được hắn."
+            },
+            {
+              "speaker": "Nguyễn Hữu Tiến",
+              "text": "Đuổi xa thì quân mỏi, đường lương dài. Giữ được Hà Trung đã là đủ."
+            },
+            {
+              "speaker": "Nguyễn Hữu Dật",
+              "text": "Ông giống thầy. Còn tôi thì vẫn hay vội.",
+              "note": "ĐNTL chép Hữu Dật muốn thừa thắng đuổi, Hữu Tiến không nghe, họp quân ở Hà Trung; chúa dặn hai người phải bàn nhau, không được tự chuyên."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dao-duy-tu--mac-canh-huong",
+      "units": [
+        "dao-duy-tu",
+        "mac-canh-huong"
+      ],
+      "names": [
+        "Đào Duy Từ",
+        "Mạc Cảnh Huống"
+      ],
+      "axis": "Trục người mới tới & lão tướng",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            4,
+            4
+          ],
+          "title": "Họ Mạc",
+          "setting": "Năm 1630, bên đoạn lũy mới đắp.",
+          "lines": [
+            {
+              "speaker": "Mạc Cảnh Huống",
+              "text": "Ông là người Thanh Hoa mới vào. Tôi là họ Mạc, vào đây từ lâu rồi. Cả hai ta đều là người từ phương Bắc tới."
+            },
+            {
+              "speaker": "Đào Duy Từ",
+              "text": "Vào đây rồi thì là người ở đây.",
+              "note": "ĐNTL chép nguyên phi của chúa Sãi là con gái Mạc Kính Điển, theo chú là Mạc Cảnh Huống vào Nam. Lời thoại và các trận ông có mặt là **suy diễn**."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            5,
+            7
+          ],
+          "title": "Giữ cổng",
+          "setting": "Sau một trận giữ lũy.",
+          "lines": [
+            {
+              "speaker": "Mạc Cảnh Huống",
+              "text": "Tôi già rồi, chạy không nổi. Cứ để tôi đứng ở cổng."
+            },
+            {
+              "speaker": "Đào Duy Từ",
+              "text": "Người đứng ở cổng là người quan trọng nhất. Ông đứng thì người sau mới dám đứng."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

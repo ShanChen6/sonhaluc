@@ -131,7 +131,7 @@ test("rewardsFor: thưởng chương và thưởng của nhiệm vụ đã đạ
 test("Phần 3 Lê Hoàn: 11 chương, nhân vật chính có mặt và phải bảo vệ", () => {
   assert.deepEqual(
     PARTS.map((p) => p.hero),
-    ["ngo-quyen", "dinh-bo-linh", "le-hoan", "ly-cong-uan", "ly-thuong-kiet", "tran-hung-dao", "tran-khat-chan", "le-loi"],
+    ["ngo-quyen", "dinh-bo-linh", "le-hoan", "ly-cong-uan", "ly-thuong-kiet", "tran-hung-dao", "tran-khat-chan", "le-loi", "dao-duy-tu"],
   );
   const p3 = CHAPTERS.filter((c) => c.part === 3);
   assert.equal(p3.length, 11);
@@ -155,7 +155,7 @@ test("chiến dịch độc lập: mọi phần có chương đều mở, chươ
     assert.equal(chapterUnlocked(chaptersOf(p.part)[0]!.id, {}), true);
     if (chaptersOf(p.part).length > 1) assert.equal(chapterUnlocked(chaptersOf(p.part)[1]!.id, {}), false);
   }
-  assert.equal(partUnlocked(9), false);
+  assert.equal(partUnlocked(10), false);
 });
 
 test("Di sản: Ấn Biên niên của phần khác cộng % EXP, nhân vật đi trọn phần trước được cộng chỉ số một lần", () => {
@@ -242,4 +242,15 @@ test("Phần 8 Lê Lợi & Nguyễn Trãi: 12 chương; Lý Triện, Đinh Lễ 
   assert.deepEqual(has("dinh-le"), [3, 5, 6, 7]);
   assert.deepEqual(has("le-loi"), [1, 2, 3, 4, 5, 7, 12], "Lê Lợi không ở Tốt Động, Chi Lăng, Lê Hoa, Xương Giang");
   assert.ok(partSealed(8, Object.fromEntries(p8.map((c) => [c.id, {}]))));
+});
+
+test("Phần 9 Đào Duy Từ: 10 chương; Đào Duy Từ mất năm 1634, Hữu Tiến tới sau năm 1631", () => {
+  const p9 = chaptersOf(9);
+  assert.equal(p9.length, 10);
+  for (const c of p9) assert.ok(loadChapter(c.id).initial().units.some((u) => u.faction === "player" && u.isProtected), `${c.id}: cần người phải bảo vệ`);
+  const has = (id: string) => p9.filter((c) => c.player.some((p) => p.id === id)).map((c) => c.number);
+  assert.deepEqual(has("dao-duy-tu"), [1, 2, 4, 5, 6, 7, 8]);
+  assert.deepEqual(has("nguyen-huu-tien"), [6, 7, 8, 9, 10]);
+  assert.ok(chaptersOf(9).find((c) => c.number === 2)?.practice, "Ch.2 là diễn tập");
+  assert.ok(partSealed(9, Object.fromEntries(p9.map((c) => [c.id, {}]))));
 });

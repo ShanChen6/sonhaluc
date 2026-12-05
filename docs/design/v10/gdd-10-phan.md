@@ -285,6 +285,8 @@
 
 ## PHẦN 9: TRƯỜNG LŨY TRẤN NAM – ĐÀO DUY TỪ (1625 – 1660) | 10 CHƯƠNG
 
+✎ *Đã làm trong code theo [phan-9.md](phan-9.md) (06/12/2026), đối chiếu Đại Nam thực lục, Tiền biên. Chỗ lệch: bỏ Joao da Cruz (tới Đàng Trong khoảng 1658); Ch.3 người dâng mâm là Văn Khuông; Ch.5 thay "vượt sông Gianh 1633" (không có trong sử) bằng trận lấy Nam Bố Chính 1630, Lũy Thầy thành Ch.6, Nhật Lệ 1633 thành Ch.7; Ch.8 ghi hư cấu; Ch.9 bỏ đập xả lũ, pháo đài ngụy trang; Nguyễn Hữu Tiến gia nhập Ch.6; chúa Sãi không làm đơn vị.*
+
 ### I. Nhân Vật Chủ Chốt
 1. **Đào Duy Từ (Lord):** *Quân Sư Áo Vải* -> *Lộc Khê Hầu*. Kỹ năng: *Hổ Trướng Khu Cơ* (+25% sát thương pháo binh), *Kiến Tạo Trường Lũy* (dựng tường lũy đất/hố chông trên bản đồ).
 2. **Nguyễn Phúc Nguyên / Chúa Sãi (Ruler):** Tăng +2 tất cả chỉ số cho Đào Duy Từ và Nguyễn Hữu Dật.

@@ -100,6 +100,11 @@ export const SKILL = {
   songTien: "song-tien-phong",
   /** Phạm Văn Xảo: đánh địch đứng trên đồi, núi thì gây thêm sát thương. */
   banChan: "ban-chan-son-cuoc",
+  // Phần 9
+  /** Đào Duy Từ (bản tạm của Hổ Trướng Khu Cơ): hỏa khí, hỏa pháo phe ông đứng trong 2 ô quanh ông gây thêm sát thương. */
+  hoTruong: "ho-truong-khu-co",
+  /** Nguyễn Hữu Tiến: đánh địch đứng trên công sự (lũy, đồn, cổng) gây thêm sát thương. */
+  xungPhong: "xung-phong-vuot-luy",
 } as const;
 
 export const SKILL_NUM = {
@@ -141,6 +146,9 @@ export const SKILL_NUM = {
   dotKichDamage: 2,
   songTienDamage: 2,
   banChanDamage: 2,
+  hoTruongDamage: 2,
+  hoTruongRange: 2,
+  xungPhongDamage: 2,
 } as const;
 
 /** Đồng đội mà kỹ năng cần đứng kề (theo id đặt quân). */
@@ -208,6 +216,9 @@ export function skillDamageBonus(v: SkillView, me: UnitState, myPos: Pos, foe: U
   if (initiating && has(me, SKILL.dotKich) && tagsAt(v, myPos).id === "forest") b += SKILL_NUM.dotKichDamage;
   if (has(me, SKILL.songTien) && adjacentAllies(v.units, me, myPos).some((o) => o.id === SONG_TIEN[me.id])) b += SKILL_NUM.songTienDamage;
   if (has(me, SKILL.banChan) && HIGH.has(tagsAt(v, foe.pos).id)) b += SKILL_NUM.banChanDamage;
+  if ((me.weapon.type === "firearm" || me.weapon.type === "siege") && living(v.units).some((o) => o.faction === me.faction && has(o, SKILL.hoTruong) && manhattan(o.id === me.id ? myPos : o.pos, myPos) <= SKILL_NUM.hoTruongRange))
+    b += SKILL_NUM.hoTruongDamage;
+  if (has(me, SKILL.xungPhong) && tagsAt(v, foe.pos).tags.includes("fortification")) b += SKILL_NUM.xungPhongDamage;
   return b;
 }
 

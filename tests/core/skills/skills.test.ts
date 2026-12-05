@@ -498,3 +498,21 @@ describe("kỹ năng riêng Phần 8", () => {
     assert.equal(vs([SKILL.banChan], [1, 1]), vs(undefined, [1, 1]));
   });
 });
+
+describe("kỹ năng riêng Phần 9", () => {
+  it("Hổ Trướng Khu Cơ: hỏa khí đứng trong 2 ô quanh Đào Duy Từ gây thêm sát thương", () => {
+    const shot = (lordAt: [number, number] | undefined, weaponId = "hoa-sung") =>
+      dmg(open, [mkUnit("p", "player", [0, 0], { weaponId, stats: { atk: 14 } }), mkUnit("e", "enemy", [1, 0]), ...(lordAt ? [mkUnit("d", "player", lordAt, { skills: [SKILL.hoTruong] })] : [])], "p", [0, 0], "e");
+    assert.equal(shot([0, 2]), shot(undefined) + SKILL_NUM.hoTruongDamage);
+    assert.equal(shot([0, 4]), shot(undefined), "xa quá 2 ô thì không cộng");
+    assert.equal(shot([0, 2], "kiem-sat"), shot(undefined, "kiem-sat"), "binh khí thường thì không cộng");
+  });
+
+  it("Xung Phong Vượt Lũy: đánh địch đứng trong đồn gây thêm sát thương", () => {
+    const setup = mkSetup([".F....", "......"], { type: "turn-reached", value: 9 });
+    const vs = (skills: string[] | undefined, at: [number, number]) =>
+      dmg(setup, [mkUnit("p", "player", [0, at[1]], { skills, stats: { atk: 14 } }), mkUnit("e", "enemy", at)], "p", [0, at[1]], "e");
+    assert.equal(vs([SKILL.xungPhong], [1, 0]), vs(undefined, [1, 0]) + SKILL_NUM.xungPhongDamage);
+    assert.equal(vs([SKILL.xungPhong], [1, 1]), vs(undefined, [1, 1]));
+  });
+});

@@ -186,9 +186,9 @@ Mỗi lớp nhân vật cơ bản (Tier 1) có **2 nhánh lựa chọn thăng c�
 | **Đào Duy Từ** | Chủ Tướng (Lord) | Mưu Sĩ | **Lộc Khê Hầu** *(Binh Thư/Công Sự; thăng theo cốt truyện)* | — | **Hổ Trướng Khu Cơ Tổ Sư** |
 | **Chúa Sãi Nguyễn Phúc Nguyên** | Chúa (Ruler, không đánh) | — | — | — | — |
 | **Nguyễn Hữu Dật** *(từ Ch.3)* | Học Trò (Sage) | Mưu Sĩ | **Đại Quân Sư** *(Binh Thư; giữ Nghi Binh Kế)* | Tế Tửu Quốc Tử Giám | **Chiêu Quận Công** |
-| **Nguyễn Hữu Tiến** *(từ Ch.4)* | Tiên Phong (Paladin) | Khinh Kỵ | **Thiết Kỵ Xung Phong** *(Thương/Kiếm)* | Thần Thương Tướng | **Tiết Chế Đàng Trong** |
+| **Nguyễn Hữu Tiến** *(từ Ch.4; ✎ game: từ Ch.6)* | Tiên Phong (Paladin) | Khinh Kỵ | **Thiết Kỵ Xung Phong** *(Thương/Kiếm)* | Thần Thương Tướng | **Tiết Chế Đàng Trong** |
 | **Mạc Cảnh Huống** | Lão Tướng Trấn Biên (Jagen) | Thuẫn Binh | **Thiết Giáp Tướng Quân** *(Thương/Đao)* | — | — |
-| **Joao da Cruz** | Thợ Đúc Súng (Master Cannoneer) | Công Thành Sư | **Thần Cơ Pháo Thủ** *(Hỏa Pháo)* | — | — |
+| ~~**Joao da Cruz**~~ ✎ *(bỏ: tới Đàng Trong khoảng 1658; game dùng pháo thủ Nội pháo tượng không tên)* | Thợ Đúc Súng (Master Cannoneer) | Công Thành Sư | **Thần Cơ Pháo Thủ** *(Hỏa Pháo)* | — | — |
 
 ---
 

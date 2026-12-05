@@ -1,0 +1,606 @@
+{
+  "$comment": "Phần 9 (thiết kế 10 phần): nhân vật phe ta. Chỉ số là số tạm.",
+  "units": [
+    {
+      "id": "dao-duy-tu",
+      "name": "Đào Duy Từ",
+      "label": "Từ",
+      "part": 9,
+      "isHistorical": true,
+      "isProtected": true,
+      "archetypes": [
+        "lord",
+        "tactician"
+      ],
+      "moveType": "foot",
+      "classId": "muu-si",
+      "weaponId": "quat-lenh",
+      "skills": [
+        "ho-truong-khu-co"
+      ],
+      "personalSkill": {
+        "name": "Hổ Trướng Khu Cơ",
+        "text": "Hỏa khí, hỏa pháo phe ta đứng trong 2 ô quanh ông gây thêm 2 sát thương. (Bản tạm; tên lấy theo binh thư Hổ trướng khu cơ của ông. Dựng lũy làm bằng sự kiện của chương.)"
+      },
+      "level": 8,
+      "chapters": [
+        "p9-ch01",
+        "p9-ch02",
+        "p9-ch04",
+        "p9-ch05",
+        "p9-ch06",
+        "p9-ch07",
+        "p9-ch08"
+      ],
+      "stats": {
+        "hp": 24,
+        "atk": 7,
+        "def": 5,
+        "res": 9,
+        "dex": 9,
+        "spd": 7,
+        "lck": 8,
+        "mov": 5
+      },
+      "growthRates": {
+        "hp": 55,
+        "atk": 35,
+        "def": 30,
+        "res": 55,
+        "dex": 50,
+        "spd": 40,
+        "lck": 50,
+        "mov": 0
+      }
+    },
+    {
+      "id": "nguyen-huu-dat",
+      "name": "Nguyễn Hữu Dật",
+      "label": "Dật",
+      "part": 9,
+      "isHistorical": true,
+      "archetypes": [
+        "tactician",
+        "support"
+      ],
+      "moveType": "foot",
+      "classId": "muu-si",
+      "weaponId": "quat-lenh",
+      "skills": [
+        "dong-dich-truong"
+      ],
+      "personalSkill": {
+        "name": "Nghi Binh Kế",
+        "text": "Đồng minh đứng kề ông nhận ít hơn 1 sát thương. (Bản tạm. ĐNTL chép ông làm giám chiến từ năm 1627, đốc chiến các trận 1633, 1648, 1655.)"
+      },
+      "level": 8,
+      "chapters": [
+        "p9-ch02",
+        "p9-ch04",
+        "p9-ch05",
+        "p9-ch06",
+        "p9-ch07",
+        "p9-ch08",
+        "p9-ch09",
+        "p9-ch10"
+      ],
+      "stats": {
+        "hp": 23,
+        "atk": 7,
+        "def": 5,
+        "res": 8,
+        "dex": 9,
+        "spd": 8,
+        "lck": 7,
+        "mov": 5
+      },
+      "growthRates": {
+        "hp": 55,
+        "atk": 40,
+        "def": 30,
+        "res": 50,
+        "dex": 50,
+        "spd": 45,
+        "lck": 45,
+        "mov": 0
+      }
+    },
+    {
+      "id": "nguyen-huu-tien",
+      "name": "Nguyễn Hữu Tiến",
+      "label": "Tiến",
+      "part": 9,
+      "isHistorical": true,
+      "isProtected": true,
+      "archetypes": [
+        "vanguard",
+        "flanker"
+      ],
+      "moveType": "cavalry",
+      "classId": "khinh-ky",
+      "weaponId": "giao-ky",
+      "skills": [
+        "xung-phong-vuot-luy"
+      ],
+      "personalSkill": {
+        "name": "Xung Phong Vượt Lũy",
+        "text": "Đánh địch đứng trên lũy, đồn, cổng thì gây thêm 2 sát thương. (ĐNTL chép ông người Ngọc Sơn, Thanh Hoa, được Đào Duy Từ gả con gái và tiến cử sau năm 1631.)"
+      },
+      "level": 9,
+      "chapters": [
+        "p9-ch06",
+        "p9-ch07",
+        "p9-ch08",
+        "p9-ch09",
+        "p9-ch10"
+      ],
+      "stats": {
+        "hp": 27,
+        "atk": 11,
+        "def": 7,
+        "res": 2,
+        "dex": 9,
+        "spd": 9,
+        "lck": 6,
+        "mov": 6
+      },
+      "growthRates": {
+        "hp": 65,
+        "atk": 55,
+        "def": 40,
+        "res": 15,
+        "dex": 50,
+        "spd": 45,
+        "lck": 40,
+        "mov": 0
+      }
+    },
+    {
+      "id": "mac-canh-huong",
+      "name": "Mạc Cảnh Huống",
+      "label": "Huống",
+      "part": 9,
+      "isHistorical": true,
+      "archetypes": [
+        "wall"
+      ],
+      "moveType": "foot",
+      "classId": "thuan-binh",
+      "weaponId": "giao-sat",
+      "skills": [
+        "giu-thanh-co-thu"
+      ],
+      "personalSkill": {
+        "name": "Trấn Biên",
+        "text": "Đứng trên lũy, đồn, cổng thì nhận ít hơn 2 sát thương (dùng chung kỹ năng giữ thành). (ĐNTL chép ông là chú của nguyên phi họ Mạc, con trưởng là Nguyễn Phúc Vinh; các trận ông có mặt trong game là suy diễn.)"
+      },
+      "level": 10,
+      "chapters": [
+        "p9-ch04",
+        "p9-ch05",
+        "p9-ch07"
+      ],
+      "stats": {
+        "hp": 31,
+        "atk": 9,
+        "def": 10,
+        "res": 3,
+        "dex": 7,
+        "spd": 5,
+        "lck": 6,
+        "mov": 5
+      },
+      "growthRates": {
+        "hp": 70,
+        "atk": 40,
+        "def": 50,
+        "res": 20,
+        "dex": 35,
+        "spd": 25,
+        "lck": 40,
+        "mov": 0
+      }
+    },
+    {
+      "id": "van-khuong",
+      "name": "Văn Khuông",
+      "label": "Khuông",
+      "part": 9,
+      "isHistorical": true,
+      "isProtected": true,
+      "archetypes": [
+        "support"
+      ],
+      "moveType": "foot",
+      "weaponId": "kiem-sat",
+      "level": 7,
+      "transient": true,
+      "chapters": [
+        "p9-ch03"
+      ],
+      "stats": {
+        "hp": 22,
+        "atk": 6,
+        "def": 4,
+        "res": 5,
+        "dex": 8,
+        "spd": 9,
+        "lck": 7,
+        "mov": 5
+      }
+    },
+    {
+      "id": "nguyen-dinh-hung",
+      "name": "Nguyễn Đình Hùng",
+      "label": "Hùng",
+      "part": 9,
+      "isHistorical": true,
+      "isProtected": true,
+      "archetypes": [
+        "vanguard"
+      ],
+      "moveType": "cavalry",
+      "weaponId": "giao-ky",
+      "level": 10,
+      "transient": true,
+      "chapters": [
+        "p9-ch05"
+      ],
+      "stats": {
+        "hp": 28,
+        "atk": 11,
+        "def": 7,
+        "res": 2,
+        "dex": 9,
+        "spd": 8,
+        "lck": 5,
+        "mov": 6
+      }
+    },
+    {
+      "id": "nguyen-phuc-kieu",
+      "name": "Nguyễn Phúc Kiều",
+      "label": "Kiều",
+      "part": 9,
+      "isHistorical": true,
+      "archetypes": [
+        "wall"
+      ],
+      "moveType": "foot",
+      "weaponId": "giao-sat",
+      "level": 10,
+      "transient": true,
+      "chapters": [
+        "p9-ch07"
+      ],
+      "stats": {
+        "hp": 28,
+        "atk": 9,
+        "def": 8,
+        "res": 3,
+        "dex": 8,
+        "spd": 6,
+        "lck": 5,
+        "mov": 5
+      }
+    },
+    {
+      "id": "nguyen-phuc-tan",
+      "name": "Nguyễn Phúc Tần",
+      "label": "Tần",
+      "part": 9,
+      "isHistorical": true,
+      "isProtected": true,
+      "archetypes": [
+        "lord"
+      ],
+      "moveType": "cavalry",
+      "weaponId": "kiem-sat",
+      "level": 11,
+      "transient": true,
+      "chapters": [
+        "p9-ch09"
+      ],
+      "stats": {
+        "hp": 30,
+        "atk": 11,
+        "def": 8,
+        "res": 4,
+        "dex": 9,
+        "spd": 8,
+        "lck": 7,
+        "mov": 6
+      }
+    },
+    {
+      "id": "truong-phuc-phan",
+      "name": "Trương Phúc Phấn",
+      "label": "Phấn",
+      "part": 9,
+      "isHistorical": true,
+      "archetypes": [
+        "wall"
+      ],
+      "moveType": "foot",
+      "weaponId": "giao-sat",
+      "level": 11,
+      "transient": true,
+      "chapters": [
+        "p9-ch09"
+      ],
+      "stats": {
+        "hp": 32,
+        "atk": 10,
+        "def": 10,
+        "res": 3,
+        "dex": 8,
+        "spd": 6,
+        "lck": 6,
+        "mov": 5
+      }
+    },
+    {
+      "id": "dan-phu-dap-luy",
+      "name": "Dân phu đắp lũy",
+      "label": "Phu",
+      "part": 9,
+      "isHistorical": false,
+      "archetypes": [
+        "support"
+      ],
+      "moveType": "foot",
+      "weaponId": "quat-lenh",
+      "level": 5,
+      "transient": true,
+      "stats": {
+        "hp": 20,
+        "atk": 3,
+        "def": 4,
+        "res": 1,
+        "dex": 4,
+        "spd": 5,
+        "lck": 3,
+        "mov": 5
+      }
+    },
+    {
+      "id": "dan-binh-ven-song",
+      "name": "Dân binh ven sông",
+      "label": "Dân",
+      "part": 9,
+      "isHistorical": false,
+      "archetypes": [
+        "vanguard"
+      ],
+      "moveType": "foot",
+      "classId": "nghia-binh",
+      "weaponId": "giao-sat",
+      "level": 6,
+      "stats": {
+        "hp": 21,
+        "atk": 8,
+        "def": 4,
+        "res": 1,
+        "dex": 6,
+        "spd": 6,
+        "lck": 3,
+        "mov": 5
+      },
+      "growthRates": {
+        "hp": 55,
+        "atk": 40,
+        "def": 30,
+        "res": 10,
+        "dex": 40,
+        "spd": 40,
+        "lck": 30,
+        "mov": 0
+      }
+    },
+    {
+      "id": "bo-binh-dang-trong",
+      "name": "Bộ binh Đàng Trong",
+      "label": "Bộ",
+      "part": 9,
+      "isHistorical": false,
+      "archetypes": [
+        "vanguard"
+      ],
+      "moveType": "foot",
+      "classId": "nghia-binh",
+      "weaponId": "giao-sat",
+      "level": 7,
+      "stats": {
+        "hp": 23,
+        "atk": 9,
+        "def": 5,
+        "res": 1,
+        "dex": 7,
+        "spd": 6,
+        "lck": 3,
+        "mov": 5
+      },
+      "growthRates": {
+        "hp": 60,
+        "atk": 45,
+        "def": 35,
+        "res": 10,
+        "dex": 40,
+        "spd": 40,
+        "lck": 30,
+        "mov": 0
+      }
+    },
+    {
+      "id": "hoa-mai-dang-trong",
+      "name": "Lính hỏa mai Đàng Trong",
+      "label": "Súng",
+      "part": 9,
+      "isHistorical": false,
+      "archetypes": [
+        "ranged"
+      ],
+      "moveType": "foot",
+      "classId": "hoa-khi-thu",
+      "weaponId": "hoa-sung",
+      "level": 7,
+      "stats": {
+        "hp": 20,
+        "atk": 9,
+        "def": 3,
+        "res": 2,
+        "dex": 9,
+        "spd": 5,
+        "lck": 3,
+        "mov": 4
+      },
+      "growthRates": {
+        "hp": 50,
+        "atk": 45,
+        "def": 25,
+        "res": 20,
+        "dex": 50,
+        "spd": 30,
+        "lck": 30,
+        "mov": 0
+      }
+    },
+    {
+      "id": "phao-thu-dang-trong",
+      "name": "Pháo thủ Nội pháo tượng",
+      "label": "Pháo",
+      "part": 9,
+      "isHistorical": false,
+      "archetypes": [
+        "ranged"
+      ],
+      "moveType": "foot",
+      "classId": "cong-thanh-su",
+      "weaponId": "hoa-phao",
+      "level": 8,
+      "stats": {
+        "hp": 22,
+        "atk": 10,
+        "def": 4,
+        "res": 2,
+        "dex": 9,
+        "spd": 4,
+        "lck": 3,
+        "mov": 4
+      },
+      "growthRates": {
+        "hp": 50,
+        "atk": 50,
+        "def": 30,
+        "res": 20,
+        "dex": 50,
+        "spd": 25,
+        "lck": 30,
+        "mov": 0
+      }
+    },
+    {
+      "id": "voi-dang-trong",
+      "name": "Voi chiến Đàng Trong",
+      "label": "Voi",
+      "part": 9,
+      "isHistorical": false,
+      "archetypes": [
+        "wall",
+        "vanguard"
+      ],
+      "moveType": "heavy",
+      "classId": "quan-tuong",
+      "weaponId": "giao-sat",
+      "level": 8,
+      "stats": {
+        "hp": 32,
+        "atk": 11,
+        "def": 8,
+        "res": 1,
+        "dex": 5,
+        "spd": 4,
+        "lck": 3,
+        "mov": 4
+      },
+      "growthRates": {
+        "hp": 80,
+        "atk": 50,
+        "def": 45,
+        "res": 5,
+        "dex": 30,
+        "spd": 20,
+        "lck": 25,
+        "mov": 0
+      }
+    },
+    {
+      "id": "thuy-binh-dang-trong",
+      "name": "Thủy binh Đàng Trong",
+      "label": "Thủy",
+      "part": 9,
+      "isHistorical": false,
+      "archetypes": [
+        "vanguard"
+      ],
+      "moveType": "boat-light",
+      "classId": "thuy-binh",
+      "weaponId": "thuyen-nhe",
+      "level": 7,
+      "stats": {
+        "hp": 22,
+        "atk": 8,
+        "def": 4,
+        "res": 1,
+        "dex": 6,
+        "spd": 7,
+        "lck": 3,
+        "mov": 6
+      },
+      "growthRates": {
+        "hp": 55,
+        "atk": 40,
+        "def": 35,
+        "res": 10,
+        "dex": 40,
+        "spd": 40,
+        "lck": 30,
+        "mov": 0
+      }
+    },
+    {
+      "id": "cung-thu-dang-trong",
+      "name": "Cung thủ Đàng Trong",
+      "label": "Cung",
+      "part": 9,
+      "isHistorical": false,
+      "archetypes": [
+        "ranged"
+      ],
+      "moveType": "foot",
+      "classId": "cung-thu",
+      "weaponId": "cung-go",
+      "level": 7,
+      "stats": {
+        "hp": 20,
+        "atk": 8,
+        "def": 3,
+        "res": 2,
+        "dex": 9,
+        "spd": 6,
+        "lck": 3,
+        "mov": 5
+      },
+      "growthRates": {
+        "hp": 50,
+        "atk": 40,
+        "def": 25,
+        "res": 20,
+        "dex": 50,
+        "spd": 40,
+        "lck": 30,
+        "mov": 0
+      }
+    }
+  ]
+}

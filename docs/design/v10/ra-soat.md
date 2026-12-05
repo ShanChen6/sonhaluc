@@ -58,6 +58,11 @@ Nhân vật cũng lệch: ví dụ Phần 1 của cây thăng cấp có Đỗ C�
 | P8 Ch.11 | Công phá thành Xương Giang tháng 11/1427 | Thành bị hạ ngày 8/9/1427, trước khi viện binh tới | Đã sửa (06/12/2026): trận tháng 10 đánh lũy Thôi Tụ, Hoàng Phúc giữa đồng |
 | P8 Ch.12 | Phản kích cuối của Vương Thông | Toàn thư không chép | Đã sửa (06/12/2026): hộ tống thuyền, lương cho quân Minh về; toán không chịu rút ghi hư cấu |
 | P8 Ch.8–12 | Đinh Lễ, Lý Triện | Lý Triện tử trận 2/1427, Đinh Lễ bị giết ở My Động năm 1427 | Đã làm (06/12/2026): hai ông chỉ có mặt Ch.3–7 |
+| P9 | Joao da Cruz đúc súng cho Đào Duy Từ | Joao da Cruz tới Đàng Trong khoảng 1658, sau khi Đào Duy Từ mất (1634) | Đã sửa (06/12/2026): bỏ nhân vật; pháo thủ Nội pháo tượng không tên |
+| P9 Ch.3 | Nguyễn Hữu Dật dâng mâm | Đại Nam thực lục chép Văn Khuông mang mâm ra Bắc | Đã sửa (06/12/2026): Văn Khuông là khách Ch.3 |
+| P9 Ch.5 | Vượt sông Gianh năm 1633 | Không có trong sử; năm 1630 có trận lấy Nam Bố Chính | Đã sửa (06/12/2026): Ch.5 là trận Nam Bố Chính 1630; Lũy Thầy Ch.6, Nhật Lệ 1633 Ch.7 |
+| P9 Ch.8 | Trận năm 1634 | Không thấy chép | Đã làm (06/12/2026): ghi hư cấu |
+| P9 Ch.9 | Đập xả lũ ở trận 1648 | Sử chép đánh đêm, voi xung trận, không có đập | Đã sửa (06/12/2026): đánh đêm có voi, bắt tướng |
 | P10 | Bùi Thị Xuân, Trần Quang Diệu, Võ Văn Dũng ra trận | Rà soát nhân vật ngày 05/12 đã đưa ba người này ra khỏi các trận năm 1789 vì thiếu ghi chép | Shan xác nhận lại; nếu giữ thì ghi rõ là suy diễn |
 | P10 Ch.2 | Bùi Thị Xuân thuần voi rừng | Truyền thuyết | Ghi là truyền thuyết |
 
