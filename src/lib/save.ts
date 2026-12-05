@@ -53,10 +53,13 @@ export function cleanName(raw: string): string | null {
   return [...n].slice(0, NAME_MAX).join("");
 }
 
-/** Chương 6–12 cũ của Phần II nay là Phần III, Chương 1–7 (05/12/2026). */
+/**
+ * Chương 6–12 cũ của Phần II nay là Phần III, Chương 1–7 (05/12/2026).
+ * Phần I còn 10 chương theo thiết kế 10 phần: bỏ Ch.11–12 cũ.
+ */
 function renameCleared(cleared: SaveData["cleared"]): SaveData["cleared"] {
   return Object.fromEntries(
-    Object.entries(cleared).map(([id, v]) => {
+    Object.entries(cleared).filter(([id]) => id !== "p1-ch11" && id !== "p1-ch12").map(([id, v]) => {
       const m = /^p2-ch(\d{2})$/.exec(id);
       const n = m ? Number(m[1]) : 0;
       return [n >= 6 ? `p3-ch${String(n - 5).padStart(2, "0")}` : id, v];

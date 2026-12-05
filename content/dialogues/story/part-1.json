@@ -3,197 +3,301 @@
   "scenes": [
     {
       "id": "p1-ch01-pre",
-      "title": "Lời hiệu triệu ở Ái Châu",
-      "setting": "Năm 938, ở Ái Châu. Tin Kiều Công Tiễn giết Tiết độ sứ Dương Đình Nghệ đã truyền khắp các châu.",
+      "title": "Lúa ở Đường Lâm",
+      "setting": "Đường Lâm, những năm trước 931. Một hào trưởng trong vùng sai người tới lấy lúa của dân làng.",
       "lines": [
         {
-          "speaker": "Dương Tam Kha",
-          "text": "Công Tiễn giết chủ để đoạt chức. Nay hắn còn sai người sang Nam Hán xin quân."
+          "speaker": "Hương binh Đường Lâm",
+          "text": "Bọn hào trưởng lại xuống làng. Lúa vừa gặt đã bị khiêng đi ba gánh."
         },
         {
           "speaker": "Ngô Quyền",
-          "text": "Ông nhạc ta chết dưới tay kẻ dưới. Ta không ra quân thì còn ai ra?",
-          "note": "Toàn thư chép Ngô Quyền là con rể Dương Đình Nghệ, đang quản Ái Châu; Kiều Công Tiễn giết Đình Nghệ năm 937 và cầu viện Nam Hán."
-        },
-        {
-          "speaker": "Dương Tam Kha",
-          "text": "Đường ra Đại La phải qua mấy chốt canh. Bọn giữ chốt chưa biết quân ta đã đi."
+          "text": "Người làng tập võ với ta mấy mùa rồi, hôm nay dùng tới.",
+          "note": "Toàn thư chép Ngô Quyền người Đường Lâm, nhà đời đời là hào trưởng. Trận đánh hào trưởng ở chương này là hư cấu, dựng để làm quen cách đánh."
         },
         {
           "speaker": "Ngô Quyền",
-          "text": "Thì đánh lúc chúng chưa biết. Đi chậm một ngày là Công Tiễn có thêm một ngày chờ quân Hán."
+          "text": "Ba ngả đường vào làng, mỗi ngả bọn chúng cầm một thứ binh khí. Kiếm thắng rìu, rìu thắng giáo, giáo thắng kiếm. Ai cầm gì thì chọn ngả ấy mà đi."
         },
         {
-          "speaker": "Đinh Công Trứ",
-          "text": "Quân Hoan Châu đã sẵn sàng. Tướng quân chỉ cần dựng cờ.",
-          "note": "Toàn thư chép Đinh Công Trứ là nha tướng của Dương Đình Nghệ, quyền thứ sử Hoan Châu, về sau theo Ngô Vương. Việc ông có mặt ở trận này là suy diễn."
+          "speaker": "Hương binh Đường Lâm",
+          "text": "Còn hai rương lúa giống bọn chúng giấu ở góc đồi."
         },
         {
           "speaker": "Ngô Quyền",
-          "text": "Vậy thì đi. Trước hết lấy điểm tập kết ở làng phía bắc, rồi phá chốt canh. Tam Kha, giữ gò đất giữa đường cho ta."
-        },
-        {
-          "speaker": "Dương Tam Kha",
-          "text": "Gò ấy còn đứng thì đường của tướng quân còn mở."
+          "text": "Lấy lại cả. Lúa giống mất thì sang năm cả làng đói."
         }
       ]
     },
     {
       "id": "p1-ch01-post",
-      "title": "Cờ đã dựng",
-      "setting": "Chốt canh đã phá. Quân các làng quanh đó kéo đến xin theo.",
+      "title": "Tiếng đồn",
+      "setting": "Hào trưởng đã bỏ chạy. Dân làng mang lúa về.",
       "lines": [
         {
-          "speaker": "Đinh Công Trứ",
-          "text": "Mới qua một chốt mà người theo đã đông gấp đôi."
+          "speaker": "Hương binh Đường Lâm",
+          "text": "Có người buôn từ phương nam qua, nói ông Dương Đình Nghệ ở Ái Châu đang chiêu mộ người tài."
         },
         {
           "speaker": "Ngô Quyền",
-          "text": "Người ta không theo ta. Người ta theo cái lẽ phải đòi nợ máu cho Dương công."
-        },
-        {
-          "speaker": "Dương Tam Kha",
-          "text": "Năm Mậu Tuất, quân Ái Châu cất bước. Người đời sau sẽ nhớ ngày này."
-        },
-        {
-          "speaker": "Ngô Quyền",
-          "text": "Để người đời sau nhớ thì phải tới được Đại La đã. Đường còn dài."
+          "text": "Đất Giao Châu đang có người phương Bắc ngồi trên. Nếu ông ấy muốn đuổi họ đi, ta muốn gặp ông ấy.",
+          "note": "Toàn thư chép năm 930 quân Nam Hán chiếm Giao Châu, bắt Khúc Thừa Mỹ; năm 931 Dương Đình Nghệ khởi binh."
         }
       ]
     },
     {
       "id": "p1-ch02-pre",
-      "title": "Đèo đá trên đường ra Bắc",
-      "setting": "Năm 938, quân Ái Châu vừa qua chốt canh đầu tiên. Phía trước là con đèo hẹp, trên đỉnh có chốt của Kiều Công Tiễn.",
+      "title": "Người Ái Châu ra đón",
+      "setting": "Năm 930–931. Ngô Quyền đi về phía nam. Ở chân đèo, hai người của Dương Đình Nghệ đã chờ sẵn.",
       "lines": [
-        {
-          "speaker": "Đinh Công Trứ",
-          "text": "Quân Hoan Châu của tôi còn đi đường núi phía sau, chậm một ngày. Tôi đi trước với mấy người thân tín."
-        },
-        {
-          "speaker": "Ngô Quyền",
-          "text": "Đèo này hẹp, đứng trên đỉnh một người giữ được mười. Công Tiễn biết chọn chỗ."
-        },
-        {
-          "speaker": "Đinh Công Trứ",
-          "text": "Đường cái lên đèo ít dốc, đi nhanh mà đỡ tốn lương. Đi tắt qua đồi thì gần hơn nhưng lương hao gấp rưỡi."
-        },
         {
           "speaker": "Dương Tam Kha",
-          "text": "Lương mang theo không nhiều. Đánh nhanh thì hơn."
-        },
-        {
-          "speaker": "Ngô Quyền",
-          "text": "Hai trạm gác dưới dốc phải nhổ trước. Để chúng sau lưng thì lên tới đỉnh cũng không yên.",
-          "note": "Toàn thư không chép trận nào trên đường từ Ái Châu ra Bắc. Đèo, trạm gác và tướng trấn đèo ở chương này là hư cấu; việc Đinh Công Trứ theo về Ngô Quyền là suy diễn từ Toàn thư."
-        }
-      ]
-    },
-    {
-      "id": "p1-ch02-t2",
-      "title": "Quân Hoan Châu tới",
-      "setting": "Lượt 2. Một toán quân từ đường núi phía tây nam kéo tới, cờ hiệu Hoan Châu.",
-      "lines": [
-        {
-          "speaker": "Đinh Công Trứ",
-          "text": "Người của tôi đây. Đi đêm mới kịp."
-        },
-        {
-          "speaker": "Ngô Quyền",
-          "text": "Ông đến đúng lúc. Có quân Hoan Châu, lên đèo đỡ được một nửa sức."
+          "text": "Cha ta sai ta ra đón ông. Đây là Đinh Công Trứ, nha tướng của cha ta.",
+          "note": "Toàn thư chép Dương Tam Kha là con Dương Đình Nghệ, và Đinh Công Trứ là nha tướng của Đình Nghệ. Việc hai người ra đón Ngô Quyền là hư cấu."
         },
         {
           "speaker": "Đinh Công Trứ",
-          "text": "Tôi nói trước với tướng quân: tôi theo tới khi vào được Đại La. Xong việc tôi phải về giữ Hoan Châu, đất ấy không thể bỏ trống."
+          "text": "Trên đèo có lính tuần của Nam Hán. Chúng đứng chốt, mắt nhìn xuống đường. Bị chúng thấy thì cả đồn kéo tới."
         },
         {
           "speaker": "Ngô Quyền",
-          "text": "Ta hiểu. Dương công giao cho ông Hoan Châu, ông giữ lời với Dương công."
+          "text": "Vậy thì đi chỗ chúng không nhìn tới. Không cần đánh thì đừng đánh."
+        },
+        {
+          "speaker": "Đinh Công Trứ",
+          "text": "Chúng còn trói mấy người làng bên đường, định giải về đồn."
+        },
+        {
+          "speaker": "Ngô Quyền",
+          "text": "Đi lặng lẽ không có nghĩa là bỏ người lại."
         }
       ]
     },
     {
       "id": "p1-ch02-post",
       "title": "Trên đỉnh đèo",
-      "setting": "Chốt trên đỉnh đèo đã chiếm. Nhìn xuống là đồng bằng.",
+      "setting": "Qua được đèo. Phía nam là đồng bằng Ái Châu.",
       "lines": [
         {
           "speaker": "Dương Tam Kha",
-          "text": "Qua đèo rồi, đường tới Đại La không còn chỗ nào hiểm như thế."
+          "text": "Từ đây về chỗ cha ta còn nửa ngày đường."
         },
         {
           "speaker": "Đinh Công Trứ",
-          "text": "Còn sông. Từ đây về Đại La phải qua mấy bến đò."
+          "text": "Ông đi đường núi như người quen đất. Dương công sẽ mừng."
         },
         {
           "speaker": "Ngô Quyền",
-          "text": "Ông Trứ, nãy giờ ông đứng cạnh ta suốt trận. Dương công có ông là có thêm một cánh tay, nay ta cũng vậy."
-        },
-        {
-          "speaker": "Đinh Công Trứ",
-          "text": "Tôi đứng cạnh tướng quân vì cùng một món nợ. Nợ ấy trả xong thì mỗi người về việc của mình.",
-          "note": "Toàn thư chỉ chép Đinh Công Trứ là nha tướng của Dương Đình Nghệ, quyền thứ sử Hoan Châu, về sau theo Ngô Vương. Việc quân Hoan Châu hội quân ở đèo là hư cấu."
+          "text": "Ta tới vì một việc. Ông Dương muốn lấy lại Đại La thì ta theo.",
+          "note": "Toàn thư chép Ngô Quyền làm nha tướng của Dương Đình Nghệ. Thời điểm ông về dưới trướng Đình Nghệ không được chép rõ."
         }
       ]
     },
     {
       "id": "p1-ch03-pre",
-      "title": "Bến đò giữ đường vào thành",
-      "setting": "Năm 938, quân Ngô Quyền tới một ngã sông. Cánh quân của Kiều Công Tiễn giữ bến đò phía bắc, có thuyền chiến tuần trên sông.",
+      "title": "Trước thành Đại La, năm 931",
+      "setting": "Năm 931. Dương Đình Nghệ đem quân vây Đại La, nơi thứ sử Nam Hán Lý Tiến đang giữ.",
       "lines": [
         {
-          "speaker": "Dương Tam Kha",
-          "text": "Bến bên kia có đồn. Trên sông còn thuyền chở lương về Đại La."
+          "speaker": "Dương Đình Nghệ",
+          "text": "Lý Tiến không phải tay giỏi đánh. Hắn chỉ chờ quân Hán sang cứu.",
+          "note": "Toàn thư chép năm Tân Mão [931] Dương Đình Nghệ đem quân đánh Đại La, Lý Tiến chạy về nước; vua Hán sai Trần Bảo sang cứu, Đình Nghệ đánh, giết Trần Bảo."
+        },
+        {
+          "speaker": "Dương Đình Nghệ",
+          "text": "Ngô Quyền, ông đi với ta. Hai tháp nỏ trên lũy tây che cổng, hạ được chúng thì cổng mở."
         },
         {
           "speaker": "Ngô Quyền",
-          "text": "Thuyền lương là mạch máu của thành. Chặt được thì Công Tiễn ngồi trong thành cũng đói."
+          "text": "Tam Kha lên lũy, ta và ông Trứ đánh vào chân tháp."
         },
         {
           "speaker": "Dương Tam Kha",
-          "text": "Bộ binh chỉ lội qua được ở khúc nước nông giữa sông. Thuyền của ta nhẹ, đuổi kịp thuyền lương."
-        },
+          "text": "Cha cứ đứng sau. Cha mà ngã thì cả quân tan.",
+          "note": "Toàn thư không tả trận vây thành. Tháp nỏ, cổng và vai của Ngô Quyền trong trận là diễn giải của game."
+        }
+      ]
+    },
+    {
+      "id": "p1-ch03-cong",
+      "title": "Cổng tây mở",
+      "setting": "Hai tháp nỏ đã đổ. Cổng tây bật then.",
+      "lines": [
         {
           "speaker": "Đinh Công Trứ",
-          "text": "Dân chài ở đây nói thuyền nhẹ đi theo dòng nước thì như cá. Thuyền chở nặng chỉ biết xuôi một đường."
+          "text": "Lý Tiến bỏ điện, chạy về cổng bắc!"
         },
         {
-          "speaker": "Ngô Quyền",
-          "text": "Vậy thủy quân chặn sông, bộ binh qua chỗ nước nông lấy bến.",
-          "note": "Toàn thư không chép trận này. Bến đò, đồn và chỉ huy giữ bến là hư cấu, không có tên."
+          "speaker": "Dương Đình Nghệ",
+          "text": "Kệ hắn chạy. Việc chính là quân cứu viện sắp tới. Giữ chân thành cho chắc."
         }
       ]
     },
     {
       "id": "p1-ch03-post",
-      "title": "Đọc dòng nước",
-      "setting": "Bến đò đã chiếm. Thủy tướng ven sông kéo thuyền vào bờ.",
+      "title": "Trần Bảo ngã ngựa",
+      "setting": "Trần Bảo đã chết. Đại La về tay họ Dương.",
       "lines": [
         {
-          "speaker": "Đinh Công Trứ",
-          "text": "Tôi đứng xem thủy tướng đánh. Họ không nhìn thuyền địch, họ nhìn mặt nước."
+          "speaker": "Dương Đình Nghệ",
+          "text": "Từ nay ta tự xưng Tiết độ sứ, coi việc châu.",
+          "note": "Toàn thư chép Dương Đình Nghệ tự xưng Tiết độ sứ, coi việc châu sau khi đuổi Lý Tiến."
+        },
+        {
+          "speaker": "Dương Đình Nghệ",
+          "text": "Ngô Quyền, ông theo ta từ đèo tới thành. Ta có việc lớn hơn muốn giao cho ông."
         },
         {
           "speaker": "Ngô Quyền",
-          "text": "Người sống trên sông biết nước đang lên hay xuống chỉ bằng màu nước. Ta cần những người ấy hơn cần thêm giáo."
-        },
-        {
-          "speaker": "Dương Tam Kha",
-          "text": "Sao tướng quân lo chuyện sông nước? Công Tiễn ở trong thành đất."
-        },
-        {
-          "speaker": "Ngô Quyền",
-          "text": "Công Tiễn đã sai người sang Nam Hán. Quân Hán mà tới thì tới bằng thuyền."
-        },
-        {
-          "speaker": "Ngô Quyền",
-          "text": "Từ nay hỏi dân chài cho kỹ: giờ nước lên xuống ở từng cửa sông."
+          "text": "Xin nghe lệnh."
         }
       ]
     },
     {
       "id": "p1-ch04-pre",
-      "title": "Trước thành Đại La",
+      "title": "Ái Châu",
+      "setting": "Những năm sau 931. Dương Đình Nghệ gả con gái cho Ngô Quyền và giao ông giữ Ái Châu.",
+      "lines": [
+        {
+          "speaker": "Dương Đình Nghệ",
+          "text": "Ái Châu là đất gốc của nhà ta. Ta giao cho ông.",
+          "note": "Toàn thư chép Dương Đình Nghệ gả con gái cho Ngô Quyền và cho ông giữ Ái Châu."
+        },
+        {
+          "speaker": "Dương Như Ngọc",
+          "text": "Mấy bản quanh đây chưa quen người mới. Đánh họ thì họ thành giặc, nói được thì họ thành người nhà.",
+          "note": "Toàn thư chỉ chép Ngô Quyền lấy con gái Dương Đình Nghệ, không chép tên. Tên Dương Như Ngọc và việc bà theo quân theo truyền thống dân gian, ghi là truyền thuyết."
+        },
+        {
+          "speaker": "Ngô Quyền",
+          "text": "Ta sẽ tới từng bản. Toán cướp ven sông thì chắc chắn sẽ nhân lúc này mà đốt làng."
+        },
+        {
+          "speaker": "Dương Tam Kha",
+          "text": "Để tôi giữ làng. Ông đi nói chuyện.",
+          "note": "Ba tù trưởng và toán cướp ở chương này là hư cấu, không định danh."
+        }
+      ]
+    },
+    {
+      "id": "p1-ch04-tu-truong-1",
+      "title": "Bản phía tây bắc",
+      "setting": "Ngô Quyền đứng trước tù trưởng bản tây bắc.",
+      "lines": [
+        {
+          "speaker": "Tù trưởng",
+          "text": "Người họ Ngô từ Đường Lâm tới, sao bắt bản ta theo?"
+        },
+        {
+          "speaker": "Ngô Quyền",
+          "text": "Ta không bắt. Cướp đốt làng ông thì quân ta giữ, mùa màng của ông thì ông giữ. Ta chỉ xin ông đứng cùng một phía."
+        },
+        {
+          "speaker": "Tù trưởng",
+          "text": "Lời ấy nghe được. Bản ta theo ông."
+        }
+      ]
+    },
+    {
+      "id": "p1-ch04-tu-truong-2",
+      "title": "Bản phía đông bắc",
+      "setting": "Ngô Quyền đứng trước tù trưởng bản đông bắc.",
+      "lines": [
+        {
+          "speaker": "Tù trưởng",
+          "text": "Ông là rể họ Dương. Họ Dương có nhớ tới bản ta không?"
+        },
+        {
+          "speaker": "Ngô Quyền",
+          "text": "Nhớ hay không thì xem việc. Hôm nay quân ta đang giữ ba làng dưới kia khỏi lửa."
+        },
+        {
+          "speaker": "Tù trưởng",
+          "text": "Ta thấy rồi. Thôi được, bản ta theo."
+        }
+      ]
+    },
+    {
+      "id": "p1-ch04-tu-truong-3",
+      "title": "Bản phía đông nam",
+      "setting": "Ngô Quyền đứng trước tù trưởng bản đông nam.",
+      "lines": [
+        {
+          "speaker": "Tù trưởng",
+          "text": "Quân phương Bắc tới thì ông có chạy không?"
+        },
+        {
+          "speaker": "Ngô Quyền",
+          "text": "Không. Đất này là của người ở đây. Ta ở đây với các ông."
+        },
+        {
+          "speaker": "Tù trưởng",
+          "text": "Vậy thì bản ta cũng ở đây với ông."
+        }
+      ]
+    },
+    {
+      "id": "p1-ch04-post",
+      "title": "Ba bản một lòng",
+      "setting": "Ba bản đã theo, toán cướp tan.",
+      "lines": [
+        {
+          "speaker": "Dương Như Ngọc",
+          "text": "Ông không giết ai mà được ba bản. Cha thiếp sẽ vui."
+        },
+        {
+          "speaker": "Ngô Quyền",
+          "text": "Giữ đất bằng giáo thì giữ được một mùa. Giữ đất bằng lòng người thì giữ được lâu."
+        }
+      ]
+    },
+    {
+      "id": "p1-ch05-pre",
+      "title": "Tin dữ từ Đại La",
+      "setting": "Năm 937. Tin từ Đại La: nha tướng Kiều Công Tiễn đã giết Dương Đình Nghệ.",
+      "lines": [
+        {
+          "speaker": "Dương Như Ngọc",
+          "text": "Cha thiếp...",
+          "note": "Toàn thư chép năm Đinh Dậu [937] Kiều Công Tiễn giết Dương Đình Nghệ để thay chức."
+        },
+        {
+          "speaker": "Dương Tam Kha",
+          "text": "Để tôi đem quân ra đánh ngay!"
+        },
+        {
+          "speaker": "Ngô Quyền",
+          "text": "Chưa. Ta cần biết Công Tiễn đã gửi thư cho ai. Nếu hắn cầu cứu Nam Hán thì việc lớn hơn một mối thù."
+        },
+        {
+          "speaker": "Ngô Quyền",
+          "text": "Ta đi với ông Trứ và một tay nỏ. Ít người thì lẻn vào được.",
+          "note": "Toàn thư chép Công Tiễn sai người sang cầu cứu Nam Hán. Việc Ngô Quyền lẻn vào thành và lá mật thư là hư cấu."
+        }
+      ]
+    },
+    {
+      "id": "p1-ch05-post",
+      "title": "Lá thư gửi Nam Hán",
+      "setting": "Về tới Ái Châu. Lá thư được mở ra dưới đèn.",
+      "lines": [
+        {
+          "speaker": "Đinh Công Trứ",
+          "text": "Công Tiễn xin quân Hán sang, hứa làm nội ứng."
+        },
+        {
+          "speaker": "Ngô Quyền",
+          "text": "Vậy thì phải giết hắn trước khi thuyền Hán tới. Không còn nội ứng, quân Hán vào sông như người mù."
+        },
+        {
+          "speaker": "Dương Như Ngọc",
+          "text": "Thiếp đi cùng quân. Ở lại thì thiếp không yên."
+        }
+      ]
+    },
+    {
+      "id": "p1-ch06-pre",
+      "title": "Trước thành Đại La, năm 938",
       "setting": "Cuối năm 938. Kiều Công Tiễn cố thủ trong thành Đại La, chờ viện binh Nam Hán.",
       "lines": [
         {
@@ -202,12 +306,12 @@
         },
         {
           "speaker": "Ngô Quyền",
-          "text": "Thuyền Nam Hán chưa tới. Phải lấy thành trước khi chúng tới, để chúng tới nơi không còn ai làm nội ứng.",
+          "text": "Thuyền Nam Hán sắp tới. Phải lấy thành trước khi chúng tới, để chúng tới nơi không còn ai làm nội ứng.",
           "note": "Toàn thư chép khi Hoằng Tháo đem chiến thuyền vào thì Ngô Quyền đã giết Kiều Công Tiễn rồi."
         },
         {
           "speaker": "Đinh Công Trứ",
-          "text": "Người trong thành đồn có bắt giam mấy nghĩa sĩ không chịu theo Công Tiễn. Ngục ở sườn thành phía nam."
+          "text": "Người trong thành đồn Công Tiễn giam một tay thủy quân không chịu theo hắn, tên là Nguyễn Tất Tố. Ngục ở sườn thành phía nam."
         },
         {
           "speaker": "Đinh Công Trứ",
@@ -216,12 +320,36 @@
         {
           "speaker": "Ngô Quyền",
           "text": "Tam Kha giữ lũy khi đã leo lên. Ông Trứ theo sát ta. Công Tiễn phải chết dưới tay chúng ta, trước mặt mọi người.",
-          "note": "Toàn thư chỉ chép Ngô Quyền giết Kiều Công Tiễn, không chép trận vây thành. Cổng, tháp nỏ, ngục giam và nghĩa sĩ ở chương này là hư cấu."
+          "note": "Toàn thư chỉ chép Ngô Quyền giết Kiều Công Tiễn, không chép trận vây thành. Cổng, tháp nỏ và ngục giam ở chương này là hư cấu."
         }
       ]
     },
     {
-      "id": "p1-ch04-post",
+      "id": "p1-ch06-tat-to",
+      "title": "Người trong ngục",
+      "setting": "Cửa ngục vỡ. Một người đàn ông đen sạm bước ra.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Tất Tố",
+          "text": "Công Tiễn nhốt tôi vì tôi không chịu chèo thuyền đón quân Hán."
+        },
+        {
+          "speaker": "Ngô Quyền",
+          "text": "Ông thuộc sông nước vùng này?"
+        },
+        {
+          "speaker": "Nguyễn Tất Tố",
+          "text": "Từ cửa biển tới bến sông, chỗ nào nước sâu, chỗ nào bãi bồi, tôi thuộc như lòng bàn tay."
+        },
+        {
+          "speaker": "Ngô Quyền",
+          "text": "Vậy ta cần ông.",
+          "note": "Nguyễn Tất Tố là nhân vật theo thần tích và truyền thống địa phương, Toàn thư không chép. Việc ông bị giam ở Đại La là hư cấu."
+        }
+      ]
+    },
+    {
+      "id": "p1-ch06-post",
       "title": "Lời chưa nói hết",
       "setting": "Kiều Công Tiễn đã bị giết. Đêm ấy, trên lũy thành Đại La.",
       "lines": [
@@ -253,18 +381,22 @@
       ]
     },
     {
-      "id": "p1-ch05-pre",
-      "title": "Đêm đóng cọc",
+      "id": "p1-ch07-pre",
+      "title": "Đêm cắm cọc",
       "setting": "Đêm trước trận Bạch Đằng. Cửa sông tối, chỉ có tiếng nước.",
       "lines": [
         {
           "speaker": "Ngô Quyền",
-          "text": "Cọc phải đóng xong ba cụm trước khi trời sáng. Mỗi cụm cần người đứng làm cả hai canh.",
+          "text": "Sáu hàng cọc, mỗi hàng một chỗ hiểm. Phải cắm xong trước khi nước lên.",
           "note": "Toàn thư chép Ngô Quyền cho đóng cọc lớn vạt nhọn bịt sắt ở hai bên cửa biển."
         },
         {
           "speaker": "Ngô Quyền",
           "text": "Dân chài nói triều lên ba ngày đầu, rút hai ngày. Cọc phải ngập khi nước lên và nhô khi nước rút, nên phải đóng đúng chỗ bãi bồi gặp lòng sông."
+        },
+        {
+          "speaker": "Nguyễn Tất Tố",
+          "text": "Bãi bồi gặp lòng sông ở sáu chỗ. Tôi dẫn thuyền tới từng chỗ."
         },
         {
           "speaker": "Đinh Công Trứ",
@@ -282,13 +414,13 @@
       ]
     },
     {
-      "id": "p1-ch05-post",
+      "id": "p1-ch07-post",
       "title": "Trời sáng ở cửa sông",
       "setting": "Trời hửng sáng. Nước bắt đầu lên, cọc chìm dần.",
       "lines": [
         {
           "speaker": "Dương Tam Kha",
-          "text": "Ba cụm đã xong. Nước lên thì không ai thấy."
+          "text": "Sáu hàng đã xong. Nước lên thì không ai thấy."
         },
         {
           "speaker": "Ngô Quyền",
@@ -305,7 +437,7 @@
       ]
     },
     {
-      "id": "p1-ch06-pre",
+      "id": "p1-ch08-pre",
       "title": "Cọc dưới sông Bạch Đằng",
       "setting": "Cuối năm 938. Kiều Công Tiễn đã bị giết ở Đại La; thuyền Nam Hán do Lưu Hoằng Tháo cầm đầu đang theo sông Bạch Đằng vào.",
       "lines": [
@@ -320,7 +452,7 @@
         },
         {
           "speaker": "Đinh Công Trứ",
-          "text": "Nước lên ba lượt rồi rút. Thuyền nhẹ phải nhử chúng vào đúng bãi cọc trước khi nước rút."
+          "text": "Nước lên bốn lượt rồi rút. Thuyền nhẹ phải nhử chúng vào đúng bãi cọc trước khi nước rút."
         },
         {
           "speaker": "Ngô Quyền",
@@ -338,7 +470,7 @@
       ]
     },
     {
-      "id": "p1-ch06-post",
+      "id": "p1-ch08-post",
       "title": "Nước rút",
       "setting": "Triều đã rút hẳn. Thuyền lớn của Nam Hán mắc trên bãi cọc, nhiều chiếc lật úp.",
       "lines": [
@@ -366,54 +498,7 @@
       ]
     },
     {
-      "id": "p1-ch07-pre",
-      "title": "Tàn quân sau trận lớn",
-      "setting": "Sau trận Bạch Đằng. Một số toán tàn quân còn chiếm các chốt nhỏ và kho lương ven sông.",
-      "lines": [
-        {
-          "speaker": "Đinh Công Trứ",
-          "text": "Không còn tướng, không còn cờ, chỉ là những kẻ chạy lạc. Nhưng dân ven sông vẫn khổ vì chúng."
-        },
-        {
-          "speaker": "Ngô Quyền",
-          "text": "Chia hai cánh. Lấy lại các chốt và kho lương, đừng để toán nào lọt qua bến."
-        },
-        {
-          "speaker": "Dương Tam Kha",
-          "text": "Đánh trận này để luyện quân thì vừa."
-        },
-        {
-          "speaker": "Ngô Quyền",
-          "text": "Đi đường bằng thì đỡ hao lương. Trận nhỏ mà tốn lương như trận lớn thì không đáng.",
-          "note": "Toàn thư không chép trận dẹp dư đảng nào sau Bạch Đằng. Chương này là trận luyện quân hư cấu, đối thủ không có tên."
-        }
-      ]
-    },
-    {
-      "id": "p1-ch07-post",
-      "title": "Bên bếp lửa",
-      "setting": "Chiều tối, quân nghỉ ở một làng ven sông. Dân làng mang cơm ra.",
-      "lines": [
-        {
-          "speaker": "Đinh Công Trứ",
-          "text": "Dân mang cơm cho quân mình mà không ai bắt. Lâu lắm tôi mới thấy."
-        },
-        {
-          "speaker": "Dương Tam Kha",
-          "text": "Họ biết ai vừa đuổi giặc đi."
-        },
-        {
-          "speaker": "Ngô Quyền",
-          "text": "Họ cũng biết ai sẽ ngồi trên đầu họ sau này. Ta mong họ mang cơm vì lòng, không phải vì sợ."
-        },
-        {
-          "speaker": "Đinh Công Trứ",
-          "text": "Ở Hoan Châu, những năm dân mang cơm cho quân đều là những năm đất ấy giữ được."
-        }
-      ]
-    },
-    {
-      "id": "p1-ch08-pre",
+      "id": "p1-ch09-pre",
       "title": "Mùa xuân ở Loa Thành",
       "setting": "Mùa xuân năm 939. Ngô Quyền xưng vương, đóng đô ở Loa Thành.",
       "lines": [
@@ -424,7 +509,7 @@
         },
         {
           "speaker": "Đinh Công Trứ",
-          "text": "Xong lễ này tôi xin về Hoan Châu, như đã thưa ở đèo."
+          "text": "Xong lễ này tôi xin về giữ Hoan Châu. Có việc binh thì tôi lại ra."
         },
         {
           "speaker": "Ngô Quyền",
@@ -436,6 +521,10 @@
           "text": "Có tin một toán người lạ áp sát thành, định phá tháp canh ngay trong ngày lễ."
         },
         {
+          "speaker": "Nguyễn Tất Tố",
+          "text": "Hào nước quanh thành có cầu treo ở cổng bắc và cổng đông. Kéo cầu lên là cổng đóng."
+        },
+        {
           "speaker": "Ngô Quyền",
           "text": "Giữ các tháp canh và cổng. Chúng không đông, nhưng làm rối ngày lễ thì lòng người dao động.",
           "note": "Toàn thư không chép cuộc tập kích nào vào Loa Thành năm 939. Trận giữ thành ở chương này là hư cấu."
@@ -443,9 +532,49 @@
       ]
     },
     {
-      "id": "p1-ch08-post",
-      "title": "Lời gửi gắm",
-      "setting": "Lễ xong. Đêm ở Loa Thành, Ngô Quyền gọi Dương Tam Kha vào.",
+      "id": "p1-ch09-post",
+      "title": "Đêm đầu ở Cổ Loa",
+      "setting": "Lễ xong. Đêm đầu tiên Ngô Vương ngủ ở Cổ Loa.",
+      "lines": [
+        {
+          "speaker": "Dương Như Ngọc",
+          "text": "Từ Đường Lâm tới đây, ông đi bao nhiêu năm?"
+        },
+        {
+          "speaker": "Ngô Quyền",
+          "text": "Đủ lâu để biết làm vua khó hơn đánh trận.",
+          "note": "Toàn thư chép năm 939 Ngô Quyền xưng vương, lập Dương thị làm hoàng hậu. Cuộc trò chuyện là viết thêm."
+        }
+      ]
+    },
+    {
+      "id": "p1-ch10-pre",
+      "title": "Khói ở biên viễn",
+      "setting": "Những năm Ngô Vương trị nước (939–944). Tin báo một thủ lĩnh ở miền núi biên viễn nổi lên, cướp các kho lương.",
+      "lines": [
+        {
+          "speaker": "Đinh Công Trứ",
+          "text": "Núi cao, suối sâu, sương mù cả ngày. Quân ta không thấy địch mà địch thấy ta."
+        },
+        {
+          "speaker": "Ngô Quyền",
+          "text": "Thì đi chậm, đi gọn. Lần này ta tự đi.",
+          "note": "Toàn thư không chép trận nào trong những năm 939–944. Thủ lĩnh biên viễn và trận này là hư cấu."
+        },
+        {
+          "speaker": "Dương Tam Kha",
+          "text": "Bệ hạ là vua rồi, sao phải ra trận?"
+        },
+        {
+          "speaker": "Ngô Quyền",
+          "text": "Vì ta còn đi được."
+        }
+      ]
+    },
+    {
+      "id": "p1-ch10-post",
+      "title": "Lời gửi gắm, năm 944",
+      "setting": "Năm 944. Ngô Vương bệnh nặng ở Cổ Loa, gọi Dương Tam Kha vào.",
       "lines": [
         {
           "speaker": "Ngô Quyền",
@@ -457,335 +586,16 @@
         },
         {
           "speaker": "Ngô Quyền",
-          "text": "Các con ta còn nhỏ. Nếu một ngày ta không còn, ông giúp chúng."
+          "text": "Các con ta còn nhỏ. Ta không còn nữa thì ông giúp chúng."
         },
         {
           "speaker": "Dương Tam Kha",
           "text": "Thần nhớ.",
-          "note": "Toàn thư chép Ngô Quyền khi bệnh nặng có di chúc giao Tam Kha giúp con. Ở đây lời gửi gắm được đặt sớm hơn."
-        }
-      ]
-    },
-    {
-      "id": "p1-ch09-pre",
-      "title": "Đêm ở Loa Thành, năm 944",
-      "setting": "Năm 944. Ngô Vương vừa mất. Trong đêm, quân của Dương Tam Kha chiếm dần các cổng Loa Thành.",
-      "lines": [
-        {
-          "speaker": "Ngô Xương Ngập",
-          "text": "Cậu ta được cha giao giúp anh em ta. Sao lại đóng cổng?"
+          "note": "Toàn thư chép năm Giáp Thìn [944] Ngô Vương mất, thọ 47 tuổi; lúc bệnh nặng có di chúc giao Tam Kha giúp con. Sau đó Tam Kha cướp ngôi, xưng Bình Vương."
         },
         {
-          "speaker": "Quân sư",
-          "text": "Điện hạ, người được giao đứng cạnh đã đứng lên trước. Ở lại là bị giữ.",
-          "note": "Toàn thư chép Ngô Quyền mất năm Giáp Thìn [944], di chúc giao Dương Tam Kha giúp con; Tam Kha cướp ngôi, xưng Bình Vương."
-        },
-        {
-          "speaker": "Ngô Xương Ngập",
-          "text": "Còn Xương Văn, còn mẹ và các em?"
-        },
-        {
-          "speaker": "Quân sư",
-          "text": "Ông ấy không hại họ đêm nay. Người ông ấy sợ là con trưởng. Phải ra bến sông phía đông."
-        },
-        {
-          "speaker": "Ngô Xương Ngập",
-          "text": "Vậy đi. Các cận thần đi cùng ta, đừng bỏ ai lại."
-        }
-      ]
-    },
-    {
-      "id": "p1-ch09-t2",
-      "title": "Cổng Bắc đóng",
-      "setting": "Lượt 2. Tiếng then cổng Bắc dập xuống vang khắp thành.",
-      "lines": [
-        {
-          "speaker": "Ngô Xương Ngập",
-          "text": "Cổng Bắc đóng rồi."
-        },
-        {
-          "speaker": "Quân sư",
-          "text": "Cổng Tây còn mở thêm hai lượt. Cổng Đông thì ông ấy tự đứng giữ."
-        },
-        {
-          "speaker": "Ngô Xương Ngập",
-          "text": "Ta không muốn giao kiếm với người cha ta tin."
-        },
-        {
-          "speaker": "Quân sư",
-          "text": "Thì đừng giao. Ra được là thắng."
-        }
-      ]
-    },
-    {
-      "id": "p1-ch09-post",
-      "title": "Bến sông phía đông",
-      "setting": "Thuyền rời bến trong đêm. Loa Thành sau lưng đã sáng đuốc.",
-      "lines": [
-        {
-          "speaker": "Ngô Xương Ngập",
-          "text": "Ta đi đâu?"
-        },
-        {
-          "speaker": "Quân sư",
-          "text": "Về phía Nam Sách. Ở Trà Hương có Phạm Lệnh Công, người không ưa Tam Kha.",
-          "note": "Toàn thư chép Xương Ngập sợ, chạy về Nam Sách Giang, trú ở nhà Phạm Lệnh Công ở Trà Hương; Tam Kha lấy con thứ là Xương Văn làm con mình."
-        },
-        {
-          "speaker": "Ngô Xương Ngập",
-          "text": "Còn tiên sinh? Tiên sinh là người của cha ta."
-        },
-        {
-          "speaker": "Quân sư",
-          "text": "Tôi là người chép sách. Sách phải theo người còn giữ được núi sông."
-        }
-      ]
-    },
-    {
-      "id": "p1-ch10-pre",
-      "title": "Nhà Phạm Lệnh Công ở Trà Hương",
-      "setting": "Ít lâu sau. Xương Ngập trú ở nhà Phạm Lệnh Công. Quân Tam Kha do Dương Cát Lợi và Đỗ Cảnh Thạc dẫn đầu kéo tới.",
-      "lines": [
-        {
-          "speaker": "Phạm Lệnh Công",
-          "text": "Đây là đất nhà tôi. Quân Bình Vương muốn vào thì phải qua người nhà tôi trước."
-        },
-        {
-          "speaker": "Ngô Xương Ngập",
-          "text": "Ông không sợ liên lụy sao?"
-        },
-        {
-          "speaker": "Phạm Lệnh Công",
-          "text": "Sợ chứ. Nhưng con của Ngô Vương đến cửa nhà tôi, tôi không thể đóng cửa.",
-          "note": "Toàn thư chép Tam Kha sai chỉ huy sứ Dương Cát Lợi, Đỗ Cảnh Thạc đem quân đến nhà Lệnh Công đòi bắt Xương Ngập, ba lần đều không thực hiện được mệnh lệnh."
-        },
-        {
-          "speaker": "Quân sư",
-          "text": "Phía đông có động núi. Lối vào đã bịt, phải đợi lúc vắng mới mở được."
-        },
-        {
-          "speaker": "Phạm Lệnh Công",
-          "text": "Tôi biết lối. Giữ điện hạ qua mấy lần chúng đến, rồi tôi đưa vào động."
-        }
-      ]
-    },
-    {
-      "id": "p1-ch10-t10",
-      "title": "Lối vào động",
-      "setting": "Lượt 10. Quân truy bắt đã ba lần tới. Phạm Lệnh Công dỡ đá bịt lối vào động núi phía đông.",
-      "lines": [
-        {
-          "speaker": "Phạm Lệnh Công",
-          "text": "Lối mở rồi. Điện hạ vào trước, tôi chắn sau."
-        },
-        {
-          "speaker": "Ngô Xương Ngập",
-          "text": "Ông đã liều cả nhà vì ta."
-        },
-        {
-          "speaker": "Phạm Lệnh Công",
-          "text": "Tôi liều vì họ Ngô còn người nối dõi. Điện hạ sống là đủ.",
-          "note": "Toàn thư chép Lệnh Công sợ, bèn giấu Xương Ngập trong động núi; Tam Kha biết, lại đòi bắt như trước, rốt cuộc vẫn không bắt được."
-        }
-      ]
-    },
-    {
-      "id": "p1-ch10-post",
-      "title": "Trong động núi",
-      "setting": "Trong động, chỉ có ánh đuốc nhỏ. Quân Tam Kha đã rút.",
-      "lines": [
-        {
-          "speaker": "Ngô Xương Ngập",
-          "text": "Tiên sinh có chép chuyện này vào sách không?"
-        },
-        {
-          "speaker": "Quân sư",
-          "text": "Có. Một hào trưởng ở Trà Hương che cho con vua khi cả nước coi người khác là vua."
-        },
-        {
-          "speaker": "Phạm Lệnh Công",
-          "text": "Đừng chép tên tôi to quá. Tôi chỉ làm việc người ta phải làm."
-        },
-        {
-          "speaker": "Quân sư",
-          "text": "Đời sau sẽ có người chép tên ông to hơn tôi.",
-          "note": "Ngô Sĩ Liên khen dụng tâm của Phạm Lệnh Công là trung, ví việc ông với chuyện Trình Anh, Chữ Cữu che chở con nhà Triệu."
-        }
-      ]
-    },
-    {
-      "id": "p1-ch11-pre",
-      "title": "Đường đi đánh hai thôn",
-      "setting": "Năm 950. Tam Kha sai Ngô Xương Văn cùng hai chỉ huy sứ họ Dương, họ Đỗ đem quân đi đánh hai thôn Đường, Nguyễn ở Thái Bình. Quân dừng ở Từ Liêm.",
-      "lines": [
-        {
-          "speaker": "Ngô Xương Văn",
-          "text": "Tiên sinh vẫn theo tôi từ ngày anh tôi đi. Tiên sinh nghĩ trận này đánh vì ai?"
-        },
-        {
-          "speaker": "Quân sư",
-          "text": "Vì Bình Vương. Còn hai thôn kia thì không có tội gì.",
-          "note": "Toàn thư chép năm Canh Tuất [950], Tam Kha sai Xương Văn và hai sứ họ Dương, họ Đỗ đi đánh hai thôn Đường, Nguyễn; đến Từ Liêm thì Xương Văn bàn quay quân."
-        },
-        {
-          "speaker": "Ngô Xương Văn",
-          "text": "Vậy tôi sẽ hỏi hai sứ."
-        }
-      ]
-    },
-    {
-      "id": "p1-ch11-t1",
-      "title": "Lời ở Từ Liêm",
-      "setting": "Lượt 1, ở Từ Liêm. Xương Văn gọi Dương Cát Lợi và Đỗ Cảnh Thạc tới.",
-      "lines": [
-        {
-          "speaker": "Ngô Xương Văn",
-          "text": "Ơn đức tiên vương còn thấm lòng dân. Bình Vương cướp ngôi của anh em ta, nay lại sai chúng ta đánh những ấp không có tội. Đánh được thì thôi, nếu họ không phục thì sao?"
-        },
-        {
-          "speaker": "Dương Cát Lợi",
-          "text": "Xin theo lệnh của ông."
-        },
-        {
-          "speaker": "Ngô Xương Văn",
-          "text": "Ta muốn quay quân về đánh úp Bình Vương, khôi phục cơ nghiệp của tiên vương. Có nên chăng?"
-        },
-        {
-          "speaker": "Đỗ Cảnh Thạc",
-          "text": "Nên lắm.",
-          "note": "phỏng theo lời Xương Văn và hai sứ chép trong Toàn thư năm Canh Tuất [950]; câu chữ ở đây là viết lại, không chép nguyên bản dịch."
-        }
-      ]
-    },
-    {
-      "id": "p1-ch11-post",
-      "title": "Chương Dương Công",
-      "setting": "Loa Thành đã chiếm. Dương Tam Kha bị giải tới trước Xương Văn.",
-      "lines": [
-        {
-          "speaker": "Đỗ Cảnh Thạc",
-          "text": "Mọi người đều muốn giết ông ta."
-        },
-        {
-          "speaker": "Ngô Xương Văn",
-          "text": "Bình Vương đối với ta có ơn nuôi dưỡng. Sao nỡ giết.",
-          "note": "Toàn thư chép Xương Văn không giết Tam Kha, giáng làm Chương Dương Công và ban cho thực ấp."
-        },
-        {
-          "speaker": "Dương Tam Kha",
-          "text": "Ngày Ngô Vương gửi gắm, thần nói là thần nhớ. Thần đã không giữ lời."
-        },
-        {
-          "speaker": "Ngô Xương Văn",
-          "text": "Ông giữ được một nửa. Ông nuôi tôi lớn."
-        },
-        {
-          "speaker": "Quân sư",
-          "text": "Tôi chép cả hai lời bàn về việc hôm nay. Lê Văn Hưu chê tha Tam Kha là lầm to. Ngô Sĩ Liên lại bảo đó là lòng nhân.",
-          "note": "Lê Văn Hưu cho việc không trị tội Tam Kha là “lầm to”; Ngô Sĩ Liên chê việc tha là lòng nhân kiểu đàn bà trẻ con, nhưng Lê Văn Hưu ở đoạn sau cũng khen việc tha Bình Vương là nhân. Toàn thư chép cả hai."
-        },
-        {
-          "speaker": "Ngô Xương Văn",
-          "text": "Chép cả hai. Người đọc sau này tự xét."
-        }
-      ]
-    },
-    {
-      "id": "p1-ch12-pre",
-      "title": "Đánh Hoa Lư, năm 951",
-      "setting": "Năm 951. Xương Văn lên ngôi, xưng Nam Tấn Vương, đón anh là Xương Ngập về cùng coi việc nước; Xương Ngập xưng Thiên Sách Vương. Người động Hoa Lư là Đinh Bộ Lĩnh không chịu thần phục.",
-      "lines": [
-        {
-          "speaker": "Ngô Xương Ngập",
-          "text": "Bộ Lĩnh cậy núi khe hiểm trở mà không chịu làm tôi. Phải đánh.",
-          "note": "Toàn thư chép năm Tân Hợi [951] Xương Văn truất Tam Kha, lên ngôi xưng Nam Tấn Vương, đón Xương Ngập về cùng coi việc nước, Xương Ngập xưng Thiên Sách Vương; Đinh Bộ Lĩnh cậy núi khe hiểm cố, không chịu giữ phận làm tôi."
-        },
-        {
-          "speaker": "Ngô Xương Văn",
-          "text": "Hắn đã sai con là Liễn vào triều làm con tin. Anh vẫn muốn đánh?"
-        },
-        {
-          "speaker": "Ngô Xương Ngập",
-          "text": "Đã có con tin thì càng phải đánh. Đem Liễn theo."
-        },
-        {
-          "speaker": "Phạm Lệnh Công",
-          "text": "Núi đá vôi quanh Hoa Lư như bức tường. Vây lâu thì lương ta hao trước."
-        },
-        {
-          "speaker": "Quân sư",
-          "text": "Trên vách đá có chốt nỏ. Giữ vây được, nhưng muốn hạ thành thì không dễ.",
-          "note": "Toàn thư chép Bộ Lĩnh sợ, sai con là Liễn vào triều làm con tin; hai vương trách Bộ Lĩnh không đến chầu, giữ Liễn rồi đem theo đi đánh."
-        }
-      ]
-    },
-    {
-      "id": "p1-ch12-t5",
-      "title": "Ngọn sào",
-      "setting": "Lượt 5. Đánh mãi không hạ được. Hai vương sai treo Đinh Liễn lên ngọn sào trước trận, ép Bộ Lĩnh ra hàng.",
-      "lines": [
-        {
-          "speaker": "Ngô Xương Ngập",
-          "text": "Bảo Bộ Lĩnh: không hàng thì giết con hắn."
-        },
-        {
-          "speaker": "Đinh Bộ Lĩnh",
-          "text": "*(từ trên vách đá)* Kẻ đại trượng phu chỉ mong lập công danh, lẽ nào lại học thói đàn bà xót con! Nỏ đâu, bắn!",
-          "note": "phỏng theo lời Bộ Lĩnh chép trong Toàn thư năm Tân Hợi [951]; Toàn thư chép ông sai hơn mười tay nỏ nhắm Liễn mà bắn."
-        },
-        {
-          "speaker": "Ngô Xương Văn",
-          "text": "Hạ sào xuống! Treo đứa trẻ ấy lên là để cha nó xót mà hàng. Nó đã không xót, còn treo làm gì.",
-          "note": "Toàn thư chép hai vương kinh sợ, không giết Liễn. Đinh Liễn sống, về sau theo cha dựng nhà Đinh."
-        },
-        {
-          "speaker": "Quân sư",
-          "text": "*(viết, không nói)* Đứa trẻ trên ngọn sào và người cha bắn tên ấy, sau này sẽ dựng nên một nước."
-        }
-      ]
-    },
-    {
-      "id": "p1-ch12-t13",
-      "title": "Lệnh rút quân",
-      "setting": "Lượt 13. Đã hơn một tháng vây Hoa Lư. Lương cạn dần.",
-      "lines": [
-        {
-          "speaker": "Ngô Xương Văn",
-          "text": "Không đánh nổi. Rút quân về bến sông."
-        },
-        {
-          "speaker": "Ngô Xương Ngập",
-          "text": "Rút thì thiên hạ cười."
-        },
-        {
-          "speaker": "Ngô Xương Văn",
-          "text": "Ở lại thì quân chết đói, thiên hạ còn cười hơn.",
-          "note": "Toàn thư chép đánh hơn một tháng không được, hai vương đem quân về."
-        }
-      ]
-    },
-    {
-      "id": "p1-ch12-post",
-      "title": "Khúc vĩ thanh triều Ngô",
-      "setting": "Những năm sau trận Hoa Lư. Quân sư ngồi chép những trang cuối của phần sách về họ Ngô.",
-      "lines": [
-        {
-          "speaker": "Quân sư",
-          "text": "Năm Giáp Dần (954), Thiên Sách Vương mất. Nam Tấn Vương một mình giữ ngôi.",
-          "note": "Toàn thư chép Thiên Sách Vương mất năm Giáp Dần [954]; trước đó hai vương hiềm khích vì Xương Ngập chuyên quyền."
-        },
-        {
-          "speaker": "Quân sư",
-          "text": "Năm Ất Sửu (965), Nam Tấn Vương lại đi đánh hai thôn Đường, Nguyễn. Vừa lên bộ thì trúng tên nỏ của phục binh mà mất.",
-          "note": "Toàn thư chép năm Ất Sửu [965] Nam Tấn Vương đánh hai thôn Đường, Nguyễn ở Thái Bình, bị phục binh tay nỏ bắn trúng mà chết; Đinh Liễn trở về Hoa Lư."
-        },
-        {
-          "speaker": "Quân sư",
-          "text": "Từ đó các hào trưởng nổi lên, mỗi người giữ một vùng. Người đời gọi là mười hai sứ quân. Trong số ấy có Đỗ Cảnh Thạc giữ Đỗ Động Giang."
-        },
-        {
-          "speaker": "Quân sư",
-          "text": "Phần sách về họ Ngô dừng ở đây. Trang tiếp theo, tôi để dành cho đứa trẻ trên ngọn sào ở Hoa Lư."
+          "speaker": "Dương Như Ngọc",
+          "text": "*(một mình, sau đó)* Sông Bạch Đằng còn đó. Người đời sau đi qua sẽ nhớ."
         }
       ]
     }

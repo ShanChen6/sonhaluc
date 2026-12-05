@@ -3,9 +3,9 @@
   "part": 1,
   "stage": 1,
   "number": 1,
-  "title": "Khởi nghĩa từ Ái Châu & Lời hiệu triệu dựng cờ",
-  "context": "Năm 938, sau khi nha tướng Kiều Công Tiễn giết Tiết độ sứ Dương Đình Nghệ (937), Ngô Quyền (con rể Đình Nghệ, đang quản Ái Châu) cất quân từ Ái Châu ra đánh kẻ phản nghịch.",
-  "seed": 938,
+  "title": "Đường Lâm Luyện Binh",
+  "context": "Thuở trẻ ở quê Đường Lâm, Ngô Quyền cùng hương binh trong làng luyện võ. Một hào trưởng địa phương ỷ thế cướp lúa của dân. Trận này là hư cấu, dựng để làm quen với tam giác vũ khí.",
+  "seed": 931,
   "map": {
     "legend": {
       ".": "plain",
@@ -56,8 +56,8 @@
       ]
     }
   },
-  "turnLimit": 15,
-  "startingSupply": 60,
+  "turnLimit": 8,
+  "startingSupply": 40,
   "startingMorale": 60,
   "player": [
     {
@@ -69,35 +69,28 @@
       ]
     },
     {
-      "id": "duong-tam-kha",
-      "unitId": "duong-tam-kha",
+      "id": "huong-binh-1",
+      "unitId": "huong-binh-duong-lam",
       "at": [
         4,
         9
       ]
     },
     {
-      "id": "dinh-cong-tru",
-      "unitId": "dinh-cong-tru",
-      "at": [
-        3,
-        8
-      ]
-    },
-    {
-      "id": "nghia-binh-1",
-      "unitId": "nghia-binh-ai-chau",
+      "id": "huong-binh-2",
+      "unitId": "huong-binh-duong-lam",
       "at": [
         2,
         9
-      ]
+      ],
+      "weaponId": "kiem-sat"
     },
     {
-      "id": "nghia-binh-2",
-      "unitId": "nghia-binh-ai-chau",
+      "id": "huong-binh-3",
+      "unitId": "huong-binh-duong-lam",
       "at": [
-        0,
-        7
+        3,
+        8
       ],
       "weaponId": "cung-go"
     }
@@ -152,7 +145,7 @@
     },
     {
       "id": "p1-ch01-boss",
-      "unitId": "chi-huy-canh-gac",
+      "unitId": "hao-truong-duong-lam",
       "at": [
         14,
         0
@@ -161,93 +154,64 @@
       "isBoss": true
     }
   ],
-  "reinforcements": [
+  "reinforcements": [],
+  "events": [
     {
-      "turn": 3,
-      "units": [
+      "id": "kiem-riu-tien-tieu-2",
+      "trigger": {
+        "defeated": "tien-tieu-2"
+      },
+      "effects": [
         {
-          "id": "vien-1",
-          "unitId": "linh-dao-don",
-          "at": [
-            15,
-            4
-          ],
-          "behavior": "charge"
-        },
-        {
-          "id": "vien-2",
-          "unitId": "linh-don",
-          "at": [
-            15,
-            5
-          ],
-          "behavior": "charge"
+          "type": "counter",
+          "name": "kiem-ha-riu",
+          "add": 1
         }
-      ]
-    },
-    {
-      "turn": 4,
-      "units": [
-        {
-          "id": "vien-3",
-          "unitId": "cung-thu-don",
-          "at": [
-            15,
-            6
-          ],
-          "behavior": "charge"
-        }
-      ]
+      ],
+      "if": {
+        "type": "counter-at-least",
+        "counter": "down-by:ngo-quyen:tien-tieu-2",
+        "value": 1
+      }
     }
   ],
   "items": [
     {
       "id": "ruong-1",
-      "tag": "supply-chest",
-      "name": "Rương lương thảo",
+      "tag": "ruong",
+      "name": "Rương lúa giấu",
       "at": [
-        1,
-        1
+        0,
+        0
       ],
-      "supply": 10
+      "supply": 5
     },
     {
       "id": "ruong-2",
-      "tag": "supply-chest",
-      "name": "Rương vật liệu rèn",
+      "tag": "ruong",
+      "name": "Rương binh khí",
       "at": [
-        11,
-        4
-      ],
-      "supply": 0
+        15,
+        9
+      ]
     }
   ],
   "objectives": {
     "primary": {
       "id": "main",
-      "text": "Đưa Ngô Quyền tới điểm tập kết và hạ chỉ huy canh gác",
+      "text": "Hạ hào trưởng trong 8 lượt",
       "condition": {
-        "type": "all",
-        "of": [
-          {
-            "type": "reach-tile",
-            "unitId": "ngo-quyen",
-            "area": "rally-point"
-          },
-          {
-            "type": "defeat-unit",
-            "unitId": "p1-ch01-boss"
-          }
-        ]
+        "type": "defeat-unit",
+        "unitId": "p1-ch01-boss"
       }
     },
     "secondary": [
       {
-        "id": "chests",
-        "text": "Thu gom 2 rương tiếp tế trên đồi",
+        "id": "ruong",
+        "text": "Mở 2 rương ở hai góc bản đồ",
         "condition": {
           "type": "collect",
-          "itemTag": "supply-chest",
+          "itemTag": "ruong",
           "count": 2
         },
         "reward": {
@@ -257,14 +221,12 @@
     ],
     "character": [
       {
-        "id": "tam-kha-mound",
-        "text": "Dương Tam Kha giữ gò đất ít nhất 2 lượt",
+        "id": "tam-giac",
+        "text": "Ngô Quyền (kiếm) hạ một lính đao (rìu)",
         "condition": {
-          "type": "unit-action",
-          "unitId": "duong-tam-kha",
-          "action": "stand-on",
-          "area": "mound",
-          "turns": 2
+          "type": "counter-at-least",
+          "counter": "kiem-ha-riu",
+          "value": 1
         },
         "reward": {
           "materials": 1
@@ -273,18 +235,17 @@
     ],
     "mastery": [
       {
-        "id": "fast",
-        "text": "Xong trong 8 lượt, Sĩ khí từ 65 trở lên",
+        "id": "nhanh",
+        "text": "Xong trong 6 lượt, không đơn vị nào gục",
         "condition": {
           "type": "all",
           "of": [
             {
               "type": "turns-at-most",
-              "value": 8
+              "value": 6
             },
             {
-              "type": "morale-at-least",
-              "value": 65
+              "type": "no-unit-lost"
             }
           ]
         },
@@ -297,22 +258,19 @@
     ]
   },
   "hints": [
-    "Ưu tiên Vanguard và Flanker mở đường nhanh.",
-    "Đừng dồn mọi đòn nặng vào một vũ khí ngay đầu trận: Độ bền sẽ cạn."
+    "Kiếm khắc Rìu, Rìu khắc Thương, Thương khắc Kiếm: đánh vào loại bị khắc để trúng và đau hơn.",
+    "Ba ngả đường có ba loại lính: chọn người hợp vũ khí cho từng ngả."
   ],
-  "dialogues": {
-    "pre": "p1-ch01-pre",
-    "post": "p1-ch01-post"
-  },
   "rewards": {
-    "weapons": [
-      "cung-go"
-    ]
+    "materials": 1
   },
   "deployment": {
     "forced": [
-      "ngo-quyen",
-      "duong-tam-kha"
+      "ngo-quyen"
     ]
+  },
+  "dialogues": {
+    "pre": "p1-ch01-pre",
+    "post": "p1-ch01-post"
   }
 }

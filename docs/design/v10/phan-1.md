@@ -1,6 +1,6 @@
 # Phần 1 – Sóng Dậy Bạch Đằng Giang: đặc tả 10 chương
 
-> Trạng thái: **bản làm việc** (05/12/2026). Theo [gdd-10-phan.md](gdd-10-phan.md) Phần 1 và [cay-thang-cap.md](cay-thang-cap.md). Đối chiếu sử ở [history-notes/part-1-ngo.md](../history-notes/part-1-ngo.md). Bản đồ dùng lại bản đồ 12 chương cũ khi được (ghi ở cột "Bản đồ"); số lượt và quân số là số tạm.
+> Trạng thái: **đã làm trong code** (05/12/2026). Số lượt, quân số và chỉ số là số tạm, chưa cân bằng. Theo [gdd-10-phan.md](gdd-10-phan.md) Phần 1 và [cay-thang-cap.md](cay-thang-cap.md). Đối chiếu sử ở [history-notes/part-1-ngo.md](../history-notes/part-1-ngo.md). Bản đồ dùng lại bản đồ 12 chương cũ khi được (ghi ở cột "Bản đồ"); số lượt và quân số là số tạm.
 
 ## 1. Khung sử
 
@@ -47,7 +47,15 @@ Nghĩa binh Ái Châu (không định danh) bù chỗ trống như hiện nay.
 
 Sau Ch.10: cảnh kết Ngô Quyền mất năm 944, di chúc gửi Dương Tam Kha (dẫn sang Phần 2).
 
-## 4. Việc code cần thêm
+## 4. Ghi chú khi làm
+
+- Ch.1: chỉ Ngô Quyền và hương binh Đường Lâm (Tam Kha, Công Trứ là người của Dương Đình Nghệ nên gặp từ Ch.2). Nỏ thủ Ái Châu vào từ Ch.2.
+- Ch.3: Lý Tiến về 0 HP thì tháo chạy, không chết (sử chép ông chạy về nước).
+- Ch.5: vùng thoát ở góc tây bắc, xa chỗ xuất phát.
+- Ch.9: nhiệm vụ phụ "trên 50% độ bền" làm tạm thành "không mất tháp nào" (chưa có điều kiện theo % HP công trình).
+- Ch.9–12 cũ cất ở [luu-tru-phan-1-cu.md](luu-tru-phan-1-cu.md).
+
+## 5. Việc code (đã làm)
 
 - Lệnh **Đối thoại** (`{ kind: "talk", targetId }`): chương khai báo cặp được nói chuyện (`talks: [{ by, target, scene?, effect }]`). Hiệu quả mặc định: mục tiêu (và nhóm theo `tag`) đổi sang phe ta, tăng bộ đếm `talk:<target>`.
 - Lệnh **An Dân** (`{ kind: "skill", skill: "heal", targetId }`): hồi HP cho đồng minh kề bên, theo hằng số trong `constants.json`.

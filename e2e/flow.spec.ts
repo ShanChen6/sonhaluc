@@ -34,14 +34,14 @@ test("đặt tên, xem hội thoại Ch.1, vào trận thấy nhiệm vụ và N
 
   await page.getByRole("button", { name: /Chương 1:/ }).click();
   await expect(page.getByTestId("dialogue")).toBeVisible();
-  await expect(page.getByTestId("speaker")).toHaveText("Dương Tam Kha");
+  await expect(page.getByTestId("speaker")).toHaveText("Hương binh Đường Lâm");
   await page.getByRole("button", { name: "Câu tiếp theo" }).click();
   await expect(page.getByTestId("speaker")).toHaveText("Ngô Quyền");
   await page.getByRole("button", { name: "Ghi chú lịch sử" }).click();
   await expect(page.getByRole("note")).toContainText("Toàn thư");
   await skipToBattle(page);
 
-  await expect(page.getByTestId("objectives")).toContainText("điểm tập kết");
+  await expect(page.getByTestId("objectives")).toContainText("hào trưởng");
   const tap = await tapper(page, 16, 10);
   await tap(3, 9);
   await expect(page.getByTestId("unit-card")).toContainText("Ngô Quyền");
@@ -117,37 +117,35 @@ test("chương mở lần lượt: chơi mới chỉ mở Chương 1", async ({ 
   await newGame(page, "An");
   await expect(page.getByTestId("chapter-p1-ch01")).toBeEnabled();
   await expect(page.getByTestId("chapter-p1-ch02")).toBeDisabled();
-  await expect(page.getByTestId("chapter-p1-ch12")).toBeDisabled();
+  await expect(page.getByTestId("chapter-p1-ch10")).toBeDisabled();
+  await expect(page.getByTestId("chapter-p1-ch11")).toHaveCount(0);
 });
 
-test("Ch.11: cảnh giữa trận ở lượt 1, hai chỉ huy sứ về phe ta", async ({ page }) => {
-  await seedCleared(page, "Minh", 11);
-  await page.getByTestId("chapter-p1-ch11").click();
+test("Ch.4 Trấn Giữ Ái Châu: nhiệm vụ Đối thoại, Dương Như Ngọc và ba làng phải giữ", async ({ page }) => {
+  await seedCleared(page, "Minh", 4);
+  await page.getByTestId("chapter-p1-ch04").click();
   await skipToBattle(page);
-  await expect(page.getByRole("dialog", { name: "Hội thoại giữa trận" })).toBeVisible();
-  await expect(page.getByRole("heading", { name: "Lời ở Từ Liêm" })).toBeVisible();
-  await page.getByRole("button", { name: "Bỏ qua" }).click();
-  await expect(page.getByRole("dialog", { name: "Hội thoại giữa trận" })).toHaveCount(0);
-  await expect(page.getByTestId("objectives")).toContainText("bắt sống Dương Tam Kha");
-  const tap = await tapper(page, 22, 10);
-  await tap(1, 3);
-  await expect(page.getByTestId("unit-card")).toContainText("Dương Cát Lợi");
-  await expect(page.getByTestId("unit-card")).toContainText("(ta)");
+  await expect(page.getByTestId("objectives")).toContainText("Đối thoại");
+  const tap = await tapper(page, 20, 12);
+  await tap(2, 9);
+  await expect(page.getByTestId("unit-card")).toContainText("Dương Như Ngọc");
+  await tap(1, 1);
+  await expect(page.getByTestId("unit-card")).toContainText("Tù trưởng");
 });
 
-test("Ch.6 Bạch Đằng: hiện con nước và đếm lượt tới khi nước rút", async ({ page }) => {
-  await seedCleared(page, "An", 6, "hard");
-  await page.getByRole("button", { name: /Chương 6:/ }).click();
+test("Ch.8 Bạch Đằng: hiện con nước và đếm lượt tới khi nước rút", async ({ page }) => {
+  await seedCleared(page, "An", 8, "hard");
+  await page.getByRole("button", { name: /Chương 8:/ }).click();
   await skipToBattle(page);
   await expect(page.getByTestId("tide")).toContainText("Nước lên");
-  await expect(page.getByTestId("tide")).toContainText("sau 3 lượt");
+  await expect(page.getByTestId("tide")).toContainText("sau 4 lượt");
   await expect(page.getByTestId("objectives")).toContainText("mắc cọc");
   await page.getByRole("button", { name: /Tốc độ địch/ }).click();
   await page.getByRole("button", { name: /Tốc độ địch/ }).click();
   await page.getByRole("button", { name: "Kết thúc lượt" }).click();
   await page.getByRole("button", { name: /Vẫn kết thúc/ }).click();
   await expect(page.getByTestId("turn")).toHaveText(/Lượt 2 · Phe ta/, { timeout: 30_000 });
-  await expect(page.getByTestId("tide")).toContainText("sau 2 lượt");
+  await expect(page.getByTestId("tide")).toContainText("sau 3 lượt");
 });
 
 test("bản lưu có điểm Support: xem hội thoại C ở chuẩn bị trận, lên bậc; Thư viện mở trang Ch.1", async ({ page }) => {
@@ -164,11 +162,11 @@ test("bản lưu có điểm Support: xem hội thoại C ở chuẩn bị trậ
   await expect(page.getByText("Độ khó Dễ")).toBeVisible();
 
   await page.getByRole("button", { name: "Thư viện Sơn Hà Lục" }).click();
-  await expect(page.getByTestId("library")).toContainText("Ngô Quyền ở Ái Châu");
+  await expect(page.getByTestId("library")).toContainText("Ngô Quyền người Đường Lâm");
   await expect(page.getByTestId("library")).not.toContainText("Bạch Đằng năm 938");
   await page.getByRole("button", { name: "Về danh sách chương" }).click();
 
-  await page.getByRole("button", { name: /Chương 1:/ }).click();
+  await page.getByRole("button", { name: /Chương 2:/ }).click();
   await page.getByRole("button", { name: "Bỏ qua" }).click();
   await expect(page.getByTestId("prep")).toContainText("Cấp 3");
   const pair = page.getByTestId("support-dinh-cong-tru--ngo-quyen");
@@ -196,7 +194,7 @@ test("chuẩn bị trận: sửa vũ khí, đổi vũ khí từ kho, thăng cấ
   const save = {
     version: 2,
     playerName: "Minh",
-    cleared: {},
+    cleared: { "p1-ch01": { bestTurns: 9, achieved: ["main"] } },
     difficulty: { "1": "normal" },
     progress: {
       roster: {
@@ -204,13 +202,13 @@ test("chuẩn bị trận: sửa vũ khí, đổi vũ khí từ kho, thăng cấ
         "ngo-quyen": { unitId: "ngo-quyen", level: 2, exp: 0, stats, weapon: { weaponId: "kiem-sat", durability: 5 } },
       },
       supports: {},
-      inventory: { convoy: [{ weaponId: "giao-ky", durability: 20 }], materials: 2 },
+      inventory: { convoy: [{ weaponId: "giao-sat", durability: 20 }], materials: 2, items: { "binh-phu": 1 } },
     },
   };
   await page.addInitScript((s) => window.localStorage.setItem("sonhaluc.save", s), JSON.stringify(save));
   await page.goto("/game");
   await page.getByRole("button", { name: "Tiếp tục (Minh)" }).click();
-  await page.getByRole("button", { name: /Chương 1:/ }).click();
+  await page.getByRole("button", { name: /Chương 2:/ }).click();
   await page.getByRole("button", { name: "Bỏ qua" }).click();
   await expect(page.getByTestId("inventory")).toContainText("Vật liệu rèn: 2");
 
@@ -223,7 +221,7 @@ test("chuẩn bị trận: sửa vũ khí, đổi vũ khí từ kho, thăng cấ
   const ct = page.getByTestId("unit-dinh-cong-tru");
   await ct.getByRole("combobox", { name: /Đổi vũ khí/ }).selectOption({ index: 1 });
   await expect(ct).toContainText("Bền 20/");
-  await expect(page.getByTestId("inventory")).toContainText("Giáo sắt");
+  await expect(page.getByTestId("inventory")).toContainText("Giáo kỵ");
 
   const nb = page.getByTestId("unit-nghia-binh-1");
   await nb.getByRole("button", { name: "Thăng cấp: Nghĩa quân Thống lĩnh" }).click();

@@ -796,6 +796,7 @@ export function applyCommand(setup: BattleSetup, prev: BattleState, cmd: Command
         if (s.taken.includes(it.id) || it.at[0] !== u.pos[0] || it.at[1] !== u.pos[1]) continue;
         s.taken.push(it.id);
         s.collected[it.tag] = (s.collected[it.tag] ?? 0) + 1;
+        bump(s, `collected:${it.tag}`);
         if (it.supply && s.supply.player !== null) s.supply.player += it.supply;
         events.push({ type: "item", unitId: u.id, itemId: it.id });
       }

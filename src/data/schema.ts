@@ -70,7 +70,7 @@ export const conditionSchema: z.ZodType<Condition> = z.lazy(() =>
 );
 
 const promotionItem = z.enum(["binh-phu", "chien-ma-lenh", "an-trien", "thien-menh-an"]);
-const reward = z.object({ materials: z.number().int().positive().optional(), weapons: z.array(z.string()).optional(), items: z.record(promotionItem, z.number().int().positive()).optional() }).strict();
+const reward = z.object({ materials: z.number().int().positive().optional(), weapons: z.array(z.string()).optional(), items: z.partialRecord(promotionItem, z.number().int().positive()).optional() }).strict();
 
 const objective = z.object({ id: z.string(), text: z.string().min(1), condition: conditionSchema, reward: reward.optional() }).strict();
 

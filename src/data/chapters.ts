@@ -20,8 +20,6 @@ import ch07 from "../../content/chapters/part-1/p1-ch07.json";
 import ch08 from "../../content/chapters/part-1/p1-ch08.json";
 import ch09 from "../../content/chapters/part-1/p1-ch09.json";
 import ch10 from "../../content/chapters/part-1/p1-ch10.json";
-import ch11 from "../../content/chapters/part-1/p1-ch11.json";
-import ch12 from "../../content/chapters/part-1/p1-ch12.json";
 import p2ch01 from "../../content/chapters/part-2/p2-ch01.json";
 import p2ch02 from "../../content/chapters/part-2/p2-ch02.json";
 import p2ch03 from "../../content/chapters/part-2/p2-ch03.json";
@@ -54,7 +52,7 @@ import { chapterSchema, classFileSchema, libraryFileSchema, storyFileSchema, sup
 // Parse bằng Zod khi nạp: JSON nhập vào không mang kiểu tuple, và lỗi nội dung lộ ra ngay.
 export const UNIT_DEFS: UnitDef[] = [unitsP1, enemiesP1, unitsP2, enemiesP2].flatMap((f) => unitFileSchema.parse(f).units);
 /** Mọi chương đã có, theo thứ tự chơi (hết phần này sang phần sau). */
-export const CHAPTERS: ChapterDef[] = [ch01, ch02, ch03, ch04, ch05, ch06, ch07, ch08, ch09, ch10, ch11, ch12, p2ch01, p2ch02, p2ch03, p2ch04, p2ch05, p3ch01, p3ch02, p3ch03, p3ch04, p3ch05, p3ch06, p3ch07].map((c) => chapterSchema.parse(c));
+export const CHAPTERS: ChapterDef[] = [ch01, ch02, ch03, ch04, ch05, ch06, ch07, ch08, ch09, ch10, p2ch01, p2ch02, p2ch03, p2ch04, p2ch05, p3ch01, p3ch02, p3ch03, p3ch04, p3ch05, p3ch06, p3ch07].map((c) => chapterSchema.parse(c));
 
 export interface PartInfo {
   part: number;
