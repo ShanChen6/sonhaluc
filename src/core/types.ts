@@ -21,7 +21,7 @@ export type WeaponType =
   | "staff";
 
 /** Nhóm trong vòng khắc chế (content/rules/triangle.json). */
-export type TriangleClass = "spear" | "cavalry" | "blade" | "boat-light" | "boat-transport" | "boat-war";
+export type TriangleClass = "sword" | "axe" | "spear" | "boat-light" | "boat-transport" | "boat-war";
 
 export type TerrainTag = "water" | "high-ground" | "fortification" | "hidden" | "village" | "depot" | "narrow" | "heavy-terrain" | "conceal";
 

@@ -53,16 +53,15 @@ describe("công thức", () => {
     assert.equal(normal.hit - low.hit, 10);
   });
 
-  it("khắc chế: giáo thắng kỵ (+1 sát thương, +15 Hit), kỵ thắng đao", () => {
+  it("khắc chế: kiếm thắng rìu, rìu thắng giáo, giáo thắng kiếm (+1 sát thương, +15 Hit); kỵ binh theo vũ khí", () => {
     const spear = mkUnit("s", "player", [0, 0], { weaponId: "giao-sat" });
-    const cav = mkUnit("c", "enemy", [1, 0], { moveType: "cavalry", weaponId: "kiem-sat" });
+    const sword = mkUnit("w", "enemy", [1, 0], { moveType: "cavalry", weaponId: "kiem-sat" });
     const axe = mkUnit("x", "enemy", [1, 0], { weaponId: "dao-phu" });
-    assert.equal(triangleSign(RULESET, spear, cav), 1);
-    assert.equal(triangleSign(RULESET, cav, spear), -1);
-    assert.equal(triangleSign(RULESET, cav, axe), 1);
-    const neutral = mkUnit("n", "enemy", [1, 0], { weaponId: "kiem-sat" }); // kiếm cũng là "blade": giáo thua
-    assert.equal(triangleSign(RULESET, spear, neutral), -1);
-    const fAdv = forecast(ctx(), spear, spear.pos, cav).attacker;
+    assert.equal(triangleSign(RULESET, spear, sword), 1);
+    assert.equal(triangleSign(RULESET, sword, spear), -1);
+    assert.equal(triangleSign(RULESET, sword, axe), 1);
+    assert.equal(triangleSign(RULESET, axe, spear), 1);
+    const fAdv = forecast(ctx(), spear, spear.pos, sword).attacker;
     const plainEnemy = mkUnit("p", "enemy", [1, 0], { weaponId: "quat-lenh" });
     const fNone = forecast(ctx(), spear, spear.pos, plainEnemy).attacker;
     assert.equal(fAdv.damage - fNone.damage, 1);

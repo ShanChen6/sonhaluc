@@ -21,13 +21,11 @@ export interface CombatContext {
 }
 
 export function triangleClassOf(u: UnitState): TriangleClass | null {
-  if (u.moveType === "cavalry") return "cavalry";
   switch (u.weapon.type) {
     case "spear":
-      return "spear";
     case "sword":
     case "axe":
-      return "blade";
+      return u.weapon.type;
     case "boat-light":
     case "boat-transport":
     case "boat-war":

@@ -35,13 +35,13 @@ FollowUp  = (SPD - EnemySPD >= 4) && !heavyTerrain && !moraleBroken
 
 ## Vòng khắc chế
 
-`TriangleBonus` áp dụng cho sát thương; đồng thời cộng/trừ Hit.
+`TriangleBonus` áp dụng cho sát thương; đồng thời cộng/trừ Hit. Từ 05/12/2026 theo [thiết kế 10 phần](../design/v10/gdd-10-phan.md): Kiếm > Rìu > Thương > Kiếm, tính theo vũ khí đang cầm.
 
 | Bên lợi thế | Bên bất lợi | Sát thương | Hit |
 | :--- | :--- | :--- | :--- |
-| Trường giáo / Thương | Kỵ binh / Xung kích nhanh | `+1` | `+15` |
-| Kỵ binh / Xung kích nhanh | Đao / Phủ việt / Cận vệ nặng | `+1` | `+15` |
-| Đao / Phủ việt | Trường giáo / Thương | `+1` | `+15` |
+| Kiếm / Đao (`sword`) | Rìu / Chùy (`axe`) | `+1` | `+15` |
+| Rìu / Chùy (`axe`) | Thương / Giáo (`spear`) | `+1` | `+15` |
+| Thương / Giáo (`spear`) | Kiếm / Đao (`sword`) | `+1` | `+15` |
 | Thuyền nhẹ / Thủy kích | Thuyền vận tải | `+1` | `+15` |
 | Thuyền vận tải | Chiến thuyền lớn / Pháo thuyền | `+1` | `+15` |
 | Chiến thuyền lớn | Thuyền nhẹ | `+1` | `+15` |
@@ -124,7 +124,7 @@ Những chỗ spec chưa nói rõ, code đang làm như sau (đều là lựa ch
 - **Hit/Crit** dùng một lần quay RNG cho mỗi đòn (chưa dùng kiểu trung bình hai số).
 - **Dự báo** hiện HP sau trận theo giả định mọi đòn đều trúng.
 - **Cung/nỏ trên gò đồi** được `TerrainBonus = +1`.
-- **Nhóm khắc chế** suy ra từ đơn vị: kỵ binh (theo `moveType`) đứng trước, rồi tới loại vũ khí (giáo → `spear`, kiếm và đao → `blade`, thuyền theo loại thuyền).
+- **Nhóm khắc chế** suy ra từ loại vũ khí đang cầm (`sword`, `axe`, `spear`, thuyền theo loại thuyền); kỵ binh không còn là nhóm riêng.
 
 ## Ghi chú triển khai (M2, 05/12/2026)
 
