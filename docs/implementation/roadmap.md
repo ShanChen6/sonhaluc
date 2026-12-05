@@ -86,7 +86,7 @@ Chọn hai chương đối lập để kiểm chứng hệ thống:
 - [x] Biến cố Cổ Loa: Tam Kha cướp ngôi, Trà Hương, quay giáo Từ Liêm, Hoa Lư năm 951 (chương 9–12); đổi phe theo chương (Tam Kha, Dương Cát Lợi, Đỗ Cảnh Thạc).
 - [x] Cơ chế mới: sự kiện kịch bản, công trình có HP, rút lui hoặc bị bắt ở 0 HP, địch chạy trốn và đánh phá, cổng đóng theo lượt, trận đêm, nhiệm vụ cầm cự và rút quân. Xem [data-model.md](data-model.md#bổ-sung-ở-m4-kịch-bản-trong-trận).
 - [x] Mở chương lần lượt.
-- [ ] Kỹ năng riêng của nhân vật Giai đoạn 3 (Che chở dòng chính, Dòng đích trưởng, Chiêu dụ) và Giữ thành cố thủ của Tam Kha: mới ghi trong dữ liệu, chưa có hiệu lực.
+- [x] Kỹ năng riêng của nhân vật Phần I có hiệu lực trong trận (Giữ thành cố thủ, Quân Hoan Châu, Càn quét mặt nước, Che chở dòng chính, Dòng đích trưởng, Chiêu dụ, Ghi vào sử sách). Phần còn thiếu so với GDD ghi ở [combat-spec.md](combat-spec.md#ghi-chú-triển-khai-kỹ-năng-riêng-phần-i-m4-05122026).
 - [ ] Cân bằng độ khó, playtest toàn phần.
 
 **Trạng thái (05/12/2026):** chơi được Chương 1 đến 12 theo thứ tự. Chưa cân bằng (theo Shan: lối chơi trước, cân bằng sau): bot thử thô cho thấy Ch.5, Ch.6 thắng được dễ, còn Ch.9–12 khá nặng nếu quân sư chưa lên cấp.

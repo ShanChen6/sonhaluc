@@ -11,7 +11,20 @@ import { posKey, terrainAt, unKey, type Pos } from "@/core/grid/grid";
 import { attackTiles, inRange, reachable } from "@/core/grid/pathfinding";
 import { turnsUntilChange } from "@/core/environment/tide";
 import { evaluate, type Objective, type Objectives } from "@/core/objectives/objectives";
-import { alive, applyCommand, boardOf, combatContext, visibleEnemies, type BattleEvent, type BattleSetup, type BattleState, type Command } from "@/core/turn/battle";
+import {
+  alive,
+  applyCommand,
+  boardOf,
+  combatContext,
+  skillTargets,
+  visibleEnemies,
+  type BattleEvent,
+  type BattleSetup,
+  type BattleState,
+  type Command,
+  type SkillAction,
+} from "@/core/turn/battle";
+import { isShielded, SKILL } from "@/core/skills/skills";
 import type { UnitState } from "@/core/types";
 import { STAT_LABEL } from "@/components/labels";
 import type { StageView } from "@/app/game/stage/BattleStage";
@@ -28,7 +41,13 @@ type Mode =
   | { k: "selected"; id: string }
   | { k: "moved"; id: string; to: Pos }
   | { k: "target"; id: string; to: Pos }
-  | { k: "forecast"; id: string; to: Pos; targetId: string };
+  | { k: "forecast"; id: string; to: Pos; targetId: string }
+  | { k: "skill"; id: string; to: Pos; skill: SkillAction };
+
+const SKILL_BUTTON: Record<SkillAction, { label: string; hint: string }> = {
+  recruit: { label: "Chiêu dụ", hint: "Chạm vào một đơn vị địch đứng kề có viền đỏ để chiêu dụ về phe ta." },
+  mark: { label: "Ghi vào sử sách", hint: "Chạm vào một đồng minh có viền đỏ để ghi tên người đó." },
+};
 
 export interface BattleResult {
   outcome: "victory" | "defeat";
@@ -102,7 +121,16 @@ function describe(e: BattleEvent, s: BattleState): string | null {
     case "trapped":
       return `${name(e.unitId)} mắc cọc, mất ${e.damage} HP`;
     case "skill":
-      return e.skill === "hieu-lenh-bach-dang" ? `${name(e.unitId)} phát Hiệu lệnh Bạch Đằng: sĩ khí +5` : `${name(e.unitId)} dùng kỹ năng`;
+      switch (e.skill) {
+        case SKILL.hieuLenh:
+          return `${name(e.unitId)} phát Hiệu lệnh Bạch Đằng: sĩ khí +5`;
+        case SKILL.quayGiao:
+          return `${name(e.unitId)} dùng Quay giáo Từ Liêm`;
+        case SKILL.ghiSu:
+          return s.marked === e.unitId ? `Công của ${name(e.unitId)} được ghi vào sử sách: sĩ khí tăng thêm` : `Quân sư ghi tên ${name(s.marked ?? e.unitId)} vào sử sách`;
+        default:
+          return `${name(e.unitId)} dùng kỹ năng`;
+      }
     case "reinforce": {
       const mine = s.units.find((u) => u.id === e.unitIds[0])?.faction === "player";
       return mine ? `Quân ta thêm ${e.unitIds.length} đơn vị: ${e.unitIds.map(name).join(", ")}` : `Viện binh địch kéo tới (${e.unitIds.length} đơn vị)`;
@@ -162,10 +190,12 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
 
   const selected = mode.k === "idle" ? undefined : state.units.find((u) => u.id === mode.id);
   const reach = useMemo(() => (selected && mode.k === "selected" ? reachable(grid, setup.set, state.units, selected) : undefined), [selected, mode.k, grid, setup.set, state.units]);
-  const standPos: Pos | undefined = mode.k === "moved" || mode.k === "target" || mode.k === "forecast" ? mode.to : undefined;
+  const standPos: Pos | undefined = mode.k === "moved" || mode.k === "target" || mode.k === "forecast" || mode.k === "skill" ? mode.to : undefined;
+  const skillMode = mode.k === "skill" ? mode.skill : undefined;
 
   const targetsFrom = useCallback(
-    (u: UnitState, from: Pos) => alive(state, u.faction === "player" ? "enemy" : "player").filter((e) => shown(e) && inRange(from, e.pos, u.weapon.range)),
+    (u: UnitState, from: Pos) =>
+      alive(state, u.faction === "player" ? "enemy" : "player").filter((e) => shown(e) && inRange(from, e.pos, u.weapon.range) && !isShielded(state.units, e)),
     [state, shown],
   );
 
@@ -205,13 +235,14 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
     } else if (selected && standPos) {
       v.selectedId = selected.id;
       v.previewPos = standPos;
-      if (mode.k !== "moved") v.targetIds = new Set(targetsFrom(selected, standPos).map((t) => t.id));
+      if (skillMode) v.targetIds = new Set(skillTargets(state, selected, standPos, skillMode).map((t) => t.id));
+      else if (mode.k !== "moved") v.targetIds = new Set(targetsFrom(selected, standPos).map((t) => t.id));
     } else if (enemyReach) {
       v.moveTiles = undefined;
       v.attackTiles = new Set([...enemyReach.attack, ...enemyReach.move]);
     }
     return v;
-  }, [grid, setup.items, setup.vision, state, danger, inspect, selected, reach, standPos, mode.k, targetsFrom, enemyReach, shown]);
+  }, [grid, setup.items, setup.vision, state, danger, inspect, selected, reach, standPos, mode.k, skillMode, targetsFrom, enemyReach, shown]);
 
   const fc: Forecast | undefined = useMemo(() => {
     if (mode.k !== "forecast" || !selected) return undefined;
@@ -250,7 +281,14 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
       }
 
       const to = mode.to;
-      const canHit = who && who.faction === "enemy" && inRange(to, who.pos, me.weapon.range);
+      if (mode.k === "skill") {
+        if (who && skillTargets(state, me, to, mode.skill).some((t) => t.id === who.id)) {
+          run({ type: "act", unitId: me.id, to, action: { kind: "skill", skill: mode.skill, targetId: who.id } });
+          return setMode({ k: "idle" });
+        }
+        return setMode({ k: "moved", id: me.id, to });
+      }
+      const canHit = who && who.faction === "enemy" && inRange(to, who.pos, me.weapon.range) && !isShielded(state.units, who);
       if (mode.k === "forecast" && who && who.id === mode.targetId) {
         run({ type: "act", unitId: me.id, to, action: { kind: "attack", targetId: who.id } });
         return setMode({ k: "idle" });
@@ -263,11 +301,11 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
       }
       setMode({ k: "moved", id: me.id, to });
     },
-    [playerTurn, unitAt, mode, state.units, grid, setup.set, run],
+    [playerTurn, unitAt, mode, state, grid, setup.set, run],
   );
 
   const cancel = useCallback(() => {
-    setMode((m) => (m.k === "forecast" || m.k === "target" ? { k: "moved", id: m.id, to: m.to } : m.k === "moved" ? { k: "selected", id: m.id } : { k: "idle" }));
+    setMode((m) => (m.k === "forecast" || m.k === "target" || m.k === "skill" ? { k: "moved", id: m.id, to: m.to } : m.k === "moved" ? { k: "selected", id: m.id } : { k: "idle" }));
   }, []);
 
   useEffect(() => {
@@ -371,6 +409,13 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
                 Đánh
               </button>
             )}
+            {(["recruit", "mark"] as const)
+              .filter((k) => skillTargets(state, selected, mode.to, k).length > 0)
+              .map((k) => (
+                <button key={k} className="btn" data-testid={`skill-${k}`} onClick={() => setMode({ k: "skill", id: selected.id, to: mode.to, skill: k })}>
+                  {SKILL_BUTTON[k].label}
+                </button>
+              ))}
             <button
               className="btn"
               onClick={() => {
@@ -386,6 +431,14 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
           </div>
         )}
         {mode.k === "target" && <p className="text-sm">Chạm vào một đơn vị địch có viền đỏ để xem dự báo.</p>}
+        {mode.k === "skill" && (
+          <div className="flex flex-wrap items-center gap-2 text-sm">
+            <p className="flex-1">{SKILL_BUTTON[mode.skill].hint}</p>
+            <button className="btn-ghost" onClick={cancel}>
+              Hủy
+            </button>
+          </div>
+        )}
 
         {fc && selected && mode.k === "forecast" && (
           <ForecastPanel

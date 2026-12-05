@@ -144,3 +144,19 @@ Những chỗ spec chưa nói rõ, code đang làm như sau (đều là lựa ch
 - **Độ bền giữa các chương:** vũ khí đang cầm giữ Độ bền sau trận. Sửa ở màn chuẩn bị tốn `1` vật liệu rèn (`progress.repairCost`), về Độ bền tối đa. Vật liệu rèn và vũ khí dự phòng đến từ thưởng chương và thưởng nhiệm vụ. Vũ khí/phương tiện chương cấp sẵn (thuyền ở Bạch Đằng) không tính vào kho.
 - **Thăng cấp** giữ nguyên cấp và EXP, cộng `promotionBonus` của binh chủng mới, mở thêm loại vũ khí.
 
+
+## Ghi chú triển khai: kỹ năng riêng Phần I (M4, 05/12/2026)
+
+Mã ở `src/core/skills/skills.ts`; mọi số là số tạm. Kỹ năng bị động cộng vào công thức qua hai móc của `CombatContext`: `bonus` (cộng vào sát thương gốc, biết bên nào mở giao tranh) và `reduction` (trừ sau, cùng chỗ với Hiệu lệnh và Support).
+
+| Kỹ năng | Ai | Bản M4 làm gì | Chưa làm so với GDD |
+| --- | --- | --- | --- |
+| Giữ thành cố thủ | Dương Tam Kha (cả khi là Bình Vương phe địch) | Đứng trên ô có thẻ `fortification` (lũy, cổng, đồn, điện, tường thành) nhận ít hơn 2 sát thương. | "Không bị đẩy lùi": game chưa có cơ chế *Push*. |
+| Quân Hoan Châu | Đinh Công Trứ | Mở giao tranh từ ô `high-ground` (đồi, núi, lũy) +2 sát thương. Đầu lượt, mỗi đồng minh (không phải công trình) đứng kề ông bớt 1 Lương thảo tiêu hao. | — |
+| Càn quét mặt nước | Thủy tướng ven sông | +2 sát thương lên thuyền `boat-light` hoặc vũ khí `boat-transport`. | Tăng tốc độ cơ động; đánh bến đỗ. |
+| Che chở dòng chính | Phạm Lệnh Công | Đồng minh đứng kề ông (không gồm chính ông) không bị nhắm đánh: lệnh đánh bị từ chối, AI bỏ khỏi danh sách mục tiêu nhưng vẫn áp sát. Hiệu lực liên tục khi còn đứng kề, không giới hạn 1 lượt. | Giảm sụt Sĩ khí khi rút qua núi, động. |
+| Dòng đích trưởng | Ngô Xương Ngập | Đồng minh đứng kề nhận ít hơn 1 sát thương (thay cho "+Def", cùng tác dụng). | Không chịu phạt Sĩ khí khi rút lui. |
+| Quay giáo Từ Liêm | Ngô Xương Văn | Lệnh "Chiêu dụ", một lần mỗi trận, khi Sĩ khí ta từ 60: một địch đứng kề (không phải boss, nhân vật được bảo vệ, công trình hay đơn vị bị động) sang phe ta, đã hành động lượt này, `transient` (không vào đội sau trận). Cộng bộ đếm `quay-giao-tu-liem`. | — |
+| Ghi vào sử sách | Quân sư | Lệnh một lần mỗi trận: ghi tên một đồng minh khác. Nếu người đó hạ boss, phe ta nhận thêm một lần Sĩ khí "hạ chỉ huy" (+10) và cộng bộ đếm `ghi-vao-su-sach`. | Khi "hoàn thành mục tiêu"; mở mục mới trong Sơn Hà Lục. |
+
+Lệnh kỹ năng là `{ kind: "skill", skill: "recruit" | "mark", targetId }` trong `act`; số lần đã dùng lưu ở bộ đếm `used:<id kỹ năng>`, người được ghi tên ở `BattleState.marked`.

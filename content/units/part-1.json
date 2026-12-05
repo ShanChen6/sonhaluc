@@ -34,6 +34,13 @@
         "spd": 45,
         "lck": 55,
         "mov": 0
+      },
+      "skills": [
+        "ghi-vao-su-sach"
+      ],
+      "personalSkill": {
+        "name": "Ghi vào sử sách",
+        "text": "Một lần mỗi trận, ghi tên một đồng minh khác. Nếu người đó hạ chỉ huy địch, Sĩ khí phe ta tăng thêm 10."
       }
     },
     {
@@ -128,7 +135,14 @@
         6,
         7,
         8
-      ]
+      ],
+      "skills": [
+        "giu-thanh-co-thu"
+      ],
+      "personalSkill": {
+        "name": "Giữ thành cố thủ",
+        "text": "Đứng trên ô công sự (lũy, cổng, đồn, điện) nhận ít hơn 2 sát thương."
+      }
     },
     {
       "id": "dinh-cong-tru",
@@ -171,7 +185,14 @@
         6,
         7,
         8
-      ]
+      ],
+      "skills": [
+        "quan-hoan-chau"
+      ],
+      "personalSkill": {
+        "name": "Quân Hoan Châu",
+        "text": "Mở giao tranh từ ô cao (đồi, núi, lũy) gây thêm 2 sát thương. Mỗi đồng minh đứng kề giảm 1 Lương thảo tiêu hao mỗi lượt."
+      }
     },
     {
       "id": "thuy-tuong-ven-song",
@@ -204,6 +225,13 @@
         "spd": 55,
         "lck": 30,
         "mov": 0
+      },
+      "skills": [
+        "can-quet-mat-nuoc"
+      ],
+      "personalSkill": {
+        "name": "Càn quét mặt nước",
+        "text": "Gây thêm 2 sát thương lên thuyền nhẹ và thuyền vận tải."
       }
     },
     {
@@ -262,7 +290,7 @@
       "level": 4,
       "personalSkill": {
         "name": "Dòng đích trưởng",
-        "text": "Đồng minh đứng kề tăng Thủ; bản thân không chịu phạt Sĩ khí khi rút lui. (Chưa có hiệu lực trong bản M4.)"
+        "text": "Đồng minh đứng kề nhận ít hơn 1 sát thương."
       },
       "stats": {
         "hp": 24,
@@ -283,7 +311,10 @@
         "spd": 40,
         "lck": 45,
         "mov": 0
-      }
+      },
+      "skills": [
+        "dong-dich-truong"
+      ]
     },
     {
       "id": "ngo-xuong-van",
@@ -306,7 +337,7 @@
       "level": 6,
       "personalSkill": {
         "name": "Quay giáo Từ Liêm",
-        "text": "Chiêu dụ một đơn vị địch không phải boss đứng kề nếu Sĩ khí ta từ 60. (Chưa có hiệu lực trong bản M4.)"
+        "text": "Một lần mỗi trận, khi Sĩ khí ta từ 60: chiêu dụ một đơn vị địch thường đứng kề. Đơn vị đó theo phe ta đến hết trận."
       },
       "stats": {
         "hp": 27,
@@ -327,7 +358,10 @@
         "spd": 45,
         "lck": 40,
         "mov": 0
-      }
+      },
+      "skills": [
+        "quay-giao-tu-liem"
+      ]
     },
     {
       "id": "pham-lenh-cong",
@@ -349,7 +383,7 @@
       "level": 5,
       "personalSkill": {
         "name": "Che chở dòng chính",
-        "text": "Đồng minh đứng kề được ẩn khỏi tầm nhắm của địch 1 lượt; giảm sụt Sĩ khí khi rút qua núi, động. (Chưa có hiệu lực trong bản M4.)"
+        "text": "Đồng minh đứng kề không bị địch nhắm đánh."
       },
       "stats": {
         "hp": 26,
@@ -370,7 +404,10 @@
         "spd": 35,
         "lck": 40,
         "mov": 0
-      }
+      },
+      "skills": [
+        "che-cho-dong-chinh"
+      ]
     },
     {
       "id": "duong-cat-loi",

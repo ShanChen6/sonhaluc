@@ -551,6 +551,13 @@
         "spd": 5,
         "lck": 4,
         "mov": 4
+      },
+      "skills": [
+        "giu-thanh-co-thu"
+      ],
+      "personalSkill": {
+        "name": "Giữ thành cố thủ",
+        "text": "Đứng trên ô công sự (lũy, cổng, đồn, điện) nhận ít hơn 2 sát thương."
       }
     },
     {

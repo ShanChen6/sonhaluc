@@ -7,6 +7,7 @@ import { posKey, terrainAt, unKey, type Pos } from "../grid/grid";
 import { attackTiles, distanceField, inRange, reachable } from "../grid/pathfinding";
 import { createRng } from "../rng";
 import { alive, boardOf, combatContext, type BattleSetup, type BattleState, type Command } from "../turn/battle";
+import { isShielded } from "../skills/skills";
 import type { UnitState } from "../types";
 
 interface Candidate {
@@ -39,7 +40,7 @@ function threatAt(ctx: CombatContext, s: BattleState, me: UnitState, threats: Ma
   let total = 0;
   for (const p of alive(s, "player")) {
     if (!threats.get(p.id)?.has(k)) continue;
-    const st = strikeStats(ctx, { unit: p, pos: p.pos }, { unit: me, pos: tile });
+    const st = strikeStats(ctx, { unit: p, pos: p.pos }, { unit: me, pos: tile }, p.durability, true);
     total += (Math.min(me.hp, st.damage) * st.hit) / 100;
   }
   return total;
@@ -74,12 +75,14 @@ function candidatesFor(setup: BattleSetup, s: BattleState, me: UnitState, threat
   // Đánh phá: nhắm công trình phe ta (làng, tháp, cụm cọc) nếu còn; hết thì xông vào như `charge`.
   const structures = alive(s, "player").filter((u) => u.structure);
   const foes = behavior === "raid" && structures.length > 0 ? structures : alive(s, "player");
+  // Đơn vị được Phạm Lệnh Công che không bị nhắm tới (vẫn dùng làm đích khi áp sát).
+  const targets = foes.filter((u) => !isShielded(s.units, u));
 
   const out: Candidate[] = [];
   for (const to of stands) {
     const risk = threatAt(ctx, s, me, threats, to);
     const terrain = terrainScore(setup, s, to);
-    for (const t of foes) {
+    for (const t of targets) {
       if (!inRange(to, t.pos, me.weapon.range)) continue;
       const fc = forecast(ctx, me, to, t);
       if (!fc.attacker.canStrike) continue;

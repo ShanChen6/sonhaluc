@@ -62,6 +62,23 @@ async function seedCleared(page: Page, name: string, n: number, difficulty = "no
   await page.getByRole("button", { name: `Tiếp tục (${name})` }).click();
 }
 
+test("Ch.1: quân sư dùng Ghi vào sử sách lên Ngô Quyền, kỹ năng chỉ dùng một lần", async ({ page }) => {
+  await newGame(page, "An");
+  await page.getByRole("button", { name: /Chương 1:/ }).click();
+  await skipToBattle(page);
+  const tap = await tapper(page, 16, 10);
+  await tap(1, 9);
+  await tap(1, 9);
+  await page.getByTestId("skill-mark").click();
+  await expect(page.getByText("Chạm vào một đồng minh")).toBeVisible();
+  await tap(3, 9);
+  await expect(page.getByTestId("log")).toContainText("Quân sư ghi tên Ngô Quyền vào sử sách");
+  await tap(2, 9);
+  await tap(2, 9);
+  await expect(page.getByRole("button", { name: "Chờ" })).toBeVisible();
+  await expect(page.getByTestId("skill-mark")).toHaveCount(0);
+});
+
 test("chương mở lần lượt: chơi mới chỉ mở Chương 1", async ({ page }) => {
   await newGame(page, "An");
   await expect(page.getByTestId("chapter-p1-ch01")).toBeEnabled();

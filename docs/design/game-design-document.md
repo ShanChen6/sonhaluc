@@ -136,6 +136,8 @@ Mỗi chương được đặc tả theo 6 trường thông tin thống nhất:
 * **Thủy tướng ven sông** *(Flanker — Thuyền chiến cơ động)* *(nhân vật không định danh, không có Support)*: **Càn quét mặt nước** — Tăng tốc độ cơ động và sát thương đánh tạt sườn thuyền nhẹ/bến đỗ.
 * **Nghĩa binh Ái Châu** *(Support / Flanker — nhân vật không định danh, không có Support)*: Lính thường, dùng để xoay tua.
 
+> Ghi chú triển khai (M4): bản chơi thử đã cho các kỹ năng trên có tác dụng trong trận với số tạm; vài vế chưa làm (đẩy lùi, tốc độ cơ động, Sĩ khí khi rút lui). Chi tiết ở `docs/implementation/combat-spec.md`.
+
 *Đối thủ và boss*
 
 * **Kiều Công Tiễn** *(Boss Chương 4)*: Nha tướng đã giết Dương Đình Nghệ (937) để đoạt chức, cầu viện Nam Hán; cố thủ Đại La.

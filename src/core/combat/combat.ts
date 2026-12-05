@@ -16,6 +16,8 @@ export interface CombatContext {
   reduction?: (attacker: UnitState, defender: UnitState, defenderPos: Pos) => number;
   /** Hiệu ứng Support của đơn vị khi đứng ở `pos` (Hit, Avoid, Crit, giảm sát thương nhận). */
   support?: (unit: UnitState, pos: Pos) => SupportBonus;
+  /** Sát thương cộng thêm do kỹ năng; `initiating` = bên mở giao tranh. */
+  bonus?: (me: UnitState, myPos: Pos, foe: UnitState, initiating: boolean) => number;
 }
 
 export function triangleClassOf(u: UnitState): TriangleClass | null {
@@ -81,7 +83,7 @@ export interface StrikeStats {
 }
 
 /** Chỉ số một chiều: `me` đánh `foe`. */
-export function strikeStats(ctx: CombatContext, me: Side, foe: Side, durability = me.unit.durability): StrikeStats {
+export function strikeStats(ctx: CombatContext, me: Side, foe: Side, durability = me.unit.durability, initiating = false): StrikeStats {
   const { set, grid } = ctx;
   const r = set.rules;
   const w = me.unit.weapon;
@@ -102,7 +104,8 @@ export function strikeStats(ctx: CombatContext, me: Side, foe: Side, durability 
   const def = Math.max(0, foe.unit.stats.def - foePenalty);
   const terrainBonus = myTile.tags.includes("high-ground") && (w.type === "bow" || w.type === "crossbow") ? 1 : 0;
 
-  const baseDmg = Math.max(0, atk + might + terrainBonus + tri * r.triangle.damage - (def + foeTile.defBonus));
+  const skill = ctx.bonus?.(me.unit, me.pos, foe.unit, initiating) ?? 0;
+  const baseDmg = Math.max(0, atk + might + terrainBonus + skill + tri * r.triangle.damage - (def + foeTile.defBonus));
   const effective = w.effectiveAgainst?.some((e) =>
     e === "fortification" ? foeTile.tags.includes("fortification") : e === "cavalry" ? foe.unit.moveType === "cavalry" : foe.unit.moveType === "boat-heavy",
   );
@@ -146,7 +149,7 @@ export interface Forecast {
 export function forecast(ctx: CombatContext, attacker: UnitState, from: Pos, defender: UnitState): Forecast {
   const a: Side = { unit: attacker, pos: from };
   const d: Side = { unit: defender, pos: defender.pos };
-  const atk = strikeStats(ctx, a, d);
+  const atk = strikeStats(ctx, a, d, attacker.durability, true);
   const def = strikeStats(ctx, d, a);
   // Cung/nỏ ở ô hẹp bị áp sát thì không phản đòn; công trình bị động không bao giờ phản đòn.
   const dTile = terrainAt(ctx.grid, ctx.set, defender.pos[0], defender.pos[1]);
@@ -197,7 +200,7 @@ export function resolveCombat(ctx: CombatContext, attacker: UnitState, from: Pos
     const meSide = who === "attacker" ? a : d;
     const foeSide = who === "attacker" ? d : a;
     const dur = who === "attacker" ? aDur : dDur;
-    const s = strikeStats(ctx, meSide, foeSide, dur);
+    const s = strikeStats(ctx, meSide, foeSide, dur, who === "attacker");
     const cost = meSide.unit.weapon.durabilityCostPerUse;
     const hit = rng.roll(s.hit);
     const crit = hit && rng.roll(s.crit);
