@@ -72,6 +72,7 @@ export default function GameFlow() {
   const [save, setSave] = useState<SaveData | null>(null);
   const [screen, setScreen] = useState<Screen>({ k: "loading" });
   const [deploy, setDeploy] = useState<Record<string, string>>({});
+  const [expHeir, setExpHeir] = useState<string | undefined>(undefined);
   const [part, setPart] = useState(1);
 
   useEffect(() => {
@@ -95,6 +96,7 @@ export default function GameFlow() {
 
   const startChapter = (id: string) => {
     setDeploy({});
+    setExpHeir(undefined);
     const pre = chapter(id).dialogues.pre;
     setScreen(pre && sceneById(pre) ? { k: "pre", id } : { k: "prep", id });
   };
@@ -227,9 +229,13 @@ export default function GameFlow() {
           ],
         };
       });
+      const heir = players.some((u) => u.id === expHeir) ? expHeir! : (players.find((u) => u.isProtected && !u.isAvatar) ?? players[0])?.id;
       return (
         <Prep
           title={shortTitle(screen.id)}
+          expHeir={heir}
+          heirOptions={players.map((u) => ({ id: u.id, label: u.name }))}
+          onExpHeir={setExpHeir}
           difficulty={difficulty}
           roster={rows}
           slots={slots.filter((sl) => sl.options.length > 1)}
@@ -258,7 +264,10 @@ export default function GameFlow() {
             setProgress(equip(pr, id, index, pr.roster[id]!.weapon!));
           }}
           onDeploy={(slotId, unitId) => setDeploy((d) => (unitId === slotId ? Object.fromEntries(Object.entries(d).filter(([k]) => k !== slotId)) : { ...d, [slotId]: unitId }))}
-          onStart={() => setScreen({ k: "battle", id: screen.id })}
+          onStart={() => {
+            setExpHeir(heir);
+            setScreen({ k: "battle", id: screen.id });
+          }}
           onBack={() => setScreen({ k: "chapters" })}
         />
       );
@@ -271,6 +280,7 @@ export default function GameFlow() {
           save={save!}
           difficulty={difficulty}
           deploy={deploy}
+          expHeir={expHeir}
           onExit={() => setScreen({ k: "chapters" })}
           onFinish={(r, report) => {
             if (r.outcome !== "victory" || !report) return;
@@ -301,6 +311,7 @@ function ChapterBattle({
   save,
   difficulty,
   deploy,
+  expHeir,
   onFinish,
   onExit,
 }: {
@@ -308,11 +319,12 @@ function ChapterBattle({
   save: SaveData;
   difficulty: Difficulty;
   deploy: Record<string, string>;
+  expHeir?: string;
   onFinish: (r: BattleResult, report?: VictoryReport) => void;
   onExit: () => void;
 }) {
   // Nạp một lần khi vào trận; tiến trình đổi sau khi thắng không làm dựng lại trận đang mở.
-  const [loaded] = useState(() => loadChapter(id, { playerName: save.playerName, progress: save.progress, difficulty, deploy }));
+  const [loaded] = useState(() => loadChapter(id, { playerName: save.playerName, progress: save.progress, difficulty, deploy, expHeir }));
   const startProgress = useMemo(() => save.progress, [loaded]); // eslint-disable-line react-hooks/exhaustive-deps
   return (
     <BattleScreen

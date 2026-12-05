@@ -5,7 +5,7 @@ import { forecast } from "../../../src/core/combat/combat";
 import { gridFromRows } from "../../../src/core/grid/grid";
 import { heirloomStat, inheritHeirloom, emptyProgress, withHeirlooms } from "../../../src/core/progress/campaign";
 import { SKILL } from "../../../src/core/skills/skills";
-import { alive, applyCommand, combatContext, createBattle, evaluateOutcome, unitById, visibleEnemies, type BattleSetup } from "../../../src/core/turn/battle";
+import { alive, applyCommand, combatContext, createBattle, evaluateOutcome, unitById, visibleEnemies, type BattleSetup, type Command } from "../../../src/core/turn/battle";
 import { evaluate } from "../../../src/core/objectives/objectives";
 import type { ScriptEvent } from "../../../src/core/turn/script";
 import { RULESET } from "../../../src/data/rules";
@@ -76,6 +76,19 @@ describe("cơ chế mới Phần II", () => {
     const r = applyCommand(setup, s0, { type: "act", unitId: "a", to: [0, 1], action: { kind: "attack", targetId: "e" } });
     assert.equal(unitById(r.state, "a").durability, unitById(s0, "a").durability);
     assert.equal(unitById(r.state, "e").durability, unitById(s0, "e").durability);
+  });
+
+  it("EXP phụ: EXP của quân đồng hành chuyển cho người nhận đã chọn", () => {
+    const units = () => [mkUnit("khach", "player", [0, 0], { ...killer, transient: true, level: 1, exp: 0 }), mkUnit("chu", "player", [4, 4], { level: 1, exp: 0 }), mkUnit("e", "enemy", [1, 1], frail), mkUnit("e2", "enemy", [3, 0], { behavior: "hold" })];
+    const cmd: Command = { type: "act", unitId: "khach", to: [0, 1], action: { kind: "attack", targetId: "e" } };
+    const withHeir = open({ expHeir: "chu" });
+    const r = applyCommand(withHeir, battle(withHeir, units()), cmd);
+    assert.ok((unitById(r.state, "chu").exp ?? 0) > 0);
+    assert.equal(unitById(r.state, "khach").exp ?? 0, 0);
+    assert.ok(r.events.some((e) => e.type === "exp" && e.unitId === "chu" && e.from === "khach"));
+    const plain = open();
+    const r2 = applyCommand(plain, battle(plain, units()), cmd);
+    assert.equal(unitById(r2.state, "chu").exp ?? 0, 0);
   });
 
   it("diễn tập: người cần bảo vệ rời sân không làm thua trận", () => {

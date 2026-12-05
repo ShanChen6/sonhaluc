@@ -46,6 +46,8 @@ export interface BattleSetup {
   practice?: boolean;
   /** Hỏa công: cung nỏ đốt thuyền, lửa lan sang thuyền kề theo chiều gió (đổi theo lượt). */
   fire?: FireRule;
+  /** Người nhận EXP phụ: EXP mà quân đồng hành (`transient`, không ở lại đội hình) kiếm được trong trận chuyển cho đơn vị này. */
+  expHeir?: string;
 }
 
 export type Wind = "n" | "s" | "e" | "w";
@@ -133,7 +135,7 @@ export type BattleEvent =
   | { type: "fire"; unitId: string; burned: string[]; wind: Wind }
   | { type: "reinforce"; unitIds: string[] }
   | { type: "item"; unitId: string; itemId: string }
-  | { type: "exp"; unitId: string; amount: number; levelUps: StatGains[] }
+  | { type: "exp"; unitId: string; amount: number; levelUps: StatGains[]; /** Có khi là EXP phụ chuyển từ quân đồng hành. */ from?: string }
   | { type: "outcome"; outcome: Outcome };
 
 export class CommandError extends Error {}
@@ -824,10 +826,13 @@ export function applyCommand(setup: BattleSetup, prev: BattleState, cmd: Command
         if (me.faction !== "player" || me.hp <= 0 || me.surrendered) continue;
         const hit = result.strikes.some((st) => st.by === by && st.hit);
         const amount = combatExp(setup.set.rules, me, foe, { hit, killed: downed.has(foe.id) });
-        const r = gainExp(setup.set.rules, me, amount, rng);
+        // Quân đồng hành không ở lại đội hình: EXP chuyển cho người nhận EXP phụ đã chọn ở màn chuẩn bị.
+        const heir = me.transient && setup.expHeir ? s.units.find((x) => x.id === setup.expHeir && x.faction === "player" && !x.transient && x.hp > 0 && !x.gone) : undefined;
+        const who = heir ?? me;
+        const r = gainExp(setup.set.rules, who, amount, rng);
         s.rngState = rng.state();
-        Object.assign(me, { level: r.unit.level, exp: r.unit.exp, stats: r.unit.stats, hp: r.unit.hp });
-        events.push({ type: "exp", unitId: me.id, amount, levelUps: r.levelUps });
+        Object.assign(who, { level: r.unit.level, exp: r.unit.exp, stats: r.unit.stats, hp: r.unit.hp });
+        events.push({ type: "exp", unitId: who.id, amount, levelUps: r.levelUps, ...(heir ? { from: me.id } : {}) });
       }
     }
   }

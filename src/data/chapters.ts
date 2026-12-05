@@ -194,6 +194,8 @@ export interface LoadOptions {
   difficulty?: Difficulty;
   /** Đổi quân ở màn chuẩn bị: id ô đặt quân (không bắt buộc) → id đơn vị trong đội hình đã lưu. */
   deploy?: Record<string, string>;
+  /** Người nhận EXP phụ từ quân đồng hành (id đơn vị phe ta). */
+  expHeir?: string;
 }
 
 /** Ô đặt quân phe ta mà người chơi được đổi người. */
@@ -252,6 +254,7 @@ export function loadChapter(id: string, opts: LoadOptions = {}): LoadedChapter {
     ...(def.vision ? { vision: def.vision } : {}),
     ...(def.practice ? { practice: true } : {}),
     ...(def.fire ? { fire: def.fire } : {}),
+    ...(opts.expHeir ? { expHeir: opts.expHeir } : {}),
   };
   const placements = def.player.map((p) => {
     const key = opts.deploy?.[p.id];

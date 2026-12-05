@@ -183,3 +183,7 @@ Lệnh *Hỏa công* là `{ kind: "skill", skill: "fire", targetId }`. Thuyền 
 
 - Chọn một quân phe ta thì bảng lệnh hiện ngay cho chỗ đang đứng (Đánh nếu có địch trong tầm, kỹ năng, Chờ). Địch đánh được từ chỗ đứng có viền đỏ; chạm vào là xem dự báo. Chạm ô xanh vẫn đi như cũ.
 - Nghề khởi đầu của quân sư là binh chủng có khối `avatar { start, weaponId, text }` trong `content/classes/part-1.json`. Lựa chọn lưu ở `Progress.avatarClass` theo phần; khi quân sư đời ấy chưa có trong đội hình, `loadChapter` cộng `start` vào chỉ số gốc và đổi vũ khí. Binh chủng hiện tại tra bằng `classIdOf`.
+
+## Ghi chú triển khai: EXP phụ (05/12/2026)
+
+Ở màn chuẩn bị, người chơi chọn một đơn vị trong đội hình làm người nhận EXP phụ (mặc định là chủ tướng). Trong trận, EXP mà quân đồng hành (`transient`: sứ giả, quân chiêu dụ, quân phục binh… không ở lại đội hình) kiếm được sẽ cộng cho người ấy (`BattleSetup.expHeir`); nhật ký ghi "EXP (phụ, từ …)". Người nhận đã gục hoặc rời trận thì quân đồng hành tự giữ EXP như cũ.

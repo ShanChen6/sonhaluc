@@ -163,7 +163,7 @@ function describe(e: BattleEvent, s: BattleState): string | null {
         return parts.length ? parts.join(", ") : "không tăng chỉ số";
       });
       const lv = s.units.find((u) => u.id === e.unitId)?.level ?? 1;
-      return `${name(e.unitId)} +${e.amount} EXP${ups.length ? ` · lên cấp ${lv} (${ups.join("; ")})` : ""}`;
+      return `${name(e.unitId)} +${e.amount} EXP${e.from ? ` (phụ, từ ${name(e.from)})` : ""}${ups.length ? ` · lên cấp ${lv} (${ups.join("; ")})` : ""}`;
     }
     case "outcome":
       return e.outcome === "victory" ? "Thắng trận" : e.outcome === "defeat" ? "Thua trận" : null;

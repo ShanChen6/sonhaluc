@@ -182,10 +182,17 @@ export function Prep({
   onRepair,
   onEquip,
   onDeploy,
+  expHeir,
+  heirOptions,
+  onExpHeir,
   onStart,
   onBack,
 }: {
   title: string;
+  /** Người nhận EXP phụ từ quân đồng hành. */
+  expHeir?: string;
+  heirOptions: { id: string; label: string }[];
+  onExpHeir: (id: string) => void;
   difficulty: Difficulty;
   roster: RosterRow[];
   slots: SlotRow[];
@@ -290,6 +297,21 @@ export function Prep({
           ))}
         </ul>
       </section>
+      {heirOptions.length > 0 && (
+        <section aria-labelledby="exp-phu" className="flex flex-col gap-2">
+          <h2 id="exp-phu" className="text-xl font-semibold">
+            Nhận EXP phụ
+          </h2>
+          <p className="text-sm text-dam">Quân đồng hành chỉ đi cùng một trận (sứ giả, quân chiêu dụ, quân phục binh…) không giữ EXP. EXP chúng kiếm được trong trận chuyển cho người bạn chọn.</p>
+          <select aria-label="Người nhận EXP phụ" className="min-h-11 rounded border border-dam/50 bg-white/60 px-2" value={expHeir} onChange={(e) => onExpHeir(e.target.value)}>
+            {heirOptions.map((o) => (
+              <option key={o.id} value={o.id}>
+                {o.label}
+              </option>
+            ))}
+          </select>
+        </section>
+      )}
       <SupportList pairIds={pairIds} progress={progress} available={available} playerName={playerName} onView={onView} />
       <div className="flex flex-wrap gap-2">
         <button className="btn" onClick={onStart} autoFocus>
