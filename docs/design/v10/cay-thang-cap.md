@@ -3,6 +3,8 @@
 **Thể loại:** Tactical RPG (Phong cách Fire Emblem)  
 **Tài liệu bổ sung:** Chi tiết hóa hệ thống binh chủng, nhánh thăng cấp (Class Promotion), vũ khí sử dụng, kỹ năng đặc trưng và định hướng phát triển cho hơn 60 danh tướng qua 10 triều đại.
 
+> ✎ **Ghi chú 05/12/2026:** danh sách phần và nhân vật ở mục 3 lệch với [gdd-10-phan.md](gdd-10-phan.md); **GDD 10 phần là chuẩn** cho phần, chương và nhân vật. Mục 1, 2, 4 (quy tắc, cây nhánh, kỹ năng) dùng chung. Bảng mục 3 chỉ dùng cho binh chủng của nhân vật có trong GDD; các dòng trái lịch sử (Đỗ Cảnh Thạc làm quân sư của Ngô Quyền, Kiều Công Hãn ở Phần 1) không dùng.
+
 ---
 
 ## 1. QUY TẮC THĂNG CẤP & CƠ CHẾ CHUNG

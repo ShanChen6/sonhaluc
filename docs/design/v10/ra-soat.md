@@ -1,6 +1,6 @@
 # Rà soát tài liệu thiết kế 10 phần
 
-> Trạng thái: **bản nháp** (05/12/2026). Shan gửi hai tài liệu thay thế: [gdd-10-phan.md](gdd-10-phan.md) (10 phần, 109 chương + 1 ngoại truyện) và [cay-thang-cap.md](cay-thang-cap.md) (cây thăng cấp hai nhánh, bậc 3). File này ghi những chỗ cần chốt trước khi chuyển nội dung vào `content/` và code. Mục nào ghi *cần đối chiếu* là chưa kiểm lại với Toàn thư.
+> Trạng thái: **đã chốt** (05/12/2026): Shan chọn giữ khung, sửa chỗ sai thời, ghi nhãn truyền thuyết; các chỗ sửa đánh dấu ✎ trong [gdd-10-phan.md](gdd-10-phan.md). Shan gửi hai tài liệu thay thế: [gdd-10-phan.md](gdd-10-phan.md) (10 phần, 109 chương + 1 ngoại truyện) và [cay-thang-cap.md](cay-thang-cap.md) (cây thăng cấp hai nhánh, bậc 3). File này ghi những chỗ cần chốt trước khi chuyển nội dung vào `content/` và code. Mục nào ghi *cần đối chiếu* là chưa kiểm lại với Toàn thư.
 
 ## 1. Hai tài liệu lệch nhau về danh sách phần
 
