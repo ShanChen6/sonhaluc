@@ -6,6 +6,7 @@ Ngày theo giờ Việt Nam (UTC+7).
 
 | Ngày | Quyết định | Chi tiết |
 | :--- | :--- | :--- |
+| 05/12/2026 | **Thiết kế 10 phần thay thế** (Shan gửi): 10 phần, 109 chương + 1 ngoại truyện, cây thăng cấp hai nhánh và bậc 3. Thay cấu trúc 8 phần; chỗ lệch lịch sử và lệch giữa hai tài liệu chờ chốt | [v10/ra-soat.md](../design/v10/ra-soat.md) |
 | 05/12/2026 | **Tách Phần III Lê Hoàn trong code**: Chương 6–12 cũ của Phần II thành `p3-ch01`…`p3-ch07`; bản lưu cũ tự đổi id chương đã thắng. Bỏ đơn vị quân sư, nghề khởi đầu, báu vật gia truyền và kỹ năng *Ghi vào sử sách*. Ba hội thoại Support cũ của Đinh Tiên Hoàng sau năm 968 thành cảnh chương Phần III. Các phần sau đổi số (Lý IV … Tây Sơn VIII) | [data-model.md](data-model.md#bổ-sung-khi-tách-phần-iii) |
 | 05/12/2026 | **Không có màn chọn nhân vật chính**: các phần chơi lần lượt, lối chơi xoay quanh nhân vật chính và vài nhân vật phụ. Màn chuẩn bị cho chọn **người nhận EXP phụ**: EXP của quân đồng hành trong trận chuyển cho người ấy | [combat-spec.md](combat-spec.md) |
 | 05/12/2026 | **Nhân vật chính là người lịch sử**, mỗi phần theo một người (Ngô Quyền, Đinh Bộ Lĩnh, Lê Hoàn…). **Bỏ hẳn quân sư hư cấu**; lời ghi chú lịch sử thành chú thích của game. Phần Đinh Bộ Lĩnh dừng ở việc lên ngôi (968), Lê Hoàn tách thành phần riêng; thời Trần cân nhắc chia nhỏ. Thay quyết định 04/12 về quân sư và quyết định chọn nghề cho quân sư cùng ngày. Cấu trúc phần chi tiết còn mở (câu 10) | GDD mục 1 và 4.0 (cần viết lại) |

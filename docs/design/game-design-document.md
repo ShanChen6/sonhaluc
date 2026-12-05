@@ -4,6 +4,8 @@
 
 **Cấu trúc tổng thể:** Mỗi phần xoay quanh **một nhân vật chính có thật trong lịch sử** và vài nhân vật phụ, chơi lần lượt theo thời gian (Shan chốt 05/12/2026). Số chương mỗi phần **linh hoạt**, theo số trận sử có chép, không ép đủ 12. Game tích hợp hệ thống nhiệm vụ 4 tầng, cơ chế khắc chế binh chủng/thủy quân, địa hình & thời tiết, **Sĩ khí**, **Lương thảo**, **Độ bền vũ khí**, hệ thống lên cấp/thăng cấp binh chủng, **Support**, và **xoay tua nhân vật cùng chức năng**.
 
+> **Sắp được thay (05/12/2026 chiều):** Shan đã gửi tài liệu thiết kế 10 phần thay thế, xem [v10/gdd-10-phan.md](v10/gdd-10-phan.md), [v10/cay-thang-cap.md](v10/cay-thang-cap.md) và bản rà soát [v10/ra-soat.md](v10/ra-soat.md). Phần, chương và nhân vật dưới đây sẽ viết lại theo tài liệu mới sau khi chốt các mục trong bản rà soát; công thức chiến đấu và tài nguyên (mục 2, 3) giữ tới khi có thay đổi.
+>
 > **Đang chuyển cấu trúc (05/12/2026):** Phần I–III đã viết lại theo nhân vật chính. Từ Phần IV trở đi nội dung vẫn là bản cũ (còn nhắc *quân sư*, còn 12 chương); sẽ viết lại khi chốt cách chia thời Trần (câu hỏi mở số 10). Các tài liệu khác trong `docs/design/` (kịch bản Support, ghi chú lịch sử) vẫn dùng số phần cũ: Phần III cũ = Phần IV mới (Lý), IV cũ = V (Trần), V cũ = VI (Hồ), VI cũ = VII (Lam Sơn), VII cũ = VIII (Tây Sơn).
 
 ## 1. Kiến trúc tổng thể các phần

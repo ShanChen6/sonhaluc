@@ -1,0 +1,69 @@
+# Rà soát tài liệu thiết kế 10 phần
+
+> Trạng thái: **bản nháp** (05/12/2026). Shan gửi hai tài liệu thay thế: [gdd-10-phan.md](gdd-10-phan.md) (10 phần, 109 chương + 1 ngoại truyện) và [cay-thang-cap.md](cay-thang-cap.md) (cây thăng cấp hai nhánh, bậc 3). File này ghi những chỗ cần chốt trước khi chuyển nội dung vào `content/` và code. Mục nào ghi *cần đối chiếu* là chưa kiểm lại với Toàn thư.
+
+## 1. Hai tài liệu lệch nhau về danh sách phần
+
+| Phần | `gdd-10-phan.md` | `cay-thang-cap.md` |
+| :--- | :--- | :--- |
+| 4 | Lý Công Uẩn | Lý Thường Kiệt |
+| 5 | Lý Thường Kiệt | Trần Quốc Tuấn |
+| 6 | Trần Hưng Đạo | Hồ Quý Ly |
+| 7 | Trần Khát Chân | Lê Lợi & Nguyễn Trãi |
+| 8 | Lê Lợi & Nguyễn Trãi | Mạc Đăng Dung, Nguyễn Kim, Trịnh Kiểm |
+| 9 | Đào Duy Từ | Nguyễn Hoàng, Nguyễn Hữu Cảnh |
+| 10 | Quang Trung | Quang Trung |
+
+Nhân vật cũng lệch: ví dụ Phần 1 của cây thăng cấp có Đỗ Cảnh Thạc (quân sư) và Kiều Công Hãn, còn GDD có Đinh Công Trứ, Dương Như Ngọc, Nguyễn Tất Tố. **Cách hiểu đang dùng:** GDD 10 phần quyết định phần, chương và đội hình; bảng nhân vật của cây thăng cấp chỉ dùng cho binh chủng của nhân vật có mặt trong GDD. Hệ thống nhánh và bậc (mục 1, 2, 4 của cây thăng cấp) dùng chung.
+
+## 2. Chỗ lệch với lịch sử (quy tắc hiện hành: nhân vật lịch sử đúng thời, đúng phe, đúng trận; truyền thuyết thì ghi rõ)
+
+| Phần, chương | Trong tài liệu | Ghi chép hoặc vấn đề | Đề xuất |
+| :--- | :--- | :--- | :--- |
+| P1 Ch.3 | Ngô Quyền giải phóng Đại La năm 931, hạ Lý Tiến | Năm 931 là Dương Đình Nghệ đuổi Lý Tiến; Ngô Quyền là nha tướng dưới quyền | Giữ trận, ghi Dương Đình Nghệ cầm quân, Ngô Quyền là tướng dưới quyền |
+| P1 | Kiều Công Hãn là xạ thủ của Ngô Quyền | Kiều Công Hãn là một trong mười hai sứ quân (thập niên 960); không có ghi chép theo Ngô Quyền năm 938 | Thay bằng nhân vật không định danh, hoặc ghi rõ là hư cấu |
+| P1 | Dương Như Ngọc (mưu sĩ, y sư) | Vợ Ngô Quyền, con Dương Đình Nghệ: tên và vai ra trận theo truyền thống, Toàn thư chỉ chép là con gái Dương Đình Nghệ (*cần đối chiếu*) | Giữ, ghi là truyền thuyết |
+| P1 | Nguyễn Tất Tố, đô đốc thủy quân | Tên theo thần tích, truyền thống địa phương, Toàn thư không chép (*cần đối chiếu*) | Giữ, ghi là truyền thuyết |
+| P1 Ch.4 | Thu phục 3 tù trưởng ở Ái Châu | Không có ghi chép | Giữ là hư cấu, tù trưởng không định danh |
+| P1 Ch.5 | Lấy mật thư của Kiều Công Tiễn | Không có ghi chép | Giữ là hư cấu |
+| P2 Ch.2 | Người chú tên Đinh Thúc Dự | Toàn thư không chép tên người chú; tên theo truyền thống | Giữ, ghi là truyền thống dân gian |
+| P2 Ch.9–11 | Phần 2 kéo tới năm 979 (thành Hoa Lư, Đỗ Thích) | Ngược quyết định ngày 05/12 "phần Đinh Bộ Lĩnh dừng ở lên ngôi" | Shan xác nhận lại (tài liệu mới thay quyết định cũ) |
+| P2 Ch.11 | Đinh Điền, Lưu Cơ bắt Đỗ Thích | Toàn thư chép Nguyễn Bặc bắt Đỗ Thích; Lưu Cơ có mặt là suy diễn | Giữ Nguyễn Bặc là người bắt |
+| P3 | Hồng Hiến làm quốc sư đoán gió ở trận 981–982 | Toàn thư chép Hồng Hiến mất khoảng năm 980 (*cần đối chiếu*) | Chỉ cho ông có mặt tới năm 980 |
+| P3 Ch.5 | Ngô Tử Canh, Từ Mục trá hàng ở Lạng Sơn (981) | Hai người là sứ giả bị Chiêm giữ năm 982; người trá hàng năm 981 không có tên | Người trá hàng là lính không tên; hai sứ giả chỉ ở Ch.8 |
+| P3 Ch.9–10 | Lý Công Uẩn gia nhập năm 982 | Lý Công Uẩn sinh năm 974, lúc ấy 8 tuổi | Cho gia nhập ở Ch.11 (năm 1001) hoặc làm khách mời không chiến đấu |
+| P4 Ch.1 | Bảo vệ Thái tử Lê Long Việt sống sót 9 lượt | Long Việt lên ngôi 3 ngày thì bị Long Đĩnh giết | Được, miễn kết chương không đổi kết cục |
+| P6 Ex | Huyền Trân, Trần Khắc Chung | Có ghi chép; chi tiết "giàn hỏa thiêu" là tục Chiêm, cần ghi nguồn | Giữ, ghi nguồn |
+| P7 Ch.8–10 | Trần Nguyên Hãn được Trần Khát Chân đưa thoát năm 1399 | Trần Nguyên Hãn sinh khoảng 1390 (*cần đối chiếu*); không có ghi chép liên hệ với vụ Đốn Sơn | Ghi là hư cấu, hoặc bỏ mối nối này |
+| P7 Ch.5 | Hồ Nguyên Trừng theo Trần Khát Chân | Con trưởng Hồ Quý Ly; cùng đánh Chiêm năm 1390 là có thể, nhưng Đốn Sơn thì đứng phía bên kia | Giữ đến Ch.7, rời đội trước Ch.8 |
+| P8 Ch.1 | Hội thề Lũng Nhai năm 1418 | Đầu phần ghi 1416; hội thề Lũng Nhai thường ghi năm 1416, khởi nghĩa năm 1418 | Sửa cho khớp |
+| P8 Ch.3 | Lê Lai cứu chúa | Truyền thuyết, đã có quy tắc ghi nhãn | Giữ, ghi là truyền thuyết |
+| P10 | Bùi Thị Xuân, Trần Quang Diệu, Võ Văn Dũng ra trận | Rà soát nhân vật ngày 05/12 đã đưa ba người này ra khỏi các trận năm 1789 vì thiếu ghi chép | Shan xác nhận lại; nếu giữ thì ghi rõ là suy diễn |
+| P10 Ch.2 | Bùi Thị Xuân thuần voi rừng | Truyền thuyết | Ghi là truyền thuyết |
+
+## 3. Quyết định cũ bị thay
+
+- Số phần: 8 phần (Ngô, Đinh, Lê Hoàn, Lý, Trần, Hồ, Hậu Lê, Tây Sơn) → 10 phần, bỏ phần Hồ Quý Ly, thêm Lý Công Uẩn, Trần Khát Chân, Đào Duy Từ.
+- Phần 1 có 10 chương, kết năm 944: câu hỏi về Chương 9–12 cũ (loạn nhà Ngô sau 944) không còn.
+- Phần 2 kéo tới năm 979, Phần 3 bắt đầu từ biến cố năm 979 và kết năm 1001.
+- Có nhân vật nối sang phần sau (Lê Hoàn, Lý Công Uẩn, Trần Nguyên Hãn), giữ chỉ số.
+
+## 4. Lối chơi mới cần làm trong code
+
+| Cơ chế | Hiện có | Cần thêm |
+| :--- | :--- | :--- |
+| Tam giác vũ khí Kiếm > Rìu > Thương > Kiếm | Vòng khắc chế cũ (thương > kỵ > đao) | Đổi luật, thêm loại vũ khí rìu |
+| Thăng cấp hai nhánh, bậc 3, vật phẩm Binh Phù, Chiến Mã Lệnh, Ấn Triện, Thiên Mệnh Ấn | Một nhánh, thăng ở màn chuẩn bị | Chọn nhánh, vật phẩm thăng cấp, bậc 3 |
+| Thăng cấp theo cốt truyện cho nhân vật chính | Có (`requires: cleared:`) | Giữ |
+| Đối thoại chiêu hàng (Ngô Quyền, Đinh Bộ Lĩnh, Nguyễn Trãi) | Chiêu dụ, địch đầu hàng ở 0 HP | Lệnh *Đối thoại* giữa hai đơn vị |
+| Đi tiếp sau khi đánh (Canto), cho đồng minh đi thêm lượt | Không | Thêm |
+| Đẩy lùi, kéo lùi, sát thương lan, bắn nhiều phát | Không | Thêm |
+| Ẩn nấp, vùng nhìn của lính tuần | Trận đêm có tầm nhìn | Vùng nhìn của địch, bị phát hiện thì báo động |
+| Đặt cọc, xây lũy, nâng hạ cầu, thời tiết theo lượt | Thủy triều, cọc cố định, gió | Đặt công trình, thời tiết |
+| Nhân vật giữ chỉ số sang phần sau | Đội hình theo id | Nối đội hình giữa các phần |
+
+## 5. Gợi ý thứ tự làm
+
+1. Shan chốt cách xử lý chỗ lệch lịch sử (mục 2) và danh sách phần (mục 1).
+2. Viết lại GDD trong `docs/design/` theo 10 phần, đặc tả chương theo cấu trúc cũ (bản đồ, mục tiêu 4 tầng), ghi chú lịch sử cho từng chương.
+3. Làm lại Phần 1 (10 chương) trong code, rồi Phần 2, Phần 3. Các cơ chế ở mục 4 làm dần theo chương cần tới.

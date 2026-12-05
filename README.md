@@ -12,6 +12,7 @@ Nền tảng phát hành: **web, responsive** (máy tính, máy tính bảng, đ
 
 | Tài liệu | Nội dung |
 | :--- | :--- |
+| [Thiết kế 10 phần (thay thế)](docs/design/v10/gdd-10-phan.md) | Tài liệu Shan gửi 05/12/2026: 10 phần, 109 chương, cây thăng cấp hai nhánh ([cay-thang-cap.md](docs/design/v10/cay-thang-cap.md)); chỗ cần chốt ở [ra-soat.md](docs/design/v10/ra-soat.md) |
 | [Game Design Document](docs/design/game-design-document.md) | Kiến trúc các phần, công thức chiến đấu, tài nguyên, nhân vật, đặc tả từng chương |
 | [Kịch bản hội thoại Support](docs/design/support-dialogues.md) | Hội thoại Support C/B/A theo từng phần (Phần I–III theo cấu trúc mới; trục Quân sư đã bỏ) |
 | [Ghi chú đối chiếu lịch sử](docs/design/history-notes/README.md) | Đối chiếu từng phần với Toàn thư, Hoàng Lê nhất thống chí và Đại Nam thực lục |
