@@ -20,6 +20,9 @@ import {
   skillTargets,
   visibleEnemies,
   visionOf,
+  boatsFor,
+  dropTiles,
+  passengersOf,
   visitAt,
   windAt,
   type BattleEvent,
@@ -32,7 +35,7 @@ import {
 import { isShielded, SKILL } from "@/core/skills/skills";
 import type { BagSlot, UnitState } from "@/core/types";
 import { STAT_LABEL } from "@/components/labels";
-import type { BoardLayout, StageView } from "@/app/game/stage/BattleStage";
+import { shortName, type BoardLayout, type StageView } from "@/app/game/stage/BattleStage";
 import Dialogue from "@/components/story/Dialogue";
 import type { StoryScene } from "@/data/schema";
 
@@ -54,6 +57,8 @@ type Mode =
   | { k: "partner"; id: string; to: Pos }
   | { k: "trade"; id: string; to: Pos; withId: string }
   | { k: "info"; id: string; to: Pos }
+  /** Thuyền thả người đang chở: chọn ô kề (tô xanh). */
+  | { k: "drop"; id: string; to: Pos; passengerId: string }
   /** Menu bàn cờ (Enter ở ô trống): kết thúc lượt, vùng nguy hiểm. */
   | { k: "map" };
 
@@ -173,6 +178,12 @@ function describe(e: BattleEvent, s: BattleState): string | null {
     }
     case "item":
       return `${name(e.unitId)} nhặt được vật phẩm`;
+    case "board":
+      return `${name(e.unitId)} lên thuyền ${name(e.boatId)}`;
+    case "drop":
+      return `${name(e.boatId)} thả ${name(e.unitId)} lên bờ`;
+    case "overboard":
+      return e.at ? `Thuyền chìm: ${name(e.unitId)} bơi vào bờ` : `Thuyền chìm: ${name(e.unitId)} gục`;
     case "visit": {
       const l = e.loot;
       const what = !l ? "không có gì" : l.supply ? `Lương thảo +${l.supply}` : l.money ? `${l.money} quan` : l.materials ? `${l.materials} vật liệu rèn` : (e.name ?? "một món đồ");
@@ -296,7 +307,10 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
     const items = (setup.items ?? []).filter((it) => !state.taken.includes(it.id)).map((it) => it.at);
     const visited = state.visited.map(unKey);
     const finds = (setup.finds ?? []).filter((f) => !state.visited.includes(posKey(f.at))).map((f) => f.at);
-    const v: StageView = { grid, units: state.units.filter(shown), dangerTiles: danger, cursor: inspect ?? undefined, phase: state.phase, items, visited, finds };
+    // Người ngồi thuyền không vẽ; thuyền có người chở ghi thêm số người.
+    const onBoard = (u: UnitState) => state.units.filter((p) => p.aboard === u.id && p.hp > 0).length;
+    const units = state.units.filter((u) => !u.aboard && shown(u)).map((u) => (onBoard(u) ? { ...u, label: `${u.label ?? shortName(u.name)}+${onBoard(u)}` } : u));
+    const v: StageView = { grid, units, dangerTiles: danger, cursor: inspect ?? undefined, phase: state.phase, items, visited, finds };
     const vision = visionOf(setup, state);
     if (vision !== undefined) {
       const eyes = alive(state, "player");
@@ -317,12 +331,16 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
       if (skillMode) v.targetIds = new Set(skillTargets(setup, state, selected, standPos, skillMode).map((t) => t.id));
       else if (mode.k === "target") v.targetIds = new Set(targetsFrom(selected, standPos).map((t) => t.id));
       else if (mode.k === "partner" || mode.k === "trade") v.targetIds = new Set(partnersFrom(selected, standPos).map((t) => t.id));
+      else if (mode.k === "drop") {
+        const p = state.units.find((u) => u.id === mode.passengerId);
+        if (p) v.moveTiles = new Set(dropTiles(setup, state, selected, standPos, p).map(posKey));
+      }
     } else if (enemyReach) {
       v.moveTiles = undefined;
       v.attackTiles = new Set([...enemyReach.attack, ...enemyReach.move]);
     }
     return v;
-  }, [grid, setup, state, danger, inspect, selected, reach, standPos, mode.k, skillMode, targetsFrom, partnersFrom, enemyReach, shown]);
+  }, [grid, setup, state, danger, inspect, selected, reach, standPos, mode, skillMode, targetsFrom, partnersFrom, enemyReach, shown]);
 
   /** Mục tiêu dưới con trỏ khi đang chọn mục tiêu đánh. */
   const previewTarget = mode.k === "target" && selected && inspectUnit && targetsFrom(selected, mode.to).some((t) => t.id === inspectUnit.id) ? inspectUnit : undefined;
@@ -400,6 +418,14 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
         return setMode({ k: "menu", id: me.id, to });
       }
       if (mode.k === "trade") return;
+      if (mode.k === "drop") {
+        const pas = state.units.find((u) => u.id === mode.passengerId);
+        if (pas && dropTiles(setup, state, me, to, pas).some((t) => t[0] === p[0] && t[1] === p[1])) {
+          if (tryRun({ type: "act", unitId: me.id, to, action: { kind: "drop", passengerId: pas.id, at: p } })) setMode({ k: "idle" });
+          return;
+        }
+        return setMode({ k: "menu", id: me.id, to });
+      }
       // Menu đang mở, chưa chốt chỗ đứng: chạm ô xanh khác để đổi ô đi tới.
       if (!me.moved && reachable(grid, setup.set, state.units, me).cost.has(posKey(p))) setMode({ k: "menu", id: me.id, to: p });
     },
@@ -417,6 +443,7 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
         case "partner":
         case "trade":
         case "info":
+        case "drop":
           return { k: "menu", id: m.id, to: m.to };
         case "menu":
           return state.units.find((u) => u.id === m.id)?.moved ? { k: "idle" } : { k: "selected", id: m.id };
@@ -474,6 +501,16 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
             label: spot.label,
             act: () => void tryRun({ type: "free", unitId: selected.id, to, action: { kind: "visit" } }),
           });
+        for (const b of boatsFor(setup, state, selected, to))
+          out.push({
+            key: `board-${b.id}`,
+            label: `Lên thuyền: ${b.name}`,
+            act: () => {
+              if (tryRun({ type: "act", unitId: selected.id, to, action: { kind: "board", boatId: b.id } })) setMode({ k: "idle" });
+            },
+          });
+        for (const pas of passengersOf(state, selected))
+          if (dropTiles(setup, state, selected, to, pas).length) out.push({ key: `drop-${pas.id}`, label: `Thả ${pas.name} lên bờ`, act: () => setMode({ k: "drop", id: selected.id, to, passengerId: pas.id }) });
         if (bag.some((b) => b.kind === "item")) out.push({ key: "items", label: "Dùng đồ", act: () => setMode({ k: "items", id: selected.id, to }) });
         if (bag.some((b) => b.kind === "weapon")) out.push({ key: "equip", label: "Trang bị", act: () => setMode({ k: "equip", id: selected.id, to }) });
         const mates = partnersFrom(selected, to);
@@ -521,6 +558,7 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
       case "skill":
       case "partner":
       case "info":
+      case "drop":
         return [backRow];
       default:
         return undefined;
@@ -542,7 +580,7 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
         return back();
       }
       // Menu có dòng để chọn (trừ khi đang chọn mục tiêu trên bàn cờ): lên/xuống chọn dòng.
-      const menuKeys = entries && !(mode.k === "target" || mode.k === "skill" || mode.k === "partner");
+      const menuKeys = entries && !(mode.k === "target" || mode.k === "skill" || mode.k === "partner" || mode.k === "drop");
       if (menuKeys && (e.key === "ArrowUp" || e.key === "ArrowDown")) {
         e.preventDefault();
         const n = entries.length;
@@ -631,8 +669,9 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
             {mode.k === "target" && (fc && previewTarget ? <ForecastPanel fc={fc} me={selected!} foe={previewTarget} /> : <p>Chọn một địch có viền đỏ. Rê chuột hoặc dùng phím mũi tên để xem dự báo; bấm lần nữa hoặc Enter để đánh.</p>)}
             {mode.k === "skill" && <p>{SKILL_BUTTON[mode.skill].hint}</p>}
             {mode.k === "partner" && <p>Chọn đồng đội đứng kề có viền đỏ để trao đổi đồ.</p>}
+            {mode.k === "drop" && <p>Chọn ô bờ tô xanh cạnh thuyền để thả quân (chuột hoặc mũi tên + Enter).</p>}
             {mode.k === "trade" && <p className="text-dam">Trao đổi không hết lượt. Bấm một món để chuyển; xong thì vẫn đánh hoặc chờ được.</p>}
-            {mode.k === "info" && selected && <UnitCard u={selected} />}
+            {mode.k === "info" && selected && <UnitCard u={selected} cargo={passengersOf(state, selected).map((p) => p.name)} />}
             {entries.map((en, i) => (
               <button
                 key={en.key}
@@ -717,7 +756,7 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
 
         {mode.k === "selected" && selected && <p className="text-sm">Chạm ô xanh để đi (menu hành động hiện ngay), chạm lại chính mình để ra lệnh tại chỗ.</p>}
         <KeyHelp />
-        {info && <UnitCard u={info} />}
+        {info && <UnitCard u={info} cargo={passengersOf(state, info).map((p) => p.name)} />}
         {!info && tile && (
           <p className="text-sm">
             <b>{tile.name}</b> · Né +{tile.avoid} · Thủ +{tile.defBonus}
@@ -838,7 +877,7 @@ function Meter({ label, value, tier }: { label: string; value: number; tier: "lo
   );
 }
 
-function UnitCard({ u }: { u: UnitState }) {
+function UnitCard({ u, cargo }: { u: UnitState; cargo?: string[] }) {
   const s = u.stats;
   return (
     <div className="rounded border border-dam/30 p-2 text-sm" data-testid="unit-card">
@@ -858,6 +897,7 @@ function UnitCard({ u }: { u: UnitState }) {
       <p>
         HP {u.hp}/{s.hp} · Công {s.atk} · Thủ {s.def} · Khéo {s.dex} · Tốc {s.spd} · May {s.lck} · Đi {s.mov}
       </p>
+      {cargo && cargo.length > 0 && <p data-testid="cargo">Chở: {cargo.join(", ")} (thuyền đi chậm hơn)</p>}
       <p>
         {u.weapon.name} · Bền {u.durability}/{u.weapon.durability}
         {u.durability === 0 && <span className="text-son"> (gãy)</span>}

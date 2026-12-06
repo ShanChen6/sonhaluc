@@ -128,6 +128,8 @@ export interface UnitState {
   revealed?: boolean;
   /** Đã rời bàn cờ: trốn thoát, rút lui hoặc bị bắt. */
   gone?: "escaped" | "retreated" | "captured";
+  /** Đang ngồi trên thuyền có id này: không đứng trên bàn cờ, vị trí đi theo thuyền. */
+  aboard?: string;
   /** Nhãn nhóm cho bộ đếm nhiệm vụ: gục thì tăng "down:<tag>", trốn thoát thì "escaped:<tag>". */
   tag?: string;
   /** Đích của hành vi `flee`. */
@@ -165,6 +167,8 @@ export interface Rules {
   };
   ai: AiWeights;
   aiDifficulty: Record<Difficulty, Partial<AiWeights>>;
+  /** Chở quân trên thuyền: số chỗ theo kiểu di chuyển của thuyền, mỗi người trên thuyền làm thuyền đi ít đi `movPenalty` ô (tối thiểu 1). */
+  boarding?: { capacity: Partial<Record<MoveType, number>>; movPenalty: number };
   progress: {
     expPerLevel: number;
     maxLevel: number;

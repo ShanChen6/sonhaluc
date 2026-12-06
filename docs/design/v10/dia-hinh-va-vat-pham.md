@@ -45,6 +45,20 @@ Nhóm theo vai trò trên bản đồ:
 - **Đổi theo con nước** (khai báo trong file chương, `environment.overrides`): *bãi cọc* (`stake-field`: nước lên là Sông có cọc ngầm, nước rút là Bãi cọc lộ, thuyền lớn mắc cọc); *bãi triều* (`tidal-flat`: nước lên là Nước nông, nước rút là Bãi bồi); *chỗ cạn* riêng một chương (ví dụ `ford-lam` ở Phần 4 Ch.8: nước lên là Sông sâu, rút là Nước nông).
 - **Đổi do kịch bản**: sự kiện chương có thể đổi ô giữa trận (`set-tiles`): đóng cổng, mở lối động, phá lũy.
 
+### 1.1 Ai không vào được đâu
+
+- **Sông sâu**: chỉ thuyền (nhẹ, lớn) và quân lội nước; bộ binh, kỵ, quân nặng không vào được. **Nước nông**: bộ binh lội chậm (3 điểm), kỵ và quân nặng không vào.
+- **Núi đá**: chỉ bộ binh (3 điểm). **Vách đá, Tường thành, Cổng thành đã khóa, Vách núi bịt lối động**: không ai vào được.
+- **Thuyền** chỉ đi trên nước, Đầm lầy, Bãi lau (thuyền nhẹ), Cầu tre (thuyền nhẹ đi dưới cầu) và Bến đò.
+
+### 1.2 Chở quân bằng thuyền (Shan chốt 07/12/2026)
+
+- Bộ binh, kỵ, quân nặng, quân lội nước đứng kề thuyền phe mình chọn **Lên thuyền**: rời bàn cờ, ngồi trên thuyền, hết lượt.
+- Sức chở: **thuyền nhẹ 1 người, thuyền lớn 2 người**. Mỗi người trên thuyền làm thuyền **đi ít đi 1 ô** (tối thiểu 1). Bàn cờ ghi số người cạnh tên thuyền (ví dụ `TT+1`), thẻ thông tin ghi "Chở: …".
+- Thuyền đi tới chỗ cần rồi chọn **Thả … lên bờ**, chọn ô đứng được kề thuyền; thả quân là hết lượt của thuyền, người được thả giữ lượt của mình (lên thuyền lượt này thì đã hết lượt).
+- Người trên thuyền không đánh, không bị đánh, không tỏa hiệu ứng. **Thuyền chìm**: người trên thuyền bơi vào ô đứng được gần nhất (trong 2 ô), không có thì gục.
+- Số chỗ và độ chậm ở `content/rules/constants.json` mục `boarding` (số tạm). Thử ở Phần 1 Ch.7 Khảo Sát Bạch Đằng.
+
 ## 2. Vật phẩm: kiếm ở đâu
 
 ### 2.1 Trong trận

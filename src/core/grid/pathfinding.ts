@@ -10,7 +10,7 @@ export interface Reach {
 
 function occupancy(units: readonly UnitState[]): Map<number, UnitState> {
   const m = new Map<number, UnitState>();
-  for (const u of units) if (u.hp > 0) m.set(posKey(u.pos), u);
+  for (const u of units) if (u.hp > 0 && !u.aboard) m.set(posKey(u.pos), u);
   return m;
 }
 
@@ -18,7 +18,15 @@ function occupancy(units: readonly UnitState[]): Map<number, UnitState> {
  * Vùng đi của `mover` (Dijkstra theo chi phí địa hình).
  * Đi xuyên qua đồng đội được, không xuyên qua địch; không dừng trên ô đã có người.
  */
-export function reachable(grid: Grid, set: RuleSet, units: readonly UnitState[], mover: UnitState, budget = mover.stuck ? 0 : mover.stats.mov + (mover.movBonus ?? 0)): Reach {
+/** Số ô đi được: chỉ số Đi + thưởng, trừ phần chậm lại vì chở quân (thuyền), tối thiểu 1. */
+export function moveBudget(set: RuleSet, units: readonly UnitState[], mover: UnitState): number {
+  if (mover.stuck) return 0;
+  const base = mover.stats.mov + (mover.movBonus ?? 0);
+  const load = units.filter((u) => u.aboard === mover.id && u.hp > 0).length;
+  return load ? Math.max(1, base - load * (set.rules.boarding?.movPenalty ?? 1)) : base;
+}
+
+export function reachable(grid: Grid, set: RuleSet, units: readonly UnitState[], mover: UnitState, budget = moveBudget(set, units, mover)): Reach {
   const occ = occupancy(units);
   const best = new Map<number, number>();
   const prev = new Map<number, number>();

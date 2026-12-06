@@ -150,7 +150,13 @@ export interface TalkDef {
   /** Cảnh chiếu khi đối thoại. */
   scene?: string;
 }
-export type Action = { kind: "wait" } | { kind: "attack"; targetId: string } | { kind: "skill"; skill: SkillAction; targetId: string };
+/** `board`: lên thuyền phe mình đứng kề (hết lượt). `drop`: thuyền thả người đang chở xuống ô kề `at` (hết lượt của thuyền). */
+export type Action =
+  | { kind: "wait" }
+  | { kind: "attack"; targetId: string }
+  | { kind: "skill"; skill: SkillAction; targetId: string }
+  | { kind: "board"; boatId: string }
+  | { kind: "drop"; passengerId: string; at: Pos };
 
 /** `item`: dùng đồ ở ô `index` trong túi. `trade`: đưa ô `give` của mình cho `withId` và/hoặc nhận ô `take` của người ấy. */
 /** `visit`: ghé ô đang đứng (làng, lò rèn… hoặc ô có đồ đặt sẵn). */
@@ -189,6 +195,10 @@ export type BattleEvent =
   | { type: "use-item"; unitId: string; itemId: string; name: string; amount: number }
   | { type: "swap"; unitId: string; weaponId: string }
   | { type: "trade"; unitId: string; withId: string }
+  | { type: "board"; unitId: string; boatId: string }
+  | { type: "drop"; unitId: string; boatId: string; at: Pos }
+  /** Thuyền chìm: người trên thuyền bơi vào ô `at`, hoặc gục nếu không còn chỗ. */
+  | { type: "overboard"; unitId: string; at?: Pos }
   /** Ghé một ô; `loot` thiếu là không có gì; `stored` = túi đầy hoặc là tiền/vật liệu nên về kho chung khi thắng. */
   | { type: "visit"; unitId: string; label: string; loot?: Loot; name?: string; stored?: boolean }
   | { type: "exp"; unitId: string; amount: number; levelUps: StatGains[]; /** Có khi là EXP phụ chuyển từ quân đồng hành. */ from?: string }
@@ -282,7 +292,8 @@ export function boardOf(setup: BattleSetup, s: BattleState): Grid {
   return s.tiles ? { width: setup.grid.width, height: setup.grid.height, tiles: s.tiles } : setup.grid;
 }
 
-export const alive = (s: BattleState, f?: Faction): UnitState[] => s.units.filter((u) => u.hp > 0 && !u.gone && (f === undefined || u.faction === f));
+/** Đơn vị còn trên bàn cờ (người đang ngồi thuyền không tính: không đánh, không bị đánh, không tỏa hiệu ứng). */
+export const alive = (s: BattleState, f?: Faction): UnitState[] => s.units.filter((u) => u.hp > 0 && !u.gone && !u.aboard && (f === undefined || u.faction === f));
 
 export function unitById(s: BattleState, id: string): UnitState {
   const u = s.units.find((x) => x.id === id);
@@ -845,6 +856,7 @@ function moveAlong(setup: BattleSetup, s: BattleState, u: UnitState, path: Pos[]
   const to = path.at(-1)!;
   if (path.length > 1) events.push({ type: "move", unitId: u.id, path });
   u.pos = [to[0], to[1]];
+  for (const p of s.units) if (p.aboard === u.id) p.pos = [to[0], to[1]];
   markReached(setup, s);
 
   // Nhặt vật phẩm (chỉ phe ta).
@@ -883,6 +895,69 @@ function pathFor(setup: BattleSetup, s: BattleState, u: UnitState, to: Pos): Pos
   const path = pathTo(reachable(boardOf(setup, s), setup.set, s.units, u), u.pos, to);
   if (!path) throw new CommandError(`${u.name} không tới được (${to.join(", ")})`);
   return path;
+}
+
+/** Số chỗ chở quân của thuyền (0 = không chở được). */
+export function boatCapacity(setup: BattleSetup, u: UnitState): number {
+  return setup.set.rules.boarding?.capacity[u.moveType] ?? 0;
+}
+
+export const passengersOf = (s: BattleState, boat: UnitState): UnitState[] => s.units.filter((p) => p.aboard === boat.id && p.hp > 0);
+
+const isLander = (u: UnitState) => u.moveType === "foot" || u.moveType === "cavalry" || u.moveType === "heavy" || u.moveType === "amphibious";
+
+/** Thuyền phe mình đứng kề ô `at` mà `u` lên được. */
+export function boatsFor(setup: BattleSetup, s: BattleState, u: UnitState, at: Pos): UnitState[] {
+  if (!isLander(u) || u.structure || u.passive) return [];
+  return alive(s, u.faction).filter((b) => b.id !== u.id && manhattan(at, b.pos) === 1 && passengersOf(s, b).length < boatCapacity(setup, b));
+}
+
+/** Ô kề `at` mà người trên thuyền xuống được: trống, đứng được. */
+export function dropTiles(setup: BattleSetup, s: BattleState, boat: UnitState, at: Pos, p: UnitState): Pos[] {
+  const board = boardOf(setup, s);
+  const taken = new Set(alive(s).filter((o) => o.id !== boat.id).map((o) => posKey(o.pos)));
+  return (
+    [
+      [at[0] + 1, at[1]],
+      [at[0] - 1, at[1]],
+      [at[0], at[1] + 1],
+      [at[0], at[1] - 1],
+    ] as Pos[]
+  ).filter(([x, y]) => x >= 0 && y >= 0 && x < board.width && y < board.height && !taken.has(posKey([x, y])) && terrainAt(board, setup.set, x, y).moveCost[p.moveType] != null);
+}
+
+function checkBoard(setup: BattleSetup, s: BattleState, u: UnitState, at: Pos, boatId: string): void {
+  if (!boatsFor(setup, s, u, at).some((b) => b.id === boatId)) throw new CommandError("Không lên được thuyền này (phải đứng kề, thuyền còn chỗ)");
+}
+
+function checkDrop(setup: BattleSetup, s: BattleState, boat: UnitState, at: Pos, passengerId: string, to: Pos): void {
+  const p = unitById(s, passengerId);
+  if (p.aboard !== boat.id) throw new CommandError(`${p.name} không ở trên thuyền này`);
+  if (!dropTiles(setup, s, boat, at, p).some((t) => t[0] === to[0] && t[1] === to[1])) throw new CommandError("Không thả quân xuống ô này được");
+}
+
+/** Thuyền chìm hay rời trận: người trên thuyền bơi vào ô đứng được gần nhất (trong 2 ô), không có thì gục. */
+function overboard(setup: BattleSetup, s: BattleState, events: BattleEvent[]): void {
+  for (const p of s.units) {
+    if (!p.aboard || p.hp <= 0) continue;
+    const boat = s.units.find((b) => b.id === p.aboard);
+    if (boat && boat.hp > 0 && !boat.gone) continue;
+    p.aboard = undefined;
+    const board = boardOf(setup, s);
+    const taken = new Set(alive(s).filter((o) => o.id !== p.id).map((o) => posKey(o.pos)));
+    let spot: Pos | undefined;
+    for (let r = 1; r <= 2 && !spot; r++)
+      for (let dy = -r; dy <= r && !spot; dy++)
+        for (let dx = -r; dx <= r && !spot; dx++) {
+          const x = p.pos[0] + dx;
+          const y = p.pos[1] + dy;
+          if (Math.abs(dx) + Math.abs(dy) !== r || x < 0 || y < 0 || x >= board.width || y >= board.height || taken.has(posKey([x, y]))) continue;
+          if (terrainAt(board, setup.set, x, y).moveCost[p.moveType] != null) spot = [x, y];
+        }
+    if (spot) p.pos = spot;
+    else p.hp = 0;
+    events.push({ type: "overboard", unitId: p.id, ...(spot ? { at: spot } : {}) });
+  }
 }
 
 /** Chỗ ghé được ở ô `at` (chưa ghé): đồ đặt sẵn ưu tiên, sau đó tới địa hình có `visit`. */
@@ -1054,9 +1129,25 @@ export function applyCommand(setup: BattleSetup, prev: BattleState, cmd: Command
     }
     const skillTarget = cmd.action.kind === "skill" ? unitById(s, cmd.action.targetId) : undefined;
     if (cmd.action.kind === "skill") checkSkill(setup, s, u, cmd.to, cmd.action.skill, skillTarget!);
+    if (cmd.action.kind === "board") checkBoard(setup, s, u, cmd.to, cmd.action.boatId);
+    if (cmd.action.kind === "drop") checkDrop(setup, s, u, cmd.to, cmd.action.passengerId, cmd.action.at);
 
     moveAlong(setup, s, u, path, events);
     u.acted = true;
+
+    if (cmd.action.kind === "board") {
+      const boat = unitById(s, cmd.action.boatId);
+      u.aboard = boat.id;
+      u.pos = [boat.pos[0], boat.pos[1]];
+      events.push({ type: "board", unitId: u.id, boatId: boat.id });
+    }
+    if (cmd.action.kind === "drop") {
+      const p = unitById(s, cmd.action.passengerId);
+      p.aboard = undefined;
+      p.pos = [cmd.action.at[0], cmd.action.at[1]];
+      markReached(setup, s);
+      events.push({ type: "drop", unitId: p.id, boatId: u.id, at: p.pos });
+    }
 
     if (cmd.action.kind === "skill") runSkill(setup, s, u, cmd.action.skill, skillTarget!, events);
 
@@ -1122,6 +1213,7 @@ export function applyCommand(setup: BattleSetup, prev: BattleState, cmd: Command
     }
   }
 
+  overboard(setup, s, events);
   s.log.push(cmd);
   runScript(setup, s, events, null);
   s.moraleMin = Math.min(s.moraleMin, s.morale.player);

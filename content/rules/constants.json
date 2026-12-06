@@ -83,6 +83,14 @@
       "riskBoss": 0.2
     }
   },
+  "boarding": {
+    "$comment": "Chở quân trên thuyền (Shan 07/12/2026). Số chỗ theo kiểu thuyền; mỗi người trên thuyền làm thuyền đi ít đi movPenalty ô, tối thiểu 1. Số tạm.",
+    "capacity": {
+      "boat-light": 1,
+      "boat-heavy": 2
+    },
+    "movPenalty": 1
+  },
   "progress": {
     "$comment": "combat-spec.md mục Lên cấp. Số tạm.",
     "expPerLevel": 100,

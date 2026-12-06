@@ -220,3 +220,7 @@ Lệnh *Hỏa công* là `{ kind: "skill", skill: "fire", targetId }`. Thuyền 
 ## Ghi chú triển khai: Ghé (07/12/2026)
 
 `FreeAction` thêm `{kind:"visit"}` (lệnh `free`, không hết lượt). `visitAt(setup, state, pos)` trả chỗ ghé: đồ đặt sẵn (`BattleSetup.finds`) ưu tiên, sau đó địa hình có `visit`. Đồ ngẫu nhiên dùng RNG riêng `BattleState.lootRng`, seed `createBattle(..., { lootSeed })`: giao diện rút seed mới mỗi lần vào trận/đánh lại, nên giao tranh vẫn tất định theo seed chương. Ô đã ghé ở `state.visited`; đồ không vào túi được dồn vào `state.found`, `settleVictory` chuyển về kho chung (`goods`, `convoy`, tiền, vật liệu). Bảng đồ và mẫu: [dia-hinh-va-vat-pham.md](../design/v10/dia-hinh-va-vat-pham.md).
+
+## Ghi chú triển khai: chở quân bằng thuyền (07/12/2026)
+
+`Action` thêm `{kind:"board", boatId}` (người lên thuyền, hết lượt) và `{kind:"drop", passengerId, at}` (thuyền thả người, hết lượt của thuyền). `UnitState.aboard` = id thuyền; `alive()` và ô chiếm chỗ bỏ qua người trên thuyền, vị trí đi theo thuyền (`moveAlong`). `moveBudget()` trừ `rules.boarding.movPenalty` cho mỗi người chở. Sau mỗi lệnh, `overboard()` cho người trên thuyền đã chìm/rời trận bơi vào bờ. Địch chưa dùng thuyền chở quân (AI chưa có).

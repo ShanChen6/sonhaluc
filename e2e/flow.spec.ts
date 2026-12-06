@@ -339,6 +339,25 @@ test("ghé lò rèn có đồ đặt sẵn: nhận vũ khí vào túi, không h�
   await expect(menu).toHaveCount(0);
 });
 
+test("Ch.7: bộ binh lên thuyền đứng kề rồi thuyền thả người lên bờ", async ({ page }) => {
+  await seedCleared(page, "Lâm", 7);
+  await page.getByTestId("chapter-p1-ch07").click();
+  await skipToBattle(page);
+  const tap = await tapper(page);
+  const menu = page.getByTestId("action-menu");
+  // Thuyền tiến sát bờ bắc.
+  await tap(1, 4);
+  await tap(1, 3);
+  await menu.getByTestId("menu-wait").click();
+  // Ngô Quyền xuống bãi bồi cạnh thuyền rồi lên thuyền.
+  await tap(2, 1);
+  await tap(1, 2);
+  await menu.getByRole("button", { name: /Lên thuyền/ }).click();
+  await expect(page.getByTestId("log")).toContainText("Ngô Quyền lên thuyền");
+  await tap(1, 3);
+  await expect(page.getByTestId("cargo")).toContainText("Ngô Quyền");
+});
+
 test("chuẩn bị trận: sửa vũ khí, đổi vũ khí từ kho, thăng cấp Dương Tam Kha", async ({ page }) => {
   const stats = { hp: 24, atk: 7, def: 5, res: 9, dex: 10, spd: 9, lck: 10, mov: 5 };
   const save = {

@@ -489,7 +489,8 @@
   "hints": [
     "Trận đêm: chỉ thấy địch trong 3 ô quanh quân ta.",
     "Mỗi hàng cọc cần quân ta đứng ở chỗ cắm cọc 2 lượt ta, cộng dồn: chia quân ra nhiều chỗ cùng lúc.",
-    "Bộ binh chỉ đứng được trên bãi bồi hai bên bờ; thuyền và Nguyễn Tất Tố xuống được giữa sông."
+    "Bộ binh chỉ đứng được trên bãi bồi hai bên bờ; thuyền và Nguyễn Tất Tố xuống được giữa sông.",
+    "Chở quân qua sông: bộ binh đứng kề thuyền chọn \"Lên thuyền\" (thuyền nhẹ chở 1 người, chở người thì đi ít đi 1 ô); thuyền tới bờ kia chọn \"Thả … lên bờ\"."
   ],
   "rewards": {
     "materials": 1
