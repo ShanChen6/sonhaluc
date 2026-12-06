@@ -95,6 +95,8 @@ export interface UnitState {
   passive?: boolean;
   /** Không ghi vào đội hình sau trận, không giữ EXP (NPC: quân không tên, khách mời, dân thường, công trình). */
   transient?: boolean;
+  /** Đã chốt chỗ đứng trong lượt này (sau dùng đồ, trao đổi): không đi tiếp, vẫn hành động được. */
+  moved?: boolean;
   /** Túi đồ (chỉ nhân vật chủ chốt): vũ khí dự phòng và đồ dùng, ngoài vũ khí đang cầm. */
   bag?: BagSlot[];
   /** NPC tự hành phe ta (viện binh đồng minh): máy đi sau khi người chơi kết thúc lượt, người chơi không ra lệnh. */

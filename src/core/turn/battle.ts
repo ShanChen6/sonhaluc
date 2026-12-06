@@ -124,14 +124,21 @@ export interface TalkDef {
   /** Cảnh chiếu khi đối thoại. */
   scene?: string;
 }
-/** `item`: dùng đồ ở ô `index` trong túi (mất lượt). */
-export type Action = { kind: "wait" } | { kind: "attack"; targetId: string } | { kind: "skill"; skill: SkillAction; targetId: string } | { kind: "item"; index: number };
+export type Action = { kind: "wait" } | { kind: "attack"; targetId: string } | { kind: "skill"; skill: SkillAction; targetId: string };
+
+/** `item`: dùng đồ ở ô `index` trong túi. `trade`: đưa ô `give` của mình cho `withId` và/hoặc nhận ô `take` của người ấy. */
+export type FreeAction = { kind: "item"; index: number } | { kind: "trade"; withId: string; give?: number; take?: number };
 
 export type Command =
   /** Đi tới `to` rồi làm `action`. Xem trước đường đi là việc của giao diện, chưa thành lệnh. */
   | { type: "act"; unitId: string; to: Pos; action: Action }
   /** Đổi vũ khí đang cầm với vũ khí ở ô `index` trong túi; không mất lượt. */
   | { type: "swap"; unitId: string; index: number }
+  /**
+   * Việc phụ không hết lượt: đi tới `to` (chốt chỗ đứng, không đi tiếp được) rồi dùng đồ hoặc trao đổi đồ với đồng đội kề bên.
+   * Sau đó vẫn đánh, dùng kỹ năng hay chờ tại chỗ bằng lệnh `act`.
+   */
+  | { type: "free"; unitId: string; to: Pos; action: FreeAction }
   | { type: "end-turn" };
 
 export type BattleEvent =
@@ -154,6 +161,7 @@ export type BattleEvent =
   | { type: "item"; unitId: string; itemId: string }
   | { type: "use-item"; unitId: string; itemId: string; name: string; amount: number }
   | { type: "swap"; unitId: string; weaponId: string }
+  | { type: "trade"; unitId: string; withId: string }
   | { type: "exp"; unitId: string; amount: number; levelUps: StatGains[]; /** Có khi là EXP phụ chuyển từ quân đồng hành. */ from?: string }
   | { type: "outcome"; outcome: Outcome };
 
@@ -693,7 +701,7 @@ function freeTileNear(setup: BattleSetup, s: BattleState, u: UnitState): Pos | n
 function startTurn(setup: BattleSetup, s: BattleState, f: Faction, events: BattleEvent[]): void {
   s.phase = f;
   s.attackedBy = {};
-  for (const u of s.units) if (u.faction === f) u.acted = !!u.passive;
+  for (const u of s.units) if (u.faction === f) Object.assign(u, { acted: !!u.passive, moved: undefined });
   for (const u of s.units) if (u.faction === f) u.movBonus = unitMoveBonus(s.units, u, s.turn) || undefined;
   events.push({ type: "turn-start", faction: f, turn: s.turn });
   if (f === "player") applyEnvironment(setup, s, events);
@@ -798,6 +806,72 @@ function awardSameTarget(setup: BattleSetup, s: BattleState, u: UnitState, targe
   if (!before.includes(u.id)) s.attackedBy[target.id] = [...before, u.id];
 }
 
+/** Đi theo `path` (đã kiểm tra hợp lệ): nhặt vật phẩm, đánh thức quân canh vùng, `flee` tới đích thì rời trận. */
+function moveAlong(setup: BattleSetup, s: BattleState, u: UnitState, path: Pos[], events: BattleEvent[]): void {
+  const to = path.at(-1)!;
+  if (path.length > 1) events.push({ type: "move", unitId: u.id, path });
+  u.pos = [to[0], to[1]];
+  markReached(setup, s);
+
+  // Nhặt vật phẩm (chỉ phe ta).
+  if (u.faction === "player") {
+    for (const it of setup.items ?? []) {
+      if (s.taken.includes(it.id) || it.at[0] !== u.pos[0] || it.at[1] !== u.pos[1]) continue;
+      s.taken.push(it.id);
+      s.collected[it.tag] = (s.collected[it.tag] ?? 0) + 1;
+      bump(s, `collected:${it.tag}`);
+      if (it.supply && s.supply.player !== null) s.supply.player += it.supply;
+      events.push({ type: "item", unitId: u.id, itemId: it.id });
+    }
+  }
+
+  // Bước vào vùng canh gác thì đánh thức đơn vị địch canh vùng đó.
+  const here = posKey(u.pos);
+  for (const e of alive(s, other(u.faction))) {
+    if (!e.triggered && e.guardArea?.some((p) => posKey(p) === here)) e.triggered = true;
+  }
+
+  // Hành vi `flee`: tới vùng đích thì rời bản đồ.
+  if (u.behavior === "flee" && inArea(u.goalArea, u.pos)) {
+    u.gone = "escaped";
+    bump(s, "escaped");
+    if (u.tag) bump(s, `escaped:${u.tag}`);
+    events.push({ type: "escaped", unitId: u.id });
+  }
+}
+
+/** Đường đi hợp lệ tới `to`. Đơn vị đã chốt chỗ đứng (`moved`) chỉ được đứng yên. */
+function pathFor(setup: BattleSetup, s: BattleState, u: UnitState, to: Pos): Pos[] {
+  if (u.moved) {
+    if (to[0] !== u.pos[0] || to[1] !== u.pos[1]) throw new CommandError(`${u.name} đã đứng chỗ này rồi, không đi tiếp được`);
+    return [u.pos];
+  }
+  const path = pathTo(reachable(boardOf(setup, s), setup.set, s.units, u), u.pos, to);
+  if (!path) throw new CommandError(`${u.name} không tới được (${to.join(", ")})`);
+  return path;
+}
+
+/** Trao đổi: hai nhân vật chủ chốt (có túi đồ) đứng kề; túi người nhận còn chỗ. */
+function checkTrade(setup: BattleSetup, s: BattleState, u: UnitState, at: Pos, a: Extract<FreeAction, { kind: "trade" }>): void {
+  const o = unitById(s, a.withId);
+  if (o.id === u.id || o.faction !== u.faction || o.hp <= 0 || o.gone || o.transient || u.transient || manhattan(at, o.pos) !== 1) throw new CommandError("Chỉ trao đổi với đồng đội chủ chốt đứng kề");
+  const give = a.give !== undefined ? u.bag?.[a.give] : undefined;
+  const take = a.take !== undefined ? o.bag?.[a.take] : undefined;
+  if ((a.give !== undefined && !give) || (a.take !== undefined && !take) || (!give && !take)) throw new CommandError("Không có món để trao đổi");
+  const cap = setup.set.rules.progress.bagSize - 1;
+  if (give && !take && (o.bag?.length ?? 0) >= cap) throw new CommandError(`Túi ${o.name} đã đầy`);
+  if (take && !give && (u.bag?.length ?? 0) >= cap) throw new CommandError(`Túi ${u.name} đã đầy`);
+}
+
+function applyTrade(s: BattleState, u: UnitState, a: Extract<FreeAction, { kind: "trade" }>, events: BattleEvent[]): void {
+  const o = unitById(s, a.withId);
+  const give = a.give !== undefined ? u.bag![a.give]! : undefined;
+  const take = a.take !== undefined ? o.bag![a.take]! : undefined;
+  u.bag = [...(u.bag ?? []).filter((_, i) => i !== a.give), ...(take ? [take] : [])];
+  o.bag = [...(o.bag ?? []).filter((_, i) => i !== a.take), ...(give ? [give] : [])];
+  events.push({ type: "trade", unitId: u.id, withId: o.id });
+}
+
 /** Kiểm tra dùng đồ trước khi đi: ô túi có đồ còn lượt dùng, và đồ có tác dụng ở trận này. */
 function checkItem(s: BattleState, u: UnitState, index: number): void {
   const slot = u.bag?.[index];
@@ -853,6 +927,17 @@ export function applyCommand(setup: BattleSetup, prev: BattleState, cmd: Command
     u.weapon = slot.weapon;
     u.durability = slot.durability;
     events.push({ type: "swap", unitId: u.id, weaponId: slot.weapon.id });
+  } else if (cmd.type === "free") {
+    const u = unitById(s, cmd.unitId);
+    if (u.hp <= 0 || u.gone || u.faction !== s.phase || u.acted) throw new CommandError(`${u.name} không làm được việc này lúc này`);
+    const path = pathFor(setup, s, u, cmd.to);
+    const a = cmd.action;
+    if (a.kind === "item") checkItem(s, u, a.index);
+    else checkTrade(setup, s, u, cmd.to, a);
+    moveAlong(setup, s, u, path, events);
+    u.moved = true;
+    if (a.kind === "item") applyItem(s, u, a.index, events);
+    else applyTrade(s, u, a, events);
   } else {
     const u = unitById(s, cmd.unitId);
     if (u.hp <= 0) throw new CommandError(`${u.name} đã gục`);
@@ -860,10 +945,7 @@ export function applyCommand(setup: BattleSetup, prev: BattleState, cmd: Command
     if (u.gone) throw new CommandError(`${u.name} đã rời trận`);
     if (u.acted) throw new CommandError(`${u.name} đã hành động`);
 
-    const board = boardOf(setup, s);
-    const reach = reachable(board, setup.set, s.units, u);
-    const path = pathTo(reach, u.pos, cmd.to);
-    if (!path) throw new CommandError(`${u.name} không tới được (${cmd.to.join(", ")})`);
+    const path = pathFor(setup, s, u, cmd.to);
 
     let target: UnitState | undefined;
     if (cmd.action.kind === "attack") {
@@ -875,41 +957,11 @@ export function applyCommand(setup: BattleSetup, prev: BattleState, cmd: Command
     }
     const skillTarget = cmd.action.kind === "skill" ? unitById(s, cmd.action.targetId) : undefined;
     if (cmd.action.kind === "skill") checkSkill(setup, s, u, cmd.to, cmd.action.skill, skillTarget!);
-    if (cmd.action.kind === "item") checkItem(s, u, cmd.action.index);
 
-    if (path.length > 1) events.push({ type: "move", unitId: u.id, path });
-    u.pos = [cmd.to[0], cmd.to[1]];
+    moveAlong(setup, s, u, path, events);
     u.acted = true;
-    markReached(setup, s);
-
-    // Nhặt vật phẩm (chỉ phe ta).
-    if (u.faction === "player") {
-      for (const it of setup.items ?? []) {
-        if (s.taken.includes(it.id) || it.at[0] !== u.pos[0] || it.at[1] !== u.pos[1]) continue;
-        s.taken.push(it.id);
-        s.collected[it.tag] = (s.collected[it.tag] ?? 0) + 1;
-        bump(s, `collected:${it.tag}`);
-        if (it.supply && s.supply.player !== null) s.supply.player += it.supply;
-        events.push({ type: "item", unitId: u.id, itemId: it.id });
-      }
-    }
-
-    // Bước vào vùng canh gác thì đánh thức đơn vị địch canh vùng đó.
-    const here = posKey(u.pos);
-    for (const e of alive(s, other(u.faction))) {
-      if (!e.triggered && e.guardArea?.some((p) => posKey(p) === here)) e.triggered = true;
-    }
-
-    // Hành vi `flee`: tới vùng đích thì rời bản đồ.
-    if (u.behavior === "flee" && inArea(u.goalArea, u.pos)) {
-      u.gone = "escaped";
-      bump(s, "escaped");
-      if (u.tag) bump(s, `escaped:${u.tag}`);
-      events.push({ type: "escaped", unitId: u.id });
-    }
 
     if (cmd.action.kind === "skill") runSkill(setup, s, u, cmd.action.skill, skillTarget!, events);
-    if (cmd.action.kind === "item") applyItem(s, u, cmd.action.index, events);
 
     if (target) {
       const rng = createRng(s.rngState);

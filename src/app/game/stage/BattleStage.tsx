@@ -29,6 +29,8 @@ export interface StageView {
 interface Props {
   view: StageView;
   onTile: (x: number, y: number) => void;
+  /** Chuột lướt qua một ô (con trỏ ô đi theo chuột). */
+  onHover?: (x: number, y: number) => void;
 }
 
 // Màu tạm theo bảng "giấy dó – nét mực" (art-direction.md); bảng màu chính thức chốt ở M2.
@@ -76,23 +78,28 @@ export function shortName(name: string): string {
     .join("");
 }
 
-const MAX_ZOOM = 3;
+/** Cỡ ô cố định (px), không thu phóng (Shan 06/12/2026); màn hẹp dùng cỡ nhỏ hơn. Bàn cờ to hơn khung thì kéo hoặc cuộn để xem. */
+const TILE = 48;
+const TILE_NARROW = 40;
 /** Ngưỡng (px) phân biệt chạm với kéo. */
 const DRAG_SLOP = 8;
 
-export default function BattleStage({ view, onTile }: Props) {
+export default function BattleStage({ view, onTile, onHover }: Props) {
   const hostRef = useRef<HTMLDivElement>(null);
-  // Camera: zoom ≥ 1 nhân với cỡ ô vừa khung; pan là độ lệch (px) của bàn cờ so với vị trí căn giữa.
-  const camRef = useRef({ zoom: 1, panX: 0, panY: 0 });
-  const zoomByRef = useRef<(factor: number, cx?: number, cy?: number) => void>(() => {});
+  // Camera: pan là độ lệch (px) của bàn cờ so với vị trí căn giữa.
+  const camRef = useRef({ panX: 0, panY: 0 });
   const appRef = useRef<Application | null>(null);
   const viewRef = useRef(view);
   const onTileRef = useRef(onTile);
+  const onHoverRef = useRef(onHover);
   const drawRef = useRef<() => void>(() => {});
+  /** Ô con trỏ ở lần vẽ trước: con trỏ đổi chỗ (bàn phím) thì cuộn cho nó lọt vào khung. */
+  const lastCursorRef = useRef<string | undefined>(undefined);
 
   useEffect(() => {
     viewRef.current = view;
     onTileRef.current = onTile;
+    onHoverRef.current = onHover;
     drawRef.current();
   });
 
@@ -121,15 +128,12 @@ export default function BattleStage({ view, onTile }: Props) {
       board.addChild(tiles, marks, units);
       app.stage.addChild(board);
 
-      const fit = () => {
-        const v = viewRef.current;
-        return Math.max(8, Math.floor(Math.min(app.screen.width / v.grid.width, app.screen.height / v.grid.height)));
-      };
+      const fit = () => (app.screen.width < 640 ? TILE_NARROW : TILE);
       /** Giữ bàn cờ không trôi khỏi khung: khi to hơn khung thì mép bàn không lọt vào trong. */
       const clampPan = () => {
         const v = viewRef.current;
         const cam = camRef.current;
-        const size = Math.floor(fit() * cam.zoom);
+        const size = fit();
         const limX = Math.max(0, (size * v.grid.width - app.screen.width) / 2);
         const limY = Math.max(0, (size * v.grid.height - app.screen.height) / 2);
         cam.panX = Math.max(-limX, Math.min(limX, cam.panX));
@@ -139,7 +143,7 @@ export default function BattleStage({ view, onTile }: Props) {
         const v = viewRef.current;
         clampPan();
         const cam = camRef.current;
-        const size = Math.floor(fit() * cam.zoom);
+        const size = fit();
         const ox = Math.floor((app.screen.width - size * v.grid.width) / 2 + cam.panX);
         const oy = Math.floor((app.screen.height - size * v.grid.height) / 2 + cam.panY);
         return { size, ox, oy };
@@ -151,33 +155,14 @@ export default function BattleStage({ view, onTile }: Props) {
         const y = Math.floor((py - oy) / size);
         return x >= 0 && y >= 0 && x < v.grid.width && y < v.grid.height ? ([x, y] as const) : null;
       };
-      /** Phóng to/thu nhỏ quanh điểm (cx, cy) trên canvas, mặc định là tâm khung. */
-      const zoomBy = (factor: number, cx = app.screen.width / 2, cy = app.screen.height / 2) => {
-        const cam = camRef.current;
-        const next = Math.max(1, Math.min(MAX_ZOOM, cam.zoom * factor));
-        const k = next / cam.zoom;
-        // Điểm dưới con trỏ đứng yên: tâm khung + pan dịch theo tỉ lệ.
-        const mx = cx - app.screen.width / 2;
-        const my = cy - app.screen.height / 2;
-        cam.panX = mx - (mx - cam.panX) * k;
-        cam.panY = my - (my - cam.panY) * k;
-        cam.zoom = next;
-        draw();
-      };
-      zoomByRef.current = zoomBy;
-
-      // Chạm, kéo, chụm hai ngón bằng Pointer Events trên canvas (một bộ cho chuột, bút, cảm ứng).
+      // Chạm, kéo bằng Pointer Events trên canvas (một bộ cho chuột, bút, cảm ứng).
       const canvas = app.canvas;
       canvas.style.touchAction = "none";
       const pts = new Map<number, { x: number; y: number }>();
-      let gesture: { startX: number; startY: number; panX: number; panY: number; moved: boolean; pinch?: { dist: number; zoom: number } } | null = null;
+      let gesture: { startX: number; startY: number; panX: number; panY: number; moved: boolean } | null = null;
       const local = (e: MouseEvent) => {
         const r = canvas.getBoundingClientRect();
         return { x: e.clientX - r.left, y: e.clientY - r.top };
-      };
-      const dist = () => {
-        const [a, b] = [...pts.values()];
-        return a && b ? Math.hypot(a.x - b.x, a.y - b.y) : 0;
       };
       canvas.addEventListener("pointerdown", (e) => {
         canvas.setPointerCapture(e.pointerId);
@@ -185,18 +170,21 @@ export default function BattleStage({ view, onTile }: Props) {
         const p = local(e);
         const cam = camRef.current;
         if (pts.size === 1) gesture = { startX: p.x, startY: p.y, panX: cam.panX, panY: cam.panY, moved: false };
-        else if (pts.size === 2 && gesture) gesture = { ...gesture, moved: true, pinch: { dist: dist(), zoom: cam.zoom } };
       });
+      let hovered = "";
       canvas.addEventListener("pointermove", (e) => {
+        if (e.pointerType === "mouse" && !gesture) {
+          const h = local(e);
+          const t = tileAt(h.x, h.y);
+          if (t && `${t[0]},${t[1]}` !== hovered) {
+            hovered = `${t[0]},${t[1]}`;
+            lastCursorRef.current = hovered;
+            onHoverRef.current?.(t[0], t[1]);
+          }
+        }
         if (!pts.has(e.pointerId) || !gesture) return;
         pts.set(e.pointerId, local(e));
         const cam = camRef.current;
-        if (gesture.pinch && pts.size >= 2) {
-          const [a, b] = [...pts.values()];
-          const d = dist();
-          if (d > 0 && gesture.pinch.dist > 0) zoomBy((gesture.pinch.zoom * d) / gesture.pinch.dist / cam.zoom, (a!.x + b!.x) / 2, (a!.y + b!.y) / 2);
-          return;
-        }
         const p = local(e);
         const dx = p.x - gesture.startX;
         const dy = p.y - gesture.startY;
@@ -211,7 +199,7 @@ export default function BattleStage({ view, onTile }: Props) {
         const p = local(e);
         pts.delete(e.pointerId);
         if (pts.size > 0) {
-          // Nhấc một ngón khi đang chụm: ngón còn lại tiếp tục kéo từ vị trí hiện tại.
+          // Còn ngón khác: ngón đó tiếp tục kéo từ vị trí hiện tại.
           const [rest] = [...pts.values()];
           const cam = camRef.current;
           if (rest && gesture) gesture = { startX: rest.x, startY: rest.y, panX: cam.panX, panY: cam.panY, moved: true };
@@ -228,17 +216,39 @@ export default function BattleStage({ view, onTile }: Props) {
       canvas.addEventListener(
         "wheel",
         (e) => {
+          // Lăn chuột: cuộn bàn cờ (Shift + lăn: cuộn ngang).
           e.preventDefault();
-          const p = local(e);
-          zoomBy(e.deltaY < 0 ? 1.15 : 1 / 1.15, p.x, p.y);
+          const cam = camRef.current;
+          cam.panX -= e.shiftKey ? e.deltaY : e.deltaX;
+          cam.panY -= e.shiftKey ? 0 : e.deltaY;
+          draw();
         },
         { passive: false },
       );
 
+      /** Con trỏ ô đổi chỗ (bàn phím, chọn quân): cuộn ít nhất để ô con trỏ nằm trong khung, cách mép một ô. */
+      const follow = () => {
+        const v = viewRef.current;
+        const key = v.cursor ? `${v.cursor[0]},${v.cursor[1]}` : undefined;
+        if (!v.cursor || key === lastCursorRef.current) return;
+        lastCursorRef.current = key;
+        const { size, ox, oy } = layout();
+        const cam = camRef.current;
+        const px = ox + v.cursor[0] * size;
+        const py = oy + v.cursor[1] * size;
+        if (px < size) cam.panX += size - px;
+        else if (px + 2 * size > app.screen.width) cam.panX -= px + 2 * size - app.screen.width;
+        if (py < size) cam.panY += size - py;
+        else if (py + 2 * size > app.screen.height) cam.panY -= py + 2 * size - app.screen.height;
+      };
+
       const draw = () => {
         const v = viewRef.current;
+        follow();
         const { size, ox, oy } = layout();
         board.position.set(ox, oy);
+        // Cho kiểm thử trình duyệt biết ô nằm đâu trên canvas.
+        Object.assign(host.dataset, { size: String(size), ox: String(ox), oy: String(oy) });
 
         tiles.clear();
         for (let y = 0; y < v.grid.height; y++) {
@@ -344,7 +354,6 @@ export default function BattleStage({ view, onTile }: Props) {
       cancelled = true;
       ro?.disconnect();
       drawRef.current = () => {};
-      zoomByRef.current = () => {};
       appRef.current?.destroy(true, { children: true });
       appRef.current = null;
     };
@@ -353,25 +362,6 @@ export default function BattleStage({ view, onTile }: Props) {
   return (
     <div className="relative h-full w-full">
       <div ref={hostRef} className="h-full w-full overflow-hidden" data-testid="battle-stage" />
-      <div className="absolute right-2 bottom-2 flex flex-col gap-1" role="group" aria-label="Thu phóng bàn cờ">
-        <button type="button" className="zoom-btn" aria-label="Phóng to" onClick={() => zoomByRef.current(1.4)}>
-          +
-        </button>
-        <button type="button" className="zoom-btn" aria-label="Thu nhỏ" onClick={() => zoomByRef.current(1 / 1.4)}>
-          −
-        </button>
-        <button
-          type="button"
-          className="zoom-btn text-xs"
-          aria-label="Vừa khung"
-          onClick={() => {
-            camRef.current = { zoom: 1, panX: 0, panY: 0 };
-            drawRef.current();
-          }}
-        >
-          ⤢
-        </button>
-      </div>
     </div>
   );
 }

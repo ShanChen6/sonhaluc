@@ -7,7 +7,7 @@ import dynamic from "next/dynamic";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { nextAllyCommand, nextEnemyCommand } from "@/core/ai/ai";
 import { forecast, moraleTier, type Forecast } from "@/core/combat/combat";
-import { posKey, terrainAt, unKey, type Pos } from "@/core/grid/grid";
+import { manhattan, posKey, terrainAt, unKey, type Pos } from "@/core/grid/grid";
 import { attackTiles, inRange, reachable } from "@/core/grid/pathfinding";
 import { turnsUntilChange } from "@/core/environment/tide";
 import { evaluate, type Objective, type Objectives } from "@/core/objectives/objectives";
@@ -29,7 +29,7 @@ import {
   type Wind,
 } from "@/core/turn/battle";
 import { isShielded, SKILL } from "@/core/skills/skills";
-import type { UnitState } from "@/core/types";
+import type { BagSlot, UnitState } from "@/core/types";
 import { STAT_LABEL } from "@/components/labels";
 import type { StageView } from "@/app/game/stage/BattleStage";
 import Dialogue from "@/components/story/Dialogue";
@@ -43,10 +43,25 @@ const BattleStage = dynamic(() => import("@/app/game/stage/BattleStage"), {
 type Mode =
   | { k: "idle" }
   | { k: "selected"; id: string }
-  | { k: "moved"; id: string; to: Pos }
+  /** Menu hành động ở ô `to` (ô đã chọn đi tới; chưa chốt, trừ khi đơn vị đã `moved`). */
+  | { k: "menu"; id: string; to: Pos }
+  /** Chọn mục tiêu: con trỏ trên mục tiêu thì hiện dự báo, chạm lần nữa (hoặc Enter) là đánh. */
   | { k: "target"; id: string; to: Pos }
-  | { k: "forecast"; id: string; to: Pos; targetId: string }
-  | { k: "skill"; id: string; to: Pos; skill: SkillAction };
+  | { k: "skill"; id: string; to: Pos; skill: SkillAction }
+  | { k: "items"; id: string; to: Pos }
+  | { k: "equip"; id: string; to: Pos }
+  | { k: "partner"; id: string; to: Pos }
+  | { k: "trade"; id: string; to: Pos; withId: string }
+  | { k: "info"; id: string; to: Pos }
+  /** Menu bàn cờ (Enter ở ô trống): kết thúc lượt, vùng nguy hiểm. */
+  | { k: "map" };
+
+/** Một dòng trong menu hành động (bấm chuột hoặc mũi tên lên/xuống + Enter). */
+interface MenuEntry {
+  key: string;
+  label: string;
+  act: () => void;
+}
 
 const SKILL_BUTTON: Record<SkillAction, { label: string; hint: string }> = {
   recruit: { label: "Chiêu dụ", hint: "Chạm vào một đơn vị địch đứng kề có viền đỏ để chiêu dụ về phe ta." },
@@ -182,7 +197,13 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
   const [seenScenes, setSeenScenes] = useState(0);
   const pendingScene = sceneOf && seenScenes < state.scenes.length ? sceneOf(state.scenes[seenScenes]!) : undefined;
   const [mode, setMode] = useState<Mode>({ k: "idle" });
-  const [inspect, setInspect] = useState<Pos | null>(null);
+  // Con trỏ ô (chuột lướt qua hoặc phím mũi tên). Mở trận đặt ở chủ tướng để bàn cờ cuộn tới đó.
+  const [inspect, setInspect] = useState<Pos | null>(() => {
+    const s0 = initial();
+    const lead = s0.units.find((u) => u.faction === "player" && u.isProtected) ?? s0.units.find((u) => u.faction === "player");
+    return lead ? [lead.pos[0], lead.pos[1]] : null;
+  });
+  const [menuSel, setMenuSel] = useState({ key: "", i: 0 });
   const [showDanger, setShowDanger] = useState(false);
   const [speed, setSpeed] = useState(0);
   const [log, setLog] = useState<string[]>(() => ["Lượt 1 · Phe ta", ...(hints ?? []).map((h) => `Mẹo: ${h}`)]);
@@ -226,9 +247,12 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
     return () => clearTimeout(t);
   }, [alliesMoving, state, setup, run, speed, pendingScene]);
 
-  const selected = mode.k === "idle" ? undefined : state.units.find((u) => u.id === mode.id);
-  const reach = useMemo(() => (selected && mode.k === "selected" ? reachable(grid, setup.set, state.units, selected) : undefined), [selected, mode.k, grid, setup.set, state.units]);
-  const standPos: Pos | undefined = mode.k === "moved" || mode.k === "target" || mode.k === "forecast" || mode.k === "skill" ? mode.to : undefined;
+  const selected = mode.k === "idle" || mode.k === "map" ? undefined : state.units.find((u) => u.id === mode.id);
+  const reach = useMemo(
+    () => (selected && mode.k === "selected" && !selected.moved ? reachable(grid, setup.set, state.units, selected) : undefined),
+    [selected, mode.k, grid, setup.set, state.units],
+  );
+  const standPos: Pos | undefined = "to" in mode ? mode.to : undefined;
   const skillMode = mode.k === "skill" ? mode.skill : undefined;
 
   const targetsFrom = useCallback(
@@ -236,14 +260,19 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
       alive(state, u.faction === "player" ? "enemy" : "player").filter((e) => shown(e) && inRange(from, e.pos, u.weapon.range) && !isShielded(state.units, e) && !hiddenFrom(setup, state, from, e)),
     [setup, state, shown],
   );
+  /** Đồng đội chủ chốt đứng kề `from` để trao đổi đồ (NPC không có túi). */
+  const partnersFrom = useCallback(
+    (u: UnitState, from: Pos) => (u.transient ? [] : alive(state, "player").filter((o) => o.id !== u.id && !o.transient && !o.structure && manhattan(from, o.pos) === 1)),
+    [state],
+  );
 
   const inspectUnit = inspect ? unitAt(inspect) : undefined;
   const enemyReach = useMemo(() => {
-    if (!inspectUnit || inspectUnit.faction !== "enemy") return undefined;
+    if (!inspectUnit || inspectUnit.faction !== "enemy" || selected) return undefined;
     const r = reachable(grid, setup.set, state.units, inspectUnit);
     const at = attackTiles(grid, r, inspectUnit.weapon.range);
     return { move: new Set(r.cost.keys()), attack: at };
-  }, [inspectUnit, grid, setup.set, state.units]);
+  }, [inspectUnit, selected, grid, setup.set, state.units]);
 
   const danger = useMemo(() => {
     if (!showDanger) return undefined;
@@ -276,85 +305,254 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
       v.selectedId = selected.id;
       v.previewPos = standPos;
       if (skillMode) v.targetIds = new Set(skillTargets(setup, state, selected, standPos, skillMode).map((t) => t.id));
-      else if (mode.k !== "moved") v.targetIds = new Set(targetsFrom(selected, standPos).map((t) => t.id));
+      else if (mode.k === "target") v.targetIds = new Set(targetsFrom(selected, standPos).map((t) => t.id));
+      else if (mode.k === "partner" || mode.k === "trade") v.targetIds = new Set(partnersFrom(selected, standPos).map((t) => t.id));
     } else if (enemyReach) {
       v.moveTiles = undefined;
       v.attackTiles = new Set([...enemyReach.attack, ...enemyReach.move]);
     }
     return v;
-  }, [grid, setup, state, danger, inspect, selected, reach, standPos, mode.k, skillMode, targetsFrom, enemyReach, shown]);
+  }, [grid, setup, state, danger, inspect, selected, reach, standPos, mode.k, skillMode, targetsFrom, partnersFrom, enemyReach, shown]);
 
-  const fc: Forecast | undefined = useMemo(() => {
-    if (mode.k !== "forecast" || !selected) return undefined;
-    const t = state.units.find((u) => u.id === mode.targetId);
-    return t ? forecast(ctx, selected, mode.to, t) : undefined;
-  }, [mode, selected, state.units, ctx]);
+  /** Mục tiêu dưới con trỏ khi đang chọn mục tiêu đánh. */
+  const previewTarget = mode.k === "target" && selected && inspectUnit && targetsFrom(selected, mode.to).some((t) => t.id === inspectUnit.id) ? inspectUnit : undefined;
+  const fc: Forecast | undefined = useMemo(
+    () => (mode.k === "target" && selected && previewTarget ? forecast(ctx, selected, mode.to, previewTarget) : undefined),
+    [mode, selected, previewTarget, ctx],
+  );
 
   const playerTurn = state.phase === "player" && state.outcome === "ongoing" && !alliesMoving;
+
+  /** Chạy lệnh; lệnh sai luật thì ghi lý do vào nhật ký thay vì làm hỏng màn. */
+  const tryRun = useCallback(
+    (cmd: Command): boolean => {
+      try {
+        run(cmd);
+        return true;
+      } catch (e) {
+        setLog((l) => [(e as Error).message, ...l].slice(0, 30));
+        return false;
+      }
+    },
+    [run],
+  );
 
   const onTile = useCallback(
     (x: number, y: number) => {
       const p: Pos = [x, y];
+      const prev = inspect;
       setInspect(p);
       setConfirmEnd(false);
       if (!playerTurn) return;
       const who = unitAt(p);
       const freshOwn = who && who.faction === "player" && !who.acted && !who.auto ? who : undefined;
+      const pick = (u: UnitState): Mode => (u.moved ? { k: "menu", id: u.id, to: u.pos } : { k: "selected", id: u.id });
 
-      if (mode.k === "idle") {
-        if (freshOwn) setMode({ k: "selected", id: freshOwn.id });
+      if (mode.k === "idle" || mode.k === "map") {
+        if (freshOwn) setMode(pick(freshOwn));
+        else if (mode.k === "map") setMode({ k: "idle" });
         return;
       }
       const me = state.units.find((u) => u.id === mode.id)!;
 
       if (mode.k === "selected") {
+        // Chạm lại chính mình: ra lệnh tại chỗ. Chạm ô xanh: đi tới đó, menu hành động hiện ngay.
+        if (p[0] === me.pos[0] && p[1] === me.pos[1]) return setMode({ k: "menu", id: me.id, to: p });
         const r = reachable(grid, setup.set, state.units, me);
-        if (r.cost.has(posKey(p))) return setMode({ k: "moved", id: me.id, to: p });
+        if (r.cost.has(posKey(p))) return setMode({ k: "menu", id: me.id, to: p });
         if (who && who.faction === "enemy") {
-          // Chạm thẳng vào địch: chọn ô đứng gần nhất đánh tới được.
+          // Chạm thẳng vào địch: chọn ô đứng gần nhất đánh tới được, hiện dự báo; chạm lần nữa là đánh.
           const stands = [...r.cost.entries()].filter(([k]) => inRange(unKey(k), who.pos, me.weapon.range)).sort((a, b) => a[1] - b[1] || a[0] - b[0]);
           const best = stands[0];
-          if (best) return setMode({ k: "forecast", id: me.id, to: unKey(best[0]), targetId: who.id });
+          if (best) return setMode({ k: "target", id: me.id, to: unKey(best[0]) });
         }
-        if (freshOwn) return setMode({ k: "selected", id: freshOwn.id });
+        if (freshOwn) return setMode(pick(freshOwn));
         return setMode({ k: "idle" });
       }
 
       const to = mode.to;
+      if (mode.k === "target") {
+        const t = who && targetsFrom(me, to).find((e) => e.id === who.id);
+        if (!t) return setMode({ k: "menu", id: me.id, to });
+        // Con trỏ đã ở trên mục tiêu (rê chuột, phím mũi tên, hoặc chạm lần trước): đánh luôn.
+        if (prev && prev[0] === p[0] && prev[1] === p[1] && tryRun({ type: "act", unitId: me.id, to, action: { kind: "attack", targetId: t.id } })) setMode({ k: "idle" });
+        return;
+      }
       if (mode.k === "skill") {
         if (who && skillTargets(setup, state, me, to, mode.skill).some((t) => t.id === who.id)) {
-          run({ type: "act", unitId: me.id, to, action: { kind: "skill", skill: mode.skill, targetId: who.id } });
-          return setMode({ k: "idle" });
+          if (tryRun({ type: "act", unitId: me.id, to, action: { kind: "skill", skill: mode.skill, targetId: who.id } })) setMode({ k: "idle" });
+          return;
         }
-        return setMode({ k: "moved", id: me.id, to });
+        return setMode({ k: "menu", id: me.id, to });
       }
-      const canHit = who && who.faction === "enemy" && inRange(to, who.pos, me.weapon.range) && !isShielded(state.units, who) && !hiddenFrom(setup, state, to, who);
-      if (mode.k === "forecast" && who && who.id === mode.targetId) {
-        run({ type: "act", unitId: me.id, to, action: { kind: "attack", targetId: who.id } });
-        return setMode({ k: "idle" });
+      if (mode.k === "partner") {
+        if (who && partnersFrom(me, to).some((o) => o.id === who.id)) return setMode({ k: "trade", id: me.id, to, withId: who.id });
+        return setMode({ k: "menu", id: me.id, to });
       }
-      if (canHit) return setMode({ k: "forecast", id: me.id, to, targetId: who.id });
-      if (mode.k === "moved") {
-        const r = reachable(grid, setup.set, state.units, me);
-        if (r.cost.has(posKey(p))) return setMode({ k: "moved", id: me.id, to: p });
-        return setMode({ k: "selected", id: me.id });
-      }
-      setMode({ k: "moved", id: me.id, to });
+      if (mode.k === "trade") return;
+      // Menu đang mở, chưa chốt chỗ đứng: chạm ô xanh khác để đổi ô đi tới.
+      if (!me.moved && reachable(grid, setup.set, state.units, me).cost.has(posKey(p))) setMode({ k: "menu", id: me.id, to: p });
     },
-    [playerTurn, unitAt, mode, state, grid, setup, run],
+    [playerTurn, unitAt, mode, state, grid, setup, inspect, targetsFrom, partnersFrom, tryRun],
   );
 
-  const cancel = useCallback(() => {
-    setMode((m) => (m.k === "forecast" || m.k === "target" || m.k === "skill" ? { k: "moved", id: m.id, to: m.to } : m.k === "moved" ? { k: "selected", id: m.id } : { k: "idle" }));
-  }, []);
+  /** Lùi một bước: menu con → menu hành động → bỏ ô đã chọn (quay lại, khi chưa chốt chỗ đứng) → bỏ chọn. */
+  const back = useCallback(() => {
+    setMode((m) => {
+      switch (m.k) {
+        case "target":
+        case "skill":
+        case "items":
+        case "equip":
+        case "partner":
+        case "trade":
+        case "info":
+          return { k: "menu", id: m.id, to: m.to };
+        case "menu":
+          return state.units.find((u) => u.id === m.id)?.moved ? { k: "idle" } : { k: "selected", id: m.id };
+        default:
+          return { k: "idle" };
+      }
+    });
+  }, [state.units]);
 
+  const pendingCount = alive(state, "player").filter((u) => !u.acted && !u.auto && !u.structure && !u.passive).length;
+
+  // Menu đang mở và các dòng của nó.
+  const entries: MenuEntry[] | undefined = (() => {
+    if (mode.k === "map") {
+      return [
+        {
+          key: "end",
+          label: pendingCount ? `Kết thúc lượt (còn ${pendingCount} quân chưa đi)` : "Kết thúc lượt",
+          act: () => {
+            setMode({ k: "idle" });
+            setAlliesMoving(true);
+          },
+        },
+        { key: "danger", label: `Vùng nguy hiểm: ${showDanger ? "tắt đi" : "bật lên"}`, act: () => setShowDanger((d) => !d) },
+        { key: "close", label: "Đóng", act: () => setMode({ k: "idle" }) },
+      ];
+    }
+    if (!selected || !("to" in mode)) return undefined;
+    const to = mode.to;
+    const toMenu = () => setMode({ k: "menu", id: selected.id, to });
+    const backRow: MenuEntry = { key: "back", label: "Trở lại", act: toMenu };
+    const bag = selected.bag ?? [];
+    switch (mode.k) {
+      case "menu": {
+        const out: MenuEntry[] = [];
+        const foes = targetsFrom(selected, to);
+        if (foes.length)
+          out.push({
+            key: "attack",
+            label: "Đánh",
+            act: () => {
+              setInspect([foes[0]!.pos[0], foes[0]!.pos[1]]);
+              setMode({ k: "target", id: selected.id, to });
+            },
+          });
+        for (const k of ["talk", "heal", "recruit", "fire"] as const) {
+          if (skillTargets(setup, state, selected, to, k).length) out.push({ key: `skill-${k}`, label: SKILL_BUTTON[k].label, act: () => setMode({ k: "skill", id: selected.id, to, skill: k }) });
+        }
+        if (bag.some((b) => b.kind === "item")) out.push({ key: "items", label: "Dùng đồ", act: () => setMode({ k: "items", id: selected.id, to }) });
+        if (bag.some((b) => b.kind === "weapon")) out.push({ key: "equip", label: "Trang bị", act: () => setMode({ k: "equip", id: selected.id, to }) });
+        const mates = partnersFrom(selected, to);
+        if (mates.length)
+          out.push({ key: "trade", label: "Trao đổi", act: () => setMode(mates.length === 1 ? { k: "trade", id: selected.id, to, withId: mates[0]!.id } : { k: "partner", id: selected.id, to }) });
+        out.push({ key: "info", label: "Thông tin", act: () => setMode({ k: "info", id: selected.id, to }) });
+        out.push({
+          key: "wait",
+          label: "Chờ",
+          act: () => {
+            if (tryRun({ type: "act", unitId: selected.id, to, action: { kind: "wait" } })) setMode({ k: "idle" });
+          },
+        });
+        if (!selected.moved) out.push({ key: "undo", label: "↩ Quay lại", act: back });
+        return out;
+      }
+      case "items":
+        return [
+          ...bag.flatMap((b, index) =>
+            b.kind === "item"
+              ? [{ key: `item-${index}`, label: `${b.item.name} (${b.uses})`, act: () => tryRun({ type: "free", unitId: selected.id, to, action: { kind: "item", index } }) && toMenu() }]
+              : [],
+          ),
+          backRow,
+        ];
+      case "equip":
+        return [
+          ...bag.flatMap((b, index) =>
+            b.kind === "weapon"
+              ? [{ key: `weapon-${index}`, label: `Cầm ${b.weapon.name} (bền ${b.durability})`, act: () => tryRun({ type: "swap", unitId: selected.id, index }) && toMenu() }]
+              : [],
+          ),
+          backRow,
+        ];
+      case "trade": {
+        const mate = state.units.find((u) => u.id === mode.withId)!;
+        const name = (b: BagSlot) => (b.kind === "weapon" ? `${b.weapon.name} (bền ${b.durability})` : `${b.item.name} (${b.uses})`);
+        return [
+          ...bag.map((b, give) => ({ key: `give-${give}`, label: `Đưa ${mate.name}: ${name(b)}`, act: () => void tryRun({ type: "free", unitId: selected.id, to, action: { kind: "trade", withId: mate.id, give } }) })),
+          ...(mate.bag ?? []).map((b, take) => ({ key: `take-${take}`, label: `Nhận: ${name(b)}`, act: () => void tryRun({ type: "free", unitId: selected.id, to, action: { kind: "trade", withId: mate.id, take } }) })),
+          { key: "done", label: "Xong", act: toMenu },
+        ];
+      }
+      case "target":
+      case "skill":
+      case "partner":
+      case "info":
+        return [backRow];
+      default:
+        return undefined;
+    }
+  })();
+  const modeKey = JSON.stringify(mode);
+  const menuIndex = entries && menuSel.key === modeKey ? Math.min(menuSel.i, entries.length - 1) : 0;
+
+  // Bàn phím: mũi tên dời con trỏ ô (hoặc dòng menu), Enter/Space chọn, Esc lùi lại.
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") cancel();
+      if (pendingScene || state.outcome !== "ongoing") return;
+      const el = e.target as HTMLElement | null;
+      if (el && ["INPUT", "SELECT", "TEXTAREA"].includes(el.tagName)) return;
+      const enter = e.key === "Enter" || e.key === " ";
+      const dir = ({ ArrowUp: [0, -1], ArrowDown: [0, 1], ArrowLeft: [-1, 0], ArrowRight: [1, 0] } as Record<string, [number, number]>)[e.key];
+      if (e.key === "Escape") {
+        e.preventDefault();
+        return back();
+      }
+      // Menu có dòng để chọn (trừ khi đang chọn mục tiêu trên bàn cờ): lên/xuống chọn dòng.
+      const menuKeys = entries && !(mode.k === "target" || mode.k === "skill" || mode.k === "partner");
+      if (menuKeys && (e.key === "ArrowUp" || e.key === "ArrowDown")) {
+        e.preventDefault();
+        const n = entries.length;
+        setMenuSel({ key: modeKey, i: (menuIndex + (e.key === "ArrowUp" ? n - 1 : 1)) % n });
+        return;
+      }
+      if (menuKeys && enter) {
+        e.preventDefault();
+        entries[menuIndex]?.act();
+        return;
+      }
+      if (dir) {
+        e.preventDefault();
+        const c = inspect ?? selected?.pos ?? [0, 0];
+        setInspect([Math.max(0, Math.min(grid.width - 1, c[0] + dir[0])), Math.max(0, Math.min(grid.height - 1, c[1] + dir[1]))]);
+        return;
+      }
+      if (enter && inspect) {
+        e.preventDefault();
+        if (el && el.tagName === "BUTTON") el.blur();
+        const who = unitAt(inspect);
+        const own = who && who.faction === "player" && !who.acted && !who.auto;
+        if (mode.k === "idle" && playerTurn && !own) setMode({ k: "map" });
+        else onTile(inspect[0], inspect[1]);
+      }
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [cancel]);
+  }, [back, entries, menuIndex, modeKey, mode.k, inspect, selected, grid, unitAt, playerTurn, onTile, pendingScene, state.outcome]);
 
   const endTurn = () => {
     const pending = alive(state, "player").some((u) => !u.acted && !u.auto);
@@ -369,7 +567,6 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
     setAlliesMoving(false);
     setSeenScenes(0);
     setMode({ k: "idle" });
-    setInspect(null);
     setLog(["Lượt 1 · Phe ta"]);
   };
 
@@ -383,17 +580,37 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
 
   const info = (selected && mode.k !== "idle" ? selected : inspectUnit) ?? undefined;
   const tile = inspect ? terrainAt(grid, setup.set, inspect[0], inspect[1]) : undefined;
-  // Ô ra lệnh: ô vừa chọn đi tới, hoặc chính chỗ đang đứng (đánh hay chờ tại chỗ, không cần đi).
-  const cmdPos: Pos | undefined = mode.k === "moved" ? mode.to : mode.k === "selected" && selected ? selected.pos : undefined;
-  const targets = selected && cmdPos ? targetsFrom(selected, cmdPos) : [];
 
   return (
     <div className="flex min-h-dvh flex-col lg:h-dvh lg:flex-row">
-      <section
-        className="relative max-h-[70dvh] w-full flex-none aspect-(--board) lg:max-h-none lg:flex-1 lg:aspect-auto"
-        style={{ "--board": `${grid.width} / ${grid.height}` } as React.CSSProperties}
-      >
-        <BattleStage view={view} onTile={onTile} />
+      <section className="relative h-[62dvh] w-full flex-none lg:h-auto lg:flex-1">
+        <BattleStage view={view} onTile={onTile} onHover={(x, y) => setInspect([x, y])} />
+        {entries && (
+          <div
+            className={`absolute top-2 z-10 flex w-60 max-w-[80%] flex-col gap-1 rounded border-2 border-son bg-giay/95 p-2 text-sm shadow-lg ${standPos && standPos[0] >= grid.width / 2 ? "left-2" : "right-2"}`}
+            role="group"
+            aria-label="Lệnh"
+            data-testid="action-menu"
+          >
+            {mode.k === "target" && (fc && previewTarget ? <ForecastPanel fc={fc} me={selected!} foe={previewTarget} /> : <p>Chọn một địch có viền đỏ. Rê chuột hoặc dùng phím mũi tên để xem dự báo; bấm lần nữa hoặc Enter để đánh.</p>)}
+            {mode.k === "skill" && <p>{SKILL_BUTTON[mode.skill].hint}</p>}
+            {mode.k === "partner" && <p>Chọn đồng đội đứng kề có viền đỏ để trao đổi đồ.</p>}
+            {mode.k === "trade" && <p className="text-dam">Trao đổi không hết lượt. Bấm một món để chuyển; xong thì vẫn đánh hoặc chờ được.</p>}
+            {mode.k === "info" && selected && <UnitCard u={selected} />}
+            {entries.map((en, i) => (
+              <button
+                key={en.key}
+                type="button"
+                className={`rounded px-2 py-1.5 text-left ${i === menuIndex ? "bg-son text-giay" : "hover:bg-son/15"}`}
+                data-testid={`menu-${en.key}`}
+                onMouseEnter={() => setMenuSel({ key: modeKey, i })}
+                onClick={en.act}
+              >
+                {en.label}
+              </button>
+            ))}
+          </div>
+        )}
         {state.phase === "enemy" && state.outcome === "ongoing" && (
           <div className="pointer-events-none absolute top-2 left-1/2 -translate-x-1/2 rounded bg-son px-3 py-1 text-sm text-giay">Lượt địch…</div>
         )}
@@ -462,81 +679,8 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
           </section>
         )}
 
-        {mode.k === "selected" && selected && <p className="text-sm">Chạm một ô xanh để đi, hoặc ra lệnh ngay tại chỗ.</p>}
-        {cmdPos && selected && (
-          <div className="flex flex-wrap gap-2" role="group" aria-label="Lệnh">
-            {targets.length > 0 && (
-              <button className="btn" data-testid="cmd-attack" onClick={() => setMode({ k: "target", id: selected.id, to: cmdPos })}>
-                Đánh
-              </button>
-            )}
-            {(["talk", "heal", "recruit", "fire"] as const)
-              .filter((k) => skillTargets(setup, state, selected, cmdPos, k).length > 0)
-              .map((k) => (
-                <button key={k} className="btn" data-testid={`skill-${k}`} onClick={() => setMode({ k: "skill", id: selected.id, to: cmdPos, skill: k })}>
-                  {SKILL_BUTTON[k].label}
-                </button>
-              ))}
-            {(selected.bag ?? []).map((b, index) =>
-              b.kind === "item" ? (
-                <button
-                  key={index}
-                  className="btn-ghost"
-                  data-testid={`use-item-${index}`}
-                  onClick={() => {
-                    try {
-                      run({ type: "act", unitId: selected.id, to: cmdPos, action: { kind: "item", index } });
-                      setMode({ k: "idle" });
-                    } catch (e) {
-                      setLog((l) => [(e as Error).message, ...l].slice(0, 30));
-                    }
-                  }}
-                >
-                  Dùng {b.item.name} ({b.uses})
-                </button>
-              ) : (
-                <button key={index} className="btn-ghost" data-testid={`swap-${index}`} onClick={() => run({ type: "swap", unitId: selected.id, index })}>
-                  Cầm {b.weapon.name}
-                </button>
-              ),
-            )}
-            <button
-              className="btn"
-              onClick={() => {
-                run({ type: "act", unitId: selected.id, to: cmdPos, action: { kind: "wait" } });
-                setMode({ k: "idle" });
-              }}
-            >
-              Chờ
-            </button>
-            <button className="btn-ghost" onClick={cancel}>
-              Hủy
-            </button>
-          </div>
-        )}
-        {mode.k === "target" && <p className="text-sm">Chạm vào một đơn vị địch có viền đỏ để xem dự báo.</p>}
-        {mode.k === "skill" && (
-          <div className="flex flex-wrap items-center gap-2 text-sm">
-            <p className="flex-1">{SKILL_BUTTON[mode.skill].hint}</p>
-            <button className="btn-ghost" onClick={cancel}>
-              Hủy
-            </button>
-          </div>
-        )}
-
-        {fc && selected && mode.k === "forecast" && (
-          <ForecastPanel
-            fc={fc}
-            me={selected}
-            foe={state.units.find((u) => u.id === mode.targetId)!}
-            onConfirm={() => {
-              run({ type: "act", unitId: selected.id, to: mode.to, action: { kind: "attack", targetId: mode.targetId } });
-              setMode({ k: "idle" });
-            }}
-            onCancel={cancel}
-          />
-        )}
-
+        {mode.k === "selected" && selected && <p className="text-sm">Chạm ô xanh để đi (menu hành động hiện ngay), chạm lại chính mình để ra lệnh tại chỗ. Bàn phím: mũi tên dời con trỏ, Enter chọn, Esc lùi.</p>}
+        {mode.k === "idle" && playerTurn && <p className="text-xs text-dam">Chuột: chạm quân để chọn, kéo hoặc lăn chuột để cuộn bàn cờ. Bàn phím: mũi tên dời con trỏ, Enter chọn (ở ô trống mở menu kết thúc lượt), Esc lùi.</p>}
         {info && <UnitCard u={info} />}
         {!info && tile && (
           <p className="text-sm">
@@ -650,8 +794,8 @@ function UnitCard({ u }: { u: UnitState }) {
   );
 }
 
-function ForecastPanel({ fc, me, foe, onConfirm, onCancel }: { fc: Forecast; me: UnitState; foe: UnitState; onConfirm: () => void; onCancel: () => void }) {
-  const col = (u: UnitState, s: Forecast["attacker"], other: Forecast["attacker"]) => {
+function ForecastPanel({ fc, me, foe }: { fc: Forecast; me: UnitState; foe: UnitState }) {
+  const col = (u: UnitState, st: Forecast["attacker"], other: Forecast["attacker"]) => {
     const after = Math.max(0, u.hp - (other.strikes > 0 ? other.damage * other.strikes : 0));
     return (
       <div>
@@ -660,35 +804,27 @@ function ForecastPanel({ fc, me, foe, onConfirm, onCancel }: { fc: Forecast; me:
           HP {u.hp} → {after}
         </p>
         <p>
-          Sát thương {s.canStrike ? s.damage : "—"}
-          {s.strikes > 1 && " ×2"}
-          {s.triangle > 0 && " ▲"}
-          {s.triangle < 0 && " ▼"}
+          Sát thương {st.canStrike ? st.damage : "—"}
+          {st.strikes > 1 && " ×2"}
+          {st.triangle > 0 && " ▲"}
+          {st.triangle < 0 && " ▼"}
         </p>
-        <p>Trúng {s.canStrike ? `${s.hit}%` : "—"}</p>
-        <p>Chí mạng {s.canStrike ? `${s.crit}%` : "—"}</p>
+        <p>Trúng {st.canStrike ? `${st.hit}%` : "—"}</p>
+        <p>Chí mạng {st.canStrike ? `${st.crit}%` : "—"}</p>
         <p>
           Bền {u.durability}
-          {s.broken && " (gãy)"}
+          {st.broken && " (gãy)"}
         </p>
       </div>
     );
   };
   return (
-    <div className="rounded border-2 border-son p-2 text-sm" data-testid="forecast">
+    <div className="rounded border border-son/50 p-2 text-xs" data-testid="forecast">
       <div className="grid grid-cols-2 gap-2">
         {col(me, fc.attacker, fc.defender)}
         {col(foe, fc.defender, fc.attacker)}
       </div>
-      <div className="mt-2 flex gap-2">
-        <button className="btn" onClick={onConfirm}>
-          Xác nhận đánh
-        </button>
-        <button className="btn-ghost" onClick={onCancel}>
-          Hủy
-        </button>
-      </div>
-      <p className="mt-1 text-xs text-dam">Chạm lại vào mục tiêu cũng là xác nhận.</p>
+      <p className="mt-1 text-dam">Bấm lần nữa vào mục tiêu hoặc Enter để đánh.</p>
     </div>
   );
 }

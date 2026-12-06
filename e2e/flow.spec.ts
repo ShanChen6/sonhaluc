@@ -1,14 +1,40 @@
 import { expect, test, type Page } from "@playwright/test";
 
 // Luồng bản chơi thử: tiêu đề → đặt tên → độ khó → chọn chương → hội thoại → chuẩn bị → trận (src/components/game/GameFlow.tsx).
-async function tapper(page: Page, w: number, h: number) {
-  const canvas = page.locator("[data-testid=battle-stage] canvas");
-  await expect(canvas).toBeVisible();
-  const box = (await canvas.boundingBox())!;
-  const size = Math.floor(Math.min(box.width / w, box.height / h));
-  const ox = box.x + (box.width - size * w) / 2;
-  const oy = box.y + (box.height - size * h) / 2;
-  return (x: number, y: number) => page.mouse.click(ox + x * size + size / 2, oy + y * size + size / 2);
+async function tapper(page: Page) {
+  const stage = page.getByTestId("battle-stage");
+  await expect(stage.locator("canvas")).toBeVisible();
+  await expect(stage).toHaveAttribute("data-size", /\d+/);
+  // Ô cỡ cố định, bàn cờ có thể đã cuộn: đọc vị trí ô từ data-* của khung bàn cờ mỗi lần chạm.
+  const read = () => stage.evaluate((el) => ({ size: Number(el.dataset.size), ox: Number(el.dataset.ox), oy: Number(el.dataset.oy) }));
+  return async (x: number, y: number) => {
+    await stage.scrollIntoViewIfNeeded();
+    const vp = page.viewportSize()!;
+    for (let i = 0; ; i++) {
+      const box = (await stage.boundingBox())!;
+      // Phần khung bàn cờ đang thấy trong cửa sổ (trên điện thoại khung có thể cao hơn màn hình).
+      const top = Math.max(0, -box.y);
+      const bottom = Math.min(box.height, vp.height - box.y);
+      const d = await read();
+      const px = d.ox + x * d.size + d.size / 2;
+      const py = d.oy + y * d.size + d.size / 2;
+      const inside = px >= d.size && px <= box.width - d.size && py >= top + d.size && py <= bottom - d.size;
+      if (inside || i >= 4) {
+        await page.mouse.click(box.x + px, box.y + py);
+        return;
+      }
+      // Ô nằm ngoài khung: kéo chuột cuộn bàn cờ cho ô về giữa phần đang thấy.
+      const cx = box.width / 2;
+      const cy = (top + bottom) / 2;
+      const dx = Math.max(-cx + 4, Math.min(cx - 4, cx - px));
+      const dy = Math.max(-(cy - top) + 4, Math.min(bottom - cy - 4, cy - py));
+      await page.mouse.move(box.x + cx, box.y + cy);
+      await page.mouse.down();
+      await page.mouse.move(box.x + cx + dx / 2, box.y + cy + dy / 2, { steps: 4 });
+      await page.mouse.move(box.x + cx + dx, box.y + cy + dy, { steps: 4 });
+      await page.mouse.up();
+    }
+  };
 }
 
 async function newGame(page: Page, name: string, difficulty = "Bình thường") {
@@ -42,7 +68,7 @@ test("đặt tên, xem hội thoại Ch.1, vào trận thấy nhiệm vụ và N
   await skipToBattle(page);
 
   await expect(page.getByTestId("objectives")).toContainText("hào trưởng");
-  const tap = await tapper(page, 20, 14);
+  const tap = await tapper(page);
   await tap(3, 12);
   await expect(page.getByTestId("unit-card")).toContainText("Ngô Quyền");
 
@@ -56,7 +82,8 @@ test("chọn quân là ra lệnh tại chỗ được, không cần đi", async 
   await newGame(page, "Hà");
   await page.getByRole("button", { name: /Chương 1:/ }).click();
   await skipToBattle(page);
-  const tap = await tapper(page, 20, 14);
+  const tap = await tapper(page);
+  await tap(3, 12);
   await tap(3, 12);
   const cmd = page.getByRole("group", { name: "Lệnh" });
   await expect(cmd.getByRole("button", { name: "Chờ" })).toBeVisible();
@@ -90,7 +117,7 @@ test("chiến dịch độc lập: chưa thắng chương nào vẫn nhảy th�
   await page.getByTestId("chapter-p2-ch01").click();
   await skipToBattle(page);
   await expect(page.getByTestId("objectives")).toContainText("đầu trò làng bên");
-  const tap = await tapper(page, 16, 10);
+  const tap = await tapper(page);
   await tap(3, 4);
   await expect(page.getByTestId("unit-card")).toContainText("Đinh Bộ Lĩnh");
 });
@@ -177,7 +204,7 @@ test("Ch.4 Trấn Giữ Ái Châu: nhiệm vụ Đối thoại, Dương Như Ng�
   await page.getByTestId("chapter-p1-ch04").click();
   await skipToBattle(page);
   await expect(page.getByTestId("objectives")).toContainText("Đối thoại");
-  const tap = await tapper(page, 20, 12);
+  const tap = await tapper(page);
   await tap(2, 9);
   await expect(page.getByTestId("unit-card")).toContainText("Dương Như Ngọc");
   await tap(1, 1);
@@ -229,15 +256,47 @@ test("bản lưu có điểm Support: xem hội thoại C ở chuẩn bị trậ
   await expect(page.getByTestId("support-dinh-cong-tru--ngo-quyen").getByRole("button")).toHaveCount(0);
 });
 
-test("bàn cờ phóng to bằng nút, vẫn chạm chọn quân được", async ({ page }) => {
+test("chuột: đi tới ô mới thì menu hành động hiện ngay, quay lại được khi chưa hành động", async ({ page }) => {
   await newGame(page, "An");
   await page.getByRole("button", { name: /Chương 1:/ }).click();
   await skipToBattle(page);
-  await page.getByRole("button", { name: "Phóng to" }).click();
-  await page.getByRole("button", { name: "Vừa khung" }).click();
-  const tap = await tapper(page, 20, 14);
+  const tap = await tapper(page);
   await tap(3, 12);
   await expect(page.getByTestId("unit-card")).toContainText("Ngô Quyền");
+  await tap(2, 11);
+  const menu = page.getByTestId("action-menu");
+  await expect(menu.getByRole("button", { name: "Chờ" })).toBeVisible();
+  await expect(menu.getByRole("button", { name: "Thông tin" })).toBeVisible();
+  await menu.getByRole("button", { name: /Quay lại/ }).click();
+  await expect(menu).toHaveCount(0);
+  await tap(2, 11);
+  await menu.getByRole("button", { name: "Chờ" }).click();
+  await expect(menu).toHaveCount(0);
+});
+
+test("bàn phím: mũi tên dời con trỏ, Enter chọn quân và mở menu, Esc lùi, Enter ở ô trống mở menu kết thúc lượt", async ({ page }) => {
+  await newGame(page, "Bình");
+  await page.getByRole("button", { name: /Chương 1:/ }).click();
+  await skipToBattle(page);
+  await expect(page.getByTestId("battle-stage")).toHaveAttribute("data-size", /\d+/);
+  // Con trỏ mở trận nằm ở Ngô Quyền.
+  await page.keyboard.press("Enter");
+  await expect(page.getByTestId("unit-card")).toContainText("Ngô Quyền");
+  await page.keyboard.press("ArrowLeft");
+  await page.keyboard.press("ArrowUp");
+  await page.keyboard.press("Enter");
+  const menu = page.getByTestId("action-menu");
+  await expect(menu.getByRole("button", { name: "Chờ" })).toBeVisible();
+  await page.keyboard.press("ArrowDown");
+  await page.keyboard.press("Escape");
+  await expect(menu).toHaveCount(0);
+  await page.keyboard.press("Escape");
+  await page.keyboard.press("ArrowUp");
+  await page.keyboard.press("ArrowUp");
+  await page.keyboard.press("Enter");
+  await expect(menu.getByRole("button", { name: /Kết thúc lượt/ })).toBeVisible();
+  await page.keyboard.press("Enter");
+  await expect(page.getByTestId("turn")).toHaveText(/Phe địch|Lượt 2/, { timeout: 15000 });
 });
 
 test("chuẩn bị trận: sửa vũ khí, đổi vũ khí từ kho, thăng cấp Dương Tam Kha", async ({ page }) => {

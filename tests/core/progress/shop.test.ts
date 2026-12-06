@@ -50,7 +50,7 @@ test("túi đồ: tối đa bagSize - 1 ô ngoài vũ khí đang cầm; cất v�
   assert.deepEqual(pr.inventory.convoy, [{ weaponId: "kiem-sat", durability: 30 }]);
 });
 
-test("trong trận: đổi vũ khí không mất lượt; dùng thuốc hồi HP, mất lượt, hết lần thì bỏ khỏi túi; túi còn lại ghi về đội hình", () => {
+test("trong trận: đổi vũ khí không mất lượt; dùng thuốc hồi HP, không hết lượt, hết lần thì bỏ khỏi túi; túi còn lại ghi về đội hình", () => {
   const pr: Progress = { ...rich(), roster: { u: { ...rich().roster.u!, bag: [{ weaponId: "cung-go", durability: 10 }, { itemId: "thuoc-tri-thuong", uses: 1 }] } } };
   const [u] = applyRoster([mkUnit("u", "player", [0, 0])], pr.roster, weapon, new Set(), item);
   assert.equal(u!.bag!.length, 2);
@@ -60,11 +60,12 @@ test("trong trận: đổi vũ khí không mất lượt; dùng thuốc hồi HP
   let me = s.units.find((x) => x.id === "u")!;
   assert.equal(me.weapon.id, "cung-go");
   assert.equal(me.acted, false);
-  const r = applyCommand(setup, s, { type: "act", unitId: "u", to: [0, 0], action: { kind: "item", index: 1 } });
+  const r = applyCommand(setup, s, { type: "free", unitId: "u", to: [0, 0], action: { kind: "item", index: 1 } });
   s = r.state;
   me = s.units.find((x) => x.id === "u")!;
   assert.equal(me.hp, 15);
-  assert.equal(me.acted, true);
+  assert.equal(me.acted, false, "dùng đồ không hết lượt");
+  assert.equal(me.moved, true);
   assert.equal(me.bag!.length, 1);
   assert.ok(r.events.some((e) => e.type === "use-item"));
   const report = settleVictory(RULESET.rules, pr, setup, start, { ...s, outcome: "victory" });
@@ -81,9 +82,28 @@ test("dùng đồ: đầy máu không uống thuốc; lương khô cộng Lươn
     { kind: "item" as const, item: item("ruou-khao-quan"), uses: 1 },
   ];
   const s = createBattle([mkUnit("u", "player", [0, 0], { bag }), mkUnit("v", "player", [1, 0], { bag }), mkUnit("e", "enemy", [4, 4])], { seed: 1, morale: 50, playerSupply: 10 });
-  assert.throws(() => applyCommand(setup, s, { type: "act", unitId: "u", to: [0, 0], action: { kind: "item", index: 0 } }), /đầy máu/);
-  assert.equal(applyCommand(setup, s, { type: "act", unitId: "u", to: [0, 0], action: { kind: "item", index: 1 } }).state.supply.player, 15);
-  const s2 = applyCommand(setup, s, { type: "act", unitId: "u", to: [0, 0], action: { kind: "item", index: 2 } }).state;
+  assert.throws(() => applyCommand(setup, s, { type: "free", unitId: "u", to: [0, 0], action: { kind: "item", index: 0 } }), /đầy máu/);
+  assert.equal(applyCommand(setup, s, { type: "free", unitId: "u", to: [0, 0], action: { kind: "item", index: 1 } }).state.supply.player, 15);
+  const s2 = applyCommand(setup, s, { type: "free", unitId: "u", to: [0, 0], action: { kind: "item", index: 2 } }).state;
   assert.equal(s2.morale.player, 55);
-  assert.throws(() => applyCommand(setup, s2, { type: "act", unitId: "v", to: [1, 0], action: { kind: "item", index: 3 } }), /một lần/);
+  assert.throws(() => applyCommand(setup, s2, { type: "free", unitId: "v", to: [1, 0], action: { kind: "item", index: 3 } }), /một lần/);
+});
+
+test("trao đổi đồ với đồng đội kề bên không hết lượt; đi rồi thì chốt chỗ đứng, vẫn đánh được", () => {
+  const setup = mkSetup(OPEN_5X5);
+  const potion = { kind: "item" as const, item: item("thuoc-tri-thuong"), uses: 3 };
+  let s = createBattle([mkUnit("u", "player", [0, 0], { bag: [potion] }), mkUnit("v", "player", [2, 1]), mkUnit("npc", "player", [0, 2], { transient: true }), mkUnit("e", "enemy", [4, 1])], { seed: 1, morale: 50, playerSupply: 10 });
+  assert.throws(() => applyCommand(setup, s, { type: "free", unitId: "u", to: [0, 1], action: { kind: "trade", withId: "npc", give: 0 } }), /chủ chốt/);
+  assert.throws(() => applyCommand(setup, s, { type: "free", unitId: "u", to: [0, 0], action: { kind: "trade", withId: "v", give: 0 } }), /kề/);
+  s = applyCommand(setup, s, { type: "free", unitId: "u", to: [1, 1], action: { kind: "trade", withId: "v", give: 0 } }).state;
+  const u = s.units.find((x) => x.id === "u")!;
+  assert.deepEqual(u.pos, [1, 1]);
+  assert.equal(u.bag!.length, 0);
+  assert.equal(s.units.find((x) => x.id === "v")!.bag!.length, 1);
+  assert.equal(u.acted, false);
+  assert.throws(() => applyCommand(setup, s, { type: "act", unitId: "u", to: [3, 1], action: { kind: "wait" } }), /không đi tiếp/);
+  s = applyCommand(setup, s, { type: "act", unitId: "u", to: [1, 1], action: { kind: "wait" } }).state;
+  assert.equal(s.units.find((x) => x.id === "u")!.acted, true);
+  s = applyCommand(setup, applyCommand(setup, s, { type: "end-turn" }).state, { type: "end-turn" }).state;
+  assert.equal(s.units.find((x) => x.id === "u")!.moved, undefined, "sang lượt mới thì đi lại được");
 });

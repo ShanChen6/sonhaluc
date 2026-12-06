@@ -143,11 +143,11 @@ Game chỉ phát hành trên web, nên giao diện phải dùng được ở m�
 
 Nguyên tắc:
 
-- **Canvas co giãn** theo khung nhìn, giữ tỉ lệ ô; camera kéo/zoom được khi bản đồ lớn hơn màn hình.
+- **Ô cỡ cố định, không zoom** (Shan chốt 06/12/2026); canvas co giãn theo khung nhìn, camera kéo/lăn chuột/theo con trỏ bàn phím khi bản đồ lớn hơn màn hình.
 - **HUD và menu dựng bằng HTML/CSS** đè lên canvas để tận dụng responsive của trình duyệt và chữ tiếng Việt sắc nét; canvas chỉ vẽ bàn cờ và hiệu ứng.
 - **Điều khiển thống nhất** chuột, cảm ứng và bàn phím qua một lớp `InputAdapter`:
   - Chạm 1 lần chọn đơn vị/ô, chạm lần 2 xác nhận (thay cho hover trên máy tính).
-  - Kéo một ngón di chuyển camera, chụm hai ngón để zoom.
+  - Kéo một ngón (hoặc chuột) di chuyển camera; phím mũi tên di con trỏ ô, Enter chọn, Esc lùi.
   - Nhấn giữ để xem thông tin đơn vị hoặc địa hình.
 - Vùng chạm tối thiểu 44×44px; chữ hội thoại tối thiểu 16px trên điện thoại.
 - Kiểm thử trên Chrome, Safari (iOS) và Firefox, cả hướng dọc lẫn ngang.
