@@ -4,7 +4,7 @@
 // bằng AI từng bước để người chơi theo kịp. Bàn cờ PixiJS chỉ vẽ; HUD và menu là React.
 
 import dynamic from "next/dynamic";
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { nextAllyCommand, nextEnemyCommand } from "@/core/ai/ai";
 import { forecast, moraleTier, type Forecast } from "@/core/combat/combat";
 import { manhattan, posKey, terrainAt, unKey, type Pos } from "@/core/grid/grid";
@@ -31,7 +31,7 @@ import {
 import { isShielded, SKILL } from "@/core/skills/skills";
 import type { BagSlot, UnitState } from "@/core/types";
 import { STAT_LABEL } from "@/components/labels";
-import type { StageView } from "@/app/game/stage/BattleStage";
+import type { BoardLayout, StageView } from "@/app/game/stage/BattleStage";
 import Dialogue from "@/components/story/Dialogue";
 import type { StoryScene } from "@/data/schema";
 
@@ -205,6 +205,8 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
   });
   const [menuSel, setMenuSel] = useState({ key: "", i: 0 });
   const [showDanger, setShowDanger] = useState(false);
+  const [board, setBoard] = useState<BoardLayout | null>(null);
+  const sectionRef = useRef<HTMLElement>(null);
   const [speed, setSpeed] = useState(0);
   const [log, setLog] = useState<string[]>(() => ["Lượt 1 · Phe ta", ...(hints ?? []).map((h) => `Mẹo: ${h}`)]);
   const [confirmEnd, setConfirmEnd] = useState(false);
@@ -430,7 +432,9 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
             setAlliesMoving(true);
           },
         },
-        { key: "danger", label: `Vùng nguy hiểm: ${showDanger ? "tắt đi" : "bật lên"}`, act: () => setShowDanger((d) => !d) },
+        { key: "danger", label: `Vùng nguy hiểm: ${showDanger ? "tắt đi" : "bật lên"} (D)`, act: () => setShowDanger((d) => !d) },
+        { key: "speed", label: `Tốc độ địch: ${SPEEDS[speed]!.label} (S)`, act: () => setSpeed((v) => (v + 1) % SPEEDS.length) },
+        ...(onExit ? [{ key: "exit", label: "Rời trận", act: onExit }] : []),
         { key: "close", label: "Đóng", act: () => setMode({ k: "idle" }) },
       ];
     }
@@ -535,6 +539,22 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
         entries[menuIndex]?.act();
         return;
       }
+      if (!e.ctrlKey && !e.metaKey && !e.altKey) {
+        const k = e.key.toLowerCase();
+        if (k === "d") return setShowDanger((d) => !d);
+        if (k === "s") return setSpeed((v) => (v + 1) % SPEEDS.length);
+        if (k === "e" && playerTurn) return setMode({ k: "map" });
+        if (k === "n" && playerTurn && (mode.k === "idle" || mode.k === "selected" || mode.k === "map")) {
+          // Quân kế tiếp chưa đi (Shift + N: quân trước).
+          const ready = alive(state, "player").filter((u) => !u.acted && !u.auto && !u.structure && !u.passive);
+          if (!ready.length) return;
+          const cur = ready.findIndex((u) => u.id === selected?.id || (inspect && u.pos[0] === inspect[0] && u.pos[1] === inspect[1]));
+          const step = e.shiftKey ? ready.length - 1 : 1;
+          const next = ready[cur < 0 ? (e.shiftKey ? ready.length - 1 : 0) : (cur + step) % ready.length]!;
+          setInspect([next.pos[0], next.pos[1]]);
+          return setMode({ k: "selected", id: next.id });
+        }
+      }
       if (dir) {
         e.preventDefault();
         const c = inspect ?? selected?.pos ?? [0, 0];
@@ -552,7 +572,7 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [back, entries, menuIndex, modeKey, mode.k, inspect, selected, grid, unitAt, playerTurn, onTile, pendingScene, state.outcome]);
+  }, [back, entries, menuIndex, modeKey, mode.k, inspect, selected, grid, unitAt, playerTurn, onTile, pendingScene, state]);
 
   const endTurn = () => {
     const pending = alive(state, "player").some((u) => !u.acted && !u.auto);
@@ -583,11 +603,12 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
 
   return (
     <div className="flex min-h-dvh flex-col lg:h-dvh lg:flex-row">
-      <section className="relative h-[62dvh] w-full flex-none lg:h-auto lg:flex-1">
-        <BattleStage view={view} onTile={onTile} onHover={(x, y) => setInspect([x, y])} />
+      <section ref={sectionRef} className="relative h-[62dvh] w-full flex-none overflow-hidden lg:h-auto lg:flex-1">
+        <BattleStage view={view} onTile={onTile} onHover={(x, y) => setInspect([x, y])} onLayout={setBoard} />
         {entries && (
           <div
-            className={`absolute top-2 z-10 flex w-60 max-w-[80%] flex-col gap-1 rounded border-2 border-son bg-giay/95 p-2 text-sm shadow-lg ${standPos && standPos[0] >= grid.width / 2 ? "left-2" : "right-2"}`}
+            className="absolute z-10 flex w-60 max-w-[80%] flex-col gap-1 rounded border-2 border-son bg-giay/95 p-2 text-sm shadow-lg"
+            style={menuStyle(board, mode.k === "map" ? inspect : standPos, sectionRef.current)}
             role="group"
             aria-label="Lệnh"
             data-testid="action-menu"
@@ -679,8 +700,8 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
           </section>
         )}
 
-        {mode.k === "selected" && selected && <p className="text-sm">Chạm ô xanh để đi (menu hành động hiện ngay), chạm lại chính mình để ra lệnh tại chỗ. Bàn phím: mũi tên dời con trỏ, Enter chọn, Esc lùi.</p>}
-        {mode.k === "idle" && playerTurn && <p className="text-xs text-dam">Chuột: chạm quân để chọn, kéo hoặc lăn chuột để cuộn bàn cờ. Bàn phím: mũi tên dời con trỏ, Enter chọn (ở ô trống mở menu kết thúc lượt), Esc lùi.</p>}
+        {mode.k === "selected" && selected && <p className="text-sm">Chạm ô xanh để đi (menu hành động hiện ngay), chạm lại chính mình để ra lệnh tại chỗ.</p>}
+        <KeyHelp />
         {info && <UnitCard u={info} />}
         {!info && tile && (
           <p className="text-sm">
@@ -691,13 +712,13 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
 
         <div className="flex flex-wrap gap-2">
           <button className="btn" onClick={endTurn} disabled={!playerTurn}>
-            {confirmEnd ? "Còn quân chưa đi. Vẫn kết thúc?" : "Kết thúc lượt"}
+            {confirmEnd ? "Còn quân chưa đi. Vẫn kết thúc?" : "Kết thúc lượt (E)"}
           </button>
           <button className="btn-ghost" aria-pressed={showDanger} onClick={() => setShowDanger((d) => !d)}>
-            Vùng nguy hiểm: {showDanger ? "bật" : "tắt"}
+            Vùng nguy hiểm: {showDanger ? "bật" : "tắt"} (D)
           </button>
           <button className="btn-ghost" onClick={() => setSpeed((s) => (s + 1) % SPEEDS.length)}>
-            Tốc độ địch {SPEEDS[speed]!.label}
+            Tốc độ địch {SPEEDS[speed]!.label} (S)
           </button>
         </div>
 
@@ -751,6 +772,42 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
         </div>
       )}
     </div>
+  );
+}
+
+/**
+ * Đặt menu ở mép khung bàn cờ phía đối diện với quân (quân nửa trái thì menu bên phải và ngược lại), ngang hàng với quân:
+ * gần mắt nhìn mà không che quân và các ô quanh nó (mục tiêu thường đứng kề).
+ */
+function menuStyle(board: BoardLayout | null, at: Pos | null | undefined, box: HTMLElement | null): React.CSSProperties {
+  if (!board || !at || !box) return { top: 8, right: 8 };
+  const gap = 8;
+  const h = box.clientHeight;
+  if (box.clientWidth < 640) {
+    // Khung hẹp (điện thoại): menu nằm nửa trên hoặc nửa dưới, phía không có quân.
+    const cy = board.oy + (at[1] + 0.5) * board.size;
+    return cy > h / 2 ? { top: gap, right: gap, maxHeight: h / 2 - 2 * gap, overflowY: "auto" } : { bottom: gap, right: gap, maxHeight: h / 2 - 2 * gap, overflowY: "auto" };
+  }
+  const cx = board.ox + (at[0] + 0.5) * board.size;
+  const top = Math.max(gap, Math.min(h - gap - 160, board.oy + at[1] * board.size - board.size));
+  const side = cx < box.clientWidth / 2 ? { right: gap } : { left: gap };
+  return { ...side, top, maxHeight: h - top - gap, overflowY: "auto" };
+}
+
+function KeyHelp() {
+  return (
+    <details className="text-xs text-dam" data-testid="key-help" open>
+      <summary className="cursor-pointer">Điều khiển (chuột hoặc bàn phím)</summary>
+      <ul className="mt-1 flex flex-col gap-0.5">
+        <li>Chuột: chạm quân để chọn, chạm ô xanh để đi, kéo hoặc lăn chuột để cuộn bàn cờ.</li>
+        <li>
+          <kbd>↑↓←→</kbd> dời con trỏ ô (khi menu mở: chọn dòng) · <kbd>Enter</kbd>/<kbd>Space</kbd> chọn · <kbd>Esc</kbd> lùi một bước
+        </li>
+        <li>
+          <kbd>N</kbd> quân kế tiếp chưa đi (<kbd>Shift</kbd>+<kbd>N</kbd>: quân trước) · <kbd>E</kbd> menu kết thúc lượt · <kbd>D</kbd> vùng nguy hiểm · <kbd>S</kbd> tốc độ địch
+        </li>
+      </ul>
+    </details>
   );
 }
 

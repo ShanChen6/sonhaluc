@@ -31,6 +31,14 @@ interface Props {
   onTile: (x: number, y: number) => void;
   /** Chuột lướt qua một ô (con trỏ ô đi theo chuột). */
   onHover?: (x: number, y: number) => void;
+  /** Vị trí bàn cờ trên khung (cỡ ô, góc trên trái) mỗi khi đổi: để đặt menu cạnh ô. */
+  onLayout?: (l: BoardLayout) => void;
+}
+
+export interface BoardLayout {
+  size: number;
+  ox: number;
+  oy: number;
 }
 
 // Màu tạm theo bảng "giấy dó – nét mực" (art-direction.md); bảng màu chính thức chốt ở M2.
@@ -78,13 +86,18 @@ export function shortName(name: string): string {
     .join("");
 }
 
-/** Cỡ ô cố định (px), không thu phóng (Shan 06/12/2026); màn hẹp dùng cỡ nhỏ hơn. Bàn cờ to hơn khung thì kéo hoặc cuộn để xem. */
-const TILE = 48;
-const TILE_NARROW = 40;
+/**
+ * Cỡ ô không thu phóng (Shan 06/12/2026): chỉ phụ thuộc cỡ màn hình, không phụ thuộc bản đồ, nên mọi chương cùng cỡ ô trên một máy.
+ * Lấy theo khung chứa vừa bản đồ chuẩn 20×14 (chương nhỏ), bội số của 4, trong khoảng 40–64px. Bản đồ lớn hơn thì kéo hoặc cuộn.
+ */
+const TILE_MIN = 40;
+const TILE_MAX = 64;
+const REF_COLS = 20;
+const REF_ROWS = 14;
 /** Ngưỡng (px) phân biệt chạm với kéo. */
 const DRAG_SLOP = 8;
 
-export default function BattleStage({ view, onTile, onHover }: Props) {
+export default function BattleStage({ view, onTile, onHover, onLayout }: Props) {
   const hostRef = useRef<HTMLDivElement>(null);
   // Camera: pan là độ lệch (px) của bàn cờ so với vị trí căn giữa.
   const camRef = useRef({ panX: 0, panY: 0 });
@@ -92,6 +105,7 @@ export default function BattleStage({ view, onTile, onHover }: Props) {
   const viewRef = useRef(view);
   const onTileRef = useRef(onTile);
   const onHoverRef = useRef(onHover);
+  const onLayoutRef = useRef(onLayout);
   const drawRef = useRef<() => void>(() => {});
   /** Ô con trỏ ở lần vẽ trước: con trỏ đổi chỗ (bàn phím) thì cuộn cho nó lọt vào khung. */
   const lastCursorRef = useRef<string | undefined>(undefined);
@@ -100,6 +114,7 @@ export default function BattleStage({ view, onTile, onHover }: Props) {
     viewRef.current = view;
     onTileRef.current = onTile;
     onHoverRef.current = onHover;
+    onLayoutRef.current = onLayout;
     drawRef.current();
   });
 
@@ -128,7 +143,11 @@ export default function BattleStage({ view, onTile, onHover }: Props) {
       board.addChild(tiles, marks, units);
       app.stage.addChild(board);
 
-      const fit = () => (app.screen.width < 640 ? TILE_NARROW : TILE);
+      const fit = () => {
+        const raw = Math.min(app.screen.width / REF_COLS, app.screen.height / REF_ROWS);
+        return Math.max(TILE_MIN, Math.min(TILE_MAX, Math.floor(raw / 4) * 4));
+      };
+      let lastLayout = "";
       /** Giữ bàn cờ không trôi khỏi khung: khi to hơn khung thì mép bàn không lọt vào trong. */
       const clampPan = () => {
         const v = viewRef.current;
@@ -249,6 +268,11 @@ export default function BattleStage({ view, onTile, onHover }: Props) {
         board.position.set(ox, oy);
         // Cho kiểm thử trình duyệt biết ô nằm đâu trên canvas.
         Object.assign(host.dataset, { size: String(size), ox: String(ox), oy: String(oy) });
+        const key = `${size},${ox},${oy}`;
+        if (key !== lastLayout) {
+          lastLayout = key;
+          onLayoutRef.current?.({ size, ox, oy });
+        }
 
         tiles.clear();
         for (let y = 0; y < v.grid.height; y++) {

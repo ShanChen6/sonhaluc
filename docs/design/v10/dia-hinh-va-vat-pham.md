@@ -1,0 +1,68 @@
+# Địa hình và vật phẩm trong trận
+
+> Trạng thái: **tra cứu**, sinh từ `content/terrain/terrain.json`, `content/items/items.json`, `content/shop/shop.json` (07/12/2026). Mọi con số là **số tạm**.
+
+## 1. Địa hình (25 loại)
+
+Số trong bảng là điểm di chuyển tốn khi bước vào ô; "—" là không đi được. Né cộng vào tỉ lệ né, Thủ cộng vào phòng thủ của đơn vị đứng trên ô.
+
+| Địa hình | Bộ | Kỵ | Nặng | Thuyền nhẹ | Thuyền lớn | Lội nước | Né | Thủ | Ghi chú |
+| :--- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :--- |
+| Đồng bằng (`plain`) | 1 | 1 | 1 | — | — | 1 | +0 | +0 |  |
+| Đường cái (`road`) | 1 | 1 | 1 | — | — | 1 | +0 | +0 |  |
+| Rừng (`forest`) | 2 | 3 | 2 | — | — | 2 | +20 | +1 | lối hẹp |
+| Gò đồi (`hill`) | 2 | 3 | 3 | — | — | 2 | +15 | +1 | tốn lương ×1.5, đất cao |
+| Núi đá (`mountain`) | 3 | — | — | — | — | — | +30 | +2 | tốn lương ×1.5, đất cao |
+| Đầm lầy (`swamp`) | 2 | 4 | 3 | 2 | — | 1 | +10 | +0 | lối hẹp, khó đi |
+| Nước nông (`shallow-water`) | 3 | — | — | 1 | 2 | 1 | +0 | +0 | nước, khó đi |
+| Sông sâu (`river`) | — | — | — | 1 | 1 | 2 | +0 | +0 | nước |
+| Làng (`village`) | 1 | 1 | 1 | — | — | 1 | +10 | +1 | hồi 5% HP đầu lượt, làng |
+| Đồn lũy (`fort`) | 1 | 2 | 1 | — | — | 1 | +20 | +2 | hồi 10% HP đầu lượt, công sự |
+| Sông (cọc ngầm dưới nước) (`stake-hidden`) | — | — | — | 1 | 1 | 2 | +0 | +0 | nước, ẩn |
+| Bãi cọc lộ (`stake-revealed`) | — | — | — | 2 | — | 2 | +10 | +0 | nước |
+| Bãi bồi (nước rút) (`mudflat`) | 2 | 3 | 2 | — | — | 1 | +5 | +0 | khó đi |
+| Lũy đất (`rampart`) | 2 | — | 2 | — | — | 2 | +20 | +3 | công sự, đất cao |
+| Cổng thành (mở) (`gate`) | 1 | 1 | 1 | — | — | 1 | +10 | +2 | công sự, lối hẹp |
+| Cổng thành (đã khóa) (`gate-closed`) | — | — | — | — | — | — | +0 | +0 | công sự |
+| Cửa động (`cave`) | 1 | — | 2 | — | — | 1 | +25 | +2 | ẩn, lối hẹp |
+| Vách núi (lối động còn bịt) (`cave-sealed`) | — | — | — | — | — | — | +0 | +0 | đất cao |
+| Bến đò (`ferry`) | 1 | 2 | 1 | 1 | 2 | 1 | +0 | +0 | nước |
+| Đường đê (`dike`) | 1 | 1 | 1 | — | — | 1 | +5 | +0 | đất cao |
+| Điện / chốt chỉ huy (`palace`) | 1 | 2 | 1 | — | — | 1 | +15 | +2 | hồi 10% HP đầu lượt, công sự |
+| Vách đá (`cliff`) | — | — | — | — | — | — | +0 | +0 | đất cao |
+| Tường thành (`citadel-wall`) | — | — | — | — | — | — | +0 | +0 | công sự |
+| Bãi lau (`reeds`) | 2 | 3 | 3 | 2 | — | 1 | +15 | +0 | ẩn nấp, lối hẹp |
+| Cầu tre (`bridge`) | 1 | 2 | 2 | 1 | — | 1 | +0 | +0 | lối hẹp |
+
+Nhóm theo vai trò trên bản đồ:
+
+- **Đất bằng, đường**: Đồng bằng, Đường cái, Đường đê, Cầu tre, Bến đò (bến đò là chỗ duy nhất cả bộ binh lẫn thuyền cùng đứng được).
+- **Che chắn, chậm bước**: Rừng, Gò đồi, Núi đá (kỵ và quân nặng không lên được), Đầm lầy, Bãi lau (ẩn nấp: quân đứng trong lau chỉ bị đánh từ ô kề, cung nỏ đứng xa không bắn tới).
+- **Nước**: Nước nông (bộ binh lội chậm), Sông sâu (chỉ thuyền và quân lội nước).
+- **Hồi máu, công sự**: Làng (hồi 5%), Đồn lũy và Điện/chốt chỉ huy (hồi 10%, Thủ +2), Lũy đất (Thủ +3), Cổng thành mở/khóa, Tường thành, Vách đá, Cửa động và lối động còn bịt.
+- **Đổi theo con nước** (khai báo trong file chương, `environment.overrides`): *bãi cọc* (`stake-field`: nước lên là Sông có cọc ngầm, nước rút là Bãi cọc lộ, thuyền lớn mắc cọc); *bãi triều* (`tidal-flat`: nước lên là Nước nông, nước rút là Bãi bồi); *chỗ cạn* riêng một chương (ví dụ `ford-lam` ở Phần 4 Ch.8: nước lên là Sông sâu, rút là Nước nông).
+- **Đổi do kịch bản**: sự kiện chương có thể đổi ô giữa trận (`set-tiles`): đóng cổng, mở lối động, phá lũy.
+
+## 2. Vật phẩm: kiếm ở đâu
+
+### 2.1 Trong trận
+
+- **Rương trên bản đồ** (ô vàng nhỏ): hiện có ở 25 chương, tổng 63 rương. Quân ta bước vào ô là nhặt. Hiện rương cho **Lương thảo** (nếu có số) và được tính vào nhiệm vụ kiểu "Mở 2 rương"; phần thưởng thật (vật liệu, vũ khí, đồ dùng) nhận khi đạt nhiệm vụ đó lúc thắng trận. Rương chưa trao thẳng món đồ.
+- **Đồ mang theo**: mỗi nhân vật chủ chốt có túi 4 ô (ngoài vũ khí đang cầm). Dùng đồ, trao đổi trong trận không hết lượt.
+- Địch **không rơi đồ** khi bị hạ.
+
+### 2.2 Sau trận
+
+- **Thắng chương**: 300 quan; mỗi nhiệm vụ phụ, nhân vật, tinh thông đạt thêm 100 quan.
+- **Phần thưởng nhiệm vụ** (ghi trong file chương): vật liệu rèn (335 chỗ), đồ dùng hoặc vật phẩm thăng cấp (99 chỗ), vũ khí (23 chỗ).
+- **Khu thao luyện**: quan theo bậc khó (giảm dần khi đánh lại nhiều lần), vật liệu ở lần thắng đầu.
+
+### 2.3 Cửa hàng (màn chuẩn bị)
+
+| Loại | Món (giá, quan) |
+| :--- | :--- |
+| Đồ dùng | Thuốc trị thương hồi 10 HP, 3 lần (300) · Thuốc nam hồi 20 HP, 3 lần, từ Phần 7 (700) · Lương khô +5 Lương thảo (200) · Rượu khao quân +5 Sĩ khí (400) |
+| Vũ khí | Kiếm sắt, Giáo sắt (400) · Giáo kỵ, Đao phủ việt (500) · Cung gỗ (400) · Nỏ (600) · Quạt lệnh (300) · Đại đao, nửa sau mỗi phần (900) · Hỏa súng, Phần 7–10 (1200) · Hỏa hổ, Phần 10 (1500) |
+| Khác | Vật liệu rèn (250) · Binh phù, Chiến mã lệnh, Ấn triện: vật phẩm thăng cấp, nửa sau mỗi phần (3000) |
+
+Bán lại được 50% giá mua (đồ đã dùng bớt thì tính theo số lần còn lại).

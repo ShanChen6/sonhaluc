@@ -17,50 +17,61 @@
       "h": "hill",
       "s": "swamp",
       "v": "village",
-      "w": "shallow-water"
+      "w": "shallow-water",
+      "M": "mountain",
+      "b": "bridge",
+      "e": "reeds"
     },
     "rows": [
-      "..f..hh..ss...f..F..",
-      ".F...h..sss..v......",
-      "....=====ss.....hh..",
-      "f..=..f..s.====.....",
-      "..=..v...s=...=..f..",
-      "RRRRRRRwwRRRRRwwRRRB",
-      "RRRRRRRwwRRRRRwwRRRB",
-      "..=..f...ss...=..v..",
-      "..=.....sss..=...F..",
-      "f.=..h...s..=....h..",
-      "..===....s.==...f...",
-      "v....f..ss.......hh."
+      "MMhffffff............ffffffhMM",
+      "MMh.....f.....fff....f......MM",
+      "MMM.F=..f.....fff....f..F.h.MM",
+      "MMM..==.f.v....f..ss....=...MM",
+      "MMM...=..........hss....=.fhMM",
+      "MMhff.=f..sss....=....ff=...hh",
+      "MMh...=...sssf...=..hh..=.....",
+      "MM....=..........=..v...=.ff..",
+      "hh....=...ss..e..========.....",
+      "RRRRRRwwRRRRRs.e.....RRRbRRRBR",
+      "RRRRRRwwRRRRRRRRwwRRRRRRbRRRBR",
+      "...ee.=.....RRRRwwRRRR..=.e...",
+      "......=......v..==.ss...=.....",
+      "......==================....f.",
+      "...F..................f==...f.",
+      ".........sss.......ff.f..F....",
+      "..ff.....sss....v..ff.........",
+      "..ff........hh.............h.f",
+      ".vff........hh...............f",
+      "......................fffffff."
     ]
   },
   "areas": {
     "ban-1": {
       "rect": [
-        0,
-        0,
         3,
-        3
+        1,
+        7,
+        4
       ]
     },
     "ban-2": {
       "rect": [
-        15,
-        0,
-        19,
-        2
+        21,
+        1,
+        27,
+        4
       ]
     },
     "ban-3": {
       "rect": [
-        15,
-        8,
-        19,
-        10
+        22,
+        14,
+        28,
+        18
       ]
     }
   },
-  "turnLimit": 12,
+  "turnLimit": 15,
   "startingSupply": 70,
   "startingMorale": 70,
   "player": [
@@ -68,56 +79,56 @@
       "id": "ngo-quyen",
       "unitId": "ngo-quyen",
       "at": [
-        2,
-        8
+        4,
+        15
       ]
     },
     {
       "id": "duong-tam-kha",
       "unitId": "duong-tam-kha",
       "at": [
-        3,
-        9
+        5,
+        14
       ]
     },
     {
       "id": "dinh-cong-tru",
       "unitId": "dinh-cong-tru",
       "at": [
-        1,
-        7
+        3,
+        13
       ]
     },
     {
       "id": "duong-nhu-ngoc",
       "unitId": "duong-nhu-ngoc",
       "at": [
-        2,
-        9
+        4,
+        16
       ]
     },
     {
       "id": "no-thu",
       "unitId": "no-thu-ai-chau",
       "at": [
-        0,
-        8
+        2,
+        14
       ]
     },
     {
       "id": "nghia-binh-1",
       "unitId": "nghia-binh-ai-chau",
       "at": [
-        0,
-        10
+        3,
+        15
       ]
     },
     {
       "id": "lang-1",
       "unitId": "lang-ven-de",
       "at": [
-        5,
-        4
+        10,
+        3
       ],
       "tag": "lang"
     },
@@ -125,8 +136,8 @@
       "id": "lang-2",
       "unitId": "lang-ven-de",
       "at": [
-        13,
-        1
+        20,
+        7
       ],
       "tag": "lang"
     },
@@ -134,8 +145,8 @@
       "id": "lang-3",
       "unitId": "lang-ven-de",
       "at": [
-        17,
-        7
+        16,
+        16
       ],
       "tag": "lang"
     }
@@ -145,8 +156,8 @@
       "id": "tu-truong-1",
       "unitId": "tu-truong",
       "at": [
-        1,
-        1
+        4,
+        2
       ],
       "behavior": "guard-area",
       "guardArea": "ban-1",
@@ -157,8 +168,8 @@
       "id": "ban-1a",
       "unitId": "quan-tu-truong",
       "at": [
-        2,
-        1
+        5,
+        2
       ],
       "behavior": "guard-area",
       "guardArea": "ban-1",
@@ -168,8 +179,8 @@
       "id": "ban-1b",
       "unitId": "quan-tu-truong",
       "at": [
-        1,
-        2
+        4,
+        3
       ],
       "behavior": "guard-area",
       "guardArea": "ban-1",
@@ -179,8 +190,8 @@
       "id": "tu-truong-2",
       "unitId": "tu-truong",
       "at": [
-        17,
-        0
+        24,
+        2
       ],
       "behavior": "guard-area",
       "guardArea": "ban-2",
@@ -191,8 +202,8 @@
       "id": "ban-2a",
       "unitId": "quan-tu-truong",
       "at": [
-        16,
-        1
+        23,
+        2
       ],
       "behavior": "guard-area",
       "guardArea": "ban-2",
@@ -202,8 +213,8 @@
       "id": "ban-2b",
       "unitId": "quan-tu-truong",
       "at": [
-        18,
-        1
+        25,
+        3
       ],
       "behavior": "guard-area",
       "guardArea": "ban-2",
@@ -213,8 +224,8 @@
       "id": "tu-truong-3",
       "unitId": "tu-truong",
       "at": [
-        17,
-        9
+        25,
+        15
       ],
       "behavior": "guard-area",
       "guardArea": "ban-3",
@@ -225,8 +236,8 @@
       "id": "ban-3a",
       "unitId": "quan-tu-truong",
       "at": [
-        16,
-        9
+        24,
+        15
       ],
       "behavior": "guard-area",
       "guardArea": "ban-3",
@@ -236,8 +247,8 @@
       "id": "ban-3b",
       "unitId": "quan-tu-truong",
       "at": [
-        18,
-        9
+        26,
+        16
       ],
       "behavior": "guard-area",
       "guardArea": "ban-3",
@@ -247,8 +258,8 @@
       "id": "cuop-1",
       "unitId": "toan-cuop",
       "at": [
-        9,
-        8
+        14,
+        14
       ],
       "behavior": "raid",
       "tag": "cuop"
@@ -257,8 +268,8 @@
       "id": "cuop-2",
       "unitId": "toan-cuop",
       "at": [
-        10,
-        9
+        15,
+        15
       ],
       "behavior": "raid",
       "tag": "cuop"
@@ -272,8 +283,8 @@
           "id": "cuop-3",
           "unitId": "toan-cuop",
           "at": [
-            12,
-            3
+            29,
+            7
           ],
           "behavior": "raid",
           "tag": "cuop"
@@ -282,8 +293,8 @@
           "id": "cuop-4",
           "unitId": "toan-cuop",
           "at": [
-            11,
-            4
+            28,
+            8
           ],
           "behavior": "raid",
           "tag": "cuop"
@@ -297,8 +308,8 @@
           "id": "cuop-5",
           "unitId": "toan-cuop",
           "at": [
-            9,
-            10
+            14,
+            19
           ],
           "behavior": "raid",
           "tag": "cuop"
@@ -307,8 +318,8 @@
           "id": "cuop-6",
           "unitId": "toan-cuop",
           "at": [
-            19,
-            4
+            29,
+            12
           ],
           "behavior": "raid",
           "tag": "cuop"
@@ -317,8 +328,8 @@
           "id": "cuop-7",
           "unitId": "toan-cuop",
           "at": [
-            0,
-            4
+            12,
+            0
           ],
           "behavior": "raid",
           "tag": "cuop"
@@ -351,7 +362,7 @@
   "objectives": {
     "primary": {
       "id": "main",
-      "text": "Dùng Ngô Quyền Đối thoại, thu phục cả 3 tù trưởng trong 12 lượt",
+      "text": "Dùng Ngô Quyền Đối thoại, thu phục cả 3 tù trưởng trong 15 lượt",
       "condition": {
         "type": "counter-at-least",
         "counter": "talked",
@@ -389,13 +400,13 @@
     "mastery": [
       {
         "id": "khong-danh",
-        "text": "Không hạ người nào của ba bản, xong trong 9 lượt",
+        "text": "Không hạ người nào của ba bản, xong trong 12 lượt",
         "condition": {
           "type": "all",
           "of": [
             {
               "type": "turns-at-most",
-              "value": 9
+              "value": 12
             },
             {
               "type": "counter-at-most",

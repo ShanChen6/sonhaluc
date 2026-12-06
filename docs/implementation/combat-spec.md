@@ -209,3 +209,10 @@ Lệnh *Hỏa công* là `{ kind: "skill", skill: "fire", targetId }`. Thuyền 
 - **Quay lại**: nút "↩ Quay lại" trả quân về chỗ cũ, chỉ hiện khi quân chưa làm gì ở ô mới (cờ `moved` chưa bật).
 - **Dùng đồ và Trao đổi không hết lượt** (lệnh core `{type:"free", unitId, to, action}`, `action` là `{kind:"item", index}` hoặc `{kind:"trade", withId, give?, take?}`): lệnh chốt bước đi và bật `moved`, sau đó quân chỉ còn đánh/kỹ năng/chờ tại chỗ. Trao đổi chỉ giữa hai nhân vật chủ chốt đứng kề, đưa/nhận một món trong túi, không vượt sức chứa túi. Đổi vũ khí (`swap`, Trang bị) không chốt bước đi. `moved` xóa khi bắt đầu lượt.
 - **Chuột và bàn phím đều chơi trọn vẹn**: chuột rê để xem ô, chạm/nhấn để chọn; phím mũi tên di con trỏ (hoặc dòng menu khi menu mở), Enter/Space chọn, Esc lùi một bước. Đang ở chế độ chọn mục tiêu, chạm/Enter lần đầu xem dự báo, lần hai (hoặc khi con trỏ đã nằm trên mục tiêu) là đánh.
+
+## Ghi chú triển khai: bàn phím trọn vẹn, cỡ ô theo màn hình (07/12/2026)
+
+- **Cỡ ô** chỉ phụ thuộc màn hình, không phụ thuộc bản đồ: lấy cỡ để khung chứa vừa 20×14 ô, bội số của 4, trong 40–64px (màn 1920×1080 được 64px). Bản đồ lớn hơn (Ch.4 Phần 1 nay 30×20) thì cuộn.
+- **Menu hành động** đặt cùng hàng với quân, ở mép khung phía đối diện (quân nửa trái thì menu bên phải), để không che quân và ô quanh nó; khung hẹp (điện thoại) thì menu ở nửa trên hoặc dưới, phía không có quân.
+- **Phím tắt trong trận**: `N` quân kế tiếp chưa đi (`Shift+N` quân trước), `E` menu bản đồ (Kết thúc lượt, Vùng nguy hiểm, Tốc độ địch, Rời trận), `D` vùng nguy hiểm, `S` tốc độ địch.
+- **Màn ngoài trận** (chọn chương, chuẩn bị, báo cáo…): mũi tên dời tiêu điểm giữa các nút, Enter/Space bấm; mỗi màn mới tự đặt tiêu điểm vào nút chính đầu tiên (`useArrowFocus`).

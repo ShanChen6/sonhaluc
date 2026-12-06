@@ -205,9 +205,10 @@ test("Ch.4 Trấn Giữ Ái Châu: nhiệm vụ Đối thoại, Dương Như Ng�
   await skipToBattle(page);
   await expect(page.getByTestId("objectives")).toContainText("Đối thoại");
   const tap = await tapper(page);
-  await tap(2, 9);
+  await tap(4, 16);
   await expect(page.getByTestId("unit-card")).toContainText("Dương Như Ngọc");
-  await tap(1, 1);
+  await page.keyboard.press("Escape");
+  await tap(4, 2);
   await expect(page.getByTestId("unit-card")).toContainText("Tù trưởng");
 });
 
@@ -297,6 +298,28 @@ test("bàn phím: mũi tên dời con trỏ, Enter chọn quân và mở menu, E
   await expect(menu.getByRole("button", { name: /Kết thúc lượt/ })).toBeVisible();
   await page.keyboard.press("Enter");
   await expect(page.getByTestId("turn")).toHaveText(/Phe địch|Lượt 2/, { timeout: 15000 });
+});
+
+test("bàn phím không cần chuột: chọn chương bằng mũi tên + Enter, N chọn quân kế tiếp, E mở menu kết thúc lượt", async ({ page }) => {
+  await newGame(page, "Cúc");
+  // Màn chọn chương: tiêu điểm tự đặt vào nút đầu, Enter bấm.
+  await expect(page.locator(":focus")).toHaveCount(1);
+  await page.getByRole("button", { name: /Chương 1:/ }).focus();
+  await page.keyboard.press("Enter");
+  await page.keyboard.press("Escape");
+  await expect(page.getByTestId("prep")).toBeVisible();
+  await page.getByTestId("prep").getByRole("button", { name: /Vào trận/ }).focus();
+  await page.keyboard.press("Enter");
+  await expect(page.getByTestId("battle-stage")).toHaveAttribute("data-size", /\d+/);
+  await page.keyboard.press("n");
+  await expect(page.getByTestId("unit-card")).toContainText("(ta)");
+  await page.keyboard.press("Escape");
+  await page.keyboard.press("e");
+  const menu = page.getByTestId("action-menu");
+  await expect(menu.getByRole("button", { name: /Kết thúc lượt/ })).toBeVisible();
+  await page.keyboard.press("ArrowDown");
+  await page.keyboard.press("Enter");
+  await expect(page.getByRole("button", { name: /Vùng nguy hiểm: bật/ })).toBeVisible();
 });
 
 test("chuẩn bị trận: sửa vũ khí, đổi vũ khí từ kho, thăng cấp Dương Tam Kha", async ({ page }) => {

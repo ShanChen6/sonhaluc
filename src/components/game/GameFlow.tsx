@@ -32,6 +32,7 @@ import { buy, equipFromBag, sell, toBag, toConvoy } from "@/core/progress/shop";
 import { parseTrainingId, recordTraining, TRAINING_TIERS, tierName, trainingDef, trainingId, trainingReward, trainingStage } from "@/data/training";
 import type { StoryScene } from "@/data/schema";
 import { campaignOf, clearSave, cleanName, loadSave, NAME_MAX, newSave, recordClear, withCampaign, writeSave, type SaveData } from "@/lib/save";
+import { useArrowFocus } from "@/components/useArrowFocus";
 
 /** Phần mới nhất đã mở trong bản lưu. */
 /** Phần chơi gần nhất: phần cao nhất đã thắng chương, chưa có thì Phần I. */
@@ -104,6 +105,9 @@ export default function GameFlow() {
     const pre = sceneIds(chapter(id).dialogues.pre);
     setScreen(pre.some((x) => sceneById(x)) ? { k: "pre", id } : { k: "prep", id });
   };
+
+  // Ngoài trận: mũi tên dời tiêu điểm giữa các nút, Enter bấm (trận có điều khiển bàn phím riêng).
+  useArrowFocus(screen.k !== "battle" && screen.k !== "loading", JSON.stringify(screen).slice(0, 200));
 
   const available = (n: number) => (save ? availableConversations(RULESET.rules, SUPPORTS[part] ?? [], campaignOf(save, part), n) : []);
 
