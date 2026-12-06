@@ -27,7 +27,7 @@ Logo là mẫu chuẩn của phong cách này: [public/brand/logo.svg](../../pub
 
 ## Áp dụng
 
-- **Đã áp dụng (06/12/2026):** logo, favicon (`src/app/icon.svg`, `apple-icon.png`), ảnh chia sẻ (`src/app/opengraph-image.jpg`), trang đầu và màn tiêu đề trò chơi (lớp CSS `.scene-cham`).
+- **Đã áp dụng (06/12/2026):** ảnh chia sẻ (`src/app/opengraph-image.jpg`) là ảnh thumbnail Shan tạo bằng prompt; favicon (`src/app/icon.svg`, `apple-icon.png`), trang đầu và màn tiêu đề (lớp CSS `.scene-cham`) đang dùng logo vẽ bằng code, **tạm** cho tới khi có logo Shan tạo.
 - **Chưa áp dụng:** giao diện trong trận, hội thoại, doanh trại vẫn dùng màu tạm nền giấy sáng (`--color-giay`, `--color-muc`). Chuyển dần sang nhận diện mới khi làm phần hình ảnh chi tiết.
 
 ## Nguyên tắc

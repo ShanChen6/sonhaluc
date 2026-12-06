@@ -68,7 +68,8 @@ Theo bộ nhận diện sách bản đồ ([art-direction.md](art-direction.md#b
 ### Logo và biểu tượng
 
 - Logo, favicon và ảnh chia sẻ dựng bằng `scripts/brand/build_logo.py` (Python + fontTools; font Playfair Display SC 900, Cormorant SC 700, Noto Serif TC 900 tải từ Google Fonts, giấy phép OFL; bờ biển Natural Earth 50m). Script ghi ra `logo.svg`, `wordmark.svg`, `icon.svg`, `og.svg`.
-- Chép `logo.svg`, `wordmark.svg` vào `public/brand/`, `icon.svg` vào `src/app/`. `apple-icon.png` (180×180) và `opengraph-image.jpg` (1200×630) chụp từ `icon.svg`, `og.svg` bằng Chromium (Playwright).
+- Chép `logo.svg`, `wordmark.svg` vào `public/brand/`, `icon.svg` vào `src/app/`. `apple-icon.png` (180×180) chụp từ `icon.svg` bằng Chromium (Playwright). Logo vẽ bằng code chỉ là bản tạm.
+- `opengraph-image.jpg` (1200×630) là ảnh thumbnail Shan tạo bằng prompt (06/12/2026), cắt về tỉ lệ 1,91:1.
 
 ## 5. Khối theo loại hình
 
