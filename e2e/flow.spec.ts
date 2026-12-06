@@ -42,8 +42,8 @@ test("đặt tên, xem hội thoại Ch.1, vào trận thấy nhiệm vụ và N
   await skipToBattle(page);
 
   await expect(page.getByTestId("objectives")).toContainText("hào trưởng");
-  const tap = await tapper(page, 16, 10);
-  await tap(3, 9);
+  const tap = await tapper(page, 20, 14);
+  await tap(3, 12);
   await expect(page.getByTestId("unit-card")).toContainText("Ngô Quyền");
 
   await page.getByRole("button", { name: "Rời trận" }).click();
@@ -56,8 +56,8 @@ test("chọn quân là ra lệnh tại chỗ được, không cần đi", async 
   await newGame(page, "Hà");
   await page.getByRole("button", { name: /Chương 1:/ }).click();
   await skipToBattle(page);
-  const tap = await tapper(page, 16, 10);
-  await tap(3, 9);
+  const tap = await tapper(page, 20, 14);
+  await tap(3, 12);
   const cmd = page.getByRole("group", { name: "Lệnh" });
   await expect(cmd.getByRole("button", { name: "Chờ" })).toBeVisible();
   await cmd.getByRole("button", { name: "Chờ" }).click();
@@ -235,8 +235,8 @@ test("bàn cờ phóng to bằng nút, vẫn chạm chọn quân được", asyn
   await skipToBattle(page);
   await page.getByRole("button", { name: "Phóng to" }).click();
   await page.getByRole("button", { name: "Vừa khung" }).click();
-  const tap = await tapper(page, 16, 10);
-  await tap(3, 9);
+  const tap = await tapper(page, 20, 14);
+  await tap(3, 12);
   await expect(page.getByTestId("unit-card")).toContainText("Ngô Quyền");
 });
 

@@ -14,49 +14,56 @@
       "h": "hill",
       "M": "mountain",
       "w": "shallow-water",
+      "r": "river",
+      "b": "bridge",
+      "s": "swamp",
       "v": "village",
       "F": "fort"
     },
     "rows": [
-      "MMhh.vv..ff.hFF.",
-      "Mhh..vv..ff..FF.",
-      "hh....=======hh.",
-      "f..w..=..ff.....",
-      "ff.w..=..fhh..f.",
-      ".f.w..=...hh..f.",
-      "...ww.=......ff.",
-      ".h..w.=..ff.....",
-      "hhh.w=====......",
-      "h..===..w...ff.."
+      "MM....ff............",
+      "M..=============.FF.",
+      "...=.....ww.hh...FF.",
+      ".hh=hhh...r.hh.=....",
+      ".hh=hhhff.r...f=.=..",
+      "...=.h.ff.rf.ff=.=hM",
+      "ff.=......r....=.=hM",
+      "ff.=======b=====.=.M",
+      "ff.==.....r......=.M",
+      "....=.ssssrrr.ff.=..",
+      ".vv.=.ssss..r.ff.=..",
+      ".v....v.....r....=.f",
+      ".....=======w=====ff",
+      ".....v.ssss.r......."
     ]
   },
   "areas": {
     "rally-point": {
       "rect": [
-        5,
-        0,
-        6,
-        1
+        1,
+        10,
+        2,
+        11
       ]
     },
     "mound": {
       "rect": [
-        10,
-        4,
-        11,
-        5
+        12,
+        2,
+        13,
+        3
       ]
     },
     "outpost": {
       "rect": [
-        12,
-        0,
         15,
-        2
+        0,
+        19,
+        3
       ]
     }
   },
-  "turnLimit": 8,
+  "turnLimit": 11,
   "startingSupply": 40,
   "startingMorale": 60,
   "player": [
@@ -65,7 +72,7 @@
       "unitId": "ngo-quyen",
       "at": [
         3,
-        9
+        12
       ]
     },
     {
@@ -73,7 +80,7 @@
       "unitId": "huong-binh-duong-lam",
       "at": [
         4,
-        9
+        12
       ]
     },
     {
@@ -81,7 +88,7 @@
       "unitId": "huong-binh-duong-lam",
       "at": [
         2,
-        9
+        12
       ],
       "weaponId": "kiem-sat"
     },
@@ -90,7 +97,7 @@
       "unitId": "huong-binh-duong-lam",
       "at": [
         3,
-        8
+        11
       ],
       "weaponId": "cung-go"
     }
@@ -100,17 +107,8 @@
       "id": "tien-tieu-1",
       "unitId": "linh-don",
       "at": [
-        6,
-        6
-      ],
-      "behavior": "charge"
-    },
-    {
-      "id": "tien-tieu-2",
-      "unitId": "linh-dao-don",
-      "at": [
-        7,
-        5
+        8,
+        1
       ],
       "behavior": "charge"
     },
@@ -118,17 +116,35 @@
       "id": "tien-tieu-cung",
       "unitId": "cung-thu-don",
       "at": [
-        9,
-        4
+        5,
+        3
       ],
       "behavior": "in-range"
+    },
+    {
+      "id": "tien-tieu-2",
+      "unitId": "linh-dao-don",
+      "at": [
+        11,
+        7
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "tien-tieu-kiem",
+      "unitId": "chi-huy-canh-gac",
+      "at": [
+        14,
+        12
+      ],
+      "behavior": "charge"
     },
     {
       "id": "gac-1",
       "unitId": "linh-don",
       "at": [
-        12,
-        2
+        16,
+        3
       ],
       "behavior": "guard-area",
       "guardArea": "outpost"
@@ -137,7 +153,7 @@
       "id": "gac-cung",
       "unitId": "cung-thu-don",
       "at": [
-        13,
+        16,
         1
       ],
       "behavior": "guard-area",
@@ -147,8 +163,8 @@
       "id": "p1-ch01-boss",
       "unitId": "hao-truong-duong-lam",
       "at": [
-        14,
-        0
+        18,
+        1
       ],
       "behavior": "hold",
       "isBoss": true
@@ -181,8 +197,8 @@
       "tag": "ruong",
       "name": "Rương lúa giấu",
       "at": [
-        0,
-        0
+        1,
+        1
       ],
       "supply": 5
     },
@@ -191,15 +207,15 @@
       "tag": "ruong",
       "name": "Rương binh khí",
       "at": [
-        15,
-        9
+        19,
+        13
       ]
     }
   ],
   "objectives": {
     "primary": {
       "id": "main",
-      "text": "Hạ hào trưởng trong 8 lượt",
+      "text": "Hạ hào trưởng trong 11 lượt",
       "condition": {
         "type": "defeat-unit",
         "unitId": "p1-ch01-boss"
@@ -236,13 +252,13 @@
     "mastery": [
       {
         "id": "nhanh",
-        "text": "Xong trong 6 lượt, không đơn vị nào gục",
+        "text": "Xong trong 8 lượt, không đơn vị nào gục",
         "condition": {
           "type": "all",
           "of": [
             {
               "type": "turns-at-most",
-              "value": 6
+              "value": 8
             },
             {
               "type": "no-unit-lost"
@@ -259,7 +275,8 @@
   },
   "hints": [
     "Kiếm khắc Rìu, Rìu khắc Thương, Thương khắc Kiếm: đánh vào loại bị khắc để trúng và đau hơn.",
-    "Ba ngả đường có ba loại lính: chọn người hợp vũ khí cho từng ngả."
+    "Ba ngả tới trang hào trưởng: đường bắc qua khe đồi (lính giáo, cung thủ), đường giữa qua cầu (lính đao), đường nam lội suối (lính kiếm). Chọn người hợp vũ khí cho từng ngả.",
+    "Suối không lội được, trừ chỗ cạn phía nam; ruộng và đồi làm chậm bước."
   ],
   "rewards": {
     "materials": 1

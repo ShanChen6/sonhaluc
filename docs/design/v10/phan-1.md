@@ -34,7 +34,7 @@ Nghĩa binh Ái Châu (không định danh) bù chỗ trống như hiện nay.
 
 | Ch | id | Bản đồ | Mục tiêu chính | Cơ chế | Nhiệm vụ phụ |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| 1 | `p1-ch01` Đường Lâm Luyện Binh | cũ Ch.1 (16×10) | Hạ hào trưởng (hư cấu, không định danh) trước hết lượt 8 | 3 ngả đường, mỗi ngả một loại vũ khí địch để làm quen tam giác Kiếm › Rìu › Thương | Nhặt 2 rương ở 2 góc (`collect` thẻ `ruong`) |
+| 1 | `p1-ch01` Đường Lâm Luyện Binh | bản đồ mẫu 20×14 (06/12/2026, trước là 16×10) | Hạ hào trưởng (hư cấu, không định danh) trước hết lượt 11 | 3 ngả đường tới trang hào trưởng, mỗi ngả một loại vũ khí địch để làm quen tam giác Kiếm › Rìu › Thương: bắc qua khe đồi đá ong (giáo, cung), giữa qua cầu (đao), nam lội chỗ cạn của suối (kiếm) | Nhặt 2 rương ở 2 góc (`collect` thẻ `ruong`) |
 | 2 | `p1-ch02` Hào Kiệt Hội Tụ | cũ Ch.2 (16×12) | Ngô Quyền tới vùng tập kết phía Nam | Lính tuần Nam Hán canh vùng (`guardArea`); bước vào vùng canh thì cả đồn bị đánh thức (sự kiện `reach` → `set-behavior`) | Cứu 3 dân làng: đứng kề người bị trói (`collect` thẻ `dan`) |
 | 3 | `p1-ch03` Giải Phóng Đại La (931) | cũ Ch.4 (18×12) | Hạ Trần Bảo | Chiếm 2 tháp canh (`reach-tile`) mở cổng thành (`set-tiles`). Lý Tiến chạy trốn (`flee`) khi cổng mở. Dương Đình Nghệ là khách | Không đơn vị nào gục |
 | 4 | `p1-ch04` Trấn Giữ Ái Châu | cũ Ch.7 (20×12) | Thu phục 3 tù trưởng (hư cấu) trong 12 lượt | Lệnh **Đối thoại** mới: Ngô Quyền đứng kề tù trưởng thì tù trưởng và quân theo về phe ta. Toán cướp đánh 3 làng | Giữ 3 làng (công trình) không bị phá |
