@@ -1,5 +1,5 @@
 {
-  "$comment": "Địa hình cơ bản. moveCost null = không đi được. Số tạm. stake-hidden/stake-revealed/mudflat là địa hình theo con nước (environment.overrides trong file chương). rampart/gate/gate-closed/cave/cave-sealed/ferry/dike/palace/cliff/citadel-wall thêm ở M4 (thành, cổng, động núi, bến đò, đê).",
+  "$comment": "Địa hình cơ bản. moveCost null = không đi được. Số tạm. stake-hidden/stake-revealed/mudflat là địa hình theo con nước (environment.overrides trong file chương). rampart/gate/gate-closed/cave/cave-sealed/ferry/dike/palace/cliff/citadel-wall thêm ở M4 (thành, cổng, động núi, bến đò, đê). `visit` (07/12/2026): ô ghé được, mỗi ô một lần mỗi trận, `chance`% có đồ rút theo `weight` trong `loot` (ngẫu nhiên theo từng lần vào trận). smithy = lò rèn.",
   "terrain": [
     {
       "id": "plain",
@@ -153,7 +153,82 @@
       "heal": 5,
       "tags": [
         "village"
-      ]
+      ],
+      "visit": {
+        "label": "Ghé làng",
+        "chance": 60,
+        "loot": [
+          {
+            "weight": 4,
+            "loot": {
+              "supply": 5
+            }
+          },
+          {
+            "weight": 3,
+            "loot": {
+              "item": "luong-kho"
+            }
+          },
+          {
+            "weight": 2,
+            "loot": {
+              "item": "thuoc-tri-thuong"
+            }
+          },
+          {
+            "weight": 1,
+            "loot": {
+              "money": 50
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "smithy",
+      "name": "Lò rèn",
+      "moveCost": {
+        "foot": 1,
+        "cavalry": 1,
+        "heavy": 1,
+        "boat-light": null,
+        "boat-heavy": null,
+        "amphibious": 1
+      },
+      "avoid": 5,
+      "defBonus": 0,
+      "tags": [],
+      "visit": {
+        "label": "Vào lò rèn",
+        "chance": 50,
+        "loot": [
+          {
+            "weight": 3,
+            "loot": {
+              "materials": 1
+            }
+          },
+          {
+            "weight": 2,
+            "loot": {
+              "weapon": "kiem-sat"
+            }
+          },
+          {
+            "weight": 2,
+            "loot": {
+              "weapon": "giao-sat"
+            }
+          },
+          {
+            "weight": 1,
+            "loot": {
+              "weapon": "cung-go"
+            }
+          }
+        ]
+      }
     },
     {
       "id": "fort",
@@ -294,7 +369,31 @@
       "tags": [
         "hidden",
         "narrow"
-      ]
+      ],
+      "visit": {
+        "label": "Dò trong động",
+        "chance": 40,
+        "loot": [
+          {
+            "weight": 2,
+            "loot": {
+              "item": "thuoc-tri-thuong"
+            }
+          },
+          {
+            "weight": 2,
+            "loot": {
+              "money": 100
+            }
+          },
+          {
+            "weight": 1,
+            "loot": {
+              "materials": 2
+            }
+          }
+        ]
+      }
     },
     {
       "id": "cave-sealed",
@@ -328,7 +427,31 @@
       "defBonus": 0,
       "tags": [
         "water"
-      ]
+      ],
+      "visit": {
+        "label": "Hỏi nhà đò",
+        "chance": 40,
+        "loot": [
+          {
+            "weight": 2,
+            "loot": {
+              "item": "luong-kho"
+            }
+          },
+          {
+            "weight": 2,
+            "loot": {
+              "money": 50
+            }
+          },
+          {
+            "weight": 1,
+            "loot": {
+              "supply": 5
+            }
+          }
+        ]
+      }
     },
     {
       "id": "dike",

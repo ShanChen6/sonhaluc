@@ -170,7 +170,7 @@ import classTree from "../../content/classes/tree.json";
 import type { ClassDef } from "../core/progress/classes";
 import { applyRoster, chronicleExpBonus, emptyProgress, legacyBoost, linksFor, type Progress } from "../core/progress/campaign";
 import type { Difficulty } from "../core/types";
-import { item, RULESET, weapon } from "./rules";
+import { item, LOOT_DEFS, RULESET, weapon } from "./rules";
 import { chapterSchema, classFileSchema, libraryFileSchema, storyFileSchema, supportFileSchema, unitFileSchema, type ChapterDef, type LibraryPage, type StoryScene, type SupportPairDef, type UnitDef } from "./schema";
 
 // Parse bằng Zod khi nạp: JSON nhập vào không mang kiểu tuple, và lỗi nội dung lộ ra ngay.
@@ -347,7 +347,8 @@ export interface LoadedChapter {
   def: ChapterDef;
   setup: BattleSetup;
   objectives: Objectives;
-  initial: () => BattleState;
+  /** `lootSeed`: seed riêng cho đồ ghé được, giao diện đổi mỗi lần vào trận; thiếu thì cố định theo chương. */
+  initial: (lootSeed?: number) => BattleState;
   /** Đơn vị phe ta nhận Di sản nhân vật lần đầu trong trận này (ghi vào đội hình khi thắng). */
   legacy: Set<string>;
 }
@@ -430,6 +431,8 @@ export function loadChapter(id: string, opts: LoadOptions = {}): LoadedChapter {
     environment: def.map.environment as TideRule | undefined,
     reinforcements: def.reinforcements.map((w) => ({ turn: w.turn, units: w.units.map((p) => instantiate(p, "enemy", areas, def.practice)) })),
     items: def.items.map((it) => ({ ...it, at: [it.at[0], it.at[1]] as Pos })),
+    ...(def.finds?.length ? { finds: def.finds.map((f) => ({ ...f, at: [f.at[0], f.at[1]] as Pos })) } : {}),
+    lootDefs: LOOT_DEFS,
     difficulty,
     script: (def.events ?? []).map((e): ScriptEvent => ({ id: e.id, trigger: e.trigger, ...(e.if ? { if: e.if } : {}), effects: e.effects.map((x) => toEffect(x, areas, def.practice)) })),
     ...(def.vision ? { vision: def.vision } : {}),
@@ -468,7 +471,7 @@ export function loadChapter(id: string, opts: LoadOptions = {}): LoadedChapter {
     setup,
     objectives: def.objectives,
     legacy,
-    initial: () => createBattle(units, { seed: def.seed, morale: def.startingMorale, playerSupply: def.startingSupply }, setup),
+    initial: (lootSeed?: number) => createBattle(units, { seed: def.seed, morale: def.startingMorale, playerSupply: def.startingSupply, ...(lootSeed !== undefined ? { lootSeed } : {}) }, setup),
   };
 }
 

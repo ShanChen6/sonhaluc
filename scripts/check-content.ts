@@ -46,6 +46,10 @@ const under = (sub: string) => files.filter((f) => f.startsWith(path.join(ROOT, 
 
 const terrainList = (parsed.get(path.join(ROOT, "terrain/terrain.json")) as { terrain?: { id: string; moveCost: Record<string, number | null> }[] })?.terrain ?? [];
 const terrainIds = new Set(terrainList.map((t) => t.id));
+const lootRefs: { where: string; loot: { item?: string; weapon?: string } }[] = [];
+for (const t of terrainList as { id: string; visit?: { loot: { loot: { item?: string; weapon?: string } }[] } }[])
+  for (const l of t.visit?.loot ?? []) lootRefs.push({ where: `terrain/terrain.json: ${t.id}.visit`, loot: l.loot });
+
 const terrainCost = new Map(terrainList.map((t) => [t.id, t.moveCost]));
 const weaponIds = new Set(((parsed.get(path.join(ROOT, "weapons/weapons.json")) as { weapons?: { id: string }[] })?.weapons ?? []).map((w) => w.id));
 
@@ -173,6 +177,10 @@ function checkChapter(f: string, c: ChapterDef): void {
     occupied.add(k);
   }
   for (const it of c.items) if (!inBounds(it.at)) err(`vật phẩm ${it.id} ra ngoài bản đồ`);
+  for (const fd of c.finds ?? []) {
+    if (!inBounds(fd.at)) err(`đồ đặt sẵn ${fd.id} ra ngoài bản đồ`);
+    lootRefs.push({ where: `${where}: đồ đặt sẵn ${fd.id}`, loot: fd.loot });
+  }
 
   const objs = [c.objectives.primary, ...c.objectives.secondary, ...c.objectives.character, ...c.objectives.mastery];
   for (const o of objs) {
@@ -247,6 +255,10 @@ for (const f of under("chapters")) {
 // Đồ dùng và cửa hàng: mặt hàng phải là vũ khí, đồ dùng, vật phẩm thăng cấp hoặc vật liệu rèn.
 const itemIds = new Set(((parsed.get(path.join(ROOT, "items/items.json")) as { items?: { id: string }[] })?.items ?? []).map((i) => i.id));
 const promotionIds = new Set(["binh-phu", "chien-ma-lenh", "an-trien"]);
+for (const r of lootRefs) {
+  if (r.loot.item && !itemIds.has(r.loot.item)) errors.push(`${r.where}: không có đồ dùng ${r.loot.item}`);
+  if (r.loot.weapon && !weaponIds.has(r.loot.weapon)) errors.push(`${r.where}: không có vũ khí ${r.loot.weapon}`);
+}
 for (const r of (parsed.get(path.join(ROOT, "shop/shop.json")) as { stock?: { id: string; price: number; parts?: [number, number] }[] })?.stock ?? []) {
   if (!weaponIds.has(r.id) && !itemIds.has(r.id) && !promotionIds.has(r.id) && r.id !== "vat-lieu-ren") errors.push(`shop/shop.json: không có mặt hàng ${r.id} (Thiên Mệnh Ấn chỉ nhận từ nhiệm vụ)`);
   if (!(r.price > 0)) errors.push(`shop/shop.json: ${r.id}: giá phải dương`);

@@ -11,7 +11,7 @@ import { pairId, supportBonus, type SupportLink } from "../progress/support";
 import { blocksCounter, has, isShielded, SKILL, SKILL_NUM, skillDamageBonus, skillReduction, supplyRelief, unitMoveBonus, turnStartMorale, type SkillView } from "../skills/skills";
 import { applyMorale, supplyCost, tickSupply, upkeepOf } from "../resources/resources";
 import { createRng } from "../rng";
-import type { Difficulty, Faction, Grid, MoraleEvent, RuleSet, UnitState } from "../types";
+import type { Difficulty, Faction, Grid, ItemDef, Loot, MoraleEvent, RuleSet, UnitState, VisitRule, WeaponDef } from "../types";
 import type { Effect, ScriptEvent, Trigger } from "./script";
 
 export interface Item {
@@ -24,6 +24,23 @@ export interface Item {
   supply?: number;
 }
 
+/** Đồ đặt sẵn ở một ô (luôn có): ghé ô đó là nhận, không phụ thuộc may rủi. */
+export interface FindDef {
+  id: string;
+  at: Pos;
+  /** Tên chỗ ghé, hiện trong menu và nhật ký, ví dụ "Nhà trưởng làng". */
+  name: string;
+  loot: Loot;
+}
+
+/** Đồ ghé được trong trận mà túi không còn chỗ (hoặc tiền, vật liệu): về kho chung khi thắng trận. */
+export interface Found {
+  money: number;
+  materials: number;
+  goods: { itemId: string; uses: number }[];
+  weapons: string[];
+}
+
 export interface BattleSetup {
   grid: Grid;
   set: RuleSet;
@@ -34,6 +51,10 @@ export interface BattleSetup {
   environment?: TideRule;
   reinforcements?: { turn: number; units: UnitState[] }[];
   items?: Item[];
+  /** Đồ đặt sẵn (ghé là có). */
+  finds?: FindDef[];
+  /** Tra định nghĩa đồ dùng và vũ khí cho đồ ghé được. Thiếu thì chỉ nhận Lương thảo, tiền, vật liệu. */
+  lootDefs?: { items: Record<string, ItemDef>; weapons: Record<string, WeaponDef> };
   /** Độ khó của phần đang chơi; chỉ đổi trọng số AI. */
   difficulty?: Difficulty;
   /** Các cặp Support của phe ta (bậc lấy từ tiến trình). */
@@ -90,6 +111,11 @@ export interface BattleState {
   collected: Record<string, number>;
   /** id vật phẩm đã nhặt. */
   taken: string[];
+  /** Ô đã ghé (`posKey`). */
+  visited: number[];
+  /** RNG riêng cho đồ ghé được: seed đổi mỗi lần vào trận (đồ ngẫu nhiên có lần có lần không), không ảnh hưởng giao tranh. */
+  lootRng: number;
+  found: Found;
   /** Điểm Support kiếm được trong trận, theo id cặp. */
   supportPoints: Record<string, number>;
   /** Trong lượt ta hiện tại: id mục tiêu → các đơn vị ta đã đánh nó (để cộng điểm "cùng đánh một mục tiêu"). */
@@ -127,7 +153,8 @@ export interface TalkDef {
 export type Action = { kind: "wait" } | { kind: "attack"; targetId: string } | { kind: "skill"; skill: SkillAction; targetId: string };
 
 /** `item`: dùng đồ ở ô `index` trong túi. `trade`: đưa ô `give` của mình cho `withId` và/hoặc nhận ô `take` của người ấy. */
-export type FreeAction = { kind: "item"; index: number } | { kind: "trade"; withId: string; give?: number; take?: number };
+/** `visit`: ghé ô đang đứng (làng, lò rèn… hoặc ô có đồ đặt sẵn). */
+export type FreeAction = { kind: "item"; index: number } | { kind: "trade"; withId: string; give?: number; take?: number } | { kind: "visit" };
 
 export type Command =
   /** Đi tới `to` rồi làm `action`. Xem trước đường đi là việc của giao diện, chưa thành lệnh. */
@@ -162,6 +189,8 @@ export type BattleEvent =
   | { type: "use-item"; unitId: string; itemId: string; name: string; amount: number }
   | { type: "swap"; unitId: string; weaponId: string }
   | { type: "trade"; unitId: string; withId: string }
+  /** Ghé một ô; `loot` thiếu là không có gì; `stored` = túi đầy hoặc là tiền/vật liệu nên về kho chung khi thắng. */
+  | { type: "visit"; unitId: string; label: string; loot?: Loot; name?: string; stored?: boolean }
   | { type: "exp"; unitId: string; amount: number; levelUps: StatGains[]; /** Có khi là EXP phụ chuyển từ quân đồng hành. */ from?: string }
   | { type: "outcome"; outcome: Outcome };
 
@@ -172,7 +201,7 @@ export const HIEU_LENH = { id: "hieu-lenh-bach-dang", radius: 2, reduceVsBoatWar
 
 export function createBattle(
   units: UnitState[],
-  opts: { seed: number; morale: number; playerSupply: number; enemySupply?: number | null },
+  opts: { seed: number; morale: number; playerSupply: number; enemySupply?: number | null; lootSeed?: number },
   setup?: BattleSetup,
 ): BattleState {
   const s: BattleState = {
@@ -190,6 +219,9 @@ export function createBattle(
     holdStreak: {},
     collected: {},
     taken: [],
+    visited: [],
+    lootRng: (opts.lootSeed ?? opts.seed ^ 0x10075) >>> 0,
+    found: { money: 0, materials: 0, goods: [], weapons: [] },
     supportPoints: {},
     attackedBy: {},
     tileOverride: {},
@@ -292,6 +324,8 @@ function cloneState(s: BattleState): BattleState {
     holdStreak: { ...s.holdStreak },
     collected: { ...s.collected },
     taken: [...s.taken],
+    visited: [...s.visited],
+    found: { ...s.found, goods: [...s.found.goods], weapons: [...s.found.weapons] },
     supportPoints: { ...s.supportPoints },
     attackedBy: Object.fromEntries(Object.entries(s.attackedBy).map(([k, v]) => [k, [...v]])),
     tileOverride: { ...s.tileOverride },
@@ -851,6 +885,67 @@ function pathFor(setup: BattleSetup, s: BattleState, u: UnitState, to: Pos): Pos
   return path;
 }
 
+/** Chỗ ghé được ở ô `at` (chưa ghé): đồ đặt sẵn ưu tiên, sau đó tới địa hình có `visit`. */
+export function visitAt(setup: BattleSetup, s: BattleState, at: Pos): { label: string; find?: FindDef; rule?: VisitRule } | undefined {
+  const key = posKey(at);
+  if (s.visited.includes(key)) return undefined;
+  const find = setup.finds?.find((f) => posKey(f.at) === key);
+  const rule = terrainAt(boardOf(setup, s), setup.set, at[0], at[1]).visit;
+  if (find) return { label: rule?.label ?? `Ghé ${find.name}`, find, ...(rule ? { rule } : {}) };
+  return rule ? { label: rule.label, rule } : undefined;
+}
+
+function rollLoot(s: BattleState, rule: VisitRule): Loot | undefined {
+  const rng = createRng(s.lootRng);
+  let out: Loot | undefined;
+  if (rng.roll(rule.chance)) {
+    const total = rule.loot.reduce((n, l) => n + l.weight, 0);
+    let r = rng.next() * total;
+    out = rule.loot.find((l) => (r -= l.weight) < 0)?.loot ?? rule.loot.at(-1)?.loot;
+  }
+  s.lootRng = rng.state();
+  return out;
+}
+
+function applyVisit(setup: BattleSetup, s: BattleState, u: UnitState, events: BattleEvent[]): void {
+  const v = visitAt(setup, s, u.pos)!;
+  s.visited.push(posKey(u.pos));
+  bump(s, "visited");
+  const loot = v.find ? v.find.loot : rollLoot(s, v.rule!);
+  let stored = false;
+  let name: string | undefined;
+  if (loot) {
+    const cap = setup.set.rules.progress.bagSize - 1;
+    const room = !u.transient && (u.bag?.length ?? 0) < cap;
+    if (loot.supply) {
+      if (s.supply.player !== null) s.supply.player += loot.supply;
+    } else if (loot.money) {
+      s.found.money += loot.money;
+      stored = true;
+    } else if (loot.materials) {
+      s.found.materials += loot.materials;
+      stored = true;
+    } else if (loot.item) {
+      const def = setup.lootDefs?.items[loot.item];
+      name = def?.name ?? loot.item;
+      if (def && room) u.bag = [...(u.bag ?? []), { kind: "item", item: def, uses: def.uses }];
+      else {
+        s.found.goods.push({ itemId: loot.item, uses: def?.uses ?? 1 });
+        stored = true;
+      }
+    } else if (loot.weapon) {
+      const def = setup.lootDefs?.weapons[loot.weapon];
+      name = def?.name ?? loot.weapon;
+      if (def && room) u.bag = [...(u.bag ?? []), { kind: "weapon", weapon: def, durability: def.durability }];
+      else {
+        s.found.weapons.push(loot.weapon);
+        stored = true;
+      }
+    }
+  }
+  events.push({ type: "visit", unitId: u.id, label: v.find?.name ?? v.label, ...(loot ? { loot } : {}), ...(name ? { name } : {}), ...(stored ? { stored } : {}) });
+}
+
 /** Trao đổi: hai nhân vật chủ chốt (có túi đồ) đứng kề; túi người nhận còn chỗ. */
 function checkTrade(setup: BattleSetup, s: BattleState, u: UnitState, at: Pos, a: Extract<FreeAction, { kind: "trade" }>): void {
   const o = unitById(s, a.withId);
@@ -933,11 +1028,13 @@ export function applyCommand(setup: BattleSetup, prev: BattleState, cmd: Command
     const path = pathFor(setup, s, u, cmd.to);
     const a = cmd.action;
     if (a.kind === "item") checkItem(s, u, a.index);
-    else checkTrade(setup, s, u, cmd.to, a);
+    else if (a.kind === "trade") checkTrade(setup, s, u, cmd.to, a);
+    else if (!visitAt(setup, s, cmd.to)) throw new CommandError("Không có chỗ để ghé ở ô này");
     moveAlong(setup, s, u, path, events);
     u.moved = true;
     if (a.kind === "item") applyItem(s, u, a.index, events);
-    else applyTrade(s, u, a, events);
+    else if (a.kind === "trade") applyTrade(s, u, a, events);
+    else applyVisit(setup, s, u, events);
   } else {
     const u = unitById(s, cmd.unitId);
     if (u.hp <= 0) throw new CommandError(`${u.name} đã gục`);

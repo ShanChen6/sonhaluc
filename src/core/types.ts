@@ -34,6 +34,25 @@ export interface TerrainDef {
   heal?: number;
   supplyCostMult?: number;
   tags: TerrainTag[];
+  /** Ghé được (làng, lò rèn, cửa động…): mỗi ô một lần mỗi trận, có `chance`% nhận một món rút ngẫu nhiên trong `loot`. */
+  visit?: VisitRule;
+}
+
+/** Một món nhận được khi ghé: đúng một trong các trường. `item` là đồ dùng, `weapon` là vũ khí (id). */
+export interface Loot {
+  supply?: number;
+  money?: number;
+  materials?: number;
+  item?: string;
+  weapon?: string;
+}
+
+export interface VisitRule {
+  /** Tên lệnh trong menu, ví dụ "Ghé làng". */
+  label: string;
+  /** Xác suất (%) có đồ. */
+  chance: number;
+  loot: { weight: number; loot: Loot }[];
 }
 
 export interface WeaponDef {

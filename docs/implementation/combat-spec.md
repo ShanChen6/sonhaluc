@@ -216,3 +216,7 @@ Lệnh *Hỏa công* là `{ kind: "skill", skill: "fire", targetId }`. Thuyền 
 - **Menu hành động** đặt cùng hàng với quân, ở mép khung phía đối diện (quân nửa trái thì menu bên phải), để không che quân và ô quanh nó; khung hẹp (điện thoại) thì menu ở nửa trên hoặc dưới, phía không có quân.
 - **Phím tắt trong trận**: `N` quân kế tiếp chưa đi (`Shift+N` quân trước), `E` menu bản đồ (Kết thúc lượt, Vùng nguy hiểm, Tốc độ địch, Rời trận), `D` vùng nguy hiểm, `S` tốc độ địch.
 - **Màn ngoài trận** (chọn chương, chuẩn bị, báo cáo…): mũi tên dời tiêu điểm giữa các nút, Enter/Space bấm; mỗi màn mới tự đặt tiêu điểm vào nút chính đầu tiên (`useArrowFocus`).
+
+## Ghi chú triển khai: Ghé (07/12/2026)
+
+`FreeAction` thêm `{kind:"visit"}` (lệnh `free`, không hết lượt). `visitAt(setup, state, pos)` trả chỗ ghé: đồ đặt sẵn (`BattleSetup.finds`) ưu tiên, sau đó địa hình có `visit`. Đồ ngẫu nhiên dùng RNG riêng `BattleState.lootRng`, seed `createBattle(..., { lootSeed })`: giao diện rút seed mới mỗi lần vào trận/đánh lại, nên giao tranh vẫn tất định theo seed chương. Ô đã ghé ở `state.visited`; đồ không vào túi được dồn vào `state.found`, `settleVictory` chuyển về kho chung (`goods`, `convoy`, tiền, vật liệu). Bảng đồ và mẫu: [dia-hinh-va-vat-pham.md](../design/v10/dia-hinh-va-vat-pham.md).

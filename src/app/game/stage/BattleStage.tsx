@@ -22,6 +22,10 @@ export interface StageView {
   phase?: "player" | "enemy";
   /** Ô có vật phẩm chưa nhặt. */
   items?: [number, number][];
+  /** Ô đã ghé (vẽ mờ, có dấu tích). */
+  visited?: [number, number][];
+  /** Ô có đồ đặt sẵn chưa ghé (chấm vàng nhỏ ở góc). */
+  finds?: [number, number][];
   /** Trận đêm: ô nằm ngoài tầm nhìn của quân ta (vẽ tối). Đơn vị địch ở đó đã bị lọc khỏi `units`. */
   fogTiles?: Set<number>;
 }
@@ -52,6 +56,7 @@ const TERRAIN_COLOR: Record<string, number> = {
   "shallow-water": 0xa7c4c6,
   river: 0x6f9aa8,
   village: 0xd9b38c,
+  smithy: 0xb5654a,
   fort: 0xa8876a,
   "stake-hidden": 0x6f9aa8,
   "stake-revealed": 0x8a8f86,
@@ -294,6 +299,11 @@ export default function BattleStage({ view, onTile, onHover, onLayout }: Props) 
               tiles.circle(x * size + size / 2, y * size + size * 0.6, size * 0.22).fill({ color: INK, alpha: id === "cave" ? 0.6 : 0.15 });
             } else if (id === "palace") {
               tiles.rect(x * size + size * 0.2, y * size + size * 0.3, size * 0.6, size * 0.45).stroke({ width: 2, color: GOLD });
+            } else if (id === "smithy") {
+              // Lò rèn: đe và đốm lửa.
+              tiles.rect(x * size + size * 0.25, y * size + size * 0.5, size * 0.5, size * 0.15).fill({ color: INK, alpha: 0.6 });
+              tiles.rect(x * size + size * 0.4, y * size + size * 0.65, size * 0.2, size * 0.15).fill({ color: INK, alpha: 0.6 });
+              tiles.circle(x * size + size * 0.5, y * size + size * 0.32, size * 0.09).fill({ color: GOLD });
             } else if (id === "fort" || id === "village") {
               tiles.rect(x * size + size * 0.25, y * size + size * 0.3, size * 0.5, size * 0.45).stroke({ width: 1.5, color: INK, alpha: 0.5 });
             } else if (id === "stake-hidden" || id === "stake-revealed") {
@@ -331,6 +341,15 @@ export default function BattleStage({ view, onTile, onHover, onLayout }: Props) 
         for (const [ix, iy] of v.items ?? []) {
           // Rương tạm: ô vuông vàng viền mực.
           marks.rect(ix * size + size * 0.3, iy * size + size * 0.35, size * 0.4, size * 0.3).fill(GOLD).stroke({ width: 1.5, color: INK });
+        }
+        for (const [ix, iy] of v.finds ?? []) marks.circle(ix * size + size * 0.82, iy * size + size * 0.18, size * 0.08).fill(GOLD).stroke({ width: 1, color: INK });
+        for (const [ix, iy] of v.visited ?? []) {
+          marks.rect(ix * size + 1, iy * size + 1, size - 2, size - 2).fill({ color: INK, alpha: 0.12 });
+          marks
+            .moveTo(ix * size + size * 0.7, iy * size + size * 0.2)
+            .lineTo(ix * size + size * 0.78, iy * size + size * 0.28)
+            .lineTo(ix * size + size * 0.9, iy * size + size * 0.12)
+            .stroke({ width: 2, color: INK, alpha: 0.6 });
         }
         if (v.cursor) marks.rect(v.cursor[0] * size + 2, v.cursor[1] * size + 2, size - 4, size - 4).stroke({ width: 3, color: INK });
 

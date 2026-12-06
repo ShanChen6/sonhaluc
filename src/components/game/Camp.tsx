@@ -11,7 +11,7 @@ import { STAT_KEYS } from "@/core/progress/exp";
 import type { Difficulty, Stats, SupportRank } from "@/core/types";
 import { supportPair } from "@/data/chapters";
 import type { LibraryPage } from "@/data/schema";
-import { RULESET, weapon } from "@/data/rules";
+import { item, RULESET, weapon } from "@/data/rules";
 
 const weaponName = (id: string) => weapon(id).name;
 
@@ -443,10 +443,10 @@ export function Report({
           onView={onView}
         />
       )}
-      {(report.rewards.materials || report.rewards.weapons?.length || Object.keys(report.rewards.items ?? {}).length) ? (
+      {(report.rewards.money || report.rewards.materials || report.rewards.weapons?.length || Object.keys(report.rewards.items ?? {}).length || Object.keys(report.rewards.goods ?? {}).length) ? (
         <p className="rounded border border-dam/30 p-3 text-sm" data-testid="rewards">
           Phần thưởng:{" "}
-          {[report.rewards.money ? `${report.rewards.money} quan` : null, report.rewards.materials ? `${report.rewards.materials} vật liệu rèn` : null, ...(report.rewards.weapons ?? []).map(weaponName), ...Object.entries(report.rewards.items ?? {}).map(([k, n]) => `${PROMOTION_ITEMS[k as PromotionItem] ?? k} ×${n}`)].filter(Boolean).join(", ")}
+          {[report.rewards.money ? `${report.rewards.money} quan` : null, report.rewards.materials ? `${report.rewards.materials} vật liệu rèn` : null, ...(report.rewards.weapons ?? []).map(weaponName), ...Object.entries(report.rewards.items ?? {}).map(([k, n]) => `${PROMOTION_ITEMS[k as PromotionItem] ?? k} ×${n}`), ...Object.entries(report.rewards.goods ?? {}).map(([k, n]) => `${item(k).name} ×${n}`)].filter(Boolean).join(", ")}
         </p>
       ) : null}
       {newPage && (

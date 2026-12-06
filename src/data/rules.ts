@@ -26,6 +26,9 @@ export function weapon(id: string): WeaponDef {
 
 const ITEMS: Record<string, ItemDef> = Object.fromEntries((itemFile.items as ItemDef[]).map((it) => [it.id, it]));
 
+/** Tra đồ dùng và vũ khí cho đồ ghé được trong trận (`BattleSetup.lootDefs`). */
+export const LOOT_DEFS = { items: ITEMS, weapons: WEAPONS };
+
 export function item(id: string): ItemDef {
   const it = ITEMS[id];
   if (!it) throw new Error(`Không có đồ dùng ${id}`);

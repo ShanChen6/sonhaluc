@@ -56,6 +56,8 @@ export interface Reward {
   materials?: number;
   weapons?: string[];
   items?: Record<string, number>;
+  /** Đồ dùng ghé được trong trận mà túi không chứa, về kho chung (id → số món). Chỉ có trong báo cáo, không dùng trong file chương. */
+  goods?: Record<string, number>;
 }
 
 export interface SupportProgress {
@@ -182,6 +184,23 @@ export function settleVictory(
       gained.items![k] = (gained.items![k] ?? 0) + n;
     }
     for (const w of rw.weapons ?? []) {
+      inventory.convoy.push({ weaponId: w, durability: opts.weaponOf?.(w).durability ?? 0 });
+      gained.weapons!.push(w);
+    }
+  }
+  // Đồ ghé được trong trận chưa vào túi ai: về kho chung.
+  const f = final.found;
+  if (f) {
+    inventory.money = (inventory.money ?? 0) + f.money;
+    gained.money! += f.money;
+    inventory.materials += f.materials;
+    gained.materials! += f.materials;
+    if (f.goods.length) {
+      inventory.goods = [...(inventory.goods ?? []), ...f.goods];
+      gained.goods = {};
+      for (const g of f.goods) gained.goods[g.itemId] = (gained.goods[g.itemId] ?? 0) + 1;
+    }
+    for (const w of f.weapons) {
       inventory.convoy.push({ weaponId: w, durability: opts.weaponOf?.(w).durability ?? 0 });
       gained.weapons!.push(w);
     }

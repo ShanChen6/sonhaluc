@@ -2,7 +2,7 @@
 
 > Trạng thái: **tra cứu**, sinh từ `content/terrain/terrain.json`, `content/items/items.json`, `content/shop/shop.json` (07/12/2026). Mọi con số là **số tạm**.
 
-## 1. Địa hình (25 loại)
+## 1. Địa hình (26 loại)
 
 Số trong bảng là điểm di chuyển tốn khi bước vào ô; "—" là không đi được. Né cộng vào tỉ lệ né, Thủ cộng vào phòng thủ của đơn vị đứng trên ô.
 
@@ -17,6 +17,7 @@ Số trong bảng là điểm di chuyển tốn khi bước vào ô; "—" là k
 | Nước nông (`shallow-water`) | 3 | — | — | 1 | 2 | 1 | +0 | +0 | nước, khó đi |
 | Sông sâu (`river`) | — | — | — | 1 | 1 | 2 | +0 | +0 | nước |
 | Làng (`village`) | 1 | 1 | 1 | — | — | 1 | +10 | +1 | hồi 5% HP đầu lượt, làng |
+| Lò rèn (`smithy`) | 1 | 1 | 1 | — | — | 1 | +5 | +0 | ghé được |
 | Đồn lũy (`fort`) | 1 | 2 | 1 | — | — | 1 | +20 | +2 | hồi 10% HP đầu lượt, công sự |
 | Sông (cọc ngầm dưới nước) (`stake-hidden`) | — | — | — | 1 | 1 | 2 | +0 | +0 | nước, ẩn |
 | Bãi cọc lộ (`stake-revealed`) | — | — | — | 2 | — | 2 | +10 | +0 | nước |
@@ -39,6 +40,7 @@ Nhóm theo vai trò trên bản đồ:
 - **Đất bằng, đường**: Đồng bằng, Đường cái, Đường đê, Cầu tre, Bến đò (bến đò là chỗ duy nhất cả bộ binh lẫn thuyền cùng đứng được).
 - **Che chắn, chậm bước**: Rừng, Gò đồi, Núi đá (kỵ và quân nặng không lên được), Đầm lầy, Bãi lau (ẩn nấp: quân đứng trong lau chỉ bị đánh từ ô kề, cung nỏ đứng xa không bắn tới).
 - **Nước**: Nước nông (bộ binh lội chậm), Sông sâu (chỉ thuyền và quân lội nước).
+- **Ghé được**: Làng, Lò rèn, Cửa động, Bến đò (xem mục 2.1).
 - **Hồi máu, công sự**: Làng (hồi 5%), Đồn lũy và Điện/chốt chỉ huy (hồi 10%, Thủ +2), Lũy đất (Thủ +3), Cổng thành mở/khóa, Tường thành, Vách đá, Cửa động và lối động còn bịt.
 - **Đổi theo con nước** (khai báo trong file chương, `environment.overrides`): *bãi cọc* (`stake-field`: nước lên là Sông có cọc ngầm, nước rút là Bãi cọc lộ, thuyền lớn mắc cọc); *bãi triều* (`tidal-flat`: nước lên là Nước nông, nước rút là Bãi bồi); *chỗ cạn* riêng một chương (ví dụ `ford-lam` ở Phần 4 Ch.8: nước lên là Sông sâu, rút là Nước nông).
 - **Đổi do kịch bản**: sự kiện chương có thể đổi ô giữa trận (`set-tiles`): đóng cổng, mở lối động, phá lũy.
@@ -47,7 +49,19 @@ Nhóm theo vai trò trên bản đồ:
 
 ### 2.1 Trong trận
 
-- **Rương trên bản đồ** (ô vàng nhỏ): hiện có ở 25 chương, tổng 63 rương. Quân ta bước vào ô là nhặt. Hiện rương cho **Lương thảo** (nếu có số) và được tính vào nhiệm vụ kiểu "Mở 2 rương"; phần thưởng thật (vật liệu, vũ khí, đồ dùng) nhận khi đạt nhiệm vụ đó lúc thắng trận. Rương chưa trao thẳng món đồ.
+- **Ghé (Shan chốt 07/12/2026)**: quân ta đứng trên ô ghé được rồi chọn lệnh Ghé trong menu hành động. Ghé **không hết lượt** (sau đó vẫn đánh hoặc chờ tại chỗ), mỗi ô chỉ ghé một lần mỗi trận, ô đã ghé vẽ mờ có dấu tích. Có hai loại đồ:
+  - **Ngẫu nhiên**: theo địa hình, rút lại mỗi lần vào trận (thua rồi vào lại có thể không có). Bảng nằm ở trường `visit` của `content/terrain/terrain.json`:
+
+    | Địa hình | Lệnh | Tỉ lệ có đồ | Đồ có thể nhận (trọng số) |
+    | :--- | :--- | :-: | :--- |
+    | Làng | Ghé làng | 60% | Lương thảo +5 (4) · Lương khô (3) · Thuốc trị thương (2) · 50 quan (1) |
+    | Lò rèn (địa hình mới) | Vào lò rèn | 50% | 1 vật liệu rèn (3) · Kiếm sắt (2) · Giáo sắt (2) · Cung gỗ (1) |
+    | Cửa động | Dò trong động | 40% | Thuốc trị thương (2) · 100 quan (2) · 2 vật liệu rèn (1) |
+    | Bến đò | Hỏi nhà đò | 40% | Lương khô (2) · 50 quan (2) · Lương thảo +5 (1) |
+
+  - **Cố định**: chương khai báo `finds` (ô, tên chỗ, món đồ); ghé là chắc chắn có. Ô có đồ cố định có chấm vàng nhỏ ở góc. Mẫu: Phần 1 Ch.1 (Lò rèn Đường Lâm: Giáo sắt; Nhà trưởng làng: Thuốc trị thương), Ch.4 (Nhà trưởng làng, Kho bến đò).
+  - Đồ dùng, vũ khí vào túi người ghé nếu còn chỗ (NPC không có túi); túi đầy, hoặc là tiền, vật liệu thì **về kho chung khi thắng trận** (thua thì mất). Lương thảo cộng ngay.
+- **Rương trên bản đồ** (ô vàng nhỏ): 25 chương, 63 rương. Bước vào ô là nhặt; cho Lương thảo (nếu có số) và tính vào nhiệm vụ kiểu "Mở 2 rương".
 - **Đồ mang theo**: mỗi nhân vật chủ chốt có túi 4 ô (ngoài vũ khí đang cầm). Dùng đồ, trao đổi trong trận không hết lượt.
 - Địch **không rơi đồ** khi bị hạ.
 

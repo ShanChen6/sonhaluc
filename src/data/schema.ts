@@ -72,6 +72,10 @@ export const conditionSchema: z.ZodType<Condition> = z.lazy(() =>
 );
 
 const promotionItem = z.enum(["binh-phu", "chien-ma-lenh", "an-trien", "thien-menh-an"]);
+export const loot = z
+  .object({ supply: z.number().int().positive().optional(), money: z.number().int().positive().optional(), materials: z.number().int().positive().optional(), item: z.string().optional(), weapon: z.string().optional() })
+  .strict()
+  .refine((l) => Object.keys(l).length === 1, "loot phải có đúng một trường");
 const reward = z.object({ money: z.number().int().positive().optional(), materials: z.number().int().positive().optional(), weapons: z.array(z.string()).optional(), items: z.partialRecord(promotionItem, z.number().int().positive()).optional() }).strict();
 
 const objective = z.object({ id: z.string(), text: z.string().min(1), condition: conditionSchema, reward: reward.optional() }).strict();
@@ -173,6 +177,8 @@ export const chapterSchema = z
     /** Cặp Đối thoại (lệnh `talk`): id ô đặt quân của người nói và của mục tiêu. */
     talks: z.array(z.object({ by: z.string(), target: z.string(), tag: z.string().optional(), join: z.boolean().optional(), scene: z.string().optional() }).strict()).optional(),
     items: z.array(z.object({ id: z.string(), tag: z.string(), name: z.string(), at: pos, supply: z.number().int().nonnegative().optional() }).strict()),
+    /** Đồ đặt sẵn: ghé ô `at` (lệnh Ghé) là chắc chắn nhận `loot` (đúng một trường). */
+    finds: z.array(z.object({ id: z.string(), at: pos, name: z.string(), loot: loot }).strict()).optional(),
     objectives: z.object({ primary: objective, secondary: z.array(objective), character: z.array(objective), mastery: z.array(objective) }).strict(),
     hints: z.array(z.string()),
     /** Thưởng khi thắng chương (ngoài thưởng từng nhiệm vụ). */

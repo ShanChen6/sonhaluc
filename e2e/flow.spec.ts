@@ -322,6 +322,23 @@ test("bàn phím không cần chuột: chọn chương bằng mũi tên + Enter,
   await expect(page.getByRole("button", { name: /Vùng nguy hiểm: bật/ })).toBeVisible();
 });
 
+test("ghé lò rèn có đồ đặt sẵn: nhận vũ khí vào túi, không hết lượt, ô đã ghé không ghé lại", async ({ page }) => {
+  await newGame(page, "Đào");
+  await page.getByRole("button", { name: /Chương 1:/ }).click();
+  await skipToBattle(page);
+  const tap = await tapper(page);
+  await tap(3, 12);
+  await tap(2, 13);
+  const menu = page.getByTestId("action-menu");
+  await menu.getByTestId("menu-visit").click();
+  await expect(page.getByTestId("log")).toContainText("Giáo sắt (vào túi)");
+  await expect(menu.getByTestId("menu-visit")).toHaveCount(0);
+  await expect(menu.getByTestId("menu-undo")).toHaveCount(0);
+  await expect(menu.getByTestId("menu-equip")).toBeVisible();
+  await menu.getByTestId("menu-wait").click();
+  await expect(menu).toHaveCount(0);
+});
+
 test("chuẩn bị trận: sửa vũ khí, đổi vũ khí từ kho, thăng cấp Dương Tam Kha", async ({ page }) => {
   const stats = { hp: 24, atk: 7, def: 5, res: 9, dex: 10, spd: 9, lck: 10, mov: 5 };
   const save = {

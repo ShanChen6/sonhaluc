@@ -18,7 +18,8 @@
       "b": "bridge",
       "s": "swamp",
       "v": "village",
-      "F": "fort"
+      "F": "fort",
+      "L": "smithy"
     },
     "rows": [
       "MM....ff............",
@@ -34,7 +35,7 @@
       ".vv.=.ssss..r.ff.=..",
       ".v....v.....r....=.f",
       ".....=======w=====ff",
-      ".....v.ssss.r......."
+      "..L..v.ssss.r......."
     ]
   },
   "areas": {
@@ -276,7 +277,8 @@
   "hints": [
     "Kiếm khắc Rìu, Rìu khắc Thương, Thương khắc Kiếm: đánh vào loại bị khắc để trúng và đau hơn.",
     "Ba ngả tới trang hào trưởng: đường bắc qua khe đồi (lính giáo, cung thủ), đường giữa qua cầu (lính đao), đường nam lội suối (lính kiếm). Chọn người hợp vũ khí cho từng ngả.",
-    "Suối không lội được, trừ chỗ cạn phía nam; ruộng và đồi làm chậm bước."
+    "Suối không lội được, trừ chỗ cạn phía nam; ruộng và đồi làm chậm bước.",
+    "Ghé làng, lò rèn: quân đứng trên ô rồi chọn lệnh Ghé (không hết lượt). Ô có chấm vàng chắc chắn có đồ; các ô khác có lúc có, lúc không."
   ],
   "rewards": {
     "materials": 1
@@ -289,5 +291,29 @@
   "dialogues": {
     "pre": "p1-ch01-pre",
     "post": "p1-ch01-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "lo-ren-duong-lam",
+      "at": [
+        2,
+        13
+      ],
+      "name": "Lò rèn Đường Lâm",
+      "loot": {
+        "weapon": "giao-sat"
+      }
+    },
+    {
+      "id": "nha-truong-lang",
+      "at": [
+        1,
+        10
+      ],
+      "name": "Nhà trưởng làng",
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ]
 }

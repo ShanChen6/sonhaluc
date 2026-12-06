@@ -20,6 +20,7 @@ import {
   skillTargets,
   visibleEnemies,
   visionOf,
+  visitAt,
   windAt,
   type BattleEvent,
   type BattleSetup,
@@ -172,6 +173,11 @@ function describe(e: BattleEvent, s: BattleState): string | null {
     }
     case "item":
       return `${name(e.unitId)} nhặt được vật phẩm`;
+    case "visit": {
+      const l = e.loot;
+      const what = !l ? "không có gì" : l.supply ? `Lương thảo +${l.supply}` : l.money ? `${l.money} quan` : l.materials ? `${l.materials} vật liệu rèn` : (e.name ?? "một món đồ");
+      return `${name(e.unitId)} ${e.label.charAt(0).toLowerCase()}${e.label.slice(1)}: ${l ? "nhận " : ""}${what}${e.stored ? " (về kho chung khi thắng trận)" : l && (l.item || l.weapon) ? " (vào túi)" : ""}`;
+    }
     case "use-item":
       return `${name(e.unitId)} dùng ${e.name}${e.amount ? ` (+${e.amount})` : ""}`;
     case "swap":
@@ -288,7 +294,9 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
 
   const view: StageView = useMemo(() => {
     const items = (setup.items ?? []).filter((it) => !state.taken.includes(it.id)).map((it) => it.at);
-    const v: StageView = { grid, units: state.units.filter(shown), dangerTiles: danger, cursor: inspect ?? undefined, phase: state.phase, items };
+    const visited = state.visited.map(unKey);
+    const finds = (setup.finds ?? []).filter((f) => !state.visited.includes(posKey(f.at))).map((f) => f.at);
+    const v: StageView = { grid, units: state.units.filter(shown), dangerTiles: danger, cursor: inspect ?? undefined, phase: state.phase, items, visited, finds };
     const vision = visionOf(setup, state);
     if (vision !== undefined) {
       const eyes = alive(state, "player");
@@ -459,6 +467,13 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
         for (const k of ["talk", "heal", "recruit", "fire"] as const) {
           if (skillTargets(setup, state, selected, to, k).length) out.push({ key: `skill-${k}`, label: SKILL_BUTTON[k].label, act: () => setMode({ k: "skill", id: selected.id, to, skill: k }) });
         }
+        const spot = visitAt(setup, state, to);
+        if (spot)
+          out.push({
+            key: "visit",
+            label: spot.label,
+            act: () => void tryRun({ type: "free", unitId: selected.id, to, action: { kind: "visit" } }),
+          });
         if (bag.some((b) => b.kind === "item")) out.push({ key: "items", label: "Dùng đồ", act: () => setMode({ k: "items", id: selected.id, to }) });
         if (bag.some((b) => b.kind === "weapon")) out.push({ key: "equip", label: "Trang bị", act: () => setMode({ k: "equip", id: selected.id, to }) });
         const mates = partnersFrom(selected, to);

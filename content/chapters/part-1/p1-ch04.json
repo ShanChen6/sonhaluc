@@ -20,7 +20,8 @@
       "w": "shallow-water",
       "M": "mountain",
       "b": "bridge",
-      "e": "reeds"
+      "e": "reeds",
+      "L": "smithy"
     },
     "rows": [
       "MMhffffff............ffffffhMM",
@@ -37,7 +38,7 @@
       "...ee.=.....RRRRwwRRRR..=.e...",
       "......=......v..==.ss...=.....",
       "......==================....f.",
-      "...F..................f==...f.",
+      "...F.......L..........f==...f.",
       ".........sss.......ff.f..F....",
       "..ff.....sss....v..ff.........",
       "..ff........hh.............h.f",
@@ -451,5 +452,29 @@
   "dialogues": {
     "pre": "p1-ch04-pre",
     "post": "p1-ch04-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "nha-truong-lang",
+      "at": [
+        1,
+        18
+      ],
+      "name": "Nhà trưởng làng",
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    },
+    {
+      "id": "kho-ben",
+      "at": [
+        28,
+        9
+      ],
+      "name": "Kho bến đò",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
 }

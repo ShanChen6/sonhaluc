@@ -26,7 +26,7 @@ import {
 } from "@/core/progress/campaign";
 import { PROMOTION_ITEMS, promotedStats, promotionTargets } from "@/core/progress/classes";
 import type { Difficulty } from "@/core/types";
-import { benchFor, canStandAt, chapterLabel, chaptersOf, chapterUnlocked, CHAPTERS, classById, classIdOf, partInfo, PARTS, partSealed, partUnlocked, sealsBesides, fixedWeaponIds, isKeyDef, LIBRARY, loadChapter, openSlots, placementUnitId, rewardsFor, sceneById, sceneIds, supportPair, SUPPORTS, unitDef } from "@/data/chapters";
+import { benchFor, canStandAt, chapterLabel, chaptersOf, chapterUnlocked, CHAPTERS, classById, classIdOf, partInfo, PARTS, partSealed, partUnlocked, sealsBesides, fixedWeaponIds, isKeyDef, LIBRARY, loadChapter, type LoadedChapter, openSlots, placementUnitId, rewardsFor, sceneById, sceneIds, supportPair, SUPPORTS, unitDef } from "@/data/chapters";
 import { goodsName, item, RULESET, shopFor, STOCK, weapon } from "@/data/rules";
 import { buy, equipFromBag, sell, toBag, toConvoy } from "@/core/progress/shop";
 import { parseTrainingId, recordTraining, TRAINING_TIERS, tierName, trainingDef, trainingId, trainingReward, trainingStage } from "@/data/training";
@@ -368,6 +368,9 @@ export default function GameFlow() {
   }
 }
 
+/** Mỗi lần vào trận (kể cả "Đánh lại") rút seed mới cho đồ ghé được: đồ ngẫu nhiên lần này có, lần sau có thể không. */
+const newAttempt = (loaded: LoadedChapter) => () => loaded.initial(Math.floor(Math.random() * 0x7fffffff));
+
 function ChapterBattle({
   id,
   save,
@@ -391,7 +394,7 @@ function ChapterBattle({
   return (
     <BattleScreen
       setup={loaded.setup}
-      initial={loaded.initial}
+      initial={newAttempt(loaded)}
       title={loaded.def.training ? loaded.def.title : `${loaded.def.side ? "Ngoại truyện" : `Ch.${loaded.def.number}`} · ${loaded.def.title.split(" — ")[0]}`}
       objectives={loaded.objectives}
       hints={loaded.def.hints}
