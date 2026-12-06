@@ -6,28 +6,28 @@
 
 Cuốn *Sơn Hà Lục* là một **cuốn sách bản đồ mở**: trang giấy cũ màu da bò, trên đó là bản đồ Việt Nam kẻ lưới, la bàn, dấu đỏ ở các trận đánh. Quanh sách là mây tường vân, núi, sóng cuộn và lửa chiến tranh, vẽ như minh họa trang trí: viền vàng đồng, mảng màu có chuyển sắc nhẹ, có bóng đổ. Tất cả đặt trên **nền chàm sẫm có lưới bản đồ**. Tên game là chữ serif có chân loe, ruột đỏ son, viền vàng ánh kim.
 
-Logo là mẫu chuẩn của phong cách này: [public/brand/logo.svg](../../public/brand/logo.svg) (dựng bằng [scripts/brand/build_logo.py](../../scripts/brand/build_logo.py)).
+Logo (Shan chọn 07/12/2026) là **huy hiệu núi sông**: vòng tròn viền vàng, ba đỉnh núi chàm, mặt trời đỏ, sóng cuộn vàng, bên dưới là chữ SƠN HÀ LỤC đỏ son viền vàng ([public/brand/logo.webp](../../public/brand/logo.webp)). “Sơn hà” là núi sông nên logo vẽ đúng tên game. Ảnh thumbnail sách bản đồ ([src/app/opengraph-image.jpg](../../src/app/opengraph-image.jpg)) là tranh mẫu cho phong cách minh họa.
 
 ## Bộ nhận diện
 
 | Thành phần | Quy định |
 | :--- | :--- |
-| Nền | Chàm sẫm `#12252a`, lưới mảnh `#3b5a5c` mờ khoảng 30%, sáng nhẹ ở giữa (vignette) |
+| Nền | Chàm sẫm `#162a31` (khớp nền ảnh logo), lưới mảnh `#3b5a5c` mờ khoảng 30%, sáng nhẹ ở giữa (vignette) |
 | Vàng đồng | `#d9a441`, sáng `#f3d58a`; ánh kim dùng chuyển sắc `#fff1bf → #e2b257 → #9c6a24 → #f0cb72` |
 | Đỏ son | `#a8301f`, đậm `#6e1a10`, sáng `#d24a2e` |
 | Giấy trang sách | `#ecdcb6`, mép ố `#d2b47c`, mực bản đồ `#5b3d22` |
 | Chàm nhạt (núi, sóng) | `#24474b`, `#173236` |
-| Chữ tên game | Playfair Display SC Black (OFL), chữ cái đầu mỗi tiếng lớn hơn ~16%; ruột đỏ son, viền vàng, viền ngoài mực `#2a1a10` |
+| Chữ tên game | Serif chân loe, ruột đỏ son, viền vàng ánh kim (theo logo). Khi cần dựng lại bằng font: Playfair Display SC Black (OFL) |
 | Chữ phụ | Cormorant SC Bold (OFL), vàng đồng, giãn chữ rộng |
 | Ấn son | Ấn dọc ba chữ 山河錄 (*Sơn Hà Lục*), đỏ son, chữ màu giấy |
 
-- **Dấu tiếng Việt** phải đúng và rõ (Ơ, À, Ụ, Đ…): chỉ dùng font có bộ chữ tiếng Việt; logo đã đổi chữ thành path để không phụ thuộc font máy người chơi.
+- **Dấu tiếng Việt** phải đúng và rõ (Ơ, À, Ụ, Đ…). Ảnh tạo bằng prompt hay viết sai dấu (ví dụ LỤC thành LỰC), luôn soát chữ trước khi dùng.
 - **Bản đồ Việt Nam** trong logo, giao diện hay tranh luôn có **quần đảo Hoàng Sa và Trường Sa**.
 - Dữ liệu đường bờ biển lấy từ Natural Earth (public domain), giản lược cho hợp cỡ hình.
 
 ## Áp dụng
 
-- **Đã áp dụng (06/12/2026):** ảnh chia sẻ (`src/app/opengraph-image.jpg`) là ảnh thumbnail Shan tạo bằng prompt; favicon (`src/app/icon.svg`, `apple-icon.png`), trang đầu và màn tiêu đề (lớp CSS `.scene-cham`) đang dùng logo vẽ bằng code, **tạm** cho tới khi có logo Shan tạo.
+- **Đã áp dụng (07/12/2026):** ảnh chia sẻ (`src/app/opengraph-image.jpg`, thumbnail sách bản đồ); logo núi sông ở trang đầu và màn tiêu đề (lớp CSS `.scene-cham`); favicon là huy hiệu cắt tròn (`src/app/icon.png`, `apple-icon.png`).
 - **Chưa áp dụng:** giao diện trong trận, hội thoại, doanh trại vẫn dùng màu tạm nền giấy sáng (`--color-giay`, `--color-muc`). Chuyển dần sang nhận diện mới khi làm phần hình ảnh chi tiết.
 
 ## Nguyên tắc
@@ -53,7 +53,7 @@ Logo là mẫu chuẩn của phong cách này: [public/brand/logo.svg](../../pub
 
 - Kết hợp **vẽ tay và prompt tạo ảnh** theo một khối phong cách chung. Chi tiết chia việc, khối prompt và bước kiểm tra ở [art-pipeline.md](art-pipeline.md).
 - Bản đồ dựng bằng Tiled theo bộ ô chung; mỗi phần chỉ thêm ô đặc thù (cọc ngầm, thành đá, voi chiến…).
-- Không sao chép tranh hay asset của game khác (nguyên tắc clean-room như Cờ Lau). Ảnh mẫu Shan gửi chỉ dùng làm hướng phong cách; logo được vẽ lại từ đầu bằng code.
+- Không sao chép tranh hay asset của game khác (nguyên tắc clean-room như Cờ Lau). Logo và thumbnail do Shan tạo bằng công cụ AI (Dreamina); đã cắt bỏ watermark. Kiểm tra điều khoản thương mại của công cụ trước khi phát hành.
 
 ## Việc tiếp theo
 

@@ -4,7 +4,7 @@ import "./globals.css";
 const DESCRIPTION =
   "Game chiến thuật theo lượt về lịch sử Việt Nam: mỗi phần theo một nhân vật lịch sử, từ Ngô Quyền đến Quang Trung.";
 
-// icon.svg, apple-icon.png và opengraph-image.jpg trong app/ được Next.js tự gắn vào <head>.
+// icon.png, apple-icon.png và opengraph-image.jpg trong app/ được Next.js tự gắn vào <head>.
 export const metadata: Metadata = {
   title: "Sơn Hà Lục",
   description: DESCRIPTION,

@@ -67,9 +67,10 @@ Theo bộ nhận diện sách bản đồ ([art-direction.md](art-direction.md#b
 
 ### Logo và biểu tượng
 
-- Logo, favicon và ảnh chia sẻ dựng bằng `scripts/brand/build_logo.py` (Python + fontTools; font Playfair Display SC 900, Cormorant SC 700, Noto Serif TC 900 tải từ Google Fonts, giấy phép OFL; bờ biển Natural Earth 50m). Script ghi ra `logo.svg`, `wordmark.svg`, `icon.svg`, `og.svg`.
-- Chép `logo.svg`, `wordmark.svg` vào `public/brand/`, `icon.svg` vào `src/app/`. `apple-icon.png` (180×180) chụp từ `icon.svg` bằng Chromium (Playwright). Logo vẽ bằng code chỉ là bản tạm.
-- `opengraph-image.jpg` (1200×630) là ảnh thumbnail Shan tạo bằng prompt (06/12/2026), cắt về tỉ lệ 1,91:1.
+- Logo: ảnh Shan tạo bằng prompt “huy hiệu núi sông” (07/12/2026). Claude cắt bỏ watermark, làm mờ mép cho hòa vào nền chàm, xuất `public/brand/logo.webp` (1200×935).
+- Favicon: cắt tròn phần huy hiệu → `src/app/icon.png` (512×512, nền trong); `src/app/apple-icon.png` (180×180, nền chàm).
+- Ảnh chia sẻ: thumbnail sách bản đồ Shan tạo, cắt về 1,91:1 → `src/app/opengraph-image.jpg` (1200×630).
+- Ảnh gốc lưu ở thư mục dự án `thiet-ke/logo/`.
 
 ## 5. Khối theo loại hình
 
