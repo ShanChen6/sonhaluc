@@ -1,6 +1,6 @@
 # Quy trình hình ảnh: vẽ tay + prompt tạo ảnh
 
-> Trạng thái: **bản nháp, tạm hoãn** (Shan, 05/12/2026: phần hình ảnh sẽ thiết kế sau). Hướng chung đã chốt là kết hợp vẽ tay và prompt; khối phong cách và thông số dưới đây chỉ là điểm xuất phát.
+> Trạng thái: **bản nháp, tạm hoãn** (Shan, 05/12/2026: phần hình ảnh sẽ thiết kế sau). Hướng chung đã chốt là kết hợp vẽ tay và prompt. Khối phong cách ở mục 3 và bảng màu ở mục 4 đã đổi sang phong cách **sách bản đồ** (Shan 06/12/2026, xem [art-direction.md](art-direction.md)).
 
 Hình ảnh của game được làm theo hai đường: **vẽ tay** và **prompt tạo ảnh**, cả hai theo cùng [định hướng đồ họa](art-direction.md). Khối phong cách ở mục 3 là thứ giữ cho hai đường cùng một nét. Cách làm dựa theo bộ prompt của Cờ Lau (`docs/06-art/prompts/` trong repo Reed-Banner).
 
@@ -31,12 +31,13 @@ Hình ảnh của game được làm theo hai đường: **vẽ tay** và **prom
 ## 3. Khối phong cách chung (dán vào đầu mọi prompt)
 
 ```text
-Style: Vietnamese folk woodblock print meets ink brush illustration, drawn on aged dó paper.
-Bold confident dark-brown ink contour lines (#2b1d14), flat colour fills with at most one shadow
-tone, no gradients, no 3D shading, subtle paper fibre texture (#f6ecd4 base). Limited palette:
-ink brown, paper cream, aged bronze gold (#d4a24c), lacquer red (#7a2c1d), plus the chapter
-accent colour. Clear silhouettes readable at small size. Historical Vietnam, {era}.
-Calm, dignified, not fantasy.
+Style: ornate illustrated fantasy-history map art, Vietnamese setting. An open antique atlas
+aesthetic: aged parchment pages (#ecdcb6) with faint map grid lines, warm brown map ink (#5b3d22).
+Decorative elements outlined in burnished bronze gold (#d9a441), lacquer red accents (#a8301f),
+deep teal mountains and waves (#24474b), stylised auspicious clouds with spiral curls, curling
+waves with spiral crests. Soft gradients and gentle drop shadows allowed, painterly but clean
+edges, rich but restrained. Dark teal background (#12252a) when a background is needed.
+Historical Vietnam, {era}. Dignified, epic, not cartoonish.
 ```
 
 `{era}` thay theo phần:
@@ -55,14 +56,21 @@ Calm, dignified, not fantasy.
 
 ```text
 text, letters, Chinese characters, numbers, logo, watermark, signature, frame, border,
-photorealistic, photograph, 3d render, glossy, gradient glow, neon, anime, chibi, glamour makeup,
+photorealistic, photograph, 3d render, plastic, neon, anime, chibi, glamour makeup,
 glowing eyes, magic aura, fantasy armour, giant shoulder plates, Chinese imperial palace,
 Japanese samurai armour, European, modern clothing, blurry, oversaturated
 ```
 
 ## 4. Bảng màu
 
-Nền chung lấy từ ShanVerse/Cờ Lau: mực `#2b1d14`, giấy `#f6ecd4`, vàng đồng `#d4a24c`, sơn mài `#7a2c1d`. Mỗi phần thêm **một sắc chủ đạo** theo [art-direction.md](art-direction.md#nguyên-tắc). Mã màu cụ thể của từng phần chốt ở M2.
+Theo bộ nhận diện sách bản đồ ([art-direction.md](art-direction.md#bộ-nhận-diện)): nền chàm `#12252a`, chàm nhạt `#24474b`, vàng đồng `#d9a441` / `#f3d58a`, đỏ son `#a8301f` / `#6e1a10`, giấy `#ecdcb6`, mực bản đồ `#5b3d22`. Mỗi phần thêm **một sắc chủ đạo** theo [art-direction.md](art-direction.md#nguyên-tắc). Mã màu cụ thể của từng phần chốt khi làm phần hình ảnh chi tiết.
+
+### Logo và biểu tượng
+
+- Logo: ảnh Shan tạo bằng prompt “huy hiệu núi sông” (07/12/2026). Claude cắt bỏ watermark, tách nền cho trong suốt (giữ kín phần trong vòng tròn, khử viền màu nền), xuất `public/brand/logo.webp` (1200×983).
+- Favicon: cắt tròn phần huy hiệu → `src/app/icon.png` (512×512, nền trong); `src/app/apple-icon.png` (180×180, nền chàm).
+- Ảnh chia sẻ: thumbnail sách bản đồ Shan tạo, cắt về 1,91:1 → `src/app/opengraph-image.jpg` (1200×630).
+- Ảnh gốc lưu ở thư mục dự án `thiet-ke/logo/`.
 
 ## 5. Khối theo loại hình
 
@@ -94,8 +102,8 @@ colour on scarf and shield: {faction colour}. Transparent background, centred, 1
 ### 5.3 Tranh nền chương / trang *Sơn Hà Lục*
 
 ```text
-Wide illustration as a page of an old Vietnamese chronicle book, ink and flat colour on dó
-paper, {scene}. Loose ink wash edges fading into blank paper on the left and right, leaving
+Wide illustration as a page of an old Vietnamese atlas-chronicle, parchment with faint map grid,
+{scene}. Loose ink wash edges fading into blank paper on the left and right, leaving
 space for text. 16:9.
 ```
 
@@ -104,8 +112,8 @@ space for text. 16:9.
 ### 5.4 Biểu tượng (kỹ năng, vật phẩm, binh chủng)
 
 ```text
-Square game icon, woodblock print emblem, one bold central object: {object}, thick ink outline,
-bronze gold with one accent colour {accent}, at most three details, transparent background.
+Square game icon, ornate emblem, one bold central object: {object}, bronze gold outline,
+deep teal and one accent colour {accent}, at most three details, transparent background.
 ```
 
 - Thông số: 1:1, xuất 128×128.
@@ -113,7 +121,7 @@ bronze gold with one accent colour {accent}, at most three details, transparent 
 ## 6. Kiểm tra trước khi gắn vào game
 
 - [ ] Đúng thời: trang phục, vũ khí, kiến trúc khớp `{era}`; không lẫn kiểu cung đình Trung Hoa, giáp samurai hay giáp châu Âu.
-- [ ] Đúng nét: viền mực nâu, màu phẳng, không bóng 3D; đặt cạnh ảnh đã duyệt nhìn cùng một bộ.
+- [ ] Đúng nét: viền vàng đồng hoặc mực, chuyển sắc nhẹ, không bóng nhựa 3D; đặt cạnh logo và ảnh đã duyệt nhìn cùng một bộ.
 - [ ] Đọc được: quân cờ và biểu tượng nhận ra được ở 32px.
 - [ ] Không có chữ, chữ Hán giả, chữ ký hay watermark.
 - [ ] Nhân vật có chi tiết truyền thuyết (ví dụ Lê Lai mặc hoàng bào, Yết Kiêu lặn đục thuyền) được ghi rõ trong ghi chú lịch sử.
