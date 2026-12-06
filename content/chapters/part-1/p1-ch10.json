@@ -8,35 +8,45 @@
   "seed": 940,
   "map": {
     "legend": {
-      ".": "plain",
-      "=": "road",
+      "b": "bridge",
+      "C": "cave-sealed",
+      "x": "cliff",
       "B": "ferry",
-      "F": "fort",
-      "R": "river",
       "f": "forest",
+      "F": "fort",
       "h": "hill",
-      "s": "swamp",
-      "v": "village",
+      "M": "mountain",
+      ".": "plain",
+      "r": "river",
+      "=": "road",
       "w": "shallow-water",
-      "L": "smithy"
+      "L": "smithy",
+      "s": "swamp",
+      "v": "village"
     },
     "rows": [
-      "..ff..hhh...ss....f...F...",
-      ".F....hh..ssss...v........",
-      ".....=======ss.......hh...",
-      ".....=======ss.......hh...",
-      "f...=...f...s.=====.......",
-      "..==..vv....s=....=...f...",
-      "..==..vv....s=....=...f...",
-      "RRRRRRRRRwwwRRRRRRwwwRRRRB",
-      "RRRRRRRRRwwwRRRRRRwwwRRRRB",
-      "..==..ff....ss....=...v...",
-      "..==......ssss...=....F...",
-      "..==......ssss...=....F...",
-      "f.==..hh....s..==.....h...",
-      "..====......s.===....f....",
-      "..====......s.===....f....",
-      "vL....ff..sss.........hhh."
+      "..........MMMMMMMMMM............",
+      ".F........MMMMMMMMMM....F.......",
+      "........hh..ss....v.......hhhhhh",
+      "....========ss............hhhhhh",
+      "....=.......ss=========.....vv..",
+      "....=.vv....ss........=.........",
+      "fff.=.vv....ss......ffff..ffff..",
+      "fff.=.......ss......ffff..ffff..",
+      "....=.......ss........=.........",
+      "rrrrbrrrrwwwrrrrrrwwrrrrrrrrrrBB",
+      "rrrrbrrrrwwwrrrrrrwwrrrrrrrrrrBB",
+      "....=..........................f",
+      "....=.fff.............xxxxxCxxxf",
+      "....=.fff.ssss........x.......xf",
+      "....=.fff.ssss........x....hhhxf",
+      "....=.....ssss........x..F.hhhxf",
+      "....=================.........xf",
+      "..............hhhh....x..F....xf",
+      "......ffff....hhhh....x.....f.xf",
+      "......ffff....hhhh....x.......xf",
+      ".vv...ffff............xxxxxxxxxf",
+      "L.....ffff.....................f"
     ]
   },
   "areas": {
@@ -51,29 +61,57 @@
     "cp-2": {
       "tiles": [
         [
-          22,
-          0
+          24,
+          1
         ]
       ]
     },
     "cp-3": {
       "tiles": [
         [
-          22,
-          10
+          25,
+          15
         ],
         [
-          22,
-          11
+          25,
+          17
         ]
       ]
     },
     "exit-ferry": {
       "rect": [
-        25,
-        7,
-        25,
-        8
+        30,
+        9,
+        31,
+        10
+      ]
+    },
+    "ban-thuong": {
+      "rect": [
+        28,
+        4,
+        29,
+        4
+      ]
+    },
+    "cau-day": {
+      "tiles": [
+        [
+          27,
+          9
+        ],
+        [
+          27,
+          10
+        ]
+      ]
+    },
+    "cua-sau": {
+      "tiles": [
+        [
+          27,
+          12
+        ]
       ]
     }
   },
@@ -86,15 +124,15 @@
       "unitId": "ngo-quyen",
       "at": [
         2,
-        10
+        16
       ]
     },
     {
       "id": "duong-tam-kha",
       "unitId": "duong-tam-kha",
       "at": [
-        4,
-        12
+        3,
+        17
       ]
     },
     {
@@ -102,7 +140,7 @@
       "unitId": "dinh-cong-tru",
       "at": [
         1,
-        9
+        15
       ]
     },
     {
@@ -110,7 +148,7 @@
       "unitId": "nguyen-tat-to",
       "at": [
         1,
-        8
+        13
       ],
       "moveType": "amphibious"
     },
@@ -119,7 +157,7 @@
       "unitId": "duong-nhu-ngoc",
       "at": [
         2,
-        12
+        18
       ]
     },
     {
@@ -127,14 +165,14 @@
       "unitId": "no-thu-ai-chau",
       "at": [
         0,
-        13
+        16
       ]
     },
     {
       "id": "nghia-binh-1",
       "unitId": "nghia-binh-ai-chau",
       "at": [
-        2,
+        3,
         15
       ]
     }
@@ -163,8 +201,8 @@
       "id": "tan-3",
       "unitId": "quan-phan-loan",
       "at": [
-        12,
-        10
+        10,
+        12
       ],
       "behavior": "charge"
     },
@@ -172,8 +210,8 @@
       "id": "tan-4",
       "unitId": "quan-phan-loan",
       "at": [
-        13,
-        12
+        12,
+        16
       ],
       "behavior": "charge"
     },
@@ -181,7 +219,7 @@
       "id": "tan-5",
       "unitId": "quan-phan-loan",
       "at": [
-        15,
+        16,
         4
       ],
       "behavior": "charge"
@@ -190,7 +228,7 @@
       "id": "tan-6",
       "unitId": "cung-phan-loan",
       "at": [
-        14,
+        15,
         5
       ],
       "behavior": "in-range"
@@ -199,8 +237,8 @@
       "id": "tan-7",
       "unitId": "quan-phan-loan",
       "at": [
-        22,
-        1
+        24,
+        2
       ],
       "behavior": "hold"
     },
@@ -208,8 +246,8 @@
       "id": "tan-8",
       "unitId": "cung-phan-loan",
       "at": [
-        21,
-        0
+        23,
+        1
       ],
       "behavior": "in-range"
     },
@@ -217,8 +255,8 @@
       "id": "tan-9",
       "unitId": "thu-linh-bien-vien",
       "at": [
-        22,
-        10
+        25,
+        15
       ],
       "behavior": "hold",
       "isBoss": true
@@ -227,8 +265,8 @@
       "id": "tan-10",
       "unitId": "quan-phan-loan",
       "at": [
-        21,
-        12
+        23,
+        16
       ],
       "behavior": "guard-area",
       "guardArea": "cp-3"
@@ -237,10 +275,29 @@
       "id": "thuyen-tan",
       "unitId": "thuyen-nhe-nam-han",
       "at": [
-        14,
-        8
+        15,
+        9
       ],
       "behavior": "charge"
+    },
+    {
+      "id": "tan-11",
+      "unitId": "cung-phan-loan",
+      "at": [
+        26,
+        17
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "tan-12",
+      "unitId": "quan-phan-loan",
+      "at": [
+        20,
+        16
+      ],
+      "behavior": "guard-area",
+      "guardArea": "cp-3"
     }
   ],
   "reinforcements": [],
@@ -264,8 +321,8 @@
               "id": "chay-1",
               "unitId": "quan-phan-loan",
               "at": [
-                17,
-                9
+                21,
+                8
               ],
               "behavior": "flee",
               "goalArea": "exit-ferry",
@@ -275,14 +332,36 @@
               "id": "chay-2",
               "unitId": "quan-phan-loan",
               "at": [
-                15,
-                10
+                17,
+                7
               ],
               "behavior": "flee",
               "goalArea": "exit-ferry",
               "tag": "chay"
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "ban-thuong",
+      "trigger": {
+        "reached": "ban-thuong"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "cau-day",
+          "terrain": "bridge"
+        },
+        {
+          "type": "set-tiles",
+          "area": "cua-sau",
+          "terrain": "cave"
+        },
+        {
+          "type": "scene",
+          "id": "p1-ch10-ban-thuong"
         }
       ]
     }
@@ -304,8 +383,8 @@
       "tag": "depot",
       "name": "Kho lương bị chiếm",
       "at": [
-        17,
-        1
+        18,
+        2
       ],
       "supply": 10
     },
@@ -314,8 +393,8 @@
       "tag": "depot",
       "name": "Kho vật liệu",
       "at": [
-        22,
-        9
+        25,
+        16
       ],
       "supply": 0,
       "loot": {
@@ -327,7 +406,7 @@
       "tag": "ruong",
       "name": "Rương ở đồn biên",
       "at": [
-        25,
+        31,
         0
       ],
       "loot": {
@@ -403,7 +482,8 @@
   },
   "hints": [
     "Sương mù núi rừng: chỉ thấy địch trong 3 ô quanh quân ta.",
-    "Thủ lĩnh đóng ở đồn phía đông nam, sau sông."
+    "Thủ lĩnh đóng trong thung lũng vách đá phía đông nam, cửa vào ở phía tây.",
+    "Người Bản Thượng (góc đông bắc, bên kia sông) biết lối sau vào thung lũng."
   ],
   "rewards": {
     "materials": 2
@@ -421,12 +501,23 @@
     {
       "id": "do-lang",
       "at": [
-        6,
+        7,
         6
       ],
       "name": "Nhà trưởng bản",
       "loot": {
         "item": "luong-kho"
+      }
+    },
+    {
+      "id": "lo-ren-bien",
+      "at": [
+        0,
+        21
+      ],
+      "name": "Lò rèn biên ải",
+      "loot": {
+        "weapon": "giao-ky"
       }
     }
   ]

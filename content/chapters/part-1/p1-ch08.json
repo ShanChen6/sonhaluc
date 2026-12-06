@@ -8,32 +8,49 @@
   "seed": 938,
   "map": {
     "legend": {
-      ".": "plain",
+      "b": "bridge",
       "f": "forest",
+      "F": "fort",
       "h": "hill",
-      "v": "village",
-      "R": "river",
+      "m": "mudflat",
+      ".": "plain",
+      "l": "reeds",
+      "r": "river",
+      "L": "smithy",
       "S": "stake-field",
+      "s": "swamp",
       "T": "tidal-flat",
-      "L": "smithy"
+      "v": "village"
     },
     "rows": [
-      "hhhfff...hhhfff...fff.......",
-      "f...vv......ff......hhh.....",
-      "f...vvL.....ff......hhh.....",
-      "TTTTTTTTTTTTTTTTTTTTTTTTTTTT",
-      "TTTTTTTTTTTTTTTTTTTTTTTTTTTT",
-      "RRRRRRRRSSSSRRRRRRRRRRRRRRRR",
-      "RRRRRRRRSSSSRRRRRRRRRRRRRRRR",
-      "RRRRRRRRSSSSRRRRRRRRRRRRRRRR",
-      "RRRRRRRRSSSSRRRRRRRRRRRRRRRR",
-      "RRRRRRRRSSSSRRRRRRRRRRRRRRRR",
-      "RRRRRRRRSSSSRRRRRRRRRRRRRRRR",
-      "RRRRRRRRSSSSRRRRRRRRRRRRRRRR",
-      "TTTTTTTTTTTTTTTTTTTTTTTTTTTT",
-      "...f.....hhh.....fff...ff...",
-      "...f.....hhh.....fff...ff...",
-      "f...vv......fff........hhhh."
+      "hhhh....rr...........hhhh......hhhh.hhhh",
+      "hhhhvv..rr...........hhhh......hhhh.hhhh",
+      "....vvL.rr..fffffffff.....fffff.....hhhh",
+      "lll.....bb..fffffffff.....fffff.....rrrr",
+      "lll.....rr..fffffffff.....fffff.vv..rrrr",
+      "lll.....rr..fffffffff...............rrrr",
+      "....TTTTrrllll......................rrrr",
+      "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTrrrr",
+      "rrrrrrrrrrrrrrSSSSSSrrrrTTTTrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrSSSSSSrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrSSSSSSrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrSSSSSSrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrSSSSSSrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrSSSSSSrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrSSSSSSrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrSSSSSSrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrSSSSSSrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrSSSSSSrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrSSSSSSrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrTTTTTrrrSSSSSSrrrrrrrrrrrrrrrrrrrr",
+      "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTrrrr",
+      ".....................llll.TTTTTT....rrrr",
+      "fffff.....fffffffffff...............rrrr",
+      "fffff.....fffffffffff.....hhhhh.ffffrrrr",
+      "fffff.vv..fffffffffff.....hhFhh.ffffrrrr",
+      "fffff.v.....hhhhh.........hhhhh.ffffmmmm",
+      "fffff.......hhhhh.sssssss.hhhhh.ffffmmmm",
+      "fffff.......hhhhh.sssssss.......ffffmmmm"
     ],
     "environment": {
       "kind": "tide",
@@ -65,7 +82,16 @@
       "trapDamagePct": 40
     }
   },
-  "areas": {},
+  "areas": {
+    "vong-gac": {
+      "rect": [
+        27,
+        23,
+        29,
+        25
+      ]
+    }
+  },
   "turnLimit": 23,
   "startingSupply": 80,
   "startingMorale": 65,
@@ -74,8 +100,8 @@
       "id": "ngo-quyen",
       "unitId": "ngo-quyen",
       "at": [
-        15,
-        6
+        23,
+        12
       ],
       "moveType": "boat-light",
       "weaponId": "thuyen-chi-huy"
@@ -84,32 +110,32 @@
       "id": "thuy-tuong-1",
       "unitId": "thuy-tuong-ven-song",
       "at": [
-        15,
-        5
+        23,
+        10
       ]
     },
     {
       "id": "thuy-tuong-2",
       "unitId": "thuy-tuong-ven-song",
       "at": [
-        15,
-        10
+        23,
+        16
       ]
     },
     {
       "id": "duong-tam-kha",
       "unitId": "duong-tam-kha",
       "at": [
-        11,
-        1
+        24,
+        5
       ]
     },
     {
       "id": "nghia-binh-1",
       "unitId": "nghia-binh-ai-chau",
       "at": [
-        9,
-        1
+        22,
+        5
       ],
       "weaponId": "cung-go"
     },
@@ -117,24 +143,24 @@
       "id": "dinh-cong-tru",
       "unitId": "dinh-cong-tru",
       "at": [
-        11,
-        13
+        24,
+        23
       ]
     },
     {
       "id": "no-thu",
       "unitId": "no-thu-ai-chau",
       "at": [
-        9,
-        13
+        22,
+        22
       ]
     },
     {
       "id": "nguyen-tat-to",
       "unitId": "nguyen-tat-to",
       "at": [
-        15,
-        8
+        23,
+        14
       ],
       "moveType": "amphibious"
     }
@@ -144,8 +170,8 @@
       "id": "luu-hoang-thao",
       "unitId": "luu-hoang-thao",
       "at": [
-        25,
-        6
+        34,
+        13
       ],
       "behavior": "charge",
       "isBoss": true
@@ -154,8 +180,8 @@
       "id": "lau-1",
       "unitId": "lau-thuyen-nam-han",
       "at": [
-        21,
-        5
+        30,
+        10
       ],
       "behavior": "charge",
       "tag": "ho-tong"
@@ -164,8 +190,8 @@
       "id": "lau-2",
       "unitId": "lau-thuyen-nam-han",
       "at": [
-        21,
-        8
+        30,
+        14
       ],
       "behavior": "charge",
       "tag": "ho-tong"
@@ -174,8 +200,8 @@
       "id": "lau-3",
       "unitId": "lau-thuyen-nam-han",
       "at": [
-        23,
-        10
+        32,
+        17
       ],
       "behavior": "charge",
       "tag": "ho-tong"
@@ -184,8 +210,8 @@
       "id": "nhe-1",
       "unitId": "thuyen-nhe-nam-han",
       "at": [
-        20,
-        6
+        29,
+        12
       ],
       "behavior": "charge",
       "tag": "ho-tong"
@@ -194,8 +220,8 @@
       "id": "tai-1",
       "unitId": "thuyen-van-tai-nam-han",
       "at": [
-        27,
-        5
+        35,
+        10
       ],
       "behavior": "charge",
       "tag": "ho-tong"
@@ -209,8 +235,8 @@
           "id": "lau-4",
           "unitId": "lau-thuyen-nam-han",
           "at": [
-            27,
-            8
+            38,
+            14
           ],
           "behavior": "charge",
           "tag": "ho-tong"
@@ -219,8 +245,8 @@
           "id": "nhe-2",
           "unitId": "thuyen-nhe-nam-han",
           "at": [
-            27,
-            10
+            38,
+            17
           ],
           "behavior": "charge",
           "tag": "ho-tong"
@@ -234,8 +260,8 @@
           "id": "nhe-3",
           "unitId": "thuyen-nhe-nam-han",
           "at": [
-            27,
-            5
+            38,
+            9
           ],
           "behavior": "charge",
           "tag": "ho-tong"
@@ -244,8 +270,8 @@
           "id": "tai-2",
           "unitId": "thuyen-van-tai-nam-han",
           "at": [
-            27,
-            6
+            39,
+            11
           ],
           "behavior": "charge",
           "tag": "ho-tong"
@@ -254,8 +280,8 @@
           "id": "nhe-4",
           "unitId": "thuyen-nhe-nam-han",
           "at": [
-            27,
-            10
+            39,
+            16
           ],
           "behavior": "charge",
           "tag": "ho-tong"
@@ -269,8 +295,8 @@
       "tag": "ruong",
       "name": "Hòm bạc trên bãi",
       "at": [
-        27,
-        15
+        38,
+        26
       ],
       "loot": {
         "money": 500
@@ -335,7 +361,8 @@
   "hints": [
     "Lượt 1–4 triều lên: cọc chìm, hãy nhử thuyền địch vào bãi cọc. Lượt 5–8 triều rút: cọc nhô lên khóa chân thuyền lớn.",
     "Thuyền nhẹ bị lâu thuyền khắc chế: đừng đánh tay đôi khi nước còn lên.",
-    "Thắng chương này mở thăng cấp Ngô Vương cho Ngô Quyền."
+    "Thắng chương này mở thăng cấp Ngô Vương cho Ngô Quyền.",
+    "Trên núi bờ nam có chòi canh nhìn ra cửa biển: lên được đó thì quân ta thêm vững dạ."
   ],
   "rewards": {
     "materials": 2,
@@ -363,6 +390,36 @@
       "loot": {
         "item": "thuoc-tri-thuong"
       }
+    },
+    {
+      "id": "lang-ben-nam",
+      "at": [
+        6,
+        24
+      ],
+      "name": "Làng bờ nam",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "vong-gac",
+      "trigger": {
+        "reached": "vong-gac"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p1-ch08-vong-gac"
+        },
+        {
+          "type": "morale",
+          "faction": "player",
+          "value": 5
+        }
+      ]
     }
   ]
 }

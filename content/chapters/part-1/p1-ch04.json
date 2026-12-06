@@ -7,44 +7,46 @@
   "context": "Sau năm 931 Dương Đình Nghệ gả con gái cho Ngô Quyền và giao ông giữ Ái Châu. Ngô Quyền vỗ về các bản quanh vùng. Ba tù trưởng và toán cướp trong trận là hư cấu, không định danh.",
   "seed": 934,
   "map": {
-    "legend": {
-      ".": "plain",
-      "=": "road",
-      "B": "ferry",
-      "F": "fort",
-      "R": "river",
-      "f": "forest",
-      "h": "hill",
-      "s": "swamp",
-      "v": "village",
-      "w": "shallow-water",
-      "M": "mountain",
-      "b": "bridge",
-      "e": "reeds",
-      "L": "smithy"
-    },
     "rows": [
-      "MMhffffff............ffffffhMM",
-      "MMh.....f.....fff....f......MM",
-      "MMM.F=..f.....fff....f..F.h.MM",
-      "MMM..==.f.v....f..ss....=...MM",
-      "MMM...=..........hss....=.fhMM",
-      "MMhff.=f..sss....=....ff=...hh",
-      "MMh...=...sssf...=..hh..=.....",
-      "MM....=..........=..v...=.ff..",
-      "hh....=...ss..e..========.....",
-      "RRRRRRwwRRRRRs.e.....RRRbRRRBR",
-      "RRRRRRwwRRRRRRRRwwRRRRRRbRRRBR",
-      "...ee.=.....RRRRwwRRRR..=.e...",
-      "......=......v..==.ss...=.....",
-      "......==================....f.",
-      "...F.......L..........f==...f.",
-      ".........sss.......ff.f..F....",
-      "..ff.....sss....v..ff.........",
-      "..ff........hh.............h.f",
-      ".vff........hh...............f",
-      "......................fffffff."
-    ]
+      "MMhffffff............ffffffhMMMM",
+      "MMh.....f.....fff....f......MMMM",
+      "MMM.F=..f.....fff....f..F.h.MMMM",
+      "MMM..==.f.v....f..ss....=...MMMM",
+      "MMM...=..........hss....=.fhMMMM",
+      "MMhff.=f..sss....=....ff=...hhhh",
+      "MMh...=...sssf...=..hh..=.....hh",
+      "MM....=..........=..v...=.ff..hh",
+      "hh....=...ss..l..========.....hh",
+      "rrrrrrwwrrrrrs.l.....rrrbrrrBrrr",
+      "rrrrrrwwrrrrrrrrwwrrrrrrbrrrBrrr",
+      "...ll.=.....rrrrwwrrrr..=.l.....",
+      "......=......v..==.ss...=.......",
+      "......==================....f...",
+      "...F..=....L..........f==...f...",
+      "......=..sss.......ff.f..F....ff",
+      "..ff..=..sss....v..ff.........ff",
+      "..ff..=.....hh.............h.fff",
+      ".vff..=.....hh...............fff",
+      "......=...............fffffff.ff",
+      "fffff.=.hhh.......ssss....ffffff",
+      "fffff.=.hhh..vv...ssss....ffffff"
+    ],
+    "legend": {
+      "b": "bridge",
+      "B": "ferry",
+      "f": "forest",
+      "F": "fort",
+      "h": "hill",
+      "M": "mountain",
+      ".": "plain",
+      "l": "reeds",
+      "r": "river",
+      "=": "road",
+      "w": "shallow-water",
+      "L": "smithy",
+      "s": "swamp",
+      "v": "village"
+    }
   },
   "areas": {
     "ban-1": {
@@ -284,7 +286,7 @@
           "id": "cuop-3",
           "unitId": "toan-cuop",
           "at": [
-            29,
+            31,
             7
           ],
           "behavior": "raid",
@@ -309,8 +311,8 @@
           "id": "cuop-5",
           "unitId": "toan-cuop",
           "at": [
-            14,
-            19
+            16,
+            21
           ],
           "behavior": "raid",
           "tag": "cuop"
@@ -319,7 +321,7 @@
           "id": "cuop-6",
           "unitId": "toan-cuop",
           "at": [
-            29,
+            31,
             12
           ],
           "behavior": "raid",
@@ -370,6 +372,18 @@
       ],
       "loot": {
         "weapon": "dao-phu"
+      }
+    },
+    {
+      "id": "ruong-nui",
+      "tag": "ruong",
+      "name": "Rương thầy mo",
+      "at": [
+        31,
+        15
+      ],
+      "loot": {
+        "item": "ruou-khao-quan"
       }
     }
   ],
@@ -485,6 +499,17 @@
         9
       ],
       "name": "Kho bến đò",
+      "loot": {
+        "item": "luong-kho"
+      }
+    },
+    {
+      "id": "xom-nam",
+      "at": [
+        13,
+        21
+      ],
+      "name": "Xóm cuối bãi",
       "loot": {
         "item": "luong-kho"
       }

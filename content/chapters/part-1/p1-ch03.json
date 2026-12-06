@@ -7,244 +7,133 @@
   "context": "Năm 931 Dương Đình Nghệ đem quân đánh thành Đại La, thứ sử Nam Hán Lý Tiến bỏ chạy. Vua Nam Hán sai Trần Bảo sang cứu, Đình Nghệ đánh bại và giết Trần Bảo. Ngô Quyền là nha tướng dưới quyền Đình Nghệ.",
   "seed": 933,
   "map": {
-    "legend": {
-      "#": "rampart",
-      ".": "plain",
-      "=": "road",
-      "F": "fort",
-      "G": "gate",
-      "K": "gate-closed",
-      "P": "palace",
-      "f": "forest",
-      "h": "hill",
-      "w": "shallow-water",
-      "L": "smithy"
-    },
     "rows": [
-      "..ff....wwwwwwwwwwwwwwww",
-      ".f.....ww###G########www",
-      ".....www#....FF...##.www",
-      ".....www#....FF...##.www",
-      "h....ww#.L..====....#www",
-      "h...www#..==PPPP=...#www",
-      "h...www#..==PPPP=...#www",
-      "....wKKK====PPPP====#www",
-      "....www#..==PPPP=...#www",
-      "f....ww#....====....#www",
-      "..ff.www#....FF...##.www",
-      "..ff.www#....FF...##.www",
-      ".......ww#########wwwwww",
-      "..FF....wwwwwwwwwwwwwww.",
-      "..FF....wwwwwwwwwwwwwww.",
-      ".FFFf........hh.....f..."
-    ]
+      "ffffff......fffff.=...hhhhhh....",
+      "ffffff............=...hhhhhh....",
+      "ffffff...wwwwwwwwwbwwwwwwwwwwfff",
+      "...v.....wWWWWWWWWGWWWWWWWWWwfff",
+      "..v......wW.......=........Wwfff",
+      ".........wWR.Lv...=....vv..Wwfff",
+      ".........wRR......=...F....Wwfff",
+      ".........wWR...F.PPPP......Wwfff",
+      ".........wWR.....PPPP......Wwfff",
+      "=========bG======PPPP======Ww...",
+      ".........wWR.....PPPP......Ww...",
+      ".........wWR......=......ffWwhhh",
+      ".....ff..wRR..F...=...F..ffWwhhh",
+      "hhhh.ff..wWR......=....vvffWwhhh",
+      "hhhh.ff..wW.......=......ffWwhhh",
+      "hhhh.....wWWWCWWWWWWWWWWWWWWwhhh",
+      "hhhh.....wwwwwwwwwwwwwwwwwwww...",
+      "............sssss...............",
+      ".....vv.....sssss...............",
+      "wwwwwwwww..........BBBB...llllll",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr"
+    ],
+    "legend": {
+      "b": "bridge",
+      "C": "cave-sealed",
+      "W": "citadel-wall",
+      "B": "ferry",
+      "f": "forest",
+      "F": "fort",
+      "G": "gate-closed",
+      "h": "hill",
+      "P": "palace",
+      ".": "plain",
+      "R": "rampart",
+      "l": "reeds",
+      "r": "river",
+      "=": "road",
+      "w": "shallow-water",
+      "L": "smithy",
+      "s": "swamp",
+      "v": "village"
+    }
   },
   "areas": {
     "cong-tay": {
       "tiles": [
         [
-          5,
-          7
-        ],
+          10,
+          9
+        ]
+      ]
+    },
+    "cong-bac": {
+      "tiles": [
         [
-          6,
-          7
-        ],
-        [
-          7,
-          7
+          18,
+          3
         ]
       ]
     },
     "command": {
       "rect": [
-        12,
-        5,
-        15,
-        8
+        17,
+        7,
+        20,
+        10
       ]
     },
     "thoat-bac": {
       "rect": [
-        12,
+        17,
         0,
-        12,
+        19,
         0
       ]
     },
     "walls": {
       "tiles": [
         [
-          9,
-          1
-        ],
-        [
-          10,
-          1
+          11,
+          5
         ],
         [
           11,
-          1
-        ],
-        [
-          13,
-          1
-        ],
-        [
-          14,
-          1
-        ],
-        [
-          15,
-          1
-        ],
-        [
-          16,
-          1
-        ],
-        [
-          17,
-          1
-        ],
-        [
-          18,
-          1
-        ],
-        [
-          19,
-          1
-        ],
-        [
-          20,
-          1
-        ],
-        [
-          8,
-          2
-        ],
-        [
-          8,
-          3
-        ],
-        [
-          18,
-          2
-        ],
-        [
-          18,
-          3
-        ],
-        [
-          19,
-          2
-        ],
-        [
-          19,
-          3
-        ],
-        [
-          7,
-          4
-        ],
-        [
-          20,
-          4
-        ],
-        [
-          7,
-          5
-        ],
-        [
-          7,
           6
         ],
         [
-          20,
-          5
-        ],
-        [
-          20,
-          6
-        ],
-        [
-          20,
+          11,
           7
         ],
         [
-          7,
+          11,
           8
         ],
         [
-          20,
-          8
-        ],
-        [
-          7,
-          9
-        ],
-        [
-          20,
-          9
-        ],
-        [
-          8,
+          11,
           10
         ],
         [
-          8,
+          11,
           11
-        ],
-        [
-          18,
-          10
-        ],
-        [
-          18,
-          11
-        ],
-        [
-          19,
-          10
-        ],
-        [
-          19,
-          11
-        ],
-        [
-          9,
-          12
-        ],
-        [
-          10,
-          12
         ],
         [
           11,
           12
         ],
         [
-          12,
-          12
-        ],
+          11,
+          13
+        ]
+      ]
+    },
+    "lang-chai": {
+      "rect": [
+        5,
+        18,
+        6,
+        18
+      ]
+    },
+    "cong-ngam": {
+      "tiles": [
         [
           13,
-          12
-        ],
-        [
-          14,
-          12
-        ],
-        [
-          15,
-          12
-        ],
-        [
-          16,
-          12
-        ],
-        [
-          17,
-          12
+          15
         ]
       ]
     }
@@ -258,47 +147,47 @@
       "unitId": "duong-dinh-nghe",
       "at": [
         1,
-        7
+        9
       ]
     },
     {
       "id": "ngo-quyen",
       "unitId": "ngo-quyen",
       "at": [
-        2,
-        7
+        3,
+        9
       ]
     },
     {
       "id": "dinh-cong-tru",
       "unitId": "dinh-cong-tru",
       "at": [
-        2,
-        5
+        3,
+        7
       ]
     },
     {
       "id": "duong-tam-kha",
       "unitId": "duong-tam-kha",
       "at": [
-        2,
-        8
+        3,
+        11
       ]
     },
     {
       "id": "no-thu",
       "unitId": "no-thu-ai-chau",
       "at": [
-        1,
-        4
+        2,
+        7
       ]
     },
     {
       "id": "nghia-binh-1",
       "unitId": "nghia-binh-ai-chau",
       "at": [
-        1,
-        9
+        2,
+        11
       ]
     }
   ],
@@ -307,8 +196,8 @@
       "id": "thap-1",
       "unitId": "thap-no",
       "at": [
-        8,
-        2
+        10,
+        6
       ],
       "behavior": "hold",
       "tag": "thap"
@@ -317,8 +206,8 @@
       "id": "thap-2",
       "unitId": "thap-no",
       "at": [
-        8,
-        10
+        10,
+        12
       ],
       "behavior": "hold",
       "tag": "thap"
@@ -327,8 +216,8 @@
       "id": "thu-1",
       "unitId": "linh-thu-thanh",
       "at": [
-        9,
-        5
+        11,
+        8
       ],
       "behavior": "hold"
     },
@@ -336,8 +225,8 @@
       "id": "thu-2",
       "unitId": "linh-thu-thanh",
       "at": [
-        9,
-        8
+        11,
+        10
       ],
       "behavior": "hold"
     },
@@ -345,8 +234,8 @@
       "id": "thu-3",
       "unitId": "linh-dao-don",
       "at": [
-        13,
-        2
+        15,
+        9
       ],
       "behavior": "guard-area",
       "guardArea": "command"
@@ -355,8 +244,8 @@
       "id": "thu-4",
       "unitId": "linh-thu-thanh",
       "at": [
-        13,
-        10
+        19,
+        12
       ],
       "behavior": "guard-area",
       "guardArea": "command"
@@ -366,7 +255,7 @@
       "unitId": "cung-thu-don",
       "at": [
         16,
-        4
+        6
       ],
       "behavior": "in-range"
     },
@@ -374,11 +263,29 @@
       "id": "ly-tien",
       "unitId": "ly-tien",
       "at": [
-        13,
-        7
+        19,
+        8
       ],
       "behavior": "hold",
       "onZeroHp": "retreat"
+    },
+    {
+      "id": "thu-5",
+      "unitId": "linh-khien-don",
+      "at": [
+        14,
+        14
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "cung-thanh-2",
+      "unitId": "cung-thu-don",
+      "at": [
+        22,
+        12
+      ],
+      "behavior": "in-range"
     }
   ],
   "reinforcements": [],
@@ -397,6 +304,11 @@
         {
           "type": "set-tiles",
           "area": "cong-tay",
+          "terrain": "gate"
+        },
+        {
+          "type": "set-tiles",
+          "area": "cong-bac",
           "terrain": "gate"
         },
         {
@@ -432,8 +344,8 @@
               "id": "tran-bao",
               "unitId": "tran-bao",
               "at": [
-                13,
-                15
+                20,
+                19
               ],
               "behavior": "charge",
               "isBoss": true
@@ -442,8 +354,8 @@
               "id": "vien-1",
               "unitId": "linh-tuan-nam-han",
               "at": [
-                12,
-                15
+                19,
+                19
               ],
               "behavior": "charge"
             },
@@ -451,8 +363,8 @@
               "id": "vien-2",
               "unitId": "linh-tuan-nam-han",
               "at": [
-                15,
-                15
+                21,
+                19
               ],
               "behavior": "charge"
             },
@@ -460,12 +372,47 @@
               "id": "vien-3",
               "unitId": "cung-tuan-nam-han",
               "at": [
-                16,
-                15
+                22,
+                19
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "vien-4",
+              "unitId": "linh-tuan-nam-han",
+              "at": [
+                23,
+                18
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "vien-5",
+              "unitId": "cung-tuan-nam-han",
+              "at": [
+                18,
+                18
               ],
               "behavior": "charge"
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "cong-ngam",
+      "trigger": {
+        "reached": "lang-chai"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "cong-ngam",
+          "terrain": "cave"
+        },
+        {
+          "type": "scene",
+          "id": "p1-ch03-cong-ngam"
         }
       ]
     }
@@ -476,12 +423,22 @@
       "tag": "ruong",
       "name": "Rương quân giới",
       "at": [
-        23,
-        15
+        24,
+        13
       ],
       "loot": {
         "weapon": "giao-ky"
       }
+    },
+    {
+      "id": "kho-lua",
+      "tag": "kho",
+      "name": "Kho lúa ngoại thành",
+      "at": [
+        30,
+        3
+      ],
+      "supply": 10
     }
   ],
   "objectives": {
@@ -538,7 +495,7 @@
     ]
   },
   "hints": [
-    "Hạ hai tháp nỏ trên lũy tây thì cổng tây mở.",
+    "Tường thành không trèo được. Hạ hai tháp nỏ bên cổng tây thì cổng mở; dân chài ven sông có thể biết lối khác.",
     "Dương Đình Nghệ là chủ tướng: ông gục thì thua. Người nhận EXP phụ nhận phần EXP của ông.",
     "Lý Tiến bỏ chạy khi cổng mở; đánh ông tới 0 HP thì ông cũng tháo chạy (sử chép ông chạy thoát về Nam Hán)."
   ],
@@ -560,12 +517,23 @@
     {
       "id": "lo-ren",
       "at": [
-        9,
-        4
+        13,
+        5
       ],
       "name": "Lò rèn trong thành",
       "loot": {
         "weapon": "kiem-sat"
+      }
+    },
+    {
+      "id": "nha-ngoai-o",
+      "at": [
+        3,
+        3
+      ],
+      "name": "Nhà ngoại ô",
+      "loot": {
+        "item": "thuoc-tri-thuong"
       }
     }
   ]

@@ -7,62 +7,72 @@
   "context": "Năm 938 nghe tin Lưu Hoằng Tháo sắp đem thủy quân vào, Ngô Quyền sai đóng cọc lớn đầu vạt nhọn bịt sắt ở cửa sông Bạch Đằng, chờ nước triều lên thì cọc chìm. Việc cắm cọc trong đêm là diễn giải của game.",
   "seed": 937,
   "map": {
+    "rows": [
+      "hh...ff...hhh....f...hh.fff...hh",
+      "....v.......f....fvv....fffvv.hh",
+      "....vL......f.....vv..........rr",
+      "mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrr",
+      "rrrrrrrrmmmrrrrrmmmrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrmmmrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrmmmrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrmmmrrrrrrrrrr",
+      "lllrrrrrrrrrrrrrrrrmmmrrrrrrrrrr",
+      "lllrrrrrrrrrrrrrrrrrrrrrrrllllrr",
+      "lllrrrrrrrrrrrrrrrrrrrrrrrllllrr",
+      "lllrmmmmrrrrrrrmmmrrrrrrrrllllrr",
+      "mmmmmmmmmmmmmmrrmmmmmmmmmmmmmmrr",
+      "..........hhh.rr..............rr",
+      "..fff..v..hhh.rr....ffff......rr",
+      "..fff.........bb....ffff.hhhhhrr",
+      ".......ffffff.rrvv..ffff.hhhhhrr",
+      ".......ffffff.rr....ffff.hhhhhrr"
+    ],
     "legend": {
-      ".": "plain",
-      "R": "river",
-      "T": "mudflat",
+      "b": "bridge",
       "f": "forest",
       "h": "hill",
-      "v": "village",
-      "L": "smithy"
-    },
-    "rows": [
-      "hh...ff...hhh....f...hh.",
-      "f...v.......f.....vv....",
-      "f...vL......f.....vv....",
-      "TTTTTTTTTTTTTTTTTTTTTTTT",
-      "RRRRRRRRRRRRRRRRRRRRRRRR",
-      "RRRRRRRRRRRRRRRRRRRRRRRR",
-      "RRRRRRRRRRRRRRRRRRRRRRRR",
-      "RRRRRRRRRRRRRRRRRRRRRRRR",
-      "RRRRRRRRRRRRRRRRRRRRRRRR",
-      "RRRRRRRRRRRRRRRRRRRRRRRR",
-      "TTTTTTTTTTTTTTTTTTTTTTTT",
-      "..ff...v....h....f......",
-      "..ff...v....h....f......",
-      "h......f..hhh...v....fff"
-    ]
+      "m": "mudflat",
+      ".": "plain",
+      "l": "reeds",
+      "r": "river",
+      "L": "smithy",
+      "v": "village"
+    }
   },
   "areas": {
     "site-a": {
       "rect": [
-        4,
         3,
-        7,
-        6
+        3,
+        6,
+        5
       ]
     },
     "site-b": {
       "rect": [
         10,
-        8,
         14,
-        12
+        14,
+        16
       ]
     },
     "site-c": {
       "rect": [
-        16,
+        22,
         3,
-        19,
-        6
+        25,
+        5
       ]
     },
     "site-d": {
       "rect": [
         7,
         7,
-        9,
+        11,
         10
       ]
     },
@@ -70,32 +80,48 @@
       "rect": [
         12,
         3,
-        14,
-        6
+        15,
+        5
       ]
     },
     "site-f": {
       "rect": [
         18,
-        7,
+        10,
         22,
-        10
+        13
       ]
     },
     "stake-zone": {
       "rect": [
         2,
         3,
-        22,
-        12
+        29,
+        16
       ]
     },
     "exit-east": {
       "rect": [
-        23,
+        31,
         4,
-        23,
-        9
+        31,
+        15
+      ]
+    },
+    "lang-chai": {
+      "rect": [
+        27,
+        1,
+        28,
+        1
+      ]
+    },
+    "cat-ngam": {
+      "rect": [
+        27,
+        4,
+        27,
+        15
       ]
     }
   },
@@ -141,7 +167,7 @@
       "unitId": "duong-tam-kha",
       "at": [
         1,
-        11
+        17
       ]
     },
     {
@@ -149,14 +175,14 @@
       "unitId": "dinh-cong-tru",
       "at": [
         2,
-        13
+        17
       ]
     },
     {
       "id": "no-thu",
       "unitId": "no-thu-ai-chau",
       "at": [
-        4,
+        3,
         1
       ]
     }
@@ -166,8 +192,8 @@
       "id": "tham-1",
       "unitId": "thuyen-do-tham",
       "at": [
-        20,
-        5
+        26,
+        7
       ],
       "behavior": "raid",
       "tag": "do-tham"
@@ -176,11 +202,39 @@
       "id": "tham-2",
       "unitId": "thuyen-do-tham",
       "at": [
-        21,
-        8
+        28,
+        11
       ],
       "behavior": "in-range",
       "tag": "do-tham"
+    },
+    {
+      "id": "tham-3",
+      "unitId": "thuyen-do-tham",
+      "at": [
+        24,
+        14
+      ],
+      "behavior": "in-range",
+      "tag": "do-tham"
+    },
+    {
+      "id": "tuan-bo-1",
+      "unitId": "linh-tuan-nam-han",
+      "at": [
+        8,
+        18
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "tuan-bo-2",
+      "unitId": "cung-tuan-nam-han",
+      "at": [
+        9,
+        19
+      ],
+      "behavior": "in-range"
     }
   ],
   "reinforcements": [],
@@ -235,7 +289,7 @@
               "unitId": "cum-coc",
               "at": [
                 12,
-                8
+                14
               ],
               "moveType": "amphibious",
               "tag": "cum-coc"
@@ -268,7 +322,7 @@
               "id": "coc-c",
               "unitId": "cum-coc",
               "at": [
-                17,
+                23,
                 4
               ],
               "moveType": "amphibious",
@@ -302,8 +356,8 @@
               "id": "coc-d",
               "unitId": "cum-coc",
               "at": [
-                8,
-                8
+                9,
+                7
               ],
               "moveType": "amphibious",
               "tag": "cum-coc"
@@ -371,7 +425,7 @@
               "unitId": "cum-coc",
               "at": [
                 20,
-                8
+                10
               ],
               "moveType": "amphibious",
               "tag": "cum-coc"
@@ -421,6 +475,23 @@
           "add": 1
         }
       ]
+    },
+    {
+      "id": "cat-ngam",
+      "trigger": {
+        "reached": "lang-chai"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "cat-ngam",
+          "terrain": "shallow-water"
+        },
+        {
+          "type": "scene",
+          "id": "p1-ch07-cat-ngam"
+        }
+      ]
     }
   ],
   "vision": 3,
@@ -430,7 +501,7 @@
       "tag": "ruong",
       "name": "Hòm rượu của lái buôn",
       "at": [
-        23,
+        24,
         0
       ],
       "loot": {
@@ -508,6 +579,7 @@
     "Trận đêm: chỉ thấy địch trong 3 ô quanh quân ta.",
     "Mỗi hàng cọc cần quân ta đứng ở chỗ cắm cọc 2 lượt ta, cộng dồn: chia quân ra nhiều chỗ cùng lúc.",
     "Bộ binh chỉ đứng được trên bãi bồi hai bên bờ; thuyền và Nguyễn Tất Tố xuống được giữa sông.",
+    "Ngư dân ở xóm cửa biển (góc đông bắc) biết lúc nước rút có dải cát ngầm lội được sang bờ nam.",
     "Chở quân qua sông: bộ binh đứng kề thuyền chọn \"Lên thuyền\" (thuyền nhẹ chở 1 người, chở người thì đi ít đi 1 ô); thuyền tới bờ kia chọn \"Thả … lên bờ\"."
   ],
   "rewards": {
@@ -527,7 +599,7 @@
       "id": "do-lang",
       "at": [
         16,
-        13
+        20
       ],
       "name": "Nhà ngư dân",
       "loot": {

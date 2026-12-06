@@ -45,6 +45,8 @@ Nghĩa binh Ái Châu (không định danh) bù chỗ trống như hiện nay.
 | 9 | `p1-ch09` Dựng Đô Cổ Loa | cũ Ch.8 (18×12) | Giữ 4 công trình trong 10 lượt | Cầu treo: đứng ở ô tời thì hạ/nâng cầu (`set-tiles`) chặn đường địch. Trận tập kích là hư cấu | 4 công trình còn trên 50% HP |
 | 10 | `p1-ch10` Giữ Yên Bờ Cõi | cũ Ch.7 (20×12) có sương mù | Hạ thủ lĩnh phản loạn biên viễn (hư cấu) | Núi, suối, sương mù (`vision`) | Ngô Quyền tự tay hạ thủ lĩnh |
 
+**Bản đồ lớn (07/12/2026):** Ch.1–7, 9, 10 là 32×22, Ch.8 (Bạch Đằng) là 40×28. Mỗi chương có một lối khám phá mở bằng sự kiện `reached` → `set-tiles` kèm cảnh ngắn (hư cấu, ghi rõ trong lời thoại): Ch.1 lối mòn xóm Mía, Ch.2 hầm đá thợ săn, Ch.3 cống ngầm tường nam, Ch.4 giữ nguyên bố cục mẫu (thêm xóm, rương thầy mo), Ch.5 thang dây tường bắc + kho vũ khí mở bằng chìa, Ch.6 cống nước nam mở khi cứu Nguyễn Tất Tố, Ch.7 dải cát ngầm, Ch.8 chòi canh núi đền (+Sĩ khí), Ch.9 Giếng Ngọc (truyền thuyết) mở hầm có hòm, thêm tời cổng nam, Ch.10 cầu dây + khe sau thung lũng. Các mốc "xong trong N lượt" chưa chỉnh theo bản đồ mới (làm cùng cân bằng).
+
 Sau Ch.10: cảnh kết Ngô Quyền mất năm 944, di chúc gửi Dương Tam Kha (dẫn sang Phần 2).
 
 ## 4. Ghi chú khi làm

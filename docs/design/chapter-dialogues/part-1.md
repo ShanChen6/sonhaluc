@@ -49,6 +49,13 @@
 * **Đinh Công Trứ:** Chúng còn trói mấy người làng bên đường, định giải về đồn.
 * **Ngô Quyền:** Đi lặng lẽ không có nghĩa là bỏ người lại.
 
+## p1-ch02-ham-da — Hầm đá của thợ săn
+* **Bối cảnh:** Trong lều thợ săn ở thung lũng phía tây, một người thợ săn già đang vá lưới.
+* **Thợ săn già:** Các anh định qua đèo mà tránh đồn Nam Hán à? Sau lều tôi có hầm đá xuyên vách núi, tôi vừa dỡ đống củi chắn cửa.
+* **Đinh Công Trứ:** Ra khỏi hầm là ở sau lưng đồn giữa. Men theo chân vách phía nam thì lên tới đỉnh đèo.
+* **Ngô Quyền:** Đi lặng lẽ thì khỏi phải đổ máu ở đây.
+* *(Ghi chú: Thợ săn và hầm đá là hư cấu của game.)*
+
 ## p1-ch02-post — Trên đỉnh đèo
 * **Bối cảnh:** Qua được đèo. Phía nam là đồng bằng Ái Châu.
 * **Dương Tam Kha:** Từ đây về chỗ cha ta còn nửa ngày đường.
@@ -69,6 +76,12 @@
 * **Bối cảnh:** Hai tháp nỏ đã đổ. Cổng tây bật then.
 * **Đinh Công Trứ:** Lý Tiến bỏ điện, chạy về cổng bắc!
 * **Dương Đình Nghệ:** Kệ hắn chạy. Việc chính là quân cứu viện sắp tới. Giữ chân thành cho chắc.
+
+## p1-ch03-cong-ngam — Cống ngầm dưới tường nam
+* **Bối cảnh:** Ở xóm chài ven sông, một người đàn bà chèo đò chỉ về phía tường nam.
+* **Người chèo đò:** Dưới chân tường nam có cái cống tháo nước ra hào. Mùa này cạn, người lách qua được. Chồng tôi vừa cạy song sắt rồi.
+* **Ngô Quyền:** Ông Trứ, đem vài người theo cống vào trong, đánh từ sau lưng quân giữ cổng.
+* *(Ghi chú: Xóm chài và cống ngầm là hư cấu của game.)*
 
 ## p1-ch03-post — Trần Bảo ngã ngựa
 * **Bối cảnh:** Trần Bảo đã chết. Đại La về tay họ Dương.
@@ -119,6 +132,12 @@
 * **Ngô Quyền:** Ta đi với ông Trứ và một tay nỏ. Ít người thì lẻn vào được.
 * *(Ghi chú: Toàn thư chép Công Tiễn sai người sang cầu cứu Nam Hán. Việc Ngô Quyền lẻn vào thành và lá mật thư là hư cấu.)*
 
+## p1-ch05-thang-day — Thang dây ở tường bắc
+* **Bối cảnh:** Phố quán ngoài cửa bắc. Chủ quán, người từng theo Dương Đình Nghệ, nhận ra Ngô Quyền.
+* **Chủ quán:** Ông Dương mất oan, cả phố này ai cũng biết. Đêm nay tôi thả thang dây ở đoạn tường bắc, chỗ lính gác hay bỏ đi uống rượu.
+* **Ngô Quyền:** Ơn này ta nhớ. Đinh Công Trứ, ta trèo trước.
+* *(Ghi chú: Chủ quán và thang dây là hư cấu của game.)*
+
 ## p1-ch05-post — Lá thư gửi Nam Hán
 * **Bối cảnh:** Về tới Ái Châu. Lá thư được mở ra dưới đèn.
 * **Đinh Công Trứ:** Công Tiễn xin quân Hán sang, hứa làm nội ứng.
@@ -164,6 +183,12 @@
 * **Ngô Quyền:** Không để thuyền nào thấy cọc mà về được.
 * *(Ghi chú: Toàn thư không chép việc đóng cọc diễn ra ban đêm hay có thuyền do thám. Hai chi tiết này là hư cấu để dựng màn chơi.)*
 
+## p1-ch07-cat-ngam — Dải cát ngầm
+* **Bối cảnh:** Xóm chài ở cửa biển. Một ngư dân đang buộc thuyền, nhìn mực nước.
+* **Ngư dân cửa biển:** Nước rút tới chân cọc tre kia là lộ dải cát ngầm, người lội được sang bờ nam. Dân chài vẫn đi lối ấy mà gỡ lưới.
+* **Nguyễn Tất Tố:** Có lối ấy thì bộ binh khỏi chờ thuyền chở từng người.
+* *(Ghi chú: Ngư dân và dải cát ngầm là hư cấu của game. Sử chỉ chép việc đóng cọc ở cửa sông Bạch Đằng.)*
+
 ## p1-ch07-post — Trời sáng ở cửa sông
 * **Bối cảnh:** Trời hửng sáng. Nước bắt đầu lên, cọc chìm dần.
 * **Dương Tam Kha:** Sáu hàng đã xong. Nước lên thì không ai thấy.
@@ -181,6 +206,12 @@
 * *(Ghi chú: phỏng theo lời Ngô Quyền bàn với các tướng, chép trong Toàn thư năm Mậu Tuất [938].)*
 * **Đinh Công Trứ:** Còn quân trên bờ?
 * **Ngô Quyền:** Giữ hai bờ. Khi nước rút, bãi bồi thành đất, các ông xuống đánh những thuyền mắc cọc.
+
+## p1-ch08-vong-gac — Chòi canh núi đền
+* **Bối cảnh:** Trên chòi canh ở núi bờ nam, nhìn xuống cả khúc sông và cửa biển.
+* **Đinh Công Trứ:** Từ đây thấy rõ cả đoàn thuyền Nam Hán. Cờ hiệu dựng lên rồi, quân hai bờ đều trông thấy.
+* **Ngô Quyền:** Truyền xuống: chờ nước rút, đừng ai nóng vội.
+* *(Ghi chú: Chòi canh và cờ hiệu là hư cấu của game. Toàn thư chỉ chép Ngô Quyền cho đóng cọc rồi chờ nước triều.)*
 
 ## p1-ch08-post — Nước rút
 * **Bối cảnh:** Triều đã rút hẳn. Thuyền lớn của Nam Hán mắc trên bãi cọc, nhiều chiếc lật úp.
@@ -203,6 +234,12 @@
 * **Ngô Quyền:** Giữ các tháp canh và cổng. Chúng không đông, nhưng làm rối ngày lễ thì lòng người dao động.
 * *(Ghi chú: Toàn thư không chép cuộc tập kích nào vào Loa Thành năm 939. Trận giữ thành ở chương này là hư cấu.)*
 
+## p1-ch09-gieng-ngoc — Giếng cổ trong thành
+* **Bối cảnh:** Bên giếng cổ trong vòng thành giữa. Một cụ già giữ giếng đang múc nước.
+* **Cụ giữ giếng:** Người làng gọi đây là Giếng Ngọc, gắn với chuyện Mỵ Châu ngày xưa. Thợ đắp thành mới đào được cái hầm cạnh đây, trong có hòm đồ cũ, tôi vừa dọn lối vào.
+* **Ngô Quyền:** Thành cũ của An Dương Vương, nay lại thành nơi đóng đô. Cảm ơn cụ đã giữ.
+* *(Ghi chú: Chuyện Mỵ Châu và Giếng Ngọc là truyền thuyết. Cụ giữ giếng, căn hầm và hòm đồ là hư cấu của game.)*
+
 ## p1-ch09-post — Đêm đầu ở Cổ Loa
 * **Bối cảnh:** Lễ xong. Đêm đầu tiên Ngô Vương ngủ ở Cổ Loa.
 * **Dương Như Ngọc:** Từ Đường Lâm tới đây, ông đi bao nhiêu năm?
@@ -216,6 +253,12 @@
 * *(Ghi chú: Toàn thư không chép trận nào trong những năm 939–944. Thủ lĩnh biên viễn và trận này là hư cấu.)*
 * **Dương Tam Kha:** Bệ hạ là vua rồi, sao phải ra trận?
 * **Ngô Quyền:** Vì ta còn đi được.
+
+## p1-ch10-ban-thuong — Người Bản Thượng
+* **Bối cảnh:** Bản Thượng trên sườn đồi phía đông bắc. Già bản ra đón quân Ngô Vương.
+* **Già bản:** Bọn phản loạn cướp lúa của bản tôi suốt mùa này. Trai bản vừa bắc cầu dây qua sông, sau thung lũng của chúng có khe đá, tôi cho người dỡ đá chặn rồi.
+* **Ngô Quyền:** Đánh cả trước lẫn sau thì chúng hết đường giữ.
+* *(Ghi chú: Bản Thượng, già bản, cầu dây và khe đá là hư cấu của game.)*
 
 ## p1-ch10-post — Lời gửi gắm, năm 944
 * **Bối cảnh:** Năm 944. Ngô Vương bệnh nặng ở Cổ Loa, gọi Dương Tam Kha vào.

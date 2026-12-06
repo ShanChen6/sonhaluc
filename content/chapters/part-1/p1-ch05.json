@@ -7,35 +7,48 @@
   "context": "Năm 937 nha tướng Kiều Công Tiễn giết Dương Đình Nghệ, chiếm thành Đại La. Ngô Quyền dẫn vài người lẻn vào thành dò thực hư. Mật thư Công Tiễn gửi Nam Hán là hư cấu; sử chỉ chép Công Tiễn sai người cầu cứu Nam Hán.",
   "seed": 935,
   "map": {
-    "legend": {
-      "#": "rampart",
-      ".": "plain",
-      "=": "road",
-      "F": "fort",
-      "G": "gate",
-      "K": "gate-closed",
-      "P": "palace",
-      "f": "forest",
-      "h": "hill",
-      "w": "shallow-water",
-      "L": "smithy"
-    },
     "rows": [
-      "..f....wwwwwwwwwwwww",
-      ".f....ww##K#######ww",
-      "....www#L..F...##.ww",
-      "h...ww#...===....#ww",
-      "h...ww#...===....#ww",
-      "h..www#..=PPP=...#ww",
-      "...wGGG===PPP====#ww",
-      "...www#..=PPP=...#ww",
-      "f...ww#...===....#ww",
-      "..f.www#...F...##.ww",
-      "......ww#######wwwww",
-      "......ww#######wwwww",
-      "..F....wwwwwwwwwwww.",
-      ".FFf.......h.....f.."
-    ]
+      "...............v....hhhhh....fff",
+      ".............vv.....hhhhh....fff",
+      "fffff........................fff",
+      "fffff...wwwwwwwwwwwwwwwwwwww.fff",
+      "fffff...wWWWWWWWWWWWWWWWWWWw.fff",
+      "........wW..Lv...=....WWWWWw.fff",
+      "........wR.......=..F.W..WWw.fff",
+      "........wW.......=....W..WWw....",
+      "........wW....F..=....WGWWWw....",
+      "........wW......P=PP......Ww....",
+      "========bg================Ww.hhh",
+      "........wW......P=PP......Ww.hhh",
+      "........wW.......=........Ww.hhh",
+      "hhhh....wW.F.fff.=........Ww.hhh",
+      "hhhh....wR...fff.=........Ww.hhh",
+      "hhhh....wW.v.fff.=..vv....Ww....",
+      "hhhh....wW..v....=........Ww....",
+      "........wWWWWWWWWWWWWWWWWWWw....",
+      "....fff.wwwwwwwwwwwwwwwwwwww....",
+      "....fff.....................rrrr",
+      "....fff...sssssssssss.......rrrr",
+      "..........sssssssssss.......rrrr"
+    ],
+    "legend": {
+      "b": "bridge",
+      "W": "citadel-wall",
+      "f": "forest",
+      "F": "fort",
+      "g": "gate",
+      "G": "gate-closed",
+      "h": "hill",
+      "P": "palace",
+      ".": "plain",
+      "R": "rampart",
+      "r": "river",
+      "=": "road",
+      "w": "shallow-water",
+      "L": "smithy",
+      "s": "swamp",
+      "v": "village"
+    }
   },
   "areas": {
     "thoat": {
@@ -43,15 +56,39 @@
         0,
         0,
         1,
-        2
+        1
       ]
     },
     "command": {
       "rect": [
-        10,
-        5,
-        12,
-        7
+        16,
+        9,
+        19,
+        11
+      ]
+    },
+    "quan-ruou": {
+      "rect": [
+        13,
+        1,
+        14,
+        1
+      ]
+    },
+    "thang-day": {
+      "tiles": [
+        [
+          14,
+          4
+        ]
+      ]
+    },
+    "kho-vu-khi": {
+      "tiles": [
+        [
+          23,
+          8
+        ]
       ]
     }
   },
@@ -64,7 +101,7 @@
       "unitId": "ngo-quyen",
       "at": [
         1,
-        13
+        20
       ]
     },
     {
@@ -72,7 +109,7 @@
       "unitId": "dinh-cong-tru",
       "at": [
         0,
-        12
+        19
       ]
     },
     {
@@ -80,7 +117,7 @@
       "unitId": "no-thu-ai-chau",
       "at": [
         2,
-        13
+        21
       ]
     }
   ],
@@ -89,8 +126,8 @@
       "id": "thap-1",
       "unitId": "thap-no",
       "at": [
-        7,
-        2
+        9,
+        6
       ],
       "behavior": "hold"
     },
@@ -98,8 +135,8 @@
       "id": "thap-2",
       "unitId": "thap-no",
       "at": [
-        7,
-        9
+        9,
+        14
       ],
       "behavior": "hold"
     },
@@ -107,8 +144,8 @@
       "id": "gac-1",
       "unitId": "linh-gac-dem",
       "at": [
-        8,
-        5
+        15,
+        9
       ],
       "behavior": "guard-area",
       "guardArea": "command"
@@ -117,8 +154,8 @@
       "id": "gac-2",
       "unitId": "linh-gac-dem",
       "at": [
-        8,
-        7
+        15,
+        11
       ],
       "behavior": "guard-area",
       "guardArea": "command"
@@ -127,8 +164,8 @@
       "id": "gac-3",
       "unitId": "linh-gac-dem",
       "at": [
-        11,
-        3
+        17,
+        6
       ],
       "behavior": "hold"
     },
@@ -136,8 +173,8 @@
       "id": "gac-4",
       "unitId": "linh-gac-dem",
       "at": [
-        11,
-        8
+        17,
+        14
       ],
       "behavior": "hold"
     },
@@ -145,8 +182,8 @@
       "id": "gac-5",
       "unitId": "cung-thu-don",
       "at": [
-        13,
-        6
+        20,
+        10
       ],
       "behavior": "in-range"
     },
@@ -154,8 +191,35 @@
       "id": "tuan-1",
       "unitId": "linh-gac-dem",
       "at": [
-        4,
+        5,
         10
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "gac-6",
+      "unitId": "linh-gac-dem",
+      "at": [
+        10,
+        10
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "gac-kho",
+      "unitId": "linh-khien-don",
+      "at": [
+        23,
+        9
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "tuan-2",
+      "unitId": "linh-gac-dem",
+      "at": [
+        14,
+        2
       ],
       "behavior": "hold"
     }
@@ -180,7 +244,9 @@
             "gac-2",
             "gac-3",
             "gac-4",
-            "tuan-1"
+            "tuan-1",
+            "gac-6",
+            "tuan-2"
           ],
           "behavior": "charge"
         },
@@ -192,8 +258,8 @@
               "id": "duoi-1",
               "unitId": "linh-gac-dem",
               "at": [
-                10,
-                2
+                16,
+                5
               ],
               "behavior": "charge"
             },
@@ -201,12 +267,47 @@
               "id": "duoi-2",
               "unitId": "linh-gac-dem",
               "at": [
-                12,
-                2
+                18,
+                5
               ],
               "behavior": "charge"
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "thang-day",
+      "trigger": {
+        "reached": "quan-ruou"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "thang-day",
+          "terrain": "rampart"
+        },
+        {
+          "type": "scene",
+          "id": "p1-ch05-thang-day"
+        }
+      ]
+    },
+    {
+      "id": "mo-kho",
+      "trigger": {
+        "counter": "collected:chia-khoa",
+        "atLeast": 1
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "kho-vu-khi",
+          "terrain": "gate"
+        },
+        {
+          "type": "notice",
+          "text": "Chìa khóa vừa ổ: cửa kho vũ khí mở."
         }
       ]
     }
@@ -218,8 +319,8 @@
       "tag": "mat-thu",
       "name": "Mật thư của Kiều Công Tiễn",
       "at": [
-        11,
-        6
+        17,
+        10
       ]
     },
     {
@@ -227,8 +328,8 @@
       "tag": "chia-khoa",
       "name": "Chìa khóa kho vũ khí",
       "at": [
-        14,
-        9
+        11,
+        13
       ]
     },
     {
@@ -236,8 +337,8 @@
       "tag": "ruong",
       "name": "Rương thợ rèn bỏ lại",
       "at": [
-        16,
-        3
+        24,
+        6
       ],
       "loot": {
         "materials": 3
@@ -322,8 +423,9 @@
   },
   "hints": [
     "Trận đêm: chỉ thấy địch trong 2 ô quanh quân ta.",
+    "Cửa tây có lính gác. Phố quán ngoài cửa bắc đông người qua lại, có khi có người giúp.",
     "Lấy mật thư là cả thành báo động: tính đường rút trước khi vào điện.",
-    "Chỉ cần một người đứng ở vùng thoát sau khi đã có mật thư."
+    "Chỉ cần một người đứng ở vùng thoát (góc tây bắc) sau khi đã có mật thư. Kho vũ khí mở bằng chìa khóa."
   ],
   "rewards": {
     "materials": 1
@@ -336,5 +438,18 @@
   "dialogues": {
     "pre": "p1-ch05-pre",
     "post": "p1-ch05-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "lo-ren-thanh",
+      "at": [
+        12,
+        5
+      ],
+      "name": "Lò rèn trong thành",
+      "loot": {
+        "weapon": "kiem-sat"
+      }
+    }
+  ]
 }
