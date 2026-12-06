@@ -6,7 +6,7 @@
 
 Cuốn *Sơn Hà Lục* là một **cuốn sách bản đồ mở**: trang giấy cũ màu da bò, trên đó là bản đồ Việt Nam kẻ lưới, la bàn, dấu đỏ ở các trận đánh. Quanh sách là mây tường vân, núi, sóng cuộn và lửa chiến tranh, vẽ như minh họa trang trí: viền vàng đồng, mảng màu có chuyển sắc nhẹ, có bóng đổ. Tất cả đặt trên **nền chàm sẫm có lưới bản đồ**. Tên game là chữ serif có chân loe, ruột đỏ son, viền vàng ánh kim.
 
-Logo (Shan chọn 07/12/2026) là **huy hiệu núi sông**: vòng tròn viền vàng, ba đỉnh núi chàm, mặt trời đỏ, sóng cuộn vàng, bên dưới là chữ SƠN HÀ LỤC đỏ son viền vàng ([public/brand/logo.webp](../../public/brand/logo.webp)). “Sơn hà” là núi sông nên logo vẽ đúng tên game. Ảnh thumbnail sách bản đồ ([src/app/opengraph-image.jpg](../../src/app/opengraph-image.jpg)) là tranh mẫu cho phong cách minh họa.
+Logo (Claude đề xuất 07/12/2026 từ 4 ảnh Shan tạo, chờ Shan duyệt) là **huy hiệu núi sông**: vòng tròn viền vàng, ba đỉnh núi chàm, mặt trời đỏ, sóng cuộn vàng, bên dưới là chữ SƠN HÀ LỤC đỏ son viền vàng ([public/brand/logo.webp](../../public/brand/logo.webp)). “Sơn hà” là núi sông nên logo vẽ đúng tên game. Ảnh thumbnail sách bản đồ ([src/app/opengraph-image.jpg](../../src/app/opengraph-image.jpg)) là tranh mẫu cho phong cách minh họa.
 
 ## Bộ nhận diện
 
