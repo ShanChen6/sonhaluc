@@ -271,7 +271,7 @@ export function Prep({
           <h2 id="exp-phu" className="text-xl font-semibold">
             Nhận EXP phụ
           </h2>
-          <p className="text-sm text-dam">Quân đồng hành chỉ đi cùng một trận (sứ giả, quân chiêu dụ, quân phục binh…) không giữ EXP. EXP chúng kiếm được trong trận chuyển cho người bạn chọn.</p>
+          <p className="text-sm text-dam">Chỉ nhân vật chủ chốt giữ EXP và lên cấp. NPC (quân không tên, khách mời, quân chiêu dụ, viện binh) đánh trận với chỉ số chương cấp sẵn; EXP chúng kiếm được chuyển cho nhân vật chủ chốt bạn chọn.</p>
           <select aria-label="Người nhận EXP phụ" className="min-h-11 rounded border border-dam/50 bg-white/60 px-2" value={expHeir} onChange={(e) => onExpHeir(e.target.value)}>
             {heirOptions.map((o) => (
               <option key={o.id} value={o.id}>

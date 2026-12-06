@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
-import { nextEnemyCommand } from "../../../src/core/ai/ai";
+import { nextAllyCommand, nextEnemyCommand } from "../../../src/core/ai/ai";
 import { alive, applyCommand, createBattle, type BattleState, type Command } from "../../../src/core/turn/battle";
 import { newTestBattle, TEST_SETUP } from "../../../src/data/test-battle";
 import { mkSetup, mkUnit, OPEN_5X5 } from "../../helpers/units";
@@ -70,5 +70,20 @@ describe("AI địch", () => {
       }
       assert.notEqual(s.outcome, "victory", "người chơi đứng yên thì không thể thắng");
     }
+  });
+
+  it("NPC tự hành phe ta: máy đánh quân địch ở lượt ta, bỏ qua quân người chơi điều khiển, xong thì end-turn", () => {
+    const setup = mkSetup(OPEN_5X5);
+    let s = createBattle(
+      [mkUnit("p", "player", [0, 0]), mkUnit("ally", "player", [2, 2], { auto: true, stats: { dex: 30 } }), mkUnit("e", "enemy", [2, 4], { hp: 2 })],
+      { seed: 1, morale: 50, playerSupply: 10 },
+    );
+    const cmd = nextAllyCommand(setup, s);
+    assert.equal(cmd.type === "act" && cmd.unitId, "ally");
+    assert.deepEqual(cmd.type === "act" && cmd.action, { kind: "attack", targetId: "e" });
+    s = applyCommand(setup, s, cmd).state;
+    assert.deepEqual(nextAllyCommand(setup, s), { type: "end-turn" });
+    // Lượt địch không điều khiển NPC phe ta.
+    assert.deepEqual(nextAllyCommand(setup, enemyPhase(s)), { type: "end-turn" });
   });
 });

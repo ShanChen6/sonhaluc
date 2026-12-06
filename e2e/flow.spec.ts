@@ -240,7 +240,7 @@ test("bàn cờ phóng to bằng nút, vẫn chạm chọn quân được", asyn
   await expect(page.getByTestId("unit-card")).toContainText("Ngô Quyền");
 });
 
-test("chuẩn bị trận: sửa vũ khí, đổi vũ khí từ kho, thăng cấp nghĩa binh", async ({ page }) => {
+test("chuẩn bị trận: sửa vũ khí, đổi vũ khí từ kho, thăng cấp Dương Tam Kha", async ({ page }) => {
   const stats = { hp: 24, atk: 7, def: 5, res: 9, dex: 10, spd: 9, lck: 10, mov: 5 };
   const save = {
     version: 2,
@@ -249,7 +249,7 @@ test("chuẩn bị trận: sửa vũ khí, đổi vũ khí từ kho, thăng cấ
     difficulty: { "1": "normal" },
     progress: {
       roster: {
-        "nghia-binh-1": { unitId: "nghia-binh-ai-chau", level: 10, exp: 0, stats, weapon: { weaponId: "giao-sat", durability: 30 } },
+        "duong-tam-kha": { unitId: "duong-tam-kha", level: 10, exp: 0, stats, weapon: { weaponId: "dao-phu", durability: 30 } },
         "ngo-quyen": { unitId: "ngo-quyen", level: 2, exp: 0, stats, weapon: { weaponId: "kiem-sat", durability: 5 } },
       },
       supports: {},
@@ -274,9 +274,9 @@ test("chuẩn bị trận: sửa vũ khí, đổi vũ khí từ kho, thăng cấ
   await expect(ct).toContainText("Bền 20/");
   await expect(page.getByTestId("inventory")).toContainText("Giáo kỵ");
 
-  const nb = page.getByTestId("unit-nghia-binh-1");
-  await nb.getByRole("button", { name: "Thăng cấp: Nghĩa quân Thống lĩnh" }).click();
-  await expect(nb).toContainText("Nghĩa quân Thống lĩnh");
+  const tk = page.getByTestId("unit-duong-tam-kha");
+  await tk.getByRole("button", { name: /Thăng cấp: Mãnh tướng sơn lâm/ }).click();
+  await expect(tk).toContainText("Mãnh tướng sơn lâm");
 });
 
 test("Phần 7 Trần Khát Chân: vào Chương 1, mục tiêu cầm cự 7 lượt", async ({ page }) => {
@@ -329,4 +329,20 @@ test("Phần 10 Quang Trung: vào Chương 1, mục tiêu chiếm đồn phủ",
   await page.getByTestId("chapter-p10-ch01").click();
   await skipToBattle(page);
   await expect(page.getByTestId("objectives")).toContainText("Chiếm đồn phủ");
+});
+
+test("NPC tự hành: kết thúc lượt thì voi đồng minh tự đi rồi mới sang lượt địch (Phần 10 Ch.12)", async ({ page }) => {
+  const cleared = Object.fromEntries(Array.from({ length: 11 }, (_, i) => [`p10-ch${String(i + 1).padStart(2, "0")}`, { bestTurns: 5, achieved: ["main"] }]));
+  const save = { version: 5, playerName: "Minh", cleared, difficulty: { "10": "normal" }, campaigns: {} };
+  await page.addInitScript((s) => window.localStorage.setItem("sonhaluc.save", s), JSON.stringify(save));
+  await page.goto("/game");
+  await page.getByRole("button", { name: "Tiếp tục (Minh)" }).click();
+  await page.getByTestId("part-10").click();
+  await page.getByTestId("chapter-p10-ch12").click();
+  await skipToBattle(page);
+  await page.getByRole("dialog", { name: "Hội thoại giữa trận" }).getByRole("button", { name: "Bỏ qua" }).click();
+  const end = page.getByRole("button", { name: /Kết thúc lượt|Vẫn kết thúc/ });
+  await end.click();
+  await page.getByRole("button", { name: /Vẫn kết thúc/ }).click();
+  await expect(page.getByTestId("log")).toContainText("Lượt 1 · Phe địch", { timeout: 15000 });
 });

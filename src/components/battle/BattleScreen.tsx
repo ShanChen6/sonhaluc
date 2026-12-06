@@ -5,7 +5,7 @@
 
 import dynamic from "next/dynamic";
 import { useCallback, useEffect, useMemo, useState } from "react";
-import { nextEnemyCommand } from "@/core/ai/ai";
+import { nextAllyCommand, nextEnemyCommand } from "@/core/ai/ai";
 import { forecast, moraleTier, type Forecast } from "@/core/combat/combat";
 import { posKey, terrainAt, unKey, type Pos } from "@/core/grid/grid";
 import { attackTiles, inRange, reachable } from "@/core/grid/pathfinding";
@@ -183,6 +183,8 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
   const [speed, setSpeed] = useState(0);
   const [log, setLog] = useState<string[]>(() => ["Lượt 1 · Phe ta", ...(hints ?? []).map((h) => `Mẹo: ${h}`)]);
   const [confirmEnd, setConfirmEnd] = useState(false);
+  /** Người chơi đã bấm kết thúc lượt: NPC tự hành phe ta đang đi, xong thì sang lượt địch. */
+  const [alliesMoving, setAlliesMoving] = useState(false);
 
   const ctx = useMemo(() => combatContext(setup, state), [setup, state]);
   const grid = useMemo(() => boardOf(setup, state), [setup, state]);
@@ -207,6 +209,18 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
     const t = setTimeout(() => run(nextEnemyCommand(setup, state)), SPEEDS[speed]!.ms);
     return () => clearTimeout(t);
   }, [state, setup, run, speed, pendingScene]);
+
+  // Cuối lượt ta: NPC tự hành (viện binh đồng minh) đi từng bước, rồi mới kết thúc lượt.
+  useEffect(() => {
+    if (!alliesMoving || pendingScene) return;
+    const t = setTimeout(() => {
+      if (state.phase !== "player" || state.outcome !== "ongoing") return setAlliesMoving(false);
+      const cmd = nextAllyCommand(setup, state);
+      if (cmd.type === "end-turn") setAlliesMoving(false);
+      run(cmd);
+    }, SPEEDS[speed]!.ms);
+    return () => clearTimeout(t);
+  }, [alliesMoving, state, setup, run, speed, pendingScene]);
 
   const selected = mode.k === "idle" ? undefined : state.units.find((u) => u.id === mode.id);
   const reach = useMemo(() => (selected && mode.k === "selected" ? reachable(grid, setup.set, state.units, selected) : undefined), [selected, mode.k, grid, setup.set, state.units]);
@@ -272,7 +286,7 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
     return t ? forecast(ctx, selected, mode.to, t) : undefined;
   }, [mode, selected, state.units, ctx]);
 
-  const playerTurn = state.phase === "player" && state.outcome === "ongoing";
+  const playerTurn = state.phase === "player" && state.outcome === "ongoing" && !alliesMoving;
 
   const onTile = useCallback(
     (x: number, y: number) => {
@@ -281,7 +295,7 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
       setConfirmEnd(false);
       if (!playerTurn) return;
       const who = unitAt(p);
-      const freshOwn = who && who.faction === "player" && !who.acted ? who : undefined;
+      const freshOwn = who && who.faction === "player" && !who.acted && !who.auto ? who : undefined;
 
       if (mode.k === "idle") {
         if (freshOwn) setMode({ k: "selected", id: freshOwn.id });
@@ -339,15 +353,16 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
   }, [cancel]);
 
   const endTurn = () => {
-    const pending = alive(state, "player").some((u) => !u.acted);
+    const pending = alive(state, "player").some((u) => !u.acted && !u.auto);
     if (pending && !confirmEnd) return setConfirmEnd(true);
     setConfirmEnd(false);
     setMode({ k: "idle" });
-    run({ type: "end-turn" });
+    setAlliesMoving(true);
   };
 
   const restart = () => {
     setState(initial());
+    setAlliesMoving(false);
     setSeenScenes(0);
     setMode({ k: "idle" });
     setInspect(null);
@@ -589,10 +604,12 @@ function UnitCard({ u }: { u: UnitState }) {
         {(u.isProtected || u.isBoss) && <span className="ml-1 text-son">★</span>}
         {u.stuck && <span className="ml-1 text-son">(mắc cọc)</span>}
         {u.structure && <span className="ml-1 text-dam">(công trình)</span>}
+        {u.faction === "player" && !u.structure && u.transient && <span className="ml-1 text-dam">{u.auto ? "(NPC tự hành)" : "(NPC)"}</span>}
       </p>
       {u.faction === "player" && u.level !== undefined && (
         <p>
-          Cấp {u.level} · EXP {u.exp ?? 0}/100
+          Cấp {u.level}
+          {u.transient ? " · EXP chuyển cho người nhận EXP phụ" : ` · EXP ${u.exp ?? 0}/100`}
         </p>
       )}
       <p>

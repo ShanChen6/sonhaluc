@@ -6,6 +6,7 @@ Ngày theo giờ Việt Nam (UTC+7).
 
 | Ngày | Quyết định | Chi tiết |
 | :--- | :--- | :--- |
+| 06/12/2026 | **NPC, cửa hàng, thao luyện**: chỉ nhân vật chủ chốt nhận EXP và vào đội hình; quân không tên và khách mời là NPC (theo lệnh hoặc tự hành); giữ "Nhận EXP phụ" để dồn EXP của NPC cho một nhân vật chủ chốt (cả trong thao luyện); làm cửa hàng, túi đồ, đồ dùng (bình thuốc…), khu thao luyện | [v10/npc-cua-hang-thao-luyen.md](../design/v10/npc-cua-hang-thao-luyen.md) |
 | 05/12/2026 | **Phần 10: Bùi Thị Xuân, Trần Quang Diệu, Võ Văn Dũng không ra trận**, chỉ nhắc ở đoạn kết Chương 12 (giữ kết quả rà soát nhân vật 05/12; ĐNTL, HLNTC không chép ba người ở các trận 1771–1789). Ch.2 "Nữ Tướng Cưỡi Voi" đổi thành trận đánh úp phủ Quy Nhơn năm 1773 | [v10/phan-10.md](../design/v10/phan-10.md) |
 | 05/12/2026 | **Hồng Hiến theo đội Phần 3 từ Ch.1 tới Ch.7** (hết trận phá Tống 981). Toàn thư chép ông làm Thái sư năm 980 và mất năm 988. Support Phần 1–3 viết lại theo đội hình mới, bỏ hẳn Support cũ giai đoạn 944–951 | [v10/phan-3.md](../design/v10/phan-3.md) |
 | 05/12/2026 | **Chiến dịch độc lập + Di sản gián tiếp**: người chơi nhảy cóc tự do giữa 10 phần nên **không kế thừa nhân vật** (cấp, chỉ số, kho đồ không sang phần khác). Mọi phần mở ngay, chương trong phần mở lần lượt. Thay bằng **Ấn Biên niên** (thắng chương cuối phần) và Di sản nhân vật. Con số và danh sách thưởng là bản phác (câu hỏi mở 11) | [v10/di-san.md](../design/v10/di-san.md) |

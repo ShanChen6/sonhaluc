@@ -248,6 +248,9 @@ export const CLASSES: ClassDef[] = classFileSchema.parse(classTree).classes as C
 export const classById = (id: string | undefined): ClassDef | undefined => CLASSES.find((c) => c.id === id);
 export const unitDef = (id: string | undefined): UnitDef | undefined => UNIT_DEFS.find((d) => d.id === id);
 
+/** Nhân vật chủ chốt: nhân vật lịch sử không phải khách mời, công trình. Chỉ họ nhận EXP, vào đội hình và có túi đồ; còn lại là NPC (Shan chốt 06/12/2026). */
+export const isKeyDef = (d: UnitDef | undefined): boolean => !!d && d.isHistorical && !d.transient && !d.structure;
+
 export function supportPair(id: string): SupportPairDef | undefined {
   return Object.values(SUPPORTS)
     .flat()
@@ -315,7 +318,9 @@ function instantiate(p: Placement, faction: "player" | "enemy", areas: Record<st
     growth: faction === "player" ? def.growthRates : undefined,
     ...(def.structure ? { structure: true } : {}),
     ...(def.passive ? { passive: true } : {}),
-    ...(def.transient ? { transient: true } : {}),
+    // Chỉ nhân vật chủ chốt (nhân vật lịch sử không phải khách mời) nhận EXP và vào đội hình; quân không tên là NPC.
+    ...(def.transient || (faction === "player" && !isKeyDef(def)) ? { transient: true } : {}),
+    ...(faction === "player" && p.auto ? { auto: true } : {}),
     ...(p.onZeroHp ? { onZeroHp: p.onZeroHp } : practice && !def.structure ? { onZeroHp: "retreat" as const } : {}),
     ...(p.goalArea ? { goalArea: areas[p.goalArea] } : {}),
     ...(p.tag ? { tag: p.tag } : {}),
@@ -368,7 +373,7 @@ export function benchFor(def: ChapterDef, progress: Progress): { id: string; uni
   return Object.entries(progress.roster)
     .filter(([id, r]) => {
       const d = unitDef(r.unitId);
-      return !here.has(id) && d && !d.transient && (d.chapters ? d.chapters.includes(def.id) : d.part === def.part);
+      return !here.has(id) && !!d && isKeyDef(d) && (d.chapters ? d.chapters.includes(def.id) : d.part === def.part);
     })
     .map(([id, r]) => ({ id, unitId: r.unitId! }));
 }

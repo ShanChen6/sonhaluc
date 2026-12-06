@@ -91,6 +91,8 @@ const placement = z
     /** Tên vùng đích của hành vi `flee` hoặc `march`. */
     goalArea: z.string().optional(),
     tag: z.string().regex(/^[a-z0-9-]+$/).optional(),
+    /** NPC tự hành (chỉ phe ta): máy đi sau lượt người chơi, theo `behavior`. */
+    auto: z.boolean().optional(),
   })
   .strict();
 

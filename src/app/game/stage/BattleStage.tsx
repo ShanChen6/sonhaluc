@@ -63,6 +63,8 @@ const INK = 0x1f1a14;
 const PLAYER = 0x2b4a6f;
 const MOVE = 0x2f6fd6;
 const ENEMY = 0x9b2d20;
+/** NPC tự hành phe ta (viện binh đồng minh). */
+const ALLY = 0x3f7a4a;
 const GOLD = 0xc9a227;
 
 export function shortName(name: string): string {
@@ -306,7 +308,7 @@ export default function BattleStage({ view, onTile }: Props) {
           c.position.set(pos[0] * size + size / 2, pos[1] * size + size / 2);
           const g = new PIXI.Graphics();
           const r = size * 0.38;
-          const color = u.faction === "player" ? PLAYER : ENEMY;
+          const color = u.faction === "player" ? (u.auto ? ALLY : PLAYER) : ENEMY;
           const alpha = u.acted && !u.passive && u.faction === v.phase ? 0.45 : 1;
           // Công trình vẽ ô vuông, đơn vị vẽ hình tròn.
           if (u.structure) g.rect(-r, -r, r * 2, r * 2).fill({ color, alpha }).stroke({ width: 2, color: INK, alpha: 0.6 });

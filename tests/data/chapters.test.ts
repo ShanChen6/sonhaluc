@@ -89,27 +89,32 @@ test("tiến trình đã lưu được áp vào đơn vị và cặp Support khi
   assert.ok(setup.supports?.some((l) => l.id === "duong-tam-kha--ngo-quyen"));
 });
 
-test("chọn quân: đổi ô không bắt buộc bằng đơn vị dự bị; ô bắt buộc và ô không đứng được thì giữ nguyên", () => {
+test("chọn quân: chỉ nhân vật chủ chốt ngồi ghế dự bị; đổi ô không bắt buộc, ô bắt buộc giữ nguyên; NPC bỏ qua mục đội hình cũ", () => {
   const def = chapterById("p1-ch07");
   const stats = { hp: 21, atk: 7, def: 5, res: 2, dex: 6, spd: 6, lck: 3, mov: 5 };
   const progress = {
     roster: {
+      "duong-nhu-ngoc": { unitId: "duong-nhu-ngoc", level: 5, exp: 0, stats },
+      // Mục cũ của quân không tên (bản lưu trước khi có hệ NPC): không lên ghế dự bị, không áp vào trận.
       "nghia-binh-9": { unitId: "nghia-binh-ai-chau", level: 5, exp: 0, stats },
-      "thuy-tuong-9": { unitId: "thuy-tuong-ven-song", level: 3, exp: 0, stats },
+      "no-thu": { unitId: "no-thu-ai-chau", level: 9, exp: 0, stats },
     },
     supports: {},
     inventory: { convoy: [], materials: 0 },
   };
-  assert.deepEqual(benchFor(def, progress).map((b) => b.id).sort(), ["nghia-binh-9", "thuy-tuong-9"]);
+  assert.deepEqual(benchFor(def, progress).map((b) => b.id), ["duong-nhu-ngoc"]);
   const slot = openSlots(def).find((p) => p.id === "dinh-cong-tru")!;
-  assert.equal(canStandAt(def, slot, "nghia-binh-ai-chau"), true);
+  assert.equal(canStandAt(def, slot, "duong-nhu-ngoc"), true);
   assert.equal(canStandAt(def, slot, "thuy-tuong-ven-song"), false, "thuyền không lên bờ");
-  const s = loadChapter("p1-ch07", { progress, deploy: { "dinh-cong-tru": "nghia-binh-9", "ngo-quyen": "thuy-tuong-9", "no-thu": "thuy-tuong-9" } }).initial();
+  const s = loadChapter("p1-ch07", { progress, deploy: { "dinh-cong-tru": "duong-nhu-ngoc", "ngo-quyen": "duong-nhu-ngoc" } }).initial();
   const ids = s.units.filter((u) => u.faction === "player").map((u) => u.id);
-  assert.ok(ids.includes("nghia-binh-9") && !ids.includes("dinh-cong-tru"));
-  assert.equal(s.units.find((u) => u.id === "nghia-binh-9")!.level, 5);
+  assert.ok(ids.includes("duong-nhu-ngoc") && !ids.includes("dinh-cong-tru"));
+  assert.equal(s.units.find((u) => u.id === "duong-nhu-ngoc")!.level, 5);
   assert.ok(ids.includes("ngo-quyen"), "ô bắt buộc không đổi");
-  assert.ok(ids.includes("no-thu") && !ids.includes("thuy-tuong-9"), "thuyền không đặt lên bờ");
+  const noThu = s.units.find((u) => u.id === "no-thu")!;
+  assert.equal(noThu.transient, true, "quân không tên là NPC");
+  assert.notEqual(noThu.level, 9, "NPC giữ cấp chương cấp sẵn");
+  assert.equal(s.units.find((u) => u.id === "ngo-quyen")!.transient, undefined);
 });
 
 test("vũ khí đã lưu thay vũ khí mặc định, trừ vũ khí chương cấp sẵn", () => {

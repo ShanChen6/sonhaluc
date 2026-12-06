@@ -34,11 +34,14 @@ function priorityOf(setup: BattleSetup, me: UnitState, t: UnitState): number {
   return p;
 }
 
+/** Phe đối địch của một đơn vị (NPC tự hành phe ta đánh quân địch). */
+const foeOf = (me: UnitState) => (me.faction === "player" ? "enemy" : "player");
+
 /** Sát thương kỳ vọng mỗi ô phải nhận ở lượt người chơi tới, từ mọi đơn vị ta đánh tới được ô đó. */
 function threatAt(ctx: CombatContext, s: BattleState, me: UnitState, threats: Map<string, Set<number>>, tile: Pos): number {
   const k = posKey(tile);
   let total = 0;
-  for (const p of alive(s, "player")) {
+  for (const p of alive(s, foeOf(me))) {
     if (!threats.get(p.id)?.has(k)) continue;
     const st = strikeStats(ctx, { unit: p, pos: p.pos }, { unit: me, pos: tile }, p.durability, true);
     total += (Math.min(me.hp, st.damage) * st.hit) / 100;
@@ -74,8 +77,8 @@ function candidatesFor(setup: BattleSetup, s: BattleState, me: UnitState, threat
   }
 
   // Đánh phá: nhắm công trình phe ta (làng, tháp, cụm cọc) nếu còn; hết thì xông vào như `charge`.
-  const structures = alive(s, "player").filter((u) => u.structure);
-  const foes = behavior === "raid" && structures.length > 0 ? structures : alive(s, "player");
+  const structures = alive(s, foeOf(me)).filter((u) => u.structure);
+  const foes = behavior === "raid" && structures.length > 0 ? structures : alive(s, foeOf(me));
   // Đơn vị được Phạm Lệnh Công che không bị nhắm tới (vẫn dùng làm đích khi áp sát).
   const targets = foes.filter((u) => !isShielded(s.units, u));
 
@@ -118,13 +121,14 @@ function rank(me: UnitState, best: Candidate): number {
   return 3;
 }
 
-export function nextEnemyCommand(setup: BattleSetup, s: BattleState): Command {
-  const pending = alive(s, "enemy").filter((u) => !u.acted && !u.passive);
-  if (s.phase !== "enemy" || pending.length === 0 || s.outcome !== "ongoing") return { type: "end-turn" };
+/** Lệnh kế tiếp cho các đơn vị máy điều khiển của `side`: quân địch ở lượt địch, NPC tự hành phe ta (`auto`) ở cuối lượt ta. */
+function nextAiCommand(setup: BattleSetup, s: BattleState, side: "enemy" | "ally"): Command {
+  const pending = side === "enemy" ? alive(s, "enemy").filter((u) => !u.acted && !u.passive) : alive(s, "player").filter((u) => u.auto && !u.acted && !u.passive && !u.gone);
+  if (s.phase !== (side === "enemy" ? "enemy" : "player") || pending.length === 0 || s.outcome !== "ongoing") return { type: "end-turn" };
 
-  // Vùng đe dọa của từng đơn vị ta, tính một lần theo vị trí hiện tại.
+  // Vùng đe dọa của từng đơn vị phe đối địch, tính một lần theo vị trí hiện tại.
   const threats = new Map<string, Set<number>>();
-  for (const p of alive(s, "player")) {
+  for (const p of alive(s, side === "enemy" ? "player" : "enemy")) {
     const board = boardOf(setup, s);
     const r = reachable(board, setup.set, s.units, p);
     const set = attackTiles(board, r, p.weapon.range);
@@ -147,4 +151,16 @@ export function nextEnemyCommand(setup: BattleSetup, s: BattleState): Command {
 
   const { me, c } = chosen!;
   return { type: "act", unitId: me.id, to: c.to, action: c.targetId ? { kind: "attack", targetId: c.targetId } : { kind: "wait" } };
+}
+
+export function nextEnemyCommand(setup: BattleSetup, s: BattleState): Command {
+  return nextAiCommand(setup, s, "enemy");
+}
+
+/**
+ * NPC tự hành phe ta (`auto`): gọi lặp lại sau khi người chơi bấm kết thúc lượt, cho tới khi trả về `end-turn`
+ * (lúc đó mới gửi lệnh `end-turn` thật để sang lượt địch).
+ */
+export function nextAllyCommand(setup: BattleSetup, s: BattleState): Command {
+  return nextAiCommand(setup, s, "ally");
 }

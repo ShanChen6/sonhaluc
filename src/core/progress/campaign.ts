@@ -62,7 +62,8 @@ export const emptyProgress = (): Progress => ({ roster: {}, supports: {}, invent
  */
 export function applyRoster(units: UnitState[], roster: Progress["roster"], weaponOf: (id: string) => WeaponDef, fixedWeapon: ReadonlySet<string> = new Set()): UnitState[] {
   return units.map((u) => {
-    const r = u.faction === "player" ? roster[u.id] : undefined;
+    // NPC (`transient`) không dùng đội hình: bỏ qua cả mục cũ còn trong bản lưu trước khi có hệ NPC.
+    const r = u.faction === "player" && !u.transient ? roster[u.id] : undefined;
     if (!r) return u;
     const out: UnitState = { ...u, level: r.level, exp: r.exp, stats: { ...r.stats }, hp: r.stats.hp };
     if (r.weapon && !fixedWeapon.has(u.id)) {

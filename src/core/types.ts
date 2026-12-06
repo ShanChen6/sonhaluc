@@ -93,8 +93,10 @@ export interface UnitState {
   structure?: boolean;
   /** Không bao giờ hành động hay phản đòn (làng, cổng, ngục, cụm cọc). */
   passive?: boolean;
-  /** Không ghi vào đội hình sau trận (dân thường, công trình). */
+  /** Không ghi vào đội hình sau trận, không giữ EXP (NPC: quân không tên, khách mời, dân thường, công trình). */
   transient?: boolean;
+  /** NPC tự hành phe ta (viện binh đồng minh): máy đi sau khi người chơi kết thúc lượt, người chơi không ra lệnh. */
+  auto?: boolean;
   /** Về 0 HP thì rút khỏi trận hoặc bị bắt sống thay vì gục. */
   onZeroHp?: "retreat" | "capture" | "surrender";
   /** Đã chịu hàng ở 0 HP (`onZeroHp: "surrender"`): sang phe ta, tính như đã hạ. */

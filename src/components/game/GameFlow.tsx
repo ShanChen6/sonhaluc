@@ -24,7 +24,7 @@ import {
 } from "@/core/progress/campaign";
 import { PROMOTION_ITEMS, promotedStats, promotionTargets } from "@/core/progress/classes";
 import type { Difficulty } from "@/core/types";
-import { benchFor, canStandAt, chapterLabel, chaptersOf, chapterUnlocked, CHAPTERS, classById, classIdOf, partInfo, PARTS, partSealed, partUnlocked, sealsBesides, fixedWeaponIds, LIBRARY, loadChapter, openSlots, placementUnitId, rewardsFor, sceneById, sceneIds, supportPair, SUPPORTS, unitDef } from "@/data/chapters";
+import { benchFor, canStandAt, chapterLabel, chaptersOf, chapterUnlocked, CHAPTERS, classById, classIdOf, partInfo, PARTS, partSealed, partUnlocked, sealsBesides, fixedWeaponIds, isKeyDef, LIBRARY, loadChapter, openSlots, placementUnitId, rewardsFor, sceneById, sceneIds, supportPair, SUPPORTS, unitDef } from "@/data/chapters";
 import { RULESET, weapon } from "@/data/rules";
 import type { StoryScene } from "@/data/schema";
 import { campaignOf, clearSave, cleanName, loadSave, NAME_MAX, newSave, recordClear, withCampaign, writeSave, type SaveData } from "@/lib/save";
@@ -205,7 +205,7 @@ export default function GameFlow() {
         const label = (id: string, uid: string | undefined) => {
           const ud = unitDef(uid);
           const r = progress.roster[id];
-          return `${ud?.name ?? id} · Cấp ${r?.level ?? 1}`;
+          return `${ud?.name ?? id} · ${isKeyDef(ud) ? `Cấp ${r?.level ?? 1}` : "NPC"}`;
         };
         const taken = new Set(Object.entries(deploy).filter(([k]) => k !== slot.id).map(([, v]) => v));
         return {
