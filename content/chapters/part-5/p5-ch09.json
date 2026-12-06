@@ -1,0 +1,485 @@
+{
+  "id": "p5-ch09",
+  "part": 5,
+  "stage": 3,
+  "number": 9,
+  "title": "Đêm Thiêng: Nam Quốc Sơn Hà (1077)",
+  "context": "Người đời truyền rằng khi Lý Thường Kiệt làm hàng rào dọc sông Như Nguyệt, một đêm quân sĩ nghe trong đền thờ Trương tướng quân có tiếng đọc bài thơ \"Nam quốc sơn hà\"; sau đó quả nhiên quân Tống thua (Toàn thư chép là lời truyền). Đây là truyền thuyết. Trận đêm vượt sông phá trại là chi tiết của game.",
+  "seed": 5109,
+  "map": {
+    "legend": {
+      "f": "forest",
+      ".": "plain",
+      "=": "road",
+      "k": "fort",
+      "R": "river",
+      "x": "ferry",
+      "P": "palace",
+      "h": "hill"
+    },
+    "rows": [
+      "ff.....ff.........ff.f",
+      "f..k......f....k.....f",
+      "....=====..======.....",
+      "..f.....k.........f...",
+      "RRRRRRRRRRxxRRRRRRRRRR",
+      "RRRRRRRRRRxxRRRRRRRRRR",
+      "...f..............f...",
+      "..P.....=========.....",
+      "f.....f.......h.....ff",
+      "ff..h.........h.....ff"
+    ]
+  },
+  "areas": {
+    "den": {
+      "tiles": [
+        [
+          2,
+          7
+        ]
+      ]
+    }
+  },
+  "turnLimit": 15,
+  "startingSupply": 60,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "ly-thuong-kiet",
+      "unitId": "ly-thuong-kiet",
+      "at": [
+        15,
+        8
+      ]
+    },
+    {
+      "id": "tong-dan",
+      "unitId": "tong-dan",
+      "at": [
+        16,
+        8
+      ]
+    },
+    {
+      "id": "ly-ke-nguyen",
+      "unitId": "ly-ke-nguyen",
+      "at": [
+        21,
+        5
+      ]
+    },
+    {
+      "id": "thuy-1",
+      "unitId": "thuy-quan-p5",
+      "at": [
+        20,
+        4
+      ]
+    },
+    {
+      "id": "cq-1",
+      "unitId": "cam-quan-ly",
+      "at": [
+        14,
+        9
+      ]
+    },
+    {
+      "id": "cq-2",
+      "unitId": "cam-quan-ly",
+      "at": [
+        17,
+        9
+      ]
+    },
+    {
+      "id": "cung-1",
+      "unitId": "cung-thu-ly",
+      "at": [
+        15,
+        9
+      ]
+    },
+    {
+      "id": "ky-1",
+      "unitId": "ky-binh-ly",
+      "at": [
+        18,
+        8
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "trieu-tiet",
+      "unitId": "trieu-tiet",
+      "at": [
+        11,
+        1
+      ],
+      "behavior": "hold",
+      "isBoss": true,
+      "onZeroHp": "retreat"
+    },
+    {
+      "id": "trai-1",
+      "unitId": "trai-tong",
+      "at": [
+        3,
+        1
+      ],
+      "tag": "trai"
+    },
+    {
+      "id": "trai-2",
+      "unitId": "trai-tong",
+      "at": [
+        15,
+        1
+      ],
+      "tag": "trai"
+    },
+    {
+      "id": "trai-3",
+      "unitId": "trai-tong",
+      "at": [
+        8,
+        3
+      ],
+      "tag": "trai"
+    },
+    {
+      "id": "pho-1",
+      "unitId": "pho-tuong-tong",
+      "at": [
+        6,
+        6
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "pho-2",
+      "unitId": "pho-tuong-tong",
+      "at": [
+        11,
+        6
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "pho-3",
+      "unitId": "pho-tuong-tong",
+      "at": [
+        13,
+        7
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "n-1",
+      "unitId": "linh-tong",
+      "at": [
+        5,
+        2
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "n-2",
+      "unitId": "linh-tong",
+      "at": [
+        9,
+        2
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "n-3",
+      "unitId": "linh-tong",
+      "at": [
+        13,
+        2
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "n-4",
+      "unitId": "linh-tong",
+      "at": [
+        17,
+        2
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "nc-1",
+      "unitId": "no-tong",
+      "at": [
+        7,
+        1
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "nc-2",
+      "unitId": "no-tong",
+      "at": [
+        14,
+        3
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "nk-1",
+      "unitId": "ky-tong-p5",
+      "at": [
+        19,
+        1
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "s-1",
+      "unitId": "linh-tong",
+      "at": [
+        7,
+        6
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "s-2",
+      "unitId": "linh-tong",
+      "at": [
+        10,
+        7
+      ],
+      "behavior": "charge"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 4,
+      "units": [
+        {
+          "id": "tb-1",
+          "unitId": "thuyen-tong",
+          "at": [
+            21,
+            4
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "tb-2",
+          "unitId": "thuyen-tong",
+          "at": [
+            0,
+            5
+          ],
+          "behavior": "charge"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "tho",
+      "trigger": {
+        "reached": "den",
+        "unitId": "ly-thuong-kiet"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p5-ch09-tho"
+        },
+        {
+          "type": "morale",
+          "faction": "player",
+          "value": 15
+        },
+        {
+          "type": "morale",
+          "faction": "enemy",
+          "value": -20
+        },
+        {
+          "type": "set-vision",
+          "value": 6
+        },
+        {
+          "type": "counter",
+          "name": "tho",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "pho-1",
+      "trigger": {
+        "defeated": "pho-1"
+      },
+      "if": {
+        "type": "not",
+        "of": {
+          "type": "turn-reached",
+          "value": 3
+        }
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "pho-som",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "pho-2",
+      "trigger": {
+        "defeated": "pho-2"
+      },
+      "if": {
+        "type": "not",
+        "of": {
+          "type": "turn-reached",
+          "value": 3
+        }
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "pho-som",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "pho-3",
+      "trigger": {
+        "defeated": "pho-3"
+      },
+      "if": {
+        "type": "not",
+        "of": {
+          "type": "turn-reached",
+          "value": 3
+        }
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "pho-som",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "trai",
+      "trigger": {
+        "counter": "down:trai",
+        "atLeast": 3
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p5-ch09-trai"
+        }
+      ]
+    }
+  ],
+  "vision": 3,
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Đưa Lý Thường Kiệt tới đền Trương tướng quân, rồi phá cả 3 trại Tống ở bờ bắc",
+      "condition": {
+        "type": "all",
+        "of": [
+          {
+            "type": "counter-at-least",
+            "counter": "tho",
+            "value": 1
+          },
+          {
+            "type": "counter-at-least",
+            "counter": "down:trai",
+            "value": 3
+          }
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "pho",
+        "text": "Hạ 3 phó tướng Tống trong 2 lượt đầu",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "pho-som",
+          "value": 3
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "tong-dan",
+        "text": "Tông Đản hạ ít nhất 3 địch",
+        "condition": {
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "tong-dan"
+          ],
+          "value": 3
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không ai gục, xong trong 12 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 12
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "thien-menh-an": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Đêm: chỉ thấy địch trong 3 ô. Lý Thường Kiệt tới đền (góc tây nam) thì bài thơ vang lên: Sĩ khí ta tăng, Sĩ khí Tống giảm, trăng lên soi rõ hơn.",
+    "Bến đò giữa sông lội qua được. Triệu Tiết về 0 HP thì rút chạy."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "ly-thuong-kiet"
+    ]
+  },
+  "dialogues": {
+    "pre": "p5-ch09-pre",
+    "post": "p5-ch09-post"
+  }
+}

@@ -1,0 +1,426 @@
+{
+  "id": "p8-ch03",
+  "part": 8,
+  "stage": 1,
+  "number": 3,
+  "title": "Lê Lai Cứu Chúa (1419)",
+  "context": "Năm 1418 nghĩa quân nhiều lần bị vây, Lê Lợi cùng các tướng nương náu trên núi Chí Linh, hết lương (Toàn thư). Chuyện Lê Lai mặc áo vua, cưỡi voi xông vào quân Minh nhận là Lê Lợi để chúa thoát vây là **truyền thuyết** do các sách đời sau chép; Toàn thư không chép chuyện này. Năm 1419 theo GDD.",
+  "seed": 8103,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "h": "hill",
+      "f": "forest",
+      "M": "mountain"
+    },
+    "rows": [
+      "ff..h.....hh.....h..ff",
+      "f.....f..hhhh..f......",
+      "..f...hhhhMMhhhh...f..",
+      "....hhhMMMMMMhhh......",
+      "..f.hhMMM..MMMhhh..f..",
+      "....hhhMM..MMhhh......",
+      ".f...hhhh..hhhh....f..",
+      "...f...ff..ff...f.....",
+      "ff..f..f....f..f...fff",
+      "fff......f.......f..ff"
+    ]
+  },
+  "areas": {
+    "thoat": {
+      "rect": [
+        8,
+        9,
+        12,
+        9
+      ]
+    },
+    "deo": {
+      "rect": [
+        9,
+        0,
+        12,
+        2
+      ]
+    }
+  },
+  "turnLimit": 10,
+  "startingSupply": 40,
+  "startingMorale": 55,
+  "player": [
+    {
+      "id": "le-loi",
+      "unitId": "le-loi",
+      "at": [
+        10,
+        4
+      ]
+    },
+    {
+      "id": "le-lai",
+      "unitId": "le-lai",
+      "at": [
+        10,
+        3
+      ]
+    },
+    {
+      "id": "dinh-le",
+      "unitId": "dinh-le",
+      "at": [
+        9,
+        4
+      ]
+    },
+    {
+      "id": "nguyen-xi",
+      "unitId": "nguyen-xi",
+      "at": [
+        11,
+        5
+      ]
+    },
+    {
+      "id": "nq-1",
+      "unitId": "nghia-quan-lam-son",
+      "at": [
+        9,
+        5
+      ]
+    },
+    {
+      "id": "nq-2",
+      "unitId": "nghia-quan-lam-son",
+      "at": [
+        12,
+        1
+      ]
+    },
+    {
+      "id": "cung-1",
+      "unitId": "cung-thu-lam-son",
+      "at": [
+        10,
+        5
+      ]
+    },
+    {
+      "id": "nq-3",
+      "unitId": "nghia-quan-lam-son",
+      "at": [
+        8,
+        1
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "lm-1",
+      "unitId": "linh-minh",
+      "at": [
+        4,
+        0
+      ],
+      "behavior": "charge",
+      "tag": "minh"
+    },
+    {
+      "id": "lm-2",
+      "unitId": "linh-minh",
+      "at": [
+        16,
+        0
+      ],
+      "behavior": "charge",
+      "tag": "minh"
+    },
+    {
+      "id": "no-1",
+      "unitId": "no-minh",
+      "at": [
+        7,
+        0
+      ],
+      "behavior": "in-range",
+      "tag": "minh"
+    },
+    {
+      "id": "no-2",
+      "unitId": "no-minh",
+      "at": [
+        14,
+        0
+      ],
+      "behavior": "in-range",
+      "tag": "minh"
+    },
+    {
+      "id": "lm-3",
+      "unitId": "linh-minh",
+      "at": [
+        1,
+        4
+      ],
+      "behavior": "charge",
+      "tag": "minh"
+    },
+    {
+      "id": "lm-4",
+      "unitId": "linh-minh",
+      "at": [
+        20,
+        4
+      ],
+      "behavior": "charge",
+      "tag": "minh"
+    },
+    {
+      "id": "tuong",
+      "unitId": "tuong-minh",
+      "at": [
+        10,
+        0
+      ],
+      "behavior": "charge",
+      "tag": "minh"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 2,
+      "units": [
+        {
+          "id": "lm-5",
+          "unitId": "linh-minh",
+          "at": [
+            0,
+            2
+          ],
+          "behavior": "charge",
+          "tag": "minh"
+        },
+        {
+          "id": "lm-6",
+          "unitId": "linh-minh",
+          "at": [
+            21,
+            2
+          ],
+          "behavior": "charge",
+          "tag": "minh"
+        },
+        {
+          "id": "ky-1",
+          "unitId": "ky-minh",
+          "at": [
+            3,
+            0
+          ],
+          "behavior": "charge",
+          "tag": "minh"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "units": [
+        {
+          "id": "lm-7",
+          "unitId": "linh-minh",
+          "at": [
+            5,
+            0
+          ],
+          "behavior": "charge",
+          "tag": "minh"
+        },
+        {
+          "id": "lm-8",
+          "unitId": "linh-minh",
+          "at": [
+            17,
+            0
+          ],
+          "behavior": "charge",
+          "tag": "minh"
+        },
+        {
+          "id": "no-3",
+          "unitId": "no-minh",
+          "at": [
+            11,
+            0
+          ],
+          "behavior": "in-range",
+          "tag": "minh"
+        },
+        {
+          "id": "ky-2",
+          "unitId": "ky-minh",
+          "at": [
+            21,
+            0
+          ],
+          "behavior": "charge",
+          "tag": "minh"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "units": [
+        {
+          "id": "lm-9",
+          "unitId": "linh-minh",
+          "at": [
+            0,
+            6
+          ],
+          "behavior": "charge",
+          "tag": "minh"
+        },
+        {
+          "id": "lm-10",
+          "unitId": "linh-minh",
+          "at": [
+            21,
+            6
+          ],
+          "behavior": "charge",
+          "tag": "minh"
+        },
+        {
+          "id": "ky-3",
+          "unitId": "ky-minh",
+          "at": [
+            10,
+            0
+          ],
+          "behavior": "charge",
+          "tag": "minh"
+        },
+        {
+          "id": "no-4",
+          "unitId": "no-minh",
+          "at": [
+            8,
+            0
+          ],
+          "behavior": "in-range",
+          "tag": "minh"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "ao",
+      "trigger": {
+        "turn": 2,
+        "phase": "player"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p8-ch03-ao-vua"
+        }
+      ]
+    },
+    {
+      "id": "thoat",
+      "trigger": {
+        "reached": "thoat",
+        "unitId": "le-loi"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Lê Lợi đã xuống chân núi. Lê Lai còn phải giữ đèo cho tới hết lượt 8."
+        }
+      ]
+    }
+  ],
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Đưa Lê Lợi xuống chân núi phía nam và cầm cự hết lượt 8",
+      "condition": {
+        "type": "all",
+        "of": [
+          {
+            "type": "reach-tile",
+            "unitId": "le-loi",
+            "area": "thoat"
+          },
+          {
+            "type": "turn-reached",
+            "value": 9
+          }
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "muoi-hai",
+        "text": "Hạ ít nhất 12 đơn vị địch",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "down:minh",
+          "value": 12
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "lai",
+        "text": "Lê Lai đứng trong đèo phía bắc khi hết lượt ít nhất 3 lượt",
+        "condition": {
+          "type": "unit-action",
+          "unitId": "le-lai",
+          "action": "stand-on",
+          "area": "deo",
+          "turns": 3
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không đơn vị nào gục",
+        "condition": {
+          "type": "no-unit-lost"
+        },
+        "reward": {
+          "items": {
+            "an-trien": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Quân Minh vây núi từ ba phía, càng về sau càng đông. Đưa Lê Lợi xuống chân núi phía nam rồi giữ cho tới hết lượt 8.",
+    "Lê Lai đứng kề ai thì người ấy không bị địch nhắm tới. Lê Lợi hoặc Đinh Lễ gục là thua."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "le-loi",
+      "le-lai",
+      "dinh-le"
+    ]
+  },
+  "dialogues": {
+    "pre": "p8-ch03-pre",
+    "post": "p8-ch03-post"
+  }
+}

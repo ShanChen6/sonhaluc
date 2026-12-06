@@ -45,7 +45,7 @@ Một chương chỉ coi là xong khi có file test riêng, kiểm:
 - File chương qua schema; mọi `area`, `unitId` và `target` có trong bản đồ.
 - **Thắng được:** chạy một chuỗi lệnh mẫu (`replay`) đạt mục tiêu Chính trong giới hạn lượt.
 - **Mọi mục tiêu Phụ, Nhân vật và Thử thách đạt được**, mỗi cái có ít nhất một replay đạt.
-- **Thua đúng:** quân sư gục hoặc chủ tướng gục thì trận thua.
+- **Thua đúng:** nhân vật chính hoặc người cần bảo vệ gục thì trận thua.
 - Sự kiện theo lượt (viện binh, gió đổi, cờ trắng) xảy ra đúng lượt.
 - Hội thoại Support khai báo trong chương có trong kịch bản đã chuyển sang JSON.
 
@@ -56,7 +56,7 @@ Replay lưu ở `tests/chapters/replays/`, ghi bằng chế độ ghi lệnh khi
 Chạy trên hai cỡ màn: máy tính 1280px và một điện thoại (Pixel 7). Thêm iPhone (WebKit) khi CI đủ thời gian.
 
 - Mọi màn trong bản đồ màn hình ([ui-ux.md](ui-ux.md#1-bản-đồ-màn-hình)) mở được: không lỗi JS, không tràn ngang.
-- Chơi mới → đặt tên quân sư → vào Phần I Chương 1 → đi một đơn vị → đánh → kết thúc lượt.
+- Chơi mới → đặt tên người chơi → vào Phần I Chương 1 → đi một đơn vị → đánh → kết thúc lượt.
 - Lưu tạm, tải lại trang, vào lại đúng trận.
 - Nút Back trong trận mở menu tạm dừng, không rời trận.
 

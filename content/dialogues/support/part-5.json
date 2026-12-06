@@ -1,0 +1,510 @@
+{
+  "$comment": "Sinh từ docs/design/support-dialogues.md bằng pnpm story:build. Không sửa tay.",
+  "part": 5,
+  "pairs": [
+    {
+      "id": "ly-thuong-kiet--tong-dan",
+      "units": [
+        "ly-thuong-kiet",
+        "tong-dan"
+      ],
+      "names": [
+        "Lý Thường Kiệt",
+        "Tông Đản"
+      ],
+      "axis": "Trục hai cánh tiên phong",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            3,
+            4
+          ],
+          "title": "Hai đường tiến",
+          "setting": "Cuối năm 1075, bên bản đồ biên giới, hai người chia nhau đường tiến.",
+          "lines": [
+            {
+              "speaker": "Tông Đản",
+              "text": "Tướng quân đánh Khâm, Liêm bằng đường biển. Tôi lên đường núi vây Ung.",
+              "note": "Toàn thư năm 1075 chép Lý Thường Kiệt đánh Khâm, Liêm; Tông Đản vây Ung."
+            },
+            {
+              "speaker": "Lý Thường Kiệt",
+              "text": "Họ đóng thuyền, tập thủy chiến, cấm chợ với ta. Ngồi đợi họ sang thì đã muộn."
+            },
+            {
+              "speaker": "Tông Đản",
+              "text": "Đánh vào đất người, đời sau sẽ nói gì?"
+            },
+            {
+              "speaker": "Lý Thường Kiệt",
+              "text": "Sẽ nói ta đánh để họ không đánh ta. Đánh xong mà ở lại thì mới là sai."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            5,
+            5
+          ],
+          "title": "Khói trên thành Ung",
+          "setting": "Năm 1076, ở bờ nam sông Như Nguyệt, hai người nhắc lại trận thành Ung.",
+          "lines": [
+            {
+              "speaker": "Tông Đản",
+              "text": "Bốn mươi ngày. Người trong thành không một ai hàng."
+            },
+            {
+              "speaker": "Lý Thường Kiệt",
+              "text": "Tô Giám là kẻ địch đáng kính. Ta không vui vì cái chết ấy.",
+              "note": "Toàn thư chép Tô Giám cho người nhà chết trước rồi tự thiêu; nhà Tống tặng ông tên thụy Trung Dũng."
+            },
+            {
+              "speaker": "Tông Đản",
+              "text": "Giờ đến lượt họ sang báo thù."
+            },
+            {
+              "speaker": "Lý Thường Kiệt",
+              "text": "Thì ta đón họ ở sông nhà mình. Ở đây, người giữ thành là chúng ta."
+            }
+          ]
+        },
+        {
+          "rank": "A",
+          "chapterRange": [
+            8,
+            9
+          ],
+          "title": "Bến Như Nguyệt",
+          "setting": "Năm 1077, đêm ở chiến lũy bờ nam, sau khi cầu phao của Tống bị phá.",
+          "lines": [
+            {
+              "speaker": "Tông Đản",
+              "text": "Giặc không qua được sông, nhưng ở mạn ngược, Quảng Nguyên đã mất."
+            },
+            {
+              "speaker": "Lý Thường Kiệt",
+              "text": "Thắng ở sông, mất ở núi. Ta sẽ không giấu điều ấy."
+            },
+            {
+              "speaker": "Tông Đản",
+              "text": "Tướng quân là người đánh phủ đầu, mà giờ lại không muốn đánh tiếp?"
+            },
+            {
+              "speaker": "Lý Thường Kiệt",
+              "text": "Biết lúc đánh, cũng phải biết lúc dừng. Có đất phải lấy về bằng sứ chứ không bằng giáo.",
+              "note": "Toàn thư chỉ chép Tông Đản trong chiến dịch năm 1075; ông có mặt ở Như Nguyệt là **suy diễn**. Năm 1079 nhà Tống trả Quảng Nguyên sau khi Đại Việt sai sứ xin (Toàn thư)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ly-ke-nguyen--ly-thuong-kiet",
+      "units": [
+        "ly-thuong-kiet",
+        "ly-ke-nguyen"
+      ],
+      "names": [
+        "Lý Thường Kiệt",
+        "Lý Kế Nguyên"
+      ],
+      "axis": "Trục quân bộ & quân thủy",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            3,
+            3
+          ],
+          "title": "Gió thuận",
+          "setting": "Cuối năm 1075, trên thuyền tiến về cửa Khâm.",
+          "lines": [
+            {
+              "speaker": "Lý Kế Nguyên",
+              "text": "Tướng quân đứng mũi thuyền cả buổi. Say sóng thì xuống khoang nằm."
+            },
+            {
+              "speaker": "Lý Thường Kiệt",
+              "text": "Ta không say sóng. Ta đang đếm xem bao nhiêu thuyền của họ còn nằm trong xưởng."
+            },
+            {
+              "speaker": "Lý Kế Nguyên",
+              "text": "Đốt xưởng thì họ đóng lại được. Đốt người đóng thuyền thì không."
+            },
+            {
+              "speaker": "Lý Thường Kiệt",
+              "text": "Ta không đốt người. Ta chỉ cần họ hiểu rằng biển này không phải đường dễ đi.",
+              "note": "Lý Kế Nguyên có trong sách Tống với vai chỉ huy thủy quân năm 1076–1077; ông dự trận Khâm năm 1075 là **suy diễn**."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            5,
+            7
+          ],
+          "title": "Cọc và thuyền",
+          "setting": "Năm 1076, ở bến bờ nam sông Như Nguyệt.",
+          "lines": [
+            {
+              "speaker": "Lý Kế Nguyên",
+              "text": "Tôi cắm cọc chặn bến lội, rồi lại phải ra cửa sông chặn thuyền họ. Một người hai việc."
+            },
+            {
+              "speaker": "Lý Thường Kiệt",
+              "text": "Vì chỉ có một người làm được cả hai."
+            },
+            {
+              "speaker": "Lý Kế Nguyên",
+              "text": "Nếu thủy quân họ vào được sông thì sao?"
+            },
+            {
+              "speaker": "Lý Thường Kiệt",
+              "text": "Thì cầu phao của Quách Quỳ không cần bắc nữa. Ông giữ cửa sông, tức là giữ cả bờ nam này."
+            }
+          ]
+        },
+        {
+          "rank": "A",
+          "chapterRange": [
+            8,
+            9
+          ],
+          "title": "Thuyền không về",
+          "setting": "Năm 1077, sau khi thủy quân Tống lui ra cửa biển.",
+          "lines": [
+            {
+              "speaker": "Lý Kế Nguyên",
+              "text": "Thuyền họ đợi ở cửa biển cả tháng, không vào được. Đại quân bờ bắc không có thuyền.",
+              "note": "sách Tống chép thủy quân Tống bị chặn, không tiếp ứng được đại quân."
+            },
+            {
+              "speaker": "Lý Thường Kiệt",
+              "text": "Người ta sẽ nhớ trận Như Nguyệt. Ít ai nhớ trận ở cửa sông."
+            },
+            {
+              "speaker": "Lý Kế Nguyên",
+              "text": "Tôi không cần ai nhớ. Chỉ cần sang năm dân bến này còn chèo đò ra chợ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ly-thuong-kiet--than-canh-phuc",
+      "units": [
+        "ly-thuong-kiet",
+        "than-canh-phuc"
+      ],
+      "names": [
+        "Lý Thường Kiệt",
+        "Thân Cảnh Phúc"
+      ],
+      "axis": "Trục Thái úy & phò mã biên trấn",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            2,
+            2
+          ],
+          "title": "Người giữ cửa ngõ",
+          "setting": "Năm 1075, ở trại biên giới Lạng Châu.",
+          "lines": [
+            {
+              "speaker": "Lý Thường Kiệt",
+              "text": "Họ Thân giữ Lạng Châu bao đời. Đường từ Ung xuống kinh đều qua đất ông."
+            },
+            {
+              "speaker": "Thân Cảnh Phúc",
+              "text": "Vậy nên tôi biết rõ: giặc sang thì đất tôi cháy trước.",
+              "note": "Thân Cảnh Phúc là phò mã, châu mục Lạng Châu (Đại Việt sử lược, sách Tống). Toàn thư chép châu mục Lạng Châu đời trước là Thân Thiệu Thái (năm 1060)."
+            },
+            {
+              "speaker": "Lý Thường Kiệt",
+              "text": "Vì thế ta đánh sang trước. Để đất ông cháy ít hơn."
+            },
+            {
+              "speaker": "Thân Cảnh Phúc",
+              "text": "Tôi tin tướng quân. Nhưng xin tướng quân nhớ, người miền núi đánh giỏi nhất ở trong rừng của mình."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            4,
+            4
+          ],
+          "title": "Bắn rồi đi",
+          "setting": "Đầu năm 1076, dưới chân thành Ung.",
+          "lines": [
+            {
+              "speaker": "Lý Thường Kiệt",
+              "text": "Kỵ binh của ông bắn rồi biến mất. Lính Tống gọi ông là ma rừng."
+            },
+            {
+              "speaker": "Thân Cảnh Phúc",
+              "text": "Ma thì không ai đánh lại được, vì không ai thấy."
+            },
+            {
+              "speaker": "Lý Thường Kiệt",
+              "text": "Nếu quân Tống sang, ta không đủ người giữ các ải. Ông giữ được không?"
+            },
+            {
+              "speaker": "Thân Cảnh Phúc",
+              "text": "Giữ ải thì không. Nhưng ải mất rồi, đường lương sau lưng giặc vẫn là của tôi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoang-kim-man--luu-ky",
+      "units": [
+        "hoang-kim-man",
+        "luu-ky"
+      ],
+      "names": [
+        "Hoàng Kim Mãn",
+        "Lưu Kỷ"
+      ],
+      "axis": "Trục hai phiên thần biên giới",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            2,
+            2
+          ],
+          "title": "Hai châu kề nhau",
+          "setting": "Năm 1075, đêm trước khi vào trại Tống.",
+          "lines": [
+            {
+              "speaker": "Lưu Kỷ",
+              "text": "Môn Châu với Quảng Nguyên cách nhau mấy ngọn núi, mà mấy năm nay chúng ta mới đứng cạnh nhau."
+            },
+            {
+              "speaker": "Hoàng Kim Mãn",
+              "text": "Vì mấy năm nay người Tống mới nhìn sang núi của chúng ta.",
+              "note": "Lưu Kỷ là thủ lĩnh Quảng Nguyên, Hoàng Kim Mãn là thủ lĩnh Môn Châu (sách Tống). Toàn thư không chép hai người. Lời thoại là viết thêm."
+            },
+            {
+              "speaker": "Lưu Kỷ",
+              "text": "Đứng cạnh ta thì đừng lùi. Tôi không quen nhìn sau lưng."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            3,
+            3
+          ],
+          "title": "Khiên chồng khiên",
+          "setting": "Cuối năm 1075, sau trận Liêm.",
+          "lines": [
+            {
+              "speaker": "Hoàng Kim Mãn",
+              "text": "Hôm nay khiên ông đỡ cho tôi hai lần."
+            },
+            {
+              "speaker": "Lưu Kỷ",
+              "text": "Ông đỡ cho tôi ba lần. Tôi đếm."
+            },
+            {
+              "speaker": "Hoàng Kim Mãn",
+              "text": "Người miền xuôi đánh giỏi trên thuyền. Người miền núi chúng ta chỉ có một cách: đứng sát vào nhau."
+            }
+          ]
+        },
+        {
+          "rank": "A",
+          "chapterRange": [
+            4,
+            4
+          ],
+          "title": "Núi nhà",
+          "setting": "Đầu năm 1076, trên dốc đất dưới chân thành Ung.",
+          "lines": [
+            {
+              "speaker": "Lưu Kỷ",
+              "text": "Đánh xong Ung, quân triều về kinh. Còn chúng ta về núi."
+            },
+            {
+              "speaker": "Hoàng Kim Mãn",
+              "text": "Và nếu người Tống sang, châu của chúng ta là chỗ họ đi qua đầu tiên."
+            },
+            {
+              "speaker": "Lưu Kỷ",
+              "text": "Lúc ấy ông định làm gì?"
+            },
+            {
+              "speaker": "Hoàng Kim Mãn",
+              "text": "Tôi không biết. Hôm nay thì đứng cạnh ông. Ngày mai, để ngày mai tính.",
+              "note": "sách Tống chép cuối năm 1076, khi quân Quách Quỳ vào cõi, Lưu Kỷ và Hoàng Kim Mãn hàng Tống. Đoạn này không nói trước điều ấy; game chỉ cho hai người theo đội tới Ch.4."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ly-ke-nguyen--tong-dan",
+      "units": [
+        "tong-dan",
+        "ly-ke-nguyen"
+      ],
+      "names": [
+        "Tông Đản",
+        "Lý Kế Nguyên"
+      ],
+      "axis": "Trục núi & sông",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            3,
+            5
+          ],
+          "title": "Người không biết bơi",
+          "setting": "Năm 1075–1076, trên bến thuyền.",
+          "lines": [
+            {
+              "speaker": "Lý Kế Nguyên",
+              "text": "Ông đánh trên núi giỏi thế, sao lên thuyền lại bám mạn như trẻ con?"
+            },
+            {
+              "speaker": "Tông Đản",
+              "text": "Núi đứng yên. Thuyền thì không."
+            },
+            {
+              "speaker": "Lý Kế Nguyên",
+              "text": "Ở sông, cái gì cũng chạy. Phải chạy cùng nó."
+            },
+            {
+              "speaker": "Tông Đản",
+              "text": "Vậy ông lo sông. Tôi lo đất. Gặp nhau ở bờ."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            8,
+            8
+          ],
+          "title": "Đầu cầu",
+          "setting": "Năm 1077, sau khi cầu phao thứ nhất bị cắt.",
+          "lines": [
+            {
+              "speaker": "Tông Đản",
+              "text": "Lính Tống rơi xuống sông, thuyền ông vớt được bao nhiêu?"
+            },
+            {
+              "speaker": "Lý Kế Nguyên",
+              "text": "Ai còn sống thì vớt. Ông muốn giết họ à?"
+            },
+            {
+              "speaker": "Tông Đản",
+              "text": "Không. Tôi chỉ muốn biết ông có giống tôi không."
+            }
+          ]
+        },
+        {
+          "rank": "A",
+          "chapterRange": [
+            9,
+            9
+          ],
+          "title": "Bến đò đêm",
+          "setting": "Năm 1077, đêm vượt sông sang bờ bắc.",
+          "lines": [
+            {
+              "speaker": "Lý Kế Nguyên",
+              "text": "Đò này đưa ông sang. Có đưa ông về được không, là tùy ông."
+            },
+            {
+              "speaker": "Tông Đản",
+              "text": "Ông cứ giữ bến. Tôi về chậm thì ông đợi."
+            },
+            {
+              "speaker": "Lý Kế Nguyên",
+              "text": "Tôi đợi tới khi trời sáng. Sáng rồi thì quân Tống thấy thuyền tôi."
+            },
+            {
+              "speaker": "Tông Đản",
+              "text": "Thế thì trời sáng tôi đã ở bên này rồi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luu-ky--than-canh-phuc",
+      "units": [
+        "than-canh-phuc",
+        "luu-ky"
+      ],
+      "names": [
+        "Thân Cảnh Phúc",
+        "Lưu Kỷ"
+      ],
+      "axis": "Trục người trong rừng",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            2,
+            2
+          ],
+          "title": "Đường mòn",
+          "setting": "Năm 1075, trên đường mòn tới trại Tống.",
+          "lines": [
+            {
+              "speaker": "Thân Cảnh Phúc",
+              "text": "Ông đi không gãy một cành khô."
+            },
+            {
+              "speaker": "Lưu Kỷ",
+              "text": "Người Quảng Nguyên đi săn từ năm sáu tuổi. Ông cưỡi ngựa trong rừng còn lạ hơn."
+            },
+            {
+              "speaker": "Thân Cảnh Phúc",
+              "text": "Ngựa của tôi cũng sinh ra ở rừng."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            4,
+            4
+          ],
+          "title": "Mỗi người một núi",
+          "setting": "Đầu năm 1076, nghỉ chân dưới chân thành Ung.",
+          "lines": [
+            {
+              "speaker": "Lưu Kỷ",
+              "text": "Lạng Châu của ông ở ngay trên đường lớn. Quảng Nguyên của tôi ở tận đầu nguồn."
+            },
+            {
+              "speaker": "Thân Cảnh Phúc",
+              "text": "Đường lớn thì giặc đi nhiều. Đầu nguồn thì không ai tới cứu."
+            },
+            {
+              "speaker": "Lưu Kỷ",
+              "text": "Vậy ai khổ hơn?"
+            },
+            {
+              "speaker": "Thân Cảnh Phúc",
+              "text": "Không ai. Mỗi người giữ núi của mình, cho đến khi không giữ được nữa."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

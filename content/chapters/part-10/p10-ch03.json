@@ -1,0 +1,451 @@
+{
+  "id": "p10-ch03",
+  "part": 10,
+  "stage": 1,
+  "number": 3,
+  "title": "Bình Định Gia Định (1777)",
+  "context": "Năm 1777 Nguyễn Lữ, Nguyễn Huệ đem thủy quân vào Gia Định. Chúa Nguyễn thua chạy; Thái thượng vương và Tân chính vương đều bị bắt, chỉ Nguyễn Phúc Ánh thoát ra đảo (Đại Nam thực lục, Tiền biên). Gộp các trận năm ấy vào một bàn cờ, tướng giữ thành không tên và kho hỏa khí là cách kể của game. GDD đặt việc thu phục Trần Quang Diệu ở chương này; game bỏ vì sử không chép ông ở các trận 1771–1789.",
+  "seed": 10103,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "f": "forest",
+      "h": "hill",
+      "#": "rampart",
+      "K": "fort",
+      "G": "gate",
+      "=": "road",
+      "R": "river",
+      "F": "ferry",
+      "v": "village",
+      "w": "shallow-water"
+    },
+    "rows": [
+      "##K##..f...h....f..www",
+      "#KKK#....f....f....www",
+      "#KKKG==......f.....www",
+      "##K##...f.....v.....ww",
+      "RRRRRRRRFRRRRRRRFRRRww",
+      "RRRRRRRRFRRRRRRRFRRRww",
+      "...f......f...v.....ww",
+      ".f....h.....f......www",
+      "...f.....f.......f.www",
+      "f....f......f.......ww",
+      "ff.....f.....h....f.ww"
+    ]
+  },
+  "areas": {
+    "thanh": {
+      "rect": [
+        1,
+        1,
+        3,
+        2
+      ]
+    },
+    "bien": {
+      "rect": [
+        21,
+        4,
+        21,
+        5
+      ]
+    },
+    "gac-bac-1": {
+      "rect": [
+        6,
+        0,
+        11,
+        3
+      ]
+    },
+    "gac-bac-2": {
+      "rect": [
+        10,
+        0,
+        15,
+        3
+      ]
+    },
+    "gac-nam-1": {
+      "rect": [
+        3,
+        6,
+        9,
+        9
+      ]
+    }
+  },
+  "turnLimit": 12,
+  "startingSupply": 50,
+  "startingMorale": 55,
+  "player": [
+    {
+      "id": "nguyen-hue",
+      "unitId": "nguyen-hue",
+      "at": [
+        14,
+        7
+      ]
+    },
+    {
+      "id": "nguyen-lu",
+      "unitId": "nguyen-lu",
+      "at": [
+        15,
+        8
+      ]
+    },
+    {
+      "id": "bb-1",
+      "unitId": "bo-binh-tay-son",
+      "at": [
+        13,
+        8
+      ]
+    },
+    {
+      "id": "bb-2",
+      "unitId": "bo-binh-tay-son",
+      "at": [
+        16,
+        7
+      ]
+    },
+    {
+      "id": "bb-3",
+      "unitId": "bo-binh-tay-son",
+      "at": [
+        14,
+        9
+      ]
+    },
+    {
+      "id": "sung-1",
+      "unitId": "sung-tay-son",
+      "at": [
+        12,
+        9
+      ]
+    },
+    {
+      "id": "thuy-1",
+      "unitId": "thuy-binh-tay-son",
+      "at": [
+        19,
+        4
+      ]
+    },
+    {
+      "id": "thuy-2",
+      "unitId": "thuy-binh-tay-son",
+      "at": [
+        19,
+        5
+      ]
+    },
+    {
+      "id": "thuy-3",
+      "unitId": "thuy-binh-tay-son",
+      "at": [
+        20,
+        6
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "tuong-gia-dinh",
+      "unitId": "tuong-gia-dinh",
+      "at": [
+        2,
+        1
+      ],
+      "behavior": "hold",
+      "isBoss": true,
+      "tag": "nguyen"
+    },
+    {
+      "id": "gd-1",
+      "unitId": "linh-phu-nguyen",
+      "at": [
+        3,
+        2
+      ],
+      "behavior": "hold",
+      "tag": "nguyen"
+    },
+    {
+      "id": "gd-2",
+      "unitId": "linh-phu-nguyen",
+      "at": [
+        2,
+        3
+      ],
+      "behavior": "hold",
+      "tag": "nguyen"
+    },
+    {
+      "id": "gd-3",
+      "unitId": "sung-nguyen",
+      "at": [
+        0,
+        1
+      ],
+      "behavior": "hold",
+      "tag": "nguyen"
+    },
+    {
+      "id": "gd-4",
+      "unitId": "sung-nguyen",
+      "at": [
+        4,
+        0
+      ],
+      "behavior": "hold",
+      "tag": "nguyen"
+    },
+    {
+      "id": "bac-1",
+      "unitId": "linh-phu-nguyen",
+      "at": [
+        9,
+        3
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-bac-1",
+      "tag": "nguyen"
+    },
+    {
+      "id": "bac-2",
+      "unitId": "linh-phu-nguyen",
+      "at": [
+        12,
+        2
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-bac-2",
+      "tag": "nguyen"
+    },
+    {
+      "id": "bac-3",
+      "unitId": "cung-phu-nguyen",
+      "at": [
+        7,
+        1
+      ],
+      "behavior": "hold",
+      "tag": "nguyen"
+    },
+    {
+      "id": "th-1",
+      "unitId": "thuyen-chua-nguyen",
+      "at": [
+        5,
+        4
+      ],
+      "behavior": "hold",
+      "tag": "thuyen"
+    },
+    {
+      "id": "th-2",
+      "unitId": "thuyen-chua-nguyen",
+      "at": [
+        6,
+        5
+      ],
+      "behavior": "hold",
+      "tag": "thuyen"
+    },
+    {
+      "id": "th-3",
+      "unitId": "thuyen-chua-nguyen",
+      "at": [
+        10,
+        4
+      ],
+      "behavior": "charge",
+      "tag": "thuyen"
+    },
+    {
+      "id": "th-4",
+      "unitId": "thuyen-chua-nguyen",
+      "at": [
+        11,
+        5
+      ],
+      "behavior": "charge",
+      "tag": "thuyen"
+    },
+    {
+      "id": "nam-1",
+      "unitId": "linh-phu-nguyen",
+      "at": [
+        6,
+        7
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-nam-1",
+      "tag": "nguyen"
+    },
+    {
+      "id": "nam-2",
+      "unitId": "linh-phu-nguyen",
+      "at": [
+        9,
+        8
+      ],
+      "behavior": "charge",
+      "tag": "nguyen"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 5,
+      "units": [
+        {
+          "id": "vien-1",
+          "unitId": "linh-phu-nguyen",
+          "at": [
+            9,
+            0
+          ],
+          "behavior": "charge",
+          "tag": "nguyen"
+        },
+        {
+          "id": "vien-2",
+          "unitId": "sung-nguyen",
+          "at": [
+            10,
+            0
+          ],
+          "behavior": "charge",
+          "tag": "nguyen"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "thoat",
+      "trigger": {
+        "turn": 4,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p10-ch03-thoat"
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "th-1",
+            "th-2"
+          ],
+          "behavior": "flee",
+          "goalArea": "bien"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "kho",
+      "tag": "kho",
+      "name": "Kho hỏa khí",
+      "at": [
+        14,
+        3
+      ]
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Vào thành Gia Định, hạ tướng giữ thành",
+      "condition": {
+        "type": "all",
+        "of": [
+          {
+            "type": "area-reached",
+            "area": "thanh"
+          },
+          {
+            "type": "defeat-unit",
+            "unitId": "tuong-gia-dinh"
+          }
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "bien",
+        "text": "Khóa đường biển: không để thuyền nào chạy thoát",
+        "condition": {
+          "type": "counter-at-most",
+          "counter": "escaped:thuyen",
+          "value": 0
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "kho",
+        "text": "Lấy kho hỏa khí ở làng bờ bắc",
+        "condition": {
+          "type": "collect",
+          "itemTag": "kho",
+          "count": 1
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không ai gục, xong trong 10 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 10
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "chien-ma-lenh": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Thành Gia Định ở góc tây bắc, cổng mở về phía đông. Qua sông bằng hai bến đò.",
+    "Lượt 4 hai thuyền chúa Nguyễn bỏ chạy ra cửa biển phía đông: chặn bằng thủy binh. Nguyễn Huệ gục là thua."
+  ],
+  "rewards": {
+    "materials": 3
+  },
+  "deployment": {
+    "forced": [
+      "nguyen-hue",
+      "nguyen-lu"
+    ]
+  },
+  "dialogues": {
+    "pre": "p10-ch03-pre",
+    "post": "p10-ch03-post"
+  }
+}

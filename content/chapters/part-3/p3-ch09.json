@@ -1,0 +1,381 @@
+{
+  "id": "p3-ch09",
+  "part": 3,
+  "stage": 3,
+  "number": 9,
+  "title": "Vượt Tuyến Đèo Ngang",
+  "context": "Năm 982 Lê Đại Hành đem quân đánh Chiêm Thành. Đường bộ phải vượt dãy Hoành Sơn (đèo Ngang). Trận tượng binh Chiêm phục kích trên đèo là hư cấu.",
+  "seed": 2309,
+  "map": {
+    "legend": {
+      "M": "mountain",
+      "=": "road",
+      "f": "forest",
+      "h": "hill",
+      ".": "plain"
+    },
+    "rows": [
+      "MMMMMMMMMMMMMMMMMMMM",
+      "MMff..MMMhh..MMMffMM",
+      "M..f...MM..f...MM..M",
+      "...h....==.....==...",
+      "====....=.==...=.===",
+      "...=====...=====....",
+      "M..f..MM.h...MM..f.M",
+      "MMff.MMMhh..MMMff.MM",
+      "MMMMMMMMMMMMMMMMMMMM"
+    ]
+  },
+  "areas": {
+    "qua-deo": {
+      "rect": [
+        19,
+        3,
+        19,
+        5
+      ]
+    },
+    "sau-doi": {
+      "rect": [
+        0,
+        3,
+        0,
+        5
+      ]
+    },
+    "rung-1": {
+      "rect": [
+        7,
+        1,
+        11,
+        3
+      ]
+    },
+    "rung-2": {
+      "rect": [
+        12,
+        5,
+        16,
+        7
+      ]
+    }
+  },
+  "turnLimit": 14,
+  "startingSupply": 60,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "le-hoan",
+      "unitId": "le-hoan-p3",
+      "at": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "pham-cu-lang",
+      "unitId": "pham-cu-lang",
+      "at": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "duong-van-nga",
+      "unitId": "duong-van-nga",
+      "at": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": "ngo-tu-canh",
+      "unitId": "ngo-tu-canh",
+      "at": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "tu-muc",
+      "unitId": "tu-muc",
+      "at": [
+        3,
+        5
+      ]
+    },
+    {
+      "id": "td-bo-1",
+      "unitId": "quan-thap-dao-bo",
+      "at": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "td-cung-1",
+      "unitId": "quan-thap-dao-cung",
+      "at": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "td-ky-1",
+      "unitId": "quan-thap-dao-ky",
+      "at": [
+        1,
+        5
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "chiem-1",
+      "unitId": "quan-chiem",
+      "at": [
+        10,
+        4
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "chiem-2",
+      "unitId": "cung-chiem",
+      "at": [
+        12,
+        3
+      ],
+      "behavior": "in-range"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 2,
+      "units": [
+        {
+          "id": "voi-1",
+          "unitId": "voi-chien-chiem",
+          "at": [
+            19,
+            4
+          ],
+          "behavior": "flee",
+          "goalArea": "sau-doi",
+          "tag": "voi"
+        },
+        {
+          "id": "voi-2",
+          "unitId": "voi-chien-chiem",
+          "at": [
+            18,
+            3
+          ],
+          "behavior": "flee",
+          "goalArea": "sau-doi",
+          "tag": "voi"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "units": [
+        {
+          "id": "voi-3",
+          "unitId": "voi-chien-chiem",
+          "at": [
+            19,
+            4
+          ],
+          "behavior": "flee",
+          "goalArea": "sau-doi",
+          "tag": "voi"
+        },
+        {
+          "id": "voi-4",
+          "unitId": "voi-chien-chiem",
+          "at": [
+            19,
+            5
+          ],
+          "behavior": "flee",
+          "goalArea": "sau-doi",
+          "tag": "voi"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "phuc-1",
+      "trigger": {
+        "reached": "rung-1"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Quân Chiêm phục trong rừng xông ra!"
+        },
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "pk-1",
+              "unitId": "quan-phuc-kich-chiem",
+              "at": [
+                9,
+                1
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "pk-2",
+              "unitId": "quan-phuc-kich-chiem",
+              "at": [
+                10,
+                1
+              ],
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phuc-2",
+      "trigger": {
+        "reached": "rung-2"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Quân Chiêm phục trong rừng xông ra!"
+        },
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "pk-3",
+              "unitId": "quan-phuc-kich-chiem",
+              "at": [
+                15,
+                7
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "pk-4",
+              "unitId": "quan-phuc-kich-chiem",
+              "at": [
+                16,
+                7
+              ],
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Đưa Lê Hoàn qua đèo, tới mép đông bản đồ",
+      "condition": {
+        "type": "reach-tile",
+        "unitId": "le-hoan",
+        "area": "qua-deo"
+      }
+    },
+    "secondary": [
+      {
+        "id": "voi",
+        "text": "Không để voi chiến nào lọt ra sau đội (mép tây)",
+        "condition": {
+          "type": "counter-at-most",
+          "counter": "escaped:voi",
+          "value": 0
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "cu-lang-voi",
+        "text": "Phạm Cự Lạng hạ một voi chiến",
+        "condition": {
+          "type": "any",
+          "of": [
+            {
+              "type": "counter-at-least",
+              "counter": "down-by:pham-cu-lang:voi-1",
+              "value": 1
+            },
+            {
+              "type": "counter-at-least",
+              "counter": "down-by:pham-cu-lang:voi-2",
+              "value": 1
+            },
+            {
+              "type": "counter-at-least",
+              "counter": "down-by:pham-cu-lang:voi-3",
+              "value": 1
+            },
+            {
+              "type": "counter-at-least",
+              "counter": "down-by:pham-cu-lang:voi-4",
+              "value": 1
+            }
+          ]
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "nhanh",
+        "text": "Xong trong 10 lượt, không đơn vị nào gục",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "turns-at-most",
+              "value": 10
+            },
+            {
+              "type": "no-unit-lost"
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "thien-menh-an": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Voi chiến lao thẳng về phía sau đội ta (mép tây). Chặn đường, đừng để voi lọt qua.",
+    "Rừng hai bên đèo có quân phục."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "le-hoan"
+    ]
+  },
+  "dialogues": {
+    "pre": "p3-ch09-pre",
+    "post": "p3-ch09-post"
+  }
+}

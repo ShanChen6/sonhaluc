@@ -1,0 +1,106 @@
+{
+  "$comment": "Sinh từ docs/design/library/part-3.md bằng pnpm story:build. Không sửa tay.",
+  "pages": [
+    {
+      "chapterId": "p3-ch01",
+      "title": "Nguyễn Bặc, Đinh Điền khởi binh",
+      "paragraphs": [
+        "Sau biến cố năm 979, vua Đinh Toàn mới sáu tuổi; Lê Hoàn nhiếp chính, xưng Phó Vương. Nguyễn Bặc, Đinh Điền và Phạm Hạp ngờ Hoàn sẽ làm điều bất lợi cho vua nhỏ, chia đường thủy bộ tiến về kinh. Thái hậu lo sợ hỏi kế, Lê Hoàn đáp sẽ đảm đương, rồi đánh bại quân bộ của Điền, Bặc.",
+        "Sử thần Ngô Sĩ Liên bàn rằng Nguyễn Bặc, Đinh Điền khởi binh không phải làm loạn mà là một lòng phù tá nhà Đinh."
+      ],
+      "source": "*Đại Việt sử ký toàn thư*, Bản kỷ, Kỷ nhà Đinh, năm Kỷ Mão [979], kèm lời bàn của sử thần.",
+      "inGame": "Giới hạn số lính được hạ và việc hai tướng rút ra sông ở chương này là chi tiết lối chơi. Hồng Hiến có mặt ở trận là suy diễn."
+    },
+    {
+      "chapterId": "p3-ch02",
+      "title": "Lửa trên sông",
+      "paragraphs": [
+        "Thua trên bộ, Điền và Bặc đem quân thủy ra đánh. Lê Hoàn nhân chiều gió phóng lửa đốt thuyền, chém Đinh Điền, bắt Nguyễn Bặc rồi kể tội mà chém. Phạm Hạp chạy về hương Cát Lợi, bị bắt sống."
+      ],
+      "source": "*Đại Việt sử ký toàn thư*, Bản kỷ, Kỷ nhà Đinh, năm Kỷ Mão [979].",
+      "inGame": "Ngã ba sông, chiều gió theo lượt và hai thuyền lương là chi tiết lối chơi. Lời nói riêng của các nhân vật là viết thêm."
+    },
+    {
+      "chapterId": "p3-ch03",
+      "title": "Bão ngoài cửa biển, áo long cổn",
+      "paragraphs": [
+        "Cũng năm 979, Ngô Nhật Khánh dẫn hơn nghìn chiến thuyền Chiêm Thành theo cửa Đại Ác, Tiểu Khang định đánh Hoa Lư; gặp bão, thuyền đắm, Khánh chết, chỉ thuyền vua Chiêm thoát được.",
+        "Năm Canh Thìn (980), nghe tin nhà Tống sắp đem quân sang, Đại tướng quân Phạm Cự Lạng cùng các tướng xin tôn Thập đạo tướng quân làm Thiên tử trước khi ra quân. Thái hậu lấy áo long cổn khoác cho Lê Hoàn. Lê Hoàn lên ngôi, đổi niên hiệu Thiên Phúc, giáng Đinh Toàn làm Vệ Vương."
+      ],
+      "source": "*Đại Việt sử ký toàn thư*, Bản kỷ, Kỷ nhà Đinh và Kỷ nhà Lê, các năm 979–980.",
+      "inGame": "Trận chặn cửa biển, các đảo đá và hai cơn bão nhỏ là diễn giải của game; sử chỉ chép bão đánh đắm thuyền Chiêm. Toàn thư chép năm 988 Thái sư Hồng Hiến mất; game cho ông theo đội tới hết trận phá Tống (Ch.7)."
+    },
+    {
+      "chapterId": "p3-ch04",
+      "title": "Cọc trên sông",
+      "paragraphs": [
+        "Năm Tân Tỵ (981), nhà Tống sai Hầu Nhân Bảo, Tôn Toàn Hưng, Lưu Trừng, Trần Khâm Tộ… chia đường thủy bộ sang đánh. Lê Đại Hành sai quân đóng cọc ngăn sông."
+      ],
+      "source": "*Đại Việt sử ký toàn thư*, Bản kỷ, Kỷ nhà Lê, năm Tân Tỵ [981].",
+      "inGame": "Toàn thư chép việc đóng cọc ở “Chi Lăng”; vị trí còn tranh luận. Game đặt bãi cọc ở Bạch Đằng. Mười lượt cầm chân và nhịp thủy triều là chi tiết lối chơi."
+    },
+    {
+      "chapterId": "p3-ch05",
+      "title": "Người trá hàng",
+      "paragraphs": [
+        "Hầu Nhân Bảo và Tôn Toàn Hưng đem quân Tống đến Lạng Sơn. Lê Đại Hành tự làm tướng đi chặn, sai quân sĩ trá hàng để dụ Nhân Bảo."
+      ],
+      "source": "*Đại Việt sử ký toàn thư*, Bản kỷ, Kỷ nhà Lê, năm Tân Tỵ [981].",
+      "inGame": "Toàn thư không chép người trá hàng là ai, nên người lính cầm thư là đơn vị không định danh. Ba trạm canh và Bản Đồ Hành Quân Tống là **hư cấu**."
+    },
+    {
+      "chapterId": "p3-ch06",
+      "title": "Chi Lăng",
+      "paragraphs": [
+        "Tin lời trá hàng, Hầu Nhân Bảo tiến vào và bị chém; quân Tống ở Lạng Sơn tan vỡ. Tôn Toàn Hưng về sau bị nhà Tống xử tội vì thua trận."
+      ],
+      "source": "*Đại Việt sử ký toàn thư*, Bản kỷ, Kỷ nhà Lê, năm Tân Tỵ [981].",
+      "inGame": "Đá lăn khóa đầu ải và phục binh trên sườn núi là diễn giải của game."
+    },
+    {
+      "chapterId": "p3-ch07",
+      "title": "Bạch Đằng và Tây Kết",
+      "paragraphs": [
+        "Trần Khâm Tộ đem quân đến Tây Kết, Lưu Trừng đem thủy quân đến sông Bạch Đằng. Thủy quân Tống thua; Khâm Tộ nghe tin thì rút, bị quân ta đuổi đánh, chết quá nửa. Tướng Quách Quân Biện, Triệu Phụng Huân bị bắt đưa về Hoa Lư. Về sau Lê Hoàn trả hai tướng này về Tống để giữ hòa hiếu."
+      ],
+      "source": "*Đại Việt sử ký toàn thư*, Bản kỷ, Kỷ nhà Lê, các năm 981–982.",
+      "inGame": "Nhịp thủy triều, số thuyền và việc gộp hai mặt trận vào một bản đồ là chi tiết lối chơi."
+    },
+    {
+      "chapterId": "p3-ch08",
+      "title": "Sứ bị giữ",
+      "paragraphs": [
+        "Năm Nhâm Ngọ (982), Lê Đại Hành sai Từ Mục và Ngô Tử Canh sang Chiêm Thành; vua Chiêm giữ sứ lại. Vua nổi giận, đóng chiến thuyền, sửa binh khí, tự làm tướng đi đánh."
+      ],
+      "source": "*Đại Việt sử ký toàn thư*, Bản kỷ, Kỷ nhà Lê, năm Nhâm Ngọ [982].",
+      "inGame": "Toàn thư không chép hai sứ giả thoát ra thế nào; cuộc vượt ngục, gậy tre và Quốc Thư là **hư cấu**."
+    },
+    {
+      "chapterId": "p3-ch09",
+      "title": "Hoành Sơn",
+      "paragraphs": [
+        "Đường bộ từ Đại Cồ Việt vào đất Chiêm phải vượt dãy Hoành Sơn, nơi về sau gọi là đèo Ngang."
+      ],
+      "source": "*Đại Việt sử ký toàn thư*, Bản kỷ, Kỷ nhà Lê, năm Nhâm Ngọ [982] (cuộc nam chinh).",
+      "inGame": "Toàn thư không chép đường quân đi; trận tượng binh Chiêm phục kích trên đèo là **hư cấu**."
+    },
+    {
+      "chapterId": "p3-ch10",
+      "title": "Đánh Chiêm Thành",
+      "paragraphs": [
+        "Quân Đại Cồ Việt chém vua Chiêm Bế Mi Thuế tại trận, bắt quân sĩ rất nhiều, san phẳng thành trì, phá hủy tông miếu, một năm thì về."
+      ],
+      "source": "*Đại Việt sử ký toàn thư*, Bản kỷ, Kỷ nhà Lê, năm Nhâm Ngọ [982].",
+      "inGame": "Ba cổng thành và việc phá cổng là chi tiết lối chơi. *Sơn Hà Lục* chép đủ việc thành trì và tông miếu Chiêm bị phá, không tô đẹp."
+    },
+    {
+      "chapterId": "p3-ch11",
+      "title": "Cử Long và người cấm quân trẻ",
+      "paragraphs": [
+        "Năm 1001, Lê Đại Hành thân chinh đánh Cử Long. Ông mất năm 1005. Lý Công Uẩn, sinh năm 974, làm quan dưới triều Tiền Lê, về sau là Điện tiền chỉ huy sứ; năm 1009 ông lên ngôi, mở nhà Lý."
+      ],
+      "source": "*Đại Việt sử ký toàn thư*, Bản kỷ, Kỷ nhà Lê, các năm 1001–1005; Kỷ nhà Lý (đoạn mở đầu về Lý Thái Tổ).",
+      "inGame": "Thủ lĩnh Cử Long không định danh. Việc Lý Công Uẩn theo Lê Hoàn đánh Cử Long là **suy diễn**."
+    }
+  ]
+}

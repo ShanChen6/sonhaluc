@@ -13,7 +13,7 @@ Tài liệu trong `docs/design/` là **nguồn gốc** của nội dung. Quy tr�
 | V | Hồ | 12 | 13 | 4 | 9 (4 / 3 / 2) |
 | VI | Hậu Lê | 12 | 8 | 5 | 15 (5 / 5 / 5) |
 | VII | Tây Sơn | 12 | 10 | 5 | 15 (5 / 5 / 5) |
-| Trục Quân sư | 7 phần | | 7 quân sư | 7 | 21 (7 / 7 / 7) |
+| Trục Quân sư | *(đã bỏ 05/12/2026)* | | | | |
 | **Tổng** | | **84** | | | **101** |
 
 Mỗi chương trong GDD đã có đủ 6 trường (Bối cảnh, Bản đồ & Cơ chế, Nhiệm vụ, Luồng sự kiện, Xoay tua & Tài nguyên, Ghi chú hội thoại). Phần còn thiếu để dựng được chương:
@@ -34,6 +34,19 @@ Mỗi chương trong GDD đã có đủ 6 trường (Bối cảnh, Bản đồ &
 | Gợi ý xoay tua & Tài nguyên | `deployment.hints`, `startingSupply` | |
 | Ghi chú hội thoại / Support | `dialogues` | Liên kết tới `SupportConversation` mở trong chương |
 
+## Hội thoại cốt truyện (trước và sau trận)
+
+Viết ở `docs/design/chapter-dialogues/part-<n>.md`, rồi chạy `pnpm story:build` để sinh `content/dialogues/story/part-<n>.json`. `pnpm content:check` báo lỗi nếu JSON chưa khớp với Markdown. Định dạng:
+
+```
+## <id cảnh> — <tiêu đề>                      id dạng p1-ch06-pre / p1-ch06-post; cảnh giữa trận p1-ch11-t1 (t + số lượt), gọi bằng hiệu ứng `scene` trong `events` của chương
+* **Bối cảnh:** <một câu>
+* **<Người nói>:** <lời thoại>
+* *(Ghi chú: <ghi chú lịch sử cho câu ngay trên>)*
+```
+
+*(Người nói `Quân sư` đã bỏ ngày 05/12/2026.)*
+
 ## Từ kịch bản Support sang JSON
 
 Kịch bản có cấu trúc đều, có thể **chuyển tự động** bằng script:
@@ -47,13 +60,18 @@ Kịch bản có cấu trúc đều, có thể **chuyển tự động** bằng 
 * **<Tên>:** <lời thoại>                             → lines[]
 ```
 
-Mục cuối file, `## Trục xuyên suốt: Quân sư ↔ Chủ tướng`, dùng `### Phần <số La Mã>: <triều đại>` thay cho giai đoạn; script gán các hội thoại này vào đúng `part` theo tiêu đề đó. Tên **Quân sư** trong lời thoại được thay bằng tên người chơi khi hiển thị.
+Mỗi phần mở bằng tiêu đề `## Phần <số La Mã>: <tên>`; script gán hội thoại vào đúng `part` theo tiêu đề đó (I đến VIII). Trục *Quân sư ↔ Chủ tướng* đã bỏ ngày 05/12/2026.
 
-Script `tools/parse-support.ts` (sẽ viết ở M3) sẽ:
-1. Đọc `docs/design/support-dialogues.md`.
-2. Ánh xạ tên nhân vật sang `UnitDef.id` qua bảng `content/units/aliases.json` (ví dụ “Nghĩa sĩ Lam Sơn” ở Phần VI hay “Thủy tướng ven sông” ở Phần I là đơn vị không định danh).
-3. Báo lỗi nếu người nói không thuộc cặp, hoặc `chapterRange` nằm ngoài 1–12.
-4. Ghi `content/dialogues/support/part-<n>.json`.
+`pnpm story:build` (`scripts/story.ts`, từ M3) làm việc này:
+1. Đọc `docs/design/support-dialogues.md`, gộp một cặp xuất hiện ở nhiều giai đoạn thành một `SupportPair`.
+2. Tên nhân vật đổi thành id bằng cách bỏ dấu (“Đinh Công Trứ” → `dinh-cong-tru`). Id cặp là hai id xếp theo bảng chữ cái, nối bằng `--`.
+3. Ghi `content/dialogues/support/part-<n>.json`. `pnpm content:check` báo lỗi nếu JSON chưa khớp kịch bản, bậc không theo thứ tự C → B → A, khoảng chương ngoài 1–12, hoặc cặp mở trước Chương 9 của Phần I trỏ tới đơn vị chưa có.
+
+Hội thoại xem được ở màn chuẩn bị trận hoặc màn tổng kết của chương `N` khi: là bậc kế tiếp của cặp, đủ điểm, và `N` nằm trong khoảng chương của hội thoại. Bỏ lỡ khoảng chương thì không xem lại được bậc đó.
+
+## Thư viện Sơn Hà Lục
+
+Viết ở `docs/design/library/part-<n>.md`, mỗi chương một trang `## <id chương> — <tiêu đề>` gồm các đoạn văn, dòng `* **Nguồn:**` và `* **Trong game:**` (nói rõ phần hư cấu). `pnpm story:build` sinh `content/library/part-<n>.json`; trang mở khi người chơi thắng chương đó. Lời văn là tóm tắt của dự án, không chép bản dịch.
 
 ## Quy tắc chỉnh sửa
 

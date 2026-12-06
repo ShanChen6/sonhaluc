@@ -1,0 +1,372 @@
+{
+  "id": "p7-ch01",
+  "part": 7,
+  "stage": 1,
+  "number": 1,
+  "title": "Biên Thùy Dậy Sóng (1377)",
+  "context": "Đầu năm 1377 vua Duệ Tông đánh Chiêm Thành, tử trận ở Đồ Bàn; tháng 6 quân Chiêm theo đà kéo ra cướp, vào tới kinh thành (Toàn thư). Trần Khát Chân là dòng dõi Trần Bình Trọng, ba đời làm thượng tướng quân; Toàn thư chưa chép ông trước năm 1389, nên việc ông giữ làng biên năm 1377 là suy diễn. Trận giữ ba làng là chi tiết của game.",
+  "seed": 7101,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "h": "hill",
+      "f": "forest",
+      "v": "village",
+      "=": "road",
+      "s": "swamp"
+    },
+    "rows": [
+      "ff....h......h.....fff",
+      "f...v.....f.....v....f",
+      "..........=...........",
+      "====================..",
+      "..f...h.....f....h....",
+      ".....f...hh.....f.....",
+      "..f.......f.....h...f.",
+      "......f.......f.......",
+      "ss...........s.....ss.",
+      "sss..s....ss....s..sss"
+    ]
+  },
+  "areas": {},
+  "turnLimit": 7,
+  "startingSupply": 60,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "tran-khat-chan",
+      "unitId": "tran-khat-chan",
+      "at": [
+        10,
+        3
+      ]
+    },
+    {
+      "id": "cq-1",
+      "unitId": "cam-quan-p7",
+      "at": [
+        5,
+        4
+      ]
+    },
+    {
+      "id": "cq-2",
+      "unitId": "cam-quan-p7",
+      "at": [
+        15,
+        4
+      ]
+    },
+    {
+      "id": "cung-1",
+      "unitId": "cung-thu-p7",
+      "at": [
+        9,
+        2
+      ]
+    },
+    {
+      "id": "cung-2",
+      "unitId": "cung-thu-p7",
+      "at": [
+        12,
+        2
+      ]
+    },
+    {
+      "id": "ky-1",
+      "unitId": "ky-binh-p7",
+      "at": [
+        11,
+        3
+      ]
+    },
+    {
+      "id": "dan-1",
+      "unitId": "dan-binh-p7",
+      "at": [
+        4,
+        2
+      ]
+    },
+    {
+      "id": "dan-2",
+      "unitId": "dan-binh-p7",
+      "at": [
+        16,
+        2
+      ]
+    },
+    {
+      "id": "lang-1",
+      "unitId": "lang-bien-p7",
+      "at": [
+        4,
+        1
+      ],
+      "tag": "lang"
+    },
+    {
+      "id": "lang-2",
+      "unitId": "lang-bien-p7",
+      "at": [
+        16,
+        1
+      ],
+      "tag": "lang"
+    },
+    {
+      "id": "lang-3",
+      "unitId": "lang-bien-p7",
+      "at": [
+        10,
+        0
+      ],
+      "tag": "lang"
+    }
+  ],
+  "enemies": [
+    {
+      "id": "lc-1",
+      "unitId": "linh-chiem-p7",
+      "at": [
+        3,
+        8
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "lc-2",
+      "unitId": "linh-chiem-p7",
+      "at": [
+        9,
+        9
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "lc-3",
+      "unitId": "linh-chiem-p7",
+      "at": [
+        17,
+        8
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "cc-1",
+      "unitId": "cung-chiem-p7",
+      "at": [
+        7,
+        8
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "cc-2",
+      "unitId": "cung-chiem-p7",
+      "at": [
+        15,
+        9
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "voi-1",
+      "unitId": "voi-chiem-p7",
+      "at": [
+        11,
+        8
+      ],
+      "behavior": "charge"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 3,
+      "units": [
+        {
+          "id": "lc-4",
+          "unitId": "linh-chiem-p7",
+          "at": [
+            1,
+            7
+          ],
+          "behavior": "raid"
+        },
+        {
+          "id": "lc-5",
+          "unitId": "linh-chiem-p7",
+          "at": [
+            20,
+            7
+          ],
+          "behavior": "raid"
+        },
+        {
+          "id": "cc-3",
+          "unitId": "cung-chiem-p7",
+          "at": [
+            12,
+            9
+          ],
+          "behavior": "in-range"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "units": [
+        {
+          "id": "tuong",
+          "unitId": "tuong-chiem-p7",
+          "at": [
+            10,
+            9
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "voi-2",
+          "unitId": "voi-chiem-p7",
+          "at": [
+            6,
+            9
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "lc-6",
+          "unitId": "linh-chiem-p7",
+          "at": [
+            18,
+            9
+          ],
+          "behavior": "raid"
+        },
+        {
+          "id": "lc-7",
+          "unitId": "linh-chiem-p7",
+          "at": [
+            2,
+            9
+          ],
+          "behavior": "raid"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "cuop",
+      "trigger": {
+        "turn": 3,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Toán quân Chiêm chia ra hai cánh, nhắm vào các làng."
+        }
+      ]
+    },
+    {
+      "id": "tuong",
+      "trigger": {
+        "turn": 5,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p7-ch01-voi"
+        }
+      ]
+    },
+    {
+      "id": "mat-lang",
+      "trigger": {
+        "counter": "down:lang",
+        "atLeast": 1
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Một làng đã bị đốt."
+        }
+      ]
+    }
+  ],
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Cầm cự hết lượt 7 trước toán quân Chiêm",
+      "condition": {
+        "type": "turn-reached",
+        "value": 8
+      }
+    },
+    "secondary": [
+      {
+        "id": "lang",
+        "text": "Bảo vệ an toàn cả 3 làng",
+        "condition": {
+          "type": "counter-at-most",
+          "counter": "down:lang",
+          "value": 0
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "chan",
+        "text": "Trần Khát Chân hạ ít nhất 2 địch",
+        "condition": {
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "tran-khat-chan"
+          ],
+          "value": 2
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không đơn vị nào gục",
+        "condition": {
+          "type": "no-unit-lost"
+        },
+        "reward": {
+          "items": {
+            "binh-phu": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Quân Chiêm kéo lên từ đầm lầy phía nam. Từ lượt 3 có toán chia đi đốt làng; lượt 5 tướng Chiêm và voi chiến tới.",
+    "Trần Khát Chân đánh xong mà còn đứng thì mọi địch đứng sát mục tiêu cũng mất 2 HP. Đứng dồn địch vào một chỗ rồi hãy đánh."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "tran-khat-chan"
+    ]
+  },
+  "dialogues": {
+    "pre": "p7-ch01-pre",
+    "post": "p7-ch01-post"
+  }
+}

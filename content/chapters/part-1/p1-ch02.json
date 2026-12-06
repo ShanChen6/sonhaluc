@@ -1,0 +1,394 @@
+{
+  "id": "p1-ch02",
+  "part": 1,
+  "stage": 1,
+  "number": 2,
+  "title": "Hào Kiệt Hội Tụ",
+  "context": "Năm 930 quân Nam Hán chiếm Giao Châu, bắt Khúc Thừa Mỹ. Ngô Quyền đi về phía nam theo Dương Đình Nghệ đang dựng quân ở Ái Châu. Dương Tam Kha và Đinh Công Trứ, người của Đình Nghệ, ra đón. Đường đi qua đèo có lính tuần Nam Hán (diễn biến trên đường là hư cấu).",
+  "seed": 932,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "=": "road",
+      "F": "fort",
+      "M": "mountain",
+      "X": "cliff",
+      "f": "forest",
+      "h": "hill"
+    },
+    "rows": [
+      "XXXXXXXXXhhFFFhX",
+      "XXXXXXXXh==FFF.X",
+      "XXXXXXXh=..hh..X",
+      "XXXXXMh=hXXXXMMX",
+      "XXXXMh=hXXXXMMMX",
+      "XXXf.=.MXXXMMMXX",
+      "XXh.=Fh.XXMMMXXX",
+      "Xh..=..hMMMMXXXX",
+      "Xf.=.hFMMXXXXXXX",
+      "...=..hXXXXXXXXX",
+      "f.=...f..XXXXXXX",
+      "..=......fXXXXXX"
+    ]
+  },
+  "areas": {
+    "tap-ket": {
+      "rect": [
+        11,
+        0,
+        13,
+        1
+      ]
+    },
+    "start": {
+      "rect": [
+        0,
+        9,
+        5,
+        11
+      ]
+    },
+    "tam-nhin-1": {
+      "rect": [
+        3,
+        6,
+        7,
+        9
+      ]
+    },
+    "tam-nhin-2": {
+      "rect": [
+        4,
+        3,
+        8,
+        6
+      ]
+    },
+    "tam-nhin-3": {
+      "rect": [
+        10,
+        0,
+        14,
+        3
+      ]
+    }
+  },
+  "turnLimit": 14,
+  "startingSupply": 40,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "ngo-quyen",
+      "unitId": "ngo-quyen",
+      "at": [
+        3,
+        11
+      ]
+    },
+    {
+      "id": "dinh-cong-tru",
+      "unitId": "dinh-cong-tru",
+      "at": [
+        2,
+        10
+      ]
+    },
+    {
+      "id": "duong-tam-kha",
+      "unitId": "duong-tam-kha",
+      "at": [
+        4,
+        11
+      ]
+    },
+    {
+      "id": "no-thu",
+      "unitId": "no-thu-ai-chau",
+      "at": [
+        0,
+        10
+      ]
+    },
+    {
+      "id": "nghia-binh-1",
+      "unitId": "nghia-binh-ai-chau",
+      "at": [
+        5,
+        10
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "gac-duoi-1",
+      "unitId": "linh-tuan-nam-han",
+      "at": [
+        6,
+        8
+      ],
+      "behavior": "guard-area",
+      "tag": "tuan",
+      "guardArea": "tam-nhin-1"
+    },
+    {
+      "id": "gac-duoi-2",
+      "unitId": "linh-tuan-nam-han",
+      "at": [
+        4,
+        7
+      ],
+      "behavior": "guard-area",
+      "tag": "tuan",
+      "guardArea": "tam-nhin-1"
+    },
+    {
+      "id": "cung-doc-1",
+      "unitId": "cung-tuan-nam-han",
+      "at": [
+        6,
+        9
+      ],
+      "behavior": "guard-area",
+      "tag": "tuan",
+      "guardArea": "tam-nhin-1"
+    },
+    {
+      "id": "gac-giua-1",
+      "unitId": "linh-tuan-nam-han",
+      "at": [
+        5,
+        6
+      ],
+      "behavior": "guard-area",
+      "tag": "tuan",
+      "guardArea": "tam-nhin-2"
+    },
+    {
+      "id": "cung-doc-2",
+      "unitId": "cung-tuan-nam-han",
+      "at": [
+        6,
+        4
+      ],
+      "behavior": "guard-area",
+      "tag": "tuan",
+      "guardArea": "tam-nhin-2"
+    },
+    {
+      "id": "gac-giua-2",
+      "unitId": "linh-tuan-nam-han",
+      "at": [
+        7,
+        5
+      ],
+      "behavior": "guard-area",
+      "tag": "tuan",
+      "guardArea": "tam-nhin-2"
+    },
+    {
+      "id": "dinh-1",
+      "unitId": "linh-tuan-nam-han",
+      "at": [
+        11,
+        1
+      ],
+      "behavior": "guard-area",
+      "guardArea": "tam-nhin-3",
+      "tag": "tuan"
+    },
+    {
+      "id": "dinh-cung",
+      "unitId": "cung-tuan-nam-han",
+      "at": [
+        12,
+        2
+      ],
+      "behavior": "guard-area",
+      "guardArea": "tam-nhin-3",
+      "tag": "tuan"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "bao-dong-1",
+      "trigger": {
+        "reached": "tam-nhin-1"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Lính tuần thấy bóng người: cả đồn báo động."
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "gac-duoi-1",
+            "gac-duoi-2",
+            "cung-doc-1"
+          ],
+          "behavior": "charge"
+        },
+        {
+          "type": "counter",
+          "name": "bao-dong",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "bao-dong-2",
+      "trigger": {
+        "reached": "tam-nhin-2"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Lính tuần thấy bóng người: cả đồn báo động."
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "gac-giua-1",
+            "cung-doc-2",
+            "gac-giua-2"
+          ],
+          "behavior": "charge"
+        },
+        {
+          "type": "counter",
+          "name": "bao-dong",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "bao-dong-3",
+      "trigger": {
+        "reached": "tam-nhin-3"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Lính tuần thấy bóng người: cả đồn báo động."
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "dinh-1",
+            "dinh-cung"
+          ],
+          "behavior": "charge"
+        },
+        {
+          "type": "counter",
+          "name": "bao-dong",
+          "add": 1
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "dan-1",
+      "tag": "dan",
+      "name": "Dân làng bị trói",
+      "at": [
+        1,
+        7
+      ]
+    },
+    {
+      "id": "dan-2",
+      "tag": "dan",
+      "name": "Dân làng bị trói",
+      "at": [
+        8,
+        1
+      ]
+    },
+    {
+      "id": "dan-3",
+      "tag": "dan",
+      "name": "Dân làng bị trói",
+      "at": [
+        14,
+        1
+      ]
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Đưa Ngô Quyền tới điểm tập kết phía nam (đỉnh đèo)",
+      "condition": {
+        "type": "reach-tile",
+        "unitId": "ngo-quyen",
+        "area": "tap-ket"
+      }
+    },
+    "secondary": [
+      {
+        "id": "dan",
+        "text": "Cứu 3 dân làng bị bắt giữ",
+        "condition": {
+          "type": "collect",
+          "itemTag": "dan",
+          "count": 3
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "cong-tru",
+        "text": "Ngô Quyền và Đinh Công Trứ đứng kề nhau khi hết lượt ít nhất 1 lượt",
+        "condition": {
+          "type": "adjacent-turns",
+          "a": "ngo-quyen",
+          "b": "dinh-cong-tru",
+          "turns": 1
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "an",
+        "text": "Không làm đồn nào báo động",
+        "condition": {
+          "type": "counter-at-most",
+          "counter": "bao-dong",
+          "value": 0
+        },
+        "reward": {
+          "weapons": [
+            "cung-go"
+          ]
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Ô viền là tầm nhìn của lính tuần: bước vào thì cả đồn đó kéo tới.",
+    "Lính tuần đứng yên giữ chỗ khi chưa báo động: có thể đi vòng hoặc đánh từ xa."
+  ],
+  "rewards": {
+    "materials": 1
+  },
+  "deployment": {
+    "forced": [
+      "ngo-quyen",
+      "duong-tam-kha",
+      "dinh-cong-tru"
+    ]
+  },
+  "dialogues": {
+    "pre": "p1-ch02-pre",
+    "post": "p1-ch02-post"
+  }
+}

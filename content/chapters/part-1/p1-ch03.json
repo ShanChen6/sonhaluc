@@ -1,0 +1,477 @@
+{
+  "id": "p1-ch03",
+  "part": 1,
+  "stage": 1,
+  "number": 3,
+  "title": "Giải Phóng Đại La (931)",
+  "context": "Năm 931 Dương Đình Nghệ đem quân đánh thành Đại La, thứ sử Nam Hán Lý Tiến bỏ chạy. Vua Nam Hán sai Trần Bảo sang cứu, Đình Nghệ đánh bại và giết Trần Bảo. Ngô Quyền là nha tướng dưới quyền Đình Nghệ.",
+  "seed": 933,
+  "map": {
+    "legend": {
+      "#": "rampart",
+      ".": "plain",
+      "=": "road",
+      "F": "fort",
+      "G": "gate",
+      "K": "gate-closed",
+      "P": "palace",
+      "f": "forest",
+      "h": "hill",
+      "w": "shallow-water"
+    },
+    "rows": [
+      "..f...wwwwwwwwwwww",
+      ".f...ww##G######ww",
+      "....ww#...F...#.ww",
+      "h...w#...===...#ww",
+      "h..ww#..=PPP=..#ww",
+      "...wKK===PPP===#ww",
+      "...ww#..=PPP=..#ww",
+      "f...w#...===...#ww",
+      "..f.ww#...F...#.ww",
+      ".....ww#######wwww",
+      "..F...wwwwwwwwwww.",
+      ".FFf......h....f.."
+    ]
+  },
+  "areas": {
+    "cong-tay": {
+      "tiles": [
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          5
+        ]
+      ]
+    },
+    "command": {
+      "rect": [
+        9,
+        4,
+        11,
+        6
+      ]
+    },
+    "thoat-bac": {
+      "rect": [
+        9,
+        0,
+        9,
+        0
+      ]
+    },
+    "walls": {
+      "tiles": [
+        [
+          7,
+          1
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          14,
+          1
+        ],
+        [
+          15,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          14,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          15,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          15,
+          4
+        ],
+        [
+          15,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          15,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          15,
+          7
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          14,
+          8
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          9
+        ],
+        [
+          11,
+          9
+        ],
+        [
+          12,
+          9
+        ],
+        [
+          13,
+          9
+        ]
+      ]
+    }
+  },
+  "turnLimit": 16,
+  "startingSupply": 70,
+  "startingMorale": 65,
+  "player": [
+    {
+      "id": "duong-dinh-nghe",
+      "unitId": "duong-dinh-nghe",
+      "at": [
+        1,
+        5
+      ]
+    },
+    {
+      "id": "ngo-quyen",
+      "unitId": "ngo-quyen",
+      "at": [
+        2,
+        5
+      ]
+    },
+    {
+      "id": "dinh-cong-tru",
+      "unitId": "dinh-cong-tru",
+      "at": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "duong-tam-kha",
+      "unitId": "duong-tam-kha",
+      "at": [
+        2,
+        6
+      ]
+    },
+    {
+      "id": "no-thu",
+      "unitId": "no-thu-ai-chau",
+      "at": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "nghia-binh-1",
+      "unitId": "nghia-binh-ai-chau",
+      "at": [
+        1,
+        7
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "thap-1",
+      "unitId": "thap-no",
+      "at": [
+        6,
+        2
+      ],
+      "behavior": "hold",
+      "tag": "thap"
+    },
+    {
+      "id": "thap-2",
+      "unitId": "thap-no",
+      "at": [
+        6,
+        8
+      ],
+      "behavior": "hold",
+      "tag": "thap"
+    },
+    {
+      "id": "thu-1",
+      "unitId": "linh-thu-thanh",
+      "at": [
+        7,
+        4
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "thu-2",
+      "unitId": "linh-thu-thanh",
+      "at": [
+        7,
+        6
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "thu-3",
+      "unitId": "linh-dao-don",
+      "at": [
+        10,
+        2
+      ],
+      "behavior": "guard-area",
+      "guardArea": "command"
+    },
+    {
+      "id": "thu-4",
+      "unitId": "linh-thu-thanh",
+      "at": [
+        10,
+        8
+      ],
+      "behavior": "guard-area",
+      "guardArea": "command"
+    },
+    {
+      "id": "cung-thanh",
+      "unitId": "cung-thu-don",
+      "at": [
+        12,
+        3
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "ly-tien",
+      "unitId": "ly-tien",
+      "at": [
+        10,
+        5
+      ],
+      "behavior": "hold",
+      "onZeroHp": "retreat"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "mo-cong",
+      "trigger": {
+        "counter": "down:thap",
+        "atLeast": 2
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Hai tháp canh đã hạ: cổng tây mở."
+        },
+        {
+          "type": "set-tiles",
+          "area": "cong-tay",
+          "terrain": "gate"
+        },
+        {
+          "type": "scene",
+          "id": "p1-ch03-cong"
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "ly-tien"
+          ],
+          "behavior": "flee",
+          "goalArea": "thoat-bac"
+        }
+      ]
+    },
+    {
+      "id": "tran-bao",
+      "trigger": {
+        "turn": 5,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Viện binh Nam Hán của Trần Bảo đổ bộ phía nam."
+        },
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "tran-bao",
+              "unitId": "tran-bao",
+              "at": [
+                10,
+                11
+              ],
+              "behavior": "charge",
+              "isBoss": true
+            },
+            {
+              "id": "vien-1",
+              "unitId": "linh-tuan-nam-han",
+              "at": [
+                9,
+                11
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "vien-2",
+              "unitId": "linh-tuan-nam-han",
+              "at": [
+                11,
+                11
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "vien-3",
+              "unitId": "cung-tuan-nam-han",
+              "at": [
+                12,
+                11
+              ],
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Hạ viện tướng Nam Hán Trần Bảo",
+      "condition": {
+        "type": "defeat-unit",
+        "unitId": "tran-bao"
+      }
+    },
+    "secondary": [
+      {
+        "id": "khong-mat",
+        "text": "Không để đơn vị nào gục",
+        "condition": {
+          "type": "no-unit-lost"
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "tam-kha-luy",
+        "text": "Dương Tam Kha đứng trên lũy thành ít nhất 2 lượt",
+        "condition": {
+          "type": "unit-action",
+          "unitId": "duong-tam-kha",
+          "action": "stand-on",
+          "area": "walls",
+          "turns": 2
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "nhanh",
+        "text": "Xong trong 10 lượt",
+        "condition": {
+          "type": "turns-at-most",
+          "value": 10
+        },
+        "reward": {
+          "weapons": [
+            "dao-phu"
+          ]
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Hạ hai tháp nỏ trên lũy tây thì cổng tây mở.",
+    "Dương Đình Nghệ là chủ tướng: ông gục thì thua. Người nhận EXP phụ nhận phần EXP của ông.",
+    "Lý Tiến bỏ chạy khi cổng mở; đánh ông tới 0 HP thì ông cũng tháo chạy (sử chép ông chạy thoát về Nam Hán)."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "duong-dinh-nghe",
+      "ngo-quyen",
+      "duong-tam-kha"
+    ]
+  },
+  "dialogues": {
+    "pre": "p1-ch03-pre",
+    "post": "p1-ch03-post"
+  }
+}

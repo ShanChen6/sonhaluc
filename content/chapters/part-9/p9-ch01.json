@@ -1,0 +1,307 @@
+{
+  "id": "p9-ch01",
+  "part": 9,
+  "stage": 1,
+  "number": 1,
+  "title": "Rời Đất Bắc Vào Nam (1625)",
+  "context": "Đào Duy Từ người Ngọc Sơn, Thanh Hoa, giỏi kinh sử, thiên văn; năm ấy thi hương bị quan Hiến ty gạt vì là con nhà phường chèo. Mùa đông năm 1625 ông một mình vào Nam, ở huyện Vũ Xương hơn một tháng, rồi vào Hoài Nhân chăn trâu cho một phú ông (Đại Nam thực lục, Tiền biên). Chuyến đi đêm qua trạm tuần và toán dân binh ven sông đi cùng ông là hư cấu.",
+  "seed": 9101,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "f": "forest",
+      "h": "hill",
+      "R": "river",
+      "F": "ferry",
+      "v": "village"
+    },
+    "rows": [
+      "ff...h....f.....h..fff",
+      "f..f....v.....f.....ff",
+      "..f..........f...f....",
+      "....f....f.........f..",
+      "RRRRRRRFRRRRFRRRRFRRRR",
+      "....f......f.....f....",
+      "..f....vv.....f.......",
+      ".f.........f......f...",
+      "...f..f.........f..f..",
+      "ff........f.....f...ff",
+      "fff..f.......f.....fff"
+    ]
+  },
+  "areas": {
+    "nam": {
+      "rect": [
+        0,
+        10,
+        21,
+        10
+      ]
+    },
+    "lang": {
+      "rect": [
+        6,
+        6,
+        8,
+        7
+      ]
+    },
+    "ben-tay": {
+      "rect": [
+        6,
+        3,
+        8,
+        5
+      ]
+    },
+    "ben-dong": {
+      "rect": [
+        16,
+        3,
+        18,
+        5
+      ]
+    },
+    "gac-tuan-1": {
+      "rect": [
+        5,
+        2,
+        9,
+        5
+      ]
+    },
+    "gac-tuan-2": {
+      "rect": [
+        5,
+        4,
+        9,
+        6
+      ]
+    },
+    "gac-tuan-3": {
+      "rect": [
+        15,
+        2,
+        19,
+        5
+      ]
+    },
+    "gac-tuan-4": {
+      "rect": [
+        15,
+        4,
+        19,
+        6
+      ]
+    }
+  },
+  "turnLimit": 10,
+  "startingSupply": 40,
+  "startingMorale": 55,
+  "player": [
+    {
+      "id": "dao-duy-tu",
+      "unitId": "dao-duy-tu",
+      "at": [
+        10,
+        0
+      ]
+    },
+    {
+      "id": "dan-1",
+      "unitId": "dan-binh-ven-song",
+      "at": [
+        9,
+        1
+      ]
+    },
+    {
+      "id": "dan-2",
+      "unitId": "dan-binh-ven-song",
+      "at": [
+        11,
+        1
+      ]
+    },
+    {
+      "id": "dan-3",
+      "unitId": "dan-binh-ven-song",
+      "at": [
+        12,
+        0
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "tuan-1",
+      "unitId": "tuan-trinh",
+      "at": [
+        7,
+        3
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-tuan-1",
+      "tag": "trinh"
+    },
+    {
+      "id": "tuan-2",
+      "unitId": "tuan-trinh",
+      "at": [
+        7,
+        5
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-tuan-2",
+      "tag": "trinh"
+    },
+    {
+      "id": "tuan-3",
+      "unitId": "tuan-trinh",
+      "at": [
+        17,
+        3
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-tuan-3",
+      "tag": "trinh"
+    },
+    {
+      "id": "tuan-4",
+      "unitId": "tuan-trinh",
+      "at": [
+        17,
+        5
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-tuan-4",
+      "tag": "trinh"
+    },
+    {
+      "id": "cuop-1",
+      "unitId": "cuop-song",
+      "at": [
+        5,
+        7
+      ],
+      "behavior": "charge",
+      "tag": "cuop"
+    },
+    {
+      "id": "cuop-2",
+      "unitId": "cuop-song",
+      "at": [
+        9,
+        8
+      ],
+      "behavior": "charge",
+      "tag": "cuop"
+    },
+    {
+      "id": "cuop-3",
+      "unitId": "cuop-song",
+      "at": [
+        6,
+        8
+      ],
+      "behavior": "charge",
+      "tag": "cuop"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "lang",
+      "trigger": {
+        "turn": 2,
+        "phase": "player"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p9-ch01-cuop"
+        }
+      ]
+    }
+  ],
+  "vision": 3,
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Đưa Đào Duy Từ qua sông, tới mép nam",
+      "condition": {
+        "type": "reach-tile",
+        "unitId": "dao-duy-tu",
+        "area": "nam"
+      }
+    },
+    "secondary": [
+      {
+        "id": "cuop",
+        "text": "Đuổi toán cướp ở làng ven sông (hạ cả 3)",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "down:cuop",
+          "value": 3
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "khong-danh",
+        "text": "Không đánh lính tuần nào",
+        "condition": {
+          "type": "counter-at-most",
+          "counter": "down:trinh",
+          "value": 0
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không ai gục, xong trong 8 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 8
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "binh-phu": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Đêm: chỉ thấy địch trong 3 ô. Hai bến đò có lính tuần: bước vào vùng canh là chúng đuổi theo. Bến giữa sông không ai canh nhưng phải đi vòng.",
+    "Toán cướp đang phá làng ven sông bờ nam. Đào Duy Từ gục là thua."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "dao-duy-tu"
+    ]
+  },
+  "dialogues": {
+    "pre": "p9-ch01-pre",
+    "post": "p9-ch01-post"
+  }
+}

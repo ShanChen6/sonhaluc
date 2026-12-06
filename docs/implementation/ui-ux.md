@@ -15,7 +15,7 @@ Giống Cờ Lau: `/` là trang giới thiệu, `/game` là màn chơi một tra
             TITLE ── Tiếp tục ──────────────────────────┐
               │  └─ Cài đặt, Thư viện Sơn Hà Lục          │
               ▼ Chơi mới                                  │
-            NAME_AVATAR (đặt tên quân sư, chỉ Phần I)     │
+            NAME (tên người chơi cho bản lưu)            │
               ▼                                           ▼
             PART_SELECT (chọn phần đã mở) ──► CHAPTER_MAP (12 chương của phần)
                                                   │
@@ -77,11 +77,11 @@ Quy tắc:
 - **Dự báo giao tranh (`FORECAST`):** hai cột ta và địch, gồm HP trước và sau, sát thương, Hit, Crit, số đòn (×2 khi đánh hai lần), Độ bền vũ khí và hệ số khắc chế (mũi tên lên hoặc xuống). Ghi rõ cả hiệu ứng địa hình, thủy triều và Sĩ khí.
 - **Môi trường báo trước:** đầu mỗi lượt, một dải thông báo ngắn nói thay đổi môi trường (ví dụ “Nước rút: cọc ngầm lộ ra”). Lịch triều và gió hiện ở góc HUD, kèm số lượt còn lại đến lần đổi tiếp.
 - **Lượt địch:** có nút tua nhanh (×2, ×4) và nút bỏ qua hoạt cảnh. Camera tự theo đơn vị địch đang đi.
-- **Quân sư và chủ tướng** có dấu riêng trên bàn cờ, vì họ gục là thua.
+- **Nhân vật chính và người cần bảo vệ** có dấu riêng trên bàn cờ, vì họ gục là thua.
 
 ## 3. Hội thoại
 
-- Hộp thoại ở cạnh dưới màn hình, có chân dung và tên người nói. Tên **Quân sư** được thay bằng tên người chơi.
+- Hộp thoại ở cạnh dưới màn hình, có chân dung và tên người nói.
 - **Điều khiển:**
   - Chạm hoặc nhấn phím để hiện hết câu đang chạy; chạm lần nữa để sang câu tiếp.
   - Có các nút Tự chạy, Lịch sử (xem lại câu đã qua) và Bỏ qua. Bỏ qua phải hỏi xác nhận nếu là lần đầu xem.
@@ -91,7 +91,7 @@ Quy tắc:
 ## 4. Prep Phase
 
 - Danh sách nhân vật có lọc theo Archetype. Nhân vật cùng `rotationGroup` được gom lại để dễ xoay tua.
-- Chủ tướng, quân sư và các đơn vị bắt buộc của chương có dấu khóa, không bỏ ra được.
+- Nhân vật chính và các đơn vị bắt buộc của chương có dấu khóa, không bỏ ra được.
 - Hiện số Lương thảo khởi đầu và mức tiêu hao dự kiến theo số đơn vị triển khai.
 - Xem trước bản đồ, vị trí địch đã biết và các ô triển khai.
 

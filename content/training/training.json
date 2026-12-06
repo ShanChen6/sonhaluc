@@ -1,0 +1,373 @@
+{
+  "$comment": "Diễn võ trường (thao luyện, hư cấu). Số tạm. `levelDelta`: cấp quân diễn võ so với cấp trung bình nhân vật chủ chốt; `extra`: số quân hơn số người xuất trận; tiền giảm `falloffPercent`% mỗi lần đánh lại cùng mức trong cùng chặng (chặng = số chương đã thắng), không thấp hơn `floorPercent`%; vật liệu rèn chỉ lần đầu mỗi chặng.",
+  "turnLimit": 8,
+  "maxDeploy": 6,
+  "minTeam": 3,
+  "falloffPercent": 25,
+  "floorPercent": 25,
+  "tiers": {
+    "easy": {
+      "name": "Dễ",
+      "levelDelta": -1,
+      "extra": 0,
+      "money": 150,
+      "materials": 0
+    },
+    "normal": {
+      "name": "Vừa",
+      "levelDelta": 0,
+      "extra": 1,
+      "money": 250,
+      "materials": 1
+    },
+    "hard": {
+      "name": "Khó",
+      "levelDelta": 1,
+      "extra": 2,
+      "money": 400,
+      "materials": 2
+    }
+  },
+  "enemies": [
+    "dien-vo-giao",
+    "dien-vo-kiem",
+    "dien-vo-riu",
+    "dien-vo-cung",
+    "dien-vo-ky"
+  ],
+  "maps": [
+    {
+      "name": "Bãi tập đồng bằng",
+      "rows": [
+        "..F.....=.....",
+        ".FF.....=..HH.",
+        "........=..H..",
+        "...HH...=.....",
+        "V..H....===...",
+        "V.......=.....",
+        "...FF...=..FF.",
+        "....F...=..F..",
+        ".HH.....=..V..",
+        ".H......=....."
+      ],
+      "legend": {
+        ".": "plain",
+        "=": "road",
+        "F": "forest",
+        "H": "hill",
+        "M": "mountain",
+        "~": "shallow-water",
+        "V": "village",
+        "S": "swamp",
+        "B": "bridge",
+        "r": "reeds"
+      },
+      "playerStart": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "enemyStart": [
+        [
+          12,
+          4
+        ],
+        [
+          13,
+          3
+        ],
+        [
+          13,
+          5
+        ],
+        [
+          12,
+          2
+        ],
+        [
+          12,
+          6
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          13,
+          7
+        ],
+        [
+          11,
+          3
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          12,
+          8
+        ],
+        [
+          13,
+          8
+        ],
+        [
+          11,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "Trường bắn bờ sông",
+      "rows": [
+        "....F..~~...F.",
+        "..FFF..~~.....",
+        "......~~......",
+        ".H....B~..HH..",
+        ".H...=B=====..",
+        "....~~~...H...",
+        "...~~...rr..V.",
+        "...~~...rr....",
+        "F..~~.......F.",
+        "...~~...HH..F."
+      ],
+      "legend": {
+        ".": "plain",
+        "=": "road",
+        "F": "forest",
+        "H": "hill",
+        "M": "mountain",
+        "~": "shallow-water",
+        "V": "village",
+        "S": "swamp",
+        "B": "bridge",
+        "r": "reeds"
+      },
+      "playerStart": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "enemyStart": [
+        [
+          12,
+          4
+        ],
+        [
+          13,
+          3
+        ],
+        [
+          13,
+          5
+        ],
+        [
+          12,
+          2
+        ],
+        [
+          12,
+          6
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          13,
+          7
+        ],
+        [
+          11,
+          3
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          12,
+          8
+        ],
+        [
+          13,
+          8
+        ],
+        [
+          11,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "Thao trường chân núi",
+      "rows": [
+        "MM..HH....FF..",
+        "M...H.....F...",
+        "..........==..",
+        "..FF..MM..=...",
+        "..F...MM..=.V.",
+        "......M...=...",
+        ".HH.......=...",
+        ".H...FF...==..",
+        "....FF........",
+        "SS..........HM"
+      ],
+      "legend": {
+        ".": "plain",
+        "=": "road",
+        "F": "forest",
+        "H": "hill",
+        "M": "mountain",
+        "~": "shallow-water",
+        "V": "village",
+        "S": "swamp",
+        "B": "bridge",
+        "r": "reeds"
+      },
+      "playerStart": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "enemyStart": [
+        [
+          12,
+          4
+        ],
+        [
+          13,
+          3
+        ],
+        [
+          13,
+          5
+        ],
+        [
+          12,
+          2
+        ],
+        [
+          12,
+          6
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          13,
+          7
+        ],
+        [
+          11,
+          3
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          12,
+          8
+        ],
+        [
+          13,
+          8
+        ],
+        [
+          11,
+          1
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,382 @@
+{
+  "id": "p6-ch01",
+  "part": 6,
+  "stage": 1,
+  "number": 1,
+  "title": "Trấn Thủ Biên Ải (1257)",
+  "context": "Tháng 9 năm 1257 nhà Trần xuống chiếu cho các tướng đem quân giữ biên giới theo sự tiết chế của Trần Quốc Tuấn (Toàn thư). Tháng 12 Ngột Lương Hợp Thai sang đánh. Trận giữ chốt, các toán kỵ xạ và chốt gác là chi tiết của game.",
+  "seed": 6101,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "h": "hill",
+      "M": "mountain",
+      "f": "forest",
+      "=": "road",
+      "v": "village"
+    },
+    "rows": [
+      "..h.....hh......h.....",
+      "...........h..........",
+      "h.....h........h.....h",
+      "MMMM..MMMMMM..MMMMM..M",
+      "MMM...fMMMMf...fMMf..M",
+      "ff..fff..ff..fff..ff..",
+      "..f.....f.....f.....f.",
+      "....=========......f..",
+      ".f..=..v...=...v..=...",
+      "ff..=......=......=.ff"
+    ]
+  },
+  "areas": {
+    "ai": {
+      "rect": [
+        0,
+        0,
+        21,
+        2
+      ]
+    }
+  },
+  "turnLimit": 7,
+  "startingSupply": 60,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "tran-hung-dao",
+      "unitId": "tran-hung-dao",
+      "at": [
+        11,
+        7
+      ]
+    },
+    {
+      "id": "cq-1",
+      "unitId": "cam-quan-tran",
+      "at": [
+        4,
+        6
+      ]
+    },
+    {
+      "id": "cq-2",
+      "unitId": "cam-quan-tran",
+      "at": [
+        13,
+        6
+      ]
+    },
+    {
+      "id": "cq-3",
+      "unitId": "cam-quan-tran",
+      "at": [
+        19,
+        6
+      ]
+    },
+    {
+      "id": "cung-1",
+      "unitId": "cung-thu-tran",
+      "at": [
+        10,
+        6
+      ]
+    },
+    {
+      "id": "cung-2",
+      "unitId": "cung-thu-tran",
+      "at": [
+        16,
+        7
+      ]
+    },
+    {
+      "id": "ky-1",
+      "unitId": "ky-binh-tran",
+      "at": [
+        7,
+        8
+      ]
+    },
+    {
+      "id": "chot-1",
+      "unitId": "chot-gac-bien",
+      "at": [
+        4,
+        4
+      ],
+      "tag": "chot"
+    },
+    {
+      "id": "chot-2",
+      "unitId": "chot-gac-bien",
+      "at": [
+        13,
+        4
+      ],
+      "tag": "chot"
+    },
+    {
+      "id": "chot-3",
+      "unitId": "chot-gac-bien",
+      "at": [
+        20,
+        4
+      ],
+      "tag": "chot"
+    }
+  ],
+  "enemies": [
+    {
+      "id": "xa-1",
+      "unitId": "ky-xa-mong",
+      "at": [
+        4,
+        1
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "xa-2",
+      "unitId": "ky-xa-mong",
+      "at": [
+        12,
+        1
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "xa-3",
+      "unitId": "ky-xa-mong",
+      "at": [
+        19,
+        1
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "kb-1",
+      "unitId": "ky-binh-mong",
+      "at": [
+        5,
+        0
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "kb-2",
+      "unitId": "ky-binh-mong",
+      "at": [
+        13,
+        0
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "kb-3",
+      "unitId": "ky-binh-mong",
+      "at": [
+        20,
+        0
+      ],
+      "behavior": "charge"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 3,
+      "units": [
+        {
+          "id": "xa-4",
+          "unitId": "ky-xa-mong",
+          "at": [
+            3,
+            0
+          ],
+          "behavior": "in-range"
+        },
+        {
+          "id": "kb-4",
+          "unitId": "ky-binh-mong",
+          "at": [
+            12,
+            0
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "bb-1",
+          "unitId": "bo-binh-mong",
+          "at": [
+            19,
+            0
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "bb-2",
+          "unitId": "bo-binh-mong",
+          "at": [
+            6,
+            1
+          ],
+          "behavior": "charge"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "units": [
+        {
+          "id": "tien-phong",
+          "unitId": "tuong-tien-phong-mong",
+          "at": [
+            12,
+            0
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "xa-5",
+          "unitId": "ky-xa-mong",
+          "at": [
+            4,
+            0
+          ],
+          "behavior": "in-range"
+        },
+        {
+          "id": "xa-6",
+          "unitId": "ky-xa-mong",
+          "at": [
+            20,
+            0
+          ],
+          "behavior": "in-range"
+        },
+        {
+          "id": "kb-5",
+          "unitId": "ky-binh-mong",
+          "at": [
+            13,
+            1
+          ],
+          "behavior": "charge"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "dot-hai",
+      "trigger": {
+        "turn": 3,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Thêm một toán kỵ Mông Cổ vượt núi. Rừng làm ngựa chậm hẳn: giữ quân trong rừng sau các chốt."
+        }
+      ]
+    },
+    {
+      "id": "tien-phong",
+      "trigger": {
+        "turn": 5,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p6-ch01-tien-phong"
+        }
+      ]
+    },
+    {
+      "id": "mat-chot",
+      "trigger": {
+        "counter": "down:chot",
+        "atLeast": 1
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Một chốt gác biên giới đã mất."
+        }
+      ]
+    }
+  ],
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Cầm cự hết lượt 7 trước đội trinh sát Mông Cổ",
+      "condition": {
+        "type": "turn-reached",
+        "value": 8
+      }
+    },
+    "secondary": [
+      {
+        "id": "chot",
+        "text": "Giữ nguyên vẹn cả 3 chốt gác biên giới",
+        "condition": {
+          "type": "counter-at-most",
+          "counter": "down:chot",
+          "value": 0
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "dao",
+        "text": "Trần Hưng Đạo hạ ít nhất 2 địch",
+        "condition": {
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "tran-hung-dao"
+          ],
+          "value": 2
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không đơn vị nào gục",
+        "condition": {
+          "type": "no-unit-lost"
+        },
+        "reward": {
+          "items": {
+            "binh-phu": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Kỵ xạ Mông Cổ bắn từ xa 2 ô. Rừng làm ngựa đi rất chậm: đứng trong rừng thì kỵ binh khó áp sát.",
+    "Ba chốt gác ở ba khe núi. Lượt 3 và lượt 5 có thêm quân; lượt 5 tướng tiên phong Mông Cổ tới."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "tran-hung-dao"
+    ]
+  },
+  "dialogues": {
+    "pre": "p6-ch01-pre",
+    "post": "p6-ch01-post"
+  }
+}

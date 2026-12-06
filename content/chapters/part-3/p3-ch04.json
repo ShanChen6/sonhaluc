@@ -1,0 +1,392 @@
+{
+  "id": "p3-ch04",
+  "part": 3,
+  "stage": 2,
+  "number": 4,
+  "title": "Đóng Cọc Bạch Đằng (981)",
+  "context": "Năm 981 nhà Tống sai Hầu Nhân Bảo, Tôn Toàn Hưng, Lưu Trừng… chia đường thủy bộ sang đánh. Lê Đại Hành sai quân đóng cọc ngăn sông. Toàn thư chép \"sông Chi Lăng\", vị trí còn tranh luận; game đặt ở Bạch Đằng.",
+  "seed": 2304,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "=": "road",
+      "h": "hill",
+      "f": "forest",
+      "v": "village",
+      "R": "river",
+      "S": "stake-field",
+      "T": "tidal-flat"
+    },
+    "rows": [
+      "..h..f...v....f..hh...",
+      "f.....==========......",
+      "..v..==.....h...f..v..",
+      "TTTTTTTTTTTTTTTTTTTTTT",
+      "RRRRRRRRSSSRRRRRRRRRRR",
+      "RRRRRRRRSSSRRRRRRRRRRR",
+      "RRRRRRRRSSSRRRRRRRRRRR",
+      "TTTTTTTTTTTTTTTTTTTTTT",
+      "..f..h....v.....f..h..",
+      "h....f..hh.....v....f."
+    ],
+    "environment": {
+      "kind": "tide",
+      "pattern": [
+        "high",
+        "high",
+        "high",
+        "low",
+        "low",
+        "low"
+      ],
+      "startTurn": 1,
+      "overrides": {
+        "stake-field": {
+          "high": "stake-hidden",
+          "low": "stake-revealed"
+        },
+        "tidal-flat": {
+          "high": "shallow-water",
+          "low": "mudflat"
+        }
+      },
+      "trapTile": "stake-field",
+      "trapMoveTypes": [
+        "boat-heavy"
+      ],
+      "trapDamagePct": 40
+    }
+  },
+  "areas": {},
+  "turnLimit": 10,
+  "startingSupply": 60,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "le-hoan",
+      "unitId": "le-hoan-p3",
+      "at": [
+        3,
+        2
+      ]
+    },
+    {
+      "id": "pham-cu-lang",
+      "unitId": "pham-cu-lang",
+      "at": [
+        4,
+        2
+      ]
+    },
+    {
+      "id": "duong-van-nga",
+      "unitId": "duong-van-nga",
+      "at": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "hong-hien",
+      "unitId": "hong-hien",
+      "at": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "td-cung-1",
+      "unitId": "quan-thap-dao-cung",
+      "at": [
+        5,
+        2
+      ]
+    },
+    {
+      "id": "td-cung-2",
+      "unitId": "quan-thap-dao-cung",
+      "at": [
+        5,
+        8
+      ]
+    },
+    {
+      "id": "td-bo-1",
+      "unitId": "quan-thap-dao-bo",
+      "at": [
+        4,
+        8
+      ]
+    },
+    {
+      "id": "thuy-1",
+      "unitId": "thuy-quan-dai-co-viet",
+      "at": [
+        4,
+        4
+      ],
+      "tag": "thuyen-ta"
+    },
+    {
+      "id": "thuy-2",
+      "unitId": "thuy-quan-dai-co-viet",
+      "at": [
+        4,
+        5
+      ],
+      "tag": "thuyen-ta"
+    },
+    {
+      "id": "thuy-3",
+      "unitId": "thuy-quan-dai-co-viet",
+      "at": [
+        4,
+        6
+      ],
+      "tag": "thuyen-ta"
+    },
+    {
+      "id": "coc-1",
+      "unitId": "coc-song",
+      "at": [
+        11,
+        4
+      ],
+      "moveType": "amphibious",
+      "tag": "coc"
+    },
+    {
+      "id": "coc-2",
+      "unitId": "coc-song",
+      "at": [
+        11,
+        6
+      ],
+      "moveType": "amphibious",
+      "tag": "coc"
+    },
+    {
+      "id": "coc-3",
+      "unitId": "coc-song",
+      "at": [
+        7,
+        5
+      ],
+      "moveType": "amphibious",
+      "tag": "coc"
+    }
+  ],
+  "enemies": [
+    {
+      "id": "luu-trung",
+      "unitId": "luu-trung",
+      "at": [
+        20,
+        5
+      ],
+      "behavior": "hold",
+      "isBoss": true,
+      "onZeroHp": "retreat"
+    },
+    {
+      "id": "lau-1",
+      "unitId": "lau-thuyen-tong",
+      "at": [
+        17,
+        4
+      ],
+      "behavior": "charge",
+      "tag": "thuyen-tong"
+    },
+    {
+      "id": "lau-2",
+      "unitId": "lau-thuyen-tong",
+      "at": [
+        17,
+        6
+      ],
+      "behavior": "charge",
+      "tag": "thuyen-tong"
+    },
+    {
+      "id": "nhe-1",
+      "unitId": "thuyen-nhe-tong",
+      "at": [
+        15,
+        5
+      ],
+      "behavior": "charge",
+      "tag": "thuyen-tong"
+    },
+    {
+      "id": "nhe-2",
+      "unitId": "thuyen-nhe-tong",
+      "at": [
+        19,
+        4
+      ],
+      "behavior": "charge",
+      "tag": "thuyen-tong"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 3,
+      "units": [
+        {
+          "id": "nhe-3",
+          "unitId": "thuyen-nhe-tong",
+          "at": [
+            21,
+            4
+          ],
+          "behavior": "charge",
+          "tag": "thuyen-tong"
+        },
+        {
+          "id": "lau-3",
+          "unitId": "lau-thuyen-tong",
+          "at": [
+            21,
+            6
+          ],
+          "behavior": "charge",
+          "tag": "thuyen-tong"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "units": [
+        {
+          "id": "nhe-4",
+          "unitId": "thuyen-nhe-tong",
+          "at": [
+            21,
+            5
+          ],
+          "behavior": "charge",
+          "tag": "thuyen-tong"
+        },
+        {
+          "id": "lau-4",
+          "unitId": "lau-thuyen-tong",
+          "at": [
+            21,
+            4
+          ],
+          "behavior": "charge",
+          "tag": "thuyen-tong"
+        },
+        {
+          "id": "nhe-5",
+          "unitId": "thuyen-nhe-tong",
+          "at": [
+            21,
+            6
+          ],
+          "behavior": "charge",
+          "tag": "thuyen-tong"
+        }
+      ]
+    }
+  ],
+  "events": [],
+  "fire": {
+    "damage": 8,
+    "winds": [
+      "e",
+      "e",
+      "w",
+      "w",
+      "e",
+      "s",
+      "e",
+      "e",
+      "w",
+      "e"
+    ]
+  },
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Cầm chân thủy quân Lưu Trừng hết 10 lượt",
+      "condition": {
+        "type": "turn-reached",
+        "value": 11
+      }
+    },
+    "secondary": [
+      {
+        "id": "coc",
+        "text": "Không để hàng cọc nào bị phá",
+        "condition": {
+          "type": "counter-at-most",
+          "counter": "down:coc",
+          "value": 0
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "mac-coc",
+        "text": "Dụ ít nhất 2 thuyền Tống mắc cọc khi nước rút",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "stake-trap",
+          "value": 2
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "hoa-cong",
+        "text": "Đốt ít nhất 3 thuyền bằng một đợt Hỏa công, không mất thuyền nào của ta",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "counter-at-least",
+              "counter": "fire-max",
+              "value": 3
+            },
+            {
+              "type": "counter-at-most",
+              "counter": "down:thuyen-ta",
+              "value": 0
+            }
+          ]
+        },
+        "reward": {
+          "weapons": [
+            "thuyen-chi-huy"
+          ]
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Nước lên ba lượt rồi rút ba lượt. Khi nước rút, lâu thuyền mắc cọc giữa sông.",
+    "Ba hàng cọc là công trình của ta: thuyền Tống nhắm vào đó.",
+    "Cung thủ dùng \"Hỏa công\" khi thuyền Tống dồn hàng xuôi gió."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "le-hoan"
+    ]
+  },
+  "dialogues": {
+    "pre": "p3-ch04-pre",
+    "post": "p3-ch04-post"
+  }
+}

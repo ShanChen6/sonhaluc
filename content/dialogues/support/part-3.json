@@ -1,0 +1,433 @@
+{
+  "$comment": "Sinh từ docs/design/support-dialogues.md bằng pnpm story:build. Không sửa tay.",
+  "part": 3,
+  "pairs": [
+    {
+      "id": "le-hoan--pham-cu-lang",
+      "units": [
+        "le-hoan",
+        "pham-cu-lang"
+      ],
+      "names": [
+        "Lê Hoàn",
+        "Phạm Cự Lạng"
+      ],
+      "axis": "Trục nghĩa lớn – danh phận & giữ vững cửa ngõ",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            3,
+            4
+          ],
+          "title": "Trước cửa nội phủ",
+          "setting": "Năm 980, sau khi Phạm Cự Lạng cùng các tướng mặc áo trận vào nội phủ xin tôn Thập đạo tướng quân lên ngôi.",
+          "lines": [
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Khanh không sợ người đời gọi ta là kẻ cướp ngôi, gọi khanh là kẻ tiếp tay sao?"
+            },
+            {
+              "speaker": "Phạm Cự Lạng",
+              "text": "Chúa thượng còn nhỏ. Chúng thần liều chết đánh giặc, may có chút công, ai biết cho?",
+              "note": "ý câu này theo lời Phạm Cự Lạng được Toàn thư chép năm 980."
+            },
+            {
+              "speaker": "Phạm Cự Lạng",
+              "text": "Giặc sắp vào cõi. Quân cần biết mình đánh vì ai."
+            },
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Thái hậu đã khoác áo cho ta. Từ hôm nay, mọi lời gièm pha đều đổ lên đầu ta, không phải khanh."
+            },
+            {
+              "speaker": "Phạm Cự Lạng",
+              "text": "Thần không cần ai che. Thần chỉ cần ngài thắng."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            6,
+            6
+          ],
+          "title": "Sau ải Chi Lăng",
+          "setting": "Năm 981, sau khi Hầu Nhân Bảo bị chém, trước khi quân ta xuống Bạch Đằng.",
+          "lines": [
+            {
+              "speaker": "Phạm Cự Lạng",
+              "text": "Kế trá hàng thắng gọn. Nhưng người lính mang thư hàng suýt chết dưới giáo giặc."
+            },
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Ta biết. Tên người ấy phải được ghi trong sổ công."
+            },
+            {
+              "speaker": "Phạm Cự Lạng",
+              "text": "Bệ hạ nhớ cả lính thường."
+            },
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Ta từng là đứa trẻ mồ côi. Không ai sinh ra đã là tướng."
+            },
+            {
+              "speaker": "Phạm Cự Lạng",
+              "text": "Vậy cửa ngõ phía Bạch Đằng, xin để thần giữ."
+            }
+          ]
+        },
+        {
+          "rank": "A",
+          "chapterRange": [
+            7,
+            7
+          ],
+          "title": "Khúc ca giữ bờ cõi Đại Cồ Việt",
+          "setting": "Trên bờ sông sau khi Trần Khâm Tộ rút chạy, Quách Quân Biện và Triệu Phụng Huân bị giải về Hoa Lư.",
+          "lines": [
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Giữ được nước đã khó, giữ cho nước mãi yên còn khó hơn."
+            },
+            {
+              "speaker": "Phạm Cự Lạng",
+              "text": "Hôm nay ta giữ cửa ngõ, ngày mai con cháu sẽ tiếp bước."
+            },
+            {
+              "speaker": "Phạm Cự Lạng",
+              "text": "Năm xưa thần xin tôn ngài lên ngôi. Hôm nay thần không hối hận."
+            },
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Cùng nhau giữ lời thề ấy, Phạm Cự Lạng. Đại Cồ Việt sẽ không khuất phục."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "duong-van-nga--le-hoan",
+      "units": [
+        "le-hoan",
+        "duong-van-nga"
+      ],
+      "names": [
+        "Lê Hoàn",
+        "Dương Vân Nga"
+      ],
+      "axis": "Trục thái hậu & phó vương – giữ ngôi, giữ nước",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            1,
+            2
+          ],
+          "title": "Mẹ của vua nhỏ",
+          "setting": "Năm 979, trong cung Hoa Lư, khi quân Nguyễn Bặc, Đinh Điền đang kéo về.",
+          "lines": [
+            {
+              "speaker": "Dương Vân Nga",
+              "text": "Họ là bề tôi cũ của tiên đế. Họ nói đánh khanh là để giữ ngôi cho con ta."
+            },
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Thần biết. Thần cũng nói giữ ngôi cho Vệ Vương. Thái hậu tin bên nào?",
+              "note": "Toàn thư chép Thái hậu lo sợ hỏi kế, Lê Hoàn đáp sẽ đảm đương. Tên Dương Vân Nga theo truyền thống dân gian; Toàn thư gọi Dương Thị."
+            },
+            {
+              "speaker": "Dương Vân Nga",
+              "text": "Ta tin bên nào giữ được kinh thành qua đêm nay."
+            },
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Vậy xin Thái hậu cho thần đêm nay."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            3,
+            3
+          ],
+          "title": "Áo long cổn",
+          "setting": "Năm 980, sau khi Thái hậu khoác áo long cổn cho Lê Hoàn.",
+          "lines": [
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Thái hậu trao áo cho thần trước mặt cả quân. Người đời sẽ nói gì về Thái hậu?"
+            },
+            {
+              "speaker": "Dương Vân Nga",
+              "text": "Người đời sẽ nói. Ta không trao áo cho người đời. Ta trao cho người đem quân ra chặn giặc Tống.",
+              "note": "Toàn thư chép Thái hậu thấy mọi người vui lòng bèn lấy áo long cổn khoác cho Lê Hoàn. Về sau bà được lập làm Đại Thắng Minh hoàng hậu."
+            },
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Thần xin hứa: Vệ Vương được đối đãi tử tế."
+            },
+            {
+              "speaker": "Dương Vân Nga",
+              "text": "Lời hứa ấy, ta sẽ nhớ thay con ta."
+            }
+          ]
+        },
+        {
+          "rank": "A",
+          "chapterRange": [
+            9,
+            10
+          ],
+          "title": "Đường về nam",
+          "setting": "Năm 982, trên đường nam chinh.",
+          "lines": [
+            {
+              "speaker": "Dương Vân Nga",
+              "text": "Hai đời chồng, hai đời đánh giặc. Ta đã thấy Hoa Lư dựng lên từ đá."
+            },
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Và thấy nó suýt sụp trong một đêm."
+            },
+            {
+              "speaker": "Dương Vân Nga",
+              "text": "Thế nên ta không trao nó cho người chỉ biết thắng trận. Ta trao cho người biết giữ.",
+              "note": "Dương Thị là hoàng hậu của Đinh Tiên Hoàng, rồi được Lê Hoàn lập làm hoàng hậu (Toàn thư). Việc bà theo quân là chi tiết lối chơi."
+            },
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Thần sẽ giữ. Đánh xong Chiêm thì về giữ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hong-hien--le-hoan",
+      "units": [
+        "le-hoan",
+        "hong-hien"
+      ],
+      "names": [
+        "Lê Hoàn",
+        "Hồng Hiến"
+      ],
+      "axis": "Trục quân sư & chủ tướng – mưu nước, lòng người",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            1,
+            1
+          ],
+          "title": "Người phương Bắc",
+          "setting": "Năm 979, trong trại của Lê Hoàn trước trận Tây Đô. Hồng Hiến trải sách sử ra bàn, bên cạnh tấm bản đồ.",
+          "lines": [
+            {
+              "speaker": "Hồng Hiến",
+              "text": "Tôi là người Bắc triều mà ở lại đất này. Tướng quân không ngại người ta bàn tán sao?"
+            },
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Ông đọc sử nhiều hơn mọi người trong trại này cộng lại. Ta ngại thiếu người như ông hơn.",
+              "note": "Hồng Hiến là người Bắc triều (Tống), thông hiểu kinh sử, thường theo Lê Hoàn đi đánh dẹp, hiến kế và bàn việc nước. Lời thoại là viết thêm."
+            },
+            {
+              "speaker": "Hồng Hiến",
+              "text": "Sử chép nhiều người thắng trận rồi mất nước. Thắng trận dễ, giữ lòng người mới khó."
+            },
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Thế nên ta cần ông đứng cạnh. Một mình ta chỉ thấy được nửa."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            2,
+            3
+          ],
+          "title": "Lời khuyên lên ngôi",
+          "setting": "Năm 979–980, sau trận lửa trên sông, khi tin quân Tống sắp sang đã về tới Hoa Lư.",
+          "lines": [
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Gió đổi đúng lúc ông nói. Nhờ thế lửa mới lan."
+            },
+            {
+              "speaker": "Hồng Hiến",
+              "text": "Gió đổi theo mùa, không theo ai. Còn một việc không đợi mùa được: vua nhỏ, giặc lớn.",
+              "note": "kỹ năng báo hướng gió là cơ chế của game, không phải sử chép."
+            },
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Ông cũng muốn ta lên ngôi như Phạm Cự Lạng?"
+            },
+            {
+              "speaker": "Hồng Hiến",
+              "text": "Sử nước tôi chép đủ những triều có vua thơ ấu mà giặc đến cửa. Quân phải biết mình đánh vì ai.",
+              "note": "Toàn thư chép Hồng Hiến cùng khuyên Lê Hoàn lên ngôi; ông được vua tin dùng như tâm phúc. Năm 980, khi đặt quan chức đầu triều, Hồng Hiến được phong Thái sư."
+            },
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Nếu ta nhận, ông sẽ đứng ở đâu?"
+            },
+            {
+              "speaker": "Hồng Hiến",
+              "text": "Ở chỗ cũ, cạnh tấm bản đồ. Chỉ có cái tên chức là đổi."
+            }
+          ]
+        },
+        {
+          "rank": "A",
+          "chapterRange": [
+            6,
+            7
+          ],
+          "title": "Thư hàng",
+          "setting": "Năm 981, sau khi Hầu Nhân Bảo bị chém ở Chi Lăng, Hồng Hiến đọc lại bản nháp thư trá hàng.",
+          "lines": [
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Chữ trong thư này là của ông. Hầu Nhân Bảo tin, vì nó viết như người Bắc triều viết."
+            },
+            {
+              "speaker": "Hồng Hiến",
+              "text": "Tôi viết bằng chữ của nước tôi, cho người nước tôi đọc. Rồi đem quân nước tôi ra chém.",
+              "note": "Toàn thư chép Lê Hoàn sai quân trá hàng để dụ Hầu Nhân Bảo rồi chém ở Chi Lăng. Việc Hồng Hiến viết thư là **hư cấu**."
+            },
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Ông có hối không?"
+            },
+            {
+              "speaker": "Hồng Hiến",
+              "text": "Không. Tôi đọc sử cả đời, chưa thấy chính sử nào khen kẻ đem quân sang đất người. Tôi đã chọn ở lại đây từ lâu."
+            },
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Vậy ở lại lâu nữa, Thái sư. Đánh xong giặc rồi còn phải dựng nước.",
+              "note": "Toàn thư chép năm 988 Thái sư Hồng Hiến mất."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ngo-tu-canh--tu-muc",
+      "units": [
+        "ngo-tu-canh",
+        "tu-muc"
+      ],
+      "names": [
+        "Ngô Tử Canh",
+        "Từ Mục"
+      ],
+      "axis": "Trục hai sứ giả – lời nước & gậy tre",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            8,
+            8
+          ],
+          "title": "Trong ngục",
+          "setting": "Năm 982, trong ngục Chiêm Thành, trước đêm vượt ngục.",
+          "lines": [
+            {
+              "speaker": "Từ Mục",
+              "text": "Ta đi sứ mang quốc thư, giờ ngồi trong ngục với hai cây gậy tre."
+            },
+            {
+              "speaker": "Ngô Tử Canh",
+              "text": "Quốc thư còn trong điện. Sứ mất thư là mất lời của nước.",
+              "note": "Toàn thư chép năm 982 vua sai Từ Mục, Ngô Tử Canh sang Chiêm, bị Chiêm giữ lại. Cuộc vượt ngục và quốc thư là **hư cấu**."
+            },
+            {
+              "speaker": "Từ Mục",
+              "text": "Thì ta lấy lại. Ra được thì ra cả hai, không ai bỏ ai."
+            },
+            {
+              "speaker": "Ngô Tử Canh",
+              "text": "Không ai bỏ ai."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            10,
+            10
+          ],
+          "title": "Trước điện Chiêm",
+          "setting": "Năm 982, sau khi thành Chiêm bị phá.",
+          "lines": [
+            {
+              "speaker": "Ngô Tử Canh",
+              "text": "Ta từng đứng ở điện này đọc quốc thư. Giờ điện cháy rồi."
+            },
+            {
+              "speaker": "Từ Mục",
+              "text": "Ông thương họ?"
+            },
+            {
+              "speaker": "Ngô Tử Canh",
+              "text": "Thương dân trong thành. Không thương người đã giữ sứ.",
+              "note": "Toàn thư chép quân ta chém Bế Mi Thuế, san phẳng thành trì, phá hủy tông miếu Chiêm."
+            },
+            {
+              "speaker": "Từ Mục",
+              "text": "Lần sau đi sứ, mong người ta nhớ chuyện hôm nay mà đừng giữ sứ nữa."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "le-hoan--ly-cong-uan",
+      "units": [
+        "le-hoan",
+        "ly-cong-uan"
+      ],
+      "names": [
+        "Lê Hoàn",
+        "Lý Công Uẩn"
+      ],
+      "axis": "Trục triều cũ & người của triều sau",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            11,
+            11
+          ],
+          "title": "Chàng trai ở chùa Cổ Pháp",
+          "setting": "Năm 1001, sau trận Cử Long.",
+          "lines": [
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Ngươi đánh như người đã ra trận nhiều năm. Học ở đâu?"
+            },
+            {
+              "speaker": "Lý Công Uẩn",
+              "text": "Thần lớn lên ở chùa. Sư thầy dạy chữ, còn đánh thì thần tự học.",
+              "note": "Toàn thư chép Lý Công Uẩn người châu Cổ Pháp, lúc nhỏ được nuôi ở chùa, theo học sư Vạn Hạnh. Việc ông theo Lê Hoàn đánh Cử Long là **suy diễn**."
+            },
+            {
+              "speaker": "Lê Hoàn",
+              "text": "Người học chữ mà biết đánh thì hiếm. Giữ cả hai."
+            },
+            {
+              "speaker": "Lý Công Uẩn",
+              "text": "Thần xin nhớ.",
+              "note": "năm 1009 Lý Công Uẩn lên ngôi, mở nhà Lý; xem Phần 4."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

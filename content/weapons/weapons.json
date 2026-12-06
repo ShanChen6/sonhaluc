@@ -1,0 +1,257 @@
+{
+  "$comment": "Vũ khí cơ bản. Số tạm.",
+  "weapons": [
+    {
+      "id": "kiem-sat",
+      "name": "Kiếm sắt",
+      "type": "sword",
+      "might": 5,
+      "hit": 90,
+      "crit": 0,
+      "range": [
+        1,
+        1
+      ],
+      "durability": 40,
+      "durabilityCostPerUse": 1
+    },
+    {
+      "id": "giao-sat",
+      "name": "Giáo sắt",
+      "type": "spear",
+      "might": 6,
+      "hit": 80,
+      "crit": 0,
+      "range": [
+        1,
+        1
+      ],
+      "durability": 40,
+      "durabilityCostPerUse": 1
+    },
+    {
+      "id": "giao-ky",
+      "name": "Giáo kỵ",
+      "type": "spear",
+      "might": 6,
+      "hit": 80,
+      "crit": 0,
+      "range": [
+        1,
+        1
+      ],
+      "durability": 40,
+      "durabilityCostPerUse": 1
+    },
+    {
+      "id": "dao-phu",
+      "name": "Đao phủ việt",
+      "type": "axe",
+      "might": 8,
+      "hit": 70,
+      "crit": 0,
+      "range": [
+        1,
+        1
+      ],
+      "durability": 40,
+      "durabilityCostPerUse": 1
+    },
+    {
+      "id": "cung-go",
+      "name": "Cung gỗ",
+      "type": "bow",
+      "might": 5,
+      "hit": 85,
+      "crit": 0,
+      "range": [
+        2,
+        2
+      ],
+      "durability": 35,
+      "durabilityCostPerUse": 1
+    },
+    {
+      "id": "no-cung",
+      "name": "Nỏ",
+      "type": "crossbow",
+      "might": 7,
+      "hit": 75,
+      "crit": 5,
+      "range": [
+        1,
+        2
+      ],
+      "durability": 25,
+      "durabilityCostPerUse": 1
+    },
+    {
+      "id": "quat-lenh",
+      "name": "Quạt lệnh",
+      "type": "staff",
+      "might": 3,
+      "hit": 95,
+      "crit": 5,
+      "range": [
+        1,
+        1
+      ],
+      "durability": 50,
+      "durabilityCostPerUse": 1
+    },
+    {
+      "id": "thuyen-nhe",
+      "name": "Thuyền nhẹ",
+      "type": "boat-light",
+      "might": 5,
+      "hit": 85,
+      "crit": 0,
+      "range": [
+        1,
+        1
+      ],
+      "durability": 40,
+      "durabilityCostPerUse": 1
+    },
+    {
+      "id": "thuyen-chi-huy",
+      "name": "Thuyền chỉ huy",
+      "type": "boat-light",
+      "might": 7,
+      "hit": 90,
+      "crit": 5,
+      "range": [
+        1,
+        1
+      ],
+      "durability": 40,
+      "durabilityCostPerUse": 1
+    },
+    {
+      "id": "lau-thuyen",
+      "name": "Lâu thuyền",
+      "type": "boat-war",
+      "might": 9,
+      "hit": 70,
+      "crit": 0,
+      "range": [
+        1,
+        1
+      ],
+      "durability": 40,
+      "durabilityCostPerUse": 1
+    },
+    {
+      "id": "lau-thuyen-chu",
+      "name": "Lâu thuyền chủ soái",
+      "type": "boat-war",
+      "might": 10,
+      "hit": 75,
+      "crit": 5,
+      "range": [
+        1,
+        1
+      ],
+      "durability": 40,
+      "durabilityCostPerUse": 1
+    },
+    {
+      "id": "thuyen-van-tai",
+      "name": "Thuyền vận tải",
+      "type": "boat-transport",
+      "might": 4,
+      "hit": 75,
+      "crit": 0,
+      "range": [
+        1,
+        1
+      ],
+      "durability": 40,
+      "durabilityCostPerUse": 1
+    },
+    {
+      "id": "dai-dao",
+      "name": "Đại đao",
+      "type": "sword",
+      "might": 7,
+      "hit": 80,
+      "crit": 5,
+      "range": [
+        1,
+        1
+      ],
+      "durability": 40,
+      "durabilityCostPerUse": 1
+    },
+    {
+      "id": "gay-tre",
+      "name": "Gậy tre",
+      "type": "spear",
+      "might": 3,
+      "hit": 85,
+      "crit": 0,
+      "range": [
+        1,
+        1
+      ],
+      "durability": 30,
+      "durabilityCostPerUse": 1
+    },
+    {
+      "id": "hoa-sung",
+      "name": "Hỏa súng",
+      "type": "firearm",
+      "might": 9,
+      "hit": 70,
+      "crit": 5,
+      "range": [
+        1,
+        2
+      ],
+      "durability": 20,
+      "durabilityCostPerUse": 1
+    },
+    {
+      "id": "hoa-phao",
+      "name": "Hỏa pháo",
+      "type": "siege",
+      "might": 10,
+      "hit": 65,
+      "crit": 0,
+      "range": [
+        2,
+        3
+      ],
+      "durability": 15,
+      "durabilityCostPerUse": 1
+    },
+    {
+      "id": "thuyen-hoa-cong",
+      "name": "Thuyền chở củi lửa",
+      "type": "boat-light",
+      "might": 6,
+      "hit": 70,
+      "crit": 0,
+      "range": [
+        1,
+        1
+      ],
+      "durability": 10,
+      "durabilityCostPerUse": 1
+    },
+    {
+      "id": "hoa-ho",
+      "name": "Hỏa hổ",
+      "type": "firearm",
+      "might": 10,
+      "hit": 75,
+      "crit": 5,
+      "range": [
+        1,
+        1
+      ],
+      "durability": 15,
+      "durabilityCostPerUse": 1
+    }
+  ]
+}

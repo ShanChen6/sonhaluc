@@ -1,0 +1,165 @@
+{
+  "$comment": "Quân diễn võ ở Diễn võ trường (thao luyện, hư cấu; npc-cua-hang-thao-luyen.md mục 3). Chỉ số cấp 1, lên cấp theo growthRates (giá trị kỳ vọng). Dùng chung mọi phần.",
+  "units": [
+    {
+      "id": "dien-vo-kiem",
+      "name": "Quân diễn võ (kiếm)",
+      "label": "Kiếm",
+      "part": 1,
+      "isHistorical": false,
+      "archetypes": [
+        "flanker"
+      ],
+      "moveType": "foot",
+      "weaponId": "kiem-sat",
+      "stats": {
+        "hp": 17,
+        "atk": 5,
+        "def": 3,
+        "res": 1,
+        "dex": 6,
+        "spd": 6,
+        "lck": 2,
+        "mov": 5
+      },
+      "growthRates": {
+        "hp": 60,
+        "atk": 40,
+        "def": 30,
+        "res": 20,
+        "dex": 40,
+        "spd": 40,
+        "lck": 25,
+        "mov": 0
+      }
+    },
+    {
+      "id": "dien-vo-giao",
+      "name": "Quân diễn võ (giáo)",
+      "label": "Giáo",
+      "part": 1,
+      "isHistorical": false,
+      "archetypes": [
+        "vanguard"
+      ],
+      "moveType": "foot",
+      "weaponId": "giao-sat",
+      "stats": {
+        "hp": 18,
+        "atk": 6,
+        "def": 4,
+        "res": 0,
+        "dex": 4,
+        "spd": 4,
+        "lck": 1,
+        "mov": 5
+      },
+      "growthRates": {
+        "hp": 60,
+        "atk": 40,
+        "def": 30,
+        "res": 20,
+        "dex": 40,
+        "spd": 40,
+        "lck": 25,
+        "mov": 0
+      }
+    },
+    {
+      "id": "dien-vo-riu",
+      "name": "Quân diễn võ (rìu)",
+      "label": "Rìu",
+      "part": 1,
+      "isHistorical": false,
+      "archetypes": [
+        "vanguard"
+      ],
+      "moveType": "foot",
+      "weaponId": "dao-phu",
+      "stats": {
+        "hp": 20,
+        "atk": 7,
+        "def": 3,
+        "res": 0,
+        "dex": 3,
+        "spd": 3,
+        "lck": 1,
+        "mov": 5
+      },
+      "growthRates": {
+        "hp": 60,
+        "atk": 40,
+        "def": 30,
+        "res": 20,
+        "dex": 40,
+        "spd": 40,
+        "lck": 25,
+        "mov": 0
+      }
+    },
+    {
+      "id": "dien-vo-cung",
+      "name": "Quân diễn võ (cung)",
+      "label": "Cung",
+      "part": 1,
+      "isHistorical": false,
+      "archetypes": [
+        "ranged"
+      ],
+      "moveType": "foot",
+      "weaponId": "cung-go",
+      "stats": {
+        "hp": 15,
+        "atk": 5,
+        "def": 2,
+        "res": 1,
+        "dex": 6,
+        "spd": 5,
+        "lck": 2,
+        "mov": 5
+      },
+      "growthRates": {
+        "hp": 60,
+        "atk": 40,
+        "def": 30,
+        "res": 20,
+        "dex": 40,
+        "spd": 40,
+        "lck": 25,
+        "mov": 0
+      }
+    },
+    {
+      "id": "dien-vo-ky",
+      "name": "Quân diễn võ (kỵ)",
+      "label": "Kỵ",
+      "part": 1,
+      "isHistorical": false,
+      "archetypes": [
+        "flanker"
+      ],
+      "moveType": "cavalry",
+      "weaponId": "giao-ky",
+      "stats": {
+        "hp": 19,
+        "atk": 6,
+        "def": 3,
+        "res": 0,
+        "dex": 5,
+        "spd": 6,
+        "lck": 1,
+        "mov": 7
+      },
+      "growthRates": {
+        "hp": 60,
+        "atk": 40,
+        "def": 30,
+        "res": 20,
+        "dex": 40,
+        "spd": 40,
+        "lck": 25,
+        "mov": 0
+      }
+    }
+  ]
+}

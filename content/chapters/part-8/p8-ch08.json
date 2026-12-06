@@ -1,0 +1,392 @@
+{
+  "id": "p8-ch08",
+  "part": 8,
+  "stage": 3,
+  "number": 8,
+  "title": "Tâm Công (1427)",
+  "context": "Năm 1427 Nguyễn Trãi viết thư dụ hàng các thành; tháng 2 ông cùng viên chỉ huy họ Tăng đã hàng tới chiêu dụ thành Tam Giang; các thành Thị Cầu, Điêu Diêu hàng; tháng 6 Lưu Thanh giữ Tam Giang hàng (Toàn thư). Ghép ba cuộc chiêu dụ vào một trận, và toán quân Minh cố đánh chặn, là cách kể của game.",
+  "seed": 8108,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "f": "forest",
+      "h": "hill",
+      "R": "river",
+      "#": "rampart",
+      "K": "fort",
+      "G": "gate",
+      "=": "road"
+    },
+    "rows": [
+      "..f....h.....h....f...",
+      "f....f....hh.....f...f",
+      "..RR..............f...",
+      ".RRR..####...####.....",
+      "RRR..#KKK#..#KKK#..h..",
+      "RR...#KKK#..#KKK#.....",
+      "R.....#G#....#G#..####",
+      "..f..............#KKK#",
+      "....f....f.......#KKK#",
+      "..h........f......#G#.",
+      ".f....h.........f.....",
+      "ff.......=========..ff"
+    ]
+  },
+  "areas": {},
+  "turnLimit": 12,
+  "startingSupply": 50,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "nguyen-trai",
+      "unitId": "nguyen-trai",
+      "at": [
+        11,
+        11
+      ]
+    },
+    {
+      "id": "td-1",
+      "unitId": "thiet-dot-lam-son",
+      "at": [
+        10,
+        10
+      ]
+    },
+    {
+      "id": "td-2",
+      "unitId": "thiet-dot-lam-son",
+      "at": [
+        12,
+        10
+      ]
+    },
+    {
+      "id": "cung-1",
+      "unitId": "cung-thu-lam-son",
+      "at": [
+        9,
+        11
+      ]
+    },
+    {
+      "id": "nq-1",
+      "unitId": "nghia-quan-lam-son",
+      "at": [
+        13,
+        11
+      ]
+    },
+    {
+      "id": "nq-2",
+      "unitId": "nghia-quan-lam-son",
+      "at": [
+        8,
+        10
+      ]
+    },
+    {
+      "id": "voi-1",
+      "unitId": "voi-lam-son",
+      "at": [
+        14,
+        10
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "luu-thanh",
+      "unitId": "luu-thanh",
+      "at": [
+        7,
+        4
+      ],
+      "behavior": "hold",
+      "tag": "tam-giang"
+    },
+    {
+      "id": "tam-giang-1",
+      "unitId": "linh-minh",
+      "at": [
+        6,
+        5
+      ],
+      "behavior": "hold",
+      "tag": "tam-giang"
+    },
+    {
+      "id": "tam-giang-2",
+      "unitId": "no-minh",
+      "at": [
+        8,
+        5
+      ],
+      "behavior": "hold",
+      "tag": "tam-giang"
+    },
+    {
+      "id": "duong-bao-trinh",
+      "unitId": "duong-bao-trinh",
+      "at": [
+        14,
+        4
+      ],
+      "behavior": "hold",
+      "tag": "thi-cau"
+    },
+    {
+      "id": "thi-cau-1",
+      "unitId": "linh-minh",
+      "at": [
+        13,
+        5
+      ],
+      "behavior": "hold",
+      "tag": "thi-cau"
+    },
+    {
+      "id": "thi-cau-2",
+      "unitId": "no-minh",
+      "at": [
+        15,
+        5
+      ],
+      "behavior": "hold",
+      "tag": "thi-cau"
+    },
+    {
+      "id": "truong-lan",
+      "unitId": "truong-lan",
+      "at": [
+        19,
+        7
+      ],
+      "behavior": "hold",
+      "tag": "dieu-dieu"
+    },
+    {
+      "id": "dieu-dieu-1",
+      "unitId": "linh-minh",
+      "at": [
+        20,
+        8
+      ],
+      "behavior": "hold",
+      "tag": "dieu-dieu"
+    },
+    {
+      "id": "dieu-dieu-2",
+      "unitId": "sung-minh",
+      "at": [
+        18,
+        8
+      ],
+      "behavior": "hold",
+      "tag": "dieu-dieu"
+    },
+    {
+      "id": "kr-1",
+      "unitId": "quan-minh-khong-rut",
+      "at": [
+        3,
+        1
+      ],
+      "behavior": "charge",
+      "tag": "minh"
+    },
+    {
+      "id": "kr-2",
+      "unitId": "quan-minh-khong-rut",
+      "at": [
+        16,
+        0
+      ],
+      "behavior": "charge",
+      "tag": "minh"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 4,
+      "units": [
+        {
+          "id": "kr-3",
+          "unitId": "quan-minh-khong-rut",
+          "at": [
+            0,
+            8
+          ],
+          "behavior": "charge",
+          "tag": "minh"
+        },
+        {
+          "id": "kr-4",
+          "unitId": "ky-minh",
+          "at": [
+            21,
+            0
+          ],
+          "behavior": "charge",
+          "tag": "minh"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "ba",
+      "trigger": {
+        "counter": "talked",
+        "atLeast": 3
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Ba thành đã mở cửa ra hàng."
+        }
+      ]
+    }
+  ],
+  "talks": [
+    {
+      "by": "nguyen-trai",
+      "target": "luu-thanh",
+      "tag": "tam-giang",
+      "scene": "p8-ch08-tam-giang"
+    },
+    {
+      "by": "nguyen-trai",
+      "target": "duong-bao-trinh",
+      "tag": "thi-cau",
+      "scene": "p8-ch08-thi-cau"
+    },
+    {
+      "by": "nguyen-trai",
+      "target": "truong-lan",
+      "tag": "dieu-dieu",
+      "scene": "p8-ch08-dieu-dieu"
+    }
+  ],
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Nguyễn Trãi chiêu dụ cả ba thành: đứng kề Lưu Thanh, Đường Bảo Trinh, Trương Lân và chọn Đối thoại",
+      "condition": {
+        "type": "all",
+        "of": [
+          {
+            "type": "counter-at-least",
+            "counter": "talk:luu-thanh",
+            "value": 1
+          },
+          {
+            "type": "counter-at-least",
+            "counter": "talk:duong-bao-trinh",
+            "value": 1
+          },
+          {
+            "type": "counter-at-least",
+            "counter": "talk:truong-lan",
+            "value": 1
+          }
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "it-giet",
+        "text": "Hạ không quá 3 quân Minh",
+        "condition": {
+          "type": "counter-at-most",
+          "counter": "down:minh",
+          "value": 3
+        },
+        "reward": {
+          "materials": 2
+        }
+      },
+      {
+        "id": "khong-thanh",
+        "text": "Không hạ quân giữ thành nào",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "counter-at-most",
+              "counter": "down:tam-giang",
+              "value": 0
+            },
+            {
+              "type": "counter-at-most",
+              "counter": "down:thi-cau",
+              "value": 0
+            },
+            {
+              "type": "counter-at-most",
+              "counter": "down:dieu-dieu",
+              "value": 0
+            }
+          ]
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "nhanh",
+        "text": "Chiêu dụ xong trong 8 lượt",
+        "condition": {
+          "type": "turns-at-most",
+          "value": 8
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không ai gục, hạ không quá 3 quân Minh",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "counter-at-most",
+              "counter": "down:minh",
+              "value": 3
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "binh-phu": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Ba tướng giữ thành đứng yên trong thành. Đưa Nguyễn Trãi tới kề mỗi người và chọn Đối thoại: quân thành ấy sang phe ta.",
+    "Toán quân Minh không chịu hàng đổ tới từ phía bắc và phía tây. Hạ quá 3 quân Minh là mất nhiệm vụ phụ: chắn đường và che Nguyễn Trãi."
+  ],
+  "rewards": {
+    "materials": 3
+  },
+  "deployment": {
+    "forced": [
+      "nguyen-trai"
+    ]
+  },
+  "dialogues": {
+    "pre": "p8-ch08-pre",
+    "post": "p8-ch08-post"
+  }
+}

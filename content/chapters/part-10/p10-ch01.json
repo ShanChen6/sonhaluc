@@ -1,0 +1,352 @@
+{
+  "id": "p10-ch01",
+  "part": 10,
+  "stage": 1,
+  "number": 1,
+  "title": "Dựng Cờ Ấp Tây Sơn (1771)",
+  "context": "Nguyễn Nhạc người ấp Tây Sơn, phủ Quy Nhơn, trước làm biện lại, tiêu mất tiền thuế; khoảng năm 1771 ông cùng hai em là Lữ và Huệ vào núi dựa thế hiểm, người theo ngày một đông (Đại Nam thực lục, Tiền biên). Việc mở kho chia thóc cho dân nghèo theo truyền thống dân gian; sử nhà Nguyễn chỉ chép là \"cướp bóc\". Trận đánh đồn phủ và các toán gia binh cường hào trong chương này là hư cấu.",
+  "seed": 10101,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "f": "forest",
+      "h": "hill",
+      "M": "mountain",
+      "v": "village",
+      "=": "road",
+      "#": "rampart",
+      "K": "fort",
+      "G": "gate"
+    },
+    "rows": [
+      "MMhff....f.....h....ff",
+      "Mh.f...f.....f.....h.f",
+      "M.f.....v......f......",
+      "Mh...f.......f....###.",
+      "M..f.......=====.#KK#.",
+      "Mh.....=====....=GKK#.",
+      "M.f..===....f....#KK#.",
+      "Mh..=....v.......####.",
+      "M..f....f....f........",
+      "Mh.f..f.....v....f..h.",
+      "MMhff....f.....f...hff"
+    ]
+  },
+  "areas": {
+    "don": {
+      "rect": [
+        18,
+        4,
+        19,
+        6
+      ]
+    },
+    "gac-phu-3": {
+      "rect": [
+        14,
+        2,
+        17,
+        7
+      ]
+    },
+    "gac-phu-4": {
+      "rect": [
+        12,
+        3,
+        16,
+        7
+      ]
+    }
+  },
+  "turnLimit": 10,
+  "startingSupply": 40,
+  "startingMorale": 55,
+  "player": [
+    {
+      "id": "nguyen-hue",
+      "unitId": "nguyen-hue",
+      "at": [
+        2,
+        5
+      ]
+    },
+    {
+      "id": "nguyen-nhac",
+      "unitId": "nguyen-nhac",
+      "at": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "nguyen-lu",
+      "unitId": "nguyen-lu",
+      "at": [
+        2,
+        6
+      ]
+    },
+    {
+      "id": "nq-1",
+      "unitId": "nghia-quan-tay-son",
+      "at": [
+        3,
+        5
+      ]
+    },
+    {
+      "id": "nq-2",
+      "unitId": "nghia-quan-tay-son",
+      "at": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": "nq-3",
+      "unitId": "nghia-quan-tay-son",
+      "at": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "nq-4",
+      "unitId": "nghia-quan-tay-son",
+      "at": [
+        1,
+        6
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "hao-1",
+      "unitId": "cuong-hao",
+      "at": [
+        8,
+        3
+      ],
+      "behavior": "charge",
+      "tag": "hao"
+    },
+    {
+      "id": "hao-2",
+      "unitId": "cuong-hao",
+      "at": [
+        9,
+        6
+      ],
+      "behavior": "charge",
+      "tag": "hao"
+    },
+    {
+      "id": "hao-3",
+      "unitId": "cuong-hao",
+      "at": [
+        11,
+        9
+      ],
+      "behavior": "charge",
+      "tag": "hao"
+    },
+    {
+      "id": "hao-4",
+      "unitId": "cuong-hao",
+      "at": [
+        13,
+        8
+      ],
+      "behavior": "charge",
+      "tag": "hao"
+    },
+    {
+      "id": "cai-doi",
+      "unitId": "cai-doi-nguyen",
+      "at": [
+        19,
+        5
+      ],
+      "behavior": "hold",
+      "isBoss": true,
+      "tag": "phu"
+    },
+    {
+      "id": "phu-1",
+      "unitId": "linh-phu-nguyen",
+      "at": [
+        18,
+        4
+      ],
+      "behavior": "hold",
+      "tag": "phu"
+    },
+    {
+      "id": "phu-2",
+      "unitId": "linh-phu-nguyen",
+      "at": [
+        18,
+        6
+      ],
+      "behavior": "hold",
+      "tag": "phu"
+    },
+    {
+      "id": "phu-3",
+      "unitId": "cung-phu-nguyen",
+      "at": [
+        16,
+        3
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-phu-3",
+      "tag": "phu"
+    },
+    {
+      "id": "phu-4",
+      "unitId": "linh-phu-nguyen",
+      "at": [
+        14,
+        5
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-phu-4",
+      "tag": "phu"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 4,
+      "units": [
+        {
+          "id": "vien-1",
+          "unitId": "linh-phu-nguyen",
+          "at": [
+            21,
+            2
+          ],
+          "behavior": "charge",
+          "tag": "phu"
+        },
+        {
+          "id": "vien-2",
+          "unitId": "linh-phu-nguyen",
+          "at": [
+            21,
+            8
+          ],
+          "behavior": "charge",
+          "tag": "phu"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "lang",
+      "trigger": {
+        "turn": 2,
+        "phase": "player"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p10-ch01-lang"
+        }
+      ]
+    }
+  ],
+  "vision": 4,
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Chiếm đồn phủ ở phía đông, hạ viên cai đội",
+      "condition": {
+        "type": "all",
+        "of": [
+          {
+            "type": "area-reached",
+            "area": "don"
+          },
+          {
+            "type": "defeat-unit",
+            "unitId": "cai-doi"
+          }
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "lang",
+        "text": "Đuổi cả 4 toán gia binh cường hào khỏi làng",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "down:hao",
+          "value": 4
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "nhac",
+        "text": "Nguyễn Nhạc hạ ít nhất 2 địch",
+        "condition": {
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "nguyen-nhac"
+          ],
+          "value": 2
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không ai gục, xong trong 8 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 8
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "binh-phu": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Đêm: chỉ thấy địch trong 4 ô. Đồn phủ ở phía đông, cổng mở về phía tây.",
+    "Gia binh cường hào đang phá ba làng ven đường. Nguyễn Huệ hoặc Nguyễn Nhạc gục là thua."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "nguyen-hue",
+      "nguyen-nhac",
+      "nguyen-lu"
+    ]
+  },
+  "dialogues": {
+    "pre": "p10-ch01-pre",
+    "post": "p10-ch01-post"
+  }
+}

@@ -1,0 +1,441 @@
+{
+  "id": "p10-ch04",
+  "part": 10,
+  "stage": 2,
+  "number": 4,
+  "title": "Rạch Gầm – Xoài Mút (1785)",
+  "context": "Cuối năm 1784 quân Xiêm do Chiêu Tăng, Chiêu Sương cầm đầu theo lời cầu viện của Nguyễn Phúc Ánh kéo vào Gia Định. Tháng giêng năm 1785 Nguyễn Huệ đặt phục binh thủy bộ ở Rạch Gầm và Xoài Mút (Định Tường); quân Xiêm bị đánh tan, chỉ còn vài nghìn người theo đường núi Chân Lạp chạy về (Đại Nam thực lục, Tiền biên). Pháo đặt trên cù lao giữa sông theo các sách đời sau; ĐNTL chỉ chép phục binh.",
+  "seed": 10104,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "f": "forest",
+      "h": "hill",
+      "R": "river",
+      "r": "reeds"
+    },
+    "rows": [
+      "ff..hR....f.....R.f..h",
+      "f...rR..f...h..rR...ff",
+      "..f.rR.......f.rR.f...",
+      ".h..rR..f......rR...f.",
+      "rrrrrRrr..rrrrrrRrr..r",
+      "RRRRRRRRRRRRRRRRRRRRRR",
+      "RRRRRRRRRhhhhRRRRRRRRR",
+      "RRRRRRRRRRRRRRRRRRRRRR",
+      "rrr..rrrrr...rrrr..rrr",
+      "..f...h....f.....f....",
+      "f...f....ff....h....ff"
+    ]
+  },
+  "areas": {
+    "tay": {
+      "rect": [
+        0,
+        5,
+        0,
+        7
+      ]
+    }
+  },
+  "turnLimit": 12,
+  "startingSupply": 55,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "nguyen-hue",
+      "unitId": "nguyen-hue",
+      "at": [
+        8,
+        3
+      ]
+    },
+    {
+      "id": "bb-1",
+      "unitId": "bo-binh-tay-son",
+      "at": [
+        9,
+        3
+      ]
+    },
+    {
+      "id": "bb-2",
+      "unitId": "bo-binh-tay-son",
+      "at": [
+        7,
+        2
+      ]
+    },
+    {
+      "id": "thuy-1",
+      "unitId": "thuy-binh-tay-son",
+      "at": [
+        5,
+        2
+      ]
+    },
+    {
+      "id": "thuy-2",
+      "unitId": "thuy-binh-tay-son",
+      "at": [
+        5,
+        3
+      ]
+    },
+    {
+      "id": "thuy-3",
+      "unitId": "thuy-binh-tay-son",
+      "at": [
+        16,
+        2
+      ]
+    },
+    {
+      "id": "thuy-4",
+      "unitId": "thuy-binh-tay-son",
+      "at": [
+        16,
+        3
+      ]
+    },
+    {
+      "id": "thuy-5",
+      "unitId": "thuy-binh-tay-son",
+      "at": [
+        2,
+        8
+      ]
+    },
+    {
+      "id": "thuy-6",
+      "unitId": "thuy-binh-tay-son",
+      "at": [
+        7,
+        8
+      ]
+    },
+    {
+      "id": "thuy-7",
+      "unitId": "thuy-binh-tay-son",
+      "at": [
+        14,
+        8
+      ]
+    },
+    {
+      "id": "phao-1",
+      "unitId": "phao-tay-son",
+      "at": [
+        10,
+        6
+      ]
+    },
+    {
+      "id": "phao-2",
+      "unitId": "phao-tay-son",
+      "at": [
+        11,
+        6
+      ]
+    },
+    {
+      "id": "sung-1",
+      "unitId": "sung-tay-son",
+      "at": [
+        11,
+        4
+      ]
+    },
+    {
+      "id": "sung-2",
+      "unitId": "sung-tay-son",
+      "at": [
+        13,
+        4
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "chieu-tang",
+      "unitId": "chieu-tang",
+      "at": [
+        19,
+        6
+      ],
+      "isBoss": true,
+      "behavior": "march",
+      "goalArea": "tay",
+      "tag": "xiem"
+    },
+    {
+      "id": "chieu-suong",
+      "unitId": "chieu-suong",
+      "at": [
+        20,
+        5
+      ],
+      "isBoss": true,
+      "behavior": "march",
+      "goalArea": "tay",
+      "tag": "xiem"
+    },
+    {
+      "id": "lau-1",
+      "unitId": "lau-thuyen-xiem",
+      "at": [
+        18,
+        7
+      ],
+      "behavior": "march",
+      "goalArea": "tay",
+      "tag": "xiem"
+    },
+    {
+      "id": "lau-2",
+      "unitId": "lau-thuyen-xiem",
+      "at": [
+        21,
+        6
+      ],
+      "behavior": "march",
+      "goalArea": "tay",
+      "tag": "xiem"
+    },
+    {
+      "id": "tx-1",
+      "unitId": "thuyen-xiem",
+      "at": [
+        17,
+        5
+      ],
+      "behavior": "march",
+      "goalArea": "tay",
+      "tag": "xiem"
+    },
+    {
+      "id": "tx-2",
+      "unitId": "thuyen-xiem",
+      "at": [
+        19,
+        7
+      ],
+      "behavior": "march",
+      "goalArea": "tay",
+      "tag": "xiem"
+    },
+    {
+      "id": "tx-3",
+      "unitId": "thuyen-xiem",
+      "at": [
+        21,
+        5
+      ],
+      "behavior": "march",
+      "goalArea": "tay",
+      "tag": "xiem"
+    },
+    {
+      "id": "tx-4",
+      "unitId": "thuyen-xiem",
+      "at": [
+        20,
+        7
+      ],
+      "behavior": "march",
+      "goalArea": "tay",
+      "tag": "xiem"
+    },
+    {
+      "id": "tx-5",
+      "unitId": "thuyen-xiem",
+      "at": [
+        16,
+        6
+      ],
+      "behavior": "march",
+      "goalArea": "tay",
+      "tag": "xiem"
+    },
+    {
+      "id": "bx-1",
+      "unitId": "linh-xiem",
+      "at": [
+        19,
+        9
+      ],
+      "behavior": "march",
+      "goalArea": "tay",
+      "tag": "xiem"
+    },
+    {
+      "id": "bx-2",
+      "unitId": "linh-xiem",
+      "at": [
+        20,
+        9
+      ],
+      "behavior": "march",
+      "goalArea": "tay",
+      "tag": "xiem"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 4,
+      "units": [
+        {
+          "id": "tx-6",
+          "unitId": "thuyen-xiem",
+          "at": [
+            21,
+            7
+          ],
+          "behavior": "charge",
+          "tag": "xiem"
+        },
+        {
+          "id": "tx-7",
+          "unitId": "thuyen-xiem",
+          "at": [
+            21,
+            5
+          ],
+          "behavior": "charge",
+          "tag": "xiem"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "phuc",
+      "trigger": {
+        "turn": 3,
+        "phase": "player"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p10-ch04-phuc"
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "chieu-tang",
+            "chieu-suong",
+            "lau-1",
+            "lau-2",
+            "tx-1",
+            "tx-2",
+            "tx-3",
+            "tx-4",
+            "tx-5",
+            "bx-1",
+            "bx-2"
+          ],
+          "behavior": "charge"
+        }
+      ]
+    }
+  ],
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Hạ hai tướng Xiêm Chiêu Tăng, Chiêu Sương",
+      "condition": {
+        "type": "all",
+        "of": [
+          {
+            "type": "defeat-unit",
+            "unitId": "chieu-tang"
+          },
+          {
+            "type": "defeat-unit",
+            "unitId": "chieu-suong"
+          }
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "chim",
+        "text": "Đánh chìm ít nhất 9 thuyền, toán quân Xiêm, xong trước lượt 11",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "counter-at-least",
+              "counter": "down:xiem",
+              "value": 9
+            },
+            {
+              "type": "turns-at-most",
+              "value": 10
+            }
+          ]
+        },
+        "reward": {
+          "materials": 3
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "hue",
+        "text": "Nguyễn Huệ hạ ít nhất 2 địch",
+        "condition": {
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "nguyen-hue"
+          ],
+          "value": 2
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không ai gục, xong trong 9 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 9
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "binh-phu": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Thuyền ta nấp trong hai rạch và trong lau sậy. Hạm đội Xiêm từ phía đông xuôi sang tây: hai lượt đầu chúng cứ đi, lượt 3 phục binh nổi dậy.",
+    "Thuyền lớn Xiêm không vào được lau sậy. Pháo trên cù lao bắn thuyền đi ngang. Nguyễn Huệ gục là thua."
+  ],
+  "rewards": {
+    "materials": 3
+  },
+  "deployment": {
+    "forced": [
+      "nguyen-hue"
+    ]
+  },
+  "dialogues": {
+    "pre": "p10-ch04-pre",
+    "post": "p10-ch04-post"
+  }
+}

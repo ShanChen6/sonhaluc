@@ -1,0 +1,591 @@
+{
+  "$comment": "Sinh từ docs/design/support-dialogues.md bằng pnpm story:build. Không sửa tay.",
+  "part": 10,
+  "pairs": [
+    {
+      "id": "nguyen-hue--nguyen-lu",
+      "units": [
+        "nguyen-hue",
+        "nguyen-lu"
+      ],
+      "names": [
+        "Nguyễn Huệ",
+        "Nguyễn Lữ"
+      ],
+      "axis": "Trục ba anh em – người đứng giữa",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            1,
+            1
+          ],
+          "title": "Lửa trại trên Tây Sơn thượng đạo",
+          "setting": "Đêm đầu tiên trên núi, Nguyễn Lữ ngồi đếm số gạo còn lại, Nguyễn Huệ mang củi tới.",
+          "lines": [
+            {
+              "speaker": "Nguyễn Huệ",
+              "text": "Anh Hai đếm mấy lần rồi. Gạo không tự nhiều thêm đâu."
+            },
+            {
+              "speaker": "Nguyễn Lữ",
+              "text": "Anh Cả lo cờ, em lo đánh. Thì phải có người lo nồi cơm."
+            },
+            {
+              "speaker": "Nguyễn Huệ",
+              "text": "Anh nói như thể anh không cầm giáo."
+            },
+            {
+              "speaker": "Nguyễn Lữ",
+              "text": "Cầm chứ. Nhưng lúc nào anh cũng đứng giữa: bên này anh Cả, bên kia em."
+            },
+            {
+              "speaker": "Nguyễn Huệ",
+              "text": "Đứng giữa thì mệt."
+            },
+            {
+              "speaker": "Nguyễn Lữ",
+              "text": "Mệt cũng được. Miễn là ba anh em còn ngồi chung một đống lửa."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            2,
+            2
+          ],
+          "title": "Sau đêm mở cổng Quy Nhơn",
+          "setting": "Thành Quy Nhơn vừa vào tay nghĩa quân; anh Cả đang được mọi người tung hô ở sân phủ.",
+          "lines": [
+            {
+              "speaker": "Nguyễn Lữ",
+              "text": "Người ta chỉ nhắc anh Cả nằm cũi vào thành. Không ai nhắc người khiêng cũi."
+            },
+            {
+              "speaker": "Nguyễn Huệ",
+              "text": "Anh muốn người ta nhắc à?"
+            },
+            {
+              "speaker": "Nguyễn Lữ",
+              "text": "Không. Anh chỉ sợ em muốn."
+            },
+            {
+              "speaker": "Nguyễn Huệ",
+              "text": "Em chỉ muốn lần sau được đi đầu."
+            },
+            {
+              "speaker": "Nguyễn Lữ",
+              "text": "Thì đi đầu. Anh sẽ đi sau, giữ đường về cho em.",
+              "note": "chuyện nằm cũi vào thành là truyền thuyết; game ghi rõ điều này."
+            }
+          ]
+        },
+        {
+          "rank": "A",
+          "chapterRange": [
+            5,
+            5
+          ],
+          "title": "Trên thuyền trước cửa Thuận An",
+          "setting": "Năm 1786, Nguyễn Lữ đốc thủy quân, Nguyễn Huệ sang thuyền anh trước giờ vào cửa biển.",
+          "lines": [
+            {
+              "speaker": "Nguyễn Huệ",
+              "text": "Mười năm trước anh vào Gia Định, em còn đi theo sau anh."
+            },
+            {
+              "speaker": "Nguyễn Lữ",
+              "text": "Bây giờ thì anh đi theo em. Anh Cả bảo thế, anh cũng thấy thế là phải."
+            },
+            {
+              "speaker": "Nguyễn Huệ",
+              "text": "Anh không thấy thiệt sao?"
+            },
+            {
+              "speaker": "Nguyễn Lữ",
+              "text": "Thiệt gì. Em đánh giỏi hơn anh, anh biết từ hồi ở trên núi."
+            },
+            {
+              "speaker": "Nguyễn Lữ",
+              "text": "Anh chỉ xin một điều: ra Bắc rồi, đừng quên đường về Quy Nhơn."
+            },
+            {
+              "speaker": "Nguyễn Huệ",
+              "text": "Em không quên. Có anh đứng giữa, thì đường ấy còn."
+            },
+            {
+              "speaker": "Nguyễn Lữ",
+              "text": "Thế thì vào cửa thôi. Nước đang lên."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nguyen-hue--nguyen-nhac",
+      "units": [
+        "nguyen-hue",
+        "nguyen-nhac"
+      ],
+      "names": [
+        "Nguyễn Huệ",
+        "Nguyễn Nhạc"
+      ],
+      "axis": "Trục huynh đệ – người cầm cờ",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            1,
+            1
+          ],
+          "title": "Kho lương chia cho ai",
+          "setting": "Sau khi phá kho lương của cường hào, hai anh em đứng nhìn dân làng xếp hàng nhận thóc.",
+          "lines": [
+            {
+              "speaker": "Nguyễn Nhạc",
+              "text": "Chia hết thế này thì mùa sau quân ta ăn gì?"
+            },
+            {
+              "speaker": "Nguyễn Huệ",
+              "text": "Mùa sau, những người hôm nay nhận thóc sẽ mang con em đến theo ta."
+            },
+            {
+              "speaker": "Nguyễn Nhạc",
+              "text": "Em lúc nào cũng nghĩ tới lòng người trước. Anh thì phải nghĩ tới chuyện nuôi quân."
+            },
+            {
+              "speaker": "Nguyễn Nhạc",
+              "text": "Một đội quân đói thì lòng người cũng không giữ được lâu."
+            },
+            {
+              "speaker": "Nguyễn Huệ",
+              "text": "Thế thì anh giữ lại một phần, em chia một phần. Ta cùng tính."
+            },
+            {
+              "speaker": "Nguyễn Nhạc",
+              "text": "Được. Nhưng nhớ, anh là người cầm cờ. Có việc lớn, em phải hỏi anh trước."
+            },
+            {
+              "speaker": "Nguyễn Huệ",
+              "text": "Em biết. Anh em mình dựng cờ cùng nhau, thì việc gì cũng cùng nhau.",
+              "note": "việc chia kho cho dân theo truyền thống dân gian; sử nhà Nguyễn chép khác."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            2,
+            2
+          ],
+          "title": "Người nằm trong cũi",
+          "setting": "Sáng hôm sau khi lấy phủ Quy Nhơn, Nguyễn Huệ tìm anh Cả đang ngồi xoa cổ tay ở sân phủ.",
+          "lines": [
+            {
+              "speaker": "Nguyễn Huệ",
+              "text": "Đêm qua nếu then cũi không lỏng, anh đã chết trong sân này rồi."
+            },
+            {
+              "speaker": "Nguyễn Nhạc",
+              "text": "Thì em sẽ đánh vào bằng cách khác. Anh biết em không chịu đứng ngoài cổng lâu."
+            },
+            {
+              "speaker": "Nguyễn Huệ",
+              "text": "Lần sau, để em vào cũi."
+            },
+            {
+              "speaker": "Nguyễn Nhạc",
+              "text": "Không. Người cầm cờ phải là người dám vào trước. Còn em, em phải sống mà đánh những trận lớn hơn."
+            },
+            {
+              "speaker": "Nguyễn Huệ",
+              "text": "Trận lớn hơn là trận nào?"
+            },
+            {
+              "speaker": "Nguyễn Nhạc",
+              "text": "Anh chưa biết. Nhưng anh nhìn em cầm giáo đêm qua, anh biết nó sẽ tới.",
+              "note": "kế cũi tù là **truyền thuyết**; ĐNTL chỉ chép năm 1773 đánh úp phủ Quy Nhơn. Lời thoại là viết thêm."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nguyen-hue--vo-van-nham",
+      "units": [
+        "nguyen-hue",
+        "vo-van-nham"
+      ],
+      "names": [
+        "Nguyễn Huệ",
+        "Võ Văn Nhậm"
+      ],
+      "axis": "Trục chủ tướng & con rể anh Cả – lòng tin có giới hạn",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            5,
+            5
+          ],
+          "title": "Tả quân",
+          "setting": "Trước khi tiến đánh Phú Xuân, Nguyễn Huệ giao cánh tả quân cho Võ Văn Nhậm.",
+          "lines": [
+            {
+              "speaker": "Võ Văn Nhậm",
+              "text": "Thưa tướng quân, cánh tả có cả đội bộ binh mạnh nhất. Ngài tin giao cho tôi?"
+            },
+            {
+              "speaker": "Nguyễn Huệ",
+              "text": "Ông là con rể anh Cả. Anh Cả tin ông, thì ta cũng tin."
+            },
+            {
+              "speaker": "Võ Văn Nhậm",
+              "text": "Còn nếu một ngày tướng quân và vua anh không cùng ý?"
+            },
+            {
+              "speaker": "Nguyễn Huệ",
+              "text": "Ông hỏi thẳng quá."
+            },
+            {
+              "speaker": "Võ Văn Nhậm",
+              "text": "Tôi là người nhà cả hai bên. Không hỏi bây giờ thì sau này khó hỏi."
+            },
+            {
+              "speaker": "Nguyễn Huệ",
+              "text": "Ngày đó chưa tới. Hôm nay, chỉ cần ông giữ được cánh tả."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            5,
+            5
+          ],
+          "title": "Sau khi Phú Xuân hạ",
+          "setting": "Thành Phú Xuân vừa mất, quân Tây Sơn bàn chuyện có nên ra Bắc Hà hay không.",
+          "lines": [
+            {
+              "speaker": "Võ Văn Nhậm",
+              "text": "Nguyễn Hữu Chỉnh nói đường ra Bắc đã mở, chỉ cần đi là được."
+            },
+            {
+              "speaker": "Nguyễn Huệ",
+              "text": "Chỉnh biết đường. Nhưng ta chưa biết lòng Chỉnh."
+            },
+            {
+              "speaker": "Võ Văn Nhậm",
+              "text": "Tướng quân nghi cả người đã mở đường cho mình?"
+            },
+            {
+              "speaker": "Nguyễn Huệ",
+              "text": "Người bỏ một chủ để theo ta, thì cũng có thể bỏ ta để theo chủ khác."
+            },
+            {
+              "speaker": "Võ Văn Nhậm",
+              "text": "Câu ấy... cũng có thể nói về bất cứ ai trong quân này."
+            },
+            {
+              "speaker": "Nguyễn Huệ",
+              "text": "Phải. Nên ta mới cần những người dám hỏi thẳng như ông."
+            }
+          ]
+        },
+        {
+          "rank": "A",
+          "chapterRange": [
+            5,
+            6
+          ],
+          "title": "Lệnh ra Bắc",
+          "setting": "Năm 1787, sau khi giảng hòa với anh Cả, Nguyễn Huệ gọi Võ Văn Nhậm vào trướng. Cảnh này xảy ra sau Chương 6, giữa hai lần ra Bắc.",
+          "lines": [
+            {
+              "speaker": "Nguyễn Huệ",
+              "text": "Chỉnh đã quay về với vua Lê, cầm quyền ở Bắc Hà, gọi không về. Ta muốn ông đem quân ra."
+            },
+            {
+              "speaker": "Võ Văn Nhậm",
+              "text": "Tôi vừa đứng giữa hai anh em ngài ở Quy Nhơn. Giờ ngài lại tin giao trọng binh cho tôi?"
+            },
+            {
+              "speaker": "Nguyễn Huệ",
+              "text": "Ta giao. Và ta cũng cho Ngô Văn Sở, Phan Văn Lân đi cùng làm tham tán."
+            },
+            {
+              "speaker": "Võ Văn Nhậm",
+              "text": "Để giúp tôi, hay để trông tôi?"
+            },
+            {
+              "speaker": "Nguyễn Huệ",
+              "text": "Cả hai. Ông đã hỏi thẳng, ta cũng trả lời thẳng."
+            },
+            {
+              "speaker": "Võ Văn Nhậm",
+              "text": "Vậy tôi sẽ làm sao cho họ không có gì để viết về tôi."
+            },
+            {
+              "speaker": "Nguyễn Huệ",
+              "text": "Đi đi. Giữ được Bắc Hà, ông sẽ không cần ai bênh vực.",
+              "note": "Hoàng Lê nhất thống chí chép Huệ sai Sở, Lân làm tham tán để chia bớt quyền của Nhậm. Năm 1788, Sở mật báo Nhậm làm phản, Huệ ra Bắc giết Nhậm. Lời thoại trong trướng là viết thêm, không có trong sử."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ngo-thi-nham--nguyen-hue",
+      "units": [
+        "nguyen-hue",
+        "ngo-thi-nham"
+      ],
+      "names": [
+        "Nguyễn Huệ",
+        "Ngô Thì Nhậm"
+      ],
+      "axis": "Trục quân vương & mưu sĩ – lui để tiến",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            8,
+            8
+          ],
+          "title": "Tam Điệp",
+          "setting": "Tại núi Tam Điệp, sau khi Ngô Văn Sở và Phan Văn Lân mang gươm sau lưng xin chịu tội, Quang Trung gọi riêng Ngô Thì Nhậm.",
+          "lines": [
+            {
+              "speaker": "Nguyễn Huệ",
+              "text": "Sở và Lân đều nói kế lui quân về đây là của khanh."
+            },
+            {
+              "speaker": "Ngô Thì Nhậm",
+              "text": "Tâu bệ hạ, đúng là của thần. Nếu đánh, quân ta ở Bắc đã mất sạch trước khi bệ hạ tới."
+            },
+            {
+              "speaker": "Ngô Thì Nhậm",
+              "text": "Thần lui để giữ quân, để giặc kiêu căng, và để chờ bệ hạ."
+            },
+            {
+              "speaker": "Nguyễn Huệ",
+              "text": "Thăng Long bị đánh cả bốn mặt, không có sông núi để nương tựa. Lui về đây là phải."
+            },
+            {
+              "speaker": "Nguyễn Huệ",
+              "text": "Khanh nghĩ giặc sẽ kiêu căng đến bao giờ?"
+            },
+            {
+              "speaker": "Ngô Thì Nhậm",
+              "text": "Đến Tết. Chúng đang mải yến tiệc ở Thăng Long."
+            },
+            {
+              "speaker": "Nguyễn Huệ",
+              "text": "Vậy ta sẽ ăn Tết cùng chúng."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            8,
+            8
+          ],
+          "title": "Lời hẹn mùng 7",
+          "setting": "Tiệc khao quân ngày 30 tháng chạp ở Tam Điệp; đoàn quân vừa tới bằng lối ba người một võng, thay nhau đi suốt ngày đêm.",
+          "lines": [
+            {
+              "speaker": "Ngô Thì Nhậm",
+              "text": "Ba người một võng, hai người khiêng một người nghỉ. Thần chưa từng thấy quân nào đi nhanh như thế."
+            },
+            {
+              "speaker": "Nguyễn Huệ",
+              "text": "Đi nhanh chưa đủ. Phải tới nơi mà vẫn còn sức đánh."
+            },
+            {
+              "speaker": "Nguyễn Huệ",
+              "text": "Khanh nói xem, giặc sẽ đoán ta tới khi nào?"
+            },
+            {
+              "speaker": "Ngô Thì Nhậm",
+              "text": "Chúng nghĩ bệ hạ còn phải mất hơn một tháng mới tới được Thăng Long."
+            },
+            {
+              "speaker": "Nguyễn Huệ",
+              "text": "Vậy ta cho quân ăn Tết trước ở Tam Điệp, rồi hẹn mùng 7 vào Thăng Long ăn Tết tiếp."
+            },
+            {
+              "speaker": "Ngô Thì Nhậm",
+              "text": "Bệ hạ hẹn ngày như vậy, quân sĩ sẽ không ai dám đi chậm."
+            },
+            {
+              "speaker": "Nguyễn Huệ",
+              "text": "Còn khanh, đánh xong trận này, ta cần khanh lo việc dựng lại hòa hiếu với nước lớn."
+            },
+            {
+              "speaker": "Ngô Thì Nhậm",
+              "text": "Đánh để giữ nước, rồi hòa để giữ dân. Thần hiểu ý bệ hạ."
+            }
+          ]
+        },
+        {
+          "rank": "A",
+          "chapterRange": [
+            8,
+            8
+          ],
+          "title": "Phòng tuyến Tam Điệp",
+          "setting": "Đêm cuối năm ở Tam Điệp, đại quân đã hội đủ, những bát rượu Tết sớm được rót.",
+          "lines": [
+            {
+              "speaker": "Nguyễn Huệ",
+              "text": "Khanh đã giữ được cánh quân này cho ta. Không có nó, ta không đủ sức tiến."
+            },
+            {
+              "speaker": "Ngô Thì Nhậm",
+              "text": "Thần chỉ làm đúng điều một người mưu sĩ phải làm: biết khi nào nên lui."
+            },
+            {
+              "speaker": "Nguyễn Huệ",
+              "text": "Nhiều người chỉ biết tiến. Biết lui mà không mất lòng quân mới là khó."
+            },
+            {
+              "speaker": "Ngô Thì Nhậm",
+              "text": "Còn bệ hạ thì biết khi nào phải tiến, mà tiến nhanh tới mức giặc không kịp tin."
+            },
+            {
+              "speaker": "Nguyễn Huệ",
+              "text": "Hai thứ đó gộp lại, mới thành một trận thắng."
+            },
+            {
+              "speaker": "Ngô Thì Nhậm",
+              "text": "Thần xin nâng bát rượu này, chúc mùng 7 vào Thăng Long."
+            },
+            {
+              "speaker": "Nguyễn Huệ",
+              "text": "Không. Ta chúc sớm hơn thế."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ngo-van-so--phan-van-lan",
+      "units": [
+        "ngo-van-so",
+        "phan-van-lan"
+      ],
+      "names": [
+        "Ngô Văn Sở",
+        "Phan Văn Lân"
+      ],
+      "axis": "Trục hai tướng giữ Bắc Hà – lui quân & rửa nhục",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            8,
+            8
+          ],
+          "title": "Gươm sau lưng",
+          "setting": "Ở Tam Điệp, trước khi vào trình diện Quang Trung, hai người buộc gươm sau lưng để xin chịu tội.",
+          "lines": [
+            {
+              "speaker": "Phan Văn Lân",
+              "text": "Nếu bệ hạ chém, xin chém tôi trước. Trận Như Nguyệt là lỗi của tôi."
+            },
+            {
+              "speaker": "Ngô Văn Sở",
+              "text": "Ông đem một nghìn quân lội sông giữa trời rét. Tôi là người cho ông đi."
+            },
+            {
+              "speaker": "Phan Văn Lân",
+              "text": "Tôi không chịu nổi cảnh chưa đánh đã lui. Thế mà rốt cuộc chỉ còn một mình một ngựa chạy về."
+            },
+            {
+              "speaker": "Ngô Văn Sở",
+              "text": "Tôi giấu việc thua ấy, rồi rút cả quân. Nhục của ông, tôi cũng mang một nửa."
+            },
+            {
+              "speaker": "Phan Văn Lân",
+              "text": "Vậy thì vào thôi. Hai người cùng mang thì nhẹ hơn."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            10,
+            10
+          ],
+          "title": "Trước đồn Ngọc Hồi",
+          "setting": "Rạng sáng mùng 5 Tết, Phan Văn Lân đứng ở hàng tiền quân sau những tấm ván phủ rơm ướt; Ngô Văn Sở đi từ trung quân lên.",
+          "lines": [
+            {
+              "speaker": "Ngô Văn Sở",
+              "text": "Bệ hạ cho ông đi tiên phong. Ông biết vì sao không?"
+            },
+            {
+              "speaker": "Phan Văn Lân",
+              "text": "Vì tôi đã thua một lần, nên phải thắng lần này."
+            },
+            {
+              "speaker": "Ngô Văn Sở",
+              "text": "Không. Vì ông là người duy nhất trong chúng ta đã dám đánh khi ai cũng lui."
+            },
+            {
+              "speaker": "Phan Văn Lân",
+              "text": "Lần ấy tôi đánh vì giận. Lần này tôi đánh vì đã biết sợ."
+            },
+            {
+              "speaker": "Ngô Văn Sở",
+              "text": "Biết sợ mà vẫn đứng hàng đầu. Thế là đủ."
+            },
+            {
+              "speaker": "Phan Văn Lân",
+              "text": "Ông giữ trung quân cho chắc. Khi ván đổ xuống, tôi không muốn quay đầu nhìn lại."
+            }
+          ]
+        },
+        {
+          "rank": "A",
+          "chapterRange": [
+            12,
+            12
+          ],
+          "title": "Thăng Long buổi trưa",
+          "setting": "Giữa trưa mùng 5, quân vào Thăng Long. Hai người đứng ở chỗ năm trước họ đã bỏ thành mà đi.",
+          "lines": [
+            {
+              "speaker": "Phan Văn Lân",
+              "text": "Năm trước ta lui qua đây, giữa trưa, người ta mới biết là quân mình rút."
+            },
+            {
+              "speaker": "Ngô Văn Sở",
+              "text": "Hôm nay cũng giữa trưa. Người ta biết là quân mình về."
+            },
+            {
+              "speaker": "Phan Văn Lân",
+              "text": "Ông giữ được Bắc Hà một năm, rồi lui đúng lúc. Tôi chỉ biết lội sông."
+            },
+            {
+              "speaker": "Ngô Văn Sở",
+              "text": "Có những việc tôi làm ở Bắc Hà, tôi không muốn ai chép lại."
+            },
+            {
+              "speaker": "Phan Văn Lân",
+              "text": "Chuyện Võ Văn Nhậm?"
+            },
+            {
+              "speaker": "Ngô Văn Sở",
+              "text": "...Hôm nay là Tết. Để chuyện ấy cho người đời sau phán xét.",
+              "note": "Hoàng Lê nhất thống chí chép trận Như Nguyệt của Phan Văn Lân và việc Sở giấu tin bại trận khi rút quân. Đại Nam thực lục chép Sở mật báo Nhậm làm phản. Lời thoại là viết thêm."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

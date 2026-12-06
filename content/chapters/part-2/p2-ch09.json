@@ -1,0 +1,532 @@
+{
+  "id": "p2-ch09",
+  "part": 2,
+  "stage": 3,
+  "number": 9,
+  "title": "Pháo Đài Hoa Lư",
+  "context": "Năm 968 Bộ Lĩnh lên ngôi, đặt quốc hiệu Đại Cồ Việt, dời kinh về Hoa Lư, dựng kinh đô mới, đắp thành, đào hào. Toán cướp quấy phá trong lúc xây thành là hư cấu.",
+  "seed": 2209,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "=": "road",
+      "h": "hill",
+      "f": "forest",
+      "M": "mountain",
+      "C": "cliff",
+      "c": "cave",
+      "G": "gate",
+      "s": "swamp",
+      "L": "rampart"
+    },
+    "rows": [
+      "MMCCMM....MMCCCMMM",
+      "M....M..h.M.....CM",
+      "C.....=====.....CC",
+      "C..f..=...=..s..LG",
+      "M.....=...=.....LM",
+      "MM....=.h.====..LM",
+      "C.....=.......=..C",
+      "C..s..=..f....=..C",
+      "M.....=====...=..M",
+      "M.h...........=.MM",
+      "MMCCMMMM..MMCCMMMM"
+    ]
+  },
+  "areas": {
+    "xay-a": {
+      "rect": [
+        6,
+        0,
+        7,
+        1
+      ]
+    },
+    "xay-b": {
+      "rect": [
+        8,
+        0,
+        9,
+        1
+      ]
+    },
+    "xay-c": {
+      "rect": [
+        8,
+        9,
+        9,
+        10
+      ]
+    },
+    "xay-d": {
+      "rect": [
+        14,
+        2,
+        15,
+        4
+      ]
+    },
+    "xay-e": {
+      "rect": [
+        1,
+        3,
+        2,
+        5
+      ]
+    }
+  },
+  "turnLimit": 10,
+  "startingSupply": 60,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "dinh-bo-linh",
+      "unitId": "dinh-bo-linh",
+      "at": [
+        8,
+        5
+      ]
+    },
+    {
+      "id": "le-hoan",
+      "unitId": "le-hoan",
+      "at": [
+        7,
+        4
+      ]
+    },
+    {
+      "id": "nguyen-bac",
+      "unitId": "nguyen-bac",
+      "at": [
+        9,
+        4
+      ]
+    },
+    {
+      "id": "dinh-dien",
+      "unitId": "dinh-dien",
+      "at": [
+        7,
+        6
+      ]
+    },
+    {
+      "id": "dinh-lien",
+      "unitId": "dinh-lien",
+      "at": [
+        9,
+        6
+      ]
+    },
+    {
+      "id": "pham-phong-at",
+      "unitId": "pham-phong-at",
+      "at": [
+        10,
+        5
+      ]
+    },
+    {
+      "id": "luu-co",
+      "unitId": "luu-co",
+      "at": [
+        6,
+        5
+      ]
+    },
+    {
+      "id": "trinh-tu",
+      "unitId": "trinh-tu",
+      "at": [
+        8,
+        3
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "cuop-1",
+      "unitId": "giac-cuop-hoa-lu",
+      "at": [
+        17,
+        3
+      ],
+      "behavior": "raid",
+      "tag": "cuop"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 2,
+      "units": [
+        {
+          "id": "cuop-2",
+          "unitId": "giac-cuop-hoa-lu",
+          "at": [
+            9,
+            10
+          ],
+          "behavior": "raid",
+          "tag": "cuop"
+        },
+        {
+          "id": "cuop-3",
+          "unitId": "giac-cuop-hoa-lu",
+          "at": [
+            7,
+            0
+          ],
+          "behavior": "raid",
+          "tag": "cuop"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "units": [
+        {
+          "id": "cuop-4",
+          "unitId": "giac-cuop-hoa-lu",
+          "at": [
+            17,
+            3
+          ],
+          "behavior": "raid",
+          "tag": "cuop"
+        },
+        {
+          "id": "cuop-5",
+          "unitId": "giac-cuop-hoa-lu",
+          "at": [
+            8,
+            10
+          ],
+          "behavior": "raid",
+          "tag": "cuop"
+        },
+        {
+          "id": "cuop-6",
+          "unitId": "giac-cuop-hoa-lu",
+          "at": [
+            9,
+            0
+          ],
+          "behavior": "charge",
+          "tag": "cuop"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "units": [
+        {
+          "id": "dau-so-cuop",
+          "unitId": "dau-so",
+          "at": [
+            17,
+            3
+          ],
+          "behavior": "charge",
+          "tag": "cuop"
+        },
+        {
+          "id": "cuop-7",
+          "unitId": "giac-cuop-hoa-lu",
+          "at": [
+            6,
+            0
+          ],
+          "behavior": "raid",
+          "tag": "cuop"
+        },
+        {
+          "id": "cuop-8",
+          "unitId": "giac-cuop-hoa-lu",
+          "at": [
+            9,
+            10
+          ],
+          "behavior": "raid",
+          "tag": "cuop"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "tuong-a",
+      "trigger": {
+        "counter": "presence:xay-a",
+        "atLeast": 2
+      },
+      "effects": [
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "tuong-a",
+              "unitId": "tuong-thanh",
+              "at": [
+                6,
+                1
+              ],
+              "tag": "tuong"
+            }
+          ]
+        },
+        {
+          "type": "counter",
+          "name": "tuong-xong",
+          "add": 1
+        },
+        {
+          "type": "notice",
+          "text": "Đoạn tường thứ nhất đã dựng xong."
+        }
+      ]
+    },
+    {
+      "id": "tuong-b",
+      "trigger": {
+        "counter": "presence:xay-b",
+        "atLeast": 2
+      },
+      "effects": [
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "tuong-b",
+              "unitId": "tuong-thanh",
+              "at": [
+                9,
+                1
+              ],
+              "tag": "tuong"
+            }
+          ]
+        },
+        {
+          "type": "counter",
+          "name": "tuong-xong",
+          "add": 1
+        },
+        {
+          "type": "notice",
+          "text": "Đoạn tường thứ hai đã dựng xong."
+        }
+      ]
+    },
+    {
+      "id": "tuong-c",
+      "trigger": {
+        "counter": "presence:xay-c",
+        "atLeast": 2
+      },
+      "effects": [
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "tuong-c",
+              "unitId": "tuong-thanh",
+              "at": [
+                8,
+                9
+              ],
+              "tag": "tuong"
+            }
+          ]
+        },
+        {
+          "type": "counter",
+          "name": "tuong-xong",
+          "add": 1
+        },
+        {
+          "type": "notice",
+          "text": "Đoạn tường thứ ba đã dựng xong."
+        }
+      ]
+    },
+    {
+      "id": "tuong-d",
+      "trigger": {
+        "counter": "presence:xay-d",
+        "atLeast": 2
+      },
+      "effects": [
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "tuong-d",
+              "unitId": "tuong-thanh",
+              "at": [
+                15,
+                3
+              ],
+              "tag": "tuong"
+            }
+          ]
+        },
+        {
+          "type": "counter",
+          "name": "tuong-xong",
+          "add": 1
+        },
+        {
+          "type": "notice",
+          "text": "Đoạn tường thứ tư đã dựng xong."
+        }
+      ]
+    },
+    {
+      "id": "tuong-e",
+      "trigger": {
+        "counter": "presence:xay-e",
+        "atLeast": 2
+      },
+      "effects": [
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "tuong-e",
+              "unitId": "tuong-thanh",
+              "at": [
+                1,
+                4
+              ],
+              "tag": "tuong"
+            }
+          ]
+        },
+        {
+          "type": "counter",
+          "name": "tuong-xong",
+          "add": 1
+        },
+        {
+          "type": "notice",
+          "text": "Đoạn tường thứ năm đã dựng xong."
+        }
+      ]
+    },
+    {
+      "id": "xong-som",
+      "trigger": {
+        "counter": "tuong-xong",
+        "atLeast": 5
+      },
+      "if": {
+        "type": "not",
+        "of": {
+          "type": "turn-reached",
+          "value": 8
+        }
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "xong-som",
+          "add": 1
+        }
+      ]
+    }
+  ],
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Dựng đủ 5 đoạn tường nối núi (đứng ở mỗi chỗ xây 2 lượt) trong 10 lượt",
+      "condition": {
+        "type": "counter-at-least",
+        "counter": "tuong-xong",
+        "value": 5
+      }
+    },
+    "secondary": [
+      {
+        "id": "som",
+        "text": "Dựng xong cả 5 đoạn trước lượt 8",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "xong-som",
+          "value": 1
+        },
+        "reward": {
+          "items": {
+            "binh-phu": 1
+          }
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "hoan",
+        "text": "Lê Hoàn hạ ít nhất 2 tên cướp",
+        "condition": {
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "le-hoan"
+          ],
+          "value": 2
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "tuong",
+        "text": "Không đoạn tường nào bị phá, không đơn vị nào gục",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "counter-at-most",
+              "counter": "down:tuong",
+              "value": 0
+            },
+            {
+              "type": "no-unit-lost"
+            }
+          ]
+        },
+        "reward": {
+          "weapons": [
+            "no-cung"
+          ]
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Mỗi đoạn tường cần quân ta đứng ở chỗ xây 2 lượt, cộng dồn: chia quân ra nhiều chỗ cùng lúc.",
+    "Cướp nhắm vào tường đã dựng. Tường là công trình của ta: không đi được, gục là mất.",
+    "Chỗ xây ở các khe núi và cửa đông.",
+    "Thắng chương này mở thăng cấp Thập Đạo Tướng Quân cho Lê Hoàn."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "dinh-bo-linh",
+      "le-hoan"
+    ]
+  },
+  "dialogues": {
+    "pre": "p2-ch09-pre",
+    "post": "p2-ch09-post"
+  }
+}

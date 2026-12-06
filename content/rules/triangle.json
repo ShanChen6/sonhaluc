@@ -1,0 +1,29 @@
+{
+  "$comment": "Vòng khắc chế (thiết kế 10 phần, 05/12/2026): Kiếm > Rìu > Thương > Kiếm, theo vũ khí đang cầm (kỵ binh cũng theo vũ khí). Mỗi cặp [bên lợi thế, bên bất lợi].",
+  "pairs": [
+    [
+      "sword",
+      "axe"
+    ],
+    [
+      "axe",
+      "spear"
+    ],
+    [
+      "spear",
+      "sword"
+    ],
+    [
+      "boat-light",
+      "boat-transport"
+    ],
+    [
+      "boat-transport",
+      "boat-war"
+    ],
+    [
+      "boat-war",
+      "boat-light"
+    ]
+  ]
+}

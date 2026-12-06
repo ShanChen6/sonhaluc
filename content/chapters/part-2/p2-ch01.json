@@ -1,0 +1,205 @@
+{
+  "id": "p2-ch01",
+  "part": 2,
+  "stage": 1,
+  "number": 1,
+  "title": "Trận Giả Cờ Lau",
+  "context": "Thuở nhỏ Đinh Bộ Lĩnh mồ côi cha, theo mẹ về ở Đào Áo, chăn trâu cùng trẻ trong thôn. Toàn thư chép cậu lấy bông lau làm cờ, bày trận đánh nhau, trẻ các thôn khác đều phục. Trận giả này dựng theo chuyện ấy.",
+  "seed": 2201,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "=": "road",
+      "r": "reeds",
+      "s": "swamp",
+      "R": "river",
+      "w": "shallow-water",
+      "B": "bridge",
+      "v": "village",
+      "f": "forest",
+      "h": "hill"
+    },
+    "rows": [
+      "vv.rr..RR...r..v",
+      "v...r..RR..rr..v",
+      "..f....RR.....f.",
+      ".rr...sRRs..r...",
+      "....==.BB.==....",
+      ".r....sRRs...rr.",
+      "..rr...RR..f....",
+      "f......RR...r..h",
+      "..r....ww.....r.",
+      ".....s.RR.s....."
+    ]
+  },
+  "areas": {},
+  "turnLimit": 7,
+  "startingSupply": 30,
+  "startingMorale": 55,
+  "player": [
+    {
+      "id": "dinh-bo-linh",
+      "unitId": "dinh-bo-linh",
+      "at": [
+        3,
+        4
+      ],
+      "weaponId": "gay-tre"
+    },
+    {
+      "id": "nguyen-bac",
+      "unitId": "nguyen-bac",
+      "at": [
+        2,
+        4
+      ],
+      "weaponId": "gay-tre"
+    },
+    {
+      "id": "dinh-dien",
+      "unitId": "dinh-dien",
+      "at": [
+        3,
+        3
+      ],
+      "weaponId": "gay-tre"
+    },
+    {
+      "id": "tre-1",
+      "unitId": "tre-chan-trau",
+      "at": [
+        2,
+        5
+      ]
+    },
+    {
+      "id": "tre-2",
+      "unitId": "tre-chan-trau",
+      "at": [
+        4,
+        5
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "dau-tro",
+      "unitId": "dau-tro-lang-ben",
+      "at": [
+        14,
+        4
+      ],
+      "behavior": "hold",
+      "isBoss": true
+    },
+    {
+      "id": "tre-b1",
+      "unitId": "tre-lang-ben",
+      "at": [
+        12,
+        3
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "tre-b2",
+      "unitId": "tre-lang-ben",
+      "at": [
+        13,
+        5
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "tre-b3",
+      "unitId": "tre-lang-ben",
+      "at": [
+        11,
+        6
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "tre-b4",
+      "unitId": "tre-lang-ben",
+      "at": [
+        12,
+        2
+      ],
+      "behavior": "in-range",
+      "weaponId": "cung-go"
+    }
+  ],
+  "reinforcements": [],
+  "events": [],
+  "practice": true,
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Đánh đầu trò làng bên ra khỏi sân trong 7 lượt",
+      "condition": {
+        "type": "defeat-unit",
+        "unitId": "dau-tro"
+      }
+    },
+    "secondary": [
+      {
+        "id": "ven-toan",
+        "text": "Không ai bên ta bị loại khỏi sân",
+        "condition": {
+          "type": "no-unit-lost"
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "co-lau",
+        "text": "Đinh Bộ Lĩnh tự tay hạ đầu trò làng bên",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "down-by:dinh-bo-linh:dau-tro",
+          "value": 1
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "nhanh",
+        "text": "Xong trong 5 lượt",
+        "condition": {
+          "type": "turns-at-most",
+          "value": 5
+        },
+        "reward": {
+          "weapons": [
+            "kiem-sat"
+          ]
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Trận giả: không mất Độ bền vũ khí, ai về 0 HP thì rời sân chứ không gục.",
+    "Cầu tre giữa sông là lối qua duy nhất cho cả bọn: giữ đầu cầu thì địch phải dồn hàng một.",
+    "Trẻ làng bên cầm gậy như ta; đầu trò đứng yên chờ ở bờ đông."
+  ],
+  "rewards": {
+    "materials": 1
+  },
+  "deployment": {
+    "forced": [
+      "dinh-bo-linh"
+    ]
+  },
+  "dialogues": {
+    "pre": "p2-ch01-pre",
+    "post": "p2-ch01-post"
+  }
+}

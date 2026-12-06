@@ -43,3 +43,24 @@ Phần VI đã đối chiếu kỹ từ trước, nên đợt này chỉ sửa �
 - **Boss có tên**: Mã Kỳ (Lạc Thủy, Kính Lộng, Tốt Động), Trần Trí và Phùng Quý (Kính Lộng), Sơn Thọ, Lương Nhữ Hốt (Đa Căng), Cầm Bành, Hoành Thành và Chu Kiệt (Khả Lưu), Nhậm Năng, Vương Thông, Trần Hiệp và Lý Lượng (Tốt Động), Liễu Thăng và Lương Minh (Mã Yên), Thôi Tụ và Hoàng Phúc (Xương Giang), Mộc Thạnh (Lê Hoa).
 - Thêm đơn vị sự kiện có tên ở Ch.1: Lê Thạch, Đinh Bồ, Lê Ngân (xông trận Lạc Thủy).
 - Support A Lê Lợi ↔ Lê Lai có thêm dòng ghi chú “truyền thuyết”.
+
+## Phần 8 (thiết kế 10 phần): Lê Lợi & Nguyễn Trãi 1416–1428
+
+Đối chiếu ngày 06/12/2026 với Toàn thư, Kỷ nhà Lê, Thái Tổ (các năm 1418–1428). Đặc tả ở [phan-8.md](../v10/phan-8.md). Các mục ở trên viết cho bản 7 phần cũ; mục này dùng cho 12 chương mới.
+
+### Có ghi chép
+- 1418: tháng giêng khởi binh ở Lam Sơn; Mã Kỳ tới đánh, Lê Lợi phục ở Lạc Thủy, chém hơn 3.000 thủ cấp; dời lên núi Chí Linh, bị đánh úp, mất gia thuộc; Lê Lợi cùng Lê Lễ, Lê Xí và mấy người nữa nương náu trên núi, hết lương. Tháng 9 Lý Bân đánh, phục ở Mường Một, tên thuốc độc, giặc chết quá nửa.
+- 1424: vây Trà Lân; Cầm Bành dựng rào lũy trên đỉnh núi; Lê Lợi thả thư trên bè lừa Phương Chính; Cầm Bành mở cửa hàng, lệnh không giết ai.
+- 1425: tháng 5 Lê Lễ phục ở Diễn Châu cướp hơn 300 thuyền lương của Trương Hùng; Lê Lễ, Lê Triện, Lê Sát, Lê Nhân Chú, Lê Bị 200 quân, 2 voi đánh úp Tây Đô; tháng 7 Trần Hãn 1000 quân, 1 voi đánh Tân Bình, Thuận Hóa, phục ở Hà Khương.
+- 10/1426: Vương Thông chia ba đường; Lê Triện nhử giặc qua cầu Tam La, "ruộng nước, bùn lầy"; Lê Lễ bắt gián điệp, lệnh nghe súng vẫn nằm im; phục ba mặt ở Tốt Động, Chúc Động; chém Trần Hiệp, Lý Lượng. Lê Lợi khi ấy chưa ra bắc.
+- 1/1427: vây Đông Quan bốn cửa (Lê Khả Đông, Lê Lễ Nam, Lê Chửng Tây, Lê Triện Bắc); Nguyễn Trãi ở tầng hai lầu dinh Bồ Đề soạn thư. Ngày 7 tháng 2 Phương Chính đánh úp Cảo Động, Lê Triện tử trận. Cùng năm Lê Lễ đuổi Vương Thông tới My Động, voi sa lầy, bị bắt, không khuất phục, bị giết. Năm 1427 có giết "Tư mã Lê Lai" vì cậy công.
+- 1427: Nguyễn Trãi cùng viên chỉ huy họ Tăng đi dụ thành Tam Giang; Thị Cầu, Điêu Diêu hàng; tháng 6 Lưu Thanh giữ Tam Giang hàng.
+- 8/9/1427 thành Xương Giang bị hạ. 18/9 Liễu Thăng qua Pha Lũy; Lê Sát, Lê Nhân Chú, Lê Lãnh, Lê Liệt, Lê Thụ phục ở Chi Lăng; Lê Lựu lui dần, giả thua; 20/9 Liễu Thăng bị chém ở núi Mã Yên; sau đó Lương Minh bị chém, Lý Khánh tự tử.
+- Lê Hoa: Phạm Văn Xảo, Lê Khả cầm cự Mộc Thạnh, vua dặn đặt phục chớ đánh; sau khi đưa phù ấn, sắc thư Liễu Thăng sang, Mộc Thạnh tan chạy; phá ở Lãnh Câu, Đan Xá.
+- 10/1427: Thôi Tụ, Hoàng Phúc đắp lũy giữa đồng Xương Giang; mưa to gió lớn; đêm bắn súng làm hiệu không ai cứu; Trần Hãn chặn đường lương; ngày 15 bắt sống hai tướng.
+- 12/1427: hội thề phía nam thành Đông Quan; tướng sĩ đòi giết, vua dụ không giết kẻ đã hàng; cấp thuyền, lương, ngựa; ngày 17 Vương Thông đi. Đầu năm 1428 Nguyễn Trãi soạn Bình Ngô đại cáo.
+
+### Truyền thuyết, suy diễn, hư cấu
+- **Truyền thuyết:** hội thề Lũng Nhai năm 1416 (sách đời sau); Lê Lai mặc áo vua cứu chúa, lời dặn giỗ Lê Lai trước.
+- **Suy diễn:** Nguyễn Trãi, Trần Nguyên Hãn ở Trà Lân; Lê Lợi đi cùng cánh Tây Đô năm 1425; Nguyễn Xí ở Tốt Động; Nguyễn Xí, Trần Nguyên Hãn giữ cửa Tây, cửa Đông Đông Quan.
+- **Hư cấu:** đá lăn ở Mường Một; sứ giả ra thành gọi viện; toán quân Minh cố đánh chặn ở Ch.8; toán quân không chịu rút ở Ch.12.

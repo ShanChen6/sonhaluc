@@ -81,3 +81,29 @@ Ch.1, 2, 9 dùng chức danh chung vì sử không chép tên.
 
 ### Support
 Bỏ ba trục Huệ ↔ Bùi Thị Xuân, Bùi Thị Xuân ↔ Trần Quang Diệu, Võ Văn Dũng ↔ Thủy tướng (8 hội thoại). Thay bằng Huệ ↔ Nguyễn Lữ (3), Huệ ↔ Võ Văn Nhậm (3), Ngô Văn Sở ↔ Phan Văn Lân (3). Phần VII nay có 15 hội thoại.
+
+## Phần 10 theo thiết kế 10 phần (06/12/2026)
+
+Phần VII cũ nay là **Phần 10 – Áo Vải Cờ Đào**, 12 chương, đặc tả ở [v10/phan-10.md](../v10/phan-10.md). Các mục đối chiếu ở trên vẫn dùng; số chương cũ khác số chương mới. Bản HLNTC dùng để đối chiếu là bản dịch Ngô gia văn phái (lichsuvietnam.info), chỉ trích đoạn ngắn.
+
+### Quyết định
+- **Bùi Thị Xuân, Trần Quang Diệu, Võ Văn Dũng không ra trận** (Shan chốt 05/12/2026, giữ kết quả rà soát nhân vật). Chỉ nhắc ở đoạn kết Ch.12. Wikipedia tiếng Anh có nhắc Bùi Thị Xuân dẫn voi năm 1789, nhưng câu ấy không dẫn nguồn.
+
+### Đối chiếu thêm với HLNTC
+- **Ch.6 (hồi 4)**: Chỉnh lấy kho Vị Hoàng ngày mồng 6 tháng 6 năm 1786, đốt lửa làm hiệu; thủy quân Tây Sơn phá Đinh Tích Nhưỡng ở cửa Luộc khi gió đông nam thổi mạnh. Thuyền tới bến Nam Dư, quân lên bộ đánh úp thủy binh ở cửa Thúy Ái (đang buộc thuyền lên bờ); quân quận Thạc (Hoàng Phùng Cơ) ở hồ Vạn Xuân đang ăn cơm thì vỡ. Ở bến Tây Long chúa Trịnh Khải cưỡi voi cầm cờ đỏ đốc chiến; quân Tây Sơn dùng **hỏa hổ** phun lửa, quân Trịnh vỡ, chúa trốn trong hòm da sau bành voi chạy về phía tây. Huệ vào Thăng Long ngày 26 tháng 6, cấm cướp bóc.
+- **Ch.7 (hồi 11, 13–14)**: Ngô Thì Nhậm ra với Tây Sơn năm 1788 (hồi 11), được để lại Thăng Long cùng Sở, Lân, Nguyễn Văn Dụng, Nguyễn Văn Tuyết, Trần Thuận Ngôn; Huệ gọi Tuyết là cháu. Nhậm bàn "đánh không được, giữ không vững", rút thủy quân ra Biện Sơn, bộ binh về Tam Điệp. Lân đem 1.000 quân lội sông Như Nguyệt, thua. Sở giấu tin thua; giữa trưa qua Phú Xuyên người ta mới biết; ngày 20 về Tam Điệp, ngày 24 Tuyết tới Phú Xuân.
+- **Ch.8–12 (hồi 14)**: như mục "Khớp" ở trên (Ch.9–12 cũ). Thêm: năm đạo quân (Sở trung quân, Lân tiền quân, Hám Hổ Hầu hậu quân, đô đốc Lộc và Tuyết tả quân theo đường biển, đô đốc Bảo và Long hữu quân); quân Thanh vỡ ở Ngọc Hồi chạy về, thấy nghi binh trên đê Yên Duyên, lại gặp voi Đại Áng, trốn xuống đầm Mực; Tôn Sĩ Nghị chạy qua cầu phao, cầu đứt.
+
+### Hư cấu, truyền thuyết trong Phần 10
+- Ch.1: trận đánh đồn phủ và gia binh cường hào (hư cấu); mở kho chia thóc (truyền thống dân gian).
+- Ch.2: kế cũi tù (truyền thuyết).
+- Ch.3: tướng giữ thành không tên, kho hỏa khí, hai thuyền chạy ra biển (hư cấu; ĐNTL chép Nguyễn Phúc Ánh thoát ra đảo).
+- Ch.4: pháo trên cù lao (theo các sách đời sau).
+- Ch.5: nước dâng (chi tiết của game).
+- Ch.7: quân Thanh, hương binh đuổi theo đường rút (HLNTC chép quân Thanh không truy kích).
+- Ch.8: toán do thám, thổ phỉ dọc đường.
+- Ch.12: chiến bào nhuộm khói súng (giai thoại, HLNTC ghi "có sách chép").
+
+### Chưa đối chiếu
+- Tên tướng giữ thành Gia Định năm 1777, số quân Xiêm năm 1785.
+- Năm mất của Bùi Thị Xuân, Trần Quang Diệu (1802) ở đoạn kết lấy theo sử thông dụng, chưa đối chiếu ĐNTL.

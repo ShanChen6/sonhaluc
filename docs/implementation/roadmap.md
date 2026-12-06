@@ -23,21 +23,24 @@ Lộ trình chia theo mốc (milestone). Mỗi mốc có **đầu ra kiểm ch�
 - [x] Chốt công nghệ: **Next.js + React + Tailwind + PixiJS 8**, giống Cờ Lau (xem [architecture.md](architecture.md)).
 - [x] Khởi tạo project Next.js 16 + pnpm, theo cấu hình của Cờ Lau (ESLint chặn import vào `src/core`, knip, `node:test` qua tsx, Playwright). RNG có seed ở `src/core/rng.ts`.
 - [x] CI: `pnpm check` + build + smoke test trên mỗi push vào `develop`/`main` và mỗi PR (`.github/workflows/ci.yml`).
-- [ ] Nối Vercel (preview cho `develop`, production cho `main`): Shan làm trên tài khoản Vercel, region `sin1` đã đặt trong `vercel.json`.
+- [x] Nối Vercel (preview cho `develop`, production cho `main`), region `sin1` trong `vercel.json`.
 
 **Hoàn thành khi:** `pnpm check` và `pnpm build` chạy xanh trên CI, trang landing deploy được lên Vercel.
 
 ## M1 — Lõi chiến đấu
 
-- [ ] Canvas co giãn theo màn hình, camera kéo/zoom, `InputAdapter` cho chuột/cảm ứng/bàn phím.
-- [ ] Lưới ô vuông, loại địa hình, chi phí di chuyển theo nhóm di chuyển (bộ, kỵ, thủy, bay/đặc biệt).
-- [ ] Tìm đường & vùng di chuyển (BFS/Dijkstra theo chi phí), vùng tấn công.
-- [ ] Vòng lặp lượt: Lượt ta → Lượt địch → (Lượt bên thứ ba) → sự kiện đầu lượt.
-- [ ] Giao tranh: Hit / Crit / BaseDmg / FinalDmg / Follow-up theo [combat-spec.md](combat-spec.md).
-- [ ] Vòng khắc chế (bộ binh, thủy quân, công sự).
-- [ ] Sĩ khí, Lương thảo, Độ bền vũ khí ở mức cơ bản.
-- [ ] AI địch cơ bản: tấn công mục tiêu tốt nhất trong tầm, giữ chốt, đứng yên chờ kích hoạt.
+- [x] Canvas co giãn theo màn hình (PixiJS 8, `src/app/game/stage/BattleStage.tsx`); chạm/nhấp chọn ô, Esc để hủy.
+- [ ] Camera kéo/zoom và `InputAdapter` đầy đủ (bàn phím di con trỏ): làm khi bản đồ lớn hơn màn hình (M2).
+- [x] Lưới ô vuông, loại địa hình, chi phí di chuyển theo nhóm di chuyển (`content/terrain/terrain.json`, `src/core/grid`).
+- [x] Tìm đường & vùng di chuyển (Dijkstra theo chi phí), vùng tấn công.
+- [x] Vòng lặp lượt: Lượt ta → Lượt địch → sự kiện đầu lượt (hồi máu, Lương thảo). Mọi thay đổi qua `Command`, phát lại được. Lượt bên thứ ba để sau.
+- [x] Giao tranh: Hit / Crit / BaseDmg / FinalDmg / Follow-up theo [combat-spec.md](combat-spec.md); hằng số đọc từ `content/rules/constants.json`.
+- [x] Vòng khắc chế bộ binh và thủy quân (`content/rules/triangle.json`). Đòn công sự nhân hệ số qua `effectiveAgainst`; HP công sự làm ở M2.
+- [x] Sĩ khí, Lương thảo, Độ bền vũ khí ở mức cơ bản.
+- [x] AI địch cơ bản theo [ai-spec.md](ai-spec.md): chấm điểm nước đi, hành vi `charge`, `hold`, `guard-area`, `in-range`. Phối hợp (độ khó Khó) để sau.
 - [x] Bộ RNG có seed để tái lập trận đấu và viết test (làm sớm ở M0).
+
+**Trạng thái (05/12/2026):** trận thử ở `/game` chơi được tới thắng hoặc thua; 45 test lõi và smoke test bàn cờ xanh.
 
 **Hoàn thành khi:** chơi được một trận test thắng/thua; công thức có unit test bao phủ các ca biên (clamp 5–100, Follow-up ngưỡng 4, Sĩ khí < 30 / ≥ 70).
 
@@ -50,31 +53,43 @@ Chọn hai chương đối lập để kiểm chứng hệ thống:
 | **Ch.1 – Khởi nghĩa từ Ái Châu** | Hướng dẫn cơ bản: di chuyển theo địa hình, tầm đánh, EXP, nhiệm vụ 4 tầng, giới hạn lượt |
 | **Ch.6 – Đại thắng Bạch Đằng** | Cơ chế khó nhất: chu kỳ thủy triều theo lượt, bãi cọc ngầm ẩn/lộ, thuyền nhẹ vs lâu thuyền, kỹ năng **Hiệu lệnh Bạch Đằng** |
 
-- [ ] Nhập chỉ số cơ sở & Growth Rates **tạm** cho đội hình khởi đầu (cân bằng làm ở M6): Quân sư (nhân vật người chơi), Ngô Quyền, Dương Tam Kha, Đinh Công Trứ, Thủy tướng ven sông, Nghĩa binh Ái Châu (+ boss Kiều Công Tiễn, Lưu Hoằng Tháo).
-- [ ] Dữ liệu 2 chương theo [data-model.md](data-model.md).
-- [ ] Hình tạm bằng code (khối màu, ký hiệu binh chủng) vì thiết kế hình ảnh để sau.
-- [ ] Giao diện bàn cờ + thanh trạng thái (Sĩ khí, Lương thảo, Độ bền, Support), responsive cho máy tính, máy tính bảng và điện thoại.
-- [ ] Màn hình đặt tên quân sư; điều kiện thua khi quân sư gục.
-- [ ] Màn hình mục tiêu chương, kết quả trận, hội thoại mở đầu/kết màn.
+- [x] Nhập chỉ số cơ sở & Growth Rates **tạm** cho đội hình khởi đầu (cân bằng làm ở M6): Quân sư (nhân vật người chơi), Ngô Quyền, Dương Tam Kha, Đinh Công Trứ, Thủy tướng ven sông, Nghĩa binh Ái Châu (+ boss Lưu Hoằng Tháo; boss Ch.1 là chỉ huy canh gác không tên, vì Kiều Công Tiễn chết ở Đại La).
+- [x] Dữ liệu 2 chương theo [data-model.md](data-model.md).
+- [x] Hình tạm bằng code (khối màu, ký hiệu binh chủng) vì thiết kế hình ảnh để sau.
+- [ ] Giao diện bàn cờ + thanh trạng thái (Sĩ khí, Lương thảo, Độ bền, Support), responsive cho máy tính, máy tính bảng và điện thoại. *Đã có Sĩ khí, Lương thảo, Độ bền, con nước, nhiệm vụ; còn thiếu Support (M3) và kéo/phóng to bàn cờ: bản đồ 18 cột trên điện thoại còn nhỏ.*
+- [x] Màn hình đặt tên quân sư; điều kiện thua khi quân sư gục.
+- [x] Màn hình mục tiêu chương, kết quả trận, hội thoại mở đầu/kết màn.
 - [ ] Deploy bản web để chơi thử, kiểm tra trên điện thoại thật (iOS Safari, Android Chrome).
+
+**Trạng thái (05/12/2026):** `/game` chơi được từ màn tiêu đề → đặt tên → chọn Ch.1 hoặc Ch.6 → hội thoại → trận → kết quả → hội thoại sau trận, lưu tên và chương đã thắng trong localStorage. Trận thử cũ chuyển sang `/game/test`. EXP để M3. Còn chờ: thử trên điện thoại thật, kéo/phóng to bàn cờ.
 
 **Hoàn thành khi:** người chơi mới hoàn thành được cả 2 chương trên cả máy tính lẫn điện thoại mà không cần giải thích ngoài game; mọi nhiệm vụ phụ/thử thách đều có thể đạt được.
 
 ## M3 — Hệ thống tiến trình
 
-- [ ] EXP (100 EXP = 1 cấp), Growth Rates, màn hình tăng chỉ số.
-- [ ] Thăng cấp binh chủng (mốc Lv.10 + điều kiện cốt truyện/vật phẩm).
-- [ ] Điểm Support, bậc C/B/A, hiệu ứng chỉ số khi đứng kề, mở hội thoại theo chương.
-- [ ] Prep Phase: chọn đội hình, xoay tua nhân vật cùng Archetype, trang bị, sửa vũ khí.
+- [x] EXP (100 EXP = 1 cấp), Growth Rates, màn hình tăng chỉ số (nhật ký trận và màn tổng kết chương).
+- [x] Thăng cấp binh chủng (mốc Lv.10 + điều kiện cốt truyện/vật phẩm). *Bảng binh chủng Phần I ở GDD mục 3.3; điều kiện vật phẩm chưa có chương nào dùng.*
+- [x] Điểm Support, bậc C/B/A, hiệu ứng chỉ số khi đứng kề, mở hội thoại theo chương.
+- [x] Prep Phase: chọn đội hình, xoay tua nhân vật cùng Archetype, trang bị, sửa vũ khí. *Đổi người ở các ô không bắt buộc bằng đơn vị dự bị đứng được ở ô đó; ở Ch.1 và Ch.6 chưa có ai dự bị nên chưa thấy.*
 - [ ] Lưu/tải tiến trình (giữa chương và giữa các phần), gồm báu vật gia truyền của quân sư chuyển sang phần sau.
-- [ ] Thư viện *Sơn Hà Lục*: mở trang ghi chú lịch sử sau mỗi chương.
-- [ ] Định dạng bản lưu JSON có `version`, tách khỏi tài khoản (để sau này chuyển lên server riêng, rồi sang tài khoản chung ShanVerse).
+- [x] Thư viện *Sơn Hà Lục*: mở trang ghi chú lịch sử sau mỗi chương (đã có trang Ch.1 và Ch.6).
+- [x] Định dạng bản lưu JSON có `version`, tách khỏi tài khoản (để sau này chuyển lên server riêng, rồi sang tài khoản chung ShanVerse).
+
+- [x] Chọn độ khó Dễ / Bình thường / Khó trước khi vào mỗi phần (Shan thêm 05/12/2026).
+- [x] Kéo và phóng to bàn cờ (việc còn thiếu của M2).
+
+**Trạng thái (05/12/2026):** xong EXP, lên cấp, Support, độ khó, bản lưu v2, Thư viện, thăng cấp, kho đồ (vũ khí giữ Độ bền qua chương, vật liệu rèn, đổi và sửa vũ khí), chọn quân. Còn: lưu giữa chương. Báu vật gia truyền đã làm cùng Phần II. Theo Shan: làm lối chơi trước, cân bằng sau.
 
 ## M4 — Trọn Phần I
 
-- [ ] Dữ liệu 12 chương + 14 đoạn hội thoại Support Phần I (11 + 3 của trục Quân sư ↔ Ngô Quyền).
-- [ ] Biến cố Cổ Loa: Tam Kha cướp ngôi, Trà Hương, quay giáo Từ Liêm, Hoa Lư năm 951 (chương 9–12); đổi phe theo chương (Tam Kha, Dương Cát Lợi, Đỗ Cảnh Thạc).
+- [x] Dữ liệu 12 chương (bản đồ, quân, nhiệm vụ 4 tầng, hội thoại trước/sau trận, 6 cảnh giữa trận, trang Thư viện). Hội thoại Support Phần I đã có từ M3.
+- [x] Biến cố Cổ Loa: Tam Kha cướp ngôi, Trà Hương, quay giáo Từ Liêm, Hoa Lư năm 951 (chương 9–12); đổi phe theo chương (Tam Kha, Dương Cát Lợi, Đỗ Cảnh Thạc).
+- [x] Cơ chế mới: sự kiện kịch bản, công trình có HP, rút lui hoặc bị bắt ở 0 HP, địch chạy trốn và đánh phá, cổng đóng theo lượt, trận đêm, nhiệm vụ cầm cự và rút quân. Xem [data-model.md](data-model.md#bổ-sung-ở-m4-kịch-bản-trong-trận).
+- [x] Mở chương lần lượt.
+- [x] Kỹ năng riêng của nhân vật Phần I có hiệu lực trong trận (Giữ thành cố thủ, Quân Hoan Châu, Càn quét mặt nước, Che chở dòng chính, Dòng đích trưởng, Chiêu dụ, Ghi vào sử sách). Phần còn thiếu so với GDD ghi ở [combat-spec.md](combat-spec.md#ghi-chú-triển-khai-kỹ-năng-riêng-phần-i-m4-05122026).
 - [ ] Cân bằng độ khó, playtest toàn phần.
+
+**Trạng thái (05/12/2026):** chơi được Chương 1 đến 12 theo thứ tự. Chưa cân bằng (theo Shan: lối chơi trước, cân bằng sau): bot thử thô cho thấy Ch.5, Ch.6 thắng được dễ, còn Ch.9–12 khá nặng nếu quân sư chưa lên cấp.
 
 ## Sau M4 — Tài khoản riêng & lưu đám mây
 
@@ -94,6 +109,15 @@ Mỗi phần là một bản phát hành nhỏ, cơ chế mới đi kèm:
 | V – Hồ | Công sự đá có HP, pháo/hỏa khí, tuyến tiếp tế bị chia cắt, màn rút lui |
 | VI – Hậu Lê | Khởi nghĩa từ rừng núi, phục kích đường đèo, vây thành, chặn viện binh |
 | VII – Tây Sơn | Hành quân thần tốc nhiều chặng, thủy chiến cửa sông, hỏa công, thành lũy liên hoàn |
+
+### Phần II (05/12/2026)
+
+- [x] 12 chương chơi được, mở lần lượt sau khi thắng Phần I; màn chọn chương có thẻ theo phần. Ngày 05/12/2026 tách thành Phần II Đinh Bộ Lĩnh (Ch.1–5) và Phần III Lê Hoàn (Ch.1–7).
+- [x] Cơ chế mới: bãi lau che quân, địch đầu hàng ở 0 HP (sang phe ta), hành vi `march`, đổi tầm nhìn và lộ diện giữa trận, rút quân khỏi bản đồ theo kịch bản, trận diễn tập, *Hỏa công* theo chiều gió, cầu tre. Xem [data-model.md](data-model.md#bổ-sung-ở-phần-ii).
+- [x] Kỹ năng riêng của nhân vật Phần II. Xem [combat-spec.md](combat-spec.md#ghi-chú-triển-khai-kỹ-năng-riêng-phần-ii-m5-05122026).
+- [x] ~~Báu vật gia truyền~~ (đã bỏ cùng quân sư, 05/12/2026).
+- [x] Binh chủng Phần II (thập đạo bộ, cung, kỵ; *Hoàng đế Tiền Lê* bậc 3).
+- [ ] Cân bằng. Bot thử thô thắng được cả 12 chương ở mức Bình thường, nhưng Ch.3, Ch.5 (Phần II) và Ch.3 (Phần III) bot thắng dưới một nửa số lần; Phần III Ch.4, 5, 7 lại thắng quá nhanh. Số liệu này đo khi còn quân sư.
 
 GDD và kịch bản Support đã tách xong Phần VI và VII, xem [content-pipeline.md](content-pipeline.md#tách-phần-vi-hậu-lê-và-phần-vii-tây-sơn).
 

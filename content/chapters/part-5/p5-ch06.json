@@ -1,0 +1,451 @@
+{
+  "id": "p5-ch06",
+  "part": 5,
+  "stage": 2,
+  "number": 6,
+  "title": "Du Kích Rừng Sâu Chi Lăng (1076)",
+  "context": "Cuối năm 1076 quân Quách Quỳ vượt ải vào đất Lạng Châu. Phò mã Thân Cảnh Phúc, châu mục Lạng Châu, đánh chặn ở các ải rồi lui về rừng động Giáp đánh du kích (sách sử Tống và Đại Việt sử lược; Toàn thư không chép tên ông). Đoàn xe lương là chi tiết của game.",
+  "seed": 5106,
+  "map": {
+    "legend": {
+      "M": "mountain",
+      "f": "forest",
+      ".": "plain",
+      "h": "hill",
+      "=": "road"
+    },
+    "rows": [
+      "MM=MMMMMMMMMMMMMMMMMMM",
+      "Mf=ff..f.MMMff.f.fMMMM",
+      "M.=======.f..h...f.MMM",
+      "MMMMMMMM=MMMMMMMMMM.MM",
+      "Mff..f..=========..fMM",
+      "MMMMMMMMMMMMMMMM=MMMMM",
+      "Mf..ff.==========.f.fM",
+      "MMMMMMM=MMMMMMMMMMMMMM",
+      "Mff.f..=.f..ff...f.ffM",
+      "MMMMMMM=MMMMMMMMMMMMMM"
+    ]
+  },
+  "areas": {
+    "ra": {
+      "tiles": [
+        [
+          7,
+          9
+        ]
+      ]
+    }
+  },
+  "turnLimit": 18,
+  "startingSupply": 50,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "than-canh-phuc",
+      "unitId": "than-canh-phuc",
+      "at": [
+        10,
+        2
+      ]
+    },
+    {
+      "id": "dan-1",
+      "unitId": "dan-binh-khe-dong",
+      "at": [
+        5,
+        4
+      ]
+    },
+    {
+      "id": "dan-2",
+      "unitId": "dan-binh-khe-dong",
+      "at": [
+        12,
+        6
+      ]
+    },
+    {
+      "id": "dan-3",
+      "unitId": "dan-binh-khe-dong",
+      "at": [
+        10,
+        8
+      ]
+    },
+    {
+      "id": "cung-1",
+      "unitId": "cung-thu-ly",
+      "at": [
+        14,
+        4
+      ]
+    },
+    {
+      "id": "ky-1",
+      "unitId": "ky-binh-ly",
+      "at": [
+        4,
+        1
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "xe-1",
+      "unitId": "xe-luong-tong",
+      "at": [
+        2,
+        1
+      ],
+      "behavior": "flee",
+      "goalArea": "ra",
+      "tag": "xe"
+    },
+    {
+      "id": "ap-1",
+      "unitId": "ap-tai-tong",
+      "at": [
+        3,
+        1
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "xe-2",
+      "unitId": "xe-luong-tong",
+      "at": [
+        2,
+        0
+      ],
+      "behavior": "flee",
+      "goalArea": "ra",
+      "tag": "xe"
+    },
+    {
+      "id": "ap-2",
+      "unitId": "ap-tai-tong",
+      "at": [
+        1,
+        1
+      ],
+      "behavior": "charge"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 3,
+      "units": [
+        {
+          "id": "xe-3",
+          "unitId": "xe-luong-tong",
+          "at": [
+            2,
+            0
+          ],
+          "behavior": "flee",
+          "goalArea": "ra",
+          "tag": "xe"
+        },
+        {
+          "id": "ap-3",
+          "unitId": "ap-tai-tong",
+          "at": [
+            3,
+            1
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "xe-4",
+          "unitId": "xe-luong-tong",
+          "at": [
+            2,
+            1
+          ],
+          "behavior": "flee",
+          "goalArea": "ra",
+          "tag": "xe"
+        },
+        {
+          "id": "ap-4",
+          "unitId": "ap-tai-tong",
+          "at": [
+            1,
+            1
+          ],
+          "behavior": "charge"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "units": [
+        {
+          "id": "xe-5",
+          "unitId": "xe-luong-tong",
+          "at": [
+            2,
+            0
+          ],
+          "behavior": "flee",
+          "goalArea": "ra",
+          "tag": "xe"
+        },
+        {
+          "id": "ap-5",
+          "unitId": "ap-tai-tong",
+          "at": [
+            3,
+            1
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "xe-6",
+          "unitId": "xe-luong-tong",
+          "at": [
+            2,
+            1
+          ],
+          "behavior": "flee",
+          "goalArea": "ra",
+          "tag": "xe"
+        },
+        {
+          "id": "ap-6",
+          "unitId": "ap-tai-tong",
+          "at": [
+            1,
+            1
+          ],
+          "behavior": "charge"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "units": [
+        {
+          "id": "xe-7",
+          "unitId": "xe-luong-tong",
+          "at": [
+            2,
+            0
+          ],
+          "behavior": "flee",
+          "goalArea": "ra",
+          "tag": "xe"
+        },
+        {
+          "id": "ap-7",
+          "unitId": "ap-tai-tong",
+          "at": [
+            3,
+            1
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "xe-8",
+          "unitId": "xe-luong-tong",
+          "at": [
+            2,
+            1
+          ],
+          "behavior": "flee",
+          "goalArea": "ra",
+          "tag": "xe"
+        },
+        {
+          "id": "ap-8",
+          "unitId": "ap-tai-tong",
+          "at": [
+            1,
+            1
+          ],
+          "behavior": "charge"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "units": [
+        {
+          "id": "xe-9",
+          "unitId": "xe-luong-tong",
+          "at": [
+            2,
+            0
+          ],
+          "behavior": "flee",
+          "goalArea": "ra",
+          "tag": "xe"
+        },
+        {
+          "id": "ap-9",
+          "unitId": "ap-tai-tong",
+          "at": [
+            3,
+            1
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "xe-10",
+          "unitId": "xe-luong-tong",
+          "at": [
+            2,
+            1
+          ],
+          "behavior": "flee",
+          "goalArea": "ra",
+          "tag": "xe"
+        },
+        {
+          "id": "ap-10",
+          "unitId": "ap-tai-tong",
+          "at": [
+            1,
+            1
+          ],
+          "behavior": "charge"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "units": [
+        {
+          "id": "tk-1",
+          "unitId": "ky-tong-p5",
+          "at": [
+            2,
+            0
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "tk-2",
+          "unitId": "ky-tong-p5",
+          "at": [
+            2,
+            1
+          ],
+          "behavior": "charge"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "thoat-3",
+      "trigger": {
+        "counter": "escaped:xe",
+        "atLeast": 6
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Đã có 6 xe lương lọt về phía nam: không còn đủ xe để chặn."
+        }
+      ]
+    },
+    {
+      "id": "mot-xe",
+      "trigger": {
+        "counter": "down:xe",
+        "atLeast": 1
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p5-ch06-xe"
+        }
+      ]
+    }
+  ],
+  "vision": 4,
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Phá ít nhất 5 xe lương (trong 10 xe), giữ Thân Cảnh Phúc sống",
+      "condition": {
+        "type": "all",
+        "of": [
+          {
+            "type": "counter-at-least",
+            "counter": "down:xe",
+            "value": 5
+          },
+          {
+            "type": "protect-unit",
+            "unitId": "than-canh-phuc"
+          }
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "du-kich",
+        "text": "Không thành viên du kích nào bị hạ",
+        "condition": {
+          "type": "no-unit-lost"
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "bong-ma",
+        "text": "Thân Cảnh Phúc phá ít nhất 3 xe",
+        "condition": {
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "than-canh-phuc"
+          ],
+          "value": 3
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "sach",
+        "text": "Phá đủ 8 xe lương",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "down:xe",
+          "value": 8
+        },
+        "reward": {
+          "items": {
+            "chien-ma-lenh": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Xe lương Tống đi theo đường từ cửa ải phía bắc uốn qua ba khe núi xuống lối ra phía nam. Xe nặng không vượt núi được; tới lối ra là thoát. Kỵ binh cũng chỉ qua núi ở các khe đường.",
+    "Thân Cảnh Phúc bắn từ ô rừng thì địch không phản đòn được. Đêm: chỉ thấy địch trong 4 ô."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "than-canh-phuc"
+    ]
+  },
+  "dialogues": {
+    "pre": "p5-ch06-pre",
+    "post": "p5-ch06-post"
+  }
+}

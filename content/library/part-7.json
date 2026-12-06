@@ -1,0 +1,97 @@
+{
+  "$comment": "Sinh từ docs/design/library/part-7.md bằng pnpm story:build. Không sửa tay.",
+  "pages": [
+    {
+      "chapterId": "p7-ch01",
+      "title": "Đồ Bàn năm 1377",
+      "paragraphs": [
+        "Đầu năm 1377 vua Trần Duệ Tông thân chinh đánh Chiêm Thành, tiến sâu tới kinh thành Đồ Bàn thì trúng kế, tử trận. Tháng 6 cùng năm quân Chiêm theo đà kéo ra cướp, vào tới kinh thành. Từ đây, hơn mười năm, quân Chiêm của Chế Bồng Nga nhiều lần đánh ra Nghệ An, Thanh Hóa và cả Thăng Long."
+      ],
+      "source": "*Đại Việt sử ký toàn thư*, Kỷ nhà Trần, Duệ Tông năm Đinh Tỵ [1377].",
+      "inGame": "Toàn thư chép Trần Khát Chân lần đầu năm 1389; việc ông giữ làng biên năm 1377 là suy diễn. Trận giữ ba làng là chi tiết lối chơi."
+    },
+    {
+      "chapterId": "p7-ch02",
+      "title": "Giặc vào kinh thành",
+      "paragraphs": [
+        "Tháng 6 năm 1378 quân Chiêm theo đường sông Đại Hoàng ra cướp kinh thành. Đỗ Tử Bình đem quân chống, không nổi. Một năm trước đó, quân Chiêm cũng đã vào kinh thành sau trận Đồ Bàn."
+      ],
+      "source": "*Đại Việt sử ký toàn thư*, Kỷ nhà Trần, Phế Đế năm Mậu Ngọ [1378].",
+      "inGame": "Trần Khát Chân giữ thành là suy diễn. Thuyền lửa và ba bến cổng ven sông là chi tiết lối chơi."
+    },
+    {
+      "chapterId": "p7-ch03",
+      "title": "Nghệ An, Diễn Châu",
+      "paragraphs": [
+        "Tháng 2 năm 1380 Chiêm Thành xúi người Tân Bình, Thuận Hóa ra cướp Nghệ An, Diễn Châu. Tháng 3 họ lại cướp Thanh Hóa; Lê Quý Ly coi thủy quân, Đỗ Tử Bình coi bộ binh đi chống, đóng cọc giữa sông Ngu Giang cầm cự.",
+        "Hà Đức Lân và Lương Nguyên Bưu về sau đều làm quan Hành khiển. Lương Nguyên Bưu người Tuyên Quang."
+      ],
+      "source": "*Đại Việt sử ký toàn thư*, Kỷ nhà Trần, Phế Đế năm Canh Thân [1380]; Thiếu Đế năm Kỷ Mão [1399].",
+      "inGame": "Trận vây thành Nghệ An là hư cấu (GDD ghi năm 1388; game dời về năm 1380 cho khớp một lần cướp có chép). Việc hai ông theo Trần Khát Chân từ đây là suy diễn."
+    },
+    {
+      "chapterId": "p7-ch04",
+      "title": "Lui về Hải Triều",
+      "paragraphs": [
+        "Tháng 11 năm 1389 Chế Bồng Nga lại tiến ra. Thượng hoàng Nghệ Tông sai Trần Khát Chân đem quân đi chặn; ông nhận lệnh, khảng khái nhỏ nước mắt, Thượng hoàng cũng khóc. Đến Hoàng Giang gặp giặc, Khát Chân xem thế đất thấy không thể đánh, bèn lui về giữ sông Hải Triều. Trần Khát Chân là dòng dõi Bảo Nghĩa Vương Trần Bình Trọng."
+      ],
+      "source": "*Đại Việt sử ký toàn thư*, Kỷ nhà Trần, Thuận Tông năm Kỷ Tỵ [1389] và chú thích của bản dịch.",
+      "inGame": "Trận cản hậu và cống đê làm ngập ruộng là chi tiết lối chơi. GDD cho hộ tống Thượng hoàng; game đổi thành rút quân Long Tiệp vì Thượng hoàng không ra trận. Phạm Ngưu Tất, Phạm Tổ Thu theo ông từ trận này là suy diễn."
+    },
+    {
+      "chapterId": "p7-ch05",
+      "title": "Ba Lậu Kê",
+      "paragraphs": [
+        "Tháng giêng năm 1390 Chế Bồng Nga cùng Nguyên Diệu (người tôn thất nhà Trần đã theo Chiêm) đem hơn 100 chiến thuyền đến xem đồn quân ta ở Hải Triều. Tiểu thần của Bồng Nga là Ba Lậu Kê bị trách phạt, sợ bị giết, trốn sang quân ta, chỉ chiếc thuyền sơn xanh là thuyền của vua Chiêm."
+      ],
+      "source": "*Đại Việt sử ký toàn thư*, Kỷ nhà Trần, Thuận Tông năm Canh Ngọ [1390].",
+      "inGame": "Cuộc đón Ba Lậu Kê trong đêm và tiểu tướng Chiêm là hư cấu. Hồ Nguyên Trừng có mặt ở Hải Triều là hư cấu."
+    },
+    {
+      "chapterId": "p7-ch06",
+      "title": "Trận Hải Triều",
+      "paragraphs": [
+        "Ngày 23 tháng giêng năm 1390 Trần Khát Chân sai các cây súng cùng bắn vào thuyền sơn xanh, trúng chết Chế Bồng Nga. Nguyên Diệu chém lấy đầu chạy sang đồn quân ta, bị Phạm Nhũ Lặc, Dương Ngang giết. Khát Chân sai quân giám Lê Khát Khiêm bỏ đầu vào hòm đem về hành tại Bình Than. Tướng Chiêm La Ngai đem quân về nước. Sau trận Khát Chân được làm Long Tiệp phụng thần nội vệ thượng tướng quân, tước Vũ Tiết Quan nội hầu.",
+        "Chú thích của bản dịch giải chữ \"súng\" ở đây là hỏa súng: đây là một trong những lần sớm nhất sử nước ta chép hỏa khí trên chiến trường."
+      ],
+      "source": "*Đại Việt sử ký toàn thư*, Kỷ nhà Trần, Thuận Tông năm Canh Ngọ [1390] và chú thích của bản dịch.",
+      "inGame": "Gò chỉ thuyền và cách đặt quân là chi tiết lối chơi."
+    },
+    {
+      "chapterId": "p7-ch07",
+      "title": "Lỗ Vương ở Nông Cống",
+      "paragraphs": [
+        "Tháng 9 năm 1389 Nguyễn Kỵ người Nông Cống tụ họp bè đảng đi cướp, tự xưng Lỗ Vương. Cùng năm, tháng 12, nhà sư Phạm Sư Ôn nổi lên ở Quốc Oai, vào kinh thành ba ngày rồi bị tướng Hoàng Phụng Thế dẹp."
+      ],
+      "source": "*Đại Việt sử ký toàn thư*, Kỷ nhà Trần, Thuận Tông năm Kỷ Tỵ [1389].",
+      "inGame": "Toàn thư không chép ai dẹp Nguyễn Kỵ; trận năm 1390 và vai của Trần Khát Chân là suy diễn. GDD ghi \"Phạm Sư Ôn ở Nông Cống 1391\" là nhầm nên game đổi thành Nguyễn Kỵ."
+    },
+    {
+      "chapterId": "p7-ch08",
+      "title": "Thành Tây Đô",
+      "paragraphs": [
+        "Tháng giêng năm 1397 Lê Quý Ly sai Đỗ Tỉnh xem đất, xây thành ở động An Tôn, Thanh Hóa, lập tông miếu, đàn xã tắc, có ý dời đô; tháng 3 xong. Nguyễn Nhữ Thuyết dâng thư can rằng \"cốt ở đức chứ không cốt ở hiểm\", Quý Ly không nghe. Cùng năm Hà Đức Lân nói kín với người nhà rằng phép khai ruộng chỉ để cướp ruộng dân, bị giáng làm Hộ bộ thượng thư."
+      ],
+      "source": "*Đại Việt sử ký toàn thư*, Kỷ nhà Trần, Thuận Tông năm Đinh Sửu [1397].",
+      "inGame": "Cuộc đưa cậu bé Trần Nguyên Hãn ra khỏi Thanh Hóa là hư cấu; mối nối giữa Nguyên Hãn và Trần Khát Chân là hư cấu."
+    },
+    {
+      "chapterId": "p7-ch09",
+      "title": "Mưu trừ Quý Ly",
+      "paragraphs": [
+        "Mùa hạ năm 1399 Quý Ly ép vua Thuận Tông xuất gia, rồi sai Phạm Khả Vĩnh giết vua. Thái bảo Trần Hãng, tướng quân Trần Khát Chân và nhiều quan văn võ ngầm hẹn nhau giết Quý Ly. Sử thần Ngô Sĩ Liên tiếc rằng Trần Hãng đã hẹn ước từ trước mà do dự, đến nỗi bại vong."
+      ],
+      "source": "*Đại Việt sử ký toàn thư*, Kỷ nhà Trần, Thiếu Đế năm Kỷ Mão [1399].",
+      "inGame": "Cuộc đưa thư trong đêm, giờ đổi gác và Danh Sách Thanh Trừng là hư cấu."
+    },
+    {
+      "chapterId": "p7-ch10",
+      "title": "Hội thề Đốn Sơn",
+      "paragraphs": [
+        "Quý Ly họp thề ở Đốn Sơn, ngồi trên lầu nhà Trần Khát Chân để xem. Phạm Tổ Thu (cháu Phạm Khả Vĩnh) và thích khách Phạm Ngưu Tất cầm gươm định xông lên; Khát Chân trừng mắt ngăn lại nên việc không thành. Quý Ly chột dạ, vệ sĩ hộ xuống lầu. Việc lộ, Trần Hãng, Trần Nhật Đôn, Trần Khát Chân, Phạm Khả Vĩnh, Hà Đức Lân, Lương Nguyên Bưu, Phạm Ông Thiện, Phạm Ngưu Tất cùng hơn 370 người bị giết. Người đời truyền rằng khi sắp bị hành hình, Khát Chân lên núi Đốn Sơn gào thét ba tiếng."
+      ],
+      "source": "*Đại Việt sử ký toàn thư*, Kỷ nhà Trần, Thiếu Đế năm Kỷ Mão [1399].",
+      "inGame": "Trận mở đường đưa Trần Nguyên Hãn thoát là hư cấu; kết chương giữ đúng kết cục. Chuyện gào ba tiếng là truyền thuyết."
+    }
+  ]
+}

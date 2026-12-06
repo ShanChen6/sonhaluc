@@ -1,0 +1,350 @@
+{
+  "id": "p9-ch02",
+  "part": 9,
+  "stage": 1,
+  "number": 2,
+  "title": "Chiếu Hoa Đón Hiền Tài (1627)",
+  "context": "Tháng 3 năm 1627 quân Trịnh đánh vào Nhật Lệ và bị đẩy lui. Trần Đức Hòa đem bài Ngọa Long cương của Đào Duy Từ dâng chúa Sãi; chúa vời ông tới, mặc áo trắng đứng chờ ở cửa nách, thấy ông dừng lại không vào, liền chỉnh tề áo mũ ra đón, phong Nha úy, tước Lộc Khê hầu (Đại Nam thực lục, Tiền biên). Ba trận diễn tập trên sa bàn là hư cấu, đánh bằng gậy tre, không ai chết.",
+  "seed": 9102,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "f": "forest",
+      "h": "hill",
+      "w": "shallow-water",
+      "v": "village"
+    },
+    "rows": [
+      "......................",
+      "..hh....f......hh.....",
+      "..h......f.....h......",
+      "......................",
+      "....f..........f......",
+      ".........ww...........",
+      ".........ww...........",
+      "....f..........f......",
+      "......................",
+      "......................",
+      ".........vv..........."
+    ]
+  },
+  "areas": {},
+  "turnLimit": 10,
+  "startingSupply": 50,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "dao-duy-tu",
+      "unitId": "dao-duy-tu",
+      "at": [
+        10,
+        10
+      ]
+    },
+    {
+      "id": "nguyen-huu-dat",
+      "unitId": "nguyen-huu-dat",
+      "at": [
+        11,
+        10
+      ]
+    },
+    {
+      "id": "bb-1",
+      "unitId": "bo-binh-dang-trong",
+      "at": [
+        9,
+        9
+      ]
+    },
+    {
+      "id": "bb-2",
+      "unitId": "bo-binh-dang-trong",
+      "at": [
+        12,
+        9
+      ]
+    },
+    {
+      "id": "bb-3",
+      "unitId": "bo-binh-dang-trong",
+      "at": [
+        10,
+        9
+      ]
+    },
+    {
+      "id": "hm-1",
+      "unitId": "hoa-mai-dang-trong",
+      "at": [
+        8,
+        10
+      ]
+    },
+    {
+      "id": "hm-2",
+      "unitId": "hoa-mai-dang-trong",
+      "at": [
+        13,
+        10
+      ]
+    },
+    {
+      "id": "voi-1",
+      "unitId": "voi-dang-trong",
+      "at": [
+        11,
+        9
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "tran-bat-quai",
+      "unitId": "tuong-dien-tap",
+      "at": [
+        3,
+        2
+      ],
+      "behavior": "hold",
+      "tag": "bat-quai"
+    },
+    {
+      "id": "bat-quai-1",
+      "unitId": "quan-dien-tap",
+      "at": [
+        2,
+        1
+      ],
+      "behavior": "hold",
+      "tag": "bat-quai"
+    },
+    {
+      "id": "bat-quai-2",
+      "unitId": "quan-dien-tap",
+      "at": [
+        4,
+        1
+      ],
+      "behavior": "hold",
+      "tag": "bat-quai"
+    },
+    {
+      "id": "bat-quai-3",
+      "unitId": "quan-dien-tap",
+      "at": [
+        2,
+        3
+      ],
+      "behavior": "hold",
+      "tag": "bat-quai"
+    },
+    {
+      "id": "bat-quai-4",
+      "unitId": "quan-dien-tap",
+      "at": [
+        4,
+        3
+      ],
+      "behavior": "hold",
+      "tag": "bat-quai"
+    },
+    {
+      "id": "tran-xa-luan",
+      "unitId": "tuong-dien-tap",
+      "at": [
+        10,
+        3
+      ],
+      "behavior": "hold",
+      "tag": "xa-luan"
+    },
+    {
+      "id": "xa-luan-1",
+      "unitId": "quan-dien-tap",
+      "at": [
+        9,
+        2
+      ],
+      "behavior": "charge",
+      "tag": "xa-luan"
+    },
+    {
+      "id": "xa-luan-2",
+      "unitId": "quan-dien-tap",
+      "at": [
+        11,
+        2
+      ],
+      "behavior": "charge",
+      "tag": "xa-luan"
+    },
+    {
+      "id": "xa-luan-3",
+      "unitId": "quan-dien-tap",
+      "at": [
+        10,
+        4
+      ],
+      "behavior": "charge",
+      "tag": "xa-luan"
+    },
+    {
+      "id": "tran-thuy-hoa",
+      "unitId": "tuong-dien-tap",
+      "at": [
+        17,
+        2
+      ],
+      "behavior": "hold",
+      "tag": "thuy-hoa"
+    },
+    {
+      "id": "thuy-hoa-1",
+      "unitId": "quan-dien-tap",
+      "at": [
+        16,
+        1
+      ],
+      "behavior": "in-range",
+      "tag": "thuy-hoa"
+    },
+    {
+      "id": "thuy-hoa-2",
+      "unitId": "quan-dien-tap",
+      "at": [
+        18,
+        1
+      ],
+      "behavior": "hold",
+      "tag": "thuy-hoa"
+    },
+    {
+      "id": "thuy-hoa-3",
+      "unitId": "quan-dien-tap",
+      "at": [
+        16,
+        3
+      ],
+      "behavior": "hold",
+      "tag": "thuy-hoa"
+    },
+    {
+      "id": "thuy-hoa-4",
+      "unitId": "quan-dien-tap",
+      "at": [
+        18,
+        3
+      ],
+      "behavior": "in-range",
+      "tag": "thuy-hoa"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "xa-luan",
+      "trigger": {
+        "defeated": "tran-xa-luan"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Trận Xa luân đã phá. Còn hai trận hai bên."
+        }
+      ]
+    }
+  ],
+  "practice": true,
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Phá cả ba trận: hạ ba tướng giữ trận",
+      "condition": {
+        "type": "all",
+        "of": [
+          {
+            "type": "defeat-unit",
+            "unitId": "tran-bat-quai"
+          },
+          {
+            "type": "defeat-unit",
+            "unitId": "tran-xa-luan"
+          },
+          {
+            "type": "defeat-unit",
+            "unitId": "tran-thuy-hoa"
+          }
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "ven-toan",
+        "text": "Không ai bị đánh ra khỏi sân",
+        "condition": {
+          "type": "no-unit-lost"
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "dat",
+        "text": "Nguyễn Hữu Dật đứng kề Đào Duy Từ 3 lượt",
+        "condition": {
+          "type": "adjacent-turns",
+          "a": "dao-duy-tu",
+          "b": "nguyen-huu-dat",
+          "turns": 3
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "nhanh",
+        "text": "Xong trong 8 lượt, không ai bị đánh ra",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 8
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "binh-phu": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Diễn tập: đơn vị về 0 HP chỉ bị đánh ra khỏi sân, vũ khí không mòn.",
+    "Trận Bát quái (tây) đứng yên giữ thế; trận Xa luân (giữa) xoay vòng xông ra; trận Thủy hỏa (đông) có quân bắn từ xa."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "dao-duy-tu",
+      "nguyen-huu-dat"
+    ]
+  },
+  "dialogues": {
+    "pre": "p9-ch02-pre",
+    "post": "p9-ch02-post"
+  }
+}

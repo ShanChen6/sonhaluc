@@ -35,13 +35,13 @@ FollowUp  = (SPD - EnemySPD >= 4) && !heavyTerrain && !moraleBroken
 
 ## Vòng khắc chế
 
-`TriangleBonus` áp dụng cho sát thương; đồng thời cộng/trừ Hit.
+`TriangleBonus` áp dụng cho sát thương; đồng thời cộng/trừ Hit. Từ 05/12/2026 theo [thiết kế 10 phần](../design/v10/gdd-10-phan.md): Kiếm > Rìu > Thương > Kiếm, tính theo vũ khí đang cầm.
 
 | Bên lợi thế | Bên bất lợi | Sát thương | Hit |
 | :--- | :--- | :--- | :--- |
-| Trường giáo / Thương | Kỵ binh / Xung kích nhanh | `+1` | `+15` |
-| Kỵ binh / Xung kích nhanh | Đao / Phủ việt / Cận vệ nặng | `+1` | `+15` |
-| Đao / Phủ việt | Trường giáo / Thương | `+1` | `+15` |
+| Kiếm / Đao (`sword`) | Rìu / Chùy (`axe`) | `+1` | `+15` |
+| Rìu / Chùy (`axe`) | Thương / Giáo (`spear`) | `+1` | `+15` |
+| Thương / Giáo (`spear`) | Kiếm / Đao (`sword`) | `+1` | `+15` |
 | Thuyền nhẹ / Thủy kích | Thuyền vận tải | `+1` | `+15` |
 | Thuyền vận tải | Chiến thuyền lớn / Pháo thuyền | `+1` | `+15` |
 | Chiến thuyền lớn | Thuyền nhẹ | `+1` | `+15` |
@@ -114,3 +114,98 @@ Hiệu ứng khi hai nhân vật có liên kết đứng trong phạm vi `≤ 2`
 - Sĩ khí đúng ranh giới `29 / 30` và `69 / 70`.
 - Vũ khí ở `durability = 1` đánh xong thì gãy ở đòn tiếp theo.
 - Cùng seed RNG cho cùng kết quả giao tranh.
+
+## Ghi chú triển khai (M1, 05/12/2026)
+
+Những chỗ spec chưa nói rõ, code đang làm như sau (đều là lựa chọn tạm, đổi được):
+
+- **Lương thảo** bắt đầu trừ từ lượt 2 của phe ta; lượt 1 không tốn. Lượt nào trừ xong còn đúng 0 thì chưa phạt, lượt sau mới phạt.
+- **Hồi máu trên ô** (`heal` của địa hình) tính theo `%` HP tối đa, làm tròn lên, đầu lượt của phe đó.
+- **Hit/Crit** dùng một lần quay RNG cho mỗi đòn (chưa dùng kiểu trung bình hai số).
+- **Dự báo** hiện HP sau trận theo giả định mọi đòn đều trúng.
+- **Cung/nỏ trên gò đồi** được `TerrainBonus = +1`.
+- **Nhóm khắc chế** suy ra từ loại vũ khí đang cầm (`sword`, `axe`, `spear`, thuyền theo loại thuyền); kỵ binh không còn là nhóm riêng.
+
+## Ghi chú triển khai (M2, 05/12/2026)
+
+- **Thủy triều Ch.6:** nước lên 3 lượt, rút 2 lượt, đổi ở đầu lượt ta. Khi nước rút, thuyền `boat-heavy` đang đứng trên bãi cọc mất **40%** HP tối đa và bị mắc (không di chuyển, vẫn đánh được) tới khi nước lên lại. Mỗi thuyền địch mắc cọc cộng bộ đếm `stake-trap`.
+- **Hiệu lệnh Bạch Đằng:** mỗi lần con nước đổi mà Ngô Quyền còn sống, Sĩ khí phe ta +5 (dùng mức `commandOrSupportRankUp`). Thuyền chiến (`boat-war`) đánh đồng minh đứng trong 2 ô quanh Ngô Quyền bị trừ 2 sát thương. Nếu lúc đổi nước có đồng minh trong 2 ô thì cộng bộ đếm cho nhiệm vụ Nhân vật.
+- **Chưa làm:** thuyền nhẹ mất lợi thế khi đứng trên cọc lộ; thuyền lớn +MOV khi nước lên.
+- **Kiểm tra độ khó M2 (số tạm):** bot đơn giản thắng Ch.1 khoảng 16/30 ván; ở Ch.6 bot biết lùi qua bãi cọc khi nước lên thắng khoảng 6/30. Đứng yên chỉ bấm hết lượt thì thua cả hai chương.
+
+## Ghi chú triển khai (M3, 05/12/2026)
+
+- **EXP** chỉ cho phe ta, cả khi đánh lẫn khi bị đánh mà còn sống: trúng ít nhất một đòn `10 + Δcấp`, hạ gục `30 + 2×Δcấp`, không trúng `1`; kẹp `1–100`. Hoàn thành chương: `+20` cho mọi đơn vị ta tham chiến, kể cả đơn vị đã gục. Cấp tối đa tạm là 20; MOV không tăng theo cấp. Số nằm ở `progress` trong `constants.json`.
+- **Lên cấp** quay RNG của trận (tất định theo seed); thưởng cuối chương dùng RNG suy ra từ trạng thái cuối trận.
+- **Đơn vị gục** quay lại ở chương sau với HP đầy, giữ cấp và chỉ số (Shan chốt 05/12/2026).
+- **Đội hình** lưu theo id đặt quân của phe ta (`ngo-quyen`, `nghia-binh-1`…), nên lính không định danh cùng id ở hai chương là cùng một người.
+- **Support:** điểm “đứng kề” tính khi hai đơn vị cách nhau đúng 1 ô lúc hết lượt ta; “cùng giao tranh” là cùng đánh một mục tiêu trong một lượt ta (`+2` mỗi lần đơn vị thứ hai ra đòn). Hiệu ứng bậc tính khi bạn đồng hành đứng trong `2` ô quanh đơn vị (cả khi đánh lẫn khi bị đánh), tối đa 3 cặp, ưu tiên bậc cao. Bậc chỉ lên khi xem hội thoại; điểm trong trận chỉ được cộng khi thắng.
+- **Chưa làm:** điểm Support khi “hỗ trợ” (chưa có lệnh hồi máu/hỗ trợ), Sĩ khí `commandOrSupportRankUp` khi lên bậc giữa trận (bậc chỉ lên ngoài trận).
+- **Độ bền giữa các chương:** vũ khí đang cầm giữ Độ bền sau trận. Sửa ở màn chuẩn bị tốn `1` vật liệu rèn (`progress.repairCost`), về Độ bền tối đa. Vật liệu rèn và vũ khí dự phòng đến từ thưởng chương và thưởng nhiệm vụ. Vũ khí/phương tiện chương cấp sẵn (thuyền ở Bạch Đằng) không tính vào kho.
+- **Thăng cấp** giữ nguyên cấp và EXP, cộng `promotionBonus` của binh chủng mới, mở thêm loại vũ khí.
+
+
+## Ghi chú triển khai: kỹ năng riêng Phần I (M4, 05/12/2026)
+
+Mã ở `src/core/skills/skills.ts`; mọi số là số tạm. Kỹ năng bị động cộng vào công thức qua hai móc của `CombatContext`: `bonus` (cộng vào sát thương gốc, biết bên nào mở giao tranh) và `reduction` (trừ sau, cùng chỗ với Hiệu lệnh và Support).
+
+| Kỹ năng | Ai | Bản M4 làm gì | Chưa làm so với GDD |
+| --- | --- | --- | --- |
+| Giữ thành cố thủ | Dương Tam Kha (cả khi là Bình Vương phe địch) | Đứng trên ô có thẻ `fortification` (lũy, cổng, đồn, điện, tường thành) nhận ít hơn 2 sát thương. | "Không bị đẩy lùi": game chưa có cơ chế *Push*. |
+| Quân Hoan Châu | Đinh Công Trứ | Mở giao tranh từ ô `high-ground` (đồi, núi, lũy) +2 sát thương. Đầu lượt, mỗi đồng minh (không phải công trình) đứng kề ông bớt 1 Lương thảo tiêu hao. | — |
+| Càn quét mặt nước | Thủy tướng ven sông | +2 sát thương lên thuyền `boat-light` hoặc vũ khí `boat-transport`. | Tăng tốc độ cơ động; đánh bến đỗ. |
+| Che chở dòng chính | Phạm Lệnh Công | Đồng minh đứng kề ông (không gồm chính ông) không bị nhắm đánh: lệnh đánh bị từ chối, AI bỏ khỏi danh sách mục tiêu nhưng vẫn áp sát. Hiệu lực liên tục khi còn đứng kề, không giới hạn 1 lượt. | Giảm sụt Sĩ khí khi rút qua núi, động. |
+| Dòng đích trưởng | Ngô Xương Ngập | Đồng minh đứng kề nhận ít hơn 1 sát thương (thay cho "+Def", cùng tác dụng). | Không chịu phạt Sĩ khí khi rút lui. |
+| Quay giáo Từ Liêm | Ngô Xương Văn | Lệnh "Chiêu dụ", một lần mỗi trận, khi Sĩ khí ta từ 60: một địch đứng kề (không phải boss, nhân vật được bảo vệ, công trình hay đơn vị bị động) sang phe ta, đã hành động lượt này, `transient` (không vào đội sau trận). Cộng bộ đếm `quay-giao-tu-liem`. | — |
+
+Lệnh kỹ năng là `{ kind: "skill", skill: "recruit", targetId }` trong `act`; số lần đã dùng lưu ở bộ đếm `used:<id kỹ năng>`. (*Ghi vào sử sách* của quân sư đã bỏ ngày 05/12/2026.)
+
+Lệnh mới cho thiết kế 10 phần (05/12/2026):
+
+- **Đối thoại** `{ kind: "skill", skill: "talk", targetId }`: chỉ cặp chương khai báo trong `talks` (`by`, `target`, `tag?`, `join?`, `scene?`), người nói đứng kề mục tiêu địch. Mục tiêu và mọi địch cùng `tag` sang phe ta, đã hành động lượt này; quân tạm trừ khi `join`. Chiếu `scene` nếu có, cộng bộ đếm `talk:<target>` và `talked`.
+- **An Dân** (Dương Như Ngọc, kỹ năng `an-dan`) `{ kind: "skill", skill: "heal", targetId }`: hồi `SKILL_NUM.anDanHeal` (8, số tạm) HP cho một đồng minh bị thương đứng kề, không quá HP tối đa. Dùng mỗi lượt; cộng bộ đếm `healed`.
+- **Thiên Văn** (Hồng Hiến, kỹ năng `thien-van`, Phần 3): không phải lệnh. Khi ông còn trên bàn cờ ở trận có `fire`, bảng trận hiện hướng gió của 2 lượt tới (`windAt(setup, state, ahead)`).
+- **Bão** (hiệu ứng kịch bản `damage { area, value, faction?, text? }`, Phần 3 Ch.3): mọi đơn vị (của `faction` nếu có) đứng trên các ô của vùng mất `value` HP nhưng còn ít nhất 1. Không tính là bị hạ, không cộng bộ đếm.
+- **Kỹ năng Phần 4** (06/12/2026, số tạm): *Thiên Đô Chiếu* (Lý Công Uẩn, `thien-do-chieu`) làm **bản tạm**: mỗi đồng minh đứng trong 2 ô bớt 1 Lương thảo tiêu hao mỗi lượt (cộng vào `supplyRelief`). Bản GDD (+2 Di chuyển và bỏ qua địa hình xấu cho cả đội trong 1 lượt) cần lệnh chủ động một lần mỗi trận và cộng Di chuyển trong tìm đường; chưa làm. *Sấm Ký* (Vạn Hạnh, `sam-ky`): trận có `vision`, ông nhìn thấy địch trong ít nhất 4 ô. *Thần Lực Băng Sơn* (Lê Phụng Hiểu, `than-luc-bang-son`): đánh địch có Phòng thủ cao hơn mình thì +3 sát thương. *Khai Thiên* (Lý Phật Mã, `khai-thien`): mở giao tranh với boss thì +2 sát thương. Lý Nhân Nghĩa dùng lại `dong-dich-truong` (đồng minh đứng kề nhận ít hơn 1).
+- **Kỹ năng Phần 5** (06/12/2026, số tạm): *Tiên Phát Chế Nhân* (Lý Thường Kiệt, `tien-phat-che-nhan`): lượt 1–3, khi ông còn trên bàn cờ, mọi quân phe ông +1 Di chuyển (trường `movBonus` của đơn vị, đặt ở đầu lượt, `reachable` cộng vào). *Sơn Cước Mãnh Tướng* (Tông Đản, `son-cuoc-manh-tuong`) bản tạm: đứng trên đồi, núi thì +2 sát thương và nhận ít hơn 1 (GDD: +25% sát thương/né tránh). *Bóng Ma Rừng Động Giáp* (Thân Cảnh Phúc, `bong-ma-rung-dong-giap`): mở giao tranh từ ô rừng, lau sậy thì địch không phản đòn (`CombatContext.noCounter`). *Bá Chủ Sông Nước* (Lý Kế Nguyên, `ba-chu-song-nuoc`): đánh thuyền địch mà thuyền còn nổi thì đẩy lùi 1 ô thẳng hướng nếu ô sau trống và thuyền đi được; bộ đếm `ba-chu-song-nuoc` tăng mỗi lần đẩy. *Phiên Thần Biên Giới* (Hoàng Kim Mãn, Lưu Kỷ, `phien-than-bien-gioi`) bản tạm: đứng kề người kia nhận ít hơn 2 sát thương (GDD: +4 Phòng thủ). *Nam Quốc Sơn Hà* (GDD: hồi 30% HP toàn đội, gây Hoảng Loạn) chưa làm thành lệnh; Ch.9 dùng sự kiện Sĩ khí. Lý Nhân Tông (Buffer) không ra trận.
+- **Kỹ năng Phần 6** (06/12/2026, số tạm): *Hịch Tướng Sĩ* (Trần Hưng Đạo, `hich-tuong-si`) bản tạm: quân ta trong 2 ô quanh ông (cả ông) +1 sát thương (GDD: +15% chí mạng, né tránh, miễn Hoảng Loạn). *Đục Thuyền* (Yết Kiêu, `duc-thuyen`): đánh thuyền địch +3 sát thương; Yết Kiêu dùng kiểu đi `amphibious`. *Tượng Binh Xung Kích* (Dã Tượng, `tuong-binh-xung-kich`): đánh kỵ binh còn đứng thì húc lùi 1 ô (dùng chung hàm đẩy lùi với Bá Chủ Sông Nước; bộ đếm `tuong-binh-xung-kich`). *Song Kiếm Đông A* (Trần Quang Khải, `song-kiem-dong-a`): đứng kề Trần Hưng Đạo +2 sát thương. *Hoành Sóc* (Phạm Ngũ Lão, `hoanh-soc`): đánh kề thẳng hàng thì địch đứng ngay sau mục tiêu mất 3 HP, còn ít nhất 1 (GDD: đánh xuyên 2 ô). *Chiêu Văn* (Trần Nhật Duật, `chieu-van`): quân đồng hành đứng kề ông +2 sát thương. *Phá Cường Địch* (Trần Quốc Toản, `pha-cuong-dich`) bản tạm: đánh địch cấp cao hơn +2 sát thương (GDD: +30% chí mạng). *Phục Kích Đường Biển* (Trần Khánh Dư, `phuc-kich-duong-bien`): mở giao tranh từ ô lau sậy thì địch không phản đòn. *Vạn Kiếp Tông Bí Truyền Thư* (nhìn trước bước đi địch) chưa làm.
+- **Kỹ năng Phần 7** (06/12/2026, số tạm): *Hỏa Lôi Xung Thiên* (Trần Khát Chân, `hoa-loi-xung-thien`): đánh xong mà còn đứng thì mọi địch (không phải công trình) đứng sát bốn phía mục tiêu mất 2 HP, còn ít nhất 1 (GDD: hỏa pháo diện rộng chữ thập; bản tạm gắn vào mọi đòn đánh). *Khí Tiết Đốn Sơn* (`khi-tiet-don-son`): còn nửa HP trở xuống thì +2 sát thương gây ra, −2 sát thương nhận. *Song Vệ* (Phạm Ngưu Tất, Phạm Tổ Thu, `song-ve`): đứng kề Trần Khát Chân (id đặt quân `tran-khat-chan`) thì ông nhận ít hơn 2 sát thương (GDD: đỡ đòn chí tử, chưa làm). *Thần Cơ Pháo* (Hồ Nguyên Trừng, `than-co-phao`): đánh công trình hoặc thuyền lớn +3. Vũ khí mới `hoa-sung` (firearm, tầm 1–2) và `hoa-phao` (siege, tầm 2–3); chưa có sát thương diện rộng chung cho hỏa khí.
+- **Kỹ năng Phần 8** (06/12/2026, số tạm): *Thuận Thiên Kiếm Khí* (Lê Lợi, `thuan-thien-kiem-khi`): cộng nửa Phòng thủ của địch (làm tròn xuống) vào sát thương, thay cho "xuyên 50% giáp". *Đột Kích Thần Tốc* (Nguyễn Xí, `dot-kich-than-toc`) bản tạm: mở giao tranh từ ô rừng thì +2 sát thương (GDD: +2 Di chuyển trong rừng, đêm). *Song Tiên Phong* (Đinh Lễ, Lý Triện, `song-tien-phong`) bản tạm: đứng kề người kia (id đặt quân `dinh-le`, `ly-trien`) thì +2 sát thương (GDD: đòn thứ hai chắc chắn chí mạng). *Bắn Chặn Sơn Cước* (Phạm Văn Xảo, `ban-chan-son-cuoc`) bản tạm: đánh địch đứng trên đồi, núi thì +2 sát thương (GDD: khóa chân). Lê Lai dùng lại Hộ Giá (`che-cho-dong-chinh`), Trần Nguyên Hãn dùng lại Vạn Thắng; *Tâm Công* của Nguyễn Trãi là lệnh Đối thoại chung. *Chí Lớn Lam Sơn*, *Bình Ngô Sách* chưa làm.
+- **Kỹ năng Phần 9** (06/12/2026, số tạm): *Hổ Trướng Khu Cơ* (Đào Duy Từ, `ho-truong-khu-co`): đơn vị cầm vũ khí `firearm` hoặc `siege` cùng phe, đứng trong 2 ô quanh ông (kể cả ông), +2 sát thương (GDD: +25% sát thương pháo binh). *Xung Phong Vượt Lũy* (Nguyễn Hữu Tiến, `xung-phong-vuot-luy`): đánh địch đứng trên ô có thẻ `fortification` (lũy, đồn, cổng, cung điện, tường thành) +2. Nguyễn Hữu Dật dùng lại `dong-dich-truong` thay cho *Nghi Binh Kế*, Mạc Cảnh Huống dùng lại `giu-thanh-co-thu` (Trấn Biên). *Kiến Tạo Trường Lũy* làm bằng sự kiện `set-tiles` khi tới mốc, chưa là lệnh.
+- **Kỹ năng Phần 10** (06/12/2026, số tạm): *Hành Quân Thần Tốc* (Nguyễn Huệ, `hanh-quan-than-toc`): đầu mỗi lượt, bản thân +2 Di chuyển, đồng minh đứng kề ông +1 (cộng vào `movBonus` cùng Tiên Phát Chế Nhân; hàm `unitMoveBonus`). Ngô Thì Nhậm dùng lại `che-cho-dong-chinh` thay cho *Kế Sách Tam Điệp* (lui 3 ô sau khi đánh: chưa làm); đội khiêng ván rơm dùng `dong-dich-truong`. Vũ khí `hoa-ho` (Hỏa hổ, firearm, tầm 1, uy lực 10). *Thần Uy Quang Trung* chưa làm.
+
+## Ghi chú triển khai: kỹ năng riêng Phần II (M5, 05/12/2026)
+
+Cùng cách làm với Phần I; mọi số là số tạm.
+
+| Kỹ năng | Ai | Bản M5 làm gì |
+| --- | --- | --- |
+| Vạn thắng vương | Đinh Bộ Lĩnh | Mỗi lần ông hạ một địch, phe ta nhận thêm một lần Sĩ khí "hạ địch". |
+| Trụ cột triều cương | Nguyễn Bặc | Đứng trên ô `fortification` nhận ít hơn 1 sát thương. Đầu lượt có đồng minh đứng kề thì Sĩ khí +2. |
+| Con trưởng cùng gian khổ | Đinh Liễn | Đứng kề Đinh Bộ Lĩnh thì +2 sát thương. |
+| Nghĩa phụ | Trần Lãm | Đầu lượt ta, nếu Sĩ khí dưới mức khởi đầu thì +3. |
+| Thân vệ | Phạm Phòng Át | Đứng kề một đơn vị `lord` nhận ít hơn 2 sát thương. |
+| Thập đạo gánh sơn hà | Lê Hoàn | Khi Sĩ khí dưới ngưỡng cao (70) hoặc đang thiếu Lương thảo: +2 sát thương và nhận ít hơn 2. |
+| Vách đá Hoa Lư | Phạm Hạp | Đứng trên núi, đầm lầy, vách đá hay cửa động nhận ít hơn 2 sát thương. |
+| Nghĩa lớn trước danh phận | Phạm Cự Lạng | Đứng kề chủ tướng hoặc người cần bảo vệ, hay trên ô cổng hoặc ô hẹp: +1 sát thương và nhận ít hơn 1. |
+| Hỏa công (lệnh) | Đơn vị cầm cung hoặc nỏ, chỉ ở chương có `fire` | Mỗi đơn vị một lần mỗi trận: bắn lửa vào một thuyền địch trong tầm. Lửa gây `fire.damage` rồi lan sang thuyền địch kề theo chiều gió của lượt. |
+
+Lệnh *Hỏa công* là `{ kind: "skill", skill: "fire", targetId }`. Thuyền Chiêm ở Phần III Ch.3 bị bão đánh đắm theo kịch bản, không cần đánh.
+
+## Ghi chú triển khai: ra lệnh tại chỗ (05/12/2026)
+
+- Chọn một quân phe ta thì bảng lệnh hiện ngay cho chỗ đang đứng (Đánh nếu có địch trong tầm, kỹ năng, Chờ). Địch đánh được từ chỗ đứng có viền đỏ; chạm vào là xem dự báo. Chạm ô xanh vẫn đi như cũ.
+
+## Ghi chú triển khai: EXP phụ (05/12/2026)
+
+Ở màn chuẩn bị, người chơi chọn một đơn vị trong đội hình làm người nhận EXP phụ (mặc định là chủ tướng). Trong trận, EXP mà quân đồng hành (`transient`: sứ giả, quân chiêu dụ, quân phục binh… không ở lại đội hình) kiếm được sẽ cộng cho người ấy (`BattleSetup.expHeir`); nhật ký ghi "EXP (phụ, từ …)". Người nhận đã gục hoặc rời trận thì quân đồng hành tự giữ EXP như cũ.
+
+**NPC (Shan chốt 06/12/2026).** Chỉ nhân vật chủ chốt (`isHistorical` và không `transient`, không công trình) nhận EXP, vào đội hình, ngồi ghế dự bị. Đơn vị phe ta không phải nhân vật chủ chốt (quân không tên) được nạp với `transient: true`: cấp và chỉ số theo chương, EXP chuyển cho người nhận EXP phụ, gục không tính vào nhiệm vụ "Không ai gục", mục đội hình cũ của chúng trong bản lưu bị bỏ qua. Ô đặt quân có `auto: true` là **NPC tự hành**: người chơi không chọn được, vẽ màu xanh lá; khi người chơi bấm kết thúc lượt, `nextAllyCommand` cho chúng đi từng bước theo `behavior` (dùng chung AI với quân địch, nhắm quân địch), xong mới sang lượt địch. *Chiêu Văn* (Trần Nhật Duật) nay cộng cho cả NPC đứng kề.
+
+## Ghi chú triển khai: menu hành động, ô cố định (Shan chốt 06/12/2026)
+
+- **Bàn cờ không zoom.** Ô có cỡ cố định (48px; 40px khi khung bàn cờ hẹp dưới 640px). Bản đồ lớn hơn khung thì kéo chuột/ngón tay, lăn chuột (Shift + lăn: cuộn ngang), hoặc di con trỏ ô bằng phím mũi tên; bàn cờ tự cuộn theo con trỏ.
+- **Menu hành động** hiện ngay trên bàn cờ khi quân ta đi tới ô mới (hoặc chạm lại chính nó để ra lệnh tại chỗ): Đánh, kỹ năng, Dùng đồ, Trang bị, Trao đổi, Thông tin, Chờ. Chọn Đánh/kỹ năng/Chờ là xong lượt của quân, không hỏi lại. Chạm ô trống khi chưa chọn quân mở menu bản đồ (Kết thúc lượt, Vùng nguy hiểm).
+- **Quay lại**: nút "↩ Quay lại" trả quân về chỗ cũ, chỉ hiện khi quân chưa làm gì ở ô mới (cờ `moved` chưa bật).
+- **Dùng đồ và Trao đổi không hết lượt** (lệnh core `{type:"free", unitId, to, action}`, `action` là `{kind:"item", index}` hoặc `{kind:"trade", withId, give?, take?}`): lệnh chốt bước đi và bật `moved`, sau đó quân chỉ còn đánh/kỹ năng/chờ tại chỗ. Trao đổi chỉ giữa hai nhân vật chủ chốt đứng kề, đưa/nhận một món trong túi, không vượt sức chứa túi. Đổi vũ khí (`swap`, Trang bị) không chốt bước đi. `moved` xóa khi bắt đầu lượt.
+- **Chuột và bàn phím đều chơi trọn vẹn**: chuột rê để xem ô, chạm/nhấn để chọn; phím mũi tên di con trỏ (hoặc dòng menu khi menu mở), Enter/Space chọn, Esc lùi một bước. Đang ở chế độ chọn mục tiêu, chạm/Enter lần đầu xem dự báo, lần hai (hoặc khi con trỏ đã nằm trên mục tiêu) là đánh.

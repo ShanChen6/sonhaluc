@@ -1,0 +1,293 @@
+{
+  "id": "p1-ch01",
+  "part": 1,
+  "stage": 1,
+  "number": 1,
+  "title": "Đường Lâm Luyện Binh",
+  "context": "Thuở trẻ ở quê Đường Lâm, Ngô Quyền cùng hương binh trong làng luyện võ. Một hào trưởng địa phương ỷ thế cướp lúa của dân. Trận này là hư cấu, dựng để làm quen với tam giác vũ khí.",
+  "seed": 931,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "=": "road",
+      "f": "forest",
+      "h": "hill",
+      "M": "mountain",
+      "w": "shallow-water",
+      "r": "river",
+      "b": "bridge",
+      "s": "swamp",
+      "v": "village",
+      "F": "fort"
+    },
+    "rows": [
+      "MM....ff............",
+      "M..=============.FF.",
+      "...=.....ww.hh...FF.",
+      ".hh=hhh...r.hh.=....",
+      ".hh=hhhff.r...f=.=..",
+      "...=.h.ff.rf.ff=.=hM",
+      "ff.=......r....=.=hM",
+      "ff.=======b=====.=.M",
+      "ff.==.....r......=.M",
+      "....=.ssssrrr.ff.=..",
+      ".vv.=.ssss..r.ff.=..",
+      ".v....v.....r....=.f",
+      ".....=======w=====ff",
+      ".....v.ssss.r......."
+    ]
+  },
+  "areas": {
+    "rally-point": {
+      "rect": [
+        1,
+        10,
+        2,
+        11
+      ]
+    },
+    "mound": {
+      "rect": [
+        12,
+        2,
+        13,
+        3
+      ]
+    },
+    "outpost": {
+      "rect": [
+        15,
+        0,
+        19,
+        3
+      ]
+    }
+  },
+  "turnLimit": 11,
+  "startingSupply": 40,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "ngo-quyen",
+      "unitId": "ngo-quyen",
+      "at": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "huong-binh-1",
+      "unitId": "huong-binh-duong-lam",
+      "at": [
+        4,
+        12
+      ]
+    },
+    {
+      "id": "huong-binh-2",
+      "unitId": "huong-binh-duong-lam",
+      "at": [
+        2,
+        12
+      ],
+      "weaponId": "kiem-sat"
+    },
+    {
+      "id": "huong-binh-3",
+      "unitId": "huong-binh-duong-lam",
+      "at": [
+        3,
+        11
+      ],
+      "weaponId": "cung-go"
+    }
+  ],
+  "enemies": [
+    {
+      "id": "tien-tieu-1",
+      "unitId": "linh-don",
+      "at": [
+        8,
+        1
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "tien-tieu-cung",
+      "unitId": "cung-thu-don",
+      "at": [
+        5,
+        3
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "tien-tieu-2",
+      "unitId": "linh-dao-don",
+      "at": [
+        11,
+        7
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "tien-tieu-kiem",
+      "unitId": "chi-huy-canh-gac",
+      "at": [
+        14,
+        12
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "gac-1",
+      "unitId": "linh-don",
+      "at": [
+        16,
+        3
+      ],
+      "behavior": "guard-area",
+      "guardArea": "outpost"
+    },
+    {
+      "id": "gac-cung",
+      "unitId": "cung-thu-don",
+      "at": [
+        16,
+        1
+      ],
+      "behavior": "guard-area",
+      "guardArea": "outpost"
+    },
+    {
+      "id": "p1-ch01-boss",
+      "unitId": "hao-truong-duong-lam",
+      "at": [
+        18,
+        1
+      ],
+      "behavior": "hold",
+      "isBoss": true
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "kiem-riu-tien-tieu-2",
+      "trigger": {
+        "defeated": "tien-tieu-2"
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "kiem-ha-riu",
+          "add": 1
+        }
+      ],
+      "if": {
+        "type": "counter-at-least",
+        "counter": "down-by:ngo-quyen:tien-tieu-2",
+        "value": 1
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương lúa giấu",
+      "at": [
+        1,
+        1
+      ],
+      "supply": 5
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương binh khí",
+      "at": [
+        19,
+        13
+      ]
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Hạ hào trưởng trong 11 lượt",
+      "condition": {
+        "type": "defeat-unit",
+        "unitId": "p1-ch01-boss"
+      }
+    },
+    "secondary": [
+      {
+        "id": "ruong",
+        "text": "Mở 2 rương ở hai góc bản đồ",
+        "condition": {
+          "type": "collect",
+          "itemTag": "ruong",
+          "count": 2
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "tam-giac",
+        "text": "Ngô Quyền (kiếm) hạ một lính đao (rìu)",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "kiem-ha-riu",
+          "value": 1
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "nhanh",
+        "text": "Xong trong 8 lượt, không đơn vị nào gục",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "turns-at-most",
+              "value": 8
+            },
+            {
+              "type": "no-unit-lost"
+            }
+          ]
+        },
+        "reward": {
+          "weapons": [
+            "giao-ky"
+          ]
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Kiếm khắc Rìu, Rìu khắc Thương, Thương khắc Kiếm: đánh vào loại bị khắc để trúng và đau hơn.",
+    "Ba ngả tới trang hào trưởng: đường bắc qua khe đồi (lính giáo, cung thủ), đường giữa qua cầu (lính đao), đường nam lội suối (lính kiếm). Chọn người hợp vũ khí cho từng ngả.",
+    "Suối không lội được, trừ chỗ cạn phía nam; ruộng và đồi làm chậm bước."
+  ],
+  "rewards": {
+    "materials": 1
+  },
+  "deployment": {
+    "forced": [
+      "ngo-quyen"
+    ]
+  },
+  "dialogues": {
+    "pre": "p1-ch01-pre",
+    "post": "p1-ch01-post"
+  }
+}

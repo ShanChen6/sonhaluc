@@ -1,0 +1,520 @@
+{
+  "id": "p4-ch09",
+  "part": 4,
+  "stage": 3,
+  "number": 9,
+  "title": "Biên Giới Vị Long (1013–1014)",
+  "context": "Năm 1013 châu Vị Long làm phản, hùa theo người Man; thủ lĩnh Hà Án Tuấn trốn vào rừng núi. Đầu năm 1014 tướng Man Dương Trường Huệ, Đoàn Kính Chí đem quân đóng ở bến Kim Hoa; Dực Thánh Vương đem quân phá (Toàn thư). Đồi cỏ khô, mồi lửa và Ấn Tín là chi tiết của game; trận gộp hai năm làm một.",
+  "seed": 4109,
+  "map": {
+    "legend": {
+      "M": "mountain",
+      "f": "forest",
+      ".": "plain",
+      "h": "hill",
+      "r": "reeds",
+      "v": "village",
+      "=": "road"
+    },
+    "rows": [
+      "MMMff....hhhh....ffMMM",
+      "MMf.....hhrrhh.....fMM",
+      "Mf.....hrrhhrrh.....fM",
+      "f.....hrrhhhhrrh.....f",
+      "......hrrhhhhrrh......",
+      "=.....hhrrrrrrhh.....=",
+      "......f.hhhhhh.f......",
+      "f.v.......==.......v.f",
+      "ff.......=..=.......ff",
+      "MMff....==....==..ffMM"
+    ]
+  },
+  "areas": {
+    "dinh": {
+      "rect": [
+        9,
+        2,
+        12,
+        4
+      ]
+    },
+    "doi-co": {
+      "tiles": [
+        [
+          10,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          12,
+          2
+        ],
+        [
+          13,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          13,
+          3
+        ],
+        [
+          14,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          13,
+          4
+        ],
+        [
+          14,
+          4
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          12,
+          5
+        ],
+        [
+          13,
+          5
+        ]
+      ]
+    },
+    "moi-lua": {
+      "tiles": [
+        [
+          10,
+          7
+        ],
+        [
+          11,
+          7
+        ]
+      ]
+    },
+    "rung": {
+      "tiles": [
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    }
+  },
+  "turnLimit": 15,
+  "startingSupply": 70,
+  "startingMorale": 65,
+  "player": [
+    {
+      "id": "ly-cong-uan",
+      "unitId": "ly-cong-uan-p4",
+      "at": [
+        10,
+        8
+      ]
+    },
+    {
+      "id": "dao-cam-moc",
+      "unitId": "dao-cam-moc",
+      "at": [
+        11,
+        8
+      ]
+    },
+    {
+      "id": "van-hanh",
+      "unitId": "van-hanh",
+      "at": [
+        8,
+        8
+      ]
+    },
+    {
+      "id": "le-phung-hieu",
+      "unitId": "le-phung-hieu",
+      "at": [
+        12,
+        9
+      ]
+    },
+    {
+      "id": "ly-nhan-nghia",
+      "unitId": "ly-nhan-nghia",
+      "at": [
+        9,
+        9
+      ]
+    },
+    {
+      "id": "duc-thanh-vuong",
+      "unitId": "duc-thanh-vuong-dong-minh",
+      "at": [
+        6,
+        8
+      ]
+    },
+    {
+      "id": "vu-duc-vuong",
+      "unitId": "vu-duc-vuong-dong-minh",
+      "at": [
+        14,
+        8
+      ]
+    },
+    {
+      "id": "dt-bo-1",
+      "unitId": "quan-dien-tien",
+      "at": [
+        7,
+        9
+      ]
+    },
+    {
+      "id": "dt-cung-1",
+      "unitId": "cung-dien-tien",
+      "at": [
+        13,
+        8
+      ]
+    },
+    {
+      "id": "dt-ky-1",
+      "unitId": "ky-dien-tien",
+      "at": [
+        15,
+        9
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "duong-truong-hue",
+      "unitId": "duong-truong-hue",
+      "at": [
+        10,
+        3
+      ],
+      "behavior": "hold",
+      "isBoss": true
+    },
+    {
+      "id": "doan-kinh-chi",
+      "unitId": "doan-kinh-chi",
+      "at": [
+        11,
+        2
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "ha-an-tuan",
+      "unitId": "ha-an-tuan",
+      "at": [
+        3,
+        4
+      ],
+      "behavior": "flee",
+      "goalArea": "rung",
+      "onZeroHp": "retreat"
+    },
+    {
+      "id": "man-1",
+      "unitId": "quan-man",
+      "at": [
+        7,
+        3
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "man-2",
+      "unitId": "quan-man",
+      "at": [
+        14,
+        3
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "man-3",
+      "unitId": "quan-man",
+      "at": [
+        8,
+        5
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "man-4",
+      "unitId": "quan-man",
+      "at": [
+        13,
+        5
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "manc-1",
+      "unitId": "cung-man",
+      "at": [
+        9,
+        4
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "manc-2",
+      "unitId": "cung-man",
+      "at": [
+        12,
+        4
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "mank-1",
+      "unitId": "ky-man",
+      "at": [
+        4,
+        6
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "mank-2",
+      "unitId": "ky-man",
+      "at": [
+        17,
+        6
+      ],
+      "behavior": "charge"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 4,
+      "units": [
+        {
+          "id": "mank-3",
+          "unitId": "ky-man",
+          "at": [
+            21,
+            4
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "mank-4",
+          "unitId": "ky-man",
+          "at": [
+            21,
+            6
+          ],
+          "behavior": "charge"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "dot-co",
+      "trigger": {
+        "reached": "moi-lua"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p4-ch09-lua"
+        },
+        {
+          "type": "damage",
+          "area": "doi-co",
+          "value": 10,
+          "faction": "enemy",
+          "text": "Gió nam thổi lửa lên đồi cỏ khô. Quân Man trên đồi bỏng rát, phải rời đỉnh."
+        },
+        {
+          "type": "set-tiles",
+          "area": "doi-co",
+          "terrain": "hill"
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "duong-truong-hue",
+            "doan-kinh-chi",
+            "man-1",
+            "man-2",
+            "man-3",
+            "man-4",
+            "manc-1",
+            "manc-2"
+          ],
+          "behavior": "charge"
+        },
+        {
+          "type": "counter",
+          "name": "dot-co",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "tuan-chay",
+      "trigger": {
+        "defeated": "ha-an-tuan"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Hà Án Tuấn bỏ chạy vào rừng núi."
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "an-tin",
+      "tag": "an-tin",
+      "name": "Ấn Tín Biên Ải (hư cấu)",
+      "at": [
+        12,
+        1
+      ]
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Hạ tướng Man Dương Trường Huệ",
+      "condition": {
+        "type": "defeat-unit",
+        "unitId": "duong-truong-hue"
+      }
+    },
+    "secondary": [
+      {
+        "id": "an-tin",
+        "text": "Lấy Ấn Tín Biên Ải trên đỉnh đồi",
+        "condition": {
+          "type": "collect",
+          "itemTag": "an-tin",
+          "count": 1
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "cam-moc",
+        "text": "Đào Cam Mộc đứng kề Lý Công Uẩn khi hết lượt ít nhất 3 lượt",
+        "condition": {
+          "type": "adjacent-turns",
+          "a": "dao-cam-moc",
+          "b": "ly-cong-uan",
+          "turns": 3
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "hoa-cong",
+        "text": "Đốt đồi cỏ, không ai gục",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "counter-at-least",
+              "counter": "dot-co",
+              "value": 1
+            },
+            {
+              "type": "no-unit-lost"
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "thien-menh-an": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Đứng vào ô mồi lửa trên đường giữa (ngay dưới chân đồi) là đốt cỏ khô: quân Man đứng trong cỏ mất 10 HP và cả đỉnh đồi ùa xuống.",
+    "Hà Án Tuấn chỉ tìm đường chạy vào rừng phía tây bắc."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "ly-cong-uan",
+      "dao-cam-moc"
+    ]
+  },
+  "dialogues": {
+    "pre": "p4-ch09-pre",
+    "post": "p4-ch09-post"
+  }
+}

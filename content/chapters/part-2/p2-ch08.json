@@ -1,0 +1,518 @@
+{
+  "id": "p2-ch08",
+  "part": 2,
+  "stage": 3,
+  "number": 8,
+  "title": "Quét Sạch Phương Bắc",
+  "context": "Năm 967 Bộ Lĩnh dẹp yên các sứ quân, người đương thời gọi ông là Vạn Thắng Vương. Kiều Công Hãn giữ Phong Châu, Lý Khuê giữ Siêu Loại. Lê Hoàn theo Bộ Lĩnh từ thuở ấy, được giao cầm quân. Bốn thành trên một bản đồ là sắp đặt của game.",
+  "seed": 2208,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "=": "road",
+      "h": "hill",
+      "f": "forest",
+      "F": "fort",
+      "v": "village",
+      "R": "river",
+      "w": "shallow-water",
+      "T": "mudflat",
+      "s": "swamp",
+      "b": "bridge"
+    },
+    "rows": [
+      "..h...F...f....wRRR..",
+      ".F..h.FF......TwRRR.F",
+      "......=.......TwRRRFF",
+      "..f...=...h...TwRRR..",
+      "......=.......T.wRR..",
+      "h..====..===..T.wbb.v",
+      "......=..=v=..T.wRR..",
+      "..v...=..=.=..TwRRR..",
+      "......=..===..TwRRR.f",
+      ".f..h.=.......TwRRR..",
+      "......=====.====wbb..",
+      "..h........F.....wR.."
+    ]
+  },
+  "areas": {
+    "phong-chau": {
+      "rect": [
+        5,
+        0,
+        7,
+        2
+      ]
+    },
+    "sieu-loai": {
+      "rect": [
+        19,
+        1,
+        20,
+        2
+      ]
+    }
+  },
+  "turnLimit": 16,
+  "startingSupply": 70,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "dinh-bo-linh",
+      "unitId": "dinh-bo-linh",
+      "at": [
+        11,
+        9
+      ]
+    },
+    {
+      "id": "le-hoan",
+      "unitId": "le-hoan",
+      "at": [
+        9,
+        10
+      ]
+    },
+    {
+      "id": "dinh-lien",
+      "unitId": "dinh-lien",
+      "at": [
+        8,
+        10
+      ]
+    },
+    {
+      "id": "pham-phong-at",
+      "unitId": "pham-phong-at",
+      "at": [
+        12,
+        9
+      ]
+    },
+    {
+      "id": "nguyen-bac",
+      "unitId": "nguyen-bac",
+      "at": [
+        10,
+        9
+      ]
+    },
+    {
+      "id": "dinh-dien",
+      "unitId": "dinh-dien",
+      "at": [
+        13,
+        10
+      ]
+    },
+    {
+      "id": "luu-co",
+      "unitId": "luu-co",
+      "at": [
+        10,
+        8
+      ]
+    },
+    {
+      "id": "trinh-tu",
+      "unitId": "trinh-tu",
+      "at": [
+        7,
+        10
+      ]
+    },
+    {
+      "id": "lang-1",
+      "unitId": "lang-ven-de",
+      "at": [
+        2,
+        7
+      ],
+      "tag": "lang"
+    },
+    {
+      "id": "lang-2",
+      "unitId": "lang-ven-de",
+      "at": [
+        10,
+        6
+      ],
+      "tag": "lang"
+    },
+    {
+      "id": "lang-3",
+      "unitId": "lang-ven-de",
+      "at": [
+        20,
+        5
+      ],
+      "tag": "lang"
+    }
+  ],
+  "enemies": [
+    {
+      "id": "kieu-cong-han",
+      "unitId": "kieu-cong-han",
+      "at": [
+        6,
+        1
+      ],
+      "behavior": "hold",
+      "isBoss": true,
+      "onZeroHp": "retreat",
+      "tag": "t1"
+    },
+    {
+      "id": "pc-1",
+      "unitId": "quan-su-quan",
+      "at": [
+        6,
+        3
+      ],
+      "behavior": "guard-area",
+      "guardArea": "phong-chau",
+      "tag": "t1"
+    },
+    {
+      "id": "pc-cung",
+      "unitId": "cung-su-quan",
+      "at": [
+        7,
+        2
+      ],
+      "behavior": "in-range",
+      "tag": "t1"
+    },
+    {
+      "id": "ly-khue",
+      "unitId": "ly-khue",
+      "at": [
+        20,
+        1
+      ],
+      "behavior": "hold",
+      "isBoss": true,
+      "onZeroHp": "retreat",
+      "tag": "t2"
+    },
+    {
+      "id": "sl-1",
+      "unitId": "quan-su-quan",
+      "at": [
+        19,
+        3
+      ],
+      "behavior": "guard-area",
+      "guardArea": "sieu-loai",
+      "tag": "t2"
+    },
+    {
+      "id": "sl-cung",
+      "unitId": "cung-su-quan",
+      "at": [
+        20,
+        4
+      ],
+      "behavior": "in-range",
+      "tag": "t2"
+    },
+    {
+      "id": "tay-1",
+      "unitId": "quan-su-quan",
+      "at": [
+        1,
+        1
+      ],
+      "behavior": "hold",
+      "tag": "t3"
+    },
+    {
+      "id": "tay-2",
+      "unitId": "quan-su-quan",
+      "at": [
+        2,
+        1
+      ],
+      "behavior": "hold",
+      "tag": "t3"
+    },
+    {
+      "id": "tay-cung",
+      "unitId": "cung-su-quan",
+      "at": [
+        1,
+        2
+      ],
+      "behavior": "in-range",
+      "tag": "t3"
+    },
+    {
+      "id": "nam-1",
+      "unitId": "quan-su-quan",
+      "at": [
+        11,
+        11
+      ],
+      "behavior": "hold",
+      "tag": "t4"
+    },
+    {
+      "id": "nam-2",
+      "unitId": "quan-su-quan",
+      "at": [
+        12,
+        11
+      ],
+      "behavior": "hold",
+      "tag": "t4"
+    },
+    {
+      "id": "nam-cung",
+      "unitId": "cung-su-quan",
+      "at": [
+        10,
+        11
+      ],
+      "behavior": "in-range",
+      "tag": "t4"
+    },
+    {
+      "id": "ky-1",
+      "unitId": "ky-su-quan",
+      "at": [
+        2,
+        4
+      ],
+      "behavior": "raid"
+    },
+    {
+      "id": "ky-2",
+      "unitId": "ky-su-quan",
+      "at": [
+        15,
+        5
+      ],
+      "behavior": "raid"
+    },
+    {
+      "id": "sl-thuyen",
+      "unitId": "thuyen-khoi-binh",
+      "at": [
+        17,
+        8
+      ],
+      "behavior": "charge"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "chiem-t1",
+      "trigger": {
+        "counter": "down:t1",
+        "atLeast": 3
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "thanh",
+          "add": 1
+        },
+        {
+          "type": "notice",
+          "text": "Đã dẹp yên Phong Châu."
+        },
+        {
+          "type": "supply",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "id": "chiem-t2",
+      "trigger": {
+        "counter": "down:t2",
+        "atLeast": 3
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "thanh",
+          "add": 1
+        },
+        {
+          "type": "notice",
+          "text": "Đã dẹp yên Siêu Loại."
+        },
+        {
+          "type": "supply",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "id": "chiem-t3",
+      "trigger": {
+        "counter": "down:t3",
+        "atLeast": 3
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "thanh",
+          "add": 1
+        },
+        {
+          "type": "notice",
+          "text": "Đã dẹp yên đồn phía tây."
+        },
+        {
+          "type": "supply",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "id": "chiem-t4",
+      "trigger": {
+        "counter": "down:t4",
+        "atLeast": 3
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "thanh",
+          "add": 1
+        },
+        {
+          "type": "notice",
+          "text": "Đã dẹp yên đồn phía nam."
+        },
+        {
+          "type": "supply",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "id": "hai-canh",
+      "trigger": {
+        "turn": 4,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "set-behavior",
+          "units": [
+            "kieu-cong-han",
+            "ly-khue"
+          ],
+          "behavior": "charge"
+        },
+        {
+          "type": "notice",
+          "text": "Kiều Công Hãn và Lý Khuê cùng ra khỏi thành."
+        }
+      ]
+    },
+    {
+      "id": "bon-thanh",
+      "trigger": {
+        "counter": "thanh",
+        "atLeast": 4
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p2-ch08-yen"
+        }
+      ]
+    }
+  ],
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Dẹp yên cả 4 thành của sứ quân (hạ hết quân giữ mỗi thành)",
+      "condition": {
+        "type": "counter-at-least",
+        "counter": "thanh",
+        "value": 4
+      }
+    },
+    "secondary": [
+      {
+        "id": "lang",
+        "text": "Không để làng nào bị phá",
+        "condition": {
+          "type": "counter-at-most",
+          "counter": "down:lang",
+          "value": 0
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "hoan-khue",
+        "text": "Lê Hoàn tự tay đánh lui Lý Khuê",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "down-by:le-hoan:ly-khue",
+          "value": 1
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "nhanh",
+        "text": "Thắng trong 12 lượt, Sĩ khí cuối trận từ 70",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "turns-at-most",
+              "value": 12
+            },
+            {
+              "type": "morale-at-least",
+              "value": 70
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "thien-menh-an": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Bốn thành ở bốn góc: chia quân. Hạ hết quân giữ một thành là dẹp yên thành đó và được thêm Lương thảo.",
+    "Kỵ binh sứ quân nhắm vào làng: để vài người giữ làng.",
+    "Kiều Công Hãn, Lý Khuê về 0 HP thì rút chạy, vẫn tính là đã hạ.",
+    "Thắng chương này mở thăng cấp Đinh Tiên Hoàng Đế cho Đinh Bộ Lĩnh."
+  ],
+  "rewards": {
+    "materials": 2,
+    "weapons": [
+      "dai-dao"
+    ]
+  },
+  "deployment": {
+    "forced": [
+      "dinh-bo-linh",
+      "le-hoan"
+    ]
+  },
+  "dialogues": {
+    "pre": "p2-ch08-pre",
+    "post": "p2-ch08-post"
+  }
+}

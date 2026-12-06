@@ -1,0 +1,113 @@
+{
+  "$comment": "Sinh từ docs/design/library/part-10.md bằng pnpm story:build. Không sửa tay.",
+  "pages": [
+    {
+      "chapterId": "p10-ch01",
+      "title": "Ấp Tây Sơn",
+      "paragraphs": [
+        "Giữa thế kỷ XVIII, Đàng Trong dưới quyền quốc phó Trương Phúc Loan thuế nặng, quan lại nhũng nhiễu. Ở ấp Tây Sơn, phủ Quy Nhơn, Nguyễn Nhạc làm biện lại thu thuế, tiêu mất tiền thuế, khoảng năm 1771 cùng hai em Lữ và Huệ vào núi dựa thế hiểm; người theo ngày một đông."
+      ],
+      "source": "*Đại Nam thực lục*, Tiền biên.",
+      "inGame": "Trận đánh đồn phủ và gia binh cường hào là hư cấu. Mở kho chia thóc theo truyền thống dân gian."
+    },
+    {
+      "chapterId": "p10-ch02",
+      "title": "Phủ Quy Nhơn",
+      "paragraphs": [
+        "Năm 1773 quân Tây Sơn đánh úp phủ Quy Nhơn; tuần phủ Nguyễn Khắc Tuyên bỏ thành chạy. Có phủ thành, Tây Sơn thành một thế lực, không còn là đám người trên núi."
+      ],
+      "source": "*Đại Nam thực lục*, Tiền biên, năm Quý Tỵ [1773].",
+      "inGame": "Kế Nguyễn Nhạc tự vào cũi rồi mở cổng là truyền thuyết. Chương \"Nữ tướng cưỡi voi\" của GDD bị bỏ vì sử không chép Bùi Thị Xuân ở các trận 1771–1789."
+    },
+    {
+      "chapterId": "p10-ch03",
+      "title": "Gia Định",
+      "paragraphs": [
+        "Năm 1777 Nguyễn Lữ, Nguyễn Huệ đem thủy quân vào Gia Định. Thái thượng vương và Tân chính vương của họ Nguyễn đều bị bắt; chỉ Nguyễn Phúc Ánh thoát ra đảo, từ đó bắt đầu cuộc giằng co hơn hai mươi năm ở đất Nam."
+      ],
+      "source": "*Đại Nam thực lục*, Tiền biên, năm Đinh Dậu [1777].",
+      "inGame": "Gộp các trận vào một bàn cờ; tướng giữ thành không tên; kho hỏa khí là hư cấu."
+    },
+    {
+      "chapterId": "p10-ch04",
+      "title": "Rạch Gầm – Xoài Mút",
+      "paragraphs": [
+        "Nguyễn Phúc Ánh cầu viện Xiêm. Cuối năm 1784 quân Xiêm do Chiêu Tăng, Chiêu Sương cầm đầu kéo vào. Tháng giêng năm 1785 Nguyễn Huệ đặt phục binh thủy bộ ở Rạch Gầm, Xoài Mút trên sông Tiền (Định Tường); quân Xiêm tan, chỉ còn vài nghìn người theo đường núi Chân Lạp chạy về."
+      ],
+      "source": "*Đại Nam thực lục*, Chính biên đệ nhất kỷ, năm Giáp Thìn – Ất Tỵ [1784–1785].",
+      "inGame": "Pháo trên cù lao theo các sách đời sau; số thuyền, số quân là của game."
+    },
+    {
+      "chapterId": "p10-ch05",
+      "title": "Phú Xuân",
+      "paragraphs": [
+        "Tháng 5 năm 1786 Nguyễn Huệ đánh Phú Xuân, nơi quân Trịnh đóng giữ từ năm 1775. Nguyễn Hữu Chỉnh làm hữu quân, Võ Văn Nhậm tả quân, Nguyễn Lữ đốc thủy quân. Phạm Ngô Cầu kéo cờ trắng ra hàng; Hoàng Đình Thể chiến đấu tới chết."
+      ],
+      "source": "*Đại Nam thực lục*, Chính biên đệ nhất kỷ, năm Bính Ngọ [1786].",
+      "inGame": "Nước dâng đưa thuyền áp sát chân thành là chi tiết của game."
+    },
+    {
+      "chapterId": "p10-ch06",
+      "title": "Phù Lê diệt Trịnh",
+      "paragraphs": [
+        "Nghe lời Nguyễn Hữu Chỉnh, Nguyễn Huệ vượt lệnh anh, kéo ra Bắc với danh nghĩa \"phù Lê diệt Trịnh\". Ngày 26 tháng 6 năm 1786 quân Tây Sơn vào Thăng Long; chúa Trịnh Khải chạy trốn rồi chết. Huệ ra mắt vua Lê Hiển Tông, được gả công chúa Ngọc Hân. Nguyễn Nhạc ra Bắc đón em về; năm sau hai anh em bất hòa, rồi giảng hòa, chia đất."
+      ],
+      "source": "*Hoàng Lê nhất thống chí*, hồi 4–6; *Đại Nam thực lục*, Chính biên đệ nhất kỷ.",
+      "inGame": "Gộp trận Thúy Ái, hồ Vạn Xuân, bến Tây Long vào một bàn cờ."
+    },
+    {
+      "chapterId": "p10-ch07",
+      "title": "Kế lui quân",
+      "paragraphs": [
+        "Năm 1788 vua Lê Chiêu Thống cầu viện nhà Thanh. Tôn Sĩ Nghị đem quân qua ải. Ngô Thì Nhậm, nhà nho Bắc Hà ra giúp Tây Sơn từ năm ấy, bàn với Ngô Văn Sở rút về Tam Điệp, giữ toàn quân, chờ Bắc Bình Vương ra. Phan Văn Lân không chịu, đánh ở sông Như Nguyệt mà thua."
+      ],
+      "source": "*Hoàng Lê nhất thống chí*, hồi 11, 13–14.",
+      "inGame": "Quân Thanh, hương binh đuổi theo dọc đường là cách kể của game; HLNTC chép quân Thanh không truy kích."
+    },
+    {
+      "chapterId": "p10-ch08",
+      "title": "Quang Trung",
+      "paragraphs": [
+        "Ngày 25 tháng chạp năm Mậu Thân (1788), Nguyễn Huệ lên ngôi ở núi Bân, đặt niên hiệu Quang Trung, xuất quân ngay. Tới Nghệ An vua hỏi kế Nguyễn Thiếp, kén thêm hơn một vạn lính, duyệt binh, dụ quân sĩ nhắc lại các đời Trưng nữ vương, Đinh Tiên Hoàng, Lê Đại Hành, Trần Hưng Đạo, Lê Thái Tổ."
+      ],
+      "source": "*Hoàng Lê nhất thống chí*, hồi 14.",
+      "inGame": "Ba người một võng theo *Lê triều dã sử*; toán do thám và thổ phỉ dọc đường là hư cấu."
+    },
+    {
+      "chapterId": "p10-ch09",
+      "title": "Hà Hồi",
+      "paragraphs": [
+        "Quân Tây Sơn ra tới sông Gián, đuổi bắt sạch toán do thám Thanh ở Phú Xuyên, không để ai về báo tin. Nửa đêm mồng 3 Tết Kỷ Dậu (1789) vây kín làng Hà Hồi, bắc loa gọi hàng; đồn Hà Hồi ra hàng không cần đánh."
+      ],
+      "source": "*Hoàng Lê nhất thống chí*, hồi 14.",
+      "inGame": "Sông Gián, Thanh Quyết, Hà Hồi đặt gần nhau trên một bàn cờ."
+    },
+    {
+      "chapterId": "p10-ch10",
+      "title": "Ngọc Hồi",
+      "paragraphs": [
+        "Mờ sáng mồng 5, quân Tây Sơn khiêng 20 bức ván phủ rơm ướt tiến vào đồn Ngọc Hồi; vua Quang Trung cưỡi voi đốc thúc. Quân Thanh nhân gió bắc phun khói lửa, rồi trời trở gió nam, khói quật lại. Đồn vỡ."
+      ],
+      "source": "*Hoàng Lê nhất thống chí*, hồi 14; tên Hứa Thế Hanh theo *Khâm định Việt sử thông giám cương mục*.",
+      "inGame": "Chông sắt, địa lôi trong GDD không thấy chép, đã bỏ."
+    },
+    {
+      "chapterId": "p10-ch11",
+      "title": "Đống Đa",
+      "paragraphs": [
+        "Cùng buổi sáng, đô đốc Long đánh trại Khương Thượng của thái thú Điền Châu Sầm Nghi Đống. Trại tan, Sầm Nghi Đống thắt cổ chết; nơi ấy về sau gọi là gò Đống Đa."
+      ],
+      "source": "*Hoàng Lê nhất thống chí*, hồi 14 và chú thích dẫn *Cương mục*.",
+      "inGame": "Chỉ gọi \"Đô đốc Long\" như HLNTC; tên thật còn bàn."
+    },
+    {
+      "chapterId": "p10-ch12",
+      "title": "Thăng Long mùa xuân Kỷ Dậu",
+      "paragraphs": [
+        "Quân Thanh vỡ chạy, bị quân voi Đại Áng dồn xuống đầm Mực; Tôn Sĩ Nghị chạy qua cầu phao, cầu đứt. Giữa trưa mồng 5 Tết, vua Quang Trung vào Thăng Long, sớm hơn hai ngày so với lời hẹn. Ba năm sau, năm 1792, vua mất. Mười năm sau, nhà Tây Sơn đổ."
+      ],
+      "source": "*Hoàng Lê nhất thống chí*, hồi 14.",
+      "inGame": "Chiến bào nhuộm khói súng là giai thoại. Bùi Thị Xuân, Trần Quang Diệu, Võ Văn Dũng chỉ được nhắc ở đoạn kết (quyết định của Shan, 05/12/2026)."
+    }
+  ]
+}

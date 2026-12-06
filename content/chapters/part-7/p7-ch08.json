@@ -1,0 +1,477 @@
+{
+  "id": "p7-ch08",
+  "part": 7,
+  "stage": 3,
+  "number": 8,
+  "title": "Sóng Ngầm Tây Đô (1397)",
+  "context": "Tháng giêng năm 1397 Lê Quý Ly sai Đỗ Tỉnh xây thành ở động An Tôn, Thanh Hóa (Tây Đô), đến tháng 3 xong; có người can không nên dời đô, Quý Ly không nghe (Toàn thư). Cuộc đưa người ra khỏi Thanh Hóa trong đêm là hư cấu. Trần Nguyên Hãn là cháu Trần Quang Khải, về sau theo Lê Lợi; năm sinh chưa rõ, việc cậu đi cùng Trần Khát Chân là hư cấu.",
+  "seed": 7108,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "h": "hill",
+      "f": "forest",
+      "W": "citadel-wall",
+      "G": "gate",
+      "P": "palace"
+    },
+    "rows": [
+      "fff...f....WWWWWWWWWWW",
+      "ff..f...h..W.........W",
+      "f....f.....W..PPP....W",
+      "..f....f...G..PPP....W",
+      "....f......W.........W",
+      "ff.....h...W.........W",
+      "f...f......WWWWGWWWWWW",
+      "..f....f..............",
+      "f....f......f.....f...",
+      "ff..f....f.....f...ff."
+    ]
+  },
+  "areas": {
+    "den-1": {
+      "rect": [
+        8,
+        2,
+        10,
+        4
+      ]
+    },
+    "den-2": {
+      "rect": [
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "den-3": {
+      "rect": [
+        11,
+        8,
+        13,
+        9
+      ]
+    },
+    "den-4": {
+      "rect": [
+        2,
+        0,
+        4,
+        2
+      ]
+    },
+    "den-5": {
+      "rect": [
+        18,
+        7,
+        20,
+        9
+      ]
+    },
+    "thoat": {
+      "rect": [
+        0,
+        7,
+        1,
+        9
+      ]
+    }
+  },
+  "turnLimit": 10,
+  "startingSupply": 45,
+  "startingMorale": 55,
+  "player": [
+    {
+      "id": "tran-nguyen-han",
+      "unitId": "tran-nguyen-han-p7",
+      "at": [
+        18,
+        4
+      ]
+    },
+    {
+      "id": "tran-khat-chan",
+      "unitId": "tran-khat-chan",
+      "at": [
+        17,
+        4
+      ]
+    },
+    {
+      "id": "luong-nguyen-buu",
+      "unitId": "luong-nguyen-buu",
+      "at": [
+        18,
+        5
+      ]
+    },
+    {
+      "id": "pham-to-thu",
+      "unitId": "pham-to-thu",
+      "at": [
+        19,
+        4
+      ]
+    },
+    {
+      "id": "pham-nguu-tat",
+      "unitId": "pham-nguu-tat",
+      "at": [
+        17,
+        5
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "tuan-1",
+      "unitId": "linh-tuan-phong",
+      "at": [
+        9,
+        3
+      ],
+      "behavior": "hold",
+      "tag": "tuan"
+    },
+    {
+      "id": "tuan-2",
+      "unitId": "linh-tuan-phong",
+      "at": [
+        5,
+        6
+      ],
+      "behavior": "hold",
+      "tag": "tuan"
+    },
+    {
+      "id": "tuan-3",
+      "unitId": "linh-tuan-phong",
+      "at": [
+        12,
+        9
+      ],
+      "behavior": "hold",
+      "tag": "tuan"
+    },
+    {
+      "id": "tuan-4",
+      "unitId": "linh-tuan-phong",
+      "at": [
+        3,
+        1
+      ],
+      "behavior": "hold",
+      "tag": "tuan"
+    },
+    {
+      "id": "tuan-5",
+      "unitId": "linh-tuan-phong",
+      "at": [
+        19,
+        8
+      ],
+      "behavior": "hold",
+      "tag": "tuan"
+    },
+    {
+      "id": "cung-1",
+      "unitId": "cung-tuan-phong",
+      "at": [
+        13,
+        2
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "cung-2",
+      "unitId": "cung-tuan-phong",
+      "at": [
+        7,
+        8
+      ],
+      "behavior": "hold"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "bao-den-1",
+      "trigger": {
+        "reached": "den-1"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Đuốc tuần soi thấy bóng người: tù và báo động!"
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "tuan-1",
+            "tuan-2",
+            "tuan-3",
+            "tuan-4",
+            "tuan-5",
+            "cung-1",
+            "cung-2"
+          ],
+          "behavior": "charge"
+        },
+        {
+          "type": "counter",
+          "name": "bao-dong",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "bao-den-2",
+      "trigger": {
+        "reached": "den-2"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Đuốc tuần soi thấy bóng người: tù và báo động!"
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "tuan-1",
+            "tuan-2",
+            "tuan-3",
+            "tuan-4",
+            "tuan-5",
+            "cung-1",
+            "cung-2"
+          ],
+          "behavior": "charge"
+        },
+        {
+          "type": "counter",
+          "name": "bao-dong",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "bao-den-3",
+      "trigger": {
+        "reached": "den-3"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Đuốc tuần soi thấy bóng người: tù và báo động!"
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "tuan-1",
+            "tuan-2",
+            "tuan-3",
+            "tuan-4",
+            "tuan-5",
+            "cung-1",
+            "cung-2"
+          ],
+          "behavior": "charge"
+        },
+        {
+          "type": "counter",
+          "name": "bao-dong",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "bao-den-4",
+      "trigger": {
+        "reached": "den-4"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Đuốc tuần soi thấy bóng người: tù và báo động!"
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "tuan-1",
+            "tuan-2",
+            "tuan-3",
+            "tuan-4",
+            "tuan-5",
+            "cung-1",
+            "cung-2"
+          ],
+          "behavior": "charge"
+        },
+        {
+          "type": "counter",
+          "name": "bao-dong",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "bao-den-5",
+      "trigger": {
+        "reached": "den-5"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Đuốc tuần soi thấy bóng người: tù và báo động!"
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "tuan-1",
+            "tuan-2",
+            "tuan-3",
+            "tuan-4",
+            "tuan-5",
+            "cung-1",
+            "cung-2"
+          ],
+          "behavior": "charge"
+        },
+        {
+          "type": "counter",
+          "name": "bao-dong",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "vien",
+      "trigger": {
+        "counter": "bao-dong",
+        "atLeast": 1
+      },
+      "effects": [
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "ky-1",
+              "unitId": "ky-tuan-phong",
+              "at": [
+                16,
+                7
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "ky-2",
+              "unitId": "ky-tuan-phong",
+              "at": [
+                11,
+                3
+              ],
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ra",
+      "trigger": {
+        "reached": "thoat",
+        "unitId": "tran-nguyen-han"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p7-ch08-ra-rung"
+        }
+      ]
+    }
+  ],
+  "vision": 3,
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Đưa cậu bé Trần Nguyên Hãn ra bìa rừng phía tây nam",
+      "condition": {
+        "type": "reach-tile",
+        "unitId": "tran-nguyen-han",
+        "area": "thoat"
+      }
+    },
+    "secondary": [
+      {
+        "id": "lang-le",
+        "text": "Không vùng đuốc nào phát hiện",
+        "condition": {
+          "type": "counter-at-most",
+          "counter": "bao-dong",
+          "value": 0
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "chan",
+        "text": "Trần Khát Chân đứng kề Nguyên Hãn khi hết lượt ít nhất 3 lượt",
+        "condition": {
+          "type": "adjacent-turns",
+          "a": "tran-khat-chan",
+          "b": "tran-nguyen-han",
+          "turns": 3
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không ai gục, xong trong 8 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 8
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "an-trien": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Đêm: chỉ thấy địch trong 3 ô. Quanh mỗi lính tuần có vùng đuốc: bước vào là báo động, lính tuần và kỵ tuần đổ ra đuổi.",
+    "Ra khỏi thành qua cổng nam, men theo rừng. Nguyên Hãn gục là thua."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "tran-nguyen-han",
+      "tran-khat-chan"
+    ]
+  },
+  "dialogues": {
+    "pre": "p7-ch08-pre",
+    "post": "p7-ch08-post"
+  }
+}

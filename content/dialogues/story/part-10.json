@@ -1,0 +1,653 @@
+{
+  "$comment": "Sinh từ docs/design/chapter-dialogues/part-10.md bằng pnpm story:build. Không sửa tay.",
+  "scenes": [
+    {
+      "id": "p10-ch01-pre",
+      "title": "Biện lại vào núi",
+      "setting": "Khoảng năm 1771, trên Tây Sơn thượng đạo, ba anh em họ Nguyễn ngồi quanh đống lửa.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Nhạc",
+          "text": "Tiền thuế mất rồi, quan phủ không tha. Ở dưới đồng thì chết, lên núi còn sống.",
+          "note": "ĐNTL chép Nhạc làm biện lại, tiêu mất tiền thuế, cùng hai em vào núi dựa thế hiểm."
+        },
+        {
+          "speaker": "Nguyễn Huệ",
+          "text": "Người theo mình mỗi ngày một đông. Họ không lên núi để trốn, họ lên để đòi."
+        },
+        {
+          "speaker": "Nguyễn Lữ",
+          "text": "Đòi thì phải có gạo. Đồn phủ dưới chân núi đang giữ kho.",
+          "note": "trận đánh đồn phủ là **hư cấu**."
+        }
+      ]
+    },
+    {
+      "id": "p10-ch01-lang",
+      "title": "Lửa ở làng",
+      "setting": "Gia binh của một nhà cường hào đang phá làng ven đường.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Huệ",
+          "text": "Đánh đồn thì phải đi qua làng. Đã đi qua thì không để làng cháy.",
+          "note": "**hư cấu**."
+        }
+      ]
+    },
+    {
+      "id": "p10-ch01-post",
+      "title": "Mở kho",
+      "setting": "Kho thóc của đồn phủ mở toang, dân làng xếp hàng.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Nhạc",
+          "text": "Chia cho người nghèo. Lấy của nhà giàu thì trả cho người nghèo.",
+          "note": "việc mở kho chia thóc theo **truyền thống dân gian**; ĐNTL chỉ chép \"cướp bóc\"."
+        },
+        {
+          "speaker": "Nguyễn Huệ",
+          "text": "Hôm nay chia thóc. Mai kia họ mang con em đến theo mình."
+        }
+      ]
+    },
+    {
+      "id": "p10-ch02-pre",
+      "title": "Cái cũi",
+      "setting": "Năm 1773, ngoài thành phủ Quy Nhơn, Nguyễn Nhạc tự chui vào một cái cũi gỗ.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Nhạc",
+          "text": "Cứ khiêng anh vào nộp tuần phủ, nói là bắt được đầu đảng. Nửa đêm anh mở cổng."
+        },
+        {
+          "speaker": "Nguyễn Lữ",
+          "text": "Anh Cả liều quá."
+        },
+        {
+          "speaker": "Nguyễn Nhạc",
+          "text": "Thành cao thì phải đi lối cửa. Lối cửa thì phải có người ở trong.",
+          "note": "kế cũi tù là **truyền thuyết**; ĐNTL chỉ chép năm 1773 quân Tây Sơn \"đánh úp\" phủ Quy Nhơn, tuần phủ Nguyễn Khắc Tuyên bỏ thành chạy."
+        }
+      ]
+    },
+    {
+      "id": "p10-ch02-cui",
+      "title": "Trong sân phủ",
+      "setting": "Đêm, cái cũi đặt trong sân phủ, lính canh ngủ gật.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Nhạc",
+          "text": "Then cũi lỏng rồi. Giờ chỉ cần tới được cửa tây mà không ai thấy.",
+          "note": "**truyền thuyết**."
+        }
+      ]
+    },
+    {
+      "id": "p10-ch02-mo-cong",
+      "title": "Cổng tây mở",
+      "setting": "Cửa tây kẽo kẹt mở, đuốc ngoài đồng bùng lên.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Huệ",
+          "text": "Anh Cả mở được rồi! Vào thành!"
+        },
+        {
+          "speaker": "Nguyễn Khắc Tuyên",
+          "text": "Giặc ở trong thành? Mở cửa đông, ra bờ biển!",
+          "note": "Tuyên bỏ thành chạy theo ĐNTL; ông chạy cửa nào thì sử không chép."
+        }
+      ]
+    },
+    {
+      "id": "p10-ch02-post",
+      "title": "Phủ Quy Nhơn",
+      "setting": "Sáng ra, cờ đỏ cắm trên phủ đường.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Nhạc",
+          "text": "Có thành rồi. Từ nay không phải ngủ trên núi nữa."
+        },
+        {
+          "speaker": "Nguyễn Huệ",
+          "text": "Có thành thì có người đến đánh. Phải giữ được nó."
+        }
+      ]
+    },
+    {
+      "id": "p10-ch03-pre",
+      "title": "Vào cửa sông",
+      "setting": "Năm 1777, thuyền Tây Sơn tiến vào sông Gia Định.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Lữ",
+          "text": "Anh đã vào đây một lần rồi, lần này phải lấy cho trọn."
+        },
+        {
+          "speaker": "Nguyễn Huệ",
+          "text": "Chúa Nguyễn còn ở trong thành. Thuyền họ ở bến, mình chặn đường ra biển trước.",
+          "note": "ĐNTL chép năm 1777 Lữ, Huệ đem thủy quân vào Gia Định. Gộp các trận vào một bàn cờ là cách kể của game."
+        }
+      ]
+    },
+    {
+      "id": "p10-ch03-thoat",
+      "title": "Thuyền bỏ chạy",
+      "setting": "Hai thuyền ở bến dưới thành nhổ neo, xuôi ra cửa biển.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Huệ",
+          "text": "Thuyền chạy ra biển! Thủy binh chặn lại!",
+          "note": "Nguyễn Phúc Ánh thoát ra đảo năm ấy theo ĐNTL; hai thuyền trong trận là **hư cấu**."
+        }
+      ]
+    },
+    {
+      "id": "p10-ch03-post",
+      "title": "Gia Định",
+      "setting": "Thành Gia Định vào tay quân Tây Sơn.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Lữ",
+          "text": "Thái thượng vương và Tân chính vương đều bị bắt. Chỉ có cậu Ánh chạy thoát."
+        },
+        {
+          "speaker": "Nguyễn Huệ",
+          "text": "Còn một người thoát là còn một ngọn lửa. Đất này rồi còn phải đánh nữa.",
+          "note": "ĐNTL chép hai vị chúa bị bắt, Nguyễn Phúc Ánh thoát ra đảo; nhận xét là viết thêm."
+        }
+      ]
+    },
+    {
+      "id": "p10-ch04-pre",
+      "title": "Quân Xiêm sang",
+      "setting": "Cuối năm 1784, tin quân Xiêm theo lời cầu viện của Nguyễn Phúc Ánh kéo vào Gia Định.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Huệ",
+          "text": "Hai vạn quân, mấy trăm chiến thuyền. Đánh giữa sông trống thì mình thua."
+        },
+        {
+          "speaker": "Nguyễn Huệ",
+          "text": "Rạch Gầm, Xoài Mút có lau sậy hai bờ. Giấu thuyền vào đó, đợi chúng xuôi qua.",
+          "note": "ĐNTL chép tướng Xiêm Chiêu Tăng, Chiêu Sương; phục binh thủy bộ ở Rạch Gầm, Xoài Mút. Số quân theo các sách đời sau, chưa đối chiếu."
+        }
+      ]
+    },
+    {
+      "id": "p10-ch04-phuc",
+      "title": "Phục binh",
+      "setting": "Hạm đội Xiêm vào giữa khúc sông, trống lệnh nổi lên từ hai bờ.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Huệ",
+          "text": "Ra! Thuyền ra khỏi lau, chặn đầu chặn đuôi!",
+          "note": "ĐNTL chép \"phục binh\"; hiệu trống là cách kể của game."
+        }
+      ]
+    },
+    {
+      "id": "p10-ch04-post",
+      "title": "Đường núi Chân Lạp",
+      "setting": "Mặt sông đầy xác thuyền cháy.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Huệ",
+          "text": "Bọn sống sót chạy đường núi Chân Lạp về nước. Để chúng đi, mà kể lại cho người Xiêm nghe.",
+          "note": "ĐNTL chép quân Xiêm chỉ còn vài nghìn người theo đường núi chạy về."
+        }
+      ]
+    },
+    {
+      "id": "p10-ch05-pre",
+      "title": "Ba cánh quân",
+      "setting": "Tháng 5 năm 1786, ngoài cửa Thuận An.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Hữu Chỉnh",
+          "text": "Quân Trịnh ở Phú Xuân lâu ngày lười biếng. Đánh nhanh thì thành tự vỡ."
+        },
+        {
+          "speaker": "Võ Văn Nhậm",
+          "text": "Tả quân xin đi bờ bắc."
+        },
+        {
+          "speaker": "Nguyễn Lữ",
+          "text": "Thủy quân vào cửa sông. Nước lên thì thuyền tới chân thành."
+        },
+        {
+          "speaker": "Nguyễn Huệ",
+          "text": "Ba cánh cùng đi. Không ai được chậm.",
+          "note": "ĐNTL chép Chỉnh làm hữu quân, Nhậm tả quân, Lữ đốc thủy quân."
+        }
+      ]
+    },
+    {
+      "id": "p10-ch05-nuoc",
+      "title": "Nước lên",
+      "setting": "Nước sông dâng, bãi bồi dưới chân thành ngập.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Lữ",
+          "text": "Bãi ngập rồi! Thuyền áp sát được chân thành!",
+          "note": "nước dâng là chi tiết của game, theo GDD."
+        }
+      ]
+    },
+    {
+      "id": "p10-ch05-co-trang",
+      "title": "Cờ trắng",
+      "setting": "Hoàng Đình Thể ngã xuống ngoài đồn; trên mặt thành Phú Xuân kéo lên một lá cờ trắng.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Hữu Chỉnh",
+          "text": "Phạm Ngô Cầu hàng rồi. Ông ta chẳng đợi Hoàng Đình Thể.",
+          "note": "ĐNTL chép Cầu kéo cờ trắng ra hàng; Hoàng Đình Thể đánh mà không được tiếp đạn, tử trận."
+        }
+      ]
+    },
+    {
+      "id": "p10-ch05-post",
+      "title": "Đường ra Bắc",
+      "setting": "Phú Xuân đã lấy được, các tướng bàn chuyện tiếp.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Hữu Chỉnh",
+          "text": "Thuận Hóa đã mất thì Bắc Hà trống. Đi một mạch tới Thăng Long cũng được."
+        },
+        {
+          "speaker": "Nguyễn Huệ",
+          "text": "Anh Cả chỉ sai ta lấy Phú Xuân."
+        },
+        {
+          "speaker": "Nguyễn Hữu Chỉnh",
+          "text": "Tướng ở ngoài, mệnh vua có khi không cần theo.",
+          "note": "HLNTC hồi 4 chép Chỉnh khuyên Huệ ra Bắc, dẫn câu \"tướng ở ngoài…\"; Huệ nghe theo."
+        }
+      ]
+    },
+    {
+      "id": "p10-ch06-pre",
+      "title": "Vị Hoàng",
+      "setting": "Tháng 6 năm 1786, ở kho lương Vị Hoàng, Chỉnh đốt lửa làm hiệu.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Hữu Chỉnh",
+          "text": "Hơn trăm vạn hộc lương đã vào tay. Thủy quân phá xong Đinh Tích Nhưỡng ở cửa Luộc."
+        },
+        {
+          "speaker": "Nguyễn Huệ",
+          "text": "Gió đông nam đang mạnh. Thuận buồm thì lên thẳng kinh thành.",
+          "note": "HLNTC hồi 4."
+        }
+      ]
+    },
+    {
+      "id": "p10-ch06-thuy-ai",
+      "title": "Đang ăn cơm",
+      "setting": "Ở cửa Thúy Ái, lính thủy Trịnh buộc thuyền rồi lên bờ đi tản mát; ở hồ Vạn Xuân quân quận Thạc đang ăn cơm.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Huệ",
+          "text": "Chúng chưa biết ta tới. Đánh ngay!",
+          "note": "HLNTC chép thủy binh Trịnh không phòng bị, quân quận Thạc (Hoàng Phùng Cơ) đang ăn cơm thì bị đánh úp."
+        }
+      ]
+    },
+    {
+      "id": "p10-ch06-tay-long",
+      "title": "Lá cờ đỏ",
+      "setting": "Ở bến Tây Long, chúa Trịnh Khải cưỡi voi, cầm cờ đỏ chỉ ba cái, vẫy ba cái.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Hữu Chỉnh",
+          "text": "Hỏa hổ! Phun lửa vào hàng tiền bộ!",
+          "note": "HLNTC chép quân Tây Sơn dùng hỏa hổ phun lửa, quân Trịnh vỡ, chúa trốn trong hòm da sau bành voi chạy về phía tây."
+        }
+      ]
+    },
+    {
+      "id": "p10-ch06-post",
+      "title": "Thăng Long",
+      "setting": "Ngày 26 tháng 6 năm 1786, Nguyễn Huệ vào phủ chúa.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Huệ",
+          "text": "Truyền lệnh: không ai được cướp của dân.",
+          "note": "HLNTC chép Huệ vào thành, nghiêm cấm cướp bóc. Về sau Huệ ra mắt vua Lê, rồi anh Cả Nguyễn Nhạc ra Bắc đón Huệ về Nam. Năm 1787 hai anh em bất hòa, Huệ vây thành Quy Nhơn rồi giảng hòa, giữ từ Thăng Hoa, Điện Bàn trở ra (ĐNTL)."
+        }
+      ]
+    },
+    {
+      "id": "p10-ch07-pre",
+      "title": "Một đánh một giữ",
+      "setting": "Cuối năm 1788, ở nhà hiệp nghị trong thành Thăng Long, tin quân Thanh qua ải.",
+      "lines": [
+        {
+          "speaker": "Ngô Văn Sở",
+          "text": "Chúa công giao thành này cho ta. Giặc đến thì sống chết với thành."
+        },
+        {
+          "speaker": "Ngô Thì Nhậm",
+          "text": "Đánh không được, giữ cũng không vững. Rút thủy quân ra Biện Sơn, bộ binh về giữ Tam Điệp, rồi chạy giấy về Phú Xuân."
+        },
+        {
+          "speaker": "Ngô Thì Nhậm",
+          "text": "Như đánh cờ: thua người một nước trước, sau mới được người một nước.",
+          "note": "HLNTC hồi 13; câu ví đánh cờ là ý của Ngô Thì Nhậm trong sách, lời ở đây rút gọn."
+        },
+        {
+          "speaker": "Phan Văn Lân",
+          "text": "Chưa đánh đã lui thì còn làm tướng làm gì?",
+          "note": "HLNTC chép Lân xin 1.000 quân đánh ở sông Như Nguyệt, thua, một mình chạy về. Trận ấy kể lại, không chơi."
+        }
+      ]
+    },
+    {
+      "id": "p10-ch07-tin",
+      "title": "Giấu tin thua",
+      "setting": "Lân về một mình; kỵ binh Thanh đã ở mặt bắc.",
+      "lines": [
+        {
+          "speaker": "Ngô Văn Sở",
+          "text": "Không ai được nói chuyện Như Nguyệt. Đội ngũ chỉnh tề mà đi."
+        },
+        {
+          "speaker": "Nguyễn Văn Tuyết",
+          "text": "Tôi chạy trạm vào Nam. Xin các ông giữ đường cho tôi qua.",
+          "note": "HLNTC chép Sở giấu tin thua; giữa trưa qua Phú Xuyên người ta mới biết là rút quân. Sở sai Tuyết chạy trạm vào Nam."
+        }
+      ]
+    },
+    {
+      "id": "p10-ch07-post",
+      "title": "Tam Điệp",
+      "setting": "Quân đóng dọc núi Tam Điệp ra tới bờ biển.",
+      "lines": [
+        {
+          "speaker": "Ngô Thì Nhậm",
+          "text": "Từ Thanh Hóa trở vào, không ai biết việc ở Bắc nữa. Giờ chỉ còn chờ."
+        },
+        {
+          "speaker": "Phan Văn Lân",
+          "text": "Chờ để chịu tội."
+        },
+        {
+          "speaker": "Ngô Thì Nhậm",
+          "text": "Có lỗi thì tôi xin bộc bạch với chúa công.",
+          "note": "HLNTC: ngày 20 Sở về Tam Điệp, ngày 24 Tuyết tới Phú Xuân."
+        }
+      ]
+    },
+    {
+      "id": "p10-ch08-pre",
+      "title": "Núi Bân",
+      "setting": "Ngày 25 tháng chạp năm Mậu Thân (1788), trên đàn ở núi Bân.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Huệ",
+          "text": "Chính vị hiệu trước, cho yên lòng người, rồi ra Bắc.",
+          "note": "HLNTC chép các tướng khuyên lên ngôi trước; Bắc Bình Vương lên ngôi, đặt niên hiệu Quang Trung, xuất quân ngay ngày ấy."
+        },
+        {
+          "speaker": "Nguyễn Văn Tuyết",
+          "text": "Từ Phú Xuân ra Tam Điệp, quân đi bộ mất cả tháng."
+        },
+        {
+          "speaker": "Nguyễn Huệ",
+          "text": "Ba người một võng: hai người khiêng, một người nghỉ. Không dừng.",
+          "note": "lối đi ba người một võng theo *Lê triều dã sử*, HLNTC dẫn trong chú thích."
+        }
+      ]
+    },
+    {
+      "id": "p10-ch08-du",
+      "title": "Ở Nghệ An",
+      "setting": "Ngày 29 tháng chạp, ở doanh trấn Nghệ An.",
+      "lines": [
+        {
+          "speaker": "Hám Hổ Hầu",
+          "text": "Ba suất đinh lấy một. Bệ hạ cho tôi đi kén lính các làng.",
+          "note": "HLNTC chép vua hỏi kế Nguyễn Thiếp (\"không quá mười ngày, giặc Thanh sẽ bị dẹp tan\"), sai Hám Hổ Hầu kén lính, được hơn 1 vạn, rồi cưỡi voi ra dụ quân sĩ."
+        }
+      ]
+    },
+    {
+      "id": "p10-ch08-post",
+      "title": "Gươm sau lưng",
+      "setting": "Ở núi Tam Điệp, Ngô Văn Sở và Phan Văn Lân mang gươm sau lưng ra đón.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Huệ",
+          "text": "Quân thua chém tướng. Tội các ngươi đáng chết. Nhưng lui về đây là phải, ta biết kế ấy là của Ngô Thì Nhậm.",
+          "note": "HLNTC hồi 14, lời vua rút gọn."
+        },
+        {
+          "speaker": "Nguyễn Huệ",
+          "text": "Ăn Tết trước ở đây. Đêm 30 lên đường, mùng 7 vào Thăng Long mở tiệc.",
+          "note": "HLNTC chép vua chia năm đạo, hẹn mùng 7 vào Thăng Long."
+        }
+      ]
+    },
+    {
+      "id": "p10-ch09-pre",
+      "title": "Năm đạo quân",
+      "setting": "Đêm 30 Tết, quân chia năm đạo lên đường.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Huệ",
+          "text": "Sở ở trung quân với ta. Lân đi tiền quân làm tiên phong. Hám Hổ Hầu đốc hậu quân.",
+          "note": "HLNTC hồi 14 kể đủ năm đạo; đạo tả quân của đô đốc Lộc, đô đốc Tuyết đi đường biển vào sông Lục Đầu, không có trong chương này."
+        }
+      ]
+    },
+    {
+      "id": "p10-ch09-gian",
+      "title": "Sông Gián",
+      "setting": "Quân ra tới sông Gián.",
+      "lines": [
+        {
+          "speaker": "Phan Văn Lân",
+          "text": "Hương binh giữ bến bỏ chạy cả rồi, không đợi ta sang sông.",
+          "note": "HLNTC chép nghĩa binh trấn giữ sông Gián tan vỡ chạy trước."
+        }
+      ]
+    },
+    {
+      "id": "p10-ch09-tham",
+      "title": "Sông Thanh Quyết",
+      "setting": "Bên kia sông Thanh Quyết, mấy toán kỵ Thanh trông thấy bóng quân, quay ngựa chạy.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Huệ",
+          "text": "Đuổi! Không để một tên nào về báo tin.",
+          "note": "HLNTC chép quân Tây Sơn đuổi tới Phú Xuyên, bắt sống hết."
+        }
+      ]
+    },
+    {
+      "id": "p10-ch09-loa",
+      "title": "Tiếng loa",
+      "setting": "Nửa đêm mồng 3, làng Hà Hồi đã bị vây kín bốn mặt.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Huệ",
+          "text": "Bắc loa lên. Gọi hàng."
+        },
+        {
+          "speaker": "Ngô Văn Sở",
+          "text": "Quân dạ ran nghe như vài vạn người.",
+          "note": "HLNTC chép vây kín làng, bắc loa, quân luân phiên dạ ran; quân trong đồn sợ hãi xin hàng."
+        }
+      ]
+    },
+    {
+      "id": "p10-ch09-post",
+      "title": "Lương thực trong đồn",
+      "setting": "Sáng mồng 4, kho đồn Hà Hồi mở ra.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Huệ",
+          "text": "Lương thực, khí giới đều lấy hết. Ngọc Hồi ở ngay trước mặt.",
+          "note": "HLNTC."
+        }
+      ]
+    },
+    {
+      "id": "p10-ch10-pre",
+      "title": "Hai mươi bức ván",
+      "setting": "Đêm mồng 4, quân ghép ván, dấp rơm vào nước.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Huệ",
+          "text": "Ba tấm một bức, rơm ướt phủ ngoài. Mười người khiêng một bức, lưng giắt dao ngắn."
+        },
+        {
+          "speaker": "Phan Văn Lân",
+          "text": "Tiền quân xin đi sau ván."
+        },
+        {
+          "speaker": "Nguyễn Huệ",
+          "text": "Ta cưỡi voi đi giữa. Ai lùi, ta thấy.",
+          "note": "HLNTC hồi 14. Dã sử chép vua quấn khăn vàng vào cổ tỏ ý quyết chiến; chi tiết ấy theo dã sử."
+        }
+      ]
+    },
+    {
+      "id": "p10-ch10-khoi",
+      "title": "Gió bắc",
+      "setting": "Mờ sáng mồng 5, quân Thanh nhân gió bắc phun khói lửa ra, cách gang tấc không thấy gì.",
+      "lines": [
+        {
+          "speaker": "Ngô Văn Sở",
+          "text": "Khói mù cả trời! Giữ hàng, đừng tan!",
+          "note": "HLNTC."
+        }
+      ]
+    },
+    {
+      "id": "p10-ch10-gio-nam",
+      "title": "Trời trở gió",
+      "setting": "Trong chốc lát trời trở gió nam, khói lửa quật ngược vào đồn.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Huệ",
+          "text": "Trời giúp ta rồi! Ván lên trước!",
+          "note": "HLNTC chép quân Thanh lại tự hại mình."
+        }
+      ]
+    },
+    {
+      "id": "p10-ch10-post",
+      "title": "Quăng ván",
+      "setting": "Đồn Ngọc Hồi vỡ, quân Thanh giày xéo nhau mà chạy.",
+      "lines": [
+        {
+          "speaker": "Phan Văn Lân",
+          "text": "Năm trước tôi lội sông Như Nguyệt mà thua. Hôm nay tôi đứng sau ván mà thắng.",
+          "note": "HLNTC chép quăng ván, cầm dao ngắn xông vào. Tên tướng giữ đồn Hứa Thế Hanh theo *Cương mục* và sử nhà Thanh."
+        }
+      ]
+    },
+    {
+      "id": "p10-ch11-pre",
+      "title": "Nhân Mục",
+      "setting": "Ở làng Nhân Mục, huyện Thanh Trì, cánh hữu quân đợi trời hửng.",
+      "lines": [
+        {
+          "speaker": "Đô đốc Long",
+          "text": "Vua đánh Ngọc Hồi phía nam. Ta đánh trại Khương Thượng phía tây, đừng để quân Điền Châu sang cứu.",
+          "note": "HLNTC chép đô đốc Long đi qua Chương Đức tới Nhân Mục, đánh thẳng vào đồn quân Điền Châu."
+        }
+      ]
+    },
+    {
+      "id": "p10-ch11-trai",
+      "title": "Trại vỡ",
+      "setting": "Quân Tây Sơn tràn qua cổng trại Khương Thượng.",
+      "lines": [
+        {
+          "speaker": "Đô đốc Long",
+          "text": "Tìm Sầm Nghi Đống!",
+          "note": "HLNTC."
+        }
+      ]
+    },
+    {
+      "id": "p10-ch11-post",
+      "title": "Gò Đống Đa",
+      "setting": "Trại Khương Thượng tan, người ta tìm thấy xác thái thú Điền Châu.",
+      "lines": [
+        {
+          "speaker": "Đô đốc Long",
+          "text": "Sầm Nghi Đống thắt cổ chết rồi. Tiến vào thành!",
+          "note": "HLNTC chép Sầm Nghi Đống tự thắt cổ; *Cương mục* chép ông chết ở Loa Sơn, tục gọi gò Đống Đa. Trong trận, ông gục là hết sức chống cự; cái chết kể ở đây."
+        }
+      ]
+    },
+    {
+      "id": "p10-ch12-pre",
+      "title": "Giữa trưa",
+      "setting": "Trưa mồng 5 Tết, trên đường về Thăng Long.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Huệ",
+          "text": "Hẹn mùng 7, nay mới mồng 5. Vào thành trước giữa trưa."
+        },
+        {
+          "speaker": "Ngô Văn Sở",
+          "text": "Năm trước ta lui qua đây, giữa trưa người ta mới biết. Nay giữa trưa người ta biết ta về.",
+          "note": "HLNTC chép giữa trưa vua tiến binh tới Thăng Long."
+        }
+      ]
+    },
+    {
+      "id": "p10-ch12-nghi-binh",
+      "title": "Đê Yên Duyên",
+      "setting": "Trên đê Yên Duyên một toán quân mở cờ gióng trống.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Huệ",
+          "text": "Toán ấy chỉ để làm nghi binh. Quân Thanh trông thấy thì tự chạy về đường Vịnh Kiều.",
+          "note": "HLNTC chép toán nghi binh trên đê Yên Duyên; quân Thanh chạy về gặp quân voi Đại Áng, trốn xuống đầm Mực."
+        }
+      ]
+    },
+    {
+      "id": "p10-ch12-cau",
+      "title": "Cầu phao",
+      "setting": "Tôn Sĩ Nghị qua cầu phao chạy lên phía bắc; quân lính tranh nhau qua sông.",
+      "lines": [
+        {
+          "speaker": "Phan Văn Lân",
+          "text": "Cầu đứt rồi! Quân Thanh rơi xuống sông cả!",
+          "note": "HLNTC chép Nghị ngựa không kịp đóng yên, người không kịp mặc giáp, chạy trước qua cầu phao; cầu đứt, xác người làm tắc sông Nhị."
+        }
+      ]
+    },
+    {
+      "id": "p10-ch12-post",
+      "title": "Chiến bào sạm khói",
+      "setting": "Giữa trưa mồng 5 tháng giêng năm Kỷ Dậu (1789), vua Quang Trung vào thành Thăng Long.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Huệ",
+          "text": "Chẳng qua mười ngày. Nhưng nước lớn bị thua một trận, ắt còn lo báo thù."
+        },
+        {
+          "speaker": "Ngô Văn Sở",
+          "text": "Bệ hạ định thế nào?"
+        },
+        {
+          "speaker": "Nguyễn Huệ",
+          "text": "Đánh để giữ nước, rồi hòa để giữ dân. Việc lời lẽ, giao cho Ngô Thì Nhậm.",
+          "note": "HLNTC chép ý vua ở Tam Điệp: sau trận thắng chỉ người khéo lời như Ngô Thì Nhậm mới dẹp được việc binh đao. Có sách chép chiến bào đỏ của vua nhuộm đen khói súng: **giai thoại**."
+        },
+        {
+          "speaker": "Lời kể",
+          "text": "Ba năm sau, năm 1792, vua Quang Trung mất. Bùi Thị Xuân và chồng là Trần Quang Diệu về sau thành danh tướng Tây Sơn, cùng bị nhà Nguyễn xử tử năm 1802; Võ Văn Dũng về sau giữ Bắc Thành. Sử không chép ba người ở các trận 1771–1789, nên họ không ra trận trong Phần 10.",
+          "note": "năm mất của vua Quang Trung và của Bùi Thị Xuân, Trần Quang Diệu theo sử Việt thông dụng; Võ Văn Dũng giữ Bắc Thành theo ĐNTL. Sơn Hà Lục khép lại ở đây."
+        }
+      ]
+    }
+  ]
+}

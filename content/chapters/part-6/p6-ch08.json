@@ -1,0 +1,416 @@
+{
+  "id": "p6-ch08",
+  "part": 6,
+  "stage": 2,
+  "number": 8,
+  "title": "Trận Phục Kích Hàm Tử (1285)",
+  "context": "Tháng 4 năm 1285 quan quân giao chiến với quân Nguyên ở Hàm Tử Quan. Quân Chiêu Văn Vương Trần Nhật Duật có cả người Tống mặc áo Tống, cầm cung tên; quân Nguyên tưởng người Tống sang giúp nên thua chạy (Toàn thư). Toàn thư không chép Quốc Toản, Quang Khải, Phạm Ngũ Lão ở Hàm Tử: họ có mặt là suy diễn; hai phó tướng không định danh.",
+  "seed": 6108,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "h": "hill",
+      "f": "forest",
+      "r": "reeds",
+      "w": "shallow-water",
+      "R": "river",
+      "=": "road",
+      "v": "village"
+    },
+    "rows": [
+      "ff..h....f.....h...fff",
+      "..rrr.......rrr.......",
+      "rrrwwwwwwwwwwwwwwwwwrr",
+      "RRRRRRRRRRRRRRRRRRRRRR",
+      "RRRRRRRRRRRRRRRRRRRRRR",
+      "rrwwwwwwwwwwwwwwwwwwrr",
+      "..rrr...rrr.....rrr...",
+      "....=========.........",
+      ".f..=...v...=....h..f.",
+      "ff..=.......=.......ff"
+    ]
+  },
+  "areas": {},
+  "turnLimit": 12,
+  "startingSupply": 60,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "tran-nhat-duat",
+      "unitId": "tran-nhat-duat",
+      "at": [
+        3,
+        6
+      ]
+    },
+    {
+      "id": "tran-quoc-toan",
+      "unitId": "tran-quoc-toan",
+      "at": [
+        9,
+        6
+      ]
+    },
+    {
+      "id": "tran-hung-dao",
+      "unitId": "tran-hung-dao",
+      "at": [
+        6,
+        8
+      ]
+    },
+    {
+      "id": "tran-quang-khai",
+      "unitId": "tran-quang-khai",
+      "at": [
+        7,
+        7
+      ]
+    },
+    {
+      "id": "pham-ngu-lao",
+      "unitId": "pham-ngu-lao",
+      "at": [
+        10,
+        7
+      ]
+    },
+    {
+      "id": "tong-1",
+      "unitId": "quan-tong-chieu-van",
+      "at": [
+        2,
+        6
+      ],
+      "tag": "tong"
+    },
+    {
+      "id": "tong-2",
+      "unitId": "quan-tong-chieu-van",
+      "at": [
+        4,
+        6
+      ],
+      "tag": "tong"
+    },
+    {
+      "id": "tong-3",
+      "unitId": "quan-tong-chieu-van",
+      "at": [
+        3,
+        1
+      ],
+      "tag": "tong"
+    },
+    {
+      "id": "thuy-1",
+      "unitId": "thuy-quan-tran",
+      "at": [
+        0,
+        4
+      ]
+    },
+    {
+      "id": "thuy-2",
+      "unitId": "thuy-quan-tran",
+      "at": [
+        0,
+        3
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "pho-1",
+      "unitId": "pho-tuong-nguyen",
+      "at": [
+        17,
+        5
+      ],
+      "behavior": "charge",
+      "tag": "pho"
+    },
+    {
+      "id": "pho-2",
+      "unitId": "pho-tuong-nguyen",
+      "at": [
+        17,
+        2
+      ],
+      "behavior": "charge",
+      "tag": "pho"
+    },
+    {
+      "id": "lt-1",
+      "unitId": "lau-thuyen-nguyen",
+      "at": [
+        19,
+        3
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "lt-2",
+      "unitId": "lau-thuyen-nguyen",
+      "at": [
+        19,
+        4
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "tn-1",
+      "unitId": "thuyen-nguyen",
+      "at": [
+        15,
+        3
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "tn-2",
+      "unitId": "thuyen-nguyen",
+      "at": [
+        15,
+        4
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "ln-1",
+      "unitId": "linh-nguyen",
+      "at": [
+        16,
+        6
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "ln-2",
+      "unitId": "linh-nguyen",
+      "at": [
+        18,
+        6
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "ln-3",
+      "unitId": "linh-nguyen",
+      "at": [
+        16,
+        1
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "cn-1",
+      "unitId": "cung-nguyen",
+      "at": [
+        20,
+        7
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "cn-2",
+      "unitId": "cung-nguyen",
+      "at": [
+        20,
+        0
+      ],
+      "behavior": "in-range"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 3,
+      "units": [
+        {
+          "id": "tn-3",
+          "unitId": "thuyen-nguyen",
+          "at": [
+            21,
+            3
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "tn-4",
+          "unitId": "thuyen-nguyen",
+          "at": [
+            21,
+            4
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "ln-4",
+          "unitId": "linh-nguyen",
+          "at": [
+            21,
+            8
+          ],
+          "behavior": "charge"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "units": [
+        {
+          "id": "ky-1",
+          "unitId": "ky-nguyen",
+          "at": [
+            21,
+            9
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "ln-5",
+          "unitId": "linh-nguyen",
+          "at": [
+            21,
+            1
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "cn-3",
+          "unitId": "cung-nguyen",
+          "at": [
+            21,
+            6
+          ],
+          "behavior": "in-range"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "quan-that",
+      "trigger": {
+        "turn": 2,
+        "phase": "player"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p6-ch08-quan-that"
+        },
+        {
+          "type": "morale",
+          "faction": "enemy",
+          "value": -20
+        }
+      ]
+    },
+    {
+      "id": "pho",
+      "trigger": {
+        "counter": "down:pho",
+        "atLeast": 2
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Hai phó tướng Nguyên đã ngã. Cánh quân phía nam tan vỡ."
+        }
+      ]
+    }
+  ],
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Hạ cả 2 phó tướng cánh quân Nguyên",
+      "condition": {
+        "type": "counter-at-least",
+        "counter": "down:pho",
+        "value": 2
+      }
+    },
+    "secondary": [
+      {
+        "id": "tong",
+        "text": "Không người Tống nào của Chiêu Văn Vương gục",
+        "condition": {
+          "type": "counter-at-most",
+          "counter": "down:tong",
+          "value": 0
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "quoc-toan",
+        "text": "Trần Quốc Toản tự tay hạ 1 phó tướng",
+        "condition": {
+          "type": "any",
+          "of": [
+            {
+              "type": "counter-at-least",
+              "counter": "down-by:tran-quoc-toan:pho-1",
+              "value": 1
+            },
+            {
+              "type": "counter-at-least",
+              "counter": "down-by:tran-quoc-toan:pho-2",
+              "value": 1
+            }
+          ]
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "lau",
+        "text": "Đánh từ lau sậy: không ai gục, xong trong 9 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 9
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "chien-ma-lenh": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Lau sậy hai bên sông che quân ta. Lượt 2 quân Nguyên thấy người Tống trong hàng ngũ ta: Sĩ khí của chúng sụt.",
+    "Quân người Tống đứng kề Trần Nhật Duật đánh mạnh hơn."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "tran-nhat-duat",
+      "tran-quoc-toan",
+      "tran-hung-dao",
+      "tran-quang-khai"
+    ]
+  },
+  "dialogues": {
+    "pre": "p6-ch08-pre",
+    "post": "p6-ch08-post"
+  }
+}

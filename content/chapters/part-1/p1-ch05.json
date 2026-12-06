@@ -1,0 +1,325 @@
+{
+  "id": "p1-ch05",
+  "part": 1,
+  "stage": 2,
+  "number": 5,
+  "title": "Mật Thám Thành Đại La",
+  "context": "Năm 937 nha tướng Kiều Công Tiễn giết Dương Đình Nghệ, chiếm thành Đại La. Ngô Quyền dẫn vài người lẻn vào thành dò thực hư. Mật thư Công Tiễn gửi Nam Hán là hư cấu; sử chỉ chép Công Tiễn sai người cầu cứu Nam Hán.",
+  "seed": 935,
+  "map": {
+    "legend": {
+      "#": "rampart",
+      ".": "plain",
+      "=": "road",
+      "F": "fort",
+      "G": "gate",
+      "K": "gate-closed",
+      "P": "palace",
+      "f": "forest",
+      "h": "hill",
+      "w": "shallow-water"
+    },
+    "rows": [
+      "..f...wwwwwwwwwwww",
+      ".f...ww##K######ww",
+      "....ww#...F...#.ww",
+      "h...w#...===...#ww",
+      "h..ww#..=PPP=..#ww",
+      "...wGG===PPP===#ww",
+      "...ww#..=PPP=..#ww",
+      "f...w#...===...#ww",
+      "..f.ww#...F...#.ww",
+      ".....ww#######wwww",
+      "..F...wwwwwwwwwww.",
+      ".FFf......h....f.."
+    ]
+  },
+  "areas": {
+    "thoat": {
+      "rect": [
+        0,
+        0,
+        1,
+        2
+      ]
+    },
+    "command": {
+      "rect": [
+        9,
+        4,
+        11,
+        6
+      ]
+    }
+  },
+  "turnLimit": 12,
+  "startingSupply": 70,
+  "startingMorale": 65,
+  "player": [
+    {
+      "id": "ngo-quyen",
+      "unitId": "ngo-quyen",
+      "at": [
+        1,
+        11
+      ]
+    },
+    {
+      "id": "dinh-cong-tru",
+      "unitId": "dinh-cong-tru",
+      "at": [
+        0,
+        10
+      ]
+    },
+    {
+      "id": "no-thu",
+      "unitId": "no-thu-ai-chau",
+      "at": [
+        2,
+        11
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "thap-1",
+      "unitId": "thap-no",
+      "at": [
+        6,
+        2
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "thap-2",
+      "unitId": "thap-no",
+      "at": [
+        6,
+        8
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "gac-1",
+      "unitId": "linh-gac-dem",
+      "at": [
+        7,
+        4
+      ],
+      "behavior": "guard-area",
+      "guardArea": "command"
+    },
+    {
+      "id": "gac-2",
+      "unitId": "linh-gac-dem",
+      "at": [
+        7,
+        6
+      ],
+      "behavior": "guard-area",
+      "guardArea": "command"
+    },
+    {
+      "id": "gac-3",
+      "unitId": "linh-gac-dem",
+      "at": [
+        10,
+        3
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "gac-4",
+      "unitId": "linh-gac-dem",
+      "at": [
+        10,
+        7
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "gac-5",
+      "unitId": "cung-thu-don",
+      "at": [
+        12,
+        5
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "tuan-1",
+      "unitId": "linh-gac-dem",
+      "at": [
+        4,
+        9
+      ],
+      "behavior": "hold"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "lay-thu",
+      "trigger": {
+        "counter": "collected:mat-thu",
+        "atLeast": 1
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Mất mật thư: trong thành nổi trống báo động."
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "gac-1",
+            "gac-2",
+            "gac-3",
+            "gac-4",
+            "tuan-1"
+          ],
+          "behavior": "charge"
+        },
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "duoi-1",
+              "unitId": "linh-gac-dem",
+              "at": [
+                9,
+                2
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "duoi-2",
+              "unitId": "linh-gac-dem",
+              "at": [
+                11,
+                2
+              ],
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vision": 2,
+  "items": [
+    {
+      "id": "mat-thu",
+      "tag": "mat-thu",
+      "name": "Mật thư của Kiều Công Tiễn",
+      "at": [
+        10,
+        5
+      ]
+    },
+    {
+      "id": "chia-khoa",
+      "tag": "chia-khoa",
+      "name": "Chìa khóa kho vũ khí",
+      "at": [
+        13,
+        8
+      ]
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Lấy Mật Thư ở điện giữa thành rồi đưa một người ra vùng thoát góc tây bắc",
+      "condition": {
+        "type": "all",
+        "of": [
+          {
+            "type": "collect",
+            "itemTag": "mat-thu",
+            "count": 1
+          },
+          {
+            "type": "units-in-area",
+            "area": "thoat"
+          }
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "chia-khoa",
+        "text": "Trộm Chìa Khóa Kho Vũ Khí",
+        "condition": {
+          "type": "collect",
+          "itemTag": "chia-khoa",
+          "count": 1
+        },
+        "reward": {
+          "weapons": [
+            "no-cung"
+          ]
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "no-thu",
+        "text": "Nỏ thủ Ái Châu hạ một lính gác",
+        "condition": {
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "no-thu"
+          ],
+          "value": 1
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "lang-le",
+        "text": "Không đơn vị nào gục, xong trong 9 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 9
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "chien-ma-lenh": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Trận đêm: chỉ thấy địch trong 2 ô quanh quân ta.",
+    "Lấy mật thư là cả thành báo động: tính đường rút trước khi vào điện.",
+    "Chỉ cần một người đứng ở vùng thoát sau khi đã có mật thư."
+  ],
+  "rewards": {
+    "materials": 1
+  },
+  "deployment": {
+    "forced": [
+      "ngo-quyen"
+    ]
+  },
+  "dialogues": {
+    "pre": "p1-ch05-pre",
+    "post": "p1-ch05-post"
+  }
+}

@@ -1,0 +1,396 @@
+{
+  "id": "p1-ch10",
+  "part": 1,
+  "stage": 3,
+  "number": 10,
+  "title": "Giữ Yên Bờ Cõi",
+  "context": "Ngô Vương trị nước sáu năm (939–944). Toàn thư không chép trận nào trong những năm ấy; trận dẹp phản loạn biên viễn này là hư cấu. Năm 944 Ngô Quyền mất, trăng trối gửi con cho Dương Tam Kha.",
+  "seed": 940,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "=": "road",
+      "B": "ferry",
+      "F": "fort",
+      "R": "river",
+      "f": "forest",
+      "h": "hill",
+      "s": "swamp",
+      "v": "village",
+      "w": "shallow-water"
+    },
+    "rows": [
+      "..f..hh..ss...f..F..",
+      ".F...h..sss..v......",
+      "....=====ss.....hh..",
+      "f..=..f..s.====.....",
+      "..=..v...s=...=..f..",
+      "RRRRRRRwwRRRRRwwRRRB",
+      "RRRRRRRwwRRRRRwwRRRB",
+      "..=..f...ss...=..v..",
+      "..=.....sss..=...F..",
+      "f.=..h...s..=....h..",
+      "..===....s.==...f...",
+      "v....f..ss.......hh."
+    ]
+  },
+  "areas": {
+    "cp-1": {
+      "tiles": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "cp-2": {
+      "tiles": [
+        [
+          17,
+          0
+        ]
+      ]
+    },
+    "cp-3": {
+      "tiles": [
+        [
+          17,
+          8
+        ]
+      ]
+    },
+    "exit-ferry": {
+      "rect": [
+        19,
+        5,
+        19,
+        6
+      ]
+    }
+  },
+  "turnLimit": 16,
+  "startingSupply": 70,
+  "startingMorale": 70,
+  "player": [
+    {
+      "id": "ngo-quyen",
+      "unitId": "ngo-quyen",
+      "at": [
+        2,
+        8
+      ]
+    },
+    {
+      "id": "duong-tam-kha",
+      "unitId": "duong-tam-kha",
+      "at": [
+        3,
+        9
+      ]
+    },
+    {
+      "id": "dinh-cong-tru",
+      "unitId": "dinh-cong-tru",
+      "at": [
+        1,
+        7
+      ]
+    },
+    {
+      "id": "nguyen-tat-to",
+      "unitId": "nguyen-tat-to",
+      "at": [
+        1,
+        6
+      ],
+      "moveType": "amphibious"
+    },
+    {
+      "id": "duong-nhu-ngoc",
+      "unitId": "duong-nhu-ngoc",
+      "at": [
+        2,
+        9
+      ]
+    },
+    {
+      "id": "no-thu",
+      "unitId": "no-thu-ai-chau",
+      "at": [
+        0,
+        10
+      ]
+    },
+    {
+      "id": "nghia-binh-1",
+      "unitId": "nghia-binh-ai-chau",
+      "at": [
+        2,
+        11
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "tan-1",
+      "unitId": "quan-phan-loan",
+      "at": [
+        1,
+        2
+      ],
+      "behavior": "guard-area",
+      "guardArea": "cp-1"
+    },
+    {
+      "id": "tan-2",
+      "unitId": "cung-phan-loan",
+      "at": [
+        2,
+        1
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "tan-3",
+      "unitId": "quan-phan-loan",
+      "at": [
+        9,
+        8
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "tan-4",
+      "unitId": "quan-phan-loan",
+      "at": [
+        10,
+        9
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "tan-5",
+      "unitId": "quan-phan-loan",
+      "at": [
+        12,
+        3
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "tan-6",
+      "unitId": "cung-phan-loan",
+      "at": [
+        11,
+        4
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "tan-7",
+      "unitId": "quan-phan-loan",
+      "at": [
+        17,
+        1
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "tan-8",
+      "unitId": "cung-phan-loan",
+      "at": [
+        16,
+        0
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "tan-9",
+      "unitId": "thu-linh-bien-vien",
+      "at": [
+        17,
+        8
+      ],
+      "behavior": "hold",
+      "isBoss": true
+    },
+    {
+      "id": "tan-10",
+      "unitId": "quan-phan-loan",
+      "at": [
+        16,
+        9
+      ],
+      "behavior": "guard-area",
+      "guardArea": "cp-3"
+    },
+    {
+      "id": "thuyen-tan",
+      "unitId": "thuyen-nhe-nam-han",
+      "at": [
+        11,
+        6
+      ],
+      "behavior": "charge"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "rut-qua-ben",
+      "trigger": {
+        "turn": 5,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Một toán tàn quân bỏ chạy về bến sông phía đông."
+        },
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "chay-1",
+              "unitId": "quan-phan-loan",
+              "at": [
+                13,
+                7
+              ],
+              "behavior": "flee",
+              "goalArea": "exit-ferry",
+              "tag": "chay"
+            },
+            {
+              "id": "chay-2",
+              "unitId": "quan-phan-loan",
+              "at": [
+                12,
+                8
+              ],
+              "behavior": "flee",
+              "goalArea": "exit-ferry",
+              "tag": "chay"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vision": 3,
+  "items": [
+    {
+      "id": "kho-1",
+      "tag": "depot",
+      "name": "Kho lương bị chiếm",
+      "at": [
+        5,
+        4
+      ],
+      "supply": 10
+    },
+    {
+      "id": "kho-2",
+      "tag": "depot",
+      "name": "Kho lương bị chiếm",
+      "at": [
+        13,
+        1
+      ],
+      "supply": 10
+    },
+    {
+      "id": "kho-3",
+      "tag": "depot",
+      "name": "Kho vật liệu",
+      "at": [
+        17,
+        7
+      ],
+      "supply": 0
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Hạ thủ lĩnh phản loạn biên viễn",
+      "condition": {
+        "type": "defeat-unit",
+        "unitId": "tan-9"
+      }
+    },
+    "secondary": [
+      {
+        "id": "tu-tay",
+        "text": "Ngô Quyền tự tay hạ thủ lĩnh",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "down-by:ngo-quyen:tan-9",
+          "value": 1
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "kho",
+        "text": "Thu hồi cả 3 kho tiếp tế",
+        "condition": {
+          "type": "collect",
+          "itemTag": "depot",
+          "count": 3
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ha-2",
+        "text": "Dương Tam Kha hạ ít nhất 2 địch, Sĩ khí cuối trận từ 70",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "feat-at-least",
+              "feat": "kill",
+              "units": [
+                "duong-tam-kha"
+              ],
+              "value": 2
+            },
+            {
+              "type": "morale-at-least",
+              "value": 70
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "thien-menh-an": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Sương mù núi rừng: chỉ thấy địch trong 3 ô quanh quân ta.",
+    "Thủ lĩnh đóng ở đồn phía đông nam, sau sông."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "ngo-quyen"
+    ]
+  },
+  "dialogues": {
+    "pre": "p1-ch10-pre",
+    "post": "p1-ch10-post"
+  }
+}

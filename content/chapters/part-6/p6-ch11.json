@@ -1,0 +1,383 @@
+{
+  "id": "p6-ch11",
+  "part": 6,
+  "stage": 2,
+  "number": 11,
+  "title": "Phục Kích Vân Đồn (1287)",
+  "context": "Cuối năm 1287 thủy quân Nguyên vượt biển sang. Phó tướng Trần Khánh Dư giữ Vân Đồn đánh không được, xin khất vài ngày lập công; ông đoán thuyền lương theo sau, đón đánh, bắt được rất nhiều quân lương, khí giới của Trương Văn Hổ (Toàn thư). Đảo đá, lau sậy và hỏa công là chi tiết của game.",
+  "seed": 6111,
+  "map": {
+    "legend": {
+      "R": "river",
+      "M": "mountain",
+      "r": "reeds"
+    },
+    "rows": [
+      "RRRRRRRRRRRRRRRRRRRRRR",
+      "RRRMMrRRRRRRRMMMrRRRRR",
+      "RRrMMRRRRRRRRrMMRRRRRR",
+      "RRRRRRRRRMMrRRRRRRRRRR",
+      "RRRRRRRRrMMRRRRRRRRRRR",
+      "RRRRRRRRRRRRRRRRRMMRRR",
+      "RRRRRMMrRRRRRRRRrMMRRR",
+      "RRRRrMMRRRRRRRRRRRRRRR",
+      "RRRRRRRRRRRMMMrRRRRRRR",
+      "RRRRRRRRRRRRRRRRRRRRRR"
+    ]
+  },
+  "areas": {
+    "cang": {
+      "rect": [
+        0,
+        0,
+        0,
+        9
+      ]
+    }
+  },
+  "turnLimit": 12,
+  "startingSupply": 60,
+  "startingMorale": 55,
+  "player": [
+    {
+      "id": "tran-khanh-du",
+      "unitId": "tran-khanh-du",
+      "at": [
+        8,
+        4
+      ]
+    },
+    {
+      "id": "thuy-1",
+      "unitId": "thuy-quan-tran",
+      "at": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "thuy-2",
+      "unitId": "thuy-quan-tran",
+      "at": [
+        4,
+        7
+      ]
+    },
+    {
+      "id": "thuy-3",
+      "unitId": "thuy-quan-tran",
+      "at": [
+        13,
+        2
+      ]
+    },
+    {
+      "id": "tien-1",
+      "unitId": "thuyen-cung-tran",
+      "at": [
+        7,
+        6
+      ]
+    },
+    {
+      "id": "tien-2",
+      "unitId": "thuyen-cung-tran",
+      "at": [
+        11,
+        3
+      ]
+    },
+    {
+      "id": "tien-3",
+      "unitId": "thuyen-cung-tran",
+      "at": [
+        14,
+        8
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "luong-1",
+      "unitId": "thuyen-luong-nguyen",
+      "at": [
+        19,
+        1
+      ],
+      "behavior": "flee",
+      "goalArea": "cang",
+      "tag": "luong"
+    },
+    {
+      "id": "luong-2",
+      "unitId": "thuyen-luong-nguyen",
+      "at": [
+        20,
+        3
+      ],
+      "behavior": "flee",
+      "goalArea": "cang",
+      "tag": "luong"
+    },
+    {
+      "id": "luong-3",
+      "unitId": "thuyen-luong-nguyen",
+      "at": [
+        21,
+        4
+      ],
+      "behavior": "flee",
+      "goalArea": "cang",
+      "tag": "luong"
+    },
+    {
+      "id": "luong-4",
+      "unitId": "thuyen-luong-nguyen",
+      "at": [
+        19,
+        6
+      ],
+      "behavior": "flee",
+      "goalArea": "cang",
+      "tag": "luong"
+    },
+    {
+      "id": "luong-5",
+      "unitId": "thuyen-luong-nguyen",
+      "at": [
+        20,
+        7
+      ],
+      "behavior": "flee",
+      "goalArea": "cang",
+      "tag": "luong"
+    },
+    {
+      "id": "luong-6",
+      "unitId": "thuyen-luong-nguyen",
+      "at": [
+        21,
+        8
+      ],
+      "behavior": "flee",
+      "goalArea": "cang",
+      "tag": "luong"
+    },
+    {
+      "id": "luong-7",
+      "unitId": "thuyen-luong-nguyen",
+      "at": [
+        21,
+        2
+      ],
+      "behavior": "flee",
+      "goalArea": "cang",
+      "tag": "luong"
+    },
+    {
+      "id": "truong-van-ho",
+      "unitId": "truong-van-ho",
+      "at": [
+        21,
+        5
+      ],
+      "behavior": "flee",
+      "goalArea": "cang",
+      "isBoss": true,
+      "onZeroHp": "retreat"
+    },
+    {
+      "id": "ho-1",
+      "unitId": "tuan-thuyen-nguyen",
+      "at": [
+        18,
+        2
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "ho-2",
+      "unitId": "tuan-thuyen-nguyen",
+      "at": [
+        18,
+        7
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "ho-3",
+      "unitId": "thuyen-nguyen",
+      "at": [
+        17,
+        4
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "ho-4",
+      "unitId": "thuyen-nguyen",
+      "at": [
+        20,
+        0
+      ],
+      "behavior": "charge"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 5,
+      "units": [
+        {
+          "id": "ho-5",
+          "unitId": "tuan-thuyen-nguyen",
+          "at": [
+            21,
+            0
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "ho-6",
+          "unitId": "tuan-thuyen-nguyen",
+          "at": [
+            21,
+            9
+          ],
+          "behavior": "charge"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "thoat",
+      "trigger": {
+        "counter": "escaped:luong",
+        "atLeast": 1
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Một thuyền lương đã lọt vào cảng phía tây."
+        }
+      ]
+    },
+    {
+      "id": "nam",
+      "trigger": {
+        "counter": "down:luong",
+        "atLeast": 5
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p6-ch11-nam"
+        }
+      ]
+    }
+  ],
+  "fire": {
+    "damage": 9,
+    "winds": [
+      "w",
+      "e",
+      "w",
+      "w",
+      "n",
+      "w",
+      "w",
+      "s",
+      "w",
+      "w",
+      "e",
+      "w",
+      "w",
+      "w",
+      "n",
+      "w"
+    ]
+  },
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Đốt hoặc đánh chìm ít nhất 5 thuyền lương của Trương Văn Hổ",
+      "condition": {
+        "type": "counter-at-least",
+        "counter": "down:luong",
+        "value": 5
+      }
+    },
+    "secondary": [
+      {
+        "id": "ca-7",
+        "text": "Không để thuyền lương nào thoát: hạ cả 7 trước khi xong trận",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "down:luong",
+          "value": 7
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "khanh-du",
+        "text": "Trần Khánh Dư hạ ít nhất 2 thuyền lương",
+        "condition": {
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "tran-khanh-du"
+          ],
+          "value": 2
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "lua",
+        "text": "Một mũi tên lửa đốt cùng lúc từ 3 thuyền, không ai gục",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "counter-at-least",
+              "counter": "fire-max",
+              "value": 3
+            },
+            {
+              "type": "no-unit-lost"
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "an-trien": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Thuyền lương chạy về cảng phía tây; thuyền hộ tống lao vào đánh quân ta. Bỏ qua thuyền chiến, đánh thuyền lương trước.",
+    "Trần Khánh Dư đánh từ ô lau sậy cạnh đảo thì địch không phản đòn. Thuyền cung ta dùng Hỏa công theo gió (gió phần nhiều thổi về tây)."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "tran-khanh-du"
+    ]
+  },
+  "dialogues": {
+    "pre": "p6-ch11-pre",
+    "post": "p6-ch11-post"
+  }
+}

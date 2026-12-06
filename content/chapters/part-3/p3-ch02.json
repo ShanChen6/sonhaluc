@@ -1,0 +1,351 @@
+{
+  "id": "p3-ch02",
+  "part": 3,
+  "stage": 1,
+  "number": 2,
+  "title": "Thủy Chiến Ngã Ba Sông",
+  "context": "Thua trên bộ, Đinh Điền và Nguyễn Bặc đem thủy quân ra đánh. Lê Hoàn nhân chiều gió phóng lửa đốt thuyền, chém Đinh Điền, bắt Nguyễn Bặc. Phạm Hạp chạy về hương Cát Lợi thì bị bắt sống (Toàn thư, năm 979).",
+  "seed": 2302,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "=": "road",
+      "F": "fort",
+      "h": "hill",
+      "f": "forest",
+      "v": "village",
+      "x": "ferry",
+      "R": "river",
+      "w": "shallow-water",
+      "r": "reeds"
+    },
+    "rows": [
+      "..h..f.......h....f...",
+      ".FFF.....=========....",
+      ".FFF..h..=...v....=.h.",
+      "..=......=.....f..=...",
+      "..=====..=...h....=..v",
+      "......=====.......=...",
+      "r..x.....r....x.....r.",
+      "wwwwwwwwwwwwwwwwwwwwww",
+      "RRRRRRRRRRRRRRRRRRRRRR",
+      "RRRRRRRRRRRRRRRRRRRRRR",
+      "RRRRRRRRRRRRRRRRRRRRRR",
+      "wwwwwwwwwwwwwwwwwwwwww"
+    ]
+  },
+  "areas": {
+    "cat-loi": {
+      "rect": [
+        21,
+        3,
+        21,
+        5
+      ]
+    }
+  },
+  "turnLimit": 9,
+  "startingSupply": 60,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "le-hoan",
+      "unitId": "le-hoan-p3",
+      "at": [
+        3,
+        5
+      ]
+    },
+    {
+      "id": "pham-cu-lang",
+      "unitId": "pham-cu-lang",
+      "at": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "hong-hien",
+      "unitId": "hong-hien",
+      "at": [
+        2,
+        5
+      ]
+    },
+    {
+      "id": "duong-van-nga",
+      "unitId": "duong-van-nga",
+      "at": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "td-cung-1",
+      "unitId": "quan-thap-dao-cung",
+      "at": [
+        4,
+        6
+      ],
+      "tag": "cung"
+    },
+    {
+      "id": "td-cung-2",
+      "unitId": "quan-thap-dao-cung",
+      "at": [
+        9,
+        6
+      ]
+    },
+    {
+      "id": "thuy-1",
+      "unitId": "thuy-quan-dai-co-viet",
+      "at": [
+        3,
+        7
+      ],
+      "tag": "thuyen-ta"
+    },
+    {
+      "id": "thuy-2",
+      "unitId": "thuy-quan-dai-co-viet",
+      "at": [
+        4,
+        8
+      ],
+      "tag": "thuyen-ta"
+    },
+    {
+      "id": "thuy-3",
+      "unitId": "thuy-quan-dai-co-viet",
+      "at": [
+        5,
+        7
+      ],
+      "tag": "thuyen-ta"
+    }
+  ],
+  "enemies": [
+    {
+      "id": "dinh-dien",
+      "unitId": "thuyen-chi-huy-khoi-binh",
+      "at": [
+        12,
+        9
+      ],
+      "behavior": "charge",
+      "isBoss": true
+    },
+    {
+      "id": "nguyen-bac",
+      "unitId": "thuyen-chi-huy-khoi-binh",
+      "at": [
+        16,
+        9
+      ],
+      "behavior": "hold",
+      "isBoss": true,
+      "onZeroHp": "capture"
+    },
+    {
+      "id": "tkb-1",
+      "unitId": "thuyen-khoi-binh",
+      "at": [
+        10,
+        9
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "tkb-2",
+      "unitId": "thuyen-khoi-binh",
+      "at": [
+        11,
+        8
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "tkb-3",
+      "unitId": "thuyen-khoi-binh",
+      "at": [
+        13,
+        8
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "tkb-4",
+      "unitId": "thuyen-khoi-binh",
+      "at": [
+        14,
+        9
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "luong-1",
+      "unitId": "thuyen-luong-khoi-binh",
+      "at": [
+        18,
+        10
+      ],
+      "behavior": "hold",
+      "onZeroHp": "capture",
+      "tag": "luong"
+    },
+    {
+      "id": "luong-2",
+      "unitId": "thuyen-luong-khoi-binh",
+      "at": [
+        19,
+        9
+      ],
+      "behavior": "hold",
+      "onZeroHp": "capture",
+      "tag": "luong"
+    },
+    {
+      "id": "pham-hap",
+      "unitId": "pham-hap-khoi-binh",
+      "at": [
+        8,
+        3
+      ],
+      "behavior": "flee",
+      "goalArea": "cat-loi",
+      "isBoss": true,
+      "onZeroHp": "capture",
+      "tag": "pham-hap"
+    },
+    {
+      "id": "hap-1",
+      "unitId": "quan-khoi-binh",
+      "at": [
+        9,
+        2
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "hap-2",
+      "unitId": "quan-khoi-binh",
+      "at": [
+        9,
+        4
+      ],
+      "behavior": "charge"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "hap-thoat",
+      "trigger": {
+        "counter": "escaped:pham-hap",
+        "atLeast": 1
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Phạm Hạp đã chạy thoát về Cát Lợi. Không còn bắt được nữa."
+        }
+      ]
+    }
+  ],
+  "fire": {
+    "damage": 9,
+    "winds": [
+      "w",
+      "w",
+      "n",
+      "w",
+      "s",
+      "e",
+      "e",
+      "e",
+      "s",
+      "e",
+      "e",
+      "e",
+      "n",
+      "e",
+      "e",
+      "e"
+    ]
+  },
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Bắt sống Phạm Hạp trước khi ông chạy về Cát Lợi (bờ đông), trong 9 lượt",
+      "condition": {
+        "type": "defeat-unit",
+        "unitId": "pham-hap"
+      }
+    },
+    "secondary": [
+      {
+        "id": "luong",
+        "text": "Chiếm 2 thuyền lương",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "down:luong",
+          "value": 2
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "thien-van",
+        "text": "Hồng Hiến đứng kề Lê Hoàn khi hết lượt ít nhất 2 lượt",
+        "condition": {
+          "type": "adjacent-turns",
+          "a": "hong-hien",
+          "b": "le-hoan",
+          "turns": 2
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "hoa-cong",
+        "text": "Đốt ít nhất 3 thuyền bằng một đợt Hỏa công",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "fire-max",
+          "value": 3
+        },
+        "reward": {
+          "items": {
+            "chien-ma-lenh": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Phạm Hạp chạy dọc bờ bắc về phía đông. Về 0 HP thì bị bắt; tới mép đông là thoát.",
+    "Cung thủ ta dùng \"Hỏa công\": lửa lan sang thuyền đứng xuôi gió. Hướng gió từng lượt hiện ở bảng trận.",
+    "Thuyền lương về 0 HP thì bị ta chiếm."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "le-hoan",
+      "hong-hien"
+    ]
+  },
+  "dialogues": {
+    "pre": "p3-ch02-pre",
+    "post": "p3-ch02-post"
+  }
+}

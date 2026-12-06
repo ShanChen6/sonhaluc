@@ -1,0 +1,484 @@
+{
+  "$comment": "Sinh từ docs/design/support-dialogues.md bằng pnpm story:build. Không sửa tay.",
+  "part": 1,
+  "pairs": [
+    {
+      "id": "dinh-cong-tru--ngo-quyen",
+      "units": [
+        "ngo-quyen",
+        "dinh-cong-tru"
+      ],
+      "names": [
+        "Ngô Quyền",
+        "Đinh Công Trứ"
+      ],
+      "axis": "Trục hai nha tướng cũ của Dương Đình Nghệ",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            2,
+            3
+          ],
+          "title": "Người từ Hoan Châu",
+          "setting": "Năm 930–931, trong trại của Dương Đình Nghệ ở Ái Châu. Đinh Công Trứ ra đón người mới từ Đường Lâm.",
+          "lines": [
+            {
+              "speaker": "Đinh Công Trứ",
+              "text": "Người Đường Lâm? Nhà ông đời đời làm hào trưởng, sao lại vào tận đây theo Dương công?"
+            },
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Nam Hán đã bắt Khúc Thừa Mỹ. Ở Giao Châu bây giờ, ai cầm quân đánh chúng thì tôi theo người ấy.",
+              "note": "Toàn thư chép năm 930 quân Nam Hán bắt Khúc Thừa Mỹ; năm 931 Dương Đình Nghệ đánh Đại La. Đinh Công Trứ là nha tướng của Đình Nghệ, giữ chức quyền thứ sử Hoan Châu."
+            },
+            {
+              "speaker": "Đinh Công Trứ",
+              "text": "Nói gọn. Tốt, ta không ưa người hứa mập mờ."
+            },
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Còn ông? Hoan Châu ở xa, ông bỏ đất mà ra đây được bao lâu?"
+            },
+            {
+              "speaker": "Đinh Công Trứ",
+              "text": "Chừng nào Đại La còn trong tay Lý Tiến. Lấy được thành rồi, ta về giữ đất của ta."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            4,
+            5
+          ],
+          "title": "Đứa con ở nhà",
+          "setting": "Những năm Ngô Quyền giữ Ái Châu. Đinh Công Trứ ghé qua, ngồi khắc một con trâu gỗ nhỏ bên lửa trại.",
+          "lines": [
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Ông khắc cho ai vậy?"
+            },
+            {
+              "speaker": "Đinh Công Trứ",
+              "text": "Cho thằng con ở nhà, tên là Bộ Lĩnh. Nó còn nhỏ, suốt ngày theo lũ trẻ chăn trâu.",
+              "note": "Toàn thư chép Đinh Bộ Lĩnh là con Đinh Công Trứ. Con trâu gỗ là chi tiết viết thêm."
+            },
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Con nhà tướng mà chăn trâu?"
+            },
+            {
+              "speaker": "Đinh Công Trứ",
+              "text": "Chăn trâu thì biết đi trước đàn, biết lo cho con yếu. Làm tướng cũng chỉ thế."
+            },
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Vậy ông phải sống đến lúc nó lớn mà dạy nó."
+            },
+            {
+              "speaker": "Đinh Công Trứ",
+              "text": "Đừng hứa điều ông không giữ được. Chỉ cần ông đánh đúng."
+            }
+          ]
+        },
+        {
+          "rank": "A",
+          "chapterRange": [
+            9,
+            10
+          ],
+          "title": "Lời từ biệt ở Loa Thành",
+          "setting": "Năm 939, sau lễ xưng vương ở Loa Thành, Đinh Công Trứ vào chào Ngô Vương để về lại Hoan Châu.",
+          "lines": [
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Ông không ở lại triều sao? Ta cần người như ông."
+            },
+            {
+              "speaker": "Đinh Công Trứ",
+              "text": "Hoan Châu vẫn do ta giữ. Giờ đến lượt ta giữ lời với Hoan Châu.",
+              "note": "Toàn thư chép Ngô Quyền vẫn cho Đinh Công Trứ giữ chức thứ sử Hoan Châu."
+            },
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Vậy hãy coi đất phía Nam cho ta."
+            },
+            {
+              "speaker": "Đinh Công Trứ",
+              "text": "Xin vâng. Còn một việc: nếu một ngày ta không còn, mong ngài để mắt tới thằng Bộ Lĩnh."
+            },
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Đứa chăn trâu? Ta nhớ. Nếu nó có chí, đất này sẽ có chỗ cho nó."
+            },
+            {
+              "speaker": "Đinh Công Trứ",
+              "text": "Có chí thì nó tự tìm chỗ. Ta chỉ mong nó đừng đứng nhầm phía."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "duong-tam-kha--ngo-quyen",
+      "units": [
+        "ngo-quyen",
+        "duong-tam-kha"
+      ],
+      "names": [
+        "Ngô Quyền",
+        "Dương Tam Kha"
+      ],
+      "axis": "Trục gia thần – lòng tin & mầm tham vọng",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            2,
+            4
+          ],
+          "title": "Con trai Dương công",
+          "setting": "Năm 931, trên đường ra Đại La. Dương Tam Kha, con trai Dương Đình Nghệ, đi cạnh Ngô Quyền.",
+          "lines": [
+            {
+              "speaker": "Dương Tam Kha",
+              "text": "Cha tôi khen ông nhiều. Ông mới tới mà đã được coi một cánh quân."
+            },
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Dương công cho tôi cầm quân thì tôi cầm quân. Ông là con Dương công, đứng đâu cũng là chủ."
+            },
+            {
+              "speaker": "Dương Tam Kha",
+              "text": "Chủ hay không là ở cha tôi. Tôi chỉ muốn ra trận mà không ai nói tôi đứng sau lưng cha.",
+              "note": "Toàn thư chép Dương Tam Kha là con Dương Đình Nghệ. Lời thoại là viết thêm."
+            },
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Vậy trận này ông đi đầu, tôi giữ sườn cho ông."
+            },
+            {
+              "speaker": "Dương Tam Kha",
+              "text": "Được. Nhớ lấy: tôi không quên người giữ sườn cho tôi."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            5,
+            6
+          ],
+          "title": "Trước cổng Đại La",
+          "setting": "Năm 938, đêm trước trận đánh Đại La, nơi Kiều Công Tiễn, kẻ đã giết Dương Đình Nghệ, đang cố thủ chờ viện binh Nam Hán.",
+          "lines": [
+            {
+              "speaker": "Dương Tam Kha",
+              "text": "Kiều Công Tiễn giết cha tôi. Món nợ ấy, tôi muốn tự tay đòi."
+            },
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Ta hiểu. Nhưng đánh Đại La không phải để báo thù riêng. Công Tiễn đã sai sứ cầu cứu Nam Hán; nếu ta chậm, chiến thuyền phương Bắc sẽ theo hắn mà vào.",
+              "note": "Toàn thư chép năm 937 Kiều Công Tiễn giết Dương Đình Nghệ, sai người cầu cứu Nam Hán; năm 938 Ngô Quyền giết Công Tiễn."
+            },
+            {
+              "speaker": "Dương Tam Kha",
+              "text": "Vậy càng phải đánh nhanh. Giao cổng thành cho tôi, không để một tên nào chạy thoát."
+            },
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Ngươi giữ cổng thì ta yên tâm. Nhà họ Dương với ta là một nhà."
+            },
+            {
+              "speaker": "Dương Tam Kha",
+              "text": "Một nhà... Vậy sau khi thành hạ, ai sẽ ngồi ở Đại La?"
+            },
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Người giữ được đất này trước sóng gió phía trước. Bây giờ, chỉ cần giữ cổng."
+            }
+          ]
+        },
+        {
+          "rank": "A",
+          "chapterRange": [
+            10,
+            10
+          ],
+          "title": "Lời gửi gắm",
+          "setting": "Năm 944, ở Loa Thành. Ngô Vương ốm nặng, cho gọi Dương Tam Kha vào hậu điện.",
+          "lines": [
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Các con ta còn non. Ta không còn bao lâu nữa; ngươi sẽ là người đứng cạnh chúng.",
+              "note": "Toàn thư chép năm 944 Ngô Quyền mất, trước khi mất trăng trối gửi con cho Dương Tam Kha."
+            },
+            {
+              "speaker": "Dương Tam Kha",
+              "text": "Ngài còn khỏe lại được."
+            },
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Người cầm quân phải tính trước ngày mình không cầm được nữa. Ta tin nhà họ Dương."
+            },
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Đứng cạnh, Tam Kha. Không phải đứng trước."
+            },
+            {
+              "speaker": "Dương Tam Kha",
+              "text": "Tôi nhớ rồi.",
+              "note": "năm 945 Dương Tam Kha cướp ngôi, xưng Dương Bình Vương (Toàn thư). Phần 1 dừng ở năm 944."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "duong-nhu-ngoc--ngo-quyen",
+      "units": [
+        "ngo-quyen",
+        "duong-nhu-ngoc"
+      ],
+      "names": [
+        "Ngô Quyền",
+        "Dương Như Ngọc"
+      ],
+      "axis": "Trục người giữ hậu phương – Ái Châu & Cổ Loa",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            4,
+            4
+          ],
+          "title": "Con gái Dương công",
+          "setting": "Ở Ái Châu, sau khi Dương Đình Nghệ gả con gái cho Ngô Quyền và giao ông giữ đất này.",
+          "lines": [
+            {
+              "speaker": "Dương Như Ngọc",
+              "text": "Cha tôi gả tôi cho ông, cũng là gửi Ái Châu cho ông. Ông định giữ đất này bằng gì?",
+              "note": "Toàn thư chép Dương Đình Nghệ gả con gái cho Ngô Quyền, cho giữ Ái Châu. Tên Dương Như Ngọc là theo truyền thống dân gian; Toàn thư gọi là Dương thị."
+            },
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Bằng quân. Và bằng lúa trong bồ của dân."
+            },
+            {
+              "speaker": "Dương Như Ngọc",
+              "text": "Quân thì ông lo. Lúa thì để tôi lo. Người bị thương trong làng, tôi cũng lo."
+            },
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Nàng biết thuốc?"
+            },
+            {
+              "speaker": "Dương Như Ngọc",
+              "text": "Con nhà tướng, lớn lên giữa trại quân. Không biết băng vết thương thì biết làm gì."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            5,
+            6
+          ],
+          "title": "Tin dữ năm 937",
+          "setting": "Năm 937, tin Kiều Công Tiễn giết Dương Đình Nghệ về tới Ái Châu.",
+          "lines": [
+            {
+              "speaker": "Dương Như Ngọc",
+              "text": "Ông đừng nhìn tôi như thế. Tôi không khóc trước mặt quân lính."
+            },
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Ta sẽ ra Đại La."
+            },
+            {
+              "speaker": "Dương Như Ngọc",
+              "text": "Ra để báo thù cho cha tôi, hay ra để giữ nước?"
+            },
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Cả hai. Nhưng nếu phải chọn, ta chọn giữ nước. Công Tiễn đã gọi Nam Hán."
+            },
+            {
+              "speaker": "Dương Như Ngọc",
+              "text": "Vậy thì đi. Cha tôi cũng sẽ chọn như thế."
+            }
+          ]
+        },
+        {
+          "rank": "A",
+          "chapterRange": [
+            9,
+            9
+          ],
+          "title": "Hoàng hậu ở Cổ Loa",
+          "setting": "Năm 939, Ngô Quyền xưng vương, đóng đô ở Cổ Loa, lập Dương thị làm hoàng hậu.",
+          "lines": [
+            {
+              "speaker": "Dương Như Ngọc",
+              "text": "Ngày trước ở Ái Châu, tôi lo lúa cho một châu. Giờ phải lo cho cả nước sao?",
+              "note": "Toàn thư chép năm 939 Ngô Quyền xưng vương, lập Dương thị làm hoàng hậu, đặt trăm quan, chế định triều nghi."
+            },
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Không phải mình nàng. Nhưng nàng nhắc ta điều mà triều đình hay quên: lúa trong bồ của dân."
+            },
+            {
+              "speaker": "Dương Như Ngọc",
+              "text": "Vậy tôi nhắc thêm một điều: anh tôi, Tam Kha, đứng gần ngai quá."
+            },
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Ta biết. Ta tin anh nàng."
+            },
+            {
+              "speaker": "Dương Như Ngọc",
+              "text": "Tôi cũng muốn tin. Chỉ mong lòng tin ấy đúng chỗ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "duong-nhu-ngoc--duong-tam-kha",
+      "units": [
+        "duong-tam-kha",
+        "duong-nhu-ngoc"
+      ],
+      "names": [
+        "Dương Tam Kha",
+        "Dương Như Ngọc"
+      ],
+      "axis": "Trục anh em họ Dương – nỗi đau chung, con đường riêng",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            5,
+            6
+          ],
+          "title": "Mộ cha",
+          "setting": "Năm 937–938, hai anh em đứng trước nơi thờ Dương Đình Nghệ.",
+          "lines": [
+            {
+              "speaker": "Dương Tam Kha",
+              "text": "Cha cầm quân sáu năm, đuổi được Nam Hán. Rồi chết dưới tay chính nha tướng của mình."
+            },
+            {
+              "speaker": "Dương Như Ngọc",
+              "text": "Đừng để cái chết của cha biến anh thành người chỉ biết đến thù."
+            },
+            {
+              "speaker": "Dương Tam Kha",
+              "text": "Thù thì phải trả. Em lấy chồng rồi, nhà họ Dương còn mình anh."
+            },
+            {
+              "speaker": "Dương Như Ngọc",
+              "text": "Nhà họ Dương còn em. Và còn người chồng em, người sắp đem quân ra Đại La.",
+              "note": "Toàn thư chép Dương Đình Nghệ cầm quyền sáu năm thì bị Kiều Công Tiễn giết. Lời thoại là viết thêm."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            10,
+            10
+          ],
+          "title": "Anh và em",
+          "setting": "Năm 944, ngoài hậu điện Loa Thành, sau khi Ngô Vương trăng trối với Dương Tam Kha.",
+          "lines": [
+            {
+              "speaker": "Dương Như Ngọc",
+              "text": "Ngài gửi các cháu cho anh. Anh nhớ lấy lời ngài."
+            },
+            {
+              "speaker": "Dương Tam Kha",
+              "text": "Đứng cạnh, không đứng trước. Anh nhớ."
+            },
+            {
+              "speaker": "Dương Như Ngọc",
+              "text": "Anh nhớ bằng miệng hay bằng lòng?"
+            },
+            {
+              "speaker": "Dương Tam Kha",
+              "text": "...Em hỏi nhiều quá.",
+              "note": "năm 945 Dương Tam Kha cướp ngôi của cháu, Ngô Xương Ngập phải chạy trốn (Toàn thư). Phần 1 không chơi tới đoạn này."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ngo-quyen--nguyen-tat-to",
+      "units": [
+        "ngo-quyen",
+        "nguyen-tat-to"
+      ],
+      "names": [
+        "Ngô Quyền",
+        "Nguyễn Tất Tố"
+      ],
+      "axis": "Trục người địa phương – sông nước Bạch Đằng",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            6,
+            7
+          ],
+          "title": "Người dưới ngục",
+          "setting": "Năm 938, sau khi Nguyễn Tất Tố được cứu khỏi ngục của Kiều Công Tiễn.",
+          "lines": [
+            {
+              "speaker": "Nguyễn Tất Tố",
+              "text": "Tôi bị giam vì không chịu chở thuyền cho Công Tiễn. Ông phá ngục, tôi nợ ông một mạng.",
+              "note": "Nguyễn Tất Tố là nhân vật theo thần tích địa phương, Toàn thư không chép. Lời thoại là **truyền thuyết/viết thêm**."
+            },
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Ta không cần ai nợ. Ta cần người biết sông Bạch Đằng."
+            },
+            {
+              "speaker": "Nguyễn Tất Tố",
+              "text": "Thì ông gặp đúng người. Tôi lớn lên ở cửa sông, biết từng con lạch."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            8,
+            8
+          ],
+          "title": "Con nước",
+          "setting": "Năm 938, trên bờ Bạch Đằng, trước giờ nước triều lên.",
+          "lines": [
+            {
+              "speaker": "Nguyễn Tất Tố",
+              "text": "Nước lên tới gốc sú kia thì cọc chìm hẳn. Rút tới đây thì đầu cọc nhô."
+            },
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Ngươi đo được cả giờ?"
+            },
+            {
+              "speaker": "Nguyễn Tất Tố",
+              "text": "Dân chài không đo giờ. Dân chài nhìn nước.",
+              "note": "Toàn thư chép Ngô Quyền cho đóng cọc, chờ nước triều lên thì nhử thuyền giặc vào, nước rút thì thuyền mắc cọc. Việc Nguyễn Tất Tố chỉ con nước là **truyền thuyết**."
+            },
+            {
+              "speaker": "Ngô Quyền",
+              "text": "Vậy hôm nay ta nhìn nước cùng ngươi."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

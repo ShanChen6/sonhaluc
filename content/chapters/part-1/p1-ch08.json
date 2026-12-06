@@ -1,0 +1,335 @@
+{
+  "id": "p1-ch08",
+  "part": 1,
+  "stage": 3,
+  "number": 8,
+  "title": "Quyết Chiến Bạch Đằng",
+  "context": "Cuối năm 938 Lưu Hoằng Tháo đem thủy quân vào sông Bạch Đằng. Ngô Quyền cho thuyền nhẹ ra khiêu chiến lúc triều lên rồi giả thua; nước triều rút, thuyền địch mắc cọc lật úp. Hoằng Tháo bị bắt giết.",
+  "seed": 938,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "f": "forest",
+      "h": "hill",
+      "v": "village",
+      "R": "river",
+      "S": "stake-field",
+      "T": "tidal-flat"
+    },
+    "rows": [
+      "hhff..hhff..ff....",
+      "f..v....f....hh...",
+      "TTTTTTTTTTTTTTTTTT",
+      "RRRRRSSSRRRRRRRRRR",
+      "RRRRRSSSRRRRRRRRRR",
+      "RRRRRSSSRRRRRRRRRR",
+      "RRRRRSSSRRRRRRRRRR",
+      "TTTTTTTTTTTTTTTTTT",
+      "..f...hh...ff..f..",
+      "f..v....ff.....hh."
+    ],
+    "environment": {
+      "kind": "tide",
+      "pattern": [
+        "high",
+        "high",
+        "high",
+        "high",
+        "low",
+        "low",
+        "low",
+        "low"
+      ],
+      "startTurn": 1,
+      "overrides": {
+        "stake-field": {
+          "high": "stake-hidden",
+          "low": "stake-revealed"
+        },
+        "tidal-flat": {
+          "high": "shallow-water",
+          "low": "mudflat"
+        }
+      },
+      "trapTile": "stake-field",
+      "trapMoveTypes": [
+        "boat-heavy"
+      ],
+      "trapDamagePct": 40
+    }
+  },
+  "areas": {},
+  "turnLimit": 14,
+  "startingSupply": 80,
+  "startingMorale": 65,
+  "player": [
+    {
+      "id": "ngo-quyen",
+      "unitId": "ngo-quyen",
+      "at": [
+        10,
+        4
+      ],
+      "moveType": "boat-light",
+      "weaponId": "thuyen-chi-huy"
+    },
+    {
+      "id": "thuy-tuong-1",
+      "unitId": "thuy-tuong-ven-song",
+      "at": [
+        10,
+        3
+      ]
+    },
+    {
+      "id": "thuy-tuong-2",
+      "unitId": "thuy-tuong-ven-song",
+      "at": [
+        10,
+        6
+      ]
+    },
+    {
+      "id": "duong-tam-kha",
+      "unitId": "duong-tam-kha",
+      "at": [
+        7,
+        1
+      ]
+    },
+    {
+      "id": "nghia-binh-1",
+      "unitId": "nghia-binh-ai-chau",
+      "at": [
+        6,
+        1
+      ],
+      "weaponId": "cung-go"
+    },
+    {
+      "id": "dinh-cong-tru",
+      "unitId": "dinh-cong-tru",
+      "at": [
+        7,
+        8
+      ]
+    },
+    {
+      "id": "no-thu",
+      "unitId": "no-thu-ai-chau",
+      "at": [
+        6,
+        8
+      ]
+    },
+    {
+      "id": "nguyen-tat-to",
+      "unitId": "nguyen-tat-to",
+      "at": [
+        10,
+        5
+      ],
+      "moveType": "amphibious"
+    }
+  ],
+  "enemies": [
+    {
+      "id": "luu-hoang-thao",
+      "unitId": "luu-hoang-thao",
+      "at": [
+        16,
+        4
+      ],
+      "behavior": "charge",
+      "isBoss": true
+    },
+    {
+      "id": "lau-1",
+      "unitId": "lau-thuyen-nam-han",
+      "at": [
+        14,
+        3
+      ],
+      "behavior": "charge",
+      "tag": "ho-tong"
+    },
+    {
+      "id": "lau-2",
+      "unitId": "lau-thuyen-nam-han",
+      "at": [
+        14,
+        5
+      ],
+      "behavior": "charge",
+      "tag": "ho-tong"
+    },
+    {
+      "id": "lau-3",
+      "unitId": "lau-thuyen-nam-han",
+      "at": [
+        15,
+        6
+      ],
+      "behavior": "charge",
+      "tag": "ho-tong"
+    },
+    {
+      "id": "nhe-1",
+      "unitId": "thuyen-nhe-nam-han",
+      "at": [
+        13,
+        4
+      ],
+      "behavior": "charge",
+      "tag": "ho-tong"
+    },
+    {
+      "id": "tai-1",
+      "unitId": "thuyen-van-tai-nam-han",
+      "at": [
+        17,
+        3
+      ],
+      "behavior": "charge",
+      "tag": "ho-tong"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 2,
+      "units": [
+        {
+          "id": "lau-4",
+          "unitId": "lau-thuyen-nam-han",
+          "at": [
+            17,
+            5
+          ],
+          "behavior": "charge",
+          "tag": "ho-tong"
+        },
+        {
+          "id": "nhe-2",
+          "unitId": "thuyen-nhe-nam-han",
+          "at": [
+            17,
+            6
+          ],
+          "behavior": "charge",
+          "tag": "ho-tong"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "units": [
+        {
+          "id": "nhe-3",
+          "unitId": "thuyen-nhe-nam-han",
+          "at": [
+            17,
+            3
+          ],
+          "behavior": "charge",
+          "tag": "ho-tong"
+        },
+        {
+          "id": "tai-2",
+          "unitId": "thuyen-van-tai-nam-han",
+          "at": [
+            17,
+            4
+          ],
+          "behavior": "charge",
+          "tag": "ho-tong"
+        },
+        {
+          "id": "nhe-4",
+          "unitId": "thuyen-nhe-nam-han",
+          "at": [
+            17,
+            6
+          ],
+          "behavior": "charge",
+          "tag": "ho-tong"
+        }
+      ]
+    }
+  ],
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Hạ chủ tướng Lưu Hoằng Tháo",
+      "condition": {
+        "type": "defeat-unit",
+        "unitId": "luu-hoang-thao"
+      }
+    },
+    "secondary": [
+      {
+        "id": "ho-tong",
+        "text": "Đánh chìm cả 10 thuyền hộ tống",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "down:ho-tong",
+          "value": 10
+        },
+        "reward": {
+          "items": {
+            "an-trien": 1
+          }
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "stakes",
+        "text": "Dụ ít nhất 3 thuyền địch mắc cọc khi nước rút",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "stake-trap",
+          "value": 3
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "morale",
+        "text": "Kết thúc trận với Sĩ khí từ 75 trở lên",
+        "condition": {
+          "type": "morale-at-least",
+          "value": 75
+        },
+        "reward": {
+          "weapons": [
+            "kiem-sat"
+          ]
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Lượt 1–4 triều lên: cọc chìm, hãy nhử thuyền địch vào bãi cọc. Lượt 5–8 triều rút: cọc nhô lên khóa chân thuyền lớn.",
+    "Thuyền nhẹ bị lâu thuyền khắc chế: đừng đánh tay đôi khi nước còn lên.",
+    "Thắng chương này mở thăng cấp Ngô Vương cho Ngô Quyền."
+  ],
+  "rewards": {
+    "materials": 2,
+    "weapons": [
+      "no-cung"
+    ]
+  },
+  "deployment": {
+    "forced": [
+      "ngo-quyen"
+    ]
+  },
+  "dialogues": {
+    "pre": "p1-ch08-pre",
+    "post": "p1-ch08-post"
+  }
+}

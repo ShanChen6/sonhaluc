@@ -1,0 +1,387 @@
+{
+  "id": "p9-ch09",
+  "part": 9,
+  "stage": 3,
+  "number": 9,
+  "title": "Cái Bẫy Di Sản: Trường Dục (1648)",
+  "context": "Đầu năm 1648 Trịnh Đào thống lĩnh quân thủy bộ đánh vào Nam, phá dinh Quảng Bình. Trấn thủ Bố Chính Trương Phúc Phấn cùng con giữ lũy Trường Dục; quân Trịnh đánh dữ mà không lấy được. Thế tử Dũng Lễ hầu (Nguyễn Phúc Tần) làm tiết chế, Nguyễn Hữu Dật làm giám chiến; đêm ấy chưởng cơ Nguyễn Hữu Tiến đem hơn 100 voi đực, đầu canh năm đánh úp dinh giặc; bắt được tướng Trịnh là Gia, Lý, Trịnh Đào bỏ quân chạy (Đại Nam thực lục, Tiền biên). Đào Duy Từ đã mất từ năm 1634; \"đập xả lũ\" và \"pháo đài ngụy trang\" trong GDD là hư cấu nên game bỏ, chỉ giữ lũy Trường Dục do ông đắp.",
+  "seed": 9109,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "f": "forest",
+      "h": "hill",
+      "M": "mountain",
+      "#": "rampart",
+      "K": "fort",
+      "G": "gate",
+      "s": "swamp"
+    },
+    "rows": [
+      "MMhh.....f.......f..hh",
+      "Mhh..f........f......h",
+      "######..........f.....",
+      "#KKKK#....f...........",
+      "#KKKK#.......f.....f..",
+      "###G##....ss..........",
+      "..........sss....f....",
+      "..f.....f.........f...",
+      "......f........f......",
+      "ff....f......f.....fff"
+    ]
+  },
+  "areas": {
+    "luy": {
+      "rect": [
+        1,
+        3,
+        4,
+        4
+      ]
+    },
+    "nam": {
+      "rect": [
+        0,
+        9,
+        21,
+        9
+      ]
+    }
+  },
+  "turnLimit": 10,
+  "startingSupply": 55,
+  "startingMorale": 65,
+  "player": [
+    {
+      "id": "truong-phuc-phan",
+      "unitId": "truong-phuc-phan",
+      "at": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "ph-1",
+      "unitId": "bo-binh-dang-trong",
+      "at": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "ph-2",
+      "unitId": "hoa-mai-dang-trong",
+      "at": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": "nguyen-phuc-tan",
+      "unitId": "nguyen-phuc-tan",
+      "at": [
+        11,
+        9
+      ]
+    },
+    {
+      "id": "nguyen-huu-tien",
+      "unitId": "nguyen-huu-tien",
+      "at": [
+        13,
+        8
+      ]
+    },
+    {
+      "id": "nguyen-huu-dat",
+      "unitId": "nguyen-huu-dat",
+      "at": [
+        10,
+        9
+      ]
+    },
+    {
+      "id": "voi-1",
+      "unitId": "voi-dang-trong",
+      "at": [
+        12,
+        8
+      ]
+    },
+    {
+      "id": "voi-2",
+      "unitId": "voi-dang-trong",
+      "at": [
+        14,
+        9
+      ]
+    },
+    {
+      "id": "voi-3",
+      "unitId": "voi-dang-trong",
+      "at": [
+        9,
+        8
+      ]
+    },
+    {
+      "id": "voi-4",
+      "unitId": "voi-dang-trong",
+      "at": [
+        15,
+        8
+      ]
+    },
+    {
+      "id": "bb-1",
+      "unitId": "bo-binh-dang-trong",
+      "at": [
+        8,
+        9
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "trinh-dao",
+      "unitId": "trinh-dao",
+      "at": [
+        14,
+        2
+      ],
+      "behavior": "hold",
+      "isBoss": true,
+      "onZeroHp": "retreat",
+      "tag": "trinh"
+    },
+    {
+      "id": "tuong-gia",
+      "unitId": "tuong-gia",
+      "at": [
+        9,
+        3
+      ],
+      "behavior": "charge",
+      "onZeroHp": "capture",
+      "tag": "trinh"
+    },
+    {
+      "id": "tuong-ly",
+      "unitId": "tuong-ly",
+      "at": [
+        12,
+        4
+      ],
+      "behavior": "hold",
+      "onZeroHp": "capture",
+      "tag": "trinh"
+    },
+    {
+      "id": "td-1",
+      "unitId": "linh-trinh",
+      "at": [
+        7,
+        3
+      ],
+      "behavior": "charge",
+      "tag": "trinh"
+    },
+    {
+      "id": "td-2",
+      "unitId": "linh-trinh",
+      "at": [
+        7,
+        5
+      ],
+      "behavior": "charge",
+      "tag": "trinh"
+    },
+    {
+      "id": "td-3",
+      "unitId": "sung-trinh",
+      "at": [
+        9,
+        1
+      ],
+      "behavior": "in-range",
+      "tag": "trinh"
+    },
+    {
+      "id": "td-4",
+      "unitId": "no-trinh",
+      "at": [
+        11,
+        2
+      ],
+      "behavior": "hold",
+      "tag": "trinh"
+    },
+    {
+      "id": "td-5",
+      "unitId": "linh-trinh",
+      "at": [
+        13,
+        5
+      ],
+      "behavior": "hold",
+      "tag": "trinh"
+    },
+    {
+      "id": "td-6",
+      "unitId": "ky-trinh",
+      "at": [
+        16,
+        3
+      ],
+      "behavior": "hold",
+      "tag": "trinh"
+    },
+    {
+      "id": "td-7",
+      "unitId": "linh-trinh",
+      "at": [
+        15,
+        4
+      ],
+      "behavior": "hold",
+      "tag": "trinh"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "voi",
+      "trigger": {
+        "turn": 1,
+        "phase": "player"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p9-ch09-voi"
+        }
+      ]
+    },
+    {
+      "id": "tan",
+      "trigger": {
+        "defeated": "trinh-dao"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Trịnh Đào bỏ quân chạy về bắc."
+        },
+        {
+          "type": "morale",
+          "faction": "enemy",
+          "value": -20
+        }
+      ]
+    }
+  ],
+  "vision": 4,
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Bắt sống hai tướng Trịnh tên Gia và Lý",
+      "condition": {
+        "type": "all",
+        "of": [
+          {
+            "type": "defeat-unit",
+            "unitId": "tuong-gia"
+          },
+          {
+            "type": "defeat-unit",
+            "unitId": "tuong-ly"
+          }
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "phan",
+        "text": "Trương Phúc Phấn giữ được lũy (không gục)",
+        "condition": {
+          "type": "protect-unit",
+          "unitId": "truong-phuc-phan"
+        },
+        "reward": {
+          "materials": 2
+        }
+      },
+      {
+        "id": "dao",
+        "text": "Đánh lui Trịnh Đào",
+        "condition": {
+          "type": "defeat-unit",
+          "unitId": "trinh-dao"
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "tien",
+        "text": "Nguyễn Hữu Tiến hạ ít nhất 3 địch",
+        "condition": {
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "nguyen-huu-tien"
+          ],
+          "value": 3
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không ai gục, xong trong 8 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 8
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "thien-menh-an": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Đêm, đầu canh năm: chỉ thấy địch trong 4 ô. Trương Phúc Phấn giữ lũy phía tây bắc; đội voi của Nguyễn Hữu Tiến xông vào doanh Trịnh từ phía nam.",
+    "Tướng Gia, Lý gục là bị bắt sống. Trịnh Đào gục thì bỏ chạy. Nguyễn Phúc Tần gục là thua."
+  ],
+  "rewards": {
+    "materials": 3
+  },
+  "deployment": {
+    "forced": [
+      "truong-phuc-phan",
+      "nguyen-phuc-tan",
+      "nguyen-huu-tien",
+      "nguyen-huu-dat"
+    ]
+  },
+  "dialogues": {
+    "pre": "p9-ch09-pre",
+    "post": "p9-ch09-post"
+  }
+}

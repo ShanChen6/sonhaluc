@@ -1,0 +1,446 @@
+{
+  "id": "p4-ch01",
+  "part": 4,
+  "stage": 1,
+  "number": 1,
+  "title": "Loạn Bát Vương Hoa Lư (1005)",
+  "context": "Năm 1005 Lê Đại Hành mất; các con tranh ngôi suốt tám tháng (Toàn thư). Quân Đông Thành Vương đánh vào cung, Điện tiền quân Lý Công Uẩn giữ Thái tử Long Việt. Hành lang, then cổng và thích khách là chi tiết của game.",
+  "seed": 4101,
+  "map": {
+    "legend": {
+      "M": "mountain",
+      "#": "citadel-wall",
+      "P": "palace",
+      ".": "plain",
+      "G": "gate",
+      "f": "forest",
+      "h": "hill",
+      "=": "road"
+    },
+    "rows": [
+      "MMMMMMMMMMMMMMMMMMMMMM",
+      "M###########.f......=M",
+      "M#PP.......G....f...=.",
+      "M#PP...######..h....=.",
+      "M#PP.......G.......==.",
+      "M#PP.......#....f..=..",
+      "M#PP...######..h....=.",
+      "M#PP.......G........=.",
+      "M###########....f...=M",
+      "MMMMMMMMMMMMMMMMMMMMMM"
+    ]
+  },
+  "areas": {
+    "tam-dien": {
+      "rect": [
+        2,
+        2,
+        3,
+        7
+      ]
+    },
+    "then-1": {
+      "tiles": [
+        [
+          10,
+          2
+        ]
+      ]
+    },
+    "then-3": {
+      "tiles": [
+        [
+          10,
+          7
+        ]
+      ]
+    },
+    "cong-1": {
+      "tiles": [
+        [
+          11,
+          2
+        ]
+      ]
+    },
+    "cong-3": {
+      "tiles": [
+        [
+          11,
+          7
+        ]
+      ]
+    }
+  },
+  "turnLimit": 9,
+  "startingSupply": 60,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "ly-cong-uan",
+      "unitId": "ly-cong-uan-p4",
+      "at": [
+        9,
+        4
+      ]
+    },
+    {
+      "id": "le-long-viet",
+      "unitId": "le-long-viet",
+      "at": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "dt-bo-1",
+      "unitId": "quan-dien-tien",
+      "at": [
+        9,
+        2
+      ]
+    },
+    {
+      "id": "dt-bo-2",
+      "unitId": "quan-dien-tien",
+      "at": [
+        9,
+        7
+      ]
+    },
+    {
+      "id": "dt-cung-1",
+      "unitId": "cung-dien-tien",
+      "at": [
+        7,
+        4
+      ]
+    },
+    {
+      "id": "dt-bo-3",
+      "unitId": "quan-dien-tien",
+      "at": [
+        8,
+        5
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "dong-thanh-vuong",
+      "unitId": "dong-thanh-vuong",
+      "at": [
+        19,
+        4
+      ],
+      "behavior": "hold",
+      "isBoss": true,
+      "onZeroHp": "retreat"
+    },
+    {
+      "id": "dt-1",
+      "unitId": "linh-dong-thanh",
+      "at": [
+        14,
+        2
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "dt-2",
+      "unitId": "linh-dong-thanh",
+      "at": [
+        15,
+        4
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "dt-3",
+      "unitId": "linh-dong-thanh",
+      "at": [
+        14,
+        7
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "dt-4",
+      "unitId": "linh-dong-thanh",
+      "at": [
+        17,
+        2
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "dt-5",
+      "unitId": "linh-dong-thanh",
+      "at": [
+        17,
+        7
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "dtc-1",
+      "unitId": "cung-dong-thanh",
+      "at": [
+        16,
+        5
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "dtc-2",
+      "unitId": "cung-dong-thanh",
+      "at": [
+        18,
+        3
+      ],
+      "behavior": "in-range"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 3,
+      "units": [
+        {
+          "id": "dt-6",
+          "unitId": "linh-dong-thanh",
+          "at": [
+            21,
+            2
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "dt-7",
+          "unitId": "linh-dong-thanh",
+          "at": [
+            21,
+            4
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "dt-8",
+          "unitId": "linh-dong-thanh",
+          "at": [
+            21,
+            6
+          ],
+          "behavior": "charge"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "units": [
+        {
+          "id": "dt-9",
+          "unitId": "linh-dong-thanh",
+          "at": [
+            21,
+            3
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "dtc-3",
+          "unitId": "cung-dong-thanh",
+          "at": [
+            21,
+            5
+          ],
+          "behavior": "in-range"
+        },
+        {
+          "id": "dt-10",
+          "unitId": "linh-dong-thanh",
+          "at": [
+            21,
+            7
+          ],
+          "behavior": "charge"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "dong-1",
+      "trigger": {
+        "reached": "then-1"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "cong-1",
+          "terrain": "gate-closed"
+        },
+        {
+          "type": "notice",
+          "text": "Cổng bắc đã cài then. Quân Đông Thành Vương phải dồn vào hành lang giữa."
+        },
+        {
+          "type": "counter",
+          "name": "dong",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "dong-3",
+      "trigger": {
+        "reached": "then-3"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "cong-3",
+          "terrain": "gate-closed"
+        },
+        {
+          "type": "notice",
+          "text": "Cổng nam đã cài then. Quân Đông Thành Vương phải dồn vào hành lang giữa."
+        },
+        {
+          "type": "counter",
+          "name": "dong",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "thich-khach",
+      "trigger": {
+        "turn": 6
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p4-ch01-t6"
+        },
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "tk-1",
+              "unitId": "thich-khach",
+              "at": [
+                6,
+                3
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "tk-2",
+              "unitId": "thich-khach",
+              "at": [
+                6,
+                6
+              ],
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Giữ Thái tử Long Việt sống tới hết lượt 9",
+      "condition": {
+        "type": "all",
+        "of": [
+          {
+            "type": "protect-unit",
+            "unitId": "le-long-viet"
+          },
+          {
+            "type": "turn-reached",
+            "value": 10
+          }
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "dong-thanh",
+        "text": "Đẩy lui Đông Thành Vương",
+        "condition": {
+          "type": "defeat-unit",
+          "unitId": "dong-thanh-vuong"
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "uan",
+        "text": "Lý Công Uẩn hạ ít nhất 3 địch",
+        "condition": {
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "ly-cong-uan"
+          ],
+          "value": 3
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "kin-cong",
+        "text": "Cài then cả hai cổng bên, không đơn vị nào gục",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "counter-at-least",
+              "counter": "dong",
+              "value": 2
+            },
+            {
+              "type": "no-unit-lost"
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "binh-phu": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Đứng vào ô ngay sau cổng bắc hoặc cổng nam là cài then cổng ấy; cổng giữa không đóng được.",
+    "Lượt 6 có kẻ lẻn vào điện: chừa người gần Thái tử."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "ly-cong-uan",
+      "le-long-viet"
+    ]
+  },
+  "dialogues": {
+    "pre": "p4-ch01-pre",
+    "post": [
+      "p4-ch01-post",
+      "p4-ch01-ba-ngay"
+    ]
+  }
+}

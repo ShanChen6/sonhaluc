@@ -1,0 +1,330 @@
+{
+  "id": "p3-ch01",
+  "part": 3,
+  "stage": 1,
+  "number": 1,
+  "title": "Biến Cố Hoa Lư (979)",
+  "context": "Vua Đinh Toàn mới sáu tuổi; Thập đạo tướng quân Lê Hoàn nhiếp chính, xưng Phó vương. Nguyễn Bặc, Đinh Điền và Phạm Hạp ngờ Hoàn bất lợi cho vua nhỏ, khởi binh chia đường thủy bộ tiến về kinh. Hoàn đem quân đón đánh (Toàn thư, năm 979).",
+  "seed": 2301,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "=": "road",
+      "F": "fort",
+      "h": "hill",
+      "f": "forest",
+      "v": "village",
+      "x": "ferry",
+      "R": "river",
+      "w": "shallow-water",
+      "r": "reeds"
+    },
+    "rows": [
+      "..h..f.......h....f...",
+      ".FFF.....=========....",
+      ".FFF..h..=...v....=.h.",
+      "..=......=.....f..=...",
+      "..=====..=...h....=..v",
+      "......=====.......=...",
+      "r..x.....r....x.....r.",
+      "wwwwwwwwwwwwwwwwwwwwww",
+      "RRRRRRRRRRRRRRRRRRRRRR",
+      "RRRRRRRRRRRRRRRRRRRRRR",
+      "RRRRRRRRRRRRRRRRRRRRRR",
+      "wwwwwwwwwwwwwwwwwwwwww"
+    ]
+  },
+  "areas": {
+    "tay-do": {
+      "rect": [
+        1,
+        1,
+        3,
+        2
+      ]
+    },
+    "giua": {
+      "rect": [
+        8,
+        1,
+        15,
+        5
+      ]
+    }
+  },
+  "turnLimit": 12,
+  "startingSupply": 60,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "le-hoan",
+      "unitId": "le-hoan-p3",
+      "at": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "pham-cu-lang",
+      "unitId": "pham-cu-lang",
+      "at": [
+        3,
+        2
+      ]
+    },
+    {
+      "id": "duong-van-nga",
+      "unitId": "duong-van-nga",
+      "at": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "hong-hien",
+      "unitId": "hong-hien",
+      "at": [
+        2,
+        1
+      ]
+    },
+    {
+      "id": "td-bo-1",
+      "unitId": "quan-thap-dao-bo",
+      "at": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "td-cung-1",
+      "unitId": "quan-thap-dao-cung",
+      "at": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "td-ky-1",
+      "unitId": "quan-thap-dao-ky",
+      "at": [
+        2,
+        4
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "dinh-dien",
+      "unitId": "dinh-dien-khoi-binh",
+      "at": [
+        11,
+        2
+      ],
+      "behavior": "guard-area",
+      "guardArea": "giua",
+      "isBoss": true,
+      "onZeroHp": "retreat"
+    },
+    {
+      "id": "nguyen-bac",
+      "unitId": "nguyen-bac-khoi-binh",
+      "at": [
+        13,
+        4
+      ],
+      "behavior": "guard-area",
+      "guardArea": "giua",
+      "isBoss": true,
+      "onZeroHp": "retreat"
+    },
+    {
+      "id": "kb-1",
+      "unitId": "quan-khoi-binh",
+      "at": [
+        9,
+        3
+      ],
+      "behavior": "charge",
+      "tag": "dcv"
+    },
+    {
+      "id": "kb-2",
+      "unitId": "quan-khoi-binh",
+      "at": [
+        10,
+        5
+      ],
+      "behavior": "charge",
+      "tag": "dcv"
+    },
+    {
+      "id": "kb-cung",
+      "unitId": "cung-khoi-binh",
+      "at": [
+        12,
+        1
+      ],
+      "behavior": "in-range",
+      "tag": "dcv"
+    },
+    {
+      "id": "kb-3",
+      "unitId": "quan-khoi-binh",
+      "at": [
+        15,
+        3
+      ],
+      "behavior": "charge",
+      "tag": "dcv"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 3,
+      "units": [
+        {
+          "id": "kb-4",
+          "unitId": "quan-khoi-binh",
+          "at": [
+            21,
+            2
+          ],
+          "behavior": "charge",
+          "tag": "dcv"
+        },
+        {
+          "id": "kb-5",
+          "unitId": "cung-khoi-binh",
+          "at": [
+            21,
+            4
+          ],
+          "behavior": "charge",
+          "tag": "dcv"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "qua-tay",
+      "trigger": {
+        "counter": "down:dcv",
+        "atLeast": 5
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Quân hai bên đều là người Đại Cồ Việt. Giết thêm nữa thì lòng người không theo."
+        }
+      ]
+    }
+  ],
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Đẩy lui Nguyễn Bặc và Đinh Điền, hạ không quá 4 lính Đại Cồ Việt",
+      "condition": {
+        "type": "all",
+        "of": [
+          {
+            "type": "defeat-unit",
+            "unitId": "dinh-dien"
+          },
+          {
+            "type": "defeat-unit",
+            "unitId": "nguyen-bac"
+          },
+          {
+            "type": "counter-at-most",
+            "counter": "down:dcv",
+            "value": 4
+          }
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "cu-lang",
+        "text": "Phạm Cự Lạng tự tay đẩy lui một trong hai tướng cũ",
+        "condition": {
+          "type": "any",
+          "of": [
+            {
+              "type": "counter-at-least",
+              "counter": "down-by:pham-cu-lang:dinh-dien",
+              "value": 1
+            },
+            {
+              "type": "counter-at-least",
+              "counter": "down-by:pham-cu-lang:nguyen-bac",
+              "value": 1
+            }
+          ]
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "an-dan",
+        "text": "Dương Vân Nga hồi tổng cộng từ 10 HP",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "healed",
+          "value": 10
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "nhe-tay",
+        "text": "Hạ không quá 1 lính, xong trong 9 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "counter-at-most",
+              "counter": "down:dcv",
+              "value": 1
+            },
+            {
+              "type": "turns-at-most",
+              "value": 9
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "binh-phu": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Nguyễn Bặc và Đinh Điền về 0 HP thì rút ra bờ sông, không chết ở trận này.",
+    "Đánh hai tướng, tránh giết lính: quá 4 người thì không thắng được nữa.",
+    "Thắng chương này mở thăng cấp Nhiếp Chính Phó Vương cho Lê Hoàn."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "le-hoan",
+      "duong-van-nga"
+    ]
+  },
+  "dialogues": {
+    "pre": "p3-ch01-pre",
+    "post": "p3-ch01-post"
+  }
+}

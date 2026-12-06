@@ -1,0 +1,325 @@
+{
+  "id": "p9-ch05",
+  "part": 9,
+  "stage": 2,
+  "number": 5,
+  "title": "Lấy Nam Bố Chính (1630)",
+  "context": "Tháng 9 năm 1630 Đào Duy Từ khuyên chúa đánh lấy châu Nam Bố Chính trước, giữ sông Gianh cho vững cõi Nam. Chúa sai Nguyễn Đình Hùng đem quân tập kích; hai bên chống nhau, Đình Hùng ra sức đánh, chém tướng giữ châu, lập dinh Bố Chính (Đại Nam thực lục, Tiền biên). GDD đặt ở đây trận \"phản công vượt sông Gianh năm 1633\" không có trong sử; game dùng trận năm 1630. Đào Duy Từ, Nguyễn Hữu Dật, Mạc Cảnh Huống ra trận là suy diễn.",
+  "seed": 9105,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "f": "forest",
+      "h": "hill",
+      "R": "river",
+      "#": "rampart",
+      "K": "fort",
+      "G": "gate"
+    },
+    "rows": [
+      "....f.....h.......f...",
+      "..f....f.....f........",
+      "RRRRRRRRRRRRRRRRRRRRRR",
+      "...f.......f......f...",
+      "......####.....h......",
+      "..f..#KKK#............",
+      ".....#KKK#.....f..f...",
+      "......#G#.............",
+      "..h........f....h.....",
+      "....f..............f..",
+      "ff........f.......ffff"
+    ]
+  },
+  "areas": {
+    "don": {
+      "rect": [
+        6,
+        5,
+        8,
+        6
+      ]
+    },
+    "bo-song": {
+      "rect": [
+        0,
+        3,
+        21,
+        3
+      ]
+    }
+  },
+  "turnLimit": 12,
+  "startingSupply": 55,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "nguyen-dinh-hung",
+      "unitId": "nguyen-dinh-hung",
+      "at": [
+        11,
+        9
+      ]
+    },
+    {
+      "id": "dao-duy-tu",
+      "unitId": "dao-duy-tu",
+      "at": [
+        12,
+        10
+      ]
+    },
+    {
+      "id": "nguyen-huu-dat",
+      "unitId": "nguyen-huu-dat",
+      "at": [
+        13,
+        10
+      ]
+    },
+    {
+      "id": "mac-canh-huong",
+      "unitId": "mac-canh-huong",
+      "at": [
+        10,
+        9
+      ]
+    },
+    {
+      "id": "bb-1",
+      "unitId": "bo-binh-dang-trong",
+      "at": [
+        9,
+        9
+      ]
+    },
+    {
+      "id": "bb-2",
+      "unitId": "bo-binh-dang-trong",
+      "at": [
+        14,
+        9
+      ]
+    },
+    {
+      "id": "hm-1",
+      "unitId": "hoa-mai-dang-trong",
+      "at": [
+        12,
+        9
+      ]
+    },
+    {
+      "id": "voi-1",
+      "unitId": "voi-dang-trong",
+      "at": [
+        15,
+        8
+      ]
+    },
+    {
+      "id": "cung-1",
+      "unitId": "cung-thu-dang-trong",
+      "at": [
+        8,
+        10
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "tuong-nbc",
+      "unitId": "tuong-trinh",
+      "at": [
+        7,
+        5
+      ],
+      "behavior": "hold",
+      "isBoss": true,
+      "tag": "trinh"
+    },
+    {
+      "id": "nbc-1",
+      "unitId": "linh-trinh",
+      "at": [
+        6,
+        5
+      ],
+      "behavior": "hold",
+      "tag": "trinh"
+    },
+    {
+      "id": "nbc-2",
+      "unitId": "sung-trinh",
+      "at": [
+        8,
+        6
+      ],
+      "behavior": "hold",
+      "tag": "trinh"
+    },
+    {
+      "id": "nbc-3",
+      "unitId": "linh-trinh",
+      "at": [
+        7,
+        8
+      ],
+      "behavior": "charge",
+      "tag": "trinh"
+    },
+    {
+      "id": "nbc-4",
+      "unitId": "no-trinh",
+      "at": [
+        4,
+        6
+      ],
+      "behavior": "in-range",
+      "tag": "trinh"
+    },
+    {
+      "id": "nbc-5",
+      "unitId": "linh-trinh",
+      "at": [
+        14,
+        5
+      ],
+      "behavior": "charge",
+      "tag": "trinh"
+    },
+    {
+      "id": "nbc-6",
+      "unitId": "ky-trinh",
+      "at": [
+        17,
+        4
+      ],
+      "behavior": "charge",
+      "tag": "trinh"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 4,
+      "units": [
+        {
+          "id": "bac-1",
+          "unitId": "thuyen-trinh",
+          "at": [
+            0,
+            2
+          ],
+          "behavior": "charge",
+          "tag": "trinh"
+        },
+        {
+          "id": "bac-2",
+          "unitId": "thuyen-trinh",
+          "at": [
+            21,
+            2
+          ],
+          "behavior": "charge",
+          "tag": "trinh"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "don",
+      "trigger": {
+        "reached": "don"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Quân ta đã vào đồn Nam Bố Chính."
+        }
+      ]
+    }
+  ],
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Hạ tướng Trịnh giữ Nam Bố Chính",
+      "condition": {
+        "type": "defeat-unit",
+        "unitId": "tuong-nbc"
+      }
+    },
+    "secondary": [
+      {
+        "id": "don",
+        "text": "Vào được đồn",
+        "condition": {
+          "type": "area-reached",
+          "area": "don"
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "hung",
+        "text": "Nguyễn Đình Hùng hạ ít nhất 2 địch",
+        "condition": {
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "nguyen-dinh-hung"
+          ],
+          "value": 2
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không ai gục, xong trong 9 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 9
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "chien-ma-lenh": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Đồn Nam Bố Chính ở phía tây, cổng mở về nam. Sông Gianh ở phía bắc: lượt 4 có thuyền Trịnh tới.",
+    "Nguyễn Đình Hùng gục là thua. Hỏa mai đứng gần Đào Duy Từ bắn mạnh hơn."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "nguyen-dinh-hung",
+      "dao-duy-tu",
+      "nguyen-huu-dat",
+      "mac-canh-huong"
+    ]
+  },
+  "dialogues": {
+    "pre": "p9-ch05-pre",
+    "post": "p9-ch05-post"
+  }
+}

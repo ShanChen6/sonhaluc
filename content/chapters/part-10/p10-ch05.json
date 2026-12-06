@@ -1,0 +1,541 @@
+{
+  "id": "p10-ch05",
+  "part": 10,
+  "stage": 2,
+  "number": 5,
+  "title": "Tiến Quân Ra Phú Xuân (1786)",
+  "context": "Tháng 5 năm 1786 Nguyễn Huệ đem quân thủy bộ đánh Phú Xuân: Nguyễn Hữu Chỉnh làm hữu quân, Võ Văn Nhậm làm tả quân, Nguyễn Lữ đốc thủy quân. Trấn thủ Phạm Ngô Cầu kéo cờ trắng ra hàng; Hoàng Đình Thể ra sức đánh nhưng không được tiếp đạn, tử trận (Đại Nam thực lục, Chính biên). Nước sông dâng đưa thuyền áp sát chân thành là chi tiết của game.",
+  "seed": 10105,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "f": "forest",
+      "h": "hill",
+      "C": "citadel-wall",
+      "P": "palace",
+      "K": "fort",
+      "G": "gate",
+      "=": "road",
+      "m": "mudflat",
+      "R": "river",
+      "F": "ferry",
+      "v": "village",
+      "w": "shallow-water"
+    },
+    "rows": [
+      "CCCCCC..f....h....f.ww",
+      "CPPKKC.....f.......www",
+      "CPPKKC..f.....v....www",
+      "CKKKKG==......f.....ww",
+      "CCCCCCmmmmm.......f.ww",
+      "RRRRRRRRRRRRFRRRRRRRRw",
+      "......mmmm.......f..ww",
+      ".f..h......f..v.....ww",
+      "...f....f.......f..www",
+      ".h....f.....h.......ww",
+      "f...f.....f.....f...ww"
+    ]
+  },
+  "areas": {
+    "thanh": {
+      "rect": [
+        1,
+        1,
+        4,
+        3
+      ]
+    },
+    "bai": {
+      "rect": [
+        6,
+        4,
+        10,
+        4
+      ]
+    },
+    "gac-dt-1": {
+      "rect": [
+        7,
+        0,
+        12,
+        3
+      ]
+    },
+    "gac-dt-2": {
+      "rect": [
+        8,
+        0,
+        13,
+        3
+      ]
+    },
+    "gac-nam-2": {
+      "rect": [
+        5,
+        6,
+        11,
+        9
+      ]
+    },
+    "gac-nam-3": {
+      "rect": [
+        3,
+        6,
+        9,
+        10
+      ]
+    }
+  },
+  "turnLimit": 12,
+  "startingSupply": 55,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "nguyen-hue",
+      "unitId": "nguyen-hue",
+      "at": [
+        17,
+        8
+      ]
+    },
+    {
+      "id": "nguyen-lu",
+      "unitId": "nguyen-lu",
+      "at": [
+        19,
+        5
+      ],
+      "moveType": "boat-light",
+      "weaponId": "thuyen-chi-huy"
+    },
+    {
+      "id": "nguyen-huu-chinh",
+      "unitId": "nguyen-huu-chinh",
+      "at": [
+        16,
+        2
+      ]
+    },
+    {
+      "id": "vo-van-nham",
+      "unitId": "vo-van-nham",
+      "at": [
+        17,
+        1
+      ]
+    },
+    {
+      "id": "thuy-1",
+      "unitId": "thuy-binh-tay-son",
+      "at": [
+        18,
+        5
+      ]
+    },
+    {
+      "id": "thuy-2",
+      "unitId": "thuy-binh-tay-son",
+      "at": [
+        20,
+        5
+      ]
+    },
+    {
+      "id": "thuy-3",
+      "unitId": "thuy-binh-tay-son",
+      "at": [
+        21,
+        6
+      ]
+    },
+    {
+      "id": "bb-1",
+      "unitId": "bo-binh-tay-son",
+      "at": [
+        18,
+        2
+      ]
+    },
+    {
+      "id": "bb-2",
+      "unitId": "bo-binh-tay-son",
+      "at": [
+        15,
+        1
+      ]
+    },
+    {
+      "id": "bb-3",
+      "unitId": "bo-binh-tay-son",
+      "at": [
+        18,
+        7
+      ]
+    },
+    {
+      "id": "sung-1",
+      "unitId": "sung-tay-son",
+      "at": [
+        16,
+        9
+      ]
+    },
+    {
+      "id": "hh-1",
+      "unitId": "hoa-ho-tay-son",
+      "at": [
+        15,
+        7
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "hoang-dinh-the",
+      "unitId": "hoang-dinh-the",
+      "at": [
+        10,
+        1
+      ],
+      "behavior": "hold",
+      "isBoss": true,
+      "tag": "trinh"
+    },
+    {
+      "id": "dt-1",
+      "unitId": "linh-trinh",
+      "at": [
+        9,
+        2
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-dt-1",
+      "tag": "trinh"
+    },
+    {
+      "id": "dt-2",
+      "unitId": "linh-trinh",
+      "at": [
+        11,
+        2
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-dt-2",
+      "tag": "trinh"
+    },
+    {
+      "id": "dt-3",
+      "unitId": "sung-trinh",
+      "at": [
+        10,
+        3
+      ],
+      "behavior": "hold",
+      "tag": "trinh"
+    },
+    {
+      "id": "pham-ngo-cau",
+      "unitId": "pham-ngo-cau",
+      "at": [
+        1,
+        1
+      ],
+      "behavior": "hold",
+      "tag": "cau"
+    },
+    {
+      "id": "tc-1",
+      "unitId": "linh-trinh",
+      "at": [
+        3,
+        1
+      ],
+      "behavior": "hold",
+      "tag": "cau"
+    },
+    {
+      "id": "tc-2",
+      "unitId": "linh-trinh",
+      "at": [
+        4,
+        2
+      ],
+      "behavior": "hold",
+      "tag": "cau"
+    },
+    {
+      "id": "tc-3",
+      "unitId": "linh-trinh",
+      "at": [
+        3,
+        3
+      ],
+      "behavior": "hold",
+      "tag": "cau"
+    },
+    {
+      "id": "tc-4",
+      "unitId": "sung-trinh",
+      "at": [
+        4,
+        1
+      ],
+      "behavior": "hold",
+      "tag": "cau"
+    },
+    {
+      "id": "voi-1",
+      "unitId": "voi-trinh",
+      "at": [
+        7,
+        3
+      ],
+      "behavior": "hold",
+      "tag": "trinh"
+    },
+    {
+      "id": "tt-1",
+      "unitId": "thuyen-trinh",
+      "at": [
+        8,
+        5
+      ],
+      "behavior": "charge",
+      "tag": "trinh"
+    },
+    {
+      "id": "tt-2",
+      "unitId": "thuyen-trinh",
+      "at": [
+        10,
+        5
+      ],
+      "behavior": "charge",
+      "tag": "trinh"
+    },
+    {
+      "id": "tt-3",
+      "unitId": "thuyen-trinh",
+      "at": [
+        14,
+        5
+      ],
+      "behavior": "charge",
+      "tag": "trinh"
+    },
+    {
+      "id": "nam-1",
+      "unitId": "ky-trinh",
+      "at": [
+        12,
+        7
+      ],
+      "behavior": "charge",
+      "tag": "trinh"
+    },
+    {
+      "id": "nam-2",
+      "unitId": "linh-trinh",
+      "at": [
+        8,
+        7
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-nam-2",
+      "tag": "trinh"
+    },
+    {
+      "id": "nam-3",
+      "unitId": "linh-trinh",
+      "at": [
+        6,
+        8
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-nam-3",
+      "tag": "trinh"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 4,
+      "units": [
+        {
+          "id": "vien-1",
+          "unitId": "linh-trinh",
+          "at": [
+            0,
+            7
+          ],
+          "behavior": "charge",
+          "tag": "trinh"
+        },
+        {
+          "id": "vien-2",
+          "unitId": "ky-trinh",
+          "at": [
+            0,
+            9
+          ],
+          "behavior": "charge",
+          "tag": "trinh"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "nuoc",
+      "trigger": {
+        "turn": 3,
+        "phase": "player"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "bai",
+          "terrain": "shallow-water"
+        },
+        {
+          "type": "scene",
+          "id": "p10-ch05-nuoc"
+        }
+      ]
+    },
+    {
+      "id": "co-trang",
+      "trigger": {
+        "defeated": "hoang-dinh-the"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p10-ch05-co-trang"
+        },
+        {
+          "type": "remove",
+          "units": [
+            "pham-ngo-cau",
+            "tc-1",
+            "tc-2",
+            "tc-3",
+            "tc-4"
+          ],
+          "text": "Phạm Ngô Cầu kéo cờ trắng, quân trong thành ra hàng."
+        },
+        {
+          "type": "counter",
+          "name": "hang",
+          "add": 1
+        }
+      ]
+    }
+  ],
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Hạ Hoàng Đình Thể và vào thành Phú Xuân",
+      "condition": {
+        "type": "all",
+        "of": [
+          {
+            "type": "defeat-unit",
+            "unitId": "hoang-dinh-the"
+          },
+          {
+            "type": "area-reached",
+            "area": "thanh"
+          }
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "nhanh",
+        "text": "Hạ thành Phú Xuân trong 8 lượt",
+        "condition": {
+          "type": "turns-at-most",
+          "value": 8
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "chinh",
+        "text": "Nguyễn Hữu Chỉnh hạ ít nhất 2 địch",
+        "condition": {
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "nguyen-huu-chinh"
+          ],
+          "value": 2
+        },
+        "reward": {
+          "materials": 1
+        }
+      },
+      {
+        "id": "nham",
+        "text": "Võ Văn Nhậm hạ ít nhất 2 địch",
+        "condition": {
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "vo-van-nham"
+          ],
+          "value": 2
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không ai gục, xong trong 10 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 10
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "binh-phu": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Thành Phú Xuân ở phía tây, cổng mở ra đường. Hoàng Đình Thể giữ đồn phía bắc: hạ ông thì Phạm Ngô Cầu ra hàng.",
+    "Lượt 3 nước lên, bãi bồi trước thành thành nước nông, thuyền áp sát được. Nguyễn Huệ gục là thua."
+  ],
+  "rewards": {
+    "materials": 3
+  },
+  "deployment": {
+    "forced": [
+      "nguyen-hue",
+      "nguyen-lu",
+      "nguyen-huu-chinh",
+      "vo-van-nham"
+    ]
+  },
+  "dialogues": {
+    "pre": "p10-ch05-pre",
+    "post": "p10-ch05-post"
+  }
+}

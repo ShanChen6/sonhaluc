@@ -1,0 +1,446 @@
+{
+  "id": "p7-ch09",
+  "part": 7,
+  "stage": 3,
+  "number": 9,
+  "title": "Mật Mưu Đốn Sơn (1399)",
+  "context": "Năm 1399 Lê Quý Ly đã nắm hết quyền, ép Thuận Tông đi tu. Thái bảo Trần Hãng, tướng quân Trần Khát Chân và nhiều quan ngầm mưu giết Quý Ly (Toàn thư). Cuộc đưa mật thư trong đêm, giờ đổi gác và Danh Sách Thanh Trừng là hư cấu.",
+  "seed": 7109,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "W": "citadel-wall",
+      "G": "gate",
+      "=": "road",
+      "P": "palace",
+      "v": "village"
+    },
+    "rows": [
+      "WWWWWWWWWWWWWWWWWWWWWW",
+      "W.PP....=....=....PP.W",
+      "W.PP....=....=....PP.W",
+      "W.......=....=.......W",
+      "W=====================",
+      "W....v...=......v....W",
+      "W.PP.....=.......PP..W",
+      "W.PP.....=.......PP..W",
+      "W........=...........W",
+      "WWWWWWWWWGWWWWWWWWWWWW"
+    ]
+  },
+  "areas": {
+    "phu-1": {
+      "rect": [
+        2,
+        1,
+        3,
+        2
+      ]
+    },
+    "phu-2": {
+      "rect": [
+        18,
+        1,
+        19,
+        2
+      ]
+    },
+    "phu-3": {
+      "rect": [
+        17,
+        6,
+        18,
+        7
+      ]
+    },
+    "den-1": {
+      "rect": [
+        7,
+        2,
+        9,
+        4
+      ]
+    },
+    "den-4": {
+      "rect": [
+        14,
+        4,
+        16,
+        6
+      ]
+    }
+  },
+  "turnLimit": 10,
+  "startingSupply": 45,
+  "startingMorale": 55,
+  "player": [
+    {
+      "id": "tran-khat-chan",
+      "unitId": "tran-khat-chan",
+      "at": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "ha-duc-lan",
+      "unitId": "ha-duc-lan",
+      "at": [
+        2,
+        6
+      ],
+      "tag": "mat-su"
+    },
+    {
+      "id": "luong-nguyen-buu",
+      "unitId": "luong-nguyen-buu",
+      "at": [
+        4,
+        7
+      ],
+      "tag": "mat-su"
+    },
+    {
+      "id": "pham-to-thu",
+      "unitId": "pham-to-thu",
+      "at": [
+        2,
+        8
+      ],
+      "tag": "mat-su"
+    },
+    {
+      "id": "pham-nguu-tat",
+      "unitId": "pham-nguu-tat",
+      "at": [
+        4,
+        8
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "gac-1",
+      "unitId": "linh-tuan-phong",
+      "at": [
+        8,
+        3
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "gac-2",
+      "unitId": "linh-tuan-phong",
+      "at": [
+        13,
+        2
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "gac-3",
+      "unitId": "linh-tuan-phong",
+      "at": [
+        9,
+        6
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "gac-4",
+      "unitId": "linh-tuan-phong",
+      "at": [
+        15,
+        5
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "cung-1",
+      "unitId": "cung-tuan-phong",
+      "at": [
+        11,
+        1
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "cung-2",
+      "unitId": "cung-tuan-phong",
+      "at": [
+        12,
+        8
+      ],
+      "behavior": "hold"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "bao-den-1",
+      "trigger": {
+        "reached": "den-1"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Lính gác hô hoán: có kẻ lạ đi đêm!"
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "gac-1",
+            "gac-2",
+            "gac-3",
+            "gac-4",
+            "cung-1",
+            "cung-2"
+          ],
+          "behavior": "charge"
+        },
+        {
+          "type": "counter",
+          "name": "bao-dong",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "bao-den-4",
+      "trigger": {
+        "reached": "den-4"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Lính gác hô hoán: có kẻ lạ đi đêm!"
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "gac-1",
+            "gac-2",
+            "gac-3",
+            "gac-4",
+            "cung-1",
+            "cung-2"
+          ],
+          "behavior": "charge"
+        },
+        {
+          "type": "counter",
+          "name": "bao-dong",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "doi-gac",
+      "trigger": {
+        "turn": 3,
+        "phase": "player"
+      },
+      "effects": [
+        {
+          "type": "remove",
+          "units": [
+            "gac-2",
+            "gac-3"
+          ],
+          "text": "Giờ đổi gác: hai chốt bỏ trống trong chốc lát."
+        }
+      ]
+    },
+    {
+      "id": "gac-lai",
+      "trigger": {
+        "turn": 5,
+        "phase": "player"
+      },
+      "effects": [
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "gac-5",
+              "unitId": "linh-tuan-phong",
+              "at": [
+                13,
+                2
+              ],
+              "behavior": "hold"
+            },
+            {
+              "id": "gac-6",
+              "unitId": "linh-tuan-phong",
+              "at": [
+                9,
+                6
+              ],
+              "behavior": "hold"
+            }
+          ]
+        },
+        {
+          "type": "notice",
+          "text": "Lính gác mới đã tới chốt."
+        }
+      ]
+    },
+    {
+      "id": "vien",
+      "trigger": {
+        "counter": "bao-dong",
+        "atLeast": 1
+      },
+      "effects": [
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "ky-1",
+              "unitId": "ky-tuan-phong",
+              "at": [
+                10,
+                8
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "ky-2",
+              "unitId": "ky-tuan-phong",
+              "at": [
+                20,
+                3
+              ],
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "danh-sach",
+      "trigger": {
+        "counter": "collected:danh-sach",
+        "atLeast": 1
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p7-ch09-danh-sach"
+        }
+      ]
+    }
+  ],
+  "vision": 3,
+  "items": [
+    {
+      "id": "danh-sach",
+      "tag": "danh-sach",
+      "name": "Danh Sách Thanh Trừng (hư cấu)",
+      "at": [
+        11,
+        2
+      ]
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Ba mật sứ (Hà Đức Lân, Lương Nguyên Bưu, Phạm Tổ Thu) mỗi người tới một phủ",
+      "condition": {
+        "type": "all",
+        "of": [
+          {
+            "type": "reach-tile",
+            "unitId": "ha-duc-lan",
+            "area": "phu-1"
+          },
+          {
+            "type": "reach-tile",
+            "unitId": "luong-nguyen-buu",
+            "area": "phu-2"
+          },
+          {
+            "type": "reach-tile",
+            "unitId": "pham-to-thu",
+            "area": "phu-3"
+          }
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "danh-sach",
+        "text": "Lấy Danh Sách Thanh Trừng (hư cấu)",
+        "condition": {
+          "type": "collect",
+          "itemTag": "danh-sach",
+          "count": 1
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "lang-le",
+        "text": "Không lính gác nào phát hiện",
+        "condition": {
+          "type": "counter-at-most",
+          "counter": "bao-dong",
+          "value": 0
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không ai gục, xong trong 7 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 7
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "binh-phu": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Đêm: chỉ thấy lính gác trong 3 ô. Bước vào vùng đèn là báo động.",
+    "Chốt tây bắc và chốt đông có vùng đèn. Hai chốt giữa không có đèn nhưng lính gác đứng chặn đường; lượt 3 đổi gác, hai chốt ấy bỏ trống đến lượt 5. Ba mật sứ phải tới đúng phủ của mình."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "tran-khat-chan",
+      "ha-duc-lan",
+      "luong-nguyen-buu",
+      "pham-to-thu"
+    ]
+  },
+  "dialogues": {
+    "pre": "p7-ch09-pre",
+    "post": "p7-ch09-post"
+  }
+}
