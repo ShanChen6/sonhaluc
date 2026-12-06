@@ -418,6 +418,15 @@ export function fixedWeaponIds(def: ChapterDef): Set<string> {
   return new Set(def.player.filter((p) => p.weaponId).map((p) => p.id));
 }
 
+/**
+ * Thua khi quá giới hạn lượt: TẮT tạm (Shan 07/12/2026), bật lại khi cân bằng. `turnLimit` vẫn giữ trong file chương;
+ * nhiệm vụ tinh thông "xong trong N lượt" vẫn tính.
+ */
+const TURN_LIMIT_ENFORCED = false;
+
+/** Bỏ đoạn "trong N lượt" khỏi lời nhiệm vụ chính khi không tính giới hạn lượt. */
+const withoutLimit = (o: Objectives): Objectives => (TURN_LIMIT_ENFORCED ? o : { ...o, primary: { ...o.primary, text: o.primary.text.replace(/,? trong \d+ lượt/, "") } });
+
 export function loadChapter(id: string, opts: LoadOptions = {}): LoadedChapter {
   const { progress = emptyProgress(), difficulty = "normal" } = opts;
   const def = opts.def ?? chapterById(id);
@@ -426,7 +435,7 @@ export function loadChapter(id: string, opts: LoadOptions = {}): LoadedChapter {
     grid: gridFromRows(def.map.rows, def.map.legend),
     set: RULESET,
     victory: def.objectives.primary.condition,
-    turnLimit: def.turnLimit,
+    ...(TURN_LIMIT_ENFORCED ? { turnLimit: def.turnLimit } : {}),
     areas,
     environment: def.map.environment as TideRule | undefined,
     reinforcements: def.reinforcements.map((w) => ({ turn: w.turn, units: w.units.map((p) => instantiate(p, "enemy", areas, def.practice)) })),
@@ -469,7 +478,7 @@ export function loadChapter(id: string, opts: LoadOptions = {}): LoadedChapter {
   return {
     def,
     setup,
-    objectives: def.objectives,
+    objectives: withoutLimit(def.objectives),
     legacy,
     initial: (lootSeed?: number) => createBattle(units, { seed: def.seed, morale: def.startingMorale, playerSupply: def.startingSupply, ...(lootSeed !== undefined ? { lootSeed } : {}) }, setup),
   };

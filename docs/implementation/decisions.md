@@ -6,6 +6,7 @@ Ngày theo giờ Việt Nam (UTC+7).
 
 | Ngày | Quyết định | Chi tiết |
 | :--- | :--- | :--- |
+| 07/12/2026 | **Tạm bỏ thua do quá giới hạn lượt**; làm lại cùng phần cân bằng. Số `turnLimit` vẫn giữ trong file chương, nhiệm vụ tinh thông "xong trong N lượt" vẫn tính | `TURN_LIMIT_ENFORCED` trong `src/data/chapters.ts` |
 | 07/12/2026 | **Bản đồ lớn có khám phá**: chương thường 32×22, trận lớn 40×28; mỗi chương vẽ tay với vùng khám phá (rương, làng, lò rèn, cổng khóa cần chìa, lối bí mật) và đoạn truyện giữa trận. Mẫu: Phần 1 Ch.1 | [combat-spec.md](combat-spec.md) |
 | 07/12/2026 | **Rương chắc chắn có đồ hiếm**, xịn hơn đồ ghé được; ô có đồ ghé được **không đánh dấu** trên bản đồ | [v10/dia-hinh-va-vat-pham.md](../design/v10/dia-hinh-va-vat-pham.md) mục 2.1 |
 | 07/12/2026 | **Chở quân bằng thuyền**: sông nước chỉ thủy binh, thuyền vào được; bộ binh lên thuyền đứng kề, thuyền thả quân lên bờ; người trên thuyền làm thuyền đi chậm lại | [v10/dia-hinh-va-vat-pham.md](../design/v10/dia-hinh-va-vat-pham.md) mục 1.2 |

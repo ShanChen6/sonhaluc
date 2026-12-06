@@ -59,10 +59,19 @@ test("Ch.8 Bạch Đằng bắt đầu khi nước lên: bãi cọc là cọc �
   assert.ok(setup.environment);
 });
 
+test("giới hạn lượt đang tắt: quá lượt không thua, nhiệm vụ chính không ghi số lượt", () => {
+  const { setup, objectives } = loadChapter("p1-ch01");
+  assert.equal(setup.turnLimit, undefined);
+  assert.ok(!/trong \d+ lượt/.test(objectives.primary.text));
+});
+
 // Người chơi chỉ bấm hết lượt; AI địch phải luôn ra lệnh hợp lệ tới khi trận kết thúc.
 for (const c of CHAPTERS) for (const difficulty of ["easy", "normal", "hard"] as const) {
   test(`${c.id} (${difficulty}): AI địch luôn ra lệnh hợp lệ tới hết trận`, () => {
-    const { initial, setup } = loadChapter(c.id, { difficulty });
+    const loaded = loadChapter(c.id, { difficulty });
+    // Giới hạn lượt đang tắt trong game (chờ cân bằng): bật lại ở đây để trận đứng yên có hồi kết.
+    const setup = { ...loaded.setup, turnLimit: c.turnLimit };
+    const initial = loaded.initial;
     assert.equal(setup.difficulty, difficulty);
     let s: BattleState = initial();
     let steps = 0;
