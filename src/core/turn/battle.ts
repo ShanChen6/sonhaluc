@@ -124,11 +124,14 @@ export interface TalkDef {
   /** Cảnh chiếu khi đối thoại. */
   scene?: string;
 }
-export type Action = { kind: "wait" } | { kind: "attack"; targetId: string } | { kind: "skill"; skill: SkillAction; targetId: string };
+/** `item`: dùng đồ ở ô `index` trong túi (mất lượt). */
+export type Action = { kind: "wait" } | { kind: "attack"; targetId: string } | { kind: "skill"; skill: SkillAction; targetId: string } | { kind: "item"; index: number };
 
 export type Command =
   /** Đi tới `to` rồi làm `action`. Xem trước đường đi là việc của giao diện, chưa thành lệnh. */
   | { type: "act"; unitId: string; to: Pos; action: Action }
+  /** Đổi vũ khí đang cầm với vũ khí ở ô `index` trong túi; không mất lượt. */
+  | { type: "swap"; unitId: string; index: number }
   | { type: "end-turn" };
 
 export type BattleEvent =
@@ -149,6 +152,8 @@ export type BattleEvent =
   | { type: "fire"; unitId: string; burned: string[]; wind: Wind }
   | { type: "reinforce"; unitIds: string[] }
   | { type: "item"; unitId: string; itemId: string }
+  | { type: "use-item"; unitId: string; itemId: string; name: string; amount: number }
+  | { type: "swap"; unitId: string; weaponId: string }
   | { type: "exp"; unitId: string; amount: number; levelUps: StatGains[]; /** Có khi là EXP phụ chuyển từ quân đồng hành. */ from?: string }
   | { type: "outcome"; outcome: Outcome };
 
@@ -793,6 +798,37 @@ function awardSameTarget(setup: BattleSetup, s: BattleState, u: UnitState, targe
   if (!before.includes(u.id)) s.attackedBy[target.id] = [...before, u.id];
 }
 
+/** Kiểm tra dùng đồ trước khi đi: ô túi có đồ còn lượt dùng, và đồ có tác dụng ở trận này. */
+function checkItem(s: BattleState, u: UnitState, index: number): void {
+  const slot = u.bag?.[index];
+  if (!slot || slot.kind !== "item" || slot.uses <= 0) throw new CommandError("Ô túi không có đồ dùng");
+  const e = slot.item.effect;
+  if (e.type === "heal" && u.hp >= u.stats.hp) throw new CommandError(`${u.name} còn đầy máu`);
+  if (e.type === "supply" && s.supply[u.faction] === null) throw new CommandError("Trận này không tính Lương thảo");
+  if (e.type === "morale" && s.counters["item-morale"]) throw new CommandError("Mỗi trận chỉ khao quân một lần");
+}
+
+function applyItem(s: BattleState, u: UnitState, index: number, events: BattleEvent[]): void {
+  const slot = u.bag![index]!;
+  if (slot.kind !== "item") return;
+  const e = slot.item.effect;
+  let amount = e.value;
+  if (e.type === "heal") {
+    amount = Math.min(e.value, u.stats.hp - u.hp);
+    u.hp += amount;
+  } else if (e.type === "supply") {
+    s.supply[u.faction] = s.supply[u.faction]! + e.value;
+  } else {
+    s.morale[u.faction] = Math.min(100, s.morale[u.faction] + e.value);
+    bump(s, "item-morale");
+    events.push({ type: "morale", faction: u.faction, value: s.morale[u.faction], reason: "commandOrSupportRankUp" });
+  }
+  const uses = slot.uses - 1;
+  u.bag = uses > 0 ? u.bag!.map((b, i) => (i === index ? { ...slot, uses } : b)) : u.bag!.filter((_, i) => i !== index);
+  bump(s, `item:${slot.item.id}`);
+  events.push({ type: "use-item", unitId: u.id, itemId: slot.item.id, name: slot.item.name, amount });
+}
+
 /** Áp một lệnh. Lệnh sai luật ném `CommandError` và không đổi trạng thái. */
 export function applyCommand(setup: BattleSetup, prev: BattleState, cmd: Command): { state: BattleState; events: BattleEvent[] } {
   if (prev.outcome !== "ongoing") throw new CommandError("Trận đã kết thúc");
@@ -808,6 +844,15 @@ export function applyCommand(setup: BattleSetup, prev: BattleState, cmd: Command
       s.turn += 1;
       startTurn(setup, s, "player", events);
     }
+  } else if (cmd.type === "swap") {
+    const u = unitById(s, cmd.unitId);
+    if (u.hp <= 0 || u.gone || u.faction !== s.phase || u.acted) throw new CommandError(`${u.name} không đổi vũ khí được lúc này`);
+    const slot = u.bag?.[cmd.index];
+    if (!slot || slot.kind !== "weapon") throw new CommandError("Ô túi không có vũ khí");
+    u.bag = u.bag!.map((b, i) => (i === cmd.index ? { kind: "weapon" as const, weapon: u.weapon, durability: u.durability } : b));
+    u.weapon = slot.weapon;
+    u.durability = slot.durability;
+    events.push({ type: "swap", unitId: u.id, weaponId: slot.weapon.id });
   } else {
     const u = unitById(s, cmd.unitId);
     if (u.hp <= 0) throw new CommandError(`${u.name} đã gục`);
@@ -830,6 +875,7 @@ export function applyCommand(setup: BattleSetup, prev: BattleState, cmd: Command
     }
     const skillTarget = cmd.action.kind === "skill" ? unitById(s, cmd.action.targetId) : undefined;
     if (cmd.action.kind === "skill") checkSkill(setup, s, u, cmd.to, cmd.action.skill, skillTarget!);
+    if (cmd.action.kind === "item") checkItem(s, u, cmd.action.index);
 
     if (path.length > 1) events.push({ type: "move", unitId: u.id, path });
     u.pos = [cmd.to[0], cmd.to[1]];
@@ -863,6 +909,7 @@ export function applyCommand(setup: BattleSetup, prev: BattleState, cmd: Command
     }
 
     if (cmd.action.kind === "skill") runSkill(setup, s, u, cmd.action.skill, skillTarget!, events);
+    if (cmd.action.kind === "item") applyItem(s, u, cmd.action.index, events);
 
     if (target) {
       const rng = createRng(s.rngState);

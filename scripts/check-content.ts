@@ -244,6 +244,15 @@ for (const f of under("chapters")) {
   if (c) checkChapter(f, c);
 }
 
+// Đồ dùng và cửa hàng: mặt hàng phải là vũ khí, đồ dùng, vật phẩm thăng cấp hoặc vật liệu rèn.
+const itemIds = new Set(((parsed.get(path.join(ROOT, "items/items.json")) as { items?: { id: string }[] })?.items ?? []).map((i) => i.id));
+const promotionIds = new Set(["binh-phu", "chien-ma-lenh", "an-trien"]);
+for (const r of (parsed.get(path.join(ROOT, "shop/shop.json")) as { stock?: { id: string; price: number; parts?: [number, number] }[] })?.stock ?? []) {
+  if (!weaponIds.has(r.id) && !itemIds.has(r.id) && !promotionIds.has(r.id) && r.id !== "vat-lieu-ren") errors.push(`shop/shop.json: không có mặt hàng ${r.id} (Thiên Mệnh Ấn chỉ nhận từ nhiệm vụ)`);
+  if (!(r.price > 0)) errors.push(`shop/shop.json: ${r.id}: giá phải dương`);
+  if (r.parts && !(1 <= r.parts[0] && r.parts[0] <= r.parts[1] && r.parts[1] <= 10)) errors.push(`shop/shop.json: ${r.id}: khoảng phần sai`);
+}
+
 try {
   for (const [out, text] of buildAll()) {
     if (!existsSync(out) || readFileSync(out, "utf8") !== text) errors.push(`${out}: chưa khớp với kịch bản Markdown, chạy pnpm story:build`);

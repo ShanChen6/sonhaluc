@@ -1,0 +1,93 @@
+{
+  "$comment": "Hàng cửa hàng ở màn chuẩn bị (npc-cua-hang-thao-luyen.md mục 2.2). `parts`: bán từ phần nào tới phần nào (đúng thời: hỏa khí từ Phần 7, hỏa hổ Phần 10). `fromHalf`: chỉ bán từ nửa sau phần. `vat-lieu-ren` là một vật liệu rèn. Giá tính bằng quan, số tạm.",
+  "stock": [
+    {
+      "id": "kiem-sat",
+      "price": 400
+    },
+    {
+      "id": "giao-sat",
+      "price": 400
+    },
+    {
+      "id": "giao-ky",
+      "price": 500
+    },
+    {
+      "id": "dao-phu",
+      "price": 500
+    },
+    {
+      "id": "cung-go",
+      "price": 400
+    },
+    {
+      "id": "no-cung",
+      "price": 600
+    },
+    {
+      "id": "quat-lenh",
+      "price": 300
+    },
+    {
+      "id": "dai-dao",
+      "price": 900,
+      "fromHalf": true
+    },
+    {
+      "id": "hoa-sung",
+      "price": 1200,
+      "parts": [
+        7,
+        10
+      ]
+    },
+    {
+      "id": "hoa-ho",
+      "price": 1500,
+      "parts": [
+        10,
+        10
+      ]
+    },
+    {
+      "id": "thuoc-tri-thuong",
+      "price": 300
+    },
+    {
+      "id": "thuoc-nam",
+      "price": 700,
+      "parts": [
+        7,
+        10
+      ]
+    },
+    {
+      "id": "luong-kho",
+      "price": 200
+    },
+    {
+      "id": "ruou-khao-quan",
+      "price": 400
+    },
+    {
+      "id": "vat-lieu-ren",
+      "price": 250
+    },
+    {
+      "id": "binh-phu",
+      "price": 3000,
+      "fromHalf": true
+    },
+    {
+      "id": "chien-ma-lenh",
+      "price": 3000,
+      "fromHalf": true
+    },
+    {
+      "id": "an-trien",
+      "price": 3000,
+      "fromHalf": true
+    }
+  ]
+}

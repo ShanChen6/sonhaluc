@@ -71,3 +71,17 @@ test("tiến trình mỗi phần độc lập", () => {
   assert.equal(campaignOf(s, 3).inventory.materials, 0);
   assert.deepEqual(parseSave(JSON.stringify(s)), s);
 });
+
+test("parseSave giữ tiền, đồ dùng trong kho và túi đồ nhân vật", () => {
+  const raw = {
+    version: 5,
+    playerName: "Minh",
+    cleared: {},
+    difficulty: {},
+    campaigns: { "1": { roster: { "ngo-quyen": { unitId: "ngo-quyen", level: 2, exp: 0, stats: {}, bag: [{ itemId: "thuoc-tri-thuong", uses: 2 }] } }, supports: {}, inventory: { convoy: [], materials: 0, money: 700, goods: [{ itemId: "luong-kho", uses: 1 }] } } },
+  };
+  const s = parseSave(JSON.stringify(raw))!;
+  assert.equal(s.campaigns["1"]!.inventory.money, 700);
+  assert.deepEqual(s.campaigns["1"]!.inventory.goods, [{ itemId: "luong-kho", uses: 1 }]);
+  assert.deepEqual(s.campaigns["1"]!.roster["ngo-quyen"]!.bag, [{ itemId: "thuoc-tri-thuong", uses: 2 }]);
+});

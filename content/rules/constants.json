@@ -95,6 +95,10 @@
     "expMin": 1,
     "expMax": 100,
     "repairCost": 1,
+    "moneyChapterClear": 300,
+    "moneyObjective": 100,
+    "bagSize": 5,
+    "sellPercent": 50,
     "legacyExpPerSeal": 10,
     "legacyExpMax": 30,
     "legacyStat": 1

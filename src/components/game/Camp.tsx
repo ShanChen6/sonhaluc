@@ -67,6 +67,19 @@ export interface RosterRow {
   promoteTo: { classId: string; label: string }[];
   canRepair: boolean;
   equipOptions: { index: number; label: string }[];
+  /** Túi đồ (ngoài vũ khí đang cầm). `canEquip`: vũ khí cầm được. */
+  bag: { index: number; label: string; canEquip: boolean }[];
+  bagSize: number;
+  /** Món trong kho chung cho vào túi được. */
+  takeOptions: { key: string; label: string }[];
+}
+
+/** Một mặt hàng ở cửa hàng hoặc một món bán lại được. */
+export interface ShopRow {
+  key: string;
+  label: string;
+  price: number;
+  canBuy?: boolean;
 }
 
 export interface SlotRow {
@@ -149,6 +162,15 @@ export function Prep({
   onRepair,
   onEquip,
   onDeploy,
+  money,
+  goods,
+  shop,
+  sellables,
+  onBuy,
+  onSell,
+  onToBag,
+  onToConvoy,
+  onEquipBag,
   expHeir,
   heirOptions,
   onExpHeir,
@@ -176,6 +198,18 @@ export function Prep({
   onRepair: (unitId: string) => void;
   onEquip: (unitId: string, index: number) => void;
   onDeploy: (slotId: string, unitId: string) => void;
+  /** Tiền (quan). */
+  money: number;
+  /** Đồ dùng trong kho chung, đã kèm số lần dùng. */
+  goods: string[];
+  shop: ShopRow[];
+  sellables: ShopRow[];
+  onBuy: (key: string) => void;
+  onSell: (key: string) => void;
+  /** `key` của món trong kho: "convoy:<index>" hoặc "goods:<index>". */
+  onToBag: (unitId: string, key: string) => void;
+  onToConvoy: (unitId: string, index: number) => void;
+  onEquipBag: (unitId: string, index: number) => void;
   onStart: () => void;
   onBack: () => void;
 }) {
@@ -216,9 +250,10 @@ export function Prep({
           Đội hình
         </h2>
         <p className="text-sm text-dam" data-testid="inventory">
-          Vật liệu rèn: {materials}
+          Tiền: {money} quan · Vật liệu rèn: {materials}
           {items.length > 0 ? ` · Vật phẩm: ${items.join(", ")}` : ""}
           {convoy.length > 0 ? ` · Kho: ${convoy.join(", ")}` : " · Kho trống"}
+          {goods.length > 0 ? ` · Đồ dùng: ${goods.join(", ")}` : ""}
         </p>
         <ul className="flex flex-col gap-2">
           {roster.map((u) => (
@@ -235,6 +270,26 @@ export function Prep({
                 {u.durability === 0 && <span className="text-son"> (gãy)</span>}
                 {u.fixedWeapon && <span className="text-dam"> · chương cấp sẵn</span>}
               </span>
+              <span className="text-sm" data-testid={`bag-${u.id}`}>
+                Túi ({u.bag.length + 1}/{u.bagSize}): {u.bag.length === 0 ? "trống" : ""}
+              </span>
+              {u.bag.length > 0 && (
+                <ul className="flex flex-col gap-1 text-sm">
+                  {u.bag.map((b) => (
+                    <li key={b.index} className="flex flex-wrap items-center gap-2">
+                      <span>{b.label}</span>
+                      {b.canEquip && !u.fixedWeapon && (
+                        <button className="btn-ghost" onClick={() => onEquipBag(u.id, b.index)}>
+                          Cầm
+                        </button>
+                      )}
+                      <button className="btn-ghost" onClick={() => onToConvoy(u.id, b.index)}>
+                        Cất vào kho
+                      </button>
+                    </li>
+                  ))}
+                </ul>
+              )}
               <span className="flex flex-wrap gap-2">
                 {u.promoteTo.map((p) => (
                   <button key={p.classId} className="btn" onClick={() => onPromote(u.id, p.classId)}>
@@ -245,6 +300,21 @@ export function Prep({
                   <button className="btn-ghost" onClick={() => onRepair(u.id)}>
                     Sửa vũ khí ({repairCost} vật liệu)
                   </button>
+                )}
+                {u.takeOptions.length > 0 && u.bag.length + 1 < u.bagSize && (
+                  <select
+                    aria-label={`Cho vào túi ${u.name}`}
+                    className="min-h-11 rounded border border-dam/50 bg-white/60 px-2"
+                    value=""
+                    onChange={(e) => e.target.value !== "" && onToBag(u.id, e.target.value)}
+                  >
+                    <option value="">Cho vào túi…</option>
+                    {u.takeOptions.map((o) => (
+                      <option key={o.key} value={o.key}>
+                        {o.label}
+                      </option>
+                    ))}
+                  </select>
                 )}
                 {u.equipOptions.length > 0 && (
                   <select
@@ -265,6 +335,35 @@ export function Prep({
             </li>
           ))}
         </ul>
+      </section>
+
+      <section aria-labelledby="cua-hang" className="flex flex-col gap-2" data-testid="shop">
+        <h2 id="cua-hang" className="text-xl font-semibold">
+          Cửa hàng
+        </h2>
+        <p className="text-sm text-dam">Có {money} quan. Đồ mua vào kho chung; cho vào túi từng người ở mục Đội hình. Bán lại được một nửa giá (theo phần còn lại).</p>
+        <ul className="grid gap-2 sm:grid-cols-2">
+          {shop.map((r) => (
+            <li key={r.key} className="flex items-center justify-between gap-2 rounded border border-dam/30 p-2 text-sm">
+              <span>
+                {r.label} <span className="text-dam">· {r.price} quan</span>
+              </span>
+              <button className="btn-ghost" disabled={!r.canBuy} onClick={() => onBuy(r.key)} aria-label={`Mua ${r.label}`}>
+                Mua
+              </button>
+            </li>
+          ))}
+        </ul>
+        {sellables.length > 0 && (
+          <select aria-label="Bán lại" className="min-h-11 rounded border border-dam/50 bg-white/60 px-2" value="" onChange={(e) => e.target.value !== "" && onSell(e.target.value)}>
+            <option value="">Bán lại…</option>
+            {sellables.map((r) => (
+              <option key={r.key} value={r.key}>
+                {r.label} · {r.price} quan
+              </option>
+            ))}
+          </select>
+        )}
       </section>
       {heirOptions.length > 0 && (
         <section aria-labelledby="exp-phu" className="flex flex-col gap-2">
@@ -347,7 +446,7 @@ export function Report({
       {(report.rewards.materials || report.rewards.weapons?.length || Object.keys(report.rewards.items ?? {}).length) ? (
         <p className="rounded border border-dam/30 p-3 text-sm" data-testid="rewards">
           Phần thưởng:{" "}
-          {[report.rewards.materials ? `${report.rewards.materials} vật liệu rèn` : null, ...(report.rewards.weapons ?? []).map(weaponName), ...Object.entries(report.rewards.items ?? {}).map(([k, n]) => `${PROMOTION_ITEMS[k as PromotionItem] ?? k} ×${n}`)].filter(Boolean).join(", ")}
+          {[report.rewards.money ? `${report.rewards.money} quan` : null, report.rewards.materials ? `${report.rewards.materials} vật liệu rèn` : null, ...(report.rewards.weapons ?? []).map(weaponName), ...Object.entries(report.rewards.items ?? {}).map(([k, n]) => `${PROMOTION_ITEMS[k as PromotionItem] ?? k} ×${n}`)].filter(Boolean).join(", ")}
         </p>
       ) : null}
       {newPage && (

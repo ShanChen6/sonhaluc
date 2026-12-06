@@ -346,3 +346,20 @@ test("NPC tự hành: kết thúc lượt thì voi đồng minh tự đi rồi m
   await page.getByRole("button", { name: /Vẫn kết thúc/ }).click();
   await expect(page.getByTestId("log")).toContainText("Lượt 1 · Phe địch", { timeout: 15000 });
 });
+
+test("cửa hàng: mua thuốc trị thương rồi cho vào túi Ngô Quyền", async ({ page }) => {
+  const save = { version: 5, playerName: "Minh", cleared: { "p1-ch01": { bestTurns: 9, achieved: ["main"] } }, difficulty: { "1": "normal" }, campaigns: { "1": { roster: {}, supports: {}, inventory: { convoy: [], materials: 0, money: 500 } } } };
+  await page.addInitScript((s) => window.localStorage.setItem("sonhaluc.save", s), JSON.stringify(save));
+  await page.goto("/game");
+  await page.getByRole("button", { name: "Tiếp tục (Minh)" }).click();
+  await page.getByRole("button", { name: /Chương 2:/ }).click();
+  await page.getByRole("button", { name: "Bỏ qua" }).click();
+  await expect(page.getByTestId("inventory")).toContainText("Tiền: 500 quan");
+  await page.getByRole("button", { name: "Mua Thuốc trị thương" }).click();
+  await expect(page.getByTestId("inventory")).toContainText("Tiền: 200 quan");
+  await expect(page.getByRole("button", { name: "Mua Thuốc trị thương" })).toBeDisabled();
+  const nq = page.getByTestId("unit-ngo-quyen");
+  await nq.getByRole("combobox", { name: /Cho vào túi/ }).selectOption({ label: "Thuốc trị thương (3/3)" });
+  await expect(nq).toContainText("Túi (2/5)");
+  await expect(nq).toContainText("Thuốc trị thương (3/3)");
+});

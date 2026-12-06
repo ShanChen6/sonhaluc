@@ -9,7 +9,7 @@
 - **Khu thao luyện: đồng ý.**
 - Các câu ★ khác Shan không phản đối, theo phương án đề xuất: khách mời có tên là NPC; NPC gục không tính vào "Không ai gục"; tiền tên **quan**; Binh Phù, Chiến Mã Lệnh, Ấn Triện mua được từ nửa sau phần, **Thiên Mệnh Ấn chỉ từ nhiệm vụ**; bảng đồ chung (chưa làm đồ đặc trưng từng phần); thao luyện không giới hạn, thưởng tiền giảm dần; chỉ nhân vật chủ chốt vào thao luyện; chương ít nhân vật chủ chốt giữ nguyên.
 
-**Đã làm trong code:** NPC (mục 1): quân không tên là NPC, cờ `auto` cho NPC tự hành. Dùng thử ở Phần 3 Ch.6 (phục binh Đá Lăn), Phần 3 Ch.8 (quân ta tới cứu), Phần 10 Ch.12 (hai voi). Cửa hàng, túi đồ, thao luyện: đang làm.
+**Đã làm trong code:** NPC (mục 1): quân không tên là NPC, cờ `auto` cho NPC tự hành. Dùng thử ở Phần 3 Ch.6 (phục binh Đá Lăn), Phần 3 Ch.8 (quân ta tới cứu), Phần 10 Ch.12 (hai voi). Cửa hàng, túi đồ, đồ dùng (mục 2): tiền quan (thắng chương 300, mỗi nhiệm vụ phụ +100, số tạm), hàng ở `content/shop/shop.json`, đồ dùng ở `content/items/items.json`, túi 5 ô, lệnh Đổi vũ khí / Dùng đồ trong trận. Thao luyện: đang làm.
 
 ## 0. Hiện trạng trong code
 

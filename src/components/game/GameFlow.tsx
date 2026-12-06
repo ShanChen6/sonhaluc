@@ -18,6 +18,7 @@ import {
   repair,
   settleVictory,
   type ConversationRef,
+  isWeaponEntry,
   type Progress,
   type RosterEntry,
   type VictoryReport,
@@ -25,7 +26,8 @@ import {
 import { PROMOTION_ITEMS, promotedStats, promotionTargets } from "@/core/progress/classes";
 import type { Difficulty } from "@/core/types";
 import { benchFor, canStandAt, chapterLabel, chaptersOf, chapterUnlocked, CHAPTERS, classById, classIdOf, partInfo, PARTS, partSealed, partUnlocked, sealsBesides, fixedWeaponIds, isKeyDef, LIBRARY, loadChapter, openSlots, placementUnitId, rewardsFor, sceneById, sceneIds, supportPair, SUPPORTS, unitDef } from "@/data/chapters";
-import { RULESET, weapon } from "@/data/rules";
+import { goodsName, item, RULESET, shopFor, STOCK, weapon } from "@/data/rules";
+import { buy, equipFromBag, sell, toBag, toConvoy } from "@/core/progress/shop";
 import type { StoryScene } from "@/data/schema";
 import { campaignOf, clearSave, cleanName, loadSave, NAME_MAX, newSave, recordClear, withCampaign, writeSave, type SaveData } from "@/lib/save";
 
@@ -197,8 +199,36 @@ export default function GameFlow() {
                 .map((it, index) => ({ it, index }))
                 .filter(({ it }) => cls?.weaponTypes.includes(weapon(it.weaponId).type) ?? false)
                 .map(({ it, index }) => ({ index, label: `${weapon(it.weaponId).name} (bền ${it.durability}/${weapon(it.weaponId).durability})` })),
+          bag: (progress.roster[u.id]?.bag ?? []).map((b, index) =>
+            isWeaponEntry(b)
+              ? { index, label: `${weapon(b.weaponId).name} (bền ${b.durability}/${weapon(b.weaponId).durability})`, canEquip: cls?.weaponTypes.includes(weapon(b.weaponId).type) ?? false }
+              : { index, label: `${item(b.itemId).name} (${b.uses}/${item(b.itemId).uses})`, canEquip: false },
+          ),
+          bagSize: RULESET.rules.progress.bagSize,
+          takeOptions: [
+            ...(isFixed
+              ? []
+              : progress.inventory.convoy
+                  .map((it, index) => ({ it, index }))
+                  .filter(({ it }) => cls?.weaponTypes.includes(weapon(it.weaponId).type) ?? false)
+                  .map(({ it, index }) => ({ key: `convoy:${index}`, label: `${weapon(it.weaponId).name} (bền ${it.durability})` }))),
+            ...(progress.inventory.goods ?? []).map((g, index) => ({ key: `goods:${index}`, label: `${item(g.itemId).name} (${g.uses}/${item(g.itemId).uses})` })),
+          ],
         };
       });
+      const stock = shopFor(def.part, def.number, chaptersOf(def.part).filter((c) => !c.side).length);
+      const money = progress.inventory.money ?? 0;
+      const priceOf = (id: string) => STOCK.find((r) => r.id === id)?.price ?? 0;
+      const sellPercent = RULESET.rules.progress.sellPercent;
+      const sellValue = (price: number, left: number, full: number) => (full > 0 ? Math.floor((Math.floor((price * Math.min(left, full)) / full) * sellPercent) / 100) : 0);
+      const sellables = [
+        ...progress.inventory.convoy.map((it, index) => ({ key: `convoy:${index}`, label: `${weapon(it.weaponId).name} (bền ${it.durability})`, price: sellValue(priceOf(it.weaponId), it.durability, weapon(it.weaponId).durability) })),
+        ...(progress.inventory.goods ?? []).map((g, index) => ({ key: `goods:${index}`, label: `${item(g.itemId).name} (${g.uses}/${item(g.itemId).uses})`, price: sellValue(priceOf(g.itemId), g.uses, item(g.itemId).uses) })),
+      ].filter((r) => r.price > 0);
+      const splitKey = (key: string) => {
+        const [from, i] = key.split(":");
+        return { from: from as "convoy" | "goods", index: Number(i) };
+      };
       const bench = benchFor(def, progress);
       const slots: SlotRow[] = openSlots(def).map((slot) => {
         const current = deploy[slot.id] ?? slot.id;
@@ -254,6 +284,28 @@ export default function GameFlow() {
             const pr = withEntry(progress, id);
             setProgress(equip(pr, id, index, pr.roster[id]!.weapon!));
           }}
+          money={money}
+          goods={(progress.inventory.goods ?? []).map((g) => `${item(g.itemId).name} (${g.uses})`)}
+          shop={stock.map((e) => ({ key: e.id, label: goodsName(e.id), price: e.price, canBuy: money >= e.price }))}
+          sellables={sellables}
+          onBuy={(id) => {
+            const e = stock.find((x) => x.id === id);
+            if (!e) return;
+            setProgress(buy(progress, e, e.kind === "weapon" ? { durability: weapon(id).durability } : e.kind === "item" ? { uses: item(id).uses } : {}));
+          }}
+          onSell={(key) => {
+            const { from, index } = splitKey(key);
+            const it = from === "convoy" ? progress.inventory.convoy[index] : progress.inventory.goods?.[index];
+            if (!it) return;
+            const [id, full] = "weaponId" in it ? [it.weaponId, weapon(it.weaponId).durability] : [it.itemId, item(it.itemId).uses];
+            setProgress(sell(progress, from, index, priceOf(id), sellPercent, full));
+          }}
+          onToBag={(id, key) => {
+            const { from, index } = splitKey(key);
+            setProgress(toBag(withEntry(progress, id), id, from, index, RULESET.rules.progress.bagSize));
+          }}
+          onToConvoy={(id, index) => setProgress(toConvoy(progress, id, index))}
+          onEquipBag={(id, index) => setProgress(equipFromBag(withEntry(progress, id), id, index))}
           onDeploy={(slotId, unitId) => setDeploy((d) => (unitId === slotId ? Object.fromEntries(Object.entries(d).filter(([k]) => k !== slotId)) : { ...d, [slotId]: unitId }))}
           onStart={() => {
             setExpHeir(heir);

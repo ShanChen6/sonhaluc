@@ -2,7 +2,7 @@
 // Đơn vị gục trong trận vẫn quay lại ở chương sau (Shan chốt 05/12/2026; permadeath để M6).
 
 import type { BattleSetup, BattleState } from "../turn/battle";
-import type { Rules, Stats, SupportRank, UnitState, WeaponDef } from "../types";
+import type { BagSlot, ItemDef, Rules, Stats, SupportRank, UnitState, WeaponDef } from "../types";
 import { gainExp, withExpBonus, type StatGains } from "./exp";
 import { nextRankReady, type SupportLink } from "./support";
 import { createRng } from "../rng";
@@ -11,6 +11,16 @@ export interface WeaponItem {
   weaponId: string;
   durability: number;
 }
+
+/** Đồ dùng trong kho hoặc túi: id đồ và số lần dùng còn lại. */
+export interface GoodsItem {
+  itemId: string;
+  uses: number;
+}
+
+/** Một ô túi đồ đã lưu: vũ khí dự phòng hoặc đồ dùng. */
+export type BagEntry = WeaponItem | GoodsItem;
+export const isWeaponEntry = (b: BagEntry): b is WeaponItem => "weaponId" in b;
 
 export interface RosterEntry {
   /** id UnitDef, để đưa đơn vị vào chương khác (chọn quân). */
@@ -24,6 +34,8 @@ export interface RosterEntry {
   weapon?: WeaponItem;
   /** Đã nhận Di sản nhân vật trong phần này (chỉ cộng một lần). */
   legacy?: boolean;
+  /** Túi đồ ngoài vũ khí đang cầm (tối đa `bagSize - 1` ô). */
+  bag?: BagEntry[];
 }
 
 export interface Inventory {
@@ -33,9 +45,14 @@ export interface Inventory {
   materials: number;
   /** Vật phẩm thăng cấp theo id (Binh Phù…). */
   items?: Record<string, number>;
+  /** Tiền (quan). */
+  money?: number;
+  /** Đồ dùng trong kho chung (thuốc, lương khô…). */
+  goods?: GoodsItem[];
 }
 
 export interface Reward {
+  money?: number;
   materials?: number;
   weapons?: string[];
   items?: Record<string, number>;
@@ -60,7 +77,13 @@ export const emptyProgress = (): Progress => ({ roster: {}, supports: {}, invent
  * Áp cấp, EXP, chỉ số và vũ khí đã lưu lên đơn vị phe ta; vào trận với HP đầy.
  * `fixedWeapon`: id đơn vị mà chương cấp sẵn phương tiện/vũ khí (ví dụ thuyền ở Bạch Đằng), giữ nguyên vũ khí chương.
  */
-export function applyRoster(units: UnitState[], roster: Progress["roster"], weaponOf: (id: string) => WeaponDef, fixedWeapon: ReadonlySet<string> = new Set()): UnitState[] {
+export function applyRoster(
+  units: UnitState[],
+  roster: Progress["roster"],
+  weaponOf: (id: string) => WeaponDef,
+  fixedWeapon: ReadonlySet<string> = new Set(),
+  itemOf?: (id: string) => ItemDef,
+): UnitState[] {
   return units.map((u) => {
     // NPC (`transient`) không dùng đội hình: bỏ qua cả mục cũ còn trong bản lưu trước khi có hệ NPC.
     const r = u.faction === "player" && !u.transient ? roster[u.id] : undefined;
@@ -70,6 +93,7 @@ export function applyRoster(units: UnitState[], roster: Progress["roster"], weap
       out.weapon = weaponOf(r.weapon.weaponId);
       out.durability = r.weapon.durability;
     }
+    if (r.bag?.length && itemOf) out.bag = r.bag.map((b): BagSlot => (isWeaponEntry(b) ? { kind: "weapon", weapon: weaponOf(b.weaponId), durability: b.durability } : { kind: "item", item: itemOf(b.itemId), uses: b.uses }));
     return out;
   });
 }
@@ -131,6 +155,7 @@ export function settleVictory(
       exp: r.unit.exp ?? 0,
       stats: { ...r.unit.stats },
       weapon: keepWeapon ? prev?.weapon : { weaponId: u.weapon.id, durability: u.durability },
+      ...(u.bag ? { bag: bagEntries(u.bag) } : prev?.bag ? { bag: prev.bag } : {}),
       ...(prev?.legacy || opts.legacy?.has(u.id) ? { legacy: true } : {}),
     };
     units.push({ unitId: u.id, name: u.name, levelBefore: start?.level ?? 1, level: r.unit.level ?? 1, exp: r.unit.exp ?? 0, clearExp, levelUps: r.levelUps });
@@ -143,9 +168,11 @@ export function settleVictory(
     supports[l.id] = { ...prev, points: prev.points + gained };
     supportGains.push({ pairId: l.id, points: gained, total: prev.points + gained });
   }
-  const inventory: Inventory = { convoy: [...progress.inventory.convoy], materials: progress.inventory.materials, items: { ...progress.inventory.items } };
-  const gained: Reward = { materials: 0, weapons: [], items: {} };
+  const inventory: Inventory = { ...progress.inventory, convoy: [...progress.inventory.convoy], items: { ...progress.inventory.items } };
+  const gained: Reward = { money: 0, materials: 0, weapons: [], items: {} };
   for (const rw of opts.rewards ?? []) {
+    inventory.money = (inventory.money ?? 0) + (rw.money ?? 0);
+    gained.money! += rw.money ?? 0;
     inventory.materials += rw.materials ?? 0;
     gained.materials! += rw.materials ?? 0;
     for (const [k, n] of Object.entries(rw.items ?? {})) {
@@ -161,6 +188,10 @@ export function settleVictory(
   if (!Object.keys(inventory.items!).length) delete inventory.items;
   return { progress: { roster, supports, inventory }, units, supportGains, rewards: gained };
 }
+
+/** Túi đồ trong trận → dạng lưu (bỏ món đã dùng hết). */
+export const bagEntries = (bag: readonly BagSlot[]): BagEntry[] =>
+  bag.flatMap((b): BagEntry[] => (b.kind === "weapon" ? [{ weaponId: b.weapon.id, durability: b.durability }] : b.uses > 0 ? [{ itemId: b.item.id, uses: b.uses }] : []));
 
 /** Cầm vũ khí số `index` trong kho; vũ khí đang cầm (nếu có) cất vào kho. */
 export function equip(progress: Progress, unitId: string, index: number, current: WeaponItem): Progress {

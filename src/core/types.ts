@@ -95,6 +95,8 @@ export interface UnitState {
   passive?: boolean;
   /** Không ghi vào đội hình sau trận, không giữ EXP (NPC: quân không tên, khách mời, dân thường, công trình). */
   transient?: boolean;
+  /** Túi đồ (chỉ nhân vật chủ chốt): vũ khí dự phòng và đồ dùng, ngoài vũ khí đang cầm. */
+  bag?: BagSlot[];
   /** NPC tự hành phe ta (viện binh đồng minh): máy đi sau khi người chơi kết thúc lượt, người chơi không ra lệnh. */
   auto?: boolean;
   /** Về 0 HP thì rút khỏi trận hoặc bị bắt sống thay vì gục. */
@@ -154,6 +156,13 @@ export interface Rules {
     expMax: number;
     /** Vật liệu rèn để sửa một vũ khí về Độ bền tối đa. */
     repairCost: number;
+    /** Tiền (quan) thưởng khi thắng chương và mỗi nhiệm vụ không phải nhiệm vụ chính đạt được. */
+    moneyChapterClear: number;
+    moneyObjective: number;
+    /** Số ô túi đồ mỗi nhân vật chủ chốt, tính cả vũ khí đang cầm. */
+    bagSize: number;
+    /** Bán lại cho cửa hàng: phần trăm giá mua. */
+    sellPercent: number;
     /** Di sản Biên niên: % EXP cộng thêm cho mỗi Ấn Biên niên của phần khác, và mức trần. */
     legacyExpPerSeal: number;
     legacyExpMax: number;
@@ -205,6 +214,19 @@ export type MoraleEvent =
   | "outOfSupply";
 
 /** Mọi thứ luật chơi cần đọc mà không nằm trong trạng thái trận. */
+/** Đồ dùng trong trận (content/items/items.json). */
+export interface ItemDef {
+  id: string;
+  name: string;
+  /** `heal`: hồi HP cho người dùng; `supply`: cộng Lương thảo phe ta; `morale`: cộng Sĩ khí phe ta (một lần mỗi trận). */
+  effect: { type: "heal" | "supply" | "morale"; value: number };
+  /** Số lần dùng của một món mới. */
+  uses: number;
+}
+
+/** Một ô trong túi đồ khi vào trận (mang đủ định nghĩa để lõi không phải tra cứu). */
+export type BagSlot = { kind: "weapon"; weapon: WeaponDef; durability: number } | { kind: "item"; item: ItemDef; uses: number };
+
 export interface RuleSet {
   rules: Rules;
   terrain: Record<string, TerrainDef>;

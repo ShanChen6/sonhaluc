@@ -40,7 +40,13 @@ function cleanProgress(raw: unknown): Progress {
   return {
     roster: progress.roster ?? {},
     supports: progress.supports ?? {},
-    inventory: { convoy: progress.inventory?.convoy ?? [], materials: progress.inventory?.materials ?? 0, ...(progress.inventory?.items ? { items: progress.inventory.items } : {}) },
+    inventory: {
+      convoy: progress.inventory?.convoy ?? [],
+      materials: progress.inventory?.materials ?? 0,
+      ...(progress.inventory?.items ? { items: progress.inventory.items } : {}),
+      ...(typeof progress.inventory?.money === "number" ? { money: progress.inventory.money } : {}),
+      ...(Array.isArray(progress.inventory?.goods) ? { goods: progress.inventory.goods } : {}),
+    },
   };
 }
 

@@ -157,6 +157,10 @@ function describe(e: BattleEvent, s: BattleState): string | null {
     }
     case "item":
       return `${name(e.unitId)} nhặt được vật phẩm`;
+    case "use-item":
+      return `${name(e.unitId)} dùng ${e.name}${e.amount ? ` (+${e.amount})` : ""}`;
+    case "swap":
+      return `${name(e.unitId)} đổi vũ khí`;
     case "exp": {
       const ups = e.levelUps.map((g) => {
         const parts = Object.entries(g).map(([k, v]) => `${STAT_LABEL[k as keyof typeof STAT_LABEL]} +${v}`);
@@ -473,6 +477,29 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
                   {SKILL_BUTTON[k].label}
                 </button>
               ))}
+            {(selected.bag ?? []).map((b, index) =>
+              b.kind === "item" ? (
+                <button
+                  key={index}
+                  className="btn-ghost"
+                  data-testid={`use-item-${index}`}
+                  onClick={() => {
+                    try {
+                      run({ type: "act", unitId: selected.id, to: cmdPos, action: { kind: "item", index } });
+                      setMode({ k: "idle" });
+                    } catch (e) {
+                      setLog((l) => [(e as Error).message, ...l].slice(0, 30));
+                    }
+                  }}
+                >
+                  Dùng {b.item.name} ({b.uses})
+                </button>
+              ) : (
+                <button key={index} className="btn-ghost" data-testid={`swap-${index}`} onClick={() => run({ type: "swap", unitId: selected.id, index })}>
+                  Cầm {b.weapon.name}
+                </button>
+              ),
+            )}
             <button
               className="btn"
               onClick={() => {

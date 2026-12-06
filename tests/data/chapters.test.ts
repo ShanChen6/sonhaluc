@@ -1,3 +1,4 @@
+import { RULESET } from "../../src/data/rules";
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { nextEnemyCommand } from "../../src/core/ai/ai";
@@ -129,8 +130,11 @@ test("vũ khí đã lưu thay vũ khí mặc định, trừ vũ khí chương c�
 
 test("rewardsFor: thưởng chương và thưởng của nhiệm vụ đã đạt", () => {
   const def = chapterById("p1-ch01");
-  assert.deepEqual(rewardsFor(def, ["main"]), [def.rewards]);
-  assert.equal(rewardsFor(def, ["main", "ruong"]).length, 2);
+  const p = RULESET.rules.progress;
+  assert.deepEqual(rewardsFor(def, ["main"]), [{ money: p.moneyChapterClear }, def.rewards]);
+  const two = rewardsFor(def, ["main", "ruong"]);
+  assert.equal(two.length, 3);
+  assert.deepEqual(two[0], { money: p.moneyChapterClear + p.moneyObjective }, "tiền thưởng thêm cho nhiệm vụ phụ");
 });
 
 test("Phần 3 Lê Hoàn: 11 chương, nhân vật chính có mặt và phải bảo vệ", () => {

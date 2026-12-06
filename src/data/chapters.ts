@@ -169,7 +169,7 @@ import classTree from "../../content/classes/tree.json";
 import type { ClassDef } from "../core/progress/classes";
 import { applyRoster, chronicleExpBonus, emptyProgress, legacyBoost, linksFor, type Progress } from "../core/progress/campaign";
 import type { Difficulty } from "../core/types";
-import { RULESET, weapon } from "./rules";
+import { item, RULESET, weapon } from "./rules";
 import { chapterSchema, classFileSchema, libraryFileSchema, storyFileSchema, supportFileSchema, unitFileSchema, type ChapterDef, type LibraryPage, type StoryScene, type SupportPairDef, type UnitDef } from "./schema";
 
 // Parse bằng Zod khi nạp: JSON nhập vào không mang kiểu tuple, và lỗi nội dung lộ ra ngay.
@@ -390,9 +390,13 @@ export function canStandAt(def: ChapterDef, slot: Placement, unitId: string): bo
 }
 
 /** Phần thưởng khi thắng: thưởng chương + thưởng các nhiệm vụ đã đạt. */
-export function rewardsFor(def: ChapterDef, achieved: readonly string[]): { materials?: number; weapons?: string[] }[] {
+export function rewardsFor(def: ChapterDef, achieved: readonly string[]): { money?: number; materials?: number; weapons?: string[] }[] {
   const objs = [def.objectives.primary, ...def.objectives.secondary, ...def.objectives.character, ...def.objectives.mastery];
-  return [...(def.rewards ? [def.rewards] : []), ...objs.filter((o) => o.reward && achieved.includes(o.id)).map((o) => o.reward!)];
+  const p = RULESET.rules.progress;
+  // Tiền: thưởng thắng chương và mỗi nhiệm vụ phụ đạt được (số tạm).
+  const extra = objs.filter((o) => o.id !== def.objectives.primary.id && achieved.includes(o.id)).length;
+  const money = p.moneyChapterClear + extra * p.moneyObjective;
+  return [...(money ? [{ money }] : []), ...(def.rewards ? [def.rewards] : []), ...objs.filter((o) => o.reward && achieved.includes(o.id)).map((o) => o.reward!)];
 }
 
 /** id đơn vị mà chương cấp sẵn vũ khí/phương tiện (đặt `weaponId` trong file chương). */
@@ -436,6 +440,7 @@ export function loadChapter(id: string, opts: LoadOptions = {}): LoadedChapter {
     progress.roster,
     weapon,
     fixedWeaponIds(def),
+    item,
   ).map((u) => {
     const uid = progress.roster[u.id]?.unitId ?? placementUnitId(def, u.id);
     if (u.transient || u.structure || progress.roster[u.id]?.legacy || !uid || !hasLegacy(uid, def.part, cleared)) return u;

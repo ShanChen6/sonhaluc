@@ -71,7 +71,7 @@ test("settleVictory: giữ Độ bền vũ khí sau trận, nhận thưởng; v�
   const rep = settleVictory(RULESET.rules, start, setup, initial, final, {
     fixedWeapon: new Set(["boat"]),
     unitIdOf: (id) => id,
-    rewards: [{ materials: 2 }, { materials: 1, weapons: ["cung-go"] }],
+    rewards: [{ materials: 2, money: 300 }, { materials: 1, weapons: ["cung-go"] }],
     weaponOf: weapon,
   });
   assert.deepEqual(rep.progress.roster.a!.weapon, { weaponId: "kiem-sat", durability: 5 });
@@ -79,5 +79,6 @@ test("settleVictory: giữ Độ bền vũ khí sau trận, nhận thưởng; v�
   assert.equal(rep.progress.roster.a!.unitId, "a");
   assert.equal(rep.progress.inventory.materials, 3);
   assert.deepEqual(rep.progress.inventory.convoy, [{ weaponId: "cung-go", durability: weapon("cung-go").durability }]);
-  assert.deepEqual(rep.rewards, { materials: 3, weapons: ["cung-go"] });
+  assert.deepEqual(rep.rewards, { money: 300, materials: 3, weapons: ["cung-go"] });
+  assert.equal(rep.progress.inventory.money, 300);
 });
