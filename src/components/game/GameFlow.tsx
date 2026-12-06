@@ -18,6 +18,7 @@ import {
   repair,
   settleVictory,
   type ConversationRef,
+  emptyProgress,
   isWeaponEntry,
   type Progress,
   type RosterEntry,
@@ -28,6 +29,7 @@ import type { Difficulty } from "@/core/types";
 import { benchFor, canStandAt, chapterLabel, chaptersOf, chapterUnlocked, CHAPTERS, classById, classIdOf, partInfo, PARTS, partSealed, partUnlocked, sealsBesides, fixedWeaponIds, isKeyDef, LIBRARY, loadChapter, openSlots, placementUnitId, rewardsFor, sceneById, sceneIds, supportPair, SUPPORTS, unitDef } from "@/data/chapters";
 import { goodsName, item, RULESET, shopFor, STOCK, weapon } from "@/data/rules";
 import { buy, equipFromBag, sell, toBag, toConvoy } from "@/core/progress/shop";
+import { parseTrainingId, recordTraining, TRAINING_TIERS, tierName, trainingDef, trainingId, trainingReward, trainingStage } from "@/data/training";
 import type { StoryScene } from "@/data/schema";
 import { campaignOf, clearSave, cleanName, loadSave, NAME_MAX, newSave, recordClear, withCampaign, writeSave, type SaveData } from "@/lib/save";
 
@@ -49,8 +51,19 @@ type Screen =
   | { k: "post"; id: string; i?: number }
   | { k: "support"; ref: ConversationRef; back: Screen };
 
-const chapter = (id: string) => CHAPTERS.find((c) => c.id === id)!;
-const shortTitle = (id: string) => `${chapterLabel(chapter(id))}: ${chapter(id).title.split(" — ")[0]}`;
+/** Chương theo id; trận thao luyện trả về bản dựng sơ bộ (tên, phần), bản đầy đủ dựng theo tiến trình ở màn chuẩn bị và lúc vào trận. */
+const chapter = (id: string) => {
+  const c = CHAPTERS.find((x) => x.id === id);
+  if (c) return c;
+  const t = parseTrainingId(id)!;
+  return trainingDef(t.part, t.tier, emptyProgress(), {});
+};
+/** Bản đầy đủ của trận thao luyện theo bản lưu (chương thường: undefined). */
+const trainingFor = (id: string, save: SaveData) => {
+  const t = parseTrainingId(id);
+  return t ? trainingDef(t.part, t.tier, campaignOf(save, t.part), save.cleared) : undefined;
+};
+const shortTitle = (id: string) => (chapter(id).training ? chapter(id).title : `${chapterLabel(chapter(id))}: ${chapter(id).title.split(" — ")[0]}`);
 
 function supportScene(ref: ConversationRef): StoryScene | undefined {
   const pair = supportPair(ref.pairId);
@@ -158,9 +171,9 @@ export default function GameFlow() {
       return <Dialogue key={scene.id} scene={scene} onDone={done} />;
     }
     case "prep": {
-      const def = chapter(screen.id);
-      const progress = campaignOf(save!, def.part);
-      const loaded = loadChapter(screen.id, { progress, difficulty, deploy, cleared: save!.cleared });
+      const progress = campaignOf(save!, chapter(screen.id).part);
+      const loaded = loadChapter(screen.id, { progress, difficulty, deploy, cleared: save!.cleared, def: trainingFor(screen.id, save!) });
+      const def = loaded.def;
       const players = loaded.initial().units.filter((u) => u.faction === "player" && !u.structure && !u.transient);
       const fixed = fixedWeaponIds(def);
       const cleared = new Set(Object.keys(save!.cleared));
@@ -327,7 +340,9 @@ export default function GameFlow() {
           onExit={() => setScreen({ k: "chapters" })}
           onFinish={(r, report) => {
             if (r.outcome !== "victory" || !report) return;
-            update(withCampaign(recordClear(save!, screen.id, r.turns, r.achieved), chapter(screen.id).part, report.progress));
+            const t = parseTrainingId(screen.id);
+            if (t) update(withCampaign(save!, t.part, recordTraining(report.progress, trainingStage(t.part, save!.cleared), t.tier)));
+            else update(withCampaign(recordClear(save!, screen.id, r.turns, r.achieved), chapter(screen.id).part, report.progress));
             setScreen({ k: "report", id: screen.id, report });
           }}
         />
@@ -366,13 +381,13 @@ function ChapterBattle({
   onExit: () => void;
 }) {
   // Nạp một lần khi vào trận; tiến trình đổi sau khi thắng không làm dựng lại trận đang mở.
-  const [loaded] = useState(() => loadChapter(id, { progress: campaignOf(save, chapter(id).part), difficulty, deploy, expHeir, cleared: save.cleared }));
+  const [loaded] = useState(() => loadChapter(id, { progress: campaignOf(save, chapter(id).part), difficulty, deploy, expHeir, cleared: save.cleared, def: trainingFor(id, save) }));
   const startProgress = useMemo(() => campaignOf(save, loaded.def.part), [loaded]); // eslint-disable-line react-hooks/exhaustive-deps
   return (
     <BattleScreen
       setup={loaded.setup}
       initial={loaded.initial}
-      title={`${loaded.def.side ? "Ngoại truyện" : `Ch.${loaded.def.number}`} · ${loaded.def.title.split(" — ")[0]}`}
+      title={loaded.def.training ? loaded.def.title : `${loaded.def.side ? "Ngoại truyện" : `Ch.${loaded.def.number}`} · ${loaded.def.title.split(" — ")[0]}`}
       objectives={loaded.objectives}
       hints={loaded.def.hints}
       onFinish={(r) =>
@@ -545,6 +560,7 @@ function ChapterSelect({
           );
         })}
       </ol>
+      <TrainingGround save={save} part={part} onPick={onPick} />
       <p className="text-sm text-dam">
         Chương mở lần lượt khi thắng chương trước. Muốn thử lõi chiến đấu trên bản đồ trống: <Link href="/game/test" className="underline">trận thử</Link>.
       </p>
@@ -564,4 +580,34 @@ function ChapterSelect({
 function SkipTo({ onDone }: { onDone: () => void }) {
   useEffect(onDone, [onDone]);
   return null;
+}
+
+/** Diễn võ trường của phần: mở sau khi thắng Chương 1; ba mức, thưởng giảm dần khi đánh lại trong cùng chặng. */
+function TrainingGround({ save, part, onPick }: { save: SaveData; part: number; onPick: (id: string) => void }) {
+  const stage = trainingStage(part, save.cleared);
+  const progress = campaignOf(save, part);
+  return (
+    <section aria-labelledby="dien-vo" className="flex flex-col gap-2 rounded border border-dam/40 p-4" data-testid="training">
+      <h2 id="dien-vo" className="text-lg font-semibold">
+        Diễn võ trường
+      </h2>
+      {stage < 1 ? (
+        <p className="text-sm text-dam">Thắng Chương 1 để mở. Thao luyện là hư cấu, để nhân vật chủ chốt lên cấp và kiếm tiền.</p>
+      ) : (
+        <>
+          <p className="text-sm text-dam">Thao luyện (hư cấu) với quân diễn võ theo cấp đội hình. Thua không mất gì; EXP của binh lính thao luyện chuyển cho người nhận EXP phụ.</p>
+          <div className="flex flex-wrap gap-2">
+            {TRAINING_TIERS.map((t) => {
+              const r = trainingReward(progress, stage, t);
+              return (
+                <button key={t} className="btn-ghost" onClick={() => onPick(trainingId(part, t))} data-testid={`training-${t}`}>
+                  {tierName(t)} · {r.money} quan{r.materials ? ` · ${r.materials} vật liệu` : ""}
+                </button>
+              );
+            })}
+          </div>
+        </>
+      )}
+    </section>
+  );
 }

@@ -363,3 +363,21 @@ test("cửa hàng: mua thuốc trị thương rồi cho vào túi Ngô Quyền",
   await expect(nq).toContainText("Túi (2/5)");
   await expect(nq).toContainText("Thuốc trị thương (3/3)");
 });
+
+test("Diễn võ trường: mở sau Chương 1, vào trận thao luyện mức Vừa", async ({ page }) => {
+  const errors: string[] = [];
+  page.on("pageerror", (e) => errors.push(e.message));
+  const save = { version: 5, playerName: "Minh", cleared: { "p1-ch01": { bestTurns: 6, achieved: ["main"] } }, difficulty: { "1": "normal", "2": "normal" }, campaigns: {} };
+  await page.addInitScript((s) => window.localStorage.setItem("sonhaluc.save", s), JSON.stringify(save));
+  await page.goto("/game");
+  await page.getByRole("button", { name: "Tiếp tục (Minh)" }).click();
+  await page.getByTestId("part-2").click();
+  await expect(page.getByTestId("training")).toContainText("Thắng Chương 1 để mở");
+  await page.getByTestId("part-1").click();
+  await page.getByTestId("training-normal").click();
+  await expect(page.getByTestId("prep")).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Diễn võ trường · Vừa" })).toBeVisible();
+  await page.getByRole("button", { name: "Vào trận" }).click();
+  await expect(page.getByTestId("objectives")).toContainText("Hạ hết quân diễn võ");
+  expect(errors).toEqual([]);
+});

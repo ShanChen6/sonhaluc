@@ -24,6 +24,7 @@ import enemiesP9 from "../../content/units/enemies-part-9.json";
 import unitsP9 from "../../content/units/part-9.json";
 import enemiesP10 from "../../content/units/enemies-part-10.json";
 import unitsP10 from "../../content/units/part-10.json";
+import unitsTraining from "../../content/units/thao-luyen.json";
 import ch01 from "../../content/chapters/part-1/p1-ch01.json";
 import ch02 from "../../content/chapters/part-1/p1-ch02.json";
 import ch03 from "../../content/chapters/part-1/p1-ch03.json";
@@ -173,7 +174,7 @@ import { item, RULESET, weapon } from "./rules";
 import { chapterSchema, classFileSchema, libraryFileSchema, storyFileSchema, supportFileSchema, unitFileSchema, type ChapterDef, type LibraryPage, type StoryScene, type SupportPairDef, type UnitDef } from "./schema";
 
 // Parse bằng Zod khi nạp: JSON nhập vào không mang kiểu tuple, và lỗi nội dung lộ ra ngay.
-export const UNIT_DEFS: UnitDef[] = [unitsP1, enemiesP1, unitsP2, enemiesP2, unitsP4, enemiesP4, unitsP5, enemiesP5, unitsP6, enemiesP6, unitsP7, enemiesP7, unitsP8, enemiesP8, unitsP9, enemiesP9, unitsP10, enemiesP10].flatMap((f) => unitFileSchema.parse(f).units);
+export const UNIT_DEFS: UnitDef[] = [unitsP1, enemiesP1, unitsP2, enemiesP2, unitsP4, enemiesP4, unitsP5, enemiesP5, unitsP6, enemiesP6, unitsP7, enemiesP7, unitsP8, enemiesP8, unitsP9, enemiesP9, unitsP10, enemiesP10, unitsTraining].flatMap((f) => unitFileSchema.parse(f).units);
 /** Mọi chương đã có, theo thứ tự chơi (hết phần này sang phần sau). */
 export const CHAPTERS: ChapterDef[] = [ch01, ch02, ch03, ch04, ch05, ch06, ch07, ch08, ch09, ch10, p2ch01, p2ch02, p2ch03, p2ch04, p2ch05, p2ch06, p2ch07, p2ch08, p2ch09, p2ch10, p2ch11, p3ch01, p3ch02, p3ch03, p3ch04, p3ch05, p3ch06, p3ch07, p3ch08, p3ch09, p3ch10, p3ch11, p4ch01, p4ch02, p4ch03, p4ch04, p4ch05, p4ch06, p4ch07, p4ch08, p4ch09, p4ch10, p5ch01, p5ch02, p5ch03, p5ch04, p5ch05, p5ch06, p5ch07, p5ch08, p5ch09, p5ch10, p6ch01, p6ch02, p6ch03, p6ch04, p6ch05, p6ch06, p6ch07, p6ch08, p6ch09, p6ch10, p6ch11, p6ch12, p6ch13, p6ch14, p6ch15, p7ch01, p7ch02, p7ch03, p7ch04, p7ch05, p7ch06, p7ch07, p7ch08, p7ch09, p7ch10, p8ch01, p8ch02, p8ch03, p8ch04, p8ch05, p8ch06, p8ch07, p8ch08, p8ch09, p8ch10, p8ch11, p8ch12, p9ch01, p9ch02, p9ch03, p9ch04, p9ch05, p9ch06, p9ch07, p9ch08, p9ch09, p9ch10, p10ch01, p10ch02, p10ch03, p10ch04, p10ch05, p10ch06, p10ch07, p10ch08, p10ch09, p10ch10, p10ch11, p10ch12].map((c) => chapterSchema.parse(c));
 
@@ -360,6 +361,17 @@ export interface LoadOptions {
   expHeir?: string;
   /** Chương đã thắng (mọi phần), để tính Di sản. */
   cleared?: Readonly<Record<string, unknown>>;
+  /** Chương dựng sẵn ngoài danh sách (trận thao luyện). */
+  def?: ChapterDef;
+}
+
+/** Trận thao luyện: chỉ số quân diễn võ tăng theo cấp đặt quân, mỗi cấp cộng giá trị kỳ vọng của growthRates. */
+function scaleToLevel(u: UnitState, d: UnitDef | undefined): UnitState {
+  const lv = (u.level ?? 1) - (d?.level ?? 1);
+  if (!d?.growthRates || lv <= 0) return u;
+  const g = d.growthRates;
+  const stats = Object.fromEntries(Object.entries(u.stats).map(([k, v]) => [k, v + Math.floor((lv * g[k as keyof typeof g]) / 100)])) as UnitState["stats"];
+  return { ...u, stats, hp: stats.hp };
 }
 
 /** Ô đặt quân phe ta mà người chơi được đổi người. */
@@ -395,7 +407,8 @@ export function rewardsFor(def: ChapterDef, achieved: readonly string[]): { mone
   const p = RULESET.rules.progress;
   // Tiền: thưởng thắng chương và mỗi nhiệm vụ phụ đạt được (số tạm).
   const extra = objs.filter((o) => o.id !== def.objectives.primary.id && achieved.includes(o.id)).length;
-  const money = p.moneyChapterClear + extra * p.moneyObjective;
+  // Thao luyện: tiền đã tính sẵn trong `def.rewards` (giảm dần khi đánh lại).
+  const money = def.training ? 0 : p.moneyChapterClear + extra * p.moneyObjective;
   return [...(money ? [{ money }] : []), ...(def.rewards ? [def.rewards] : []), ...objs.filter((o) => o.reward && achieved.includes(o.id)).map((o) => o.reward!)];
 }
 
@@ -406,7 +419,7 @@ export function fixedWeaponIds(def: ChapterDef): Set<string> {
 
 export function loadChapter(id: string, opts: LoadOptions = {}): LoadedChapter {
   const { progress = emptyProgress(), difficulty = "normal" } = opts;
-  const def = chapterById(id);
+  const def = opts.def ?? chapterById(id);
   const areas = Object.fromEntries(Object.entries(def.areas).map(([k, v]) => [k, areaTiles(v)]));
   const setup: BattleSetup = {
     grid: gridFromRows(def.map.rows, def.map.legend),
@@ -449,7 +462,7 @@ export function loadChapter(id: string, opts: LoadOptions = {}): LoadedChapter {
     return { ...u, stats, hp: stats.hp };
   });
   setup.supports = linksFor(SUPPORTS[def.part] ?? [], progress, players.map((u) => u.id));
-  const units = [...players, ...def.enemies.map((p) => instantiate(p, "enemy", areas, def.practice))];
+  const units = [...players, ...def.enemies.map((p) => instantiate(p, "enemy", areas, def.practice)).map((u, i) => (def.training ? scaleToLevel(u, unitDef(def.enemies[i]!.unitId)) : u))];
   return {
     def,
     setup,

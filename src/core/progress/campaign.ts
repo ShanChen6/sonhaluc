@@ -69,6 +69,8 @@ export interface Progress {
   /** Theo id cặp "a--b". */
   supports: Record<string, SupportProgress>;
   inventory: Inventory;
+  /** Diễn võ trường: số lần đã thắng mỗi mức trong chặng hiện tại (chặng = số chương đã thắng của phần). */
+  training?: { stage: number; runs: Record<string, number> };
 }
 
 export const emptyProgress = (): Progress => ({ roster: {}, supports: {}, inventory: { convoy: [], materials: 0 } });
@@ -186,7 +188,7 @@ export function settleVictory(
   }
   if (!Object.keys(gained.items!).length) delete gained.items;
   if (!Object.keys(inventory.items!).length) delete inventory.items;
-  return { progress: { roster, supports, inventory }, units, supportGains, rewards: gained };
+  return { progress: { ...progress, roster, supports, inventory }, units, supportGains, rewards: gained };
 }
 
 /** Túi đồ trong trận → dạng lưu (bỏ món đã dùng hết). */

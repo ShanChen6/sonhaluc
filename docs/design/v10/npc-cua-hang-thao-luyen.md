@@ -9,7 +9,7 @@
 - **Khu thao luyện: đồng ý.**
 - Các câu ★ khác Shan không phản đối, theo phương án đề xuất: khách mời có tên là NPC; NPC gục không tính vào "Không ai gục"; tiền tên **quan**; Binh Phù, Chiến Mã Lệnh, Ấn Triện mua được từ nửa sau phần, **Thiên Mệnh Ấn chỉ từ nhiệm vụ**; bảng đồ chung (chưa làm đồ đặc trưng từng phần); thao luyện không giới hạn, thưởng tiền giảm dần; chỉ nhân vật chủ chốt vào thao luyện; chương ít nhân vật chủ chốt giữ nguyên.
 
-**Đã làm trong code:** NPC (mục 1): quân không tên là NPC, cờ `auto` cho NPC tự hành. Dùng thử ở Phần 3 Ch.6 (phục binh Đá Lăn), Phần 3 Ch.8 (quân ta tới cứu), Phần 10 Ch.12 (hai voi). Cửa hàng, túi đồ, đồ dùng (mục 2): tiền quan (thắng chương 300, mỗi nhiệm vụ phụ +100, số tạm), hàng ở `content/shop/shop.json`, đồ dùng ở `content/items/items.json`, túi 5 ô, lệnh Đổi vũ khí / Dùng đồ trong trận. Thao luyện: đang làm.
+**Đã làm trong code:** NPC (mục 1): quân không tên là NPC, cờ `auto` cho NPC tự hành. Dùng thử ở Phần 3 Ch.6 (phục binh Đá Lăn), Phần 3 Ch.8 (quân ta tới cứu), Phần 10 Ch.12 (hai voi). Cửa hàng, túi đồ, đồ dùng (mục 2): tiền quan (thắng chương 300, mỗi nhiệm vụ phụ +100, số tạm), hàng ở `content/shop/shop.json`, đồ dùng ở `content/items/items.json`, túi 5 ô, lệnh Đổi vũ khí / Dùng đồ trong trận. Diễn võ trường (mục 3): mở sau Ch.1 mỗi phần, ba mức Dễ/Vừa/Khó, quân diễn võ (hư cấu, `content/units/thao-luyen.json`) theo cấp trung bình nhân vật chủ chốt (−1/0/+1), 3 bản đồ 14×10 dùng chung (`content/training/training.json`), tối đa 6 người, thiếu thì thêm binh lính thao luyện (NPC); tiền 150/250/400 quan giảm 25% mỗi lần đánh lại cùng mức trong chặng (sàn 25%), vật liệu rèn chỉ lần đầu mỗi chặng. Thao luyện không ghi vào danh sách chương đã thắng.
 
 ## 0. Hiện trạng trong code
 

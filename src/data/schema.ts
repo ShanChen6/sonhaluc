@@ -164,6 +164,8 @@ export const chapterSchema = z
     events: z.array(scriptEvent).optional(),
     /** Trận đêm: bán kính nhìn thấy quân địch quanh quân ta. */
     vision: z.number().int().positive().optional(),
+    /** Trận thao luyện ở Diễn võ trường (dựng trong code, không có file chương). */
+    training: z.boolean().optional(),
     /** Trận diễn tập: không mất Độ bền, mọi đơn vị về 0 HP thì rời sân. */
     practice: z.boolean().optional(),
     /** Hỏa công: sát thương mỗi thuyền bén lửa, chiều gió theo lượt. */

@@ -40,6 +40,7 @@ function cleanProgress(raw: unknown): Progress {
   return {
     roster: progress.roster ?? {},
     supports: progress.supports ?? {},
+    ...(progress.training && typeof progress.training.stage === "number" ? { training: { stage: progress.training.stage, runs: { ...progress.training.runs } } } : {}),
     inventory: {
       convoy: progress.inventory?.convoy ?? [],
       materials: progress.inventory?.materials ?? 0,
