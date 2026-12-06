@@ -67,7 +67,7 @@ Theo bộ nhận diện sách bản đồ ([art-direction.md](art-direction.md#b
 
 ### Logo và biểu tượng
 
-- Logo: ảnh Shan tạo bằng prompt “huy hiệu núi sông” (07/12/2026). Claude cắt bỏ watermark, làm mờ mép cho hòa vào nền chàm, xuất `public/brand/logo.webp` (1200×935).
+- Logo: ảnh Shan tạo bằng prompt “huy hiệu núi sông” (07/12/2026). Claude cắt bỏ watermark, tách nền cho trong suốt (giữ kín phần trong vòng tròn, khử viền màu nền), xuất `public/brand/logo.webp` (1200×983).
 - Favicon: cắt tròn phần huy hiệu → `src/app/icon.png` (512×512, nền trong); `src/app/apple-icon.png` (180×180, nền chàm).
 - Ảnh chia sẻ: thumbnail sách bản đồ Shan tạo, cắt về 1,91:1 → `src/app/opengraph-image.jpg` (1200×630).
 - Ảnh gốc lưu ở thư mục dự án `thiet-ke/logo/`.
