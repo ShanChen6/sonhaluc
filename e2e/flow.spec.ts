@@ -69,7 +69,7 @@ test("đặt tên, xem hội thoại Ch.1, vào trận thấy nhiệm vụ và N
 
   await expect(page.getByTestId("objectives")).toContainText("hào trưởng");
   const tap = await tapper(page);
-  await tap(3, 12);
+  await tap(3, 17);
   await expect(page.getByTestId("unit-card")).toContainText("Ngô Quyền");
 
   await page.getByRole("button", { name: "Rời trận" }).click();
@@ -83,8 +83,8 @@ test("chọn quân là ra lệnh tại chỗ được, không cần đi", async 
   await page.getByRole("button", { name: /Chương 1:/ }).click();
   await skipToBattle(page);
   const tap = await tapper(page);
-  await tap(3, 12);
-  await tap(3, 12);
+  await tap(3, 17);
+  await tap(3, 17);
   const cmd = page.getByRole("group", { name: "Lệnh" });
   await expect(cmd.getByRole("button", { name: "Chờ" })).toBeVisible();
   await cmd.getByRole("button", { name: "Chờ" }).click();
@@ -262,15 +262,15 @@ test("chuột: đi tới ô mới thì menu hành động hiện ngay, quay lạ
   await page.getByRole("button", { name: /Chương 1:/ }).click();
   await skipToBattle(page);
   const tap = await tapper(page);
-  await tap(3, 12);
+  await tap(3, 17);
   await expect(page.getByTestId("unit-card")).toContainText("Ngô Quyền");
-  await tap(2, 11);
+  await tap(2, 16);
   const menu = page.getByTestId("action-menu");
   await expect(menu.getByRole("button", { name: "Chờ" })).toBeVisible();
   await expect(menu.getByRole("button", { name: "Thông tin" })).toBeVisible();
   await menu.getByRole("button", { name: /Quay lại/ }).click();
   await expect(menu).toHaveCount(0);
-  await tap(2, 11);
+  await tap(2, 16);
   await menu.getByRole("button", { name: "Chờ" }).click();
   await expect(menu).toHaveCount(0);
 });
@@ -327,8 +327,8 @@ test("ghé lò rèn có đồ đặt sẵn: nhận vũ khí vào túi, không h�
   await page.getByRole("button", { name: /Chương 1:/ }).click();
   await skipToBattle(page);
   const tap = await tapper(page);
-  await tap(3, 12);
-  await tap(2, 13);
+  await tap(3, 17);
+  await tap(3, 19);
   const menu = page.getByTestId("action-menu");
   await menu.getByTestId("menu-visit").click();
   await expect(page.getByTestId("log")).toContainText("Giáo sắt (vào túi)");

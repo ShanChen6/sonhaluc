@@ -30,6 +30,38 @@
       ]
     },
     {
+      "id": "p1-ch01-chia-khoa",
+      "title": "Cổng trang mở",
+      "setting": "Quân ta lấy được chìa khóa ở lều quản trang. Cổng nam trang hào trưởng bật then.",
+      "lines": [
+        {
+          "speaker": "Hương binh Đường Lâm",
+          "text": "Chìa khóa đây! Cổng nam mở rồi."
+        },
+        {
+          "speaker": "Ngô Quyền",
+          "text": "Vào cho nhanh, đừng để hắn kịp chất lúa lên xe.",
+          "note": "Trang hào trưởng, chìa khóa và lối vào là hư cấu của game."
+        }
+      ]
+    },
+    {
+      "id": "p1-ch01-loi-mon",
+      "title": "Lối mòn sau trang",
+      "setting": "Ở xóm Mía, một ông lão gọi quân ta lại.",
+      "lines": [
+        {
+          "speaker": "Ông lão xóm Mía",
+          "text": "Tường đông nhà hào trưởng có cái hang đá, ngày trước dân gánh củi vẫn chui qua. Tôi vừa gỡ đá chặn cửa hang rồi."
+        },
+        {
+          "speaker": "Ngô Quyền",
+          "text": "Đa tạ cụ. Có lối ấy thì khỏi phải phá cổng.",
+          "note": "Ông lão và lối mòn là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p1-ch01-post",
       "title": "Tiếng đồn",
       "setting": "Hào trưởng đã bỏ chạy. Dân làng mang lúa về.",

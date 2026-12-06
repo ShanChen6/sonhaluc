@@ -22,6 +22,18 @@
 * **Hương binh Đường Lâm:** Còn hai rương lúa giống bọn chúng giấu ở góc đồi.
 * **Ngô Quyền:** Lấy lại cả. Lúa giống mất thì sang năm cả làng đói.
 
+## p1-ch01-chia-khoa — Cổng trang mở
+* **Bối cảnh:** Quân ta lấy được chìa khóa ở lều quản trang. Cổng nam trang hào trưởng bật then.
+* **Hương binh Đường Lâm:** Chìa khóa đây! Cổng nam mở rồi.
+* **Ngô Quyền:** Vào cho nhanh, đừng để hắn kịp chất lúa lên xe.
+* *(Ghi chú: Trang hào trưởng, chìa khóa và lối vào là hư cấu của game.)*
+
+## p1-ch01-loi-mon — Lối mòn sau trang
+* **Bối cảnh:** Ở xóm Mía, một ông lão gọi quân ta lại.
+* **Ông lão xóm Mía:** Tường đông nhà hào trưởng có cái hang đá, ngày trước dân gánh củi vẫn chui qua. Tôi vừa gỡ đá chặn cửa hang rồi.
+* **Ngô Quyền:** Đa tạ cụ. Có lối ấy thì khỏi phải phá cổng.
+* *(Ghi chú: Ông lão và lối mòn là hư cấu của game.)*
+
 ## p1-ch01-post — Tiếng đồn
 * **Bối cảnh:** Hào trưởng đã bỏ chạy. Dân làng mang lúa về.
 * **Hương binh Đường Lâm:** Có người buôn từ phương nam qua, nói ông Dương Đình Nghệ ở Ái Châu đang chiêu mộ người tài.
