@@ -359,7 +359,20 @@
       "scene": "p1-ch04-tu-truong-3"
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-hiem",
+      "tag": "ruong",
+      "name": "Rương của toán cướp",
+      "at": [
+        27,
+        0
+      ],
+      "loot": {
+        "weapon": "dao-phu"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",

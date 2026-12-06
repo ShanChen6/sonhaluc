@@ -85,6 +85,8 @@ Nhóm theo vai trò trên bản đồ:
   | P2 Ch.10 | Bốn hòm thuế | 300, 300, 300, 500 quan |
   | P10 Ch.3 | Kho hỏa khí | Hỏa hổ |
 
+  Từ 07/12/2026 mỗi chương Phần 1 thêm một rương đồ hiếm (`ruong-hiem`, đặt ở góc xa quân ta), một lò rèn và một chỗ có đồ cố định (nhà dân, lò rèn) nếu bản đồ có làng hoặc thành.
+
   Các ô nhặt khác (người bị trói, mật thư, bản đồ, nền công trình, chỗ cắm cọc…) là vật phẩm nhiệm vụ, không có đồ.
 - **Đồ mang theo**: mỗi nhân vật chủ chốt có túi 4 ô (ngoài vũ khí đang cầm). Dùng đồ, trao đổi trong trận không hết lượt.
 - Địch **không rơi đồ** khi bị hạ.

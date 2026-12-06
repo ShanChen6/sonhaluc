@@ -14,19 +14,26 @@
       "v": "village",
       "R": "river",
       "S": "stake-field",
-      "T": "tidal-flat"
+      "T": "tidal-flat",
+      "L": "smithy"
     },
     "rows": [
-      "hhff..hhff..ff....",
-      "f..v....f....hh...",
-      "TTTTTTTTTTTTTTTTTT",
-      "RRRRRSSSRRRRRRRRRR",
-      "RRRRRSSSRRRRRRRRRR",
-      "RRRRRSSSRRRRRRRRRR",
-      "RRRRRSSSRRRRRRRRRR",
-      "TTTTTTTTTTTTTTTTTT",
-      "..f...hh...ff..f..",
-      "f..v....ff.....hh."
+      "hhhfff...hhhfff...fff.......",
+      "f...vv......ff......hhh.....",
+      "f...vvL.....ff......hhh.....",
+      "TTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+      "TTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+      "RRRRRRRRSSSSRRRRRRRRRRRRRRRR",
+      "RRRRRRRRSSSSRRRRRRRRRRRRRRRR",
+      "RRRRRRRRSSSSRRRRRRRRRRRRRRRR",
+      "RRRRRRRRSSSSRRRRRRRRRRRRRRRR",
+      "RRRRRRRRSSSSRRRRRRRRRRRRRRRR",
+      "RRRRRRRRSSSSRRRRRRRRRRRRRRRR",
+      "RRRRRRRRSSSSRRRRRRRRRRRRRRRR",
+      "TTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+      "...f.....hhh.....fff...ff...",
+      "...f.....hhh.....fff...ff...",
+      "f...vv......fff........hhhh."
     ],
     "environment": {
       "kind": "tide",
@@ -59,7 +66,7 @@
     }
   },
   "areas": {},
-  "turnLimit": 14,
+  "turnLimit": 23,
   "startingSupply": 80,
   "startingMorale": 65,
   "player": [
@@ -67,8 +74,8 @@
       "id": "ngo-quyen",
       "unitId": "ngo-quyen",
       "at": [
-        10,
-        4
+        15,
+        6
       ],
       "moveType": "boat-light",
       "weaponId": "thuyen-chi-huy"
@@ -77,23 +84,23 @@
       "id": "thuy-tuong-1",
       "unitId": "thuy-tuong-ven-song",
       "at": [
-        10,
-        3
+        15,
+        5
       ]
     },
     {
       "id": "thuy-tuong-2",
       "unitId": "thuy-tuong-ven-song",
       "at": [
-        10,
-        6
+        15,
+        10
       ]
     },
     {
       "id": "duong-tam-kha",
       "unitId": "duong-tam-kha",
       "at": [
-        7,
+        11,
         1
       ]
     },
@@ -101,7 +108,7 @@
       "id": "nghia-binh-1",
       "unitId": "nghia-binh-ai-chau",
       "at": [
-        6,
+        9,
         1
       ],
       "weaponId": "cung-go"
@@ -110,24 +117,24 @@
       "id": "dinh-cong-tru",
       "unitId": "dinh-cong-tru",
       "at": [
-        7,
-        8
+        11,
+        13
       ]
     },
     {
       "id": "no-thu",
       "unitId": "no-thu-ai-chau",
       "at": [
-        6,
-        8
+        9,
+        13
       ]
     },
     {
       "id": "nguyen-tat-to",
       "unitId": "nguyen-tat-to",
       "at": [
-        10,
-        5
+        15,
+        8
       ],
       "moveType": "amphibious"
     }
@@ -137,8 +144,8 @@
       "id": "luu-hoang-thao",
       "unitId": "luu-hoang-thao",
       "at": [
-        16,
-        4
+        25,
+        6
       ],
       "behavior": "charge",
       "isBoss": true
@@ -147,8 +154,8 @@
       "id": "lau-1",
       "unitId": "lau-thuyen-nam-han",
       "at": [
-        14,
-        3
+        21,
+        5
       ],
       "behavior": "charge",
       "tag": "ho-tong"
@@ -157,8 +164,8 @@
       "id": "lau-2",
       "unitId": "lau-thuyen-nam-han",
       "at": [
-        14,
-        5
+        21,
+        8
       ],
       "behavior": "charge",
       "tag": "ho-tong"
@@ -167,8 +174,8 @@
       "id": "lau-3",
       "unitId": "lau-thuyen-nam-han",
       "at": [
-        15,
-        6
+        23,
+        10
       ],
       "behavior": "charge",
       "tag": "ho-tong"
@@ -177,8 +184,8 @@
       "id": "nhe-1",
       "unitId": "thuyen-nhe-nam-han",
       "at": [
-        13,
-        4
+        20,
+        6
       ],
       "behavior": "charge",
       "tag": "ho-tong"
@@ -187,8 +194,8 @@
       "id": "tai-1",
       "unitId": "thuyen-van-tai-nam-han",
       "at": [
-        17,
-        3
+        27,
+        5
       ],
       "behavior": "charge",
       "tag": "ho-tong"
@@ -202,8 +209,8 @@
           "id": "lau-4",
           "unitId": "lau-thuyen-nam-han",
           "at": [
-            17,
-            5
+            27,
+            8
           ],
           "behavior": "charge",
           "tag": "ho-tong"
@@ -212,8 +219,8 @@
           "id": "nhe-2",
           "unitId": "thuyen-nhe-nam-han",
           "at": [
-            17,
-            6
+            27,
+            10
           ],
           "behavior": "charge",
           "tag": "ho-tong"
@@ -227,8 +234,8 @@
           "id": "nhe-3",
           "unitId": "thuyen-nhe-nam-han",
           "at": [
-            17,
-            3
+            27,
+            5
           ],
           "behavior": "charge",
           "tag": "ho-tong"
@@ -237,8 +244,8 @@
           "id": "tai-2",
           "unitId": "thuyen-van-tai-nam-han",
           "at": [
-            17,
-            4
+            27,
+            6
           ],
           "behavior": "charge",
           "tag": "ho-tong"
@@ -247,8 +254,8 @@
           "id": "nhe-4",
           "unitId": "thuyen-nhe-nam-han",
           "at": [
-            17,
-            6
+            27,
+            10
           ],
           "behavior": "charge",
           "tag": "ho-tong"
@@ -256,7 +263,20 @@
       ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-hiem",
+      "tag": "ruong",
+      "name": "Hòm bạc trên bãi",
+      "at": [
+        27,
+        15
+      ],
+      "loot": {
+        "money": 500
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -331,5 +351,18 @@
   "dialogues": {
     "pre": "p1-ch08-pre",
     "post": "p1-ch08-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "do-lang",
+      "at": [
+        5,
+        1
+      ],
+      "name": "Nhà ngư dân",
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ]
 }

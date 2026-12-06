@@ -224,3 +224,7 @@ Lệnh *Hỏa công* là `{ kind: "skill", skill: "fire", targetId }`. Thuyền 
 ## Ghi chú triển khai: chở quân bằng thuyền (07/12/2026)
 
 `Action` thêm `{kind:"board", boatId}` (người lên thuyền, hết lượt) và `{kind:"drop", passengerId, at}` (thuyền thả người, hết lượt của thuyền). `UnitState.aboard` = id thuyền; `alive()` và ô chiếm chỗ bỏ qua người trên thuyền, vị trí đi theo thuyền (`moveAlong`). `moveBudget()` trừ `rules.boarding.movPenalty` cho mỗi người chở. Sau mỗi lệnh, `overboard()` cho người trên thuyền đã chìm/rời trận bơi vào bờ. Địch chưa dùng thuyền chở quân (AI chưa có).
+
+## Ghi chú triển khai: cỡ bản đồ Phần 1 (07/12/2026)
+
+Shan đồng ý cỡ bản đồ theo loại chương. Phần 1: Ch.1 20×14, Ch.2 20×14, Ch.3 24×16, Ch.4 30×20 (vẽ lại), Ch.5 20×14, Ch.6 24×16, Ch.7 24×14, Ch.8 28×16, Ch.9 24×16, Ch.10 26×16. Các chương trừ Ch.1 và Ch.4 được phóng to bằng cách nhân đôi đều một số hàng, cột (giữ bố cục cũ), vị trí quân, vùng, vật phẩm dời theo; giới hạn lượt và nhiệm vụ "xong trong N lượt" nhân theo tỉ lệ phóng (số tạm). Lượt sự kiện, lượt viện binh, nhiệm vụ "giữ N lượt" giữ nguyên.

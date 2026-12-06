@@ -346,15 +346,15 @@ test("Ch.7: bộ binh lên thuyền đứng kề rồi thuyền thả người l
   const tap = await tapper(page);
   const menu = page.getByTestId("action-menu");
   // Thuyền tiến sát bờ bắc.
+  await tap(1, 5);
   await tap(1, 4);
-  await tap(1, 3);
   await menu.getByTestId("menu-wait").click();
   // Ngô Quyền xuống bãi bồi cạnh thuyền rồi lên thuyền.
   await tap(2, 1);
-  await tap(1, 2);
+  await tap(1, 3);
   await menu.getByRole("button", { name: /Lên thuyền/ }).click();
   await expect(page.getByTestId("log")).toContainText("Ngô Quyền lên thuyền");
-  await tap(1, 3);
+  await tap(1, 4);
   await expect(page.getByTestId("cargo")).toContainText("Ngô Quyền");
 });
 

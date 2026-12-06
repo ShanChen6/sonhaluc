@@ -14,66 +14,91 @@
       "W": "citadel-wall",
       "f": "forest",
       "h": "hill",
-      "w": "shallow-water"
+      "w": "shallow-water",
+      "L": "smithy"
     },
     "rows": [
-      "..f...h.....h...f.",
-      ".wwwwwwwwwwwwwwww.",
-      ".wWWWWWWGWWWWWWWw.",
-      ".wW............Ww.",
-      ".wW..WWWGWWW...Ww.",
-      "fwG..W.PPP.W...Gwf",
-      ".wW..W.PPP.W...Ww.",
-      ".wW..WWWWWWW...Ww.",
-      ".wW............Ww.",
-      ".wWWWWWWGWWWWWWWw.",
-      ".wwwwwwwwwwwwwwww.",
-      "..h...f.....f...h."
+      "..ff....h.......h....ff.",
+      ".wwwwwwwwwwwwwwwwwwwwww.",
+      ".wWWWWWWWWGGWWWWWWWWWww.",
+      ".wWWWWWWWWGGWWWWWWWWWww.",
+      ".wWW.L..............Www.",
+      ".wWW...WWWGGWWWW....Www.",
+      ".wWW...WWWGGWWWW....Www.",
+      "fwGG...W.PPPP..W....Gwwf",
+      ".wWW...W.PPPP..W....Www.",
+      ".wWW...WWWWWWWWW....Www.",
+      ".wWW................Www.",
+      ".wWW................Www.",
+      ".wWWWWWWWWGGWWWWWWWWWww.",
+      ".wwwwwwwwwwwwwwwwwwwwww.",
+      ".wwwwwwwwwwwwwwwwwwwwww.",
+      "..hh....f.......f....hh."
     ]
   },
   "areas": {
     "center": {
       "rect": [
-        7,
-        5,
         9,
-        6
+        7,
+        12,
+        8
       ]
     },
     "toi-bac": {
       "tiles": [
         [
-          8,
-          3
+          10,
+          4
+        ],
+        [
+          11,
+          4
         ]
       ]
     },
     "cong-bac": {
       "tiles": [
         [
-          8,
+          10,
           2
+        ],
+        [
+          10,
+          3
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          11,
+          3
         ]
       ]
     },
     "toi-dong": {
       "tiles": [
         [
-          14,
-          5
+          18,
+          7
+        ],
+        [
+          19,
+          7
         ]
       ]
     },
     "cong-dong": {
       "tiles": [
         [
-          15,
-          5
+          20,
+          7
         ]
       ]
     }
   },
-  "turnLimit": 10,
+  "turnLimit": 14,
   "startingSupply": 80,
   "startingMorale": 70,
   "player": [
@@ -81,40 +106,40 @@
       "id": "ngo-quyen",
       "unitId": "ngo-quyen",
       "at": [
-        10,
-        3
+        13,
+        4
       ]
     },
     {
       "id": "duong-tam-kha",
       "unitId": "duong-tam-kha",
       "at": [
-        6,
-        3
+        8,
+        4
       ]
     },
     {
       "id": "dinh-cong-tru",
       "unitId": "dinh-cong-tru",
       "at": [
-        3,
-        5
+        4,
+        7
       ]
     },
     {
       "id": "nghia-binh-1",
       "unitId": "nghia-binh-ai-chau",
       "at": [
-        13,
-        5
+        17,
+        7
       ]
     },
     {
       "id": "thap-bac",
       "unitId": "thap-canh-co-loa",
       "at": [
-        7,
-        3
+        9,
+        4
       ],
       "tag": "thap"
     },
@@ -122,8 +147,8 @@
       "id": "thap-tay",
       "unitId": "thap-canh-co-loa",
       "at": [
-        3,
-        4
+        4,
+        5
       ],
       "tag": "thap"
     },
@@ -131,8 +156,8 @@
       "id": "thap-dong",
       "unitId": "thap-canh-co-loa",
       "at": [
-        14,
-        6
+        18,
+        8
       ],
       "tag": "thap"
     },
@@ -140,8 +165,8 @@
       "id": "thap-nam",
       "unitId": "thap-canh-co-loa",
       "at": [
-        7,
-        8
+        9,
+        10
       ],
       "tag": "thap"
     },
@@ -149,16 +174,16 @@
       "id": "no-thu",
       "unitId": "no-thu-ai-chau",
       "at": [
-        13,
-        3
+        17,
+        4
       ]
     },
     {
       "id": "duong-nhu-ngoc",
       "unitId": "duong-nhu-ngoc",
       "at": [
-        9,
-        8
+        12,
+        10
       ]
     },
     {
@@ -166,7 +191,7 @@
       "unitId": "nguyen-tat-to",
       "at": [
         1,
-        3
+        4
       ],
       "moveType": "amphibious"
     }
@@ -177,7 +202,7 @@
       "unitId": "quan-tap-kich",
       "at": [
         0,
-        4
+        5
       ],
       "behavior": "raid"
     },
@@ -186,7 +211,7 @@
       "unitId": "quan-tap-kich",
       "at": [
         0,
-        6
+        8
       ],
       "behavior": "raid"
     },
@@ -194,7 +219,7 @@
       "id": "kich-cung-1",
       "unitId": "cung-tap-kich",
       "at": [
-        6,
+        8,
         0
       ],
       "behavior": "charge"
@@ -221,7 +246,7 @@
               "id": "kich-3",
               "unitId": "quan-tap-kich",
               "at": [
-                8,
+                10,
                 0
               ],
               "behavior": "raid"
@@ -230,7 +255,7 @@
               "id": "kich-4",
               "unitId": "cung-tap-kich",
               "at": [
-                9,
+                12,
                 0
               ],
               "behavior": "charge"
@@ -239,7 +264,7 @@
               "id": "kich-5",
               "unitId": "quan-tap-kich",
               "at": [
-                10,
+                13,
                 0
               ],
               "behavior": "raid"
@@ -267,8 +292,8 @@
               "id": "kich-6",
               "unitId": "quan-tap-kich",
               "at": [
-                17,
-                4
+                23,
+                5
               ],
               "behavior": "raid"
             },
@@ -276,8 +301,8 @@
               "id": "kich-7",
               "unitId": "quan-tap-kich",
               "at": [
-                17,
-                6
+                23,
+                8
               ],
               "behavior": "raid"
             },
@@ -285,8 +310,8 @@
               "id": "kich-8",
               "unitId": "thu-linh-tap-kich",
               "at": [
-                17,
-                5
+                23,
+                7
               ],
               "behavior": "charge",
               "isBoss": true
@@ -310,8 +335,8 @@
               "id": "kich-9",
               "unitId": "quan-tap-kich",
               "at": [
-                8,
-                11
+                10,
+                15
               ],
               "behavior": "raid"
             },
@@ -319,8 +344,8 @@
               "id": "kich-10",
               "unitId": "cung-tap-kich",
               "at": [
-                9,
-                11
+                12,
+                15
               ],
               "behavior": "charge"
             }
@@ -348,7 +373,7 @@
               "unitId": "quan-tap-kich",
               "at": [
                 0,
-                5
+                7
               ],
               "behavior": "raid"
             },
@@ -357,7 +382,7 @@
               "unitId": "quan-tap-kich",
               "at": [
                 0,
-                4
+                5
               ],
               "behavior": "raid"
             },
@@ -366,7 +391,7 @@
               "unitId": "cung-tap-kich",
               "at": [
                 0,
-                6
+                8
               ],
               "behavior": "charge"
             }
@@ -409,7 +434,20 @@
       ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-hiem",
+      "tag": "ruong",
+      "name": "Hòm ấn tín cũ",
+      "at": [
+        23,
+        15
+      ],
+      "loot": {
+        "promo": "an-trien"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -486,5 +524,18 @@
   "dialogues": {
     "pre": "p1-ch09-pre",
     "post": "p1-ch09-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        5,
+        4
+      ],
+      "name": "Lò rèn Cổ Loa",
+      "loot": {
+        "materials": 2
+      }
+    }
+  ]
 }

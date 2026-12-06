@@ -13,88 +13,93 @@
       "T": "mudflat",
       "f": "forest",
       "h": "hill",
-      "v": "village"
+      "v": "village",
+      "L": "smithy"
     },
     "rows": [
-      "hh..f...hh...f..h.",
-      "f..v.....f....v...",
-      "TTTTTTTTTTTTTTTTTT",
-      "RRRRRRRRRRRRRRRRRR",
-      "RRRRRRRRRRRRRRRRRR",
-      "RRRRRRRRRRRRRRRRRR",
-      "RRRRRRRRRRRRRRRRRR",
-      "TTTTTTTTTTTTTTTTTT",
-      "..f..v...h...f....",
-      "h....f..hh..v...ff"
+      "hh...ff...hhh....f...hh.",
+      "f...v.......f.....vv....",
+      "f...vL......f.....vv....",
+      "TTTTTTTTTTTTTTTTTTTTTTTT",
+      "RRRRRRRRRRRRRRRRRRRRRRRR",
+      "RRRRRRRRRRRRRRRRRRRRRRRR",
+      "RRRRRRRRRRRRRRRRRRRRRRRR",
+      "RRRRRRRRRRRRRRRRRRRRRRRR",
+      "RRRRRRRRRRRRRRRRRRRRRRRR",
+      "RRRRRRRRRRRRRRRRRRRRRRRR",
+      "TTTTTTTTTTTTTTTTTTTTTTTT",
+      "..ff...v....h....f......",
+      "..ff...v....h....f......",
+      "h......f..hhh...v....fff"
     ]
   },
   "areas": {
     "site-a": {
       "rect": [
+        4,
         3,
-        2,
-        5,
-        4
+        7,
+        6
       ]
     },
     "site-b": {
       "rect": [
-        8,
-        6,
         10,
-        8
+        8,
+        14,
+        12
       ]
     },
     "site-c": {
       "rect": [
-        12,
-        2,
-        14,
-        4
+        16,
+        3,
+        19,
+        6
       ]
     },
     "site-d": {
       "rect": [
-        5,
-        5,
         7,
-        7
+        7,
+        9,
+        10
       ]
     },
     "site-e": {
       "rect": [
-        9,
-        2,
-        10,
-        4
+        12,
+        3,
+        14,
+        6
       ]
     },
     "site-f": {
       "rect": [
-        14,
-        5,
-        16,
-        7
+        18,
+        7,
+        22,
+        10
       ]
     },
     "stake-zone": {
       "rect": [
         2,
-        2,
-        16,
-        8
+        3,
+        22,
+        12
       ]
     },
     "exit-east": {
       "rect": [
-        17,
-        3,
-        17,
-        6
+        23,
+        4,
+        23,
+        9
       ]
     }
   },
-  "turnLimit": 10,
+  "turnLimit": 14,
   "startingSupply": 60,
   "startingMorale": 60,
   "player": [
@@ -111,7 +116,7 @@
       "unitId": "thuy-tuong-ven-song",
       "at": [
         1,
-        4
+        5
       ]
     },
     {
@@ -119,7 +124,7 @@
       "unitId": "thuy-tuong-ven-song",
       "at": [
         1,
-        6
+        8
       ]
     },
     {
@@ -127,7 +132,7 @@
       "unitId": "nguyen-tat-to",
       "at": [
         1,
-        5
+        7
       ],
       "moveType": "amphibious"
     },
@@ -136,7 +141,7 @@
       "unitId": "duong-tam-kha",
       "at": [
         1,
-        8
+        11
       ]
     },
     {
@@ -144,14 +149,14 @@
       "unitId": "dinh-cong-tru",
       "at": [
         2,
-        9
+        13
       ]
     },
     {
       "id": "no-thu",
       "unitId": "no-thu-ai-chau",
       "at": [
-        3,
+        4,
         1
       ]
     }
@@ -161,8 +166,8 @@
       "id": "tham-1",
       "unitId": "thuyen-do-tham",
       "at": [
-        15,
-        4
+        20,
+        5
       ],
       "behavior": "raid",
       "tag": "do-tham"
@@ -171,8 +176,8 @@
       "id": "tham-2",
       "unitId": "thuyen-do-tham",
       "at": [
-        16,
-        6
+        21,
+        8
       ],
       "behavior": "in-range",
       "tag": "do-tham"
@@ -195,8 +200,8 @@
               "id": "coc-a",
               "unitId": "cum-coc",
               "at": [
-                4,
-                3
+                5,
+                4
               ],
               "moveType": "amphibious",
               "tag": "cum-coc"
@@ -229,8 +234,8 @@
               "id": "coc-b",
               "unitId": "cum-coc",
               "at": [
-                9,
-                6
+                12,
+                8
               ],
               "moveType": "amphibious",
               "tag": "cum-coc"
@@ -263,8 +268,8 @@
               "id": "coc-c",
               "unitId": "cum-coc",
               "at": [
-                13,
-                3
+                17,
+                4
               ],
               "moveType": "amphibious",
               "tag": "cum-coc"
@@ -297,8 +302,8 @@
               "id": "coc-d",
               "unitId": "cum-coc",
               "at": [
-                6,
-                6
+                8,
+                8
               ],
               "moveType": "amphibious",
               "tag": "cum-coc"
@@ -331,8 +336,8 @@
               "id": "coc-e",
               "unitId": "cum-coc",
               "at": [
-                10,
-                3
+                13,
+                4
               ],
               "moveType": "amphibious",
               "tag": "cum-coc"
@@ -365,8 +370,8 @@
               "id": "coc-f",
               "unitId": "cum-coc",
               "at": [
-                15,
-                6
+                20,
+                8
               ],
               "moveType": "amphibious",
               "tag": "cum-coc"
@@ -419,7 +424,20 @@
     }
   ],
   "vision": 3,
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-hiem",
+      "tag": "ruong",
+      "name": "Hòm rượu của lái buôn",
+      "at": [
+        23,
+        0
+      ],
+      "loot": {
+        "item": "ruou-khao-quan"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -433,10 +451,10 @@
     "secondary": [
       {
         "id": "nhanh",
-        "text": "Hoàn thành trong 7 lượt",
+        "text": "Hoàn thành trong 10 lượt",
         "condition": {
           "type": "turns-at-most",
-          "value": 7
+          "value": 10
         },
         "reward": {
           "items": {
@@ -503,5 +521,18 @@
   "dialogues": {
     "pre": "p1-ch07-pre",
     "post": "p1-ch07-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "do-lang",
+      "at": [
+        16,
+        13
+      ],
+      "name": "Nhà ngư dân",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
 }

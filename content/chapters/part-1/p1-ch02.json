@@ -14,66 +14,69 @@
       "M": "mountain",
       "X": "cliff",
       "f": "forest",
-      "h": "hill"
+      "h": "hill",
+      "L": "smithy"
     },
     "rows": [
-      "XXXXXXXXXhhFFFhX",
-      "XXXXXXXXh==FFF.X",
-      "XXXXXXXh=..hh..X",
-      "XXXXXMh=hXXXXMMX",
-      "XXXXMh=hXXXXMMMX",
-      "XXXf.=.MXXXMMMXX",
-      "XXh.=Fh.XXMMMXXX",
-      "Xh..=..hMMMMXXXX",
-      "Xf.=.hFMMXXXXXXX",
-      "...=..hXXXXXXXXX",
-      "f.=...f..XXXXXXX",
-      "..=......fXXXXXX"
+      "XXXXXXXXXXXhhhFFFhhX",
+      "XXXXXXXXXXh===FFF..X",
+      "XXXXXXXXXh=...hh...X",
+      "XXXXXXMhh=hXXXXXMMMX",
+      "XXXXXXMhh=hXXXXXMMMX",
+      "XXXXXMh==hXXXXXMMMMX",
+      "XXXXf.=..MXXXXMMMXXX",
+      "XXhh.=Fhh.XXMMMMXXXX",
+      "Xh...=...hMMMMMXXXXX",
+      "Xf..=.hFFMMXXXXXXXXX",
+      "....=..hhXXXXXXXXXXX",
+      "....=..hhXXXXXXXXXXX",
+      "f.==...ff..XXXXXXXXX",
+      ".L==.......fXXXXXXXX"
     ]
   },
   "areas": {
     "tap-ket": {
       "rect": [
-        11,
+        14,
         0,
-        13,
+        16,
         1
       ]
     },
     "start": {
       "rect": [
         0,
-        9,
-        5,
-        11
+        10,
+        6,
+        13
       ]
     },
     "tam-nhin-1": {
       "rect": [
-        3,
-        6,
+        4,
         7,
-        9
+        9,
+        11
       ]
     },
     "tam-nhin-2": {
       "rect": [
-        4,
+        5,
         3,
-        8,
-        6
+        10,
+        7
       ]
     },
     "tam-nhin-3": {
       "rect": [
-        10,
+        12,
         0,
-        14,
-        3
+        18,
+        4
       ]
     }
   },
-  "turnLimit": 14,
+  "turnLimit": 18,
   "startingSupply": 40,
   "startingMorale": 60,
   "player": [
@@ -81,8 +84,8 @@
       "id": "ngo-quyen",
       "unitId": "ngo-quyen",
       "at": [
-        3,
-        11
+        4,
+        13
       ]
     },
     {
@@ -90,15 +93,15 @@
       "unitId": "dinh-cong-tru",
       "at": [
         2,
-        10
+        12
       ]
     },
     {
       "id": "duong-tam-kha",
       "unitId": "duong-tam-kha",
       "at": [
-        4,
-        11
+        5,
+        13
       ]
     },
     {
@@ -106,15 +109,15 @@
       "unitId": "no-thu-ai-chau",
       "at": [
         0,
-        10
+        12
       ]
     },
     {
       "id": "nghia-binh-1",
       "unitId": "nghia-binh-ai-chau",
       "at": [
-        5,
-        10
+        6,
+        12
       ]
     }
   ],
@@ -123,8 +126,8 @@
       "id": "gac-duoi-1",
       "unitId": "linh-tuan-nam-han",
       "at": [
-        6,
-        8
+        7,
+        9
       ],
       "behavior": "guard-area",
       "tag": "tuan",
@@ -134,8 +137,8 @@
       "id": "gac-duoi-2",
       "unitId": "linh-tuan-nam-han",
       "at": [
-        4,
-        7
+        5,
+        8
       ],
       "behavior": "guard-area",
       "tag": "tuan",
@@ -145,8 +148,8 @@
       "id": "cung-doc-1",
       "unitId": "cung-tuan-nam-han",
       "at": [
-        6,
-        9
+        7,
+        10
       ],
       "behavior": "guard-area",
       "tag": "tuan",
@@ -156,8 +159,8 @@
       "id": "gac-giua-1",
       "unitId": "linh-tuan-nam-han",
       "at": [
-        5,
-        6
+        6,
+        7
       ],
       "behavior": "guard-area",
       "tag": "tuan",
@@ -167,8 +170,8 @@
       "id": "cung-doc-2",
       "unitId": "cung-tuan-nam-han",
       "at": [
-        6,
-        4
+        7,
+        5
       ],
       "behavior": "guard-area",
       "tag": "tuan",
@@ -178,8 +181,8 @@
       "id": "gac-giua-2",
       "unitId": "linh-tuan-nam-han",
       "at": [
-        7,
-        5
+        9,
+        6
       ],
       "behavior": "guard-area",
       "tag": "tuan",
@@ -189,7 +192,7 @@
       "id": "dinh-1",
       "unitId": "linh-tuan-nam-han",
       "at": [
-        11,
+        14,
         1
       ],
       "behavior": "guard-area",
@@ -200,7 +203,7 @@
       "id": "dinh-cung",
       "unitId": "cung-tuan-nam-han",
       "at": [
-        12,
+        15,
         2
       ],
       "behavior": "guard-area",
@@ -295,7 +298,7 @@
       "name": "Dân làng bị trói",
       "at": [
         1,
-        7
+        8
       ]
     },
     {
@@ -303,7 +306,7 @@
       "tag": "dan",
       "name": "Dân làng bị trói",
       "at": [
-        8,
+        10,
         1
       ]
     },
@@ -312,9 +315,21 @@
       "tag": "dan",
       "name": "Dân làng bị trói",
       "at": [
-        14,
+        17,
         1
       ]
+    },
+    {
+      "id": "ruong-hiem",
+      "tag": "ruong",
+      "name": "Rương của thợ săn",
+      "at": [
+        18,
+        0
+      ],
+      "loot": {
+        "weapon": "no-cung"
+      }
     }
   ],
   "objectives": {
