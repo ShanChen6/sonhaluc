@@ -32,6 +32,7 @@ import { buy, equipFromBag, sell, toBag, toConvoy } from "@/core/progress/shop";
 import { parseTrainingId, recordTraining, TRAINING_TIERS, tierName, trainingDef, trainingId, trainingReward, trainingStage } from "@/data/training";
 import type { StoryScene } from "@/data/schema";
 import { campaignOf, clearSave, cleanName, loadSave, NAME_MAX, newSave, recordClear, withCampaign, writeSave, type SaveData } from "@/lib/save";
+import { Logo } from "@/components/brand/Logo";
 
 /** Phần mới nhất đã mở trong bản lưu. */
 /** Phần chơi gần nhất: phần cao nhất đã thắng chương, chưa có thì Phần I. */
@@ -412,26 +413,30 @@ function ChapterBattle({
 
 function Title({ save, onContinue, onNew }: { save: SaveData | null; onContinue: () => void; onNew: () => void }) {
   return (
-    <main className="mx-auto flex min-h-dvh max-w-xl flex-col justify-center gap-8 px-6 py-12 text-center">
-      <div className="space-y-3">
-        <h1 className="text-5xl font-bold text-son sm:text-6xl">Sơn Hà Lục</h1>
-        <p className="text-lg">Bảy phần sử Việt, từ Bạch Đằng 938</p>
-        <p className="text-sm text-dam">Bản chơi thử: đủ 12 chương Phần I (938–951) và các chương đầu Phần II (966–982).</p>
-      </div>
-      <div className="flex flex-col items-center gap-3">
-        {save && (
-          <button className="btn w-64" onClick={onContinue} autoFocus>
-            Tiếp tục ({save.playerName})
+    <div className="scene-cham">
+      <main className="mx-auto flex min-h-dvh max-w-xl flex-col justify-center gap-8 px-6 py-12 text-center">
+        <div className="space-y-3">
+          <h1>
+            <Logo priority className="mx-auto h-auto w-full max-w-md" />
+          </h1>
+          <p className="text-lg">Bảy phần sử Việt, từ Bạch Đằng 938</p>
+          <p className="text-sm text-giay-cu/70">Bản chơi thử: đủ 12 chương Phần I (938–951) và các chương đầu Phần II (966–982).</p>
+        </div>
+        <div className="flex flex-col items-center gap-3">
+          {save && (
+            <button className="btn w-64" onClick={onContinue} autoFocus>
+              Tiếp tục ({save.playerName})
+            </button>
+          )}
+          <button className={save ? "btn-ghost w-64" : "btn w-64"} onClick={onNew} autoFocus={!save}>
+            {save ? "Đổi tên / chơi mới" : "Bắt đầu"}
           </button>
-        )}
-        <button className={save ? "btn-ghost w-64" : "btn w-64"} onClick={onNew} autoFocus={!save}>
-          {save ? "Đổi tên / chơi mới" : "Bắt đầu"}
-        </button>
-        <Link href="/" className="text-sm text-dam underline">
-          Về trang đầu
-        </Link>
-      </div>
-    </main>
+          <Link href="/" className="text-sm text-giay-cu/70 underline">
+            Về trang đầu
+          </Link>
+        </div>
+      </main>
+    </div>
   );
 }
 

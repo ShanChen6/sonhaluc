@@ -1,19 +1,43 @@
-# Định hướng đồ họa: “Trang sách Sơn Hà Lục”
+# Định hướng đồ họa: “Sách bản đồ Sơn Hà Lục”
 
-> Trạng thái: **đã chốt hướng** (Shan đồng ý 05/12/2026). Thiết kế hình ảnh chi tiết **tạm hoãn**, Shan sẽ làm sau. Trong lúc đó, các mốc M1–M4 dùng hình tạm (khối màu, ký hiệu đơn giản vẽ bằng code).
+> Trạng thái: **đã chốt hướng mới** (Shan 06/12/2026, theo ảnh mẫu logo). Thay cho hướng “trang sách” nét mực trên giấy dó, màu khắc gỗ phẳng (chốt 05/12/2026). Thiết kế chi tiết trong trận vẫn **tạm hoãn**; các mốc M1–M4 tiếp tục dùng hình tạm vẽ bằng code.
 
 ## Ý tưởng
 
-Người chơi vào vai người chép sử (GDD mục 4.0), nên mỗi trận được vẽ như **một trang của cuốn *Sơn Hà Lục***: nét mực trên giấy dó, mảng màu phẳng theo lối tranh khắc gỗ dân gian. Đầu và cuối chương có hiệu ứng mực loang để chuyển cảnh.
+Cuốn *Sơn Hà Lục* là một **cuốn sách bản đồ mở**: trang giấy cũ màu da bò, trên đó là bản đồ Việt Nam kẻ lưới, la bàn, dấu đỏ ở các trận đánh. Quanh sách là mây tường vân, núi, sóng cuộn và lửa chiến tranh, vẽ như minh họa trang trí: viền vàng đồng, mảng màu có chuyển sắc nhẹ, có bóng đổ. Tất cả đặt trên **nền chàm sẫm có lưới bản đồ**. Tên game là chữ serif có chân loe, ruột đỏ son, viền vàng ánh kim.
+
+Logo là mẫu chuẩn của phong cách này: [public/brand/logo.svg](../../public/brand/logo.svg) (dựng bằng [scripts/brand/build_logo.py](../../scripts/brand/build_logo.py)).
+
+## Bộ nhận diện
+
+| Thành phần | Quy định |
+| :--- | :--- |
+| Nền | Chàm sẫm `#12252a`, lưới mảnh `#3b5a5c` mờ khoảng 30%, sáng nhẹ ở giữa (vignette) |
+| Vàng đồng | `#d9a441`, sáng `#f3d58a`; ánh kim dùng chuyển sắc `#fff1bf → #e2b257 → #9c6a24 → #f0cb72` |
+| Đỏ son | `#a8301f`, đậm `#6e1a10`, sáng `#d24a2e` |
+| Giấy trang sách | `#ecdcb6`, mép ố `#d2b47c`, mực bản đồ `#5b3d22` |
+| Chàm nhạt (núi, sóng) | `#24474b`, `#173236` |
+| Chữ tên game | Playfair Display SC Black (OFL), chữ cái đầu mỗi tiếng lớn hơn ~16%; ruột đỏ son, viền vàng, viền ngoài mực `#2a1a10` |
+| Chữ phụ | Cormorant SC Bold (OFL), vàng đồng, giãn chữ rộng |
+| Ấn son | Ấn dọc ba chữ 山河錄 (*Sơn Hà Lục*), đỏ son, chữ màu giấy |
+
+- **Dấu tiếng Việt** phải đúng và rõ (Ơ, À, Ụ, Đ…): chỉ dùng font có bộ chữ tiếng Việt; logo đã đổi chữ thành path để không phụ thuộc font máy người chơi.
+- **Bản đồ Việt Nam** trong logo, giao diện hay tranh luôn có **quần đảo Hoàng Sa và Trường Sa**.
+- Dữ liệu đường bờ biển lấy từ Natural Earth (public domain), giản lược cho hợp cỡ hình.
+
+## Áp dụng
+
+- **Đã áp dụng (06/12/2026):** logo, favicon (`src/app/icon.svg`, `apple-icon.png`), ảnh chia sẻ (`src/app/opengraph-image.jpg`), trang đầu và màn tiêu đề trò chơi (lớp CSS `.scene-cham`).
+- **Chưa áp dụng:** giao diện trong trận, hội thoại, doanh trại vẫn dùng màu tạm nền giấy sáng (`--color-giay`, `--color-muc`). Chuyển dần sang nhận diện mới khi làm phần hình ảnh chi tiết.
 
 ## Nguyên tắc
 
 - **Góc nhìn:** 2D, nhìn thẳng từ trên xuống, lưới ô vuông. Không dùng isometric, để dễ chọn ô trên điện thoại.
-- **Nét và màu:** nét mực đậm, mảng màu phẳng, gần như không đổ bóng. Liền mạch với Cờ Lau (nét mực, hoa văn trống đồng, bản đồ giấy dó), nên dùng lại được bảng màu nền của ShanVerse.
+- **Nét và màu:** minh họa trang trí có viền vàng đồng hoặc viền mực, mảng màu chuyển sắc nhẹ, bóng đổ mềm (như logo). Bàn cờ là “trang bản đồ” giấy cũ kẻ lưới; khung giao diện quanh bàn cờ dùng nền chàm và viền vàng.
 - **Đọc được bàn cờ:** mỗi loại địa hình khác nhau cả **hình vẽ** lẫn màu. Ví dụ: sóng khắc cho nước, chấm cọc cho bãi cọc, nét núi chồng cho đồi, lũy tre cho làng. Người khó phân biệt màu vẫn chơi được.
 - **Đơn vị:** quân cờ hoặc hình nhân nhỏ vẽ mực, tô màu theo phe. Binh chủng nhận ra nhờ dáng và vũ khí. Chân dung nhân vật (dùng trong hội thoại) vẽ chi tiết hơn, cùng nét mực.
 - **Môi trường bằng code:** thủy triều, sương mù, mưa, lửa và gió là các lớp PixiJS đè lên bản đồ, đổi theo lượt mà không cần vẽ lại tranh.
-- **Sắc riêng mỗi phần**, trên cùng nền giấy:
+- **Sắc riêng mỗi phần**, trên cùng nền chàm và trang giấy:
 
 | Phần | Sắc chủ đạo |
 | :--- | :--- |
@@ -29,9 +53,11 @@ Người chơi vào vai người chép sử (GDD mục 4.0), nên mỗi trận �
 
 - Kết hợp **vẽ tay và prompt tạo ảnh** theo một khối phong cách chung. Chi tiết chia việc, khối prompt và bước kiểm tra ở [art-pipeline.md](art-pipeline.md).
 - Bản đồ dựng bằng Tiled theo bộ ô chung; mỗi phần chỉ thêm ô đặc thù (cọc ngầm, thành đá, voi chiến…).
-- Không sao chép tranh hay asset của game khác (nguyên tắc clean-room như Cờ Lau).
+- Không sao chép tranh hay asset của game khác (nguyên tắc clean-room như Cờ Lau). Ảnh mẫu Shan gửi chỉ dùng làm hướng phong cách; logo được vẽ lại từ đầu bằng code.
 
 ## Việc tiếp theo
 
 - [ ] Dựng màn mẫu Bạch Đằng (Phần I, Ch.6) theo phong cách này để chốt kích thước ô và độ dày nét (M2).
-- [ ] Viết bảng màu và danh sách ô địa hình chung.
+- [x] Bảng màu chung (mục Bộ nhận diện, 06/12/2026).
+- [ ] Danh sách ô địa hình chung theo phong cách sách bản đồ.
+- [ ] Chuyển giao diện trong trận sang nền chàm, viền vàng.

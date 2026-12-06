@@ -6,6 +6,7 @@ Ngày theo giờ Việt Nam (UTC+7).
 
 | Ngày | Quyết định | Chi tiết |
 | :--- | :--- | :--- |
+| 06/12/2026 | **Đồ họa đổi sang phong cách “sách bản đồ”** (theo ảnh mẫu logo của Shan): sách mở có bản đồ Việt Nam kẻ lưới, chữ đỏ son viền vàng, mây, núi, sóng, lửa, ấn son, trên nền chàm sẫm có lưới. Thay hướng “trang sách” nét mực, màu khắc gỗ phẳng (05/12). Logo mới, favicon, ảnh chia sẻ, trang đầu và màn tiêu đề đã dùng; giao diện trong trận chuyển sau | [art-direction.md](../design/art-direction.md), [art-pipeline.md](../design/art-pipeline.md) |
 | 06/12/2026 | **Bàn cờ ô cố định, không zoom** (kéo chuột hoặc phím mũi tên khi bản đồ rộng hơn màn hình); **menu hành động** hiện ngay sau khi đi, chọn lệnh là xong lượt, có nút Quay lại khi chưa hành động; **Dùng đồ, Trao đổi không hết lượt**; chơi được bằng cả chuột lẫn bàn phím | [combat-spec.md](combat-spec.md) |
 | 06/12/2026 | **NPC, cửa hàng, thao luyện**: chỉ nhân vật chủ chốt nhận EXP và vào đội hình; quân không tên và khách mời là NPC (theo lệnh hoặc tự hành); giữ "Nhận EXP phụ" để dồn EXP của NPC cho một nhân vật chủ chốt (cả trong thao luyện); làm cửa hàng, túi đồ, đồ dùng (bình thuốc…), khu thao luyện | [v10/npc-cua-hang-thao-luyen.md](../design/v10/npc-cua-hang-thao-luyen.md) |
 | 05/12/2026 | **Phần 10: Bùi Thị Xuân, Trần Quang Diệu, Võ Văn Dũng không ra trận**, chỉ nhắc ở đoạn kết Chương 12 (giữ kết quả rà soát nhân vật 05/12; ĐNTL, HLNTC không chép ba người ở các trận 1771–1789). Ch.2 "Nữ Tướng Cưỡi Voi" đổi thành trận đánh úp phủ Quy Nhơn năm 1773 | [v10/phan-10.md](../design/v10/phan-10.md) |
