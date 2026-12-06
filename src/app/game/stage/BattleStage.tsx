@@ -24,8 +24,7 @@ export interface StageView {
   items?: [number, number][];
   /** Ô đã ghé (vẽ mờ, có dấu tích). */
   visited?: [number, number][];
-  /** Ô có đồ đặt sẵn chưa ghé (chấm vàng nhỏ ở góc). */
-  finds?: [number, number][];
+
   /** Trận đêm: ô nằm ngoài tầm nhìn của quân ta (vẽ tối). Đơn vị địch ở đó đã bị lọc khỏi `units`. */
   fogTiles?: Set<number>;
 }
@@ -342,7 +341,6 @@ export default function BattleStage({ view, onTile, onHover, onLayout }: Props) 
           // Rương tạm: ô vuông vàng viền mực.
           marks.rect(ix * size + size * 0.3, iy * size + size * 0.35, size * 0.4, size * 0.3).fill(GOLD).stroke({ width: 1.5, color: INK });
         }
-        for (const [ix, iy] of v.finds ?? []) marks.circle(ix * size + size * 0.82, iy * size + size * 0.18, size * 0.08).fill(GOLD).stroke({ width: 1, color: INK });
         for (const [ix, iy] of v.visited ?? []) {
           marks.rect(ix * size + 1, iy * size + 1, size - 2, size - 2).fill({ color: INK, alpha: 0.12 });
           marks

@@ -306,11 +306,10 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
   const view: StageView = useMemo(() => {
     const items = (setup.items ?? []).filter((it) => !state.taken.includes(it.id)).map((it) => it.at);
     const visited = state.visited.map(unKey);
-    const finds = (setup.finds ?? []).filter((f) => !state.visited.includes(posKey(f.at))).map((f) => f.at);
     // Người ngồi thuyền không vẽ; thuyền có người chở ghi thêm số người.
     const onBoard = (u: UnitState) => state.units.filter((p) => p.aboard === u.id && p.hp > 0).length;
     const units = state.units.filter((u) => !u.aboard && shown(u)).map((u) => (onBoard(u) ? { ...u, label: `${u.label ?? shortName(u.name)}+${onBoard(u)}` } : u));
-    const v: StageView = { grid, units, dangerTiles: danger, cursor: inspect ?? undefined, phase: state.phase, items, visited, finds };
+    const v: StageView = { grid, units, dangerTiles: danger, cursor: inspect ?? undefined, phase: state.phase, items, visited };
     const vision = visionOf(setup, state);
     if (vision !== undefined) {
       const eyes = alive(state, "player");

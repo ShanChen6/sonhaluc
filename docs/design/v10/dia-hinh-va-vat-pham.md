@@ -73,7 +73,7 @@ Nhóm theo vai trò trên bản đồ:
     | Cửa động | Dò trong động | 40% | Thuốc trị thương (2) · 100 quan (2) · 2 vật liệu rèn (1) |
     | Bến đò | Hỏi nhà đò | 40% | Lương khô (2) · 50 quan (2) · Lương thảo +5 (1) |
 
-  - **Cố định**: chương khai báo `finds` (ô, tên chỗ, món đồ); ghé là chắc chắn có. Ô có đồ cố định có chấm vàng nhỏ ở góc. Mẫu: Phần 1 Ch.1 (Lò rèn Đường Lâm: Giáo sắt; Nhà trưởng làng: Thuốc trị thương), Ch.4 (Nhà trưởng làng, Kho bến đò).
+  - **Cố định**: chương khai báo `finds` (ô, tên chỗ, món đồ); ghé là chắc chắn có. Bản đồ **không đánh dấu** ô nào có đồ (Shan 07/12/2026), người chơi tự dò; chỉ ô đã ghé được vẽ mờ có dấu tích. Nên đặt đồ cố định ở chỗ hợp lý (làng, lò rèn, kho, bến) để người chơi đoán được. Mẫu: Phần 1 Ch.1 (Lò rèn Đường Lâm: Giáo sắt; Nhà trưởng làng: Thuốc trị thương), Ch.4 (Nhà trưởng làng, Kho bến đò).
   - Đồ dùng, vũ khí vào túi người ghé nếu còn chỗ (NPC không có túi); túi đầy, hoặc là tiền, vật liệu thì **về kho chung khi thắng trận** (thua thì mất). Lương thảo cộng ngay.
 - **Rương trên bản đồ** (ô vàng nhỏ): 25 chương, 63 rương. Bước vào ô là nhặt; cho Lương thảo (nếu có số) và tính vào nhiệm vụ kiểu "Mở 2 rương".
 - **Đồ mang theo**: mỗi nhân vật chủ chốt có túi 4 ô (ngoài vũ khí đang cầm). Dùng đồ, trao đổi trong trận không hết lượt.
