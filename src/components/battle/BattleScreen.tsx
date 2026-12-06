@@ -886,6 +886,8 @@ function UnitCard({ u, cargo }: { u: UnitState; cargo?: string[] }) {
     <div className="rounded border border-dam/30 p-2 text-sm" data-testid="unit-card">
       <p className="font-semibold">
         {u.name} <span className="font-normal text-dam">({u.faction === "player" ? "ta" : "địch"})</span>
+        {u.moveType === "cavalry" && <span data-testid="role" className="font-normal"> · Kỵ binh</span>}
+        {u.shield && <span data-testid="role" className="font-normal"> · Khiên binh</span>}
         {(u.isProtected || u.isBoss) && <span className="ml-1 text-son">★</span>}
         {u.stuck && <span className="ml-1 text-son">(mắc cọc)</span>}
         {u.structure && <span className="ml-1 text-dam">(công trình)</span>}
@@ -923,6 +925,8 @@ function ForecastPanel({ fc, me, foe }: { fc: Forecast; me: UnitState; foe: Unit
           {st.strikes > 1 && " ×2"}
           {st.triangle > 0 && " ▲"}
           {st.triangle < 0 && " ▼"}
+          {st.effective && <span data-testid="effective"> · khắc chế</span>}
+          {st.shielded && <span data-testid="shielded"> · khiên đỡ</span>}
         </p>
         <p>Trúng {st.canStrike ? `${st.hit}%` : "—"}</p>
         <p>Chí mạng {st.canStrike ? `${st.crit}%` : "—"}</p>

@@ -319,6 +319,7 @@ function instantiate(p: Placement, faction: "player" | "enemy", areas: Record<st
     growth: faction === "player" ? def.growthRates : undefined,
     ...(def.structure ? { structure: true } : {}),
     ...(def.passive ? { passive: true } : {}),
+    ...(def.shield ? { shield: true } : {}),
     // Chỉ nhân vật chủ chốt (nhân vật lịch sử không phải khách mời) nhận EXP và vào đội hình; quân không tên là NPC.
     ...(def.transient || (faction === "player" && !isKeyDef(def)) ? { transient: true } : {}),
     ...(faction === "player" && p.auto ? { auto: true } : {}),

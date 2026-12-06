@@ -61,11 +61,43 @@ describe("công thức", () => {
     assert.equal(triangleSign(RULESET, sword, spear), -1);
     assert.equal(triangleSign(RULESET, sword, axe), 1);
     assert.equal(triangleSign(RULESET, axe, spear), 1);
-    const fAdv = forecast(ctx(), spear, spear.pos, sword).attacker;
+    const footSword = mkUnit("v", "enemy", [1, 0], { weaponId: "kiem-sat" });
+    const fAdv = forecast(ctx(), spear, spear.pos, footSword).attacker;
     const plainEnemy = mkUnit("p", "enemy", [1, 0], { weaponId: "quat-lenh" });
     const fNone = forecast(ctx(), spear, spear.pos, plainEnemy).attacker;
     assert.equal(fAdv.damage - fNone.damage, 1);
     assert.equal(fAdv.hit - fNone.hit, 15);
+  });
+
+  it("lớp vai trò: giáo khắc kỵ binh, rìu khắc khiên binh (×effectiveMult)", () => {
+    const stats = { atk: 10, def: 2 };
+    const spear = mkUnit("s", "player", [0, 0], { weaponId: "giao-sat", stats });
+    const horse = mkUnit("h", "enemy", [1, 0], { moveType: "cavalry", weaponId: "giao-sat", stats });
+    const foot = mkUnit("f", "enemy", [1, 0], { weaponId: "giao-sat", stats });
+    const onHorse = forecast(ctx(), spear, spear.pos, horse).attacker;
+    const onFoot = forecast(ctx(), spear, spear.pos, foot).attacker;
+    assert.equal(onHorse.effective, true);
+    assert.equal(onFoot.effective, false);
+    assert.ok(onHorse.damage > onFoot.damage);
+    const axe = mkUnit("x", "player", [0, 0], { weaponId: "dao-phu", stats });
+    const shield = mkUnit("k", "enemy", [1, 0], { weaponId: "dao-phu", shield: true, stats });
+    const plain = mkUnit("p", "enemy", [1, 0], { weaponId: "dao-phu", stats });
+    assert.equal(forecast(ctx(), axe, axe.pos, shield).attacker.effective, true);
+    assert.ok(forecast(ctx(), axe, axe.pos, shield).attacker.damage > forecast(ctx(), axe, axe.pos, plain).attacker.damage);
+  });
+
+  it("khiên binh: cung nỏ mất một nửa sát thương, kiếm thì không", () => {
+    const stats = { atk: 12, def: 2 };
+    const bow = mkUnit("b", "player", [0, 0], { weaponId: "cung-go", stats });
+    const shield = mkUnit("k", "enemy", [2, 0], { shield: true, stats });
+    const plain = mkUnit("p", "enemy", [2, 0], { stats });
+    const vsShield = forecast(ctx(), bow, bow.pos, shield).attacker;
+    const vsPlain = forecast(ctx(), bow, bow.pos, plain).attacker;
+    assert.equal(vsShield.shielded, true);
+    assert.equal(vsShield.damage, Math.floor((vsPlain.damage * (100 - RULESET.rules.shield!.rangedReduction)) / 100));
+    const sword = mkUnit("w", "player", [1, 0], { stats });
+    const near = mkUnit("n", "enemy", [2, 0], { shield: true, stats });
+    assert.equal(forecast(ctx(), sword, sword.pos, near).attacker.shielded, false);
   });
 
   it("địa hình: rừng cộng Avoid và Def cho bên bị đánh", () => {

@@ -53,6 +53,17 @@ Bên bất lợi nhận giá trị âm tương ứng.
 - Thuyền nhẹ **mất** lợi thế trước Chiến thuyền lớn khi đứng trên ô cọc ngầm bị lộ hoặc trúng hỏa công (đúng ghi chú “khi bị bắt bài” trong GDD).
 - Đòn công sự (`siege`, `firearm`) nhân `SpecialMult = 1.5` lên ô `fortification`, đổi lại `durabilityCostPerUse = 2`.
 
+### Lớp vai trò (Shan chốt 07/12/2026)
+
+Đặt chồng lên vòng 3, không thay vòng. Tính theo `effectiveAgainst` của vũ khí (`SpecialMult = effectiveMult`, hiện `1.5`) và cờ `shield` của đơn vị.
+
+| Vai trò | Ưu | Khắc nó |
+| :--- | :--- | :--- |
+| Kỵ binh (`moveType: cavalry`) | Đi xa | Mọi vũ khí giáo (`spear`) có `effectiveAgainst: ["cavalry"]`: sát thương ×1.5 |
+| Khiên binh (`shield: true` ở UnitDef) | Cung, nỏ, hỏa khí chỉ gây `100 − shield.rangedReduction` % sát thương (hiện còn 50%, làm tròn xuống) | Vũ khí rìu (`axe`) có `effectiveAgainst: ["shield"]`: sát thương ×1.5 |
+
+Dự báo hiện `· khắc chế` khi vũ khí khắc gấp mục tiêu, `· khiên đỡ` khi bị khiên giảm. Thẻ đơn vị ghi “Kỵ binh” / “Khiên binh”. Quân mẫu: `linh-khien-don` (Lính khiên, Phần 1) giữ trang trại Ch.1. Ghi chú: p8-ch06 đổi Trần Hiệp, Lý Lượng sang `in-range` vì giáo khắc kỵ khiến trận đứng yên tự thắng ở mức Khó.
+
 ## Sĩ khí (Morale, 0–100)
 
 Mỗi phe có một chỉ số Sĩ khí chung.

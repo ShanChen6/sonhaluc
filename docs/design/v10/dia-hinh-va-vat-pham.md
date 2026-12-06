@@ -59,6 +59,10 @@ Nhóm theo vai trò trên bản đồ:
 - Người trên thuyền không đánh, không bị đánh, không tỏa hiệu ứng. **Thuyền chìm**: người trên thuyền bơi vào ô đứng được gần nhất (trong 2 ô), không có thì gục.
 - Số chỗ và độ chậm ở `content/rules/constants.json` mục `boarding` (số tạm). Thử ở Phần 1 Ch.7 Khảo Sát Bạch Đằng.
 
+### 1.3 Vai trò quân (Shan chốt 07/12/2026)
+
+Ngoài vòng Kiếm > Rìu > Giáo: **giáo khắc kỵ binh**, **Khiên binh** đỡ một nửa sát thương cung, nỏ, hỏa khí nhưng **bị rìu phá** (rìu ×1.5). Chi tiết: [combat-spec.md](../../implementation/combat-spec.md), mục Lớp vai trò.
+
 ## 2. Vật phẩm: kiếm ở đâu
 
 ### 2.1 Trong trận

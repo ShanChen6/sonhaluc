@@ -853,6 +853,29 @@
         "lck": 4,
         "mov": 5
       }
+    },
+    {
+      "id": "linh-khien-don",
+      "name": "Lính khiên",
+      "label": "Khiên",
+      "part": 1,
+      "isHistorical": false,
+      "archetypes": [
+        "vanguard"
+      ],
+      "moveType": "foot",
+      "weaponId": "kiem-sat",
+      "shield": true,
+      "stats": {
+        "hp": 19,
+        "atk": 5,
+        "def": 5,
+        "res": 0,
+        "dex": 3,
+        "spd": 3,
+        "lck": 1,
+        "mov": 4
+      }
     }
   ]
 }

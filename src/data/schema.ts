@@ -30,6 +30,8 @@ export const unitDefSchema = z
     structure: z.boolean().optional(),
     /** Không hành động, không phản đòn. */
     passive: z.boolean().optional(),
+    /** Khiên binh (đỡ cung nỏ, bị rìu khắc). */
+    shield: z.boolean().optional(),
     /** Không ghi vào đội hình (dân thường, cận thần). */
     transient: z.boolean().optional(),
     /** Cùng một nhân vật lịch sử ở phần khác (id UnitDef gốc), để tính Di sản nhân vật. */

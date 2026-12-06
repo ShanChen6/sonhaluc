@@ -83,6 +83,10 @@
       "riskBoss": 0.2
     }
   },
+  "shield": {
+    "$comment": "Khiên binh (Shan 07/12/2026): giảm % sát thương cung, nỏ, hỏa khí. Số tạm.",
+    "rangedReduction": 50
+  },
   "boarding": {
     "$comment": "Chở quân trên thuyền (Shan 07/12/2026). Số chỗ theo kiểu thuyền; mỗi người trên thuyền làm thuyền đi ít đi movPenalty ô, tối thiểu 1. Số tạm.",
     "capacity": {

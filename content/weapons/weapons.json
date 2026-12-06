@@ -1,5 +1,5 @@
 {
-  "$comment": "Vũ khí cơ bản. Số tạm.",
+  "$comment": "Vũ khí cơ bản. Số tạm. effectiveAgainst (07/12/2026): giáo khắc kỵ binh, rìu khắc khiên binh (×effectiveMult).",
   "weapons": [
     {
       "id": "kiem-sat",
@@ -27,7 +27,10 @@
         1
       ],
       "durability": 40,
-      "durabilityCostPerUse": 1
+      "durabilityCostPerUse": 1,
+      "effectiveAgainst": [
+        "cavalry"
+      ]
     },
     {
       "id": "giao-ky",
@@ -41,7 +44,10 @@
         1
       ],
       "durability": 40,
-      "durabilityCostPerUse": 1
+      "durabilityCostPerUse": 1,
+      "effectiveAgainst": [
+        "cavalry"
+      ]
     },
     {
       "id": "dao-phu",
@@ -55,7 +61,10 @@
         1
       ],
       "durability": 40,
-      "durabilityCostPerUse": 1
+      "durabilityCostPerUse": 1,
+      "effectiveAgainst": [
+        "shield"
+      ]
     },
     {
       "id": "cung-go",
@@ -195,7 +204,10 @@
         1
       ],
       "durability": 30,
-      "durabilityCostPerUse": 1
+      "durabilityCostPerUse": 1,
+      "effectiveAgainst": [
+        "cavalry"
+      ]
     },
     {
       "id": "hoa-sung",

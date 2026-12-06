@@ -80,6 +80,10 @@ export interface StrikeStats {
   strikes: number;
   triangle: -1 | 0 | 1;
   broken: boolean;
+  /** Vũ khí khắc gấp mục tiêu (giáo đánh kỵ, rìu đánh khiên…). */
+  effective: boolean;
+  /** Mục tiêu là khiên binh, đòn đánh xa bị giảm. */
+  shielded: boolean;
 }
 
 /** Chỉ số một chiều: `me` đánh `foe`. */
@@ -107,14 +111,16 @@ export function strikeStats(ctx: CombatContext, me: Side, foe: Side, durability 
   const skill = ctx.bonus?.(me.unit, me.pos, foe.unit, initiating) ?? 0;
   const baseDmg = Math.max(0, atk + might + terrainBonus + skill + tri * r.triangle.damage - (def + foeTile.defBonus));
   const effective = w.effectiveAgainst?.some((e) =>
-    e === "fortification" ? foeTile.tags.includes("fortification") : e === "cavalry" ? foe.unit.moveType === "cavalry" : foe.unit.moveType === "boat-heavy",
-  );
+    e === "fortification" ? foeTile.tags.includes("fortification") : e === "cavalry" ? foe.unit.moveType === "cavalry" : e === "shield" ? !!foe.unit.shield : foe.unit.moveType === "boat-heavy",
+  ) ?? false;
+  const shielded = !!foe.unit.shield && (w.type === "bow" || w.type === "crossbow" || w.type === "firearm");
   const special = effective ? r.effectiveMult : 1;
   const myMorale = ctx.morale[me.unit.faction];
   const mySup = ctx.support?.(me.unit, me.pos);
   const foeSup = ctx.support?.(foe.unit, foe.pos);
   const reduced = (ctx.reduction?.(me.unit, foe.unit, foe.pos) ?? 0) + (foeSup?.reduce ?? 0);
-  const damage = Math.max(0, Math.round(baseDmg * moraleMult(set, myMorale) * special) - reduced);
+  const raw = Math.max(0, Math.round(baseDmg * moraleMult(set, myMorale) * special) - reduced);
+  const damage = shielded ? Math.floor((raw * (100 - (r.shield?.rangedReduction ?? 50))) / 100) : raw;
 
   // Cung/nỏ bị áp sát ở ô hẹp (rừng, đầm): −Hit và không phản đòn.
   const rangedCornered =
@@ -137,7 +143,7 @@ export function strikeStats(ctx: CombatContext, me: Side, foe: Side, durability 
   const followUp = me.unit.stats.spd - foe.unit.stats.spd >= r.followUpSpdGap && !heavyTerrain && !lowMorale;
   const canStrike = inReach;
 
-  return { canStrike, damage, hit, crit, strikes: canStrike ? (followUp ? 2 : 1) : 0, triangle: tri, broken };
+  return { canStrike, damage, hit, crit, strikes: canStrike ? (followUp ? 2 : 1) : 0, triangle: tri, broken, effective, shielded };
 }
 
 export interface Forecast {

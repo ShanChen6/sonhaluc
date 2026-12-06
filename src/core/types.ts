@@ -67,7 +67,7 @@ export interface WeaponDef {
   range: [number, number];
   durability: number;
   durabilityCostPerUse: number;
-  effectiveAgainst?: ("fortification" | "boat-heavy" | "cavalry")[];
+  effectiveAgainst?: ("fortification" | "boat-heavy" | "cavalry" | "shield")[];
 }
 
 export type Faction = "player" | "enemy";
@@ -130,6 +130,8 @@ export interface UnitState {
   revealed?: boolean;
   /** Đã rời bàn cờ: trốn thoát, rút lui hoặc bị bắt. */
   gone?: "escaped" | "retreated" | "captured";
+  /** Khiên binh: giảm sát thương cung, nỏ, hỏa khí (`rules.shield`); rìu khắc gấp. */
+  shield?: boolean;
   /** Đang ngồi trên thuyền có id này: không đứng trên bàn cờ, vị trí đi theo thuyền. */
   aboard?: string;
   /** Nhãn nhóm cho bộ đếm nhiệm vụ: gục thì tăng "down:<tag>", trốn thoát thì "escaped:<tag>". */
@@ -169,6 +171,8 @@ export interface Rules {
   };
   ai: AiWeights;
   aiDifficulty: Record<Difficulty, Partial<AiWeights>>;
+  /** Khiên binh đỡ đòn đánh xa: giảm `rangedReduction`% sát thương của cung, nỏ, hỏa khí. */
+  shield?: { rangedReduction: number };
   /** Chở quân trên thuyền: số chỗ theo kiểu di chuyển của thuyền, mỗi người trên thuyền làm thuyền đi ít đi `movPenalty` ô (tối thiểu 1). */
   boarding?: { capacity: Partial<Record<MoveType, number>>; movPenalty: number };
   progress: {
