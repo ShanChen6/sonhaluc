@@ -307,7 +307,10 @@
       "at": [
         0,
         9
-      ]
+      ],
+      "loot": {
+        "weapon": "no-cung"
+      }
     },
     {
       "id": "ruong-2",
@@ -317,7 +320,10 @@
         12,
         0
       ],
-      "supply": 6
+      "supply": 6,
+      "loot": {
+        "item": "ruou-khao-quan"
+      }
     },
     {
       "id": "ruong-3",
@@ -326,7 +332,10 @@
       "at": [
         19,
         9
-      ]
+      ],
+      "loot": {
+        "promo": "binh-phu"
+      }
     }
   ],
   "objectives": {

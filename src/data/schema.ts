@@ -73,7 +73,7 @@ export const conditionSchema: z.ZodType<Condition> = z.lazy(() =>
 
 const promotionItem = z.enum(["binh-phu", "chien-ma-lenh", "an-trien", "thien-menh-an"]);
 export const loot = z
-  .object({ supply: z.number().int().positive().optional(), money: z.number().int().positive().optional(), materials: z.number().int().positive().optional(), item: z.string().optional(), weapon: z.string().optional() })
+  .object({ supply: z.number().int().positive().optional(), money: z.number().int().positive().optional(), materials: z.number().int().positive().optional(), item: z.string().optional(), weapon: z.string().optional(), promo: promotionItem.optional() })
   .strict()
   .refine((l) => Object.keys(l).length === 1, "loot phải có đúng một trường");
 const reward = z.object({ money: z.number().int().positive().optional(), materials: z.number().int().positive().optional(), weapons: z.array(z.string()).optional(), items: z.partialRecord(promotionItem, z.number().int().positive()).optional() }).strict();
@@ -176,7 +176,8 @@ export const chapterSchema = z
     fire: z.object({ damage: z.number().int().positive(), winds: z.array(z.enum(["n", "s", "e", "w"])).min(1) }).strict().optional(),
     /** Cặp Đối thoại (lệnh `talk`): id ô đặt quân của người nói và của mục tiêu. */
     talks: z.array(z.object({ by: z.string(), target: z.string(), tag: z.string().optional(), join: z.boolean().optional(), scene: z.string().optional() }).strict()).optional(),
-    items: z.array(z.object({ id: z.string(), tag: z.string(), name: z.string(), at: pos, supply: z.number().int().nonnegative().optional() }).strict()),
+    /** Vật phẩm nhặt khi bước vào ô (rương, tài liệu, người bị trói…). `loot`: rương có món đồ hiếm chắc chắn có. */
+    items: z.array(z.object({ id: z.string(), tag: z.string(), name: z.string(), at: pos, supply: z.number().int().nonnegative().optional(), loot: loot.optional() }).strict()),
     /** Đồ đặt sẵn: ghé ô `at` (lệnh Ghé) là chắc chắn nhận `loot` (đúng một trường). */
     finds: z.array(z.object({ id: z.string(), at: pos, name: z.string(), loot: loot }).strict()).optional(),
     objectives: z.object({ primary: objective, secondary: z.array(objective), character: z.array(objective), mastery: z.array(objective) }).strict(),

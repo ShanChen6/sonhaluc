@@ -6,6 +6,7 @@ Ngày theo giờ Việt Nam (UTC+7).
 
 | Ngày | Quyết định | Chi tiết |
 | :--- | :--- | :--- |
+| 07/12/2026 | **Rương chắc chắn có đồ hiếm**, xịn hơn đồ ghé được; ô có đồ ghé được **không đánh dấu** trên bản đồ | [v10/dia-hinh-va-vat-pham.md](../design/v10/dia-hinh-va-vat-pham.md) mục 2.1 |
 | 07/12/2026 | **Chở quân bằng thuyền**: sông nước chỉ thủy binh, thuyền vào được; bộ binh lên thuyền đứng kề, thuyền thả quân lên bờ; người trên thuyền làm thuyền đi chậm lại | [v10/dia-hinh-va-vat-pham.md](../design/v10/dia-hinh-va-vat-pham.md) mục 1.2 |
 | 07/12/2026 | **Ghé để nhận đồ**: làng, lò rèn, cửa động, bến đò… có lệnh Ghé; đồ có hai loại: **ngẫu nhiên** (rút lại mỗi lần vào trận) và **cố định** (chương đặt sẵn, chắc chắn có) | [v10/dia-hinh-va-vat-pham.md](../design/v10/dia-hinh-va-vat-pham.md) |
 | 07/12/2026 | **Logo: huy hiệu núi sông** (đề xuất, chờ Shan duyệt) (vòng tròn vàng, núi chàm, mặt trời đỏ, sóng vàng + chữ đỏ son viền vàng), ảnh Shan tạo; favicon là huy hiệu cắt tròn. Thumbnail sách bản đồ làm ảnh chia sẻ. Bỏ logo vẽ bằng code | [art-direction.md](../design/art-direction.md) |

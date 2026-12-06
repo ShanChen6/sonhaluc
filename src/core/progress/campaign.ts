@@ -204,6 +204,10 @@ export function settleVictory(
       inventory.convoy.push({ weaponId: w, durability: opts.weaponOf?.(w).durability ?? 0 });
       gained.weapons!.push(w);
     }
+    for (const [k, n] of Object.entries(f.promos ?? {})) {
+      inventory.items![k] = (inventory.items![k] ?? 0) + n;
+      gained.items![k] = (gained.items![k] ?? 0) + n;
+    }
   }
   if (!Object.keys(gained.items!).length) delete gained.items;
   if (!Object.keys(inventory.items!).length) delete inventory.items;

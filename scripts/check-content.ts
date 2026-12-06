@@ -177,6 +177,7 @@ function checkChapter(f: string, c: ChapterDef): void {
     occupied.add(k);
   }
   for (const it of c.items) if (!inBounds(it.at)) err(`vật phẩm ${it.id} ra ngoài bản đồ`);
+  for (const it of c.items) if (it.loot) lootRefs.push({ where: `${where}: rương ${it.id}`, loot: it.loot });
   for (const fd of c.finds ?? []) {
     if (!inBounds(fd.at)) err(`đồ đặt sẵn ${fd.id} ra ngoài bản đồ`);
     lootRefs.push({ where: `${where}: đồ đặt sẵn ${fd.id}`, loot: fd.loot });

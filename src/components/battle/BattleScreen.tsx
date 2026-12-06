@@ -35,6 +35,7 @@ import {
 import { isShielded, SKILL } from "@/core/skills/skills";
 import type { BagSlot, UnitState } from "@/core/types";
 import { STAT_LABEL } from "@/components/labels";
+import { PROMOTION_ITEMS, type PromotionItem } from "@/core/progress/classes";
 import { shortName, type BoardLayout, type StageView } from "@/app/game/stage/BattleStage";
 import Dialogue from "@/components/story/Dialogue";
 import type { StoryScene } from "@/data/schema";
@@ -176,8 +177,11 @@ function describe(e: BattleEvent, s: BattleState): string | null {
       const mine = s.units.find((u) => u.id === e.unitIds[0])?.faction === "player";
       return mine ? `Quân ta thêm ${e.unitIds.length} đơn vị: ${e.unitIds.map(name).join(", ")}` : `Viện binh địch kéo tới (${e.unitIds.length} đơn vị)`;
     }
-    case "item":
-      return `${name(e.unitId)} nhặt được vật phẩm`;
+    case "item": {
+      const l = e.loot;
+      const what = !l ? "" : l.supply ? `Lương thảo +${l.supply}` : l.money ? `${l.money} quan` : l.materials ? `${l.materials} vật liệu rèn` : l.promo ? (PROMOTION_ITEMS[l.promo as PromotionItem] ?? l.promo) : (e.lootName ?? "một món đồ");
+      return `${name(e.unitId)} nhặt được ${e.name ?? "vật phẩm"}${l ? `: ${what}${e.stored ? " (về kho chung khi thắng trận)" : l.item || l.weapon ? " (vào túi)" : ""}` : ""}`;
+    }
     case "board":
       return `${name(e.unitId)} lên thuyền ${name(e.boatId)}`;
     case "drop":
@@ -186,7 +190,7 @@ function describe(e: BattleEvent, s: BattleState): string | null {
       return e.at ? `Thuyền chìm: ${name(e.unitId)} bơi vào bờ` : `Thuyền chìm: ${name(e.unitId)} gục`;
     case "visit": {
       const l = e.loot;
-      const what = !l ? "không có gì" : l.supply ? `Lương thảo +${l.supply}` : l.money ? `${l.money} quan` : l.materials ? `${l.materials} vật liệu rèn` : (e.name ?? "một món đồ");
+      const what = !l ? "không có gì" : l.supply ? `Lương thảo +${l.supply}` : l.money ? `${l.money} quan` : l.materials ? `${l.materials} vật liệu rèn` : l.promo ? (PROMOTION_ITEMS[l.promo as PromotionItem] ?? l.promo) : (e.name ?? "một món đồ");
       return `${name(e.unitId)} ${e.label.charAt(0).toLowerCase()}${e.label.slice(1)}: ${l ? "nhận " : ""}${what}${e.stored ? " (về kho chung khi thắng trận)" : l && (l.item || l.weapon) ? " (vào túi)" : ""}`;
     }
     case "use-item":

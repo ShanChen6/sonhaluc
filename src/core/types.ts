@@ -45,6 +45,8 @@ export interface Loot {
   materials?: number;
   item?: string;
   weapon?: string;
+  /** Vật phẩm thăng cấp (Binh Phù…): về kho chung khi thắng trận. */
+  promo?: string;
 }
 
 export interface VisitRule {

@@ -308,7 +308,10 @@
         17,
         7
       ],
-      "supply": 0
+      "supply": 0,
+      "loot": {
+        "materials": 3
+      }
     }
   ],
   "objectives": {

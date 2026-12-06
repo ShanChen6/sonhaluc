@@ -75,7 +75,17 @@ Nhóm theo vai trò trên bản đồ:
 
   - **Cố định**: chương khai báo `finds` (ô, tên chỗ, món đồ); ghé là chắc chắn có. Bản đồ **không đánh dấu** ô nào có đồ (Shan 07/12/2026), người chơi tự dò; chỉ ô đã ghé được vẽ mờ có dấu tích. Nên đặt đồ cố định ở chỗ hợp lý (làng, lò rèn, kho, bến) để người chơi đoán được. Mẫu: Phần 1 Ch.1 (Lò rèn Đường Lâm: Giáo sắt; Nhà trưởng làng: Thuốc trị thương), Ch.4 (Nhà trưởng làng, Kho bến đò).
   - Đồ dùng, vũ khí vào túi người ghé nếu còn chỗ (NPC không có túi); túi đầy, hoặc là tiền, vật liệu thì **về kho chung khi thắng trận** (thua thì mất). Lương thảo cộng ngay.
-- **Rương trên bản đồ** (ô vàng nhỏ): 25 chương, 63 rương. Bước vào ô là nhặt; cho Lương thảo (nếu có số) và tính vào nhiệm vụ kiểu "Mở 2 rương".
+- **Rương trên bản đồ** (ô vàng nhỏ, hiện rõ): bước vào ô là nhặt. **Rương chắc chắn có một món đồ hiếm, xịn hơn đồ ghé được** (Shan chốt 07/12/2026): vũ khí tốt hơn hàng thường, vật phẩm thăng cấp, nhiều tiền hoặc vật liệu. Rương còn tính vào nhiệm vụ kiểu "Mở 2 rương" và có thể kèm Lương thảo. Khai báo ở trường `loot` của `items` trong file chương. Hiện có:
+
+  | Chương | Rương | Đồ bên trong |
+  | :--- | :--- | :--- |
+  | P1 Ch.1 | Rương lúa giấu · Rương binh khí | Rượu khao quân (kèm Lương thảo +5) · Đao phủ việt |
+  | P1 Ch.10 | Kho vật liệu | 3 vật liệu rèn |
+  | P2 Ch.5 | Ba rương trong động | Nỏ · Rượu khao quân (kèm Lương thảo +6) · Binh Phù |
+  | P2 Ch.10 | Bốn hòm thuế | 300, 300, 300, 500 quan |
+  | P10 Ch.3 | Kho hỏa khí | Hỏa hổ |
+
+  Các ô nhặt khác (người bị trói, mật thư, bản đồ, nền công trình, chỗ cắm cọc…) là vật phẩm nhiệm vụ, không có đồ.
 - **Đồ mang theo**: mỗi nhân vật chủ chốt có túi 4 ô (ngoài vũ khí đang cầm). Dùng đồ, trao đổi trong trận không hết lượt.
 - Địch **không rơi đồ** khi bị hạ.
 

@@ -58,3 +58,21 @@ test("túi đầy hoặc tiền/vật liệu: về kho chung khi thắng trận"
   assert.deepEqual(rep.progress.inventory.goods, [{ itemId: "luong-kho", uses: 1 }]);
   assert.deepEqual(rep.rewards.goods, { "luong-kho": 1 });
 });
+
+test("rương: bước vào là nhặt, chắc chắn có món đồ hiếm; vật phẩm thăng cấp về kho khi thắng", () => {
+  const st: BattleSetup = {
+    ...setup(),
+    items: [
+      { id: "r1", tag: "ruong", name: "Rương binh khí", at: [0, 2], loot: { weapon: "dao-phu" } },
+      { id: "r2", tag: "ruong", name: "Rương trong động", at: [0, 3], loot: { promo: "binh-phu" } },
+    ],
+  };
+  const s0 = start(1);
+  let r = applyCommand(st, s0, { type: "act", unitId: "u", to: [0, 2], action: { kind: "wait" } });
+  const last = r.state.units.find((x) => x.id === "u")!.bag?.at(-1);
+  assert.equal(last?.kind === "weapon" ? last.weapon.id : undefined, "dao-phu");
+  r = applyCommand(st, { ...r.state, units: r.state.units.map((x) => ({ ...x, acted: false })) }, { type: "act", unitId: "u", to: [0, 3], action: { kind: "wait" } });
+  assert.deepEqual(r.state.found.promos, { "binh-phu": 1 });
+  const rep = settleVictory(RULESET.rules, emptyProgress(), st, s0, r.state);
+  assert.equal(rep.progress.inventory.items?.["binh-phu"], 1);
+});

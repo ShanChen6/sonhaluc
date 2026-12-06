@@ -22,6 +22,8 @@ export interface Item {
   at: Pos;
   /** Lương thảo nhận được khi nhặt. */
   supply?: number;
+  /** Rương: món đồ hiếm chắc chắn có bên trong. */
+  loot?: Loot;
 }
 
 /** Đồ đặt sẵn ở một ô (luôn có): ghé ô đó là nhận, không phụ thuộc may rủi. */
@@ -39,6 +41,8 @@ export interface Found {
   materials: number;
   goods: { itemId: string; uses: number }[];
   weapons: string[];
+  /** Vật phẩm thăng cấp theo id. */
+  promos: Record<string, number>;
 }
 
 export interface BattleSetup {
@@ -191,7 +195,7 @@ export type BattleEvent =
   | { type: "skill"; unitId: string; skill: string }
   | { type: "fire"; unitId: string; burned: string[]; wind: Wind }
   | { type: "reinforce"; unitIds: string[] }
-  | { type: "item"; unitId: string; itemId: string }
+  | { type: "item"; unitId: string; itemId: string; name?: string; loot?: Loot; lootName?: string; stored?: boolean }
   | { type: "use-item"; unitId: string; itemId: string; name: string; amount: number }
   | { type: "swap"; unitId: string; weaponId: string }
   | { type: "trade"; unitId: string; withId: string }
@@ -231,7 +235,7 @@ export function createBattle(
     taken: [],
     visited: [],
     lootRng: (opts.lootSeed ?? opts.seed ^ 0x10075) >>> 0,
-    found: { money: 0, materials: 0, goods: [], weapons: [] },
+    found: { money: 0, materials: 0, goods: [], weapons: [], promos: {} },
     supportPoints: {},
     attackedBy: {},
     tileOverride: {},
@@ -336,7 +340,7 @@ function cloneState(s: BattleState): BattleState {
     collected: { ...s.collected },
     taken: [...s.taken],
     visited: [...s.visited],
-    found: { ...s.found, goods: [...s.found.goods], weapons: [...s.found.weapons] },
+    found: { ...s.found, goods: [...s.found.goods], weapons: [...s.found.weapons], promos: { ...s.found.promos } },
     supportPoints: { ...s.supportPoints },
     attackedBy: Object.fromEntries(Object.entries(s.attackedBy).map(([k, v]) => [k, [...v]])),
     tileOverride: { ...s.tileOverride },
@@ -867,7 +871,8 @@ function moveAlong(setup: BattleSetup, s: BattleState, u: UnitState, path: Pos[]
       s.collected[it.tag] = (s.collected[it.tag] ?? 0) + 1;
       bump(s, `collected:${it.tag}`);
       if (it.supply && s.supply.player !== null) s.supply.player += it.supply;
-      events.push({ type: "item", unitId: u.id, itemId: it.id });
+      const got = it.loot ? grantLoot(setup, s, u, it.loot) : undefined;
+      events.push({ type: "item", unitId: u.id, itemId: it.id, name: it.name, ...(it.loot ? { loot: it.loot } : {}), ...(got?.name ? { lootName: got.name } : {}), ...(got?.stored ? { stored: true } : {}) });
     }
   }
 
@@ -982,42 +987,55 @@ function rollLoot(s: BattleState, rule: VisitRule): Loot | undefined {
   return out;
 }
 
+/** Trao một món đồ cho `u`: Lương thảo cộng ngay; đồ dùng, vũ khí vào túi nếu còn chỗ; còn lại (và tiền, vật liệu, vật phẩm thăng cấp) về kho khi thắng. */
+function grantLoot(setup: BattleSetup, s: BattleState, u: UnitState, loot: Loot): { name?: string; stored: boolean } {
+  const cap = setup.set.rules.progress.bagSize - 1;
+  const room = !u.transient && (u.bag?.length ?? 0) < cap;
+  if (loot.supply) {
+    if (s.supply.player !== null) s.supply.player += loot.supply;
+    return { stored: false };
+  }
+  if (loot.money) {
+    s.found.money += loot.money;
+    return { stored: true };
+  }
+  if (loot.materials) {
+    s.found.materials += loot.materials;
+    return { stored: true };
+  }
+  if (loot.promo) {
+    s.found.promos[loot.promo] = (s.found.promos[loot.promo] ?? 0) + 1;
+    return { name: loot.promo, stored: true };
+  }
+  if (loot.item) {
+    const def = setup.lootDefs?.items[loot.item];
+    if (def && room) {
+      u.bag = [...(u.bag ?? []), { kind: "item", item: def, uses: def.uses }];
+      return { name: def.name, stored: false };
+    }
+    s.found.goods.push({ itemId: loot.item, uses: def?.uses ?? 1 });
+    return { name: def?.name ?? loot.item, stored: true };
+  }
+  if (loot.weapon) {
+    const def = setup.lootDefs?.weapons[loot.weapon];
+    if (def && room) {
+      u.bag = [...(u.bag ?? []), { kind: "weapon", weapon: def, durability: def.durability }];
+      return { name: def.name, stored: false };
+    }
+    s.found.weapons.push(loot.weapon);
+    return { name: def?.name ?? loot.weapon, stored: true };
+  }
+  return { stored: false };
+}
+
 function applyVisit(setup: BattleSetup, s: BattleState, u: UnitState, events: BattleEvent[]): void {
   const v = visitAt(setup, s, u.pos)!;
   s.visited.push(posKey(u.pos));
   bump(s, "visited");
   const loot = v.find ? v.find.loot : rollLoot(s, v.rule!);
-  let stored = false;
-  let name: string | undefined;
-  if (loot) {
-    const cap = setup.set.rules.progress.bagSize - 1;
-    const room = !u.transient && (u.bag?.length ?? 0) < cap;
-    if (loot.supply) {
-      if (s.supply.player !== null) s.supply.player += loot.supply;
-    } else if (loot.money) {
-      s.found.money += loot.money;
-      stored = true;
-    } else if (loot.materials) {
-      s.found.materials += loot.materials;
-      stored = true;
-    } else if (loot.item) {
-      const def = setup.lootDefs?.items[loot.item];
-      name = def?.name ?? loot.item;
-      if (def && room) u.bag = [...(u.bag ?? []), { kind: "item", item: def, uses: def.uses }];
-      else {
-        s.found.goods.push({ itemId: loot.item, uses: def?.uses ?? 1 });
-        stored = true;
-      }
-    } else if (loot.weapon) {
-      const def = setup.lootDefs?.weapons[loot.weapon];
-      name = def?.name ?? loot.weapon;
-      if (def && room) u.bag = [...(u.bag ?? []), { kind: "weapon", weapon: def, durability: def.durability }];
-      else {
-        s.found.weapons.push(loot.weapon);
-        stored = true;
-      }
-    }
-  }
+  const got = loot ? grantLoot(setup, s, u, loot) : undefined;
+  const stored = got?.stored;
+  const name = got?.name;
   events.push({ type: "visit", unitId: u.id, label: v.find?.name ?? v.label, ...(loot ? { loot } : {}), ...(name ? { name } : {}), ...(stored ? { stored } : {}) });
 }
 
