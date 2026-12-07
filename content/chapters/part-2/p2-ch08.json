@@ -8,48 +8,74 @@
   "seed": 2208,
   "map": {
     "legend": {
-      ".": "plain",
-      "=": "road",
-      "h": "hill",
+      "b": "bridge",
+      "W": "citadel-wall",
       "f": "forest",
-      "F": "fort",
-      "v": "village",
-      "R": "river",
-      "w": "shallow-water",
-      "T": "mudflat",
+      "g": "gate",
+      "h": "hill",
+      "m": "mudflat",
+      "P": "palace",
+      ".": "plain",
+      "r": "river",
+      "=": "road",
+      "L": "smithy",
       "s": "swamp",
-      "b": "bridge"
+      "v": "village"
     },
     "rows": [
-      "..h...F...f....wRRR..",
-      ".F..h.FF......TwRRR.F",
-      "......=.......TwRRRFF",
-      "..f...=...h...TwRRR..",
-      "......=.......T.wRR..",
-      "h..====..===..T.wbb.v",
-      "......=..=v=..T.wRR..",
-      "..v...=..=.=..TwRRR..",
-      "......=..===..TwRRR.f",
-      ".f..h.=.......TwRRR..",
-      "......=====.====wbb..",
-      "..h........F.....wR.."
+      ".............................mrrrm......",
+      "......................hhhhh..mrrrm......",
+      "...WWWWWWWW.fffff.....hhhhh..mrrrmWWWWWW",
+      "...W.PPP..W.fffff.....hhhhh..mrrrmW.PPPW",
+      "...W.PPP..W.ffLff............mrrrmW.PPPW",
+      "...W......W.fffff....ssss....mmmmmg....W",
+      "...W......W..........ssss....mrrrmW....W",
+      "...W......W..........ssss....mrrrmW....W",
+      "...WWWgWWWW.................==bbbbWWWWWW",
+      "......=.....................=mrrrm......",
+      "fff...=.................v...=mrrrm......",
+      "fff...=.....................=mrrrmhhhh..",
+      "fff...=.....................=mrrrmhhhh..",
+      "....=.=======================mrrrmhhhh..",
+      "....=.....v........=.........mrrrm......",
+      "....=..............=.........mrrrm......",
+      "....=....hhhh......=.........mrrrm..v...",
+      "....=....hhhh......=.........mrrrm......",
+      ".WWWgWWW.hhhh......=.........mrrrm......",
+      ".W.....W...........=.........mrrrm......",
+      ".W.....W....vv.....=.........bbbbb......",
+      ".W.....W.....v.....=.........mrrrm......",
+      ".W.....W........WWWgWWWW.....mrrrm.fffff",
+      ".W.....W........W......Wfffffmrrrm.fffff",
+      ".WWWWWWW........W......Wfffffmrrrm.fffff",
+      "................W......Wfffffmrrrm.fffff",
+      "................W......Wfffffmrrrm.fffff",
+      "................WWWWWWWW.....mrrrm......"
     ]
   },
   "areas": {
     "phong-chau": {
       "rect": [
-        5,
-        0,
-        7,
-        2
+        4,
+        3,
+        9,
+        7
       ]
     },
     "sieu-loai": {
       "rect": [
-        19,
-        1,
+        35,
+        3,
+        38,
+        7
+      ]
+    },
+    "xom-dan": {
+      "rect": [
+        12,
         20,
-        2
+        13,
+        21
       ]
     }
   },
@@ -61,72 +87,72 @@
       "id": "dinh-bo-linh",
       "unitId": "dinh-bo-linh",
       "at": [
-        11,
-        9
+        19,
+        14
       ]
     },
     {
       "id": "le-hoan",
       "unitId": "le-hoan",
       "at": [
-        9,
-        10
+        18,
+        14
       ]
     },
     {
       "id": "dinh-lien",
       "unitId": "dinh-lien",
       "at": [
-        8,
-        10
+        20,
+        14
       ]
     },
     {
       "id": "pham-phong-at",
       "unitId": "pham-phong-at",
       "at": [
-        12,
-        9
+        19,
+        15
       ]
     },
     {
       "id": "nguyen-bac",
       "unitId": "nguyen-bac",
       "at": [
-        10,
-        9
+        18,
+        15
       ]
     },
     {
       "id": "dinh-dien",
       "unitId": "dinh-dien",
       "at": [
-        13,
-        10
+        20,
+        15
       ]
     },
     {
       "id": "luu-co",
       "unitId": "luu-co",
       "at": [
-        10,
-        8
+        19,
+        16
       ]
     },
     {
       "id": "trinh-tu",
       "unitId": "trinh-tu",
       "at": [
-        7,
-        10
+        17,
+        15
       ]
     },
     {
       "id": "lang-1",
       "unitId": "lang-ven-de",
       "at": [
-        2,
-        7
+        10,
+        14
       ],
       "tag": "lang"
     },
@@ -134,8 +160,8 @@
       "id": "lang-2",
       "unitId": "lang-ven-de",
       "at": [
-        10,
-        6
+        24,
+        10
       ],
       "tag": "lang"
     },
@@ -143,8 +169,8 @@
       "id": "lang-3",
       "unitId": "lang-ven-de",
       "at": [
-        20,
-        5
+        36,
+        16
       ],
       "tag": "lang"
     }
@@ -155,7 +181,7 @@
       "unitId": "kieu-cong-han",
       "at": [
         6,
-        1
+        4
       ],
       "behavior": "hold",
       "isBoss": true,
@@ -167,7 +193,7 @@
       "unitId": "quan-su-quan",
       "at": [
         6,
-        3
+        7
       ],
       "behavior": "guard-area",
       "guardArea": "phong-chau",
@@ -177,8 +203,8 @@
       "id": "pc-cung",
       "unitId": "cung-su-quan",
       "at": [
-        7,
-        2
+        8,
+        5
       ],
       "behavior": "in-range",
       "tag": "t1"
@@ -187,8 +213,8 @@
       "id": "ly-khue",
       "unitId": "ly-khue",
       "at": [
-        20,
-        1
+        37,
+        4
       ],
       "behavior": "hold",
       "isBoss": true,
@@ -199,8 +225,8 @@
       "id": "sl-1",
       "unitId": "quan-su-quan",
       "at": [
-        19,
-        3
+        35,
+        5
       ],
       "behavior": "guard-area",
       "guardArea": "sieu-loai",
@@ -210,8 +236,8 @@
       "id": "sl-cung",
       "unitId": "cung-su-quan",
       "at": [
-        20,
-        4
+        37,
+        6
       ],
       "behavior": "in-range",
       "tag": "t2"
@@ -220,8 +246,8 @@
       "id": "tay-1",
       "unitId": "quan-su-quan",
       "at": [
-        1,
-        1
+        3,
+        20
       ],
       "behavior": "hold",
       "tag": "t3"
@@ -230,8 +256,8 @@
       "id": "tay-2",
       "unitId": "quan-su-quan",
       "at": [
-        2,
-        1
+        5,
+        21
       ],
       "behavior": "hold",
       "tag": "t3"
@@ -240,8 +266,8 @@
       "id": "tay-cung",
       "unitId": "cung-su-quan",
       "at": [
-        1,
-        2
+        2,
+        22
       ],
       "behavior": "in-range",
       "tag": "t3"
@@ -250,8 +276,8 @@
       "id": "nam-1",
       "unitId": "quan-su-quan",
       "at": [
-        11,
-        11
+        19,
+        24
       ],
       "behavior": "hold",
       "tag": "t4"
@@ -260,8 +286,8 @@
       "id": "nam-2",
       "unitId": "quan-su-quan",
       "at": [
-        12,
-        11
+        21,
+        25
       ],
       "behavior": "hold",
       "tag": "t4"
@@ -270,8 +296,8 @@
       "id": "nam-cung",
       "unitId": "cung-su-quan",
       "at": [
-        10,
-        11
+        17,
+        25
       ],
       "behavior": "in-range",
       "tag": "t4"
@@ -280,8 +306,8 @@
       "id": "ky-1",
       "unitId": "ky-su-quan",
       "at": [
-        2,
-        4
+        1,
+        14
       ],
       "behavior": "raid"
     },
@@ -289,7 +315,7 @@
       "id": "ky-2",
       "unitId": "ky-su-quan",
       "at": [
-        15,
+        26,
         5
       ],
       "behavior": "raid"
@@ -298,8 +324,8 @@
       "id": "sl-thuyen",
       "unitId": "thuyen-khoi-binh",
       "at": [
-        17,
-        8
+        31,
+        12
       ],
       "behavior": "charge"
     }
@@ -427,9 +453,61 @@
           "id": "p2-ch08-yen"
         }
       ]
+    },
+    {
+      "id": "xom-dan",
+      "trigger": {
+        "reached": "xom-dan"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p2-ch08-xom-dan"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "dan-xom-1",
+              "unitId": "dan-binh",
+              "at": [
+                12,
+                21
+              ],
+              "auto": true,
+              "behavior": "charge"
+            },
+            {
+              "id": "dan-xom-2",
+              "unitId": "dan-binh",
+              "at": [
+                11,
+                20
+              ],
+              "auto": true,
+              "behavior": "charge",
+              "weaponId": "cung-go"
+            }
+          ]
+        }
+      ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-hiem",
+      "tag": "ruong",
+      "name": "Rương bạc sứ quân",
+      "at": [
+        39,
+        27
+      ],
+      "loot": {
+        "money": 400
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -496,6 +574,7 @@
   "hints": [
     "Bốn thành ở bốn góc: chia quân. Hạ hết quân giữ một thành là dẹp yên thành đó và được thêm Lương thảo.",
     "Kỵ binh sứ quân nhắm vào làng: để vài người giữ làng.",
+    "Xóm dân phía tây nam khổ vì sứ quân đã lâu: tới đó thì có trai tráng xin theo đánh.",
     "Kiều Công Hãn, Lý Khuê về 0 HP thì rút chạy, vẫn tính là đã hạ.",
     "Thắng chương này mở thăng cấp Đinh Tiên Hoàng Đế cho Đinh Bộ Lĩnh."
   ],
@@ -514,5 +593,18 @@
   "dialogues": {
     "pre": "p2-ch08-pre",
     "post": "p2-ch08-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        14,
+        4
+      ],
+      "name": "Lò rèn trong rừng",
+      "loot": {
+        "weapon": "giao-ky"
+      }
+    }
+  ]
 }

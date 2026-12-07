@@ -336,6 +336,22 @@
       ]
     },
     {
+      "id": "p2-ch05-leu-tieu",
+      "title": "Đường tắt của tiều phu",
+      "setting": "Lều tiều phu dưới chân bãi đá. Ông lão tiều đang bó củi.",
+      "lines": [
+        {
+          "speaker": "Tiều phu",
+          "text": "Bãi đá này người lạ vào là lạc cả ngày. Tôi chặt củi ở đây ba chục năm, có lối xuyên thẳng ra bến lội. Để tôi dọn đống cành chắn lối."
+        },
+        {
+          "speaker": "Trịnh Tú",
+          "text": "Có lối thẳng thì kho lương phía nam sông không còn xa nữa.",
+          "note": "Tiều phu và lối tắt là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p2-ch05-luong",
       "title": "Ba kho đã cháy",
       "setting": "Kho lương thứ ba đổ sập trong lửa.",
@@ -390,6 +406,22 @@
         {
           "speaker": "Đinh Bộ Lĩnh",
           "text": "Ai giết quá tay một người họ Ngô thì hôm nay ta mất cả hai nhà."
+        }
+      ]
+    },
+    {
+      "id": "p2-ch06-den-tho",
+      "title": "Đền thờ Ngô Vương",
+      "setting": "Ngôi đền nhỏ trên đồi phía bắc, khói hương còn vương. Ông từ giữ đền nhận ra Lưu Cơ.",
+      "lines": [
+        {
+          "speaker": "Ông từ",
+          "text": "Các ông thắp nén nhang cho Ngô Vương là người họ Ngô đã thấy lòng. Cổng bắc trại Đường Lâm do cháu tôi giữ, tôi bảo nó mở cho các ông vào nói chuyện, đừng đánh nhau."
+        },
+        {
+          "speaker": "Đinh Bộ Lĩnh",
+          "text": "Ta đến để hai nhà thành một nhà. Đa tạ cụ.",
+          "note": "Ông từ và cổng bắc là hư cấu của game."
         }
       ]
     },
@@ -478,6 +510,22 @@
       ]
     },
     {
+      "id": "p2-ch07-am-tu",
+      "title": "Am tu dưới chân núi",
+      "setting": "Một cái am nhỏ khoét trong vách núi phía nam. Người tu già ngồi bên ngọn đèn dầu.",
+      "lines": [
+        {
+          "speaker": "Người tu già",
+          "text": "Đánh nhau mãi, dân quanh đây khổ lắm. Sau trại Tây Phù Liệt có lối mòn dân hái thuốc vẫn đi, lên tới cổng sau. Tôi chỉ đường để chuyện này sớm xong."
+        },
+        {
+          "speaker": "Đinh Bộ Lĩnh",
+          "text": "Xong trận này, ta cho người sửa lại am cho thầy.",
+          "note": "Am tu, người tu và lối mòn là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p2-ch07-den",
       "title": "Tắt đèn",
       "setting": "Tháp đèn hiệu cuối cùng đổ xuống. Trong các trại, quân Tây Phù Liệt gọi nhau mà không ai đáp.",
@@ -535,6 +583,22 @@
         {
           "speaker": "Nguyễn Bặc",
           "text": "Kỵ binh sứ quân hay cướp làng. Phải để người giữ làng."
+        }
+      ]
+    },
+    {
+      "id": "p2-ch08-xom-dan",
+      "title": "Trai tráng xóm dân",
+      "setting": "Xóm nhỏ phía tây nam, nhà cửa xơ xác vì sứ quân thu thuế mãi. Mấy trai tráng cầm gậy tre ra đón.",
+      "lines": [
+        {
+          "speaker": "Trai xóm",
+          "text": "Nghe ông Vạn Thắng đánh sứ quân, anh em xóm này xin theo. Ruộng bỏ hoang mấy mùa rồi, dẹp xong mới có ngày yên."
+        },
+        {
+          "speaker": "Lê Hoàn",
+          "text": "Theo thì đứng sau lưng quân ta, đừng xông lên trước.",
+          "note": "Xóm dân và trai tráng xin theo là hư cấu của game."
         }
       ]
     },

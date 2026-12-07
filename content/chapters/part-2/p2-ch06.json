@@ -8,44 +8,76 @@
   "seed": 2206,
   "map": {
     "legend": {
-      ".": "plain",
-      "=": "road",
-      "h": "hill",
+      "W": "citadel-wall",
       "f": "forest",
-      "L": "rampart",
-      "G": "gate",
-      "v": "village",
+      "F": "fort",
+      "g": "gate",
+      "G": "gate-closed",
+      "h": "hill",
       "P": "palace",
-      "s": "swamp"
+      ".": "plain",
+      "l": "reeds",
+      "=": "road",
+      "L": "smithy",
+      "s": "swamp",
+      "v": "village"
     },
     "rows": [
-      "h..f..h....h...f..",
-      ".h...=====..LLLLLL",
-      "..=..=...=..L....L",
-      "..=.hh...=..L.PP.L",
-      "===......===G.PP.L",
-      "..=...h.....L....L",
-      "..=...f..h..LLGLLL",
-      ".h=....=====..=...",
-      "..=..h.......h=.f.",
-      "f.====......f.=..h"
+      ".............fff.............fff",
+      ".vv...........P..............fff",
+      ".v..........hhhhh...WWWWGWWWWfff",
+      "..............=.....WF......Wfff",
+      "..............=.....W...PPP.Wfff",
+      "..............=....=g...PPP.W...",
+      "..............=....=W...PPP.W...",
+      "====================W.......W...",
+      ".....=.............=W......FW...",
+      ".....=...ffff......=WWWWWWWWW...",
+      ".....=...ffff......=............",
+      ".....=...ffff..hhh.=..ffff......",
+      ".....=.........hhh.=..ffff....Lv",
+      "..WWWgWWWW.....hhh.=............",
+      "..W......W.........=............",
+      "..W......W.........==========...",
+      "..W.PPP..W......................",
+      "..W.PPP..W.sssss.........lllllll",
+      "..W......W.sssss.........ll...ll",
+      "..WF.....W.sssss.........ll.v.ll",
+      "..WWWWWWWW...............ll...ll",
+      ".........................lllllll"
     ]
   },
   "areas": {
     "trong": {
       "rect": [
-        13,
-        2,
-        16,
-        5
+        21,
+        3,
+        27,
+        8
       ]
     },
     "su-gia-vung": {
       "rect": [
-        13,
-        7,
+        25,
         17,
-        9
+        31,
+        21
+      ]
+    },
+    "den-tho": {
+      "tiles": [
+        [
+          14,
+          1
+        ]
+      ]
+    },
+    "cong-bac": {
+      "tiles": [
+        [
+          24,
+          2
+        ]
       ]
     }
   },
@@ -57,56 +89,56 @@
       "id": "dinh-bo-linh",
       "unitId": "dinh-bo-linh",
       "at": [
-        2,
-        4
+        3,
+        7
       ]
     },
     {
       "id": "dinh-lien",
       "unitId": "dinh-lien",
       "at": [
-        2,
-        3
+        3,
+        6
       ]
     },
     {
       "id": "pham-phong-at",
       "unitId": "pham-phong-at",
       "at": [
-        3,
-        4
+        4,
+        7
       ]
     },
     {
       "id": "nguyen-bac",
       "unitId": "nguyen-bac",
       "at": [
-        1,
-        5
+        2,
+        8
       ]
     },
     {
       "id": "dinh-dien",
       "unitId": "dinh-dien",
       "at": [
-        2,
-        5
+        3,
+        8
       ]
     },
     {
       "id": "luu-co",
       "unitId": "luu-co",
       "at": [
-        1,
-        3
+        2,
+        7
       ]
     },
     {
       "id": "trinh-tu",
       "unitId": "trinh-tu",
       "at": [
-        0,
-        4
+        1,
+        7
       ]
     }
   ],
@@ -115,8 +147,8 @@
       "id": "nhat-khanh",
       "unitId": "ngo-nhat-khanh",
       "at": [
-        13,
-        4
+        25,
+        5
       ],
       "behavior": "hold",
       "isBoss": true,
@@ -126,8 +158,8 @@
       "id": "lam-1",
       "unitId": "quan-duong-lam",
       "at": [
-        11,
-        3
+        19,
+        4
       ],
       "behavior": "hold",
       "tag": "duong-lam"
@@ -136,8 +168,8 @@
       "id": "lam-2",
       "unitId": "quan-duong-lam",
       "at": [
-        11,
-        5
+        19,
+        6
       ],
       "behavior": "hold",
       "tag": "duong-lam"
@@ -146,8 +178,8 @@
       "id": "lam-3",
       "unitId": "cung-duong-lam",
       "at": [
-        14,
-        5
+        22,
+        6
       ],
       "behavior": "in-range",
       "tag": "duong-lam"
@@ -156,8 +188,8 @@
       "id": "lam-4",
       "unitId": "quan-duong-lam",
       "at": [
-        16,
-        2
+        24,
+        3
       ],
       "behavior": "hold",
       "tag": "duong-lam"
@@ -166,8 +198,8 @@
       "id": "xuong-xi",
       "unitId": "ngo-xuong-xi",
       "at": [
-        1,
-        8
+        5,
+        16
       ],
       "behavior": "hold",
       "isBoss": true,
@@ -177,8 +209,8 @@
       "id": "kieu-1",
       "unitId": "quan-binh-kieu",
       "at": [
-        2,
-        7
+        5,
+        14
       ],
       "behavior": "hold",
       "tag": "binh-kieu"
@@ -187,8 +219,8 @@
       "id": "kieu-2",
       "unitId": "quan-binh-kieu",
       "at": [
-        0,
-        9
+        4,
+        12
       ],
       "behavior": "hold",
       "tag": "binh-kieu"
@@ -197,8 +229,8 @@
       "id": "kieu-3",
       "unitId": "quan-binh-kieu",
       "at": [
-        3,
-        9
+        6,
+        12
       ],
       "behavior": "hold",
       "tag": "binh-kieu"
@@ -207,8 +239,8 @@
       "id": "giac-1",
       "unitId": "giac-bien",
       "at": [
-        16,
-        8
+        27,
+        18
       ],
       "behavior": "guard-area",
       "guardArea": "su-gia-vung"
@@ -217,8 +249,8 @@
       "id": "giac-2",
       "unitId": "giac-bien",
       "at": [
-        15,
-        9
+        28,
+        20
       ],
       "behavior": "guard-area",
       "guardArea": "su-gia-vung"
@@ -427,6 +459,28 @@
           "text": "Máu họ Ngô đã đổ quá nhiều: không còn đường hòa thân. Hãy rút quân làm lại."
         }
       ]
+    },
+    {
+      "id": "den-tho",
+      "trigger": {
+        "reached": "den-tho"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p2-ch06-den-tho"
+        },
+        {
+          "type": "set-tiles",
+          "area": "cong-bac",
+          "terrain": "gate"
+        },
+        {
+          "type": "morale",
+          "faction": "player",
+          "value": 5
+        }
+      ]
     }
   ],
   "talks": [
@@ -458,9 +512,21 @@
       "tag": "su-gia",
       "name": "Sứ giả họ Ngô bị giặc trói",
       "at": [
-        16,
-        9
+        29,
+        19
       ]
+    },
+    {
+      "id": "ruong-hiem",
+      "tag": "ruong",
+      "name": "Rương của giặc biển",
+      "at": [
+        31,
+        21
+      ],
+      "loot": {
+        "promo": "binh-phu"
+      }
     }
   ],
   "objectives": {
@@ -546,6 +612,7 @@
   "hints": [
     "Đinh Bộ Lĩnh đứng kề Ngô Nhật Khánh hoặc Ngô Xương Xí rồi chọn \"Đối thoại\". Lưu Cơ cũng thuyết được Ngô Xương Xí.",
     "Lính họ Ngô đứng giữ chỗ, chỉ đánh người tới gần: đi vòng, đừng giết quá 3 người.",
+    "Trên đồi phía bắc có đền thờ Ngô Vương. Người giữ đền quen người trong trại Đường Lâm.",
     "Hai người họ Ngô không theo đội sang chương sau."
   ],
   "rewards": {
@@ -560,5 +627,29 @@
   "dialogues": {
     "pre": "p2-ch06-pre",
     "post": "p2-ch06-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        30,
+        12
+      ],
+      "name": "Lò rèn ven đường",
+      "loot": {
+        "weapon": "kiem-sat"
+      }
+    },
+    {
+      "id": "xom-tay",
+      "at": [
+        1,
+        1
+      ],
+      "name": "Xóm tây",
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ]
 }

@@ -132,6 +132,12 @@
 * **Phạm Bạch Hổ:** Ra thì để tôi đón.
 * *(Ghi chú: Toàn thư chép Bộ Lĩnh đánh Đỗ Động mãi không được, về sau mới dẹp yên. Năm 951 Ngô Xương Văn và Ngô Xương Ngập cũng từng đem quân đánh Hoa Lư; game không dựng trận ấy.)*
 
+## p2-ch05-leu-tieu — Đường tắt của tiều phu
+* **Bối cảnh:** Lều tiều phu dưới chân bãi đá. Ông lão tiều đang bó củi.
+* **Tiều phu:** Bãi đá này người lạ vào là lạc cả ngày. Tôi chặt củi ở đây ba chục năm, có lối xuyên thẳng ra bến lội. Để tôi dọn đống cành chắn lối.
+* **Trịnh Tú:** Có lối thẳng thì kho lương phía nam sông không còn xa nữa.
+* *(Ghi chú: Tiều phu và lối tắt là hư cấu của game.)*
+
 ## p2-ch05-luong — Ba kho đã cháy
 * **Bối cảnh:** Kho lương thứ ba đổ sập trong lửa.
 * **Lưu Cơ:** Đêm nay trong động không còn gì mà nấu. Sáng mai Cảnh Thạc sẽ ra.
@@ -150,6 +156,12 @@
 * **Lưu Cơ:** Vậy đừng đánh. Đến nói chuyện. Người họ Ngô không cần thắng, chỉ cần giữ được thể diện.
 * **Đinh Liễn:** Lính của họ đứng giữ chỗ, chưa ra đánh. Đi vòng qua được.
 * **Đinh Bộ Lĩnh:** Ai giết quá tay một người họ Ngô thì hôm nay ta mất cả hai nhà.
+
+## p2-ch06-den-tho — Đền thờ Ngô Vương
+* **Bối cảnh:** Ngôi đền nhỏ trên đồi phía bắc, khói hương còn vương. Ông từ giữ đền nhận ra Lưu Cơ.
+* **Ông từ:** Các ông thắp nén nhang cho Ngô Vương là người họ Ngô đã thấy lòng. Cổng bắc trại Đường Lâm do cháu tôi giữ, tôi bảo nó mở cho các ông vào nói chuyện, đừng đánh nhau.
+* **Đinh Bộ Lĩnh:** Ta đến để hai nhà thành một nhà. Đa tạ cụ.
+* *(Ghi chú: Ông từ và cổng bắc là hư cấu của game.)*
 
 ## p2-ch06-nhat-khanh — Đối thoại: Ngô Nhật Khánh
 * **Bối cảnh:** Đinh Bộ Lĩnh tới trước mặt Ngô Nhật Khánh.
@@ -180,6 +192,12 @@
 * **Lưu Cơ:** Đèn còn sáng thì đánh trại nào cũng như đánh cả bốn.
 * **Đinh Bộ Lĩnh:** Tắt đèn trước. Rồi mới tới Nguyễn Siêu.
 
+## p2-ch07-am-tu — Am tu dưới chân núi
+* **Bối cảnh:** Một cái am nhỏ khoét trong vách núi phía nam. Người tu già ngồi bên ngọn đèn dầu.
+* **Người tu già:** Đánh nhau mãi, dân quanh đây khổ lắm. Sau trại Tây Phù Liệt có lối mòn dân hái thuốc vẫn đi, lên tới cổng sau. Tôi chỉ đường để chuyện này sớm xong.
+* **Đinh Bộ Lĩnh:** Xong trận này, ta cho người sửa lại am cho thầy.
+* *(Ghi chú: Am tu, người tu và lối mòn là hư cấu của game.)*
+
 ## p2-ch07-den — Tắt đèn
 * **Bối cảnh:** Tháp đèn hiệu cuối cùng đổ xuống. Trong các trại, quân Tây Phù Liệt gọi nhau mà không ai đáp.
 * **Trịnh Tú:** Tối cả rồi. Giờ mỗi trại chỉ biết lo thân mình.
@@ -201,6 +219,12 @@
 * **Đinh Liễn:** Cha, đây là Lê Hoàn. Người này coi được nghìn quân.
 * **Đinh Bộ Lĩnh:** Vậy giao cho y hai nghìn.
 * **Nguyễn Bặc:** Kỵ binh sứ quân hay cướp làng. Phải để người giữ làng.
+
+## p2-ch08-xom-dan — Trai tráng xóm dân
+* **Bối cảnh:** Xóm nhỏ phía tây nam, nhà cửa xơ xác vì sứ quân thu thuế mãi. Mấy trai tráng cầm gậy tre ra đón.
+* **Trai xóm:** Nghe ông Vạn Thắng đánh sứ quân, anh em xóm này xin theo. Ruộng bỏ hoang mấy mùa rồi, dẹp xong mới có ngày yên.
+* **Lê Hoàn:** Theo thì đứng sau lưng quân ta, đừng xông lên trước.
+* *(Ghi chú: Xóm dân và trai tráng xin theo là hư cấu của game.)*
 
 ## p2-ch08-yen — Bốn thành đã yên
 * **Bối cảnh:** Đồn cuối cùng hạ cờ.

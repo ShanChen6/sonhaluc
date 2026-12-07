@@ -8,46 +8,86 @@
   "seed": 2207,
   "map": {
     "legend": {
+      "c": "cave",
+      "W": "citadel-wall",
+      "x": "cliff",
+      "f": "forest",
+      "F": "fort",
+      "g": "gate",
+      "G": "gate-closed",
+      "h": "hill",
+      "M": "mountain",
+      "P": "palace",
       ".": "plain",
       "=": "road",
-      "h": "hill",
-      "f": "forest",
-      "M": "mountain",
-      "C": "cliff",
-      "c": "cave",
-      "G": "gate",
+      "L": "smithy",
       "s": "swamp",
-      "L": "rampart"
+      "v": "village"
     },
     "rows": [
-      "MMCCMM....MMCCCMMM",
-      "M....M..h.M.....CM",
-      "C.....=====.....CC",
-      "C..f..=...=..s..LG",
-      "M.....=...=.....LM",
-      "MM....=.h.====..LM",
-      "C.....=.......=..C",
-      "C..s..=..f....=..C",
-      "M.....=====...=..M",
-      "M.h...........=.MM",
-      "MMCCMMMM..MMCCMMMM"
+      "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM",
+      "M...............................",
+      "M.fff....................hhhh...",
+      "M.fff.......===========..hhhh...",
+      "M.fff....xxx=.........=..hhhh...",
+      "M........xxx=.........=.........",
+      "M........xxx=..fff..MM.WWWWWWWWx",
+      "M........xxx=..fff..MM.WF.....Wx",
+      "M........xxx=..fff..MM.W......Wx",
+      "M...........=.......MM.W..PPP.Wx",
+      "M===MMMM....===========g..PPP.Wx",
+      "M..=MMMM....=..........W..PPP.Wx",
+      "M..=MMMM....=...xxxx...W......Wx",
+      "M..=........=...xxxx...W.....FWx",
+      "M..==========...xxxx...WWWWGWWWx",
+      "M.....ssss......xxxx..xxxxxxxxxx",
+      "M.....ssss...fff......xxxxxxxxxx",
+      "M.....ssss...fff...............x",
+      "M............fff...............x",
+      "M.vL.........fff...............x",
+      "M.............c................x",
+      "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM"
     ]
   },
   "areas": {
     "trai": {
       "rect": [
-        13,
-        2,
-        16,
-        5
+        24,
+        7,
+        29,
+        13
       ]
     },
     "bac": {
       "rect": [
-        6,
-        0,
         12,
-        3
+        1,
+        22,
+        5
+      ]
+    },
+    "am-tu": {
+      "tiles": [
+        [
+          14,
+          20
+        ]
+      ]
+    },
+    "loi-sau": {
+      "tiles": [
+        [
+          27,
+          14
+        ],
+        [
+          27,
+          15
+        ],
+        [
+          27,
+          16
+        ]
       ]
     }
   },
@@ -60,15 +100,15 @@
       "unitId": "dinh-bo-linh",
       "at": [
         2,
-        4
+        10
       ]
     },
     {
       "id": "nguyen-bac",
       "unitId": "nguyen-bac",
       "at": [
-        3,
-        4
+        2,
+        9
       ]
     },
     {
@@ -76,7 +116,7 @@
       "unitId": "dinh-dien",
       "at": [
         2,
-        5
+        11
       ]
     },
     {
@@ -84,7 +124,7 @@
       "unitId": "dinh-lien",
       "at": [
         1,
-        4
+        10
       ]
     },
     {
@@ -92,7 +132,7 @@
       "unitId": "pham-phong-at",
       "at": [
         3,
-        5
+        9
       ]
     },
     {
@@ -100,15 +140,15 @@
       "unitId": "luu-co",
       "at": [
         1,
-        3
+        9
       ]
     },
     {
       "id": "trinh-tu",
       "unitId": "trinh-tu",
       "at": [
-        2,
-        3
+        1,
+        11
       ]
     }
   ],
@@ -117,8 +157,8 @@
       "id": "thap-1",
       "unitId": "thap-den-hieu",
       "at": [
-        8,
-        1
+        6,
+        2
       ],
       "tag": "thap"
     },
@@ -126,8 +166,8 @@
       "id": "thap-2",
       "unitId": "thap-den-hieu",
       "at": [
-        2,
-        9
+        5,
+        18
       ],
       "tag": "thap"
     },
@@ -135,8 +175,8 @@
       "id": "thap-3",
       "unitId": "thap-den-hieu",
       "at": [
-        8,
-        5
+        14,
+        9
       ],
       "tag": "thap"
     },
@@ -144,8 +184,8 @@
       "id": "thap-4",
       "unitId": "thap-den-hieu",
       "at": [
-        13,
-        7
+        20,
+        2
       ],
       "tag": "thap"
     },
@@ -153,8 +193,8 @@
       "id": "nguyen-sieu",
       "unitId": "nguyen-sieu",
       "at": [
-        15,
-        3
+        27,
+        10
       ],
       "behavior": "hold",
       "isBoss": true
@@ -163,8 +203,8 @@
       "id": "ve-1",
       "unitId": "quan-tay-phu-liet",
       "at": [
-        15,
-        2
+        26,
+        9
       ],
       "behavior": "hold"
     },
@@ -172,8 +212,8 @@
       "id": "ve-2",
       "unitId": "quan-tay-phu-liet",
       "at": [
-        15,
-        4
+        26,
+        11
       ],
       "behavior": "hold"
     },
@@ -181,8 +221,8 @@
       "id": "tpl-1",
       "unitId": "quan-tay-phu-liet",
       "at": [
-        6,
-        3
+        8,
+        8
       ],
       "behavior": "charge"
     },
@@ -190,8 +230,8 @@
       "id": "tpl-2",
       "unitId": "quan-tay-phu-liet",
       "at": [
-        10,
-        2
+        16,
+        3
       ],
       "behavior": "guard-area",
       "guardArea": "bac"
@@ -200,8 +240,8 @@
       "id": "tpl-3",
       "unitId": "quan-tay-phu-liet",
       "at": [
-        11,
-        6
+        15,
+        12
       ],
       "behavior": "charge"
     },
@@ -209,8 +249,8 @@
       "id": "tpl-cung-1",
       "unitId": "cung-tay-phu-liet",
       "at": [
-        12,
-        4
+        22,
+        8
       ],
       "behavior": "in-range"
     },
@@ -218,8 +258,26 @@
       "id": "tpl-cung-2",
       "unitId": "cung-tay-phu-liet",
       "at": [
-        9,
-        8
+        10,
+        16
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "tpl-4",
+      "unitId": "quan-tay-phu-liet",
+      "at": [
+        22,
+        10
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "tpl-cung-3",
+      "unitId": "cung-tay-phu-liet",
+      "at": [
+        24,
+        13
       ],
       "behavior": "in-range"
     }
@@ -250,8 +308,8 @@
               "id": "cuu-3-0",
               "unitId": "quan-tay-phu-liet",
               "at": [
-                13,
-                1
+                26,
+                2
               ],
               "behavior": "charge"
             },
@@ -259,8 +317,8 @@
               "id": "cuu-3-1",
               "unitId": "quan-tay-phu-liet",
               "at": [
-                14,
-                1
+                27,
+                2
               ],
               "behavior": "charge"
             }
@@ -292,8 +350,8 @@
               "id": "cuu-5-0",
               "unitId": "quan-tay-phu-liet",
               "at": [
-                13,
-                8
+                23,
+                18
               ],
               "behavior": "charge"
             },
@@ -301,8 +359,8 @@
               "id": "cuu-5-1",
               "unitId": "quan-tay-phu-liet",
               "at": [
-                14,
-                8
+                24,
+                18
               ],
               "behavior": "charge"
             }
@@ -334,7 +392,7 @@
               "id": "cuu-7-0",
               "unitId": "quan-tay-phu-liet",
               "at": [
-                11,
+                21,
                 1
               ],
               "behavior": "charge"
@@ -343,8 +401,8 @@
               "id": "cuu-7-1",
               "unitId": "quan-tay-phu-liet",
               "at": [
-                16,
-                6
+                29,
+                18
               ],
               "behavior": "charge"
             }
@@ -376,8 +434,8 @@
               "id": "cuu-9-0",
               "unitId": "quan-tay-phu-liet",
               "at": [
-                12,
-                8
+                22,
+                19
               ],
               "behavior": "charge"
             },
@@ -385,8 +443,8 @@
               "id": "cuu-9-1",
               "unitId": "quan-tay-phu-liet",
               "at": [
-                16,
-                7
+                28,
+                3
               ],
               "behavior": "charge"
             }
@@ -415,10 +473,40 @@
           "value": -15
         }
       ]
+    },
+    {
+      "id": "am-tu",
+      "trigger": {
+        "reached": "am-tu"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "loi-sau",
+          "terrain": "gate"
+        },
+        {
+          "type": "scene",
+          "id": "p2-ch07-am-tu"
+        }
+      ]
     }
   ],
   "vision": 2,
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-hiem",
+      "tag": "ruong",
+      "name": "Rương trong am",
+      "at": [
+        13,
+        20
+      ],
+      "loot": {
+        "promo": "chien-ma-lenh"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -503,7 +591,8 @@
   "hints": [
     "Trận đêm: chỉ thấy địch trong 2 ô quanh quân ta.",
     "Còn tháp đèn hiệu nào sáng thì lượt 3, 5, 7, 9 trại bên cạnh lại đem quân sang cứu.",
-    "Thắng chương này mở thăng cấp Vạn Thắng Vương cho Đinh Bộ Lĩnh."
+    "Thắng chương này mở thăng cấp Vạn Thắng Vương cho Đinh Bộ Lĩnh.",
+    "Trại Tây Phù Liệt có vách đá che phía nam. Người tu trong am dưới chân núi phía nam biết lối mòn lên cổng sau."
   ],
   "rewards": {
     "materials": 2
@@ -516,5 +605,18 @@
   "dialogues": {
     "pre": "p2-ch07-pre",
     "post": "p2-ch07-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        3,
+        19
+      ],
+      "name": "Lò rèn xóm núi",
+      "loot": {
+        "weapon": "dao-phu"
+      }
+    }
+  ]
 }
