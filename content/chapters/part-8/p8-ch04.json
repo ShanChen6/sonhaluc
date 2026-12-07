@@ -1,365 +1,373 @@
 {
   "id": "p8-ch04",
   "part": 8,
-  "stage": 2,
+  "stage": 1,
   "number": 4,
-  "title": "Giải Phóng Trà Lân (1424)",
-  "context": "Mùa đông năm 1424 Lê Lợi vây Tri phủ Trà Lân Cầm Bành, ông dựng rào lũy trên đỉnh núi chờ viện. Phương Chính tới Nghệ An không dám tiến, gửi thư xin giải vây; Lê Lợi viết thư thả trên bè trôi xuống, giả cách xin hòa để kéo dài; Cầm Bành biết viện binh không tới, mở cửa thành ra hàng, Lê Lợi ra lệnh không giết một người nào (Toàn thư). Nguyễn Trãi, Trần Nguyên Hãn có mặt ở đây là suy diễn; cắt nguồn nước là chi tiết GDD không có trong sử nên game bỏ.",
-  "seed": 8104,
+  "title": "Lê Lai Cứu Chúa (1419)",
+  "context": "Năm 1418 nghĩa quân nhiều lần bị vây, Lê Lợi cùng các tướng nương náu trên núi Chí Linh, hết lương (Toàn thư). Chuyện Lê Lai mặc áo vua, cưỡi voi xông vào quân Minh nhận là Lê Lợi để chúa thoát vây là **truyền thuyết** do các sách đời sau chép; Toàn thư không chép chuyện này. Năm 1419 theo GDD.",
+  "seed": 8103,
   "map": {
     "legend": {
       ".": "plain",
       "h": "hill",
       "f": "forest",
-      "#": "rampart",
-      "K": "fort",
-      "G": "gate",
-      "w": "shallow-water",
-      "R": "river",
-      "=": "road"
+      "M": "mountain"
     },
     "rows": [
-      "ff....f.....h....f.wRR",
-      "f..hhhhhh.......f..wRR",
-      "..hh####hh..f......wRR",
-      ".hh#hKKh#hh.....f..wRR",
-      ".hh#KKKh#hh........wRR",
-      "..h#hhhh#hh..f.....wRR",
-      "..hh##G#hh.........wRR",
-      "f...hhhhh....f.....wRR",
-      "ff.......f......f..wRR",
-      "fff....=========...wRR"
+      "ff..h.....hh.....h..ff",
+      "f.....f..hhhh..f......",
+      "..f...hhhhMMhhhh...f..",
+      "....hhhMMMMMMhhh......",
+      "..f.hhMMM..MMMhhh..f..",
+      "....hhhMM..MMhhh......",
+      ".f...hhhh..hhhh....f..",
+      "...f...ff..ff...f.....",
+      "ff..f..f....f..f...fff",
+      "fff......f.......f..ff"
     ]
   },
   "areas": {
-    "nam": {
+    "thoat": {
       "rect": [
-        6,
+        8,
         9,
-        15,
+        12,
         9
       ]
     },
-    "nui": {
+    "deo": {
       "rect": [
-        4,
-        3,
-        7,
-        5
+        9,
+        0,
+        12,
+        2
       ]
     }
   },
-  "turnLimit": 12,
-  "startingSupply": 55,
-  "startingMorale": 60,
+  "turnLimit": 10,
+  "startingSupply": 40,
+  "startingMorale": 55,
   "player": [
     {
       "id": "le-loi",
       "unitId": "le-loi",
       "at": [
-        12,
-        7
+        10,
+        4
       ]
     },
     {
-      "id": "nguyen-trai",
-      "unitId": "nguyen-trai",
+      "id": "le-lai",
+      "unitId": "le-lai",
       "at": [
-        13,
-        8
+        10,
+        3
       ]
     },
     {
-      "id": "tran-nguyen-han",
-      "unitId": "tran-nguyen-han",
+      "id": "dinh-le",
+      "unitId": "dinh-le",
       "at": [
-        14,
-        6
+        9,
+        4
+      ]
+    },
+    {
+      "id": "nguyen-xi",
+      "unitId": "nguyen-xi",
+      "at": [
+        11,
+        5
       ]
     },
     {
       "id": "nq-1",
       "unitId": "nghia-quan-lam-son",
       "at": [
-        11,
-        6
+        9,
+        5
       ]
     },
     {
       "id": "nq-2",
       "unitId": "nghia-quan-lam-son",
       "at": [
-        10,
-        8
+        12,
+        1
       ]
     },
     {
       "id": "cung-1",
       "unitId": "cung-thu-lam-son",
       "at": [
-        12,
-        8
-      ]
-    },
-    {
-      "id": "voi-1",
-      "unitId": "voi-lam-son",
-      "at": [
-        14,
-        8
+        10,
+        5
       ]
     },
     {
       "id": "nq-3",
       "unitId": "nghia-quan-lam-son",
       "at": [
-        15,
-        7
+        8,
+        1
       ]
     }
   ],
   "enemies": [
     {
-      "id": "cam-banh",
-      "unitId": "cam-banh",
-      "at": [
-        5,
-        4
-      ],
-      "behavior": "hold",
-      "isBoss": true,
-      "tag": "tra-lan"
-    },
-    {
-      "id": "tl-1",
-      "unitId": "quan-cam-banh",
-      "at": [
-        6,
-        3
-      ],
-      "behavior": "hold",
-      "tag": "tra-lan"
-    },
-    {
-      "id": "tl-2",
-      "unitId": "quan-cam-banh",
-      "at": [
-        6,
-        6
-      ],
-      "behavior": "hold",
-      "tag": "tra-lan"
-    },
-    {
-      "id": "tl-3",
-      "unitId": "cung-cam-banh",
+      "id": "lm-1",
+      "unitId": "linh-minh",
       "at": [
         4,
-        3
+        0
       ],
-      "behavior": "hold",
-      "tag": "tra-lan"
+      "behavior": "charge",
+      "tag": "minh"
     },
     {
-      "id": "tl-4",
-      "unitId": "cung-cam-banh",
+      "id": "lm-2",
+      "unitId": "linh-minh",
+      "at": [
+        16,
+        0
+      ],
+      "behavior": "charge",
+      "tag": "minh"
+    },
+    {
+      "id": "no-1",
+      "unitId": "no-minh",
       "at": [
         7,
-        4
+        0
       ],
-      "behavior": "hold",
-      "tag": "tra-lan"
+      "behavior": "in-range",
+      "tag": "minh"
     },
     {
-      "id": "tl-5",
-      "unitId": "quan-cam-banh",
+      "id": "no-2",
+      "unitId": "no-minh",
       "at": [
-        5,
-        5
+        14,
+        0
       ],
-      "behavior": "hold",
-      "tag": "tra-lan"
+      "behavior": "in-range",
+      "tag": "minh"
+    },
+    {
+      "id": "lm-3",
+      "unitId": "linh-minh",
+      "at": [
+        1,
+        4
+      ],
+      "behavior": "charge",
+      "tag": "minh"
+    },
+    {
+      "id": "lm-4",
+      "unitId": "linh-minh",
+      "at": [
+        20,
+        4
+      ],
+      "behavior": "charge",
+      "tag": "minh"
+    },
+    {
+      "id": "tuong",
+      "unitId": "tuong-minh",
+      "at": [
+        10,
+        0
+      ],
+      "behavior": "charge",
+      "tag": "minh"
     }
   ],
   "reinforcements": [
     {
-      "turn": 3,
+      "turn": 2,
       "units": [
         {
-          "id": "phuong-chinh",
-          "unitId": "phuong-chinh",
-          "at": [
-            9,
-            9
-          ],
-          "behavior": "charge",
-          "tag": "vien",
-          "onZeroHp": "retreat"
-        },
-        {
-          "id": "vm-1",
+          "id": "lm-5",
           "unitId": "linh-minh",
           "at": [
-            8,
-            9
+            0,
+            2
           ],
           "behavior": "charge",
-          "tag": "vien"
+          "tag": "minh"
         },
         {
-          "id": "vm-2",
+          "id": "lm-6",
           "unitId": "linh-minh",
           "at": [
-            11,
-            9
+            21,
+            2
           ],
           "behavior": "charge",
-          "tag": "vien"
+          "tag": "minh"
         },
         {
-          "id": "vm-3",
-          "unitId": "no-minh",
+          "id": "ky-1",
+          "unitId": "ky-minh",
           "at": [
-            10,
-            9
+            3,
+            0
           ],
-          "behavior": "in-range",
-          "tag": "vien"
+          "behavior": "charge",
+          "tag": "minh"
         }
       ]
     },
     {
-      "turn": 5,
+      "turn": 4,
       "units": [
         {
-          "id": "vm-4",
-          "unitId": "ky-minh",
-          "at": [
-            0,
-            9
-          ],
-          "behavior": "charge",
-          "tag": "vien"
-        },
-        {
-          "id": "vm-5",
+          "id": "lm-7",
           "unitId": "linh-minh",
           "at": [
-            1,
-            8
+            5,
+            0
           ],
           "behavior": "charge",
-          "tag": "vien"
+          "tag": "minh"
+        },
+        {
+          "id": "lm-8",
+          "unitId": "linh-minh",
+          "at": [
+            17,
+            0
+          ],
+          "behavior": "charge",
+          "tag": "minh"
+        },
+        {
+          "id": "no-3",
+          "unitId": "no-minh",
+          "at": [
+            11,
+            0
+          ],
+          "behavior": "in-range",
+          "tag": "minh"
+        },
+        {
+          "id": "ky-2",
+          "unitId": "ky-minh",
+          "at": [
+            21,
+            0
+          ],
+          "behavior": "charge",
+          "tag": "minh"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "units": [
+        {
+          "id": "lm-9",
+          "unitId": "linh-minh",
+          "at": [
+            0,
+            6
+          ],
+          "behavior": "charge",
+          "tag": "minh"
+        },
+        {
+          "id": "lm-10",
+          "unitId": "linh-minh",
+          "at": [
+            21,
+            6
+          ],
+          "behavior": "charge",
+          "tag": "minh"
+        },
+        {
+          "id": "ky-3",
+          "unitId": "ky-minh",
+          "at": [
+            10,
+            0
+          ],
+          "behavior": "charge",
+          "tag": "minh"
+        },
+        {
+          "id": "no-4",
+          "unitId": "no-minh",
+          "at": [
+            8,
+            0
+          ],
+          "behavior": "in-range",
+          "tag": "minh"
         }
       ]
     }
   ],
   "events": [
     {
-      "id": "be",
+      "id": "ao",
       "trigger": {
-        "counter": "collected:be-thu",
-        "atLeast": 1
+        "turn": 2,
+        "phase": "player"
       },
       "effects": [
         {
           "type": "scene",
-          "id": "p8-ch04-be-thu"
-        },
-        {
-          "type": "set-behavior",
-          "units": [
-            "phuong-chinh",
-            "vm-1",
-            "vm-2",
-            "vm-3",
-            "vm-4",
-            "vm-5"
-          ],
-          "behavior": "hold"
+          "id": "p8-ch04-ao-vua"
         }
       ]
     },
     {
-      "id": "vien",
+      "id": "thoat",
       "trigger": {
-        "turn": 3,
-        "phase": "enemy"
+        "reached": "thoat",
+        "unitId": "le-loi"
       },
       "effects": [
         {
           "type": "notice",
-          "text": "Quân Minh của Phương Chính kéo tới cứu Cầm Bành."
-        }
-      ]
-    },
-    {
-      "id": "hang",
-      "trigger": {
-        "counter": "talk:cam-banh",
-        "atLeast": 1
-      },
-      "effects": [
-        {
-          "type": "notice",
-          "text": "Cầm Bành mở cửa thành ra hàng."
+          "text": "Lê Lợi đã xuống chân núi. Lê Lai còn phải giữ đèo cho tới hết lượt 8."
         }
       ]
     }
   ],
-  "talks": [
-    {
-      "by": "le-loi",
-      "target": "cam-banh",
-      "tag": "tra-lan",
-      "scene": "p8-ch04-cam-banh"
-    },
-    {
-      "by": "nguyen-trai",
-      "target": "cam-banh",
-      "tag": "tra-lan",
-      "scene": "p8-ch04-cam-banh"
-    }
-  ],
-  "items": [
-    {
-      "id": "be-thu",
-      "tag": "be-thu",
-      "name": "Bè thư",
-      "at": [
-        19,
-        1
-      ]
-    }
-  ],
+  "items": [],
   "objectives": {
     "primary": {
       "id": "main",
-      "text": "Thả bè thư rồi chiêu hàng Cầm Bành (Đối thoại khi đứng kề)",
+      "text": "Đưa Lê Lợi xuống chân núi phía nam và cầm cự hết lượt 8",
       "condition": {
         "type": "all",
         "of": [
           {
-            "type": "collect",
-            "itemTag": "be-thu",
-            "count": 1
+            "type": "reach-tile",
+            "unitId": "le-loi",
+            "area": "thoat"
           },
           {
-            "type": "counter-at-least",
-            "counter": "talk:cam-banh",
-            "value": 1
+            "type": "turn-reached",
+            "value": 9
           }
         ]
       }
     },
     "secondary": [
       {
-        "id": "khong-giet",
-        "text": "Không giết quân Trà Lân nào",
+        "id": "muoi-hai",
+        "text": "Hạ ít nhất 12 đơn vị địch",
         "condition": {
-          "type": "counter-at-most",
-          "counter": "down:tra-lan",
-          "value": 0
+          "type": "counter-at-least",
+          "counter": "down:minh",
+          "value": 12
         },
         "reward": {
           "materials": 2
@@ -368,15 +376,14 @@
     ],
     "character": [
       {
-        "id": "han",
-        "text": "Trần Nguyên Hãn hạ ít nhất 2 quân cứu viện",
+        "id": "lai",
+        "text": "Lê Lai đứng trong đèo phía bắc khi hết lượt ít nhất 3 lượt",
         "condition": {
-          "type": "feat-at-least",
-          "feat": "kill",
-          "units": [
-            "tran-nguyen-han"
-          ],
-          "value": 2
+          "type": "unit-action",
+          "unitId": "le-lai",
+          "action": "stand-on",
+          "area": "deo",
+          "turns": 3
         },
         "reward": {
           "materials": 1
@@ -386,30 +393,21 @@
     "mastery": [
       {
         "id": "ven-toan",
-        "text": "Không ai gục, xong trong 8 lượt",
+        "text": "Không đơn vị nào gục",
         "condition": {
-          "type": "all",
-          "of": [
-            {
-              "type": "no-unit-lost"
-            },
-            {
-              "type": "turns-at-most",
-              "value": 8
-            }
-          ]
+          "type": "no-unit-lost"
         },
         "reward": {
           "items": {
-            "binh-phu": 1
+            "an-trien": 1
           }
         }
       }
     ]
   },
   "hints": [
-    "Đưa một người tới bè thư ở bờ sông phía đông bắc: thư trôi xuống, quân cứu viện của Phương Chính đứng lại không tiến.",
-    "Đứng kề Cầm Bành (Lê Lợi hoặc Nguyễn Trãi) và chọn Đối thoại để chiêu hàng; cả quân Trà Lân sang phe ta. Giết quân Trà Lân là mất nhiệm vụ phụ."
+    "Quân Minh vây núi từ ba phía, càng về sau càng đông. Đưa Lê Lợi xuống chân núi phía nam rồi giữ cho tới hết lượt 8.",
+    "Lê Lai đứng kề ai thì người ấy không bị địch nhắm tới. Lê Lợi hoặc Đinh Lễ gục là thua."
   ],
   "rewards": {
     "materials": 2
@@ -417,8 +415,8 @@
   "deployment": {
     "forced": [
       "le-loi",
-      "nguyen-trai",
-      "tran-nguyen-han"
+      "le-lai",
+      "dinh-le"
     ]
   },
   "dialogues": {

@@ -26,11 +26,12 @@
       "chapters": [
         "p9-ch01",
         "p9-ch02",
-        "p9-ch04",
+        "p9-ch03",
         "p9-ch05",
         "p9-ch06",
         "p9-ch07",
-        "p9-ch08"
+        "p9-ch08",
+        "p9-ch09"
       ],
       "stats": {
         "hp": 24,
@@ -75,14 +76,14 @@
       },
       "level": 8,
       "chapters": [
-        "p9-ch02",
-        "p9-ch04",
+        "p9-ch03",
         "p9-ch05",
         "p9-ch06",
         "p9-ch07",
         "p9-ch08",
         "p9-ch09",
-        "p9-ch10"
+        "p9-ch10",
+        "p9-ch11"
       ],
       "stats": {
         "hp": 23,
@@ -128,11 +129,11 @@
       },
       "level": 9,
       "chapters": [
-        "p9-ch06",
         "p9-ch07",
         "p9-ch08",
         "p9-ch09",
-        "p9-ch10"
+        "p9-ch10",
+        "p9-ch11"
       ],
       "stats": {
         "hp": 27,
@@ -176,9 +177,9 @@
       },
       "level": 10,
       "chapters": [
-        "p9-ch04",
         "p9-ch05",
-        "p9-ch07"
+        "p9-ch06",
+        "p9-ch08"
       ],
       "stats": {
         "hp": 31,
@@ -216,7 +217,7 @@
       "level": 7,
       "transient": true,
       "chapters": [
-        "p9-ch03"
+        "p9-ch04"
       ],
       "stats": {
         "hp": 22,
@@ -244,7 +245,7 @@
       "level": 10,
       "transient": true,
       "chapters": [
-        "p9-ch05"
+        "p9-ch06"
       ],
       "stats": {
         "hp": 28,
@@ -271,7 +272,7 @@
       "level": 10,
       "transient": true,
       "chapters": [
-        "p9-ch07"
+        "p9-ch08"
       ],
       "stats": {
         "hp": 28,
@@ -299,7 +300,7 @@
       "level": 11,
       "transient": true,
       "chapters": [
-        "p9-ch09"
+        "p9-ch10"
       ],
       "stats": {
         "hp": 30,
@@ -326,7 +327,7 @@
       "level": 11,
       "transient": true,
       "chapters": [
-        "p9-ch09"
+        "p9-ch10"
       ],
       "stats": {
         "hp": 32,
@@ -600,6 +601,29 @@
         "spd": 40,
         "lck": 30,
         "mov": 0
+      }
+    },
+    {
+      "id": "muc-dong-hoai-nhan",
+      "name": "Mục đồng Hoài Nhân",
+      "label": "Mục",
+      "part": 9,
+      "isHistorical": false,
+      "archetypes": [
+        "flanker"
+      ],
+      "moveType": "foot",
+      "weaponId": "gay-tre",
+      "transient": true,
+      "stats": {
+        "hp": 15,
+        "atk": 4,
+        "def": 2,
+        "res": 1,
+        "dex": 5,
+        "spd": 7,
+        "lck": 6,
+        "mov": 5
       }
     }
   ]

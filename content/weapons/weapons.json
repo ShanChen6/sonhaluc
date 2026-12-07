@@ -379,6 +379,20 @@
       ],
       "durability": 99,
       "durabilityCostPerUse": 0
+    },
+    {
+      "id": "sung-trau",
+      "name": "Sừng trâu",
+      "type": "natural",
+      "might": 3,
+      "hit": 70,
+      "crit": 0,
+      "range": [
+        1,
+        1
+      ],
+      "durability": 99,
+      "durabilityCostPerUse": 0
     }
   ]
 }

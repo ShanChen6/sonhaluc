@@ -12,7 +12,7 @@
         {
           "classId": "ngo-vuong",
           "minLevel": 1,
-          "requires": "cleared:p1-ch08",
+          "requires": "cleared:p1-ch09",
           "units": [
             "ngo-quyen"
           ]
@@ -100,7 +100,7 @@
         {
           "classId": "thai-uy-dai-tuong-quan",
           "minLevel": 1,
-          "requires": "cleared:p5-ch03",
+          "requires": "cleared:p5-ch04",
           "units": [
             "ly-thuong-kiet"
           ]
@@ -108,7 +108,7 @@
         {
           "classId": "quoc-cong-tiet-che",
           "minLevel": 1,
-          "requires": "cleared:p6-ch05",
+          "requires": "cleared:p6-ch06",
           "units": [
             "tran-hung-dao"
           ]
@@ -246,7 +246,7 @@
         {
           "classId": "van-thang-vuong",
           "minLevel": 1,
-          "requires": "cleared:p2-ch07",
+          "requires": "cleared:p2-ch08",
           "units": [
             "dinh-bo-linh"
           ]
@@ -777,7 +777,7 @@
         {
           "classId": "loc-khe-hau",
           "minLevel": 1,
-          "requires": "cleared:p9-ch02",
+          "requires": "cleared:p9-ch03",
           "units": [
             "dao-duy-tu"
           ]
@@ -827,7 +827,7 @@
         {
           "classId": "thap-dao-tuong-quan",
           "minLevel": 1,
-          "requires": "cleared:p2-ch09",
+          "requires": "cleared:p2-ch10",
           "units": [
             "le-hoan"
           ]
@@ -1854,7 +1854,7 @@
         {
           "classId": "dinh-tien-hoang-de",
           "minLevel": 1,
-          "requires": "cleared:p2-ch08",
+          "requires": "cleared:p2-ch09",
           "units": [
             "dinh-bo-linh"
           ]

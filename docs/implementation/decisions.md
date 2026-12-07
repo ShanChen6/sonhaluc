@@ -6,6 +6,7 @@ Ngày theo giờ Việt Nam (UTC+7).
 
 | Ngày | Quyết định | Chi tiết |
 | :--- | :--- | :--- |
+| 08/12/2026 | **Trận phi chiến đấu và phe thú hoang**: mỗi phần 1–2 trận không lấy đánh địch làm mục tiêu (lùa trâu, đào kênh, vượt biển, kiếm lương…), thêm vào làm chương chính (bản lưu cũ tự đổi id). Thú hoang thù cả hai phe nhưng **không chủ động tấn công**: chỉ vồ ai bước vào lãnh thổ của nó; đuổi được thú thì có lương; chưa cho thuần thú | [tran-phi-chien.md](../design/v10/tran-phi-chien.md), [combat-spec.md](combat-spec.md#phe-thú-hoang-shan-chốt-08122026) |
 | 07/12/2026 | **Người dưới nước và thủy chiến**: người lội nước bơi chậm (sông sâu 4, nông 2 điểm/ô); ai đứng dưới nước bị trừ né/thủ, không đánh trả. Thêm dòng chảy (xuôi rẻ, ngược đắt, triều lên đảo chiều), áp mạn cướp thuyền, đục thuyền, thuyền chìm thì người rơi xuống nước. Thuyền vẽ theo loại, mũi quay theo hướng đi | [combat-spec.md](combat-spec.md) mục Thủy chiến |
 | 07/12/2026 | **Giữ vòng khắc chế 3 (Kiếm > Rìu > Giáo), thêm lớp vai trò**: giáo khắc kỵ binh, Khiên binh giảm 50% sát thương cung, nỏ, hỏa khí nhưng bị rìu khắc (×1.5). Không mở vòng 5 vì quá ít nhân vật dùng rìu, cung | [combat-spec.md](combat-spec.md) mục Vòng khắc chế |
 | 07/12/2026 | **Tạm bỏ thua do quá giới hạn lượt**; làm lại cùng phần cân bằng. Số `turnLimit` vẫn giữ trong file chương, nhiệm vụ tinh thông "xong trong N lượt" vẫn tính | `TURN_LIMIT_ENFORCED` trong `src/data/chapters.ts` |

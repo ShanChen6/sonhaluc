@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { campaignOf, cleanName, newSave, parseSave, recordClear, SAVE_VERSION, withCampaign } from "../../src/lib/save";
+import { campaignOf, cleanName, newSave, parseSave, recordClear, renameChapterV6, SAVE_VERSION, withCampaign } from "../../src/lib/save";
 
 test("cleanName gọn khoảng trắng, cắt 16 ký tự, rỗng thì null", () => {
   assert.equal(cleanName("  Lục   Văn  "), "Lục Văn");
@@ -60,7 +60,8 @@ test("bản lưu cũ bỏ tiến độ của phần đã làm lại chương (Ph
   assert.deepEqual(Object.keys(s.campaigns), ["1"]);
   assert.deepEqual(s.difficulty, { "1": "easy" });
   const v4 = { ...s, version: 4, cleared: { ...s.cleared, "p2-ch07": rec, "p3-ch02": rec } };
-  assert.deepEqual(Object.keys(parseSave(JSON.stringify(v4))!.cleared).sort(), ["p1-ch01", "p2-ch07"]);
+  // v6 chèn chương mới vào Phần 2 ở Ch.1: Ch.7 cũ thành Ch.8.
+  assert.deepEqual(Object.keys(parseSave(JSON.stringify(v4))!.cleared).sort(), ["p1-ch01", "p2-ch08"]);
   const v5 = { ...s, cleared: { ...s.cleared, "p3-ch02": rec } };
   assert.deepEqual(Object.keys(parseSave(JSON.stringify(v5))!.cleared).sort(), ["p1-ch01", "p3-ch02"]);
 });
@@ -84,4 +85,13 @@ test("parseSave giữ tiền, đồ dùng trong kho và túi đồ nhân vật",
   assert.equal(s.campaigns["1"]!.inventory.money, 700);
   assert.deepEqual(s.campaigns["1"]!.inventory.goods, [{ itemId: "luong-kho", uses: 1 }]);
   assert.deepEqual(s.campaigns["1"]!.roster["ngo-quyen"]!.bag, [{ itemId: "thuoc-tri-thuong", uses: 2 }]);
+});
+
+test("bản lưu trước v6 đổi id chương theo các chương mới chèn vào", () => {
+  const rec = { bestTurns: 9, achieved: [] };
+  const v5 = { version: 5, playerName: "An", cleared: { "p1-ch01": rec, "p1-ch02": rec, "p6-ch04": rec, "p6-ch05": rec, "p6-ch07": rec, "p6-ch08": rec, "p10-ch03": rec }, difficulty: {}, campaigns: {} };
+  const s = parseSave(JSON.stringify(v5))!;
+  assert.deepEqual(Object.keys(s.cleared).sort(), ["p1-ch01", "p1-ch03", "p10-ch03", "p6-ch04", "p6-ch06", "p6-ch08", "p6-ch09"]);
+  assert.equal(renameChapterV6("p8-ch01"), "p8-ch01");
+  assert.equal(renameChapterV6("p8-ch02"), "p8-ch03");
 });

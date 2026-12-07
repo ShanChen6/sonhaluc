@@ -347,6 +347,42 @@
     },
     {
       "id": "p7-ch08-pre",
+      "title": "Động An Tôn",
+      "setting": "Động An Tôn, Thanh Hóa, tháng giêng năm 1397. Thành đất đã đắp, chân thành còn thiếu đá.",
+      "lines": [
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Thượng thư Đỗ Tỉnh cần đá xanh trong núi. Ba mỏ, mỗi mỏ có thú giữ hang."
+        },
+        {
+          "speaker": "Phạm Ngưu Tất",
+          "text": "Mỏ tây bắc có hổ, mỏ đông bắc có gấu, mỏ nam có lợn rừng với báo."
+        },
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Quân đi trước, dân phu theo sau. Đừng ai đi lẻ.",
+          "note": "Việc Đỗ Tỉnh xem đất, xây thành ở động An Tôn có trong Toàn thư năm 1397; Trần Khát Chân hộ dân phu lấy đá là hư cấu của game."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch08-post",
+      "title": "Thành xong trong ba tháng",
+      "setting": "Chân thành Tây Đô, những khối đá xanh xếp thành hàng.",
+      "lines": [
+        {
+          "speaker": "Dân phu",
+          "text": "Đá đủ rồi. Tháng ba là xong."
+        },
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Thành đá vững thật. Chỉ không biết người dời đô về đây muốn giữ ai.",
+          "note": "Toàn thư chép tháng 3 năm 1397 công việc hoàn tất. Câu nói của Trần Khát Chân là hư cấu, dẫn sang chương sau."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch09-pre",
       "title": "Thành đá",
       "setting": "Năm 1397, thành đá ở An Tôn, Thanh Hóa vừa xây xong.",
       "lines": [
@@ -367,7 +403,7 @@
       ]
     },
     {
-      "id": "p7-ch08-ra-rung",
+      "id": "p7-ch09-ra-rung",
       "title": "Bìa rừng",
       "setting": "Cả đoàn ra tới bìa rừng, thành đá khuất sau lưng.",
       "lines": [
@@ -378,7 +414,7 @@
       ]
     },
     {
-      "id": "p7-ch08-post",
+      "id": "p7-ch09-post",
       "title": "Về kinh",
       "setting": "Đoàn người tách làm hai ở ngã ba đường.",
       "lines": [
@@ -393,7 +429,7 @@
       ]
     },
     {
-      "id": "p7-ch09-pre",
+      "id": "p7-ch10-pre",
       "title": "Lời thề ngầm",
       "setting": "Mùa hạ năm 1399, Thuận Tông đã bị ép đi tu rồi bị giết; Quý Ly nắm hết quyền.",
       "lines": [
@@ -410,7 +446,7 @@
       ]
     },
     {
-      "id": "p7-ch09-danh-sach",
+      "id": "p7-ch10-danh-sach",
       "title": "Danh sách",
       "setting": "Trên bàn một viên quan phe Quý Ly có tờ giấy ghi nhiều tên.",
       "lines": [
@@ -422,7 +458,7 @@
       ]
     },
     {
-      "id": "p7-ch09-post",
+      "id": "p7-ch10-post",
       "title": "Đốn Sơn",
       "setting": "Thư đã tới đủ ba phủ.",
       "lines": [
@@ -437,7 +473,7 @@
       ]
     },
     {
-      "id": "p7-ch10-pre",
+      "id": "p7-ch11-pre",
       "title": "Lầu nhà Khát Chân",
       "setting": "Năm 1399, Quý Ly ngồi trên lầu nhà Trần Khát Chân xem hội thề, như lệ thiên tử ngự (Toàn thư).",
       "lines": [
@@ -458,7 +494,7 @@
       ]
     },
     {
-      "id": "p7-ch10-truy",
+      "id": "p7-ch11-truy",
       "title": "Việc đã lộ",
       "setting": "Quân cấm vệ vây kín Đốn Sơn.",
       "lines": [
@@ -470,7 +506,7 @@
       ]
     },
     {
-      "id": "p7-ch10-ben",
+      "id": "p7-ch11-ben",
       "title": "Bến sông",
       "setting": "Chiếc thuyền nhỏ chở Nguyên Hãn rời bến.",
       "lines": [
@@ -485,7 +521,7 @@
       ]
     },
     {
-      "id": "p7-ch10-post",
+      "id": "p7-ch11-post",
       "title": "Đốn Sơn",
       "setting": "Trần Khát Chân bị bắt.",
       "lines": [

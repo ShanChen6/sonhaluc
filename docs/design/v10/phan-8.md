@@ -41,17 +41,18 @@ Lớp mới: Bình Định Vương, Lê Thái Tổ Hoàng Đế, Ức Trai Đạ
 | Ch | id | Mục tiêu chính | Cơ chế | Nhiệm vụ phụ |
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | `p8-ch01` Hội Thề Lũng Nhai (1416–1418) | Hạ hoặc đuổi Mã Kỳ | Phục binh trong rừng hai bên đường mòn | Không ai gục |
-| 2 | `p8-ch02` Mai Phục Mường Một (1418) | Đánh lui quân Lý Bân trong hẻm núi | Lên mỏm đá đầu hẻm thì đá lăn chặn đường lui | Thu xe lương |
-| 3 | `p8-ch03` Lê Lai Cứu Chúa (1419) | Đưa Lê Lợi xuống chân núi và cầm cự hết lượt 8 | Quân Minh vây ba phía, càng về sau càng đông | Hạ 12 địch |
-| 4 | `p8-ch04` Giải Phóng Trà Lân (1424) | Thả bè thư rồi chiêu hàng Cầm Bành | Bè thư làm viện binh Phương Chính đứng lại; Đối thoại | Không giết quân Trà Lân |
-| 5 | `p8-ch05` Ba Mặt Trận (1425) | 3 thuyền lương, vào Tây Đô, hạ tướng Thuận Hóa | Ba cánh tách bởi núi; tướng Thuận Hóa chỉ xuống đồi khi ta đã hạ 3 địch | Xong trong 10 lượt |
-| 6 | `p8-ch06` Tốt Động – Chúc Động (1426) | Chém Trần Hiệp, Lý Lượng | Lượt 2 ruộng Tam La thành bùn; gián điệp chạy về góc tây nam | Bắt gián điệp; đánh lui Vương Thông |
-| 7 | `p8-ch07` Vây Đông Quan (1427) | Giữ vây hết lượt 9, không quá 1 sứ giả lọt | Sứ giả ra bốn cửa lượt 2, 4, 6; quân thành xông ra lượt 3, 6 | Không sứ nào lọt; hạ 10 địch |
-| 8 | `p8-ch08` Tâm Công (1427) | Nguyễn Trãi chiêu dụ ba thành | Đối thoại với ba tướng giữ thành; toán quân Minh cố đánh chặn | Hạ không quá 3 quân Minh; không hạ quân giữ thành |
-| 9 | `p8-ch09` Ải Chi Lăng (1427) | Chém Liễu Thăng | Lê Lựu lui về nửa nam thì phục binh nổi, sĩ khí giặc giảm | Hạ Lương Minh; hạ 12 địch |
-| 10 | `p8-ch10` Phá Mộc Thạnh Ở Lê Hoa (1427) | Đưa ấn tín tới trại, hạ 3 quân, đuổi hoặc hạ Mộc Thạnh | Kỵ Minh chỉ ra khi bị chạm vùng canh; lượt 4 quân mang ấn tới; tới trại thì quân Minh tan chạy | Hạ 6 quân Minh |
-| 11 | `p8-ch11` Xương Giang (1427) | Bắt sống Thôi Tụ, Hoàng Phúc | Lượt 3–5 mưa, quân trong lũy đứng yên; xe lương tìm đường vào lũy | Không xe lương nào vào lũy |
-| 12 | `p8-ch12` Hội Thề Đông Quan (1427) | Đưa 2 xe lương lên ải bắc, 2 đoàn thuyền tới bến | Quân Minh đang rút đi qua không đánh; toán cố thủ (hư cấu) | Không hạ người Minh đang rút |
+| 2 | `p8-ch02` Linh Sơn Hết Lương (1418) | mới (trận phi chiến đấu, 08/12/2026) | Kiếm đủ 20 phần lương | thú hoang; xem [tran-phi-chien.md](tran-phi-chien.md) |
+| 3 | `p8-ch03` Mai Phục Mường Một (1418) | Đánh lui quân Lý Bân trong hẻm núi | Lên mỏm đá đầu hẻm thì đá lăn chặn đường lui | Thu xe lương |
+| 4 | `p8-ch04` Lê Lai Cứu Chúa (1419) | Đưa Lê Lợi xuống chân núi và cầm cự hết lượt 8 | Quân Minh vây ba phía, càng về sau càng đông | Hạ 12 địch |
+| 5 | `p8-ch05` Giải Phóng Trà Lân (1424) | Thả bè thư rồi chiêu hàng Cầm Bành | Bè thư làm viện binh Phương Chính đứng lại; Đối thoại | Không giết quân Trà Lân |
+| 6 | `p8-ch06` Ba Mặt Trận (1425) | 3 thuyền lương, vào Tây Đô, hạ tướng Thuận Hóa | Ba cánh tách bởi núi; tướng Thuận Hóa chỉ xuống đồi khi ta đã hạ 3 địch | Xong trong 10 lượt |
+| 7 | `p8-ch07` Tốt Động – Chúc Động (1426) | Chém Trần Hiệp, Lý Lượng | Lượt 2 ruộng Tam La thành bùn; gián điệp chạy về góc tây nam | Bắt gián điệp; đánh lui Vương Thông |
+| 8 | `p8-ch08` Vây Đông Quan (1427) | Giữ vây hết lượt 9, không quá 1 sứ giả lọt | Sứ giả ra bốn cửa lượt 2, 4, 6; quân thành xông ra lượt 3, 6 | Không sứ nào lọt; hạ 10 địch |
+| 9 | `p8-ch09` Tâm Công (1427) | Nguyễn Trãi chiêu dụ ba thành | Đối thoại với ba tướng giữ thành; toán quân Minh cố đánh chặn | Hạ không quá 3 quân Minh; không hạ quân giữ thành |
+| 10 | `p8-ch10` Ải Chi Lăng (1427) | Chém Liễu Thăng | Lê Lựu lui về nửa nam thì phục binh nổi, sĩ khí giặc giảm | Hạ Lương Minh; hạ 12 địch |
+| 11 | `p8-ch11` Phá Mộc Thạnh Ở Lê Hoa (1427) | Đưa ấn tín tới trại, hạ 3 quân, đuổi hoặc hạ Mộc Thạnh | Kỵ Minh chỉ ra khi bị chạm vùng canh; lượt 4 quân mang ấn tới; tới trại thì quân Minh tan chạy | Hạ 6 quân Minh |
+| 12 | `p8-ch12` Xương Giang (1427) | Bắt sống Thôi Tụ, Hoàng Phúc | Lượt 3–5 mưa, quân trong lũy đứng yên; xe lương tìm đường vào lũy | Không xe lương nào vào lũy |
+| 13 | `p8-ch13` Hội Thề Đông Quan (1427) | Đưa 2 xe lương lên ải bắc, 2 đoàn thuyền tới bến | Quân Minh đang rút đi qua không đánh; toán cố thủ (hư cấu) | Không hạ người Minh đang rút |
 
 ## 4. Ghi chú
 

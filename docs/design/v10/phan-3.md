@@ -40,7 +40,8 @@
 | 8 | `p3-ch08` Sứ Mệnh Bị Phản Bội (982) | cũ III-7 (trong thành) | Đưa Ngô Tử Canh và Từ Mục ra khỏi ngục | 2 sứ giả trong ngục, gậy tre; đêm; Lê Hoàn chờ ngoài thành, quân tới cửa tây lượt 6 | Lấy lại *Quốc Thư* |
 | 9 | `p3-ch09` Vượt Tuyến Đèo Ngang | mới | Lê Hoàn qua đèo Hoành Sơn | Tượng binh Chiêm phục kích (hư cấu), voi lao về phía sau đội | Không để voi nào lọt qua đèo |
 | 10 | `p3-ch10` Hạ Thành Indrapura | cũ III-7 | Hạ Bế Mi Thuế | Phá cả 3 cổng thì quân trong thành rối loạn | Phạm Cự Lạng hạ ít nhất 3 địch |
-| 11 | `p3-ch11` Bình Định Biên Viễn (1001) | cũ III-4 | Hạ thủ lĩnh Cử Long | Sương mù; Lý Công Uẩn bị vây ở đông bắc | Cứu Lý Công Uẩn; không đơn vị nào gục |
+| 11 | `p3-ch11` Đào Kênh Đồng Cổ – Bà Hòa (983) | mới (trận phi chiến đấu, 08/12/2026) | Đào 5 đoạn kênh qua núi | thú hoang; xem [tran-phi-chien.md](tran-phi-chien.md) |  |
+| 12 | `p3-ch12` Bình Định Biên Viễn (1001) | cũ III-4 | Hạ thủ lĩnh Cử Long | Sương mù; Lý Công Uẩn bị vây ở đông bắc | Cứu Lý Công Uẩn; không đơn vị nào gục |
 
 ## 4. Ghi chú
 

@@ -80,54 +80,71 @@
 * **Trần Hưng Đạo:** Chủ trại Hà Bổng chiêu người Man ra đón đánh, giặc tan tác. Họ chỉ là du binh cướp đường, không có ý chiếm đất. Người ta gọi họ là "giặc Phật".
 * *(Ghi chú: Toàn thư năm 1257 chép Hà Bổng đón đánh ở Quy Hóa, được ban tước hầu; chép người Nguyên mới lấy Vân Nam, du binh cướp tới không có ý đánh chiếm nên gọi là "giặc Phật".)*
 
-## p6-ch05-pre — Bến Bình Than
+## p6-ch05-pre — Cá sấu ở sông Lô
+* **Bối cảnh:** Bến sông Lô năm 1282. Dân chài không dám buông lưới.
+* **Dân chài:** Cá sấu ở đâu kéo về, nằm đầy bãi bùn. Hôm qua nó lôi mất một con trâu.
+* **Nguyễn Thuyên:** Vua sai ta làm bài văn ném xuống sông. Đưa ta ra đàn tế ở mỏm đất bờ tây.
+* **Cấm quân:** Đàn tế sát bãi bùn. Xin ông đứng yên đọc, chúng tôi đứng che.
+* *(Ghi chú: Toàn thư chép năm 1282 có cá sấu đến sông Lô, Nguyễn Thuyên làm văn ném xuống sông, cá sấu bỏ đi. Việc hộ tống và giữ dân chài là chi tiết của game.)*
+
+## p6-ch05-van-te — Văn ném xuống sông
+* **Bối cảnh:** Đàn tế bên sông. Nguyễn Thuyên đọc xong, cuộn bài văn ném xuống nước.
+* **Nguyễn Thuyên:** Sông này là sông của dân. Đi đi.
+* **Dân chài:** Nó lặn rồi... nó bơi ra xa rồi!
+
+## p6-ch05-post — Hàn Thuyên
+* **Bối cảnh:** Triều đình, mấy hôm sau.
+* **Nguyễn Thuyên:** Cá sấu đã bỏ sông Lô, dân chài lại buông lưới.
+* *(Ghi chú: Vua cho việc này giống việc Hàn Dũ nên ban gọi là Hàn Thuyên; ông còn giỏi làm thơ phú quốc ngữ (Toàn thư, 1282). Lời nói trong cảnh là diễn ý.)*
+
+## p6-ch06-pre — Bến Bình Than
 * **Bối cảnh:** Tháng 10 năm 1282, vua Nhân Tông họp vương hầu, trăm quan ở Bình Than.
 * **Trần Hưng Đạo:** Bàn kế đánh hay giữ thì ai cũng nói được. Ta muốn xem các vương hầu đem quân ra bãi có ăn ý nhau không.
 * *(Ghi chú: Toàn thư năm 1282 chép hội ở Bình Than bàn kế công thủ, chia nhau giữ nơi hiểm yếu. Buổi tập trận là **chi tiết của game**; Toàn thư chép buổi tập trận thủy bộ do vua dẫn năm 1283.)*
 * **Trần Hưng Đạo:** Thượng tướng Quang Khải giữ đầu bãi bên kia. Lâu nay ta với ông không thân. Hôm nay phải khác.
 * *(Ghi chú: Toàn thư chép Quốc Tuấn và Quang Khải trước không hòa thuận, sau mới tắm cho nhau mà giải hòa; không ghi năm.)*
 
-## p6-ch05-hau-a — Vương hầu thứ nhất
+## p6-ch06-hau-a — Vương hầu thứ nhất
 * **Bối cảnh:** Một vương hầu chống kiếm giữa đội tập trận.
 * **Vương hầu:** Tập đánh với người nhà thì được gì?
 * **Trần Hưng Đạo:** Được biết khi đánh thật, ai đứng bên trái mình.
 
-## p6-ch05-hau-b — Vương hầu thứ hai
+## p6-ch06-hau-b — Vương hầu thứ hai
 * **Bối cảnh:** Đội tập trận thứ hai giữ khúc đường giữa bãi.
 * **Vương hầu:** Ông Hưng Đạo nói giặc sẽ sang. Tôi thì nghe nói họ chỉ mượn đường đi đánh Chiêm Thành.
 * **Trần Hưng Đạo:** Mượn đường thì họ phải trả. Ta chưa thấy họ trả lại thứ gì.
 
-## p6-ch05-hau-c — Vương hầu thứ ba
+## p6-ch06-hau-c — Vương hầu thứ ba
 * **Bối cảnh:** Đội tập trận thứ ba trên gò.
 * **Vương hầu:** Kỵ binh tôi chưa thua ai trong bãi này.
 * **Trần Hưng Đạo:** Thì đem kỵ binh ấy sang phía ta. Năm sau chúng sẽ có đối thủ thật.
 
-## p6-ch05-quoc-toan — Cờ sáu chữ
+## p6-ch06-quoc-toan — Cờ sáu chữ
 * **Bối cảnh:** Một đội người ngựa kéo tới, giương lá cờ lớn.
 * **Trần Quốc Toản:** Cháu nhỏ, không được dự bàn. Nhưng ra bãi thì không ai cấm. Cờ của cháu: "Phá cường địch, báo hoàng ân".
 * *(Ghi chú: Toàn thư năm 1282 chép Quốc Toản còn trẻ không được dự bàn, bóp nát quả cam lúc nào không biết, về huy động hơn nghìn gia nô, thân thuộc, viết cờ sáu chữ. Việc ông đến bãi tập là **chi tiết của game**.)*
 
-## p6-ch05-ngu-lao — Người đan sọt
+## p6-ch06-ngu-lao — Người đan sọt
 * **Bối cảnh:** Bên đường, một người ngồi đan sọt, quân đi qua đâm giáo vào đùi mà không tránh.
 * **Trần Hưng Đạo:** Ngươi không thấy giáo đâm sao?
 * **Phạm Ngũ Lão:** Đang mải nghĩ một câu trong sách binh thư, không biết.
 * *(Ghi chú: chuyện Phạm Ngũ Lão đan sọt là **truyền thuyết**; Toàn thư chỉ chép ông là môn khách của Hưng Đạo Vương.)*
 * **Trần Hưng Đạo:** Người như ngươi không nên ngồi đan sọt. Theo ta.
 
-## p6-ch05-giai-hoa — Giải hòa
+## p6-ch06-giai-hoa — Giải hòa
 * **Bối cảnh:** Hai vương đứng đối mặt ở đầu bãi.
 * **Trần Quang Khải:** Ông thắng buổi tập này. Còn chuyện cũ giữa hai nhà, ông tính sao?
 * **Trần Hưng Đạo:** Ta đã đun nước thơm. Mời Thượng tướng tắm, ta kỳ lưng cho.
 * *(Ghi chú: Toàn thư chép Quốc Tuấn tự tắm cho Quang Khải và nói "hôm nay được tắm cho Thượng tướng"; không ghi năm. Đặt ở Bình Than là **chi tiết của game**.)*
 * **Trần Quang Khải:** Vậy từ hôm nay, việc nước ta với ông cùng gánh.
 
-## p6-ch05-post — Người bán than
+## p6-ch06-post — Người bán than
 * **Bối cảnh:** Chiều ở bến Bình Than, triều rút, một thuyền chở than đi qua.
 * **Trần Hưng Đạo:** Vua nhận ra người lái thuyền đội nón lá ấy là Nhân Huệ Vương. Ông ta đáp: lão là người buôn bán.
 * *(Ghi chú: Toàn thư năm 1282 chép vua tha tội cho Trần Khánh Dư, cho làm Phó đô tướng quân. Năm 1283 Quốc Tuấn được phong Quốc công tiết chế.)*
 * **Trần Quang Khải:** Người có tội, nhưng biết đánh. Lúc này nước cần người biết đánh.
 
-## p6-ch06-pre — Bãi Tân
+## p6-ch07-pre — Bãi Tân
 * **Bối cảnh:** Cuối năm 1284, quân ta thua ở các ải, thủy quân tan cả. Hưng Đạo Vương tới Bãi Tân.
 * **Dã Tượng:** Yết Kiêu chưa thấy Đại Vương thì nhất định không dời thuyền.
 * **Yết Kiêu:** Đại Vương lên thuyền. Kỵ binh giặc sắp tới.
@@ -135,31 +152,31 @@
 * *(Ghi chú: Toàn thư năm 1284 chép chuyện ở Bãi Tân và câu "chim hồng hộc". Đầu năm 1285 hai vua ngầm đi thuyền nhỏ đến Tam Trĩ, sai đưa thuyền ngự ra Ngọc Sơn đánh lừa giặc.)*
 * **Trần Hưng Đạo:** Thuyền nhỏ chở hai vua đi nhánh nam. Thuyền ngự giương cờ đi nhánh bắc cho giặc đuổi.
 
-## p6-ch06-tam-tri — Tam Trĩ
+## p6-ch07-tam-tri — Tam Trĩ
 * **Bối cảnh:** Thuyền nhỏ của hai vua ra khỏi sương ở cửa sông phía nam.
 * **Trần Hưng Đạo:** Qua rồi. Giặc còn đang đuổi lá cờ ở phía bắc.
 
-## p6-ch06-post — Gậy bịt sắt
+## p6-ch07-post — Gậy bịt sắt
 * **Bối cảnh:** Trên đường theo xa giá, có người nhìn Quốc Tuấn đầy nghi ngại.
 * **Trần Hưng Đạo:** Họ nhìn đầu gậy sắt của ta. Vậy thì bỏ đầu sắt đi.
 * *(Ghi chú: Toàn thư chép Quốc Tuấn rút đầu sắt nhọn của gậy vứt đi, chỉ chống gậy không. Ngô Sĩ Liên khen ông biết xử thế lúc bị nghi.)*
 
-## p6-ch07-pre — Bãi Đà Mạc
+## p6-ch08-pre — Bãi Đà Mạc
 * **Bối cảnh:** Năm 1285, quân Nguyên đuổi gấp; Bảo Nghĩa Vương Trần Bình Trọng giữ bãi Đà Mạc.
 * **Trần Bình Trọng:** Xa giá còn trên sông. Giặc qua bãi này lúc nào là đuổi kịp lúc ấy. Ta giữ ở đây.
 * *(Ghi chú: Toàn thư chép Trần Bình Trọng đánh nhau với giặc ở bãi Đà Mạc rồi bị bắt. Việc giữ bãi để câu giờ cho hai vua là cách **game dựng trận**.)*
 
-## p6-ch07-cuoi — Lượt cuối
+## p6-ch08-cuoi — Lượt cuối
 * **Bối cảnh:** Lũy tre đã gãy nhiều chỗ, giặc tràn lên từ bãi lầy.
 * **Trần Bình Trọng:** Thêm một lượt nữa. Thuyền vua đi thêm được một quãng.
 
-## p6-ch07-post — Ma nước Nam
+## p6-ch08-post — Ma nước Nam
 * **Bối cảnh:** Trần Bình Trọng bị bắt, không chịu ăn, không trả lời việc nước.
 * **Tướng Nguyên:** Có muốn làm vương đất Bắc không?
 * **Trần Bình Trọng:** Ta thà làm ma nước Nam chứ không thèm làm vương đất Bắc.
 * *(Ghi chú: Toàn thư chép câu này và chép ông bị giết. Kết chương đúng như sử.)*
 
-## p6-ch08-pre — Hàm Tử
+## p6-ch09-pre — Hàm Tử
 * **Bối cảnh:** Tháng 4 năm 1285, ở bến Hàm Tử, lau sậy cao quá đầu người.
 * **Trần Nhật Duật:** Quân tôi có người Tống, mặc áo Tống, cầm cung Tống. Triều Tống mất, họ theo ta.
 * *(Ghi chú: Toàn thư năm 1285 chép quân Chiêu Văn Vương có người Tống; ông thu nạp họ, có Triệu Trung làm gia tướng.)*
@@ -167,137 +184,137 @@
 * **Trần Hưng Đạo:** Đánh từ trong lau. Để giặc thấy cờ, mà không thấy người.
 * *(Ghi chú: Toàn thư không chép Quốc Toản, Quang Khải, Phạm Ngũ Lão ở Hàm Tử; họ có mặt là **suy diễn**.)*
 
-## p6-ch08-quan-that — "Quân Thát của Chiêu Văn"
+## p6-ch09-quan-that — "Quân Thát của Chiêu Văn"
 * **Bối cảnh:** Quân Nguyên thấy người mặc áo Tống trong hàng ngũ ta.
 * **Trần Nhật Duật:** Họ tưởng người Tống sang giúp ta. Cứ để họ tưởng.
 * *(Ghi chú: Toàn thư chép Thượng hoàng sai dụ các quân: "Đó là quân Thát của Chiêu Văn đấy, phải nhận kỹ chúng"; quân Nguyên kinh hãi, thua chạy.)*
 
-## p6-ch08-post — Công đầu
+## p6-ch09-post — Công đầu
 * **Bối cảnh:** Sau trận, bến Hàm Tử ngổn ngang thuyền giặc.
 * **Trần Hưng Đạo:** Toàn thư sau này sẽ chép: phá giặc Nguyên, Nhật Duật lập công nhiều hơn cả.
 * *(Ghi chú: Toàn thư năm 1285 chép ý này.)*
 * **Trần Nhật Duật:** Công của những người không ai biết tên, mặc áo của nước đã mất.
 
-## p6-ch09-pre — Chương Dương
+## p6-ch10-pre — Chương Dương
 * **Bối cảnh:** Tháng 5 năm 1285, quân Thượng tướng Quang Khải đến bờ sông Chương Dương.
 * **Trần Quang Khải:** Ba doanh trại nối nhau bằng con đường dọc sông. Đánh một trại thì hai trại kia sang cứu.
 * **Phạm Ngũ Lão:** Thì cắt đường trước. Lính truyền tin không qua được, ba trại thành ba trại lẻ.
 * *(Ghi chú: Toàn thư chép Quang Khải, Quốc Toản, Trần Thông, Nguyễn Khả Lạp, Nguyễn Truyền đem dân binh các lộ đánh bại giặc ở Chương Dương. Phạm Ngũ Lão có mặt là **suy diễn**; ba trại và lính truyền tin là **chi tiết của game**.)*
 
-## p6-ch09-xong — Trại cuối
+## p6-ch10-xong — Trại cuối
 * **Bối cảnh:** Doanh trại cuối cùng bốc cháy.
 * **Trần Quang Khải:** Thoát Hoan bỏ kinh thành, rút qua sông Lô rồi.
 
-## p6-ch09-post — Đoạt giáo Chương Dương
+## p6-ch10-post — Đoạt giáo Chương Dương
 * **Bối cảnh:** Quang Khải đứng ở bến, đọc mấy câu thơ.
 * **Trần Quang Khải:** Đoạt sáo Chương Dương độ, Cầm Hồ Hàm Tử quan.
 * *(Ghi chú: Toàn thư năm 1285 chép bài thơ của Quang Khải; chỉ trích hai câu đầu.)*
 * **Trần Quốc Toản:** Chú làm thơ. Cháu thì chỉ biết giữ cái cờ.
 
-## p6-ch10-pre — Tây Kết
+## p6-ch11-pre — Tây Kết
 * **Bối cảnh:** Tháng 5 năm 1285, Toa Đô từ Thanh Hóa kéo ra, Ô Mã Nhi theo đường biển.
 * **Trần Hưng Đạo:** Toa Đô hẹn ba năm san phẳng nước ta. Ông ta đi đường xa, lương chở vạn dặm. Đánh lúc họ mỏi.
 * *(Ghi chú: Toàn thư năm 1285 chép lời vua bàn "lấy nhàn chống mệt". Toàn thư chép Dã Tượng, Yết Kiêu có dự công dẹp Toa Đô, Ô Mã Nhi.)*
 * **Dã Tượng:** Phía đông là bãi biển. Có ba khe giữa dải nước. Voi đứng chặn được.
 
-## p6-ch10-chay — Toa Đô bỏ doanh
+## p6-ch11-chay — Toa Đô bỏ doanh
 * **Bối cảnh:** Doanh trại Toa Đô náo loạn.
 * **Trần Hưng Đạo:** Ông ta chạy ra biển. Chặn ba khe! Còn Ô Mã Nhi thì giữ thuyền ở cửa sông, không kịp đâu.
 
-## p6-ch10-chem — Toa Đô ngã
+## p6-ch11-chem — Toa Đô ngã
 * **Bối cảnh:** Toa Đô ngã ở bãi Tây Kết.
 * **Nguyễn Khoái:** Nguyên soái Toa Đô đã chết. Ô Mã Nhi một thuyền vượt biển chạy rồi.
 * *(Ghi chú: Toàn thư chép chém đầu Toa Đô; nửa đêm Ô Mã Nhi trốn qua cửa sông, chỉ còn một chiếc thuyền vượt biển thoát.)*
 
-## p6-ch10-post — Áo ngự
+## p6-ch11-post — Áo ngự
 * **Bối cảnh:** Thượng hoàng nhìn thủ cấp Toa Đô.
 * **Trần Hưng Đạo:** Thượng hoàng thương ông ta là bề tôi biết chết vì chủ, cởi áo ngự đắp cho. Còn Thoát Hoan, ta sẽ đuổi tới Vạn Kiếp.
 * *(Ghi chú: Toàn thư chép vua thấy thủ cấp Toa Đô thì thương, cởi áo ngự đắp cho; cùng năm Hưng Đạo Vương đánh Thoát Hoan ở Vạn Kiếp, Thoát Hoan chui vào ống đồng chạy về.)*
 
-## p6-ch11-pre — Xin khất ba ngày
+## p6-ch12-pre — Xin khất ba ngày
 * **Bối cảnh:** Cuối năm 1287, thủy quân Nguyên qua Vân Đồn. Trung sứ đến xiềng Trần Khánh Dư.
 * **Trần Khánh Dư:** Lấy quân pháp mà xử, tôi cam chịu. Nhưng xin khất hai, ba ngày.
 * *(Ghi chú: Toàn thư năm 1287 chép lời này.)*
 * **Trần Khánh Dư:** Chiến thuyền qua rồi, thuyền lương ắt theo sau. Thuyền chở nặng thì chạy chậm.
 
-## p6-ch11-nam — Năm chiếc
+## p6-ch12-nam — Năm chiếc
 * **Bối cảnh:** Khói đen bốc lên từ đoàn thuyền lương.
 * **Trần Khánh Dư:** Năm chiếc rồi. Đừng để chiếc nào lọt vào cảng.
 
-## p6-ch11-post — Thả tù báo tin
+## p6-ch12-post — Thả tù báo tin
 * **Bối cảnh:** Tin thắng trận về tới Thượng hoàng.
 * **Trần Khánh Dư:** Thượng hoàng tha tội cũ, còn thả tù binh về trại giặc cho chúng biết lương đã mất.
 * *(Ghi chú: Toàn thư chép Thượng hoàng nói chỗ trông cậy của giặc là lương thảo khí giới, rồi thả tù binh về báo tin; quân Nguyên rút lui.)*
 
-## p6-ch12-pre — Trúc Động
+## p6-ch13-pre — Trúc Động
 * **Bối cảnh:** Đêm đầu năm 1288, bốn chiến thuyền lớn của Ô Mã Nhi neo ở khúc sông vắng.
 * **Yết Kiêu:** Đèn đuốc quanh thuyền sáng tới ba sải. Tôi đi trong lau, dưới nước.
 * **Trần Khánh Dư:** Ta giữ ngoài cửa sông. Ngươi xong thì ra, đừng ham.
 * *(Ghi chú: chuyện Yết Kiêu lặn đục thuyền là **truyền thuyết**; trận đêm ở Trúc Động là **hư cấu**.)*
 
-## p6-ch12-so-do — Sơ đồ đường thủy
+## p6-ch13-so-do — Sơ đồ đường thủy
 * **Bối cảnh:** Trong khoang thuyền tuần, một tấm bản đồ vẽ các nhánh sông.
 * **Yết Kiêu:** Đường họ định rút ra biển. Đại Vương sẽ cần cái này.
 * *(Ghi chú: Sơ Đồ Hành Quân Đường Thủy là **hư cấu**.)*
 
-## p6-ch12-post — Về báo
+## p6-ch13-post — Về báo
 * **Bối cảnh:** Gần sáng, Yết Kiêu về tới trại.
 * **Yết Kiêu:** Bốn chiếc đã chìm. Người ta sẽ kể tôi ở dưới nước cả đêm.
 * **Trần Khánh Dư:** Để người ta kể. Ta chỉ cần thuyền họ không còn.
 
-## p6-ch13-pre — Cọc Bạch Đằng
+## p6-ch14-pre — Cọc Bạch Đằng
 * **Bối cảnh:** Tháng 3 năm 1288, ở sông Bạch Đằng.
 * **Trần Hưng Đạo:** Ô Mã Nhi phải theo đường này ra biển. Cắm cọc lúc triều xuống, phủ cỏ lên trên. Triều lên, cọc ngập, họ không thấy.
 * *(Ghi chú: Toàn thư năm 1288 chép Hưng Đạo Vương đóng cọc ở sông Bạch Đằng, phủ cỏ lên trên. Thuyền lửa và cách bố trí là **chi tiết của game**.)*
 * **Nguyễn Khoái:** Còn thuyền lửa giấu trong lau hai bên bờ.
 
-## p6-ch13-coc — Tám hàng cọc
+## p6-ch14-coc — Tám hàng cọc
 * **Bối cảnh:** Hàng cọc cuối cùng đã cắm xong.
 * **Trần Hưng Đạo:** Đủ rồi. Giờ chỉ còn chờ con nước.
 
-## p6-ch13-post — Đêm trước
+## p6-ch14-post — Đêm trước
 * **Bối cảnh:** Đêm trước trận, trên bờ sông.
 * **Yết Kiêu:** Đại Vương chưa rời sông, tôi chưa rời thuyền.
 * **Trần Hưng Đạo:** Sáng mai triều lên thì đánh, giả thua. Triều xuống thì đánh thật.
 
-## p6-ch14-pre — Khiêu chiến
+## p6-ch15-pre — Khiêu chiến
 * **Bối cảnh:** Ngày 8 tháng 3 năm 1288, nước triều đang lên, đoàn thuyền Nguyên vào sông Bạch Đằng.
 * **Trần Hưng Đạo:** Ra khiêu chiến, rồi giả thua chạy qua bãi cọc. Họ đuổi thì kéo họ ngồi trên cọc chờ triều rút.
 * *(Ghi chú: Toàn thư năm 1288 chép nhân lúc triều lên cho quân khiêu chiến rồi giả thua chạy, giặc đuổi theo.)*
 
-## p6-ch14-trieu-rut — Triều rút
+## p6-ch15-trieu-rut — Triều rút
 * **Bối cảnh:** Nước sông rút nhanh, cọc nhô lên khỏi mặt nước.
 * **Trần Hưng Đạo:** Triều xuống! Thuyền giặc vướng cọc rồi. Đánh!
 * *(Ghi chú: Toàn thư chép nước triều xuống, thuyền giặc vướng cọc hết.)*
 
-## p6-ch14-bat — Bắt Ô Mã Nhi
+## p6-ch15-bat — Bắt Ô Mã Nhi
 * **Bối cảnh:** Soái thuyền của Ô Mã Nhi nghiêng trên bãi cọc.
 * **Trần Hưng Đạo:** Bắt sống. Thượng hoàng muốn gặp ông ta.
 * *(Ghi chú: Toàn thư chép Nội minh tự Đỗ Hành bắt được Ô Mã Nhi và Tích Lệ Cơ dâng Thượng hoàng; Nguyễn Khoái bắt Áo Lỗ Xích.)*
 
-## p6-ch14-post — Ngựa đá Chiêu Lăng
+## p6-ch15-post — Ngựa đá Chiêu Lăng
 * **Bối cảnh:** Ngày 17 tháng 3, dâng thắng trận ở Chiêu Lăng; tướng bị bắt có Ô Mã Nhi, Sầm Đoàn, Phàn Tiếp.
 * **Trần Hưng Đạo:** Xã tắc hai phen bon ngựa đá. Lần này giặc không còn quay lại.
 * *(Ghi chú: Toàn thư năm 1288 chép lễ dâng thắng trận và câu thơ của vua Nhân Tông. Năm 1289 Ô Mã Nhi bị đắm thuyền chết trên đường về theo kế của Hưng Đạo Vương.)*
 * **Nguyễn Khoái:** Đại Vương không vui sao?
 * **Trần Hưng Đạo:** Vui. Nhưng cung điện đã cháy, ruộng chưa cày. Đánh xong mới là việc khó.
 
-## p6-ch15-pre — Lễ chiêu hồn
+## p6-ch16-pre — Lễ chiêu hồn
 * **Bối cảnh:** Năm 1307, chúa Chiêm Chế Mân mất; theo tục Chiêm, hoàng hậu phải lên giàn thiêu.
 * **Trần Khắc Chung:** Ta nói với người Chiêm: công chúa lên giàn thì việc chay không có người chủ. Chi bằng ra bờ biển chiêu hồn rồi hẵng vào giàn.
 * *(Ghi chú: Toàn thư năm 1307 chép Khắc Chung mượn cớ viếng tang nói như vậy, người Chiêm nghe theo.)*
 * **Đặng Văn:** Thuyền nhẹ đã chờ ở mép nước. Lễ xong là đi.
 
-## p6-ch15-lo — Bị lộ
+## p6-ch16-lo — Bị lộ
 * **Bối cảnh:** Vệ binh Chiêm thấy thuyền lạ ở mép nước.
 * **Trần Khắc Chung:** Họ biết rồi. Công chúa đi giữa, ta và Đặng Văn đi hai bên.
 * *(Ghi chú: cuộc đuổi đánh ở bờ biển là **hư cấu**; Toàn thư chỉ chép Khắc Chung dùng thuyền nhẹ cướp lấy công chúa đem về.)*
 
-## p6-ch15-ra-khoi — Ra khơi
+## p6-ch16-ra-khoi — Ra khơi
 * **Bối cảnh:** Thuyền nhẹ rời bờ.
 * **Huyền Trân:** Ta không lên giàn. Ta về.
 
-## p6-ch15-post — Đường biển về
+## p6-ch16-post — Đường biển về
 * **Bối cảnh:** Thuyền đi đường biển về Đại Việt.
 * **Trần Khắc Chung:** Châu Ô, châu Lý đã thành đất nhà Trần. Người ở đó còn chưa quen, phải vỗ về lâu dài.
 * *(Ghi chú: Toàn thư năm 1306–1307 chép Chế Mân dâng hai châu Ô, Lý làm lễ cưới, năm 1307 đổi thành châu Thuận, châu Hóa; Toàn thư chép Khắc Chung đi đường biển, lâu ngày mới về kinh.)*

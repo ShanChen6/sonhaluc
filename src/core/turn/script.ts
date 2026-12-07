@@ -12,6 +12,8 @@ export type Trigger =
   | { defeated: string }
   /** Một đơn vị ta (hoặc đúng `unitId`, phe nào cũng được) bước vào vùng. */
   | { reached: string; unitId?: string }
+  /** Đơn vị `unitId` (phe ta) đứng liền trong vùng `held` đủ `turns` lượt (đếm đầu lượt ta). */
+  | { held: string; unitId: string; turns: number }
   | { counter: string; atLeast: number };
 
 export type Effect =

@@ -30,7 +30,19 @@
 * **Đào Duy Từ:** Chăn trâu cũng được. Đọc sách thì đêm đọc.
 * *(Ghi chú: ĐNTL chép ông chăn trâu cho phú ông ở Tùng Châu; khám lý Trần Đức Hòa quý trọng, gả con gái, khen ông là "Ngọa Long đời nay".)*
 
-## p9-ch02-pre — Áo trắng ở cửa nách
+## p9-ch02-pre — Đàn trâu nhà phú ông
+* **Bối cảnh:** Đồi cỏ ở Hoài Nhân. Đào Duy Từ cầm roi tre, sách giắt lưng.
+* **Mục đồng:** Thầy ơi, trâu phải về chuồng trước tối. Rừng giữa có hổ, rừng đông bắc có lợn rừng.
+* **Đào Duy Từ:** Trâu đi đường ngắn nhất. Ta đi trước nó một bước là được.
+* *(Ghi chú: ĐNTL chép ông vào Hoài Nhân chăn trâu cho nhà giàu; trận này là hư cấu.)*
+
+## p9-ch02-post — Người chăn trâu đọc sách
+* **Bối cảnh:** Chuồng trâu nhà phú ông, đêm.
+* **Mục đồng:** Thầy chăn trâu mà cũng đọc sách à?
+* **Đào Duy Từ:** Trâu ăn cỏ, người ăn chữ. Rồi sẽ có ngày cần đến.
+* *(Ghi chú: Hư cấu của game.)*
+
+## p9-ch03-pre — Áo trắng ở cửa nách
 * **Bối cảnh:** Năm 1627, Trần Đức Hòa đưa Đào Duy Từ tới ra mắt chúa Sãi.
 * **Đào Duy Từ:** (đứng lại ở ngưỡng cửa, không bước vào)
 * *(Ghi chú: ĐNTL chép chúa mặc áo trắng đứng chờ ở cửa nách; ông dừng lại không vào; chúa liền chỉnh tề áo mũ ra đón.)*
@@ -39,139 +51,139 @@
 * **Đào Duy Từ:** Xin cho tôi bày một sa bàn. Nói suông thì ai cũng nói được.
 * *(Ghi chú: sa bàn ba trận là **hư cấu**.)*
 
-## p9-ch02-post — Lộc Khê hầu
+## p9-ch03-post — Lộc Khê hầu
 * **Bối cảnh:** Ba trận trên sa bàn đều đã phá.
 * **Nguyễn Hữu Dật:** Năm ngoái tôi theo quân ở Nhật Lệ. Đánh thật, nhưng chưa từng thấy ai nhìn trận như ông.
 * *(Ghi chú: ĐNTL chép tháng 3 năm 1627 Hữu Dật làm giám chiến ở Nhật Lệ, trước khi Duy Từ ra mắt chúa.)*
 * **Đào Duy Từ:** Trận trên sa bàn dễ. Đất thật có bùn, có mưa, có người sợ chết.
 * *(Ghi chú: ĐNTL chép chúa phong ông Nha úy, tước Lộc Khê hầu.)*
 
-## p9-ch03-pre — Mâm đồng hai đáy
+## p9-ch04-pre — Mâm đồng hai đáy
 * **Bối cảnh:** Năm 1630, trong phủ chúa Trịnh ở Đông Đô.
 * **Văn Khuông:** Mâm này đầy vàng bạc, dâng chúa Trịnh để tạ ơn. Còn đáy dưới thì chỉ người ở Thuận Hóa biết.
 * *(Ghi chú: ĐNTL chép Đào Duy Từ bày kế đúc mâm đồng hai đáy giấu sắc, sai Văn Khuông đi; ông còn soạn sẵn hơn mười câu đáp cho Văn Khuông.)*
 * **Văn Khuông:** Dâng xong là đi ngay hôm nay. Chậm một đêm là không về được.
 
-## p9-ch03-mam — Bốn câu thiếp
+## p9-ch04-mam — Bốn câu thiếp
 * **Bối cảnh:** Người Trịnh tách mâm, thấy đạo sắc và một tờ thiếp bốn câu.
 * **Phùng Khắc Khoan:** Bốn câu này là ẩn ngữ. Ghép chữ lại thành: "ta chẳng nhận sắc".
 * *(Ghi chú: ĐNTL chép thiếu úy Phùng Khắc Khoan đọc ra nghĩa ẩn ngữ; Trịnh Tráng giận, sai đuổi bắt Văn Khuông mà không kịp.)*
 
-## p9-ch03-post — Tử Phòng ngày nay
+## p9-ch04-post — Tử Phòng ngày nay
 * **Bối cảnh:** Văn Khuông về tới Thuận Hóa.
 * **Văn Khuông:** Chúa Trịnh hỏi tướng tá phương Nam thế nào. Tôi đáp: tài kiêm văn võ như Đào Duy Từ, Nguyễn Hữu Dật thì chẳng kém vài chục người.
 * *(Ghi chú: câu đáp của Văn Khuông và lời chúa khen "Duy Từ thật là Tử Phòng" đều theo ĐNTL.)*
 
-## p9-ch04-pre — Bản vẽ lũy
+## p9-ch05-pre — Bản vẽ lũy
 * **Bối cảnh:** Năm 1630, chúa Sãi hỏi Đào Duy Từ vì sao khuyên thôi nộp thuế.
 * **Đào Duy Từ:** Không một lần khó nhọc thì không được nghỉ lâu dài. Xin đắp lũy từ chân núi Trường Dục xuống bãi cát Hạc Hải.
 * *(Ghi chú: ý lời can theo ĐNTL; ĐNTL chép lũy đắp hơn một tháng thì xong.)*
 * **Mạc Cảnh Huống:** Lũy dựng đến đâu, tôi đứng giữ đến đó.
 * *(Ghi chú: Mạc Cảnh Huống có mặt là **suy diễn**.)*
 
-## p9-ch04-post — Lũy Trường Dục
+## p9-ch05-post — Lũy Trường Dục
 * **Bối cảnh:** Năm đoạn lũy nối liền.
 * **Nguyễn Hữu Dật:** Lũy này mới là bước đầu. Cửa biển Nhật Lệ còn trống.
 * **Đào Duy Từ:** Năm sau ta đắp tiếp từ cửa biển tới núi Đâu Mâu.
 
-## p9-ch05-pre — Giữ sông Gianh
+## p9-ch06-pre — Giữ sông Gianh
 * **Bối cảnh:** Tháng 9 năm 1630, bên bờ nam sông Gianh.
 * **Đào Duy Từ:** Muốn giữ cõi Nam thì phải giữ sông Gianh. Muốn giữ sông Gianh thì phải lấy Nam Bố Chính trước.
 * *(Ghi chú: ĐNTL chép Duy Từ khuyên chúa đánh lấy châu Nam Bố Chính trước, giữ sông Gianh cho vững.)*
 * **Nguyễn Đình Hùng:** Tôi đánh thẳng vào đồn. Các ông cứ theo sau.
 
-## p9-ch05-post — Dinh Bố Chính
+## p9-ch06-post — Dinh Bố Chính
 * **Bối cảnh:** Cờ Đàng Trong cắm trên đồn Nam Bố Chính.
 * **Nguyễn Đình Hùng:** Châu này từ nay là dinh Bố Chính.
 * *(Ghi chú: ĐNTL chép Đình Hùng chém tướng giữ châu, lập dinh Bố Chính, đặt 24 đội thuyền, giao Trương Phúc Phấn trấn giữ.)*
 
-## p9-ch06-pre — Từ cửa biển tới núi Đâu Mâu
+## p9-ch07-pre — Từ cửa biển tới núi Đâu Mâu
 * **Bối cảnh:** Năm 1631, Đào Duy Từ và Nguyễn Hữu Dật đi xem hình thế Quảng Bình.
 * **Đào Duy Từ:** Ngoài có nước khe, bùn lầy sâu, dùng làm hào. Trong thì đắp lũy.
 * *(Ghi chú: ý lời theo ĐNTL; chúa ngại khó, Duy Từ cáo ốm, làm thơ khích, chúa mới cho làm.)*
 * **Nguyễn Hữu Tiến:** Tôi người Ngọc Sơn, cùng quê với ông. Xin theo ông giữ lũy.
 * *(Ghi chú: ĐNTL chép Duy Từ mộng thấy hổ đen mọc cánh, sáng ra Nguyễn Hữu Tiến tới; ông gả con gái và tiến cử Hữu Tiến. Giấc mộng là lời ĐNTL chép, nên kể như **giai thoại**.)*
 
-## p9-ch06-thu-luy — Thuyền ở cửa biển
+## p9-ch07-thu-luy — Thuyền ở cửa biển
 * **Bối cảnh:** Thuyền Trịnh hiện ra ngoài cửa biển Nhật Lệ.
 * **Đào Duy Từ:** Chúng tới thử lũy. Pháo lên đài, chưa bắn khi chưa vào tầm.
 * *(Ghi chú: trận thử lũy là **hư cấu**.)*
 
-## p9-ch06-post — Lũy Thầy
+## p9-ch07-post — Lũy Thầy
 * **Bối cảnh:** Lũy dài hơn 3.000 trượng, cách vài trượng một pháo đài.
 * **Nguyễn Hữu Dật:** Dân gọi lũy này là Lũy Thầy.
 * *(Ghi chú: tên "Lũy Thầy" là tên dân gian; ĐNTL gọi là lũy Nhật Lệ, "tức trường thành Quảng Bình".)*
 
-## p9-ch07-pre — Trịnh Tráng tới Nhật Lệ
+## p9-ch08-pre — Trịnh Tráng tới Nhật Lệ
 * **Bối cảnh:** Tháng 12 năm 1633, thuyền và quân Trịnh kéo tới trước lũy.
 * **Nguyễn Hữu Dật:** Lũy chính dài mà sườn tây còn hở. Xin đắp thêm lũy Trường Sa che sườn.
 * **Nguyễn Phúc Kiều:** Tôi cho đóng cọc gỗ chặn cửa biển.
 * *(Ghi chú: hai lời xin đều theo ĐNTL. Đào Duy Từ có mặt là **suy diễn**: ông còn sống, làm nội tán, nhưng ĐNTL không chép ông ở trận này.)*
 
-## p9-ch07-tin-hieu — Tiếng súng làm hiệu
+## p9-ch08-tin-hieu — Tiếng súng làm hiệu
 * **Bối cảnh:** Quân Trịnh bắn súng làm hiệu, rồi đứng yên chờ.
 * **Đào Duy Từ:** Chúng chờ nội ứng. Không ai ra cả. Cứ để chúng chờ cho chán.
 * *(Ghi chú: ĐNTL chép Trịnh Tráng hẹn hoàng tử Anh làm nội ứng; bắn súng làm hiệu không thấy ai, bèn lui xa lũy; hơn một tuần quân Trịnh chán nản.)*
 
-## p9-ch07-post — Chết quá nửa
+## p9-ch08-post — Chết quá nửa
 * **Bối cảnh:** Quân Trịnh vỡ chạy về bắc.
 * **Nguyễn Hữu Tiến:** Lũy giữ được, lại đánh ra được. Lũy của ông không chỉ để nấp.
 * *(Ghi chú: ĐNTL chép quân ta xông ra, quân Trịnh vỡ chạy, chết quá nửa.)*
 
-## p9-ch08-pre — Bệnh
+## p9-ch09-pre — Bệnh
 * **Bối cảnh:** Năm 1634, mùa mưa, Đào Duy Từ ho ra máu trong trướng.
 * **Nguyễn Hữu Dật:** Thầy nên về Phú Xuân nghỉ.
 * **Đào Duy Từ:** Lũy còn đây thì ta còn đây.
 * *(Ghi chú: trận trong chương này là **hư cấu**; ĐNTL chỉ chép tháng 10 năm 1634 ông bệnh nặng rồi mất.)*
 
-## p9-ch08-mua — Mưa
+## p9-ch09-mua — Mưa
 * **Bối cảnh:** Mưa xối xuống mặt lũy.
 * **Đào Duy Từ:** Mưa thì thuốc súng ẩm. Bọc kỹ, chỉ bắn khi giặc tới chân lũy.
 
-## p9-ch08-binh-thu — Hổ trướng khu cơ
+## p9-ch09-binh-thu — Hổ trướng khu cơ
 * **Bối cảnh:** Đào Duy Từ trao cho Nguyễn Hữu Dật một tập sách chép tay.
 * **Đào Duy Từ:** Những gì ta biết đều ở đây. Lũy chỉ là đất, người giữ lũy mới là lũy.
 * *(Ghi chú: ĐNTL chép tập sách Hổ trướng khu cơ của ông còn lưu truyền; cảnh trao sách là **hư cấu**.)*
 
-## p9-ch08-post — Lộc Khê hầu mất
+## p9-ch09-post — Lộc Khê hầu mất
 * **Bối cảnh:** Tháng 10 năm 1634, chúa Sãi tới thăm.
 * **Đào Duy Từ:** Thần gặp được chúa thánh minh, chưa báo đáp được chút nào. Nay bệnh đến thế này, còn nói gì nữa.
 * *(Ghi chú: ý lời cuối theo ĐNTL; ông mất năm ấy, 63 tuổi, táng ở Tùng Châu.)*
 
-## p9-ch09-pre — Phấn cô trì
+## p9-ch10-pre — Phấn cô trì
 * **Bối cảnh:** Đầu năm 1648, quân Trịnh Đào vây lũy Trường Dục.
 * **Trương Phúc Phấn:** Lũy này thầy Đào đắp. Còn ta thì giặc không qua.
 * *(Ghi chú: ĐNTL chép Trương Phúc Phấn cùng con giữ lũy Trường Dục, quân Trịnh đánh dữ không được, người đời gọi là "Phấn cô trì".)*
 
-## p9-ch09-voi — Đầu canh năm
+## p9-ch10-voi — Đầu canh năm
 * **Bối cảnh:** Hơn trăm con voi đực đứng lặng trong bóng tối phía nam.
 * **Nguyễn Phúc Tần:** Quân chúng đông mà ít người đánh giỏi, đi không hàng ngũ. Đêm nay đem voi xông vào, chúng ắt bỏ chạy.
 * *(Ghi chú: ý lời theo ĐNTL; Nguyễn Hữu Tiến đem hơn 100 voi đánh úp lúc đầu canh năm.)*
 * **Nguyễn Hữu Tiến:** Voi đi trước. Người theo sau.
 
-## p9-ch09-post — Võ công bực nhất
+## p9-ch10-post — Võ công bực nhất
 * **Bối cảnh:** Tướng Trịnh tên Gia, Lý bị trói giải tới.
 * **Nguyễn Hữu Dật:** Hơn ba vạn tàn quân. Chúa muốn xử thế nào?
 * **Nguyễn Phúc Tần:** Cha ta định cho họ đi khai hoang đất phía nam. Không giết.
 * *(Ghi chú: ĐNTL chép chúa tha tướng Gia, Lý và tỳ tướng, chia tù binh đi khai khẩn đất từ Thăng Bình, Điện Bàn tới Phú Yên. ĐNTL gọi đây là trận thắng to nhất từ khi chia cõi.)*
 
-## p9-ch10-pre — Điệu hổ ly sơn
+## p9-ch11-pre — Điệu hổ ly sơn
 * **Bối cảnh:** Năm 1655, Nguyễn Hữu Dật trình kế ba đạo.
 * **Nguyễn Hữu Dật:** Thượng đạo đánh Phạm Tất Đồng. Trịnh Đào ắt bỏ Hà Trung đi cứu. Ta nhân lúc ấy lấy Hà Trung.
 * *(Ghi chú: ý kế theo ĐNTL, có câu "điệu hổ ra khỏi rừng, dẫn rắn vào trong lỗ".)*
 * **Nguyễn Hữu Tiến:** Lũy thầy đắp để giữ. Hôm nay ta dùng nó để đi.
 
-## p9-ch10-tat-dong — Phạm Tất Đồng
+## p9-ch11-tat-dong — Phạm Tất Đồng
 * **Bối cảnh:** Phạm Tất Đồng đứng giữa toán quân đã tan.
 * **Nguyễn Hữu Dật:** Viện binh không tới đâu. Ông đem châu ra hàng thì quân ông được sống.
 * *(Ghi chú: ĐNTL chép Tất Đồng đem châu ra hàng.)*
 
-## p9-ch10-ha-trung — Dinh Hà Trung
+## p9-ch11-ha-trung — Dinh Hà Trung
 * **Bối cảnh:** Quân ta tràn vào dinh Hà Trung.
 * **Nguyễn Hữu Dật:** Trịnh Đào sẽ chạy theo đường núi. Ta đã phục ở gò Bạch Thạch.
 * *(Ghi chú: ĐNTL chép Hữu Dật phục ở gò Bạch Thạch, tự tay bắn trúng cánh tay trái Trịnh Đào.)*
 
-## p9-ch10-post — Bảy huyện
+## p9-ch11-post — Bảy huyện
 * **Bối cảnh:** Cờ Đàng Trong tới bờ nam sông Lam.
 * **Nguyễn Hữu Tiến:** Thầy Đào mất hai mươi năm rồi. Lũy của thầy còn đó.
 * **Nguyễn Hữu Dật:** Lũy giữ được đất. Còn giữ được bao lâu là việc của người.

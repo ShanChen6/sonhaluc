@@ -3,288 +3,624 @@
   "part": 9,
   "stage": 1,
   "number": 2,
-  "title": "Chiếu Hoa Đón Hiền Tài (1627)",
-  "context": "Tháng 3 năm 1627 quân Trịnh đánh vào Nhật Lệ và bị đẩy lui. Trần Đức Hòa đem bài Ngọa Long cương của Đào Duy Từ dâng chúa Sãi; chúa vời ông tới, mặc áo trắng đứng chờ ở cửa nách, thấy ông dừng lại không vào, liền chỉnh tề áo mũ ra đón, phong Nha úy, tước Lộc Khê hầu (Đại Nam thực lục, Tiền biên). Ba trận diễn tập trên sa bàn là hư cấu, đánh bằng gậy tre, không ai chết.",
+  "title": "Chăn Trâu Ở Hoài Nhân",
+  "context": "Vào Nam năm 1625, Đào Duy Từ tới Hoài Nhân ở chăn trâu cho một nhà giàu; sau người ấy thấy ông có tài, tiến cử với Khám lý Trần Đức Hòa (Đại Nam thực lục, Tiền biên). Việc lùa đàn trâu qua khe suối, giữ đàn khỏi hổ và lợn rừng là hư cấu của game.",
   "seed": 9102,
-  "map": {
-    "legend": {
-      ".": "plain",
-      "f": "forest",
-      "h": "hill",
-      "w": "shallow-water",
-      "v": "village"
+  "areas": {
+    "chuong": {
+      "rect": [
+        26,
+        18,
+        27,
+        19
+      ]
     },
-    "rows": [
-      "......................",
-      "..hh....f......hh.....",
-      "..h......f.....h......",
-      "......................",
-      "....f..........f......",
-      ".........ww...........",
-      ".........ww...........",
-      "....f..........f......",
-      "......................",
-      "......................",
-      ".........vv..........."
-    ]
+    "rung-ho": {
+      "tiles": [
+        [
+          12,
+          15
+        ],
+        [
+          13,
+          15
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          16,
+          15
+        ],
+        [
+          17,
+          15
+        ],
+        [
+          18,
+          15
+        ],
+        [
+          19,
+          15
+        ],
+        [
+          20,
+          15
+        ],
+        [
+          12,
+          16
+        ],
+        [
+          13,
+          16
+        ],
+        [
+          14,
+          16
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          17,
+          16
+        ],
+        [
+          18,
+          16
+        ],
+        [
+          19,
+          16
+        ],
+        [
+          20,
+          16
+        ],
+        [
+          12,
+          17
+        ],
+        [
+          13,
+          17
+        ],
+        [
+          14,
+          17
+        ],
+        [
+          15,
+          17
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          18,
+          17
+        ],
+        [
+          19,
+          17
+        ],
+        [
+          20,
+          17
+        ],
+        [
+          12,
+          18
+        ],
+        [
+          13,
+          18
+        ],
+        [
+          14,
+          18
+        ],
+        [
+          15,
+          18
+        ],
+        [
+          16,
+          18
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          19,
+          18
+        ],
+        [
+          20,
+          18
+        ],
+        [
+          12,
+          19
+        ],
+        [
+          13,
+          19
+        ],
+        [
+          14,
+          19
+        ],
+        [
+          15,
+          19
+        ],
+        [
+          16,
+          19
+        ],
+        [
+          17,
+          19
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          19,
+          19
+        ],
+        [
+          20,
+          19
+        ],
+        [
+          12,
+          20
+        ],
+        [
+          13,
+          20
+        ],
+        [
+          14,
+          20
+        ],
+        [
+          15,
+          20
+        ],
+        [
+          16,
+          20
+        ],
+        [
+          17,
+          20
+        ],
+        [
+          18,
+          20
+        ],
+        [
+          19,
+          20
+        ],
+        [
+          20,
+          20
+        ]
+      ]
+    },
+    "rung-lon": {
+      "tiles": [
+        [
+          20,
+          1
+        ],
+        [
+          21,
+          1
+        ],
+        [
+          22,
+          1
+        ],
+        [
+          23,
+          1
+        ],
+        [
+          24,
+          1
+        ],
+        [
+          25,
+          1
+        ],
+        [
+          20,
+          2
+        ],
+        [
+          21,
+          2
+        ],
+        [
+          22,
+          2
+        ],
+        [
+          23,
+          2
+        ],
+        [
+          24,
+          2
+        ],
+        [
+          25,
+          2
+        ],
+        [
+          20,
+          3
+        ],
+        [
+          21,
+          3
+        ],
+        [
+          22,
+          3
+        ],
+        [
+          23,
+          3
+        ],
+        [
+          24,
+          3
+        ],
+        [
+          25,
+          3
+        ],
+        [
+          20,
+          4
+        ],
+        [
+          21,
+          4
+        ],
+        [
+          22,
+          4
+        ],
+        [
+          23,
+          4
+        ],
+        [
+          24,
+          4
+        ],
+        [
+          25,
+          4
+        ],
+        [
+          20,
+          5
+        ],
+        [
+          21,
+          5
+        ],
+        [
+          22,
+          5
+        ],
+        [
+          23,
+          5
+        ],
+        [
+          24,
+          5
+        ],
+        [
+          25,
+          5
+        ],
+        [
+          20,
+          6
+        ],
+        [
+          21,
+          6
+        ],
+        [
+          22,
+          6
+        ],
+        [
+          23,
+          6
+        ],
+        [
+          24,
+          6
+        ],
+        [
+          25,
+          6
+        ],
+        [
+          20,
+          7
+        ],
+        [
+          21,
+          7
+        ],
+        [
+          22,
+          7
+        ],
+        [
+          23,
+          7
+        ],
+        [
+          24,
+          7
+        ],
+        [
+          25,
+          7
+        ],
+        [
+          20,
+          8
+        ],
+        [
+          21,
+          8
+        ],
+        [
+          22,
+          8
+        ],
+        [
+          23,
+          8
+        ],
+        [
+          24,
+          8
+        ],
+        [
+          25,
+          8
+        ],
+        [
+          20,
+          9
+        ],
+        [
+          21,
+          9
+        ],
+        [
+          22,
+          9
+        ],
+        [
+          23,
+          9
+        ],
+        [
+          24,
+          9
+        ],
+        [
+          25,
+          9
+        ]
+      ]
+    }
   },
-  "areas": {},
   "turnLimit": 10,
-  "startingSupply": 50,
-  "startingMorale": 60,
+  "startingSupply": 30,
+  "startingMorale": 55,
+  "map": {
+    "rows": [
+      "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM",
+      "......................ffffMMMMMM",
+      "..hhhhhhhhh...........ffffMMMMMM",
+      "..hhhhhhhhh...........ffffMMMMMM",
+      "..hh.....hh...........ffffMMMMMM",
+      "..hh.....hh...........ffffMMMMMM",
+      "..hh..=..hh...........ffffMMMMMM",
+      "..hhhh=hhhh...........ffffMMMMMM",
+      "..hhhh=hhhh...........ffffMMMMMM",
+      "......=...............ffffMMMMMM",
+      "....===...................MMMMMM",
+      "rrrrbrrrrr................MMMMMM",
+      "....=....r................MMMMMM",
+      "....=....rrrrrbrrrrrrrrrrwrrrrrr",
+      "....====================...McM..",
+      ".............fffffff...=...M.M..",
+      ".ssssss......fffffff...=vvvvvv..",
+      ".ssssss......ffhhhff...=v....v..",
+      ".slllss......ffhhhff...=v=FF.v..",
+      ".slllss......fffffff....v.FF.v..",
+      ".ssssss......fffffff....vvvvvv..",
+      "................................"
+    ],
+    "legend": {
+      "b": "bridge",
+      "c": "cave",
+      "f": "forest",
+      "F": "fort",
+      "h": "hill",
+      "M": "mountain",
+      ".": "plain",
+      "l": "reeds",
+      "r": "river",
+      "=": "road",
+      "w": "shallow-water",
+      "s": "swamp",
+      "v": "village"
+    }
+  },
   "player": [
     {
       "id": "dao-duy-tu",
       "unitId": "dao-duy-tu",
       "at": [
-        10,
-        10
+        6,
+        5
       ]
     },
     {
-      "id": "nguyen-huu-dat",
-      "unitId": "nguyen-huu-dat",
+      "id": "muc-dong-1",
+      "unitId": "muc-dong-hoai-nhan",
       "at": [
-        11,
-        10
+        5,
+        5
       ]
     },
     {
-      "id": "bb-1",
-      "unitId": "bo-binh-dang-trong",
+      "id": "muc-dong-2",
+      "unitId": "muc-dong-hoai-nhan",
       "at": [
-        9,
-        9
+        7,
+        6
       ]
     },
     {
-      "id": "bb-2",
-      "unitId": "bo-binh-dang-trong",
+      "id": "trau-1",
+      "unitId": "trau-nha",
       "at": [
-        12,
-        9
-      ]
-    },
-    {
-      "id": "bb-3",
-      "unitId": "bo-binh-dang-trong",
-      "at": [
-        10,
-        9
-      ]
-    },
-    {
-      "id": "hm-1",
-      "unitId": "hoa-mai-dang-trong",
-      "at": [
-        8,
-        10
-      ]
-    },
-    {
-      "id": "hm-2",
-      "unitId": "hoa-mai-dang-trong",
-      "at": [
-        13,
-        10
-      ]
-    },
-    {
-      "id": "voi-1",
-      "unitId": "voi-dang-trong",
-      "at": [
-        11,
-        9
-      ]
-    }
-  ],
-  "enemies": [
-    {
-      "id": "tran-bat-quai",
-      "unitId": "tuong-dien-tap",
-      "at": [
-        3,
-        2
-      ],
-      "behavior": "hold",
-      "tag": "bat-quai"
-    },
-    {
-      "id": "bat-quai-1",
-      "unitId": "quan-dien-tap",
-      "at": [
-        2,
-        1
-      ],
-      "behavior": "hold",
-      "tag": "bat-quai"
-    },
-    {
-      "id": "bat-quai-2",
-      "unitId": "quan-dien-tap",
-      "at": [
-        4,
-        1
-      ],
-      "behavior": "hold",
-      "tag": "bat-quai"
-    },
-    {
-      "id": "bat-quai-3",
-      "unitId": "quan-dien-tap",
-      "at": [
-        2,
-        3
-      ],
-      "behavior": "hold",
-      "tag": "bat-quai"
-    },
-    {
-      "id": "bat-quai-4",
-      "unitId": "quan-dien-tap",
-      "at": [
-        4,
-        3
-      ],
-      "behavior": "hold",
-      "tag": "bat-quai"
-    },
-    {
-      "id": "tran-xa-luan",
-      "unitId": "tuong-dien-tap",
-      "at": [
-        10,
-        3
-      ],
-      "behavior": "hold",
-      "tag": "xa-luan"
-    },
-    {
-      "id": "xa-luan-1",
-      "unitId": "quan-dien-tap",
-      "at": [
-        9,
-        2
-      ],
-      "behavior": "charge",
-      "tag": "xa-luan"
-    },
-    {
-      "id": "xa-luan-2",
-      "unitId": "quan-dien-tap",
-      "at": [
-        11,
-        2
-      ],
-      "behavior": "charge",
-      "tag": "xa-luan"
-    },
-    {
-      "id": "xa-luan-3",
-      "unitId": "quan-dien-tap",
-      "at": [
-        10,
+        5,
         4
       ],
-      "behavior": "charge",
-      "tag": "xa-luan"
+      "auto": true,
+      "behavior": "flee",
+      "goalArea": "chuong",
+      "tag": "trau"
     },
     {
-      "id": "tran-thuy-hoa",
-      "unitId": "tuong-dien-tap",
+      "id": "trau-2",
+      "unitId": "trau-nha",
       "at": [
-        17,
-        2
+        7,
+        5
       ],
-      "behavior": "hold",
-      "tag": "thuy-hoa"
+      "auto": true,
+      "behavior": "flee",
+      "goalArea": "chuong",
+      "tag": "trau"
     },
     {
-      "id": "thuy-hoa-1",
-      "unitId": "quan-dien-tap",
+      "id": "trau-3",
+      "unitId": "trau-nha",
       "at": [
-        16,
-        1
+        4,
+        6
       ],
-      "behavior": "in-range",
-      "tag": "thuy-hoa"
+      "auto": true,
+      "behavior": "flee",
+      "goalArea": "chuong",
+      "tag": "trau"
     },
     {
-      "id": "thuy-hoa-2",
-      "unitId": "quan-dien-tap",
+      "id": "trau-4",
+      "unitId": "trau-nha",
       "at": [
-        18,
-        1
+        8,
+        4
       ],
-      "behavior": "hold",
-      "tag": "thuy-hoa"
+      "auto": true,
+      "behavior": "flee",
+      "goalArea": "chuong",
+      "tag": "trau"
     },
     {
-      "id": "thuy-hoa-3",
-      "unitId": "quan-dien-tap",
+      "id": "trau-5",
+      "unitId": "trau-nha",
       "at": [
-        16,
-        3
+        6,
+        7
       ],
-      "behavior": "hold",
-      "tag": "thuy-hoa"
-    },
-    {
-      "id": "thuy-hoa-4",
-      "unitId": "quan-dien-tap",
-      "at": [
-        18,
-        3
-      ],
-      "behavior": "in-range",
-      "tag": "thuy-hoa"
+      "auto": true,
+      "behavior": "flee",
+      "goalArea": "chuong",
+      "tag": "trau"
     }
   ],
+  "enemies": [],
   "reinforcements": [],
-  "events": [
+  "events": [],
+  "items": [
     {
-      "id": "xa-luan",
-      "trigger": {
-        "defeated": "tran-xa-luan"
-      },
-      "effects": [
-        {
-          "type": "notice",
-          "text": "Trận Xa luân đã phá. Còn hai trận hai bên."
-        }
-      ]
+      "id": "ruong-hiem",
+      "tag": "ruong",
+      "name": "Tráp sách bỏ quên trong hang",
+      "at": [
+        28,
+        15
+      ],
+      "loot": {
+        "promo": "binh-phu"
+      }
     }
   ],
-  "practice": true,
-  "items": [],
   "objectives": {
     "primary": {
       "id": "main",
-      "text": "Phá cả ba trận: hạ ba tướng giữ trận",
+      "text": "Lùa ít nhất 4 con trâu về chuồng nhà phú ông",
       "condition": {
-        "type": "all",
-        "of": [
-          {
-            "type": "defeat-unit",
-            "unitId": "tran-bat-quai"
-          },
-          {
-            "type": "defeat-unit",
-            "unitId": "tran-xa-luan"
-          },
-          {
-            "type": "defeat-unit",
-            "unitId": "tran-thuy-hoa"
-          }
-        ]
+        "type": "counter-at-least",
+        "counter": "escaped:trau",
+        "value": 4
       }
     },
     "secondary": [
       {
-        "id": "ven-toan",
-        "text": "Không ai bị đánh ra khỏi sân",
+        "id": "ho",
+        "text": "Đuổi con hổ ở rừng giữa",
         "condition": {
-          "type": "no-unit-lost"
+          "type": "counter-at-least",
+          "counter": "down:ho",
+          "value": 1
         },
         "reward": {
           "materials": 2
@@ -293,13 +629,15 @@
     ],
     "character": [
       {
-        "id": "dat",
-        "text": "Nguyễn Hữu Dật đứng kề Đào Duy Từ 3 lượt",
+        "id": "tu",
+        "text": "Đào Duy Từ tự tay đuổi được một con thú",
         "condition": {
-          "type": "adjacent-turns",
-          "a": "dao-duy-tu",
-          "b": "nguyen-huu-dat",
-          "turns": 3
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "dao-duy-tu"
+          ],
+          "value": 1
         },
         "reward": {
           "materials": 1
@@ -308,13 +646,15 @@
     ],
     "mastery": [
       {
-        "id": "nhanh",
-        "text": "Xong trong 8 lượt, không ai bị đánh ra",
+        "id": "du",
+        "text": "Cả 5 con trâu về chuồng trong 8 lượt",
         "condition": {
           "type": "all",
           "of": [
             {
-              "type": "no-unit-lost"
+              "type": "counter-at-least",
+              "counter": "escaped:trau",
+              "value": 5
             },
             {
               "type": "turns-at-most",
@@ -331,20 +671,79 @@
     ]
   },
   "hints": [
-    "Diễn tập: đơn vị về 0 HP chỉ bị đánh ra khỏi sân, vũ khí không mòn.",
-    "Trận Bát quái (tây) đứng yên giữ thế; trận Xa luân (giữa) xoay vòng xông ra; trận Thủy hỏa (đông) có quân bắn từ xa."
+    "Trâu tự đi về chuồng nhà phú ông (góc đông nam), qua cầu hoặc lội khe suối.",
+    "Hổ ở rừng giữa, lợn rừng ở rừng đông bắc: chúng chỉ vồ ai bước vào lãnh thổ. Đứng chắn hoặc đuổi thú trước.",
+    "Trâu bị thương nặng thì chạy mất."
   ],
   "rewards": {
     "materials": 2
   },
   "deployment": {
     "forced": [
-      "dao-duy-tu",
-      "nguyen-huu-dat"
+      "dao-duy-tu"
     ]
   },
   "dialogues": {
     "pre": "p9-ch02-pre",
     "post": "p9-ch02-post"
-  }
+  },
+  "wild": [
+    {
+      "id": "ho-1",
+      "unitId": "ho",
+      "at": [
+        16,
+        17
+      ],
+      "territory": "rung-ho",
+      "onZeroHp": "retreat",
+      "tag": "ho"
+    },
+    {
+      "id": "lon-1",
+      "unitId": "lon-rung",
+      "at": [
+        23,
+        5
+      ],
+      "territory": "rung-lon",
+      "onZeroHp": "retreat",
+      "tag": "lon"
+    },
+    {
+      "id": "lon-2",
+      "unitId": "lon-rung",
+      "at": [
+        22,
+        8
+      ],
+      "territory": "rung-lon",
+      "onZeroHp": "retreat",
+      "tag": "lon"
+    }
+  ],
+  "finds": [
+    {
+      "id": "hang",
+      "at": [
+        28,
+        14
+      ],
+      "name": "Hang chân núi",
+      "loot": {
+        "materials": 1
+      }
+    },
+    {
+      "id": "xom",
+      "at": [
+        24,
+        16
+      ],
+      "name": "Xóm tá điền",
+      "loot": {
+        "supply": 5
+      }
+    }
+  ]
 }

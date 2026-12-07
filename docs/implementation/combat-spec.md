@@ -62,7 +62,7 @@ Bên bất lợi nhận giá trị âm tương ứng.
 | Kỵ binh (`moveType: cavalry`) | Đi xa | Mọi vũ khí giáo (`spear`) có `effectiveAgainst: ["cavalry"]`: sát thương ×1.5 |
 | Khiên binh (`shield: true` ở UnitDef) | Cung, nỏ, hỏa khí chỉ gây `100 − shield.rangedReduction` % sát thương (hiện còn 50%, làm tròn xuống) | Vũ khí rìu (`axe`) có `effectiveAgainst: ["shield"]`: sát thương ×1.5 |
 
-Dự báo hiện `· khắc chế` khi vũ khí khắc gấp mục tiêu, `· khiên đỡ` khi bị khiên giảm. Thẻ đơn vị ghi “Kỵ binh” / “Khiên binh”. Quân mẫu: `linh-khien-don` (Lính khiên, Phần 1) giữ trang trại Ch.1. Ghi chú: p8-ch06 đổi Trần Hiệp, Lý Lượng sang `in-range` vì giáo khắc kỵ khiến trận đứng yên tự thắng ở mức Khó.
+Dự báo hiện `· khắc chế` khi vũ khí khắc gấp mục tiêu, `· khiên đỡ` khi bị khiên giảm. Thẻ đơn vị ghi “Kỵ binh” / “Khiên binh”. Quân mẫu: `linh-khien-don` (Lính khiên, Phần 1) giữ trang trại Ch.1. Ghi chú: p8-ch07 đổi Trần Hiệp, Lý Lượng sang `in-range` vì giáo khắc kỵ khiến trận đứng yên tự thắng ở mức Khó.
 
 ## Sĩ khí (Morale, 0–100)
 
@@ -250,9 +250,19 @@ Số trong `constants.json` → `naval` (số tạm).
 
 - **Người dưới nước** (không phải thuyền, không ngồi trên thuyền, đứng ở ô có thẻ `water` trừ bến đò): bên đánh vào được `+swimAvoid` Hit (khó né) và mục tiêu mất `swimDef` Thủ; người dưới nước **không đánh trả**.
 - **Bơi chậm:** `amphibious` đi sông sâu và bãi cọc 4 điểm/ô, nước nông 2 điểm/ô (bộ binh thường vẫn 3 điểm ở nước nông, không vào sông sâu).
-- **Dòng chảy:** `map.current` là hướng xuôi dòng (`N/S/E/W`). Trên ô nước, bước xuôi dòng bớt `currentStep` điểm (tối thiểu 1), ngược dòng thêm `currentStep`. Chương có thủy triều: lúc nước lên dòng chảy đảo chiều (triều đẩy vào). Đang đặt ở p1-ch07, p1-ch08, p3-ch04, p3-ch07, p6-ch14 (đều xuôi về phía đông).
+- **Dòng chảy:** `map.current` là hướng xuôi dòng (`N/S/E/W`). Trên ô nước, bước xuôi dòng bớt `currentStep` điểm (tối thiểu 1), ngược dòng thêm `currentStep`. Chương có thủy triều: lúc nước lên dòng chảy đảo chiều (triều đẩy vào). Đang đặt ở p1-ch08, p1-ch09, p3-ch04, p3-ch07, p6-ch15 (đều xuôi về phía đông).
 - **Áp mạn** (`action: grapple`): thuyền đang chở quân đứng kề thuyền địch; người trên thuyền có vũ khí đánh gần, Công cao nhất nhảy sang đánh (giao tranh thường, thuyền địch phản đòn). Hạ được thuyền thường (không phải chủ tướng, không chở ai) thì **cướp thuyền**: thuyền sang phe ta với nửa HP, tính như đã hạ (`down:<tag>`, đếm `seized`).
 - **Đục thuyền** (`action: sabotage`): người đứng dưới nước kề thuyền địch gây `sabotageDamage` sát thương cố định, không bị đánh trả. Đếm `sabotage:<id>`.
 - **Thuyền chìm:** người trên thuyền rơi xuống nước ngay chỗ thuyền (hoặc ô kề). Ai không đứng được dưới nước thì tạm bơi như lội nước (`swimming` giữ cách đi cũ) tới khi bước lên ô không phải nước.
 - **Hình ảnh:** thuyền vẽ thân nhọn mũi, quay theo bước đi cuối (`facing`); lâu thuyền to và có lầu, thuyền vận tải có hòm, hỏa thuyền có lửa. Ô nước có mũi tên trắng chỉ hướng dòng chảy lúc này. Đồng hồ con nước ở cột bên.
-- **AI địch** áp mạn khi thuyền có lính (chấm điểm như đánh thường, thưởng thêm vì cướp được thuyền) và đục thuyền khi có người dưới nước. Lính thủy đặt sẵn trên thuyền bằng trường `aboard` của đặt quân (cùng ô với thuyền, kể cả trong đợt viện binh). Đã thêm lính thủy cho thuyền lớn ở p1-ch08, p3-ch04, p3-ch07, p6-ch14.
+- **AI địch** áp mạn khi thuyền có lính (chấm điểm như đánh thường, thưởng thêm vì cướp được thuyền) và đục thuyền khi có người dưới nước. Lính thủy đặt sẵn trên thuyền bằng trường `aboard` của đặt quân (cùng ô với thuyền, kể cả trong đợt viện binh). Đã thêm lính thủy cho thuyền lớn ở p1-ch09, p3-ch04, p3-ch07, p6-ch15.
+
+## Phe thú hoang (Shan chốt 08/12/2026)
+
+- Phe thứ ba `wild` (`Faction = Side | "wild"`; Sĩ khí, Lương thảo, lượt chỉ có ở `Side`). Thú đi trong lượt địch, thù cả phe ta lẫn phe địch; quân địch cũng đánh thú.
+- **Không chủ động tấn công:** mỗi con có `territory` (tên vùng ở đặt quân). Nó chỉ nhắm ai đang đứng trong vùng và không bước ra ngoài vùng; không có vùng thì vùng chỉ là ô nó đứng (đứng yên, chỉ phản đòn). Vùng nguy hiểm trên bàn cờ của thú chỉ tô các ô trong lãnh thổ. Thú không đánh công trình.
+- Thú về 0 HP thì bỏ chạy (`onZeroHp: "retreat"`), đếm `down:<tag>`, không đổi Sĩ khí. Phe ta đuổi được thú có `food` thì thêm Lương thảo và cộng bộ đếm `food` (đồ ghé được có `supply` cũng cộng `food`). Người bị thú hạ chỉ trừ Sĩ khí phe mình.
+- Vũ khí của thú có `type: "natural"`, ngoài vòng khắc chế; thú lớn có archetype `beast`, giáo khắc chế (`effectiveAgainst: "beast"`).
+- Thú nước `moveType: "aquatic"`: chỉ đi ô nước, đầm, lau (cá sấu thêm bãi bùn), không bị phạt bơi, gặm được thuyền như đục thuyền.
+- Trâu, người đi theo là NPC phe ta `auto` + `flee` tới `goalArea` (đếm `escaped:<tag>`). Sự kiện mới `held` (`{ held, unitId, turns }`): đơn vị đứng liền trong vùng đủ số lượt.
+- Đơn vị thú ở `content/units/wild.json` (hổ, báo, lợn rừng, gấu, voi rừng, cá sấu, cá mập, thuồng luồng là truyền thuyết). Số tạm.

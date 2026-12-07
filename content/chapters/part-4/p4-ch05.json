@@ -4,7 +4,7 @@
   "stage": 2,
   "number": 5,
   "title": "Hành Quân Dời Đô (1010)",
-  "context": "Mùa thu năm 1010, Lý Thái Tổ dời đô từ Hoa Lư ra thành Đại La; thuyền ngự tạm đỗ dưới thành thì có rồng vàng hiện lên, nhân đó đổi tên là Thăng Long (Toàn thư). Ghềnh xoáy và cướp thủy dọc đường là chi tiết của game.",
+  "context": "Mùa thu năm 1010, Lý Thái Tổ dời đô từ Hoa Lư ra thành Đại La; thuyền ngự tạm đỗ dưới thành thì có rồng vàng hiện lên, nhân đó đổi tên là Thăng Long (Toàn thư). Ghềnh xoáy, cá sấu ở bãi cạn và cướp thủy dọc đường là chi tiết của game.",
   "seed": 4105,
   "map": {
     "legend": {
@@ -61,6 +61,230 @@
         [
           6,
           6
+        ]
+      ]
+    },
+    "bai-sau-1": {
+      "tiles": [
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          10,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          9,
+          7
+        ],
+        [
+          10,
+          7
+        ]
+      ]
+    },
+    "bai-sau-2": {
+      "tiles": [
+        [
+          15,
+          2
+        ],
+        [
+          16,
+          2
+        ],
+        [
+          17,
+          2
+        ],
+        [
+          18,
+          2
+        ],
+        [
+          15,
+          3
+        ],
+        [
+          16,
+          3
+        ],
+        [
+          17,
+          3
+        ],
+        [
+          18,
+          3
+        ],
+        [
+          15,
+          4
+        ],
+        [
+          16,
+          4
+        ],
+        [
+          17,
+          4
+        ],
+        [
+          18,
+          4
+        ],
+        [
+          15,
+          5
+        ],
+        [
+          16,
+          5
+        ],
+        [
+          17,
+          5
+        ],
+        [
+          18,
+          5
+        ],
+        [
+          15,
+          6
+        ],
+        [
+          16,
+          6
+        ],
+        [
+          17,
+          6
+        ],
+        [
+          18,
+          6
+        ],
+        [
+          15,
+          7
+        ],
+        [
+          16,
+          7
+        ],
+        [
+          17,
+          7
+        ],
+        [
+          18,
+          7
         ]
       ]
     }
@@ -405,7 +629,8 @@
   },
   "hints": [
     "Ô nước nông giữa sông là ghềnh xoáy: thuyền nào đứng đó đầu lượt mất 4 HP. Bãi cạn giữa sông thuyền không qua được.",
-    "Thuyền ngự gục là thua. Quân bộ đi hai bờ dẹp cung thủ cướp."
+    "Thuyền ngự gục là thua. Quân bộ đi hai bờ dẹp cung thủ cướp.",
+    "Cá sấu nằm ở hai bãi cạn giữa sông: chúng chỉ vồ ai lại gần bãi của chúng, kể cả thuyền cướp."
   ],
   "rewards": {
     "materials": 2
@@ -422,5 +647,29 @@
   "dialogues": {
     "pre": "p4-ch05-pre",
     "post": "p4-ch05-post"
-  }
+  },
+  "wild": [
+    {
+      "id": "sau-1",
+      "unitId": "ca-sau",
+      "at": [
+        7,
+        3
+      ],
+      "territory": "bai-sau-1",
+      "onZeroHp": "retreat",
+      "tag": "sau"
+    },
+    {
+      "id": "sau-2",
+      "unitId": "ca-sau",
+      "at": [
+        17,
+        5
+      ],
+      "territory": "bai-sau-2",
+      "onZeroHp": "retreat",
+      "tag": "sau"
+    }
+  ]
 }

@@ -1,0 +1,329 @@
+{
+  "id": "p3-ch12",
+  "part": 3,
+  "stage": 3,
+  "number": 12,
+  "title": "Bình Định Biên Viễn (1001)",
+  "context": "Năm 1001 vua Lê Đại Hành thân chinh đánh Cử Long. Lý Công Uẩn theo vua trong trận này là suy diễn của game (ông sinh năm 974). Thủ lĩnh Cử Long không định danh.",
+  "seed": 2311,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "=": "road",
+      "h": "hill",
+      "f": "forest",
+      "M": "mountain",
+      "v": "village",
+      "R": "river",
+      "T": "mudflat"
+    },
+    "rows": [
+      "MMMhMMMMhMMMMhMM....",
+      "M..=====..MM====....",
+      "M..=MMM=..MM=MM=MMMM",
+      "...=MhM====.=hM.f..M",
+      "v..=...f....=...f...",
+      ".==============.....",
+      "TTTTTTTTTTTTTTTTTTTT",
+      "RRRRRRRRRRRRRRRRRRRR",
+      "RRRRRRRRRRRRRRRRRRRR",
+      "TTTTTTTTTTTTTTTTTTTT",
+      "..f..v....f....h...."
+    ]
+  },
+  "areas": {
+    "vay": {
+      "rect": [
+        16,
+        0,
+        19,
+        3
+      ]
+    },
+    "vay2": {
+      "rect": [
+        11,
+        2,
+        15,
+        5
+      ]
+    }
+  },
+  "turnLimit": 16,
+  "startingSupply": 60,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "le-hoan",
+      "unitId": "le-hoan-p3",
+      "at": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "pham-cu-lang",
+      "unitId": "pham-cu-lang",
+      "at": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "duong-van-nga",
+      "unitId": "duong-van-nga",
+      "at": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": "ngo-tu-canh",
+      "unitId": "ngo-tu-canh",
+      "at": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "tu-muc",
+      "unitId": "tu-muc",
+      "at": [
+        1,
+        5
+      ]
+    },
+    {
+      "id": "td-bo-1",
+      "unitId": "quan-thap-dao-bo",
+      "at": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "td-cung-1",
+      "unitId": "quan-thap-dao-cung",
+      "at": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": "td-ky-1",
+      "unitId": "quan-thap-dao-ky",
+      "at": [
+        0,
+        5
+      ]
+    },
+    {
+      "id": "ly-cong-uan",
+      "unitId": "ly-cong-uan",
+      "at": [
+        18,
+        1
+      ],
+      "tag": "uan"
+    }
+  ],
+  "enemies": [
+    {
+      "id": "thu-linh",
+      "unitId": "thu-linh-cu-long",
+      "at": [
+        13,
+        3
+      ],
+      "behavior": "hold",
+      "isBoss": true
+    },
+    {
+      "id": "cl-1",
+      "unitId": "quan-cu-long",
+      "at": [
+        12,
+        4
+      ],
+      "behavior": "guard-area",
+      "guardArea": "vay2"
+    },
+    {
+      "id": "cl-2",
+      "unitId": "cung-cu-long",
+      "at": [
+        14,
+        4
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "vay-1",
+      "unitId": "quan-cu-long",
+      "at": [
+        17,
+        1
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "vay-2",
+      "unitId": "quan-cu-long",
+      "at": [
+        18,
+        2
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "vay-3",
+      "unitId": "cung-cu-long",
+      "at": [
+        16,
+        3
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "cl-3",
+      "unitId": "quan-cu-long",
+      "at": [
+        7,
+        4
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "cl-4",
+      "unitId": "cung-cu-long",
+      "at": [
+        9,
+        3
+      ],
+      "behavior": "in-range"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 4,
+      "units": [
+        {
+          "id": "cl-5",
+          "unitId": "quan-cu-long",
+          "at": [
+            19,
+            4
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "cl-6",
+          "unitId": "quan-cu-long",
+          "at": [
+            10,
+            10
+          ],
+          "behavior": "charge"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "uan",
+      "trigger": {
+        "turn": 1
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p3-ch12-uan"
+        }
+      ]
+    }
+  ],
+  "vision": 3,
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Hạ thủ lĩnh Cử Long",
+      "condition": {
+        "type": "defeat-unit",
+        "unitId": "thu-linh"
+      }
+    },
+    "secondary": [
+      {
+        "id": "uan",
+        "text": "Lý Công Uẩn không gục",
+        "condition": {
+          "type": "counter-at-most",
+          "counter": "down:uan",
+          "value": 0
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "uan-ha",
+        "text": "Lý Công Uẩn hạ ít nhất 2 địch",
+        "condition": {
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "ly-cong-uan"
+          ],
+          "value": 2
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không đơn vị nào gục, xong trong 12 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 12
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "thien-menh-an": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Sương mù: chỉ thấy địch trong 3 ô.",
+    "Lý Công Uẩn bị vây ở góc đông bắc: đem quân tới cứu sớm.",
+    "Lý Công Uẩn là nhân vật Di sản: thắng Phần 3 sẽ cho Phần 4 thêm điểm thưởng (không chuyển chỉ số)."
+  ],
+  "rewards": {
+    "materials": 3
+  },
+  "deployment": {
+    "forced": [
+      "le-hoan",
+      "ly-cong-uan"
+    ]
+  },
+  "dialogues": {
+    "pre": "p3-ch12-pre",
+    "post": "p3-ch12-post"
+  }
+}

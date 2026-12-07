@@ -3,221 +3,155 @@
   "part": 6,
   "stage": 2,
   "number": 9,
-  "title": "Giải Phóng Chương Dương (1285)",
-  "context": "Tháng 5 năm 1285 Thượng tướng Trần Quang Khải, Hoài Văn hầu Quốc Toản, Trần Thông, Nguyễn Khả Lạp và em là Nguyễn Truyền đem dân binh các lộ đánh bại quân Nguyên ở Kinh thành và Chương Dương; Thoát Hoan rút qua sông Lô (Toàn thư). Phạm Ngũ Lão có mặt là suy diễn; ba doanh trại và lính truyền tin là chi tiết của game.",
-  "seed": 6109,
+  "title": "Trận Phục Kích Hàm Tử (1285)",
+  "context": "Tháng 4 năm 1285 quan quân giao chiến với quân Nguyên ở Hàm Tử Quan. Quân Chiêu Văn Vương Trần Nhật Duật có cả người Tống mặc áo Tống, cầm cung tên; quân Nguyên tưởng người Tống sang giúp nên thua chạy (Toàn thư). Toàn thư không chép Quốc Toản, Quang Khải, Phạm Ngũ Lão ở Hàm Tử: họ có mặt là suy diễn; hai phó tướng không định danh.",
+  "seed": 6108,
   "map": {
     "legend": {
-      "R": "river",
-      "w": "shallow-water",
       ".": "plain",
-      "K": "fort",
-      "=": "road",
-      "f": "forest",
       "h": "hill",
+      "f": "forest",
+      "r": "reeds",
+      "w": "shallow-water",
+      "R": "river",
+      "=": "road",
       "v": "village"
     },
     "rows": [
+      "ff..h....f.....h...fff",
+      "..rrr.......rrr.......",
+      "rrrwwwwwwwwwwwwwwwwwrr",
       "RRRRRRRRRRRRRRRRRRRRRR",
       "RRRRRRRRRRRRRRRRRRRRRR",
-      "wwwwwwwwwwwwwwwwwwwwww",
-      "...K......K.......K...",
-      "======================",
-      "..f...h.....f....h....",
-      ".....f...v.....f......",
-      "..h.......h.......f...",
-      "f.....v.......h.......",
-      "ff........f.........ff"
+      "rrwwwwwwwwwwwwwwwwwwrr",
+      "..rrr...rrr.....rrr...",
+      "....=========.........",
+      ".f..=...v...=....h..f.",
+      "ff..=.......=.......ff"
     ]
   },
-  "areas": {
-    "trai-a": {
-      "rect": [
-        1,
-        3,
-        5,
-        4
-      ]
-    },
-    "trai-b": {
-      "rect": [
-        8,
-        3,
-        12,
-        4
-      ]
-    },
-    "trai-c": {
-      "rect": [
-        16,
-        3,
-        20,
-        4
-      ]
-    }
-  },
-  "turnLimit": 14,
+  "areas": {},
+  "turnLimit": 12,
   "startingSupply": 60,
   "startingMorale": 60,
   "player": [
     {
-      "id": "tran-quang-khai",
-      "unitId": "tran-quang-khai",
+      "id": "tran-nhat-duat",
+      "unitId": "tran-nhat-duat",
       "at": [
-        2,
-        8
+        3,
+        6
       ]
     },
     {
       "id": "tran-quoc-toan",
       "unitId": "tran-quoc-toan",
       "at": [
-        3,
-        9
+        9,
+        6
+      ]
+    },
+    {
+      "id": "tran-hung-dao",
+      "unitId": "tran-hung-dao",
+      "at": [
+        6,
+        8
+      ]
+    },
+    {
+      "id": "tran-quang-khai",
+      "unitId": "tran-quang-khai",
+      "at": [
+        7,
+        7
       ]
     },
     {
       "id": "pham-ngu-lao",
       "unitId": "pham-ngu-lao",
       "at": [
-        9,
-        9
-      ]
-    },
-    {
-      "id": "dan-1",
-      "unitId": "dan-binh-tran",
-      "at": [
-        1,
+        10,
         7
       ]
     },
     {
-      "id": "dan-2",
-      "unitId": "dan-binh-tran",
-      "at": [
-        4,
-        7
-      ]
-    },
-    {
-      "id": "dan-3",
-      "unitId": "dan-binh-tran",
-      "at": [
-        8,
-        8
-      ]
-    },
-    {
-      "id": "cq-1",
-      "unitId": "cam-quan-tran",
+      "id": "tong-1",
+      "unitId": "quan-tong-chieu-van",
       "at": [
         2,
-        7
-      ]
+        6
+      ],
+      "tag": "tong"
     },
     {
-      "id": "cung-1",
-      "unitId": "cung-thu-tran",
+      "id": "tong-2",
+      "unitId": "quan-tong-chieu-van",
       "at": [
-        5,
-        9
-      ]
+        4,
+        6
+      ],
+      "tag": "tong"
     },
     {
-      "id": "ky-1",
-      "unitId": "ky-binh-tran",
+      "id": "tong-3",
+      "unitId": "quan-tong-chieu-van",
+      "at": [
+        3,
+        1
+      ],
+      "tag": "tong"
+    },
+    {
+      "id": "thuy-1",
+      "unitId": "thuy-quan-tran",
       "at": [
         0,
-        9
+        4
+      ]
+    },
+    {
+      "id": "thuy-2",
+      "unitId": "thuy-quan-tran",
+      "at": [
+        0,
+        3
       ]
     }
   ],
   "enemies": [
     {
-      "id": "trai-1",
-      "unitId": "trai-nguyen",
-      "at": [
-        3,
-        3
-      ],
-      "tag": "trai"
-    },
-    {
-      "id": "trai-2",
-      "unitId": "trai-nguyen",
-      "at": [
-        10,
-        3
-      ],
-      "tag": "trai"
-    },
-    {
-      "id": "trai-3",
-      "unitId": "trai-nguyen",
-      "at": [
-        18,
-        3
-      ],
-      "tag": "trai"
-    },
-    {
-      "id": "a-1",
-      "unitId": "linh-nguyen",
-      "at": [
-        2,
-        4
-      ],
-      "behavior": "hold"
-    },
-    {
-      "id": "a-2",
-      "unitId": "cung-nguyen",
-      "at": [
-        4,
-        4
-      ],
-      "behavior": "in-range"
-    },
-    {
-      "id": "b-1",
-      "unitId": "linh-nguyen",
-      "at": [
-        9,
-        4
-      ],
-      "behavior": "hold"
-    },
-    {
-      "id": "b-2",
-      "unitId": "linh-nguyen",
-      "at": [
-        11,
-        4
-      ],
-      "behavior": "hold"
-    },
-    {
-      "id": "b-3",
-      "unitId": "cung-nguyen",
-      "at": [
-        10,
-        2
-      ],
-      "behavior": "in-range"
-    },
-    {
-      "id": "c-1",
-      "unitId": "linh-nguyen",
+      "id": "pho-1",
+      "unitId": "pho-tuong-nguyen",
       "at": [
         17,
-        4
+        5
+      ],
+      "behavior": "charge",
+      "tag": "pho"
+    },
+    {
+      "id": "pho-2",
+      "unitId": "pho-tuong-nguyen",
+      "at": [
+        17,
+        2
+      ],
+      "behavior": "charge",
+      "tag": "pho"
+    },
+    {
+      "id": "lt-1",
+      "unitId": "lau-thuyen-nguyen",
+      "at": [
+        19,
+        3
       ],
       "behavior": "hold"
     },
     {
-      "id": "c-2",
-      "unitId": "linh-nguyen",
+      "id": "lt-2",
+      "unitId": "lau-thuyen-nguyen",
       "at": [
         19,
         4
@@ -225,53 +159,11 @@
       "behavior": "hold"
     },
     {
-      "id": "c-3",
-      "unitId": "pho-tuong-nguyen",
-      "at": [
-        18,
-        2
-      ],
-      "behavior": "hold"
-    },
-    {
-      "id": "tin-1",
-      "unitId": "linh-tin-nguyen",
-      "at": [
-        5,
-        4
-      ],
-      "behavior": "hold",
-      "goalArea": "trai-c",
-      "tag": "tin"
-    },
-    {
-      "id": "tin-2",
-      "unitId": "linh-tin-nguyen",
-      "at": [
-        12,
-        4
-      ],
-      "behavior": "hold",
-      "goalArea": "trai-a",
-      "tag": "tin"
-    },
-    {
-      "id": "tin-3",
-      "unitId": "linh-tin-nguyen",
-      "at": [
-        15,
-        4
-      ],
-      "behavior": "hold",
-      "goalArea": "trai-a",
-      "tag": "tin"
-    },
-    {
       "id": "tn-1",
       "unitId": "thuyen-nguyen",
       "at": [
-        6,
-        1
+        15,
+        3
       ],
       "behavior": "charge"
     },
@@ -279,174 +171,152 @@
       "id": "tn-2",
       "unitId": "thuyen-nguyen",
       "at": [
-        14,
+        15,
+        4
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "ln-1",
+      "unitId": "linh-nguyen",
+      "at": [
+        16,
+        6
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "ln-2",
+      "unitId": "linh-nguyen",
+      "at": [
+        18,
+        6
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "ln-3",
+      "unitId": "linh-nguyen",
+      "at": [
+        16,
         1
       ],
       "behavior": "charge"
+    },
+    {
+      "id": "cn-1",
+      "unitId": "cung-nguyen",
+      "at": [
+        20,
+        7
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "cn-2",
+      "unitId": "cung-nguyen",
+      "at": [
+        20,
+        0
+      ],
+      "behavior": "in-range"
     }
   ],
-  "reinforcements": [],
+  "reinforcements": [
+    {
+      "turn": 3,
+      "units": [
+        {
+          "id": "tn-3",
+          "unitId": "thuyen-nguyen",
+          "at": [
+            21,
+            3
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "tn-4",
+          "unitId": "thuyen-nguyen",
+          "at": [
+            21,
+            4
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "ln-4",
+          "unitId": "linh-nguyen",
+          "at": [
+            21,
+            8
+          ],
+          "behavior": "charge"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "units": [
+        {
+          "id": "ky-1",
+          "unitId": "ky-nguyen",
+          "at": [
+            21,
+            9
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "ln-5",
+          "unitId": "linh-nguyen",
+          "at": [
+            21,
+            1
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "cn-3",
+          "unitId": "cung-nguyen",
+          "at": [
+            21,
+            6
+          ],
+          "behavior": "in-range"
+        }
+      ]
+    }
+  ],
   "events": [
     {
-      "id": "chay-tin",
+      "id": "quan-that",
       "trigger": {
         "turn": 2,
-        "phase": "enemy"
+        "phase": "player"
       },
       "effects": [
         {
-          "type": "notice",
-          "text": "Lính truyền tin phóng ngựa sang các trại khác."
+          "type": "scene",
+          "id": "p6-ch09-quan-that"
         },
         {
-          "type": "set-behavior",
-          "units": [
-            "tin-1",
-            "tin-3"
-          ],
-          "behavior": "flee",
-          "goalArea": "trai-a"
-        },
-        {
-          "type": "set-behavior",
-          "units": [
-            "tin-2"
-          ],
-          "behavior": "flee",
-          "goalArea": "trai-c"
-        }
-      ]
-    },
-    {
-      "id": "bao-1",
-      "trigger": {
-        "counter": "escaped:tin",
-        "atLeast": 1
-      },
-      "effects": [
-        {
-          "type": "notice",
-          "text": "Lính truyền tin đã tới trại: quân các trại kéo sang tiếp ứng nhau."
-        },
-        {
-          "type": "spawn",
+          "type": "morale",
           "faction": "enemy",
-          "units": [
-            {
-              "id": "vb-1",
-              "unitId": "linh-nguyen",
-              "at": [
-                21,
-                3
-              ],
-              "behavior": "charge"
-            },
-            {
-              "id": "vb-2",
-              "unitId": "ky-nguyen",
-              "at": [
-                21,
-                5
-              ],
-              "behavior": "charge"
-            }
-          ]
+          "value": -20
         }
       ]
     },
     {
-      "id": "bao-2",
+      "id": "pho",
       "trigger": {
-        "counter": "escaped:tin",
+        "counter": "down:pho",
         "atLeast": 2
       },
       "effects": [
         {
           "type": "notice",
-          "text": "Lính truyền tin đã tới trại: quân các trại kéo sang tiếp ứng nhau."
-        },
-        {
-          "type": "spawn",
-          "faction": "enemy",
-          "units": [
-            {
-              "id": "vb-3",
-              "unitId": "linh-nguyen",
-              "at": [
-                0,
-                3
-              ],
-              "behavior": "charge"
-            },
-            {
-              "id": "vb-4",
-              "unitId": "cung-nguyen",
-              "at": [
-                0,
-                2
-              ],
-              "behavior": "in-range"
-            },
-            {
-              "id": "vb-5",
-              "unitId": "ky-nguyen",
-              "at": [
-                21,
-                6
-              ],
-              "behavior": "charge"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "bao-3",
-      "trigger": {
-        "counter": "escaped:tin",
-        "atLeast": 3
-      },
-      "effects": [
-        {
-          "type": "notice",
-          "text": "Lính truyền tin đã tới trại: quân các trại kéo sang tiếp ứng nhau."
-        },
-        {
-          "type": "spawn",
-          "faction": "enemy",
-          "units": [
-            {
-              "id": "vb-6",
-              "unitId": "pho-tuong-nguyen",
-              "at": [
-                21,
-                4
-              ],
-              "behavior": "charge"
-            },
-            {
-              "id": "vb-7",
-              "unitId": "ky-nguyen",
-              "at": [
-                0,
-                5
-              ],
-              "behavior": "charge"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "xong",
-      "trigger": {
-        "counter": "down:trai",
-        "atLeast": 3
-      },
-      "effects": [
-        {
-          "type": "scene",
-          "id": "p6-ch09-xong"
+          "text": "Hai phó tướng Nguyên đã ngã. Cánh quân phía nam tan vỡ."
         }
       ]
     }
@@ -455,20 +325,21 @@
   "objectives": {
     "primary": {
       "id": "main",
-      "text": "Phá cả 3 doanh trại Nguyên ở Chương Dương",
+      "text": "Hạ cả 2 phó tướng cánh quân Nguyên",
       "condition": {
         "type": "counter-at-least",
-        "counter": "down:trai",
-        "value": 3
+        "counter": "down:pho",
+        "value": 2
       }
     },
     "secondary": [
       {
-        "id": "nhanh",
-        "text": "Xong trong 10 lượt",
+        "id": "tong",
+        "text": "Không người Tống nào của Chiêu Văn Vương gục",
         "condition": {
-          "type": "turns-at-most",
-          "value": 10
+          "type": "counter-at-most",
+          "counter": "down:tong",
+          "value": 0
         },
         "reward": {
           "materials": 2
@@ -477,15 +348,22 @@
     ],
     "character": [
       {
-        "id": "ngu-lao",
-        "text": "Phạm Ngũ Lão hạ ít nhất 2 lính truyền tin",
+        "id": "quoc-toan",
+        "text": "Trần Quốc Toản tự tay hạ 1 phó tướng",
         "condition": {
-          "type": "feat-at-least",
-          "feat": "kill",
-          "units": [
-            "pham-ngu-lao"
-          ],
-          "value": 2
+          "type": "any",
+          "of": [
+            {
+              "type": "counter-at-least",
+              "counter": "down-by:tran-quoc-toan:pho-1",
+              "value": 1
+            },
+            {
+              "type": "counter-at-least",
+              "counter": "down-by:tran-quoc-toan:pho-2",
+              "value": 1
+            }
+          ]
         },
         "reward": {
           "materials": 1
@@ -494,40 +372,41 @@
     ],
     "mastery": [
       {
-        "id": "cat-tin",
-        "text": "Không lính truyền tin nào tới được trại, không ai gục",
+        "id": "lau",
+        "text": "Đánh từ lau sậy: không ai gục, xong trong 9 lượt",
         "condition": {
           "type": "all",
           "of": [
             {
-              "type": "counter-at-most",
-              "counter": "escaped:tin",
-              "value": 0
+              "type": "no-unit-lost"
             },
             {
-              "type": "no-unit-lost"
+              "type": "turns-at-most",
+              "value": 9
             }
           ]
         },
         "reward": {
           "items": {
-            "an-trien": 1
+            "chien-ma-lenh": 1
           }
         }
       }
     ]
   },
   "hints": [
-    "Ba doanh trại nối nhau bằng con đường dọc sông. Lính truyền tin chạy sang trại khác: mỗi người tới nơi là quân các trại kéo tới tiếp ứng.",
-    "Phạm Ngũ Lão đánh thẳng hàng thì địch đứng sau cũng mất máu."
+    "Lau sậy hai bên sông che quân ta. Lượt 2 quân Nguyên thấy người Tống trong hàng ngũ ta: Sĩ khí của chúng sụt.",
+    "Quân người Tống đứng kề Trần Nhật Duật đánh mạnh hơn."
   ],
   "rewards": {
     "materials": 2
   },
   "deployment": {
     "forced": [
-      "tran-quang-khai",
-      "pham-ngu-lao"
+      "tran-nhat-duat",
+      "tran-quoc-toan",
+      "tran-hung-dao",
+      "tran-quang-khai"
     ]
   },
   "dialogues": {

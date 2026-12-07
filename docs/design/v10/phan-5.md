@@ -38,14 +38,15 @@
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | `p5-ch01` Nam Tiến Bình Chiêm (1069) | Bắt sống Chế Củ trước khi ông ra khỏi cửa biển | Lượt 3 (hoặc khi quân ta áp sát bến) Chế Củ chạy ra biển qua khe hai ô; thuyền ta phải chặn khe; Lý Thánh Tông cần bảo vệ | Hạ 3 tháp canh trước lượt 8 |
 | 2 | `p5-ch02` Giải Mã Mật Thư Biên Ải (1075) | Thân Cảnh Phúc lấy *Bản Đồ Kho Lương* rồi thoát | Đêm (tầm nhìn 3), vùng canh báo động, ổ khóa mở cửa | Cứu 2 trinh sát bị giam |
-| 3 | `p5-ch03` Tiên Phát Chế Nhân: Khâm – Liêm | Chiếm sở trị cả hai châu trong 10 lượt | Chiếm một thành mà hết lượt chưa có thành kia thì tin báo tới, thành kia có viện binh | Phá 3 kho lương |
-| 4 | `p5-ch04` Vây Hãm Thành Ung Châu (1076) | Hạ thành, đánh bại Tô Giám | Chồng 3 đống bao đất dưới chân tường thì tường giữa thành dốc đất; lượt 3 Trương Thủ Tiết đánh sau lưng | Xong trong 12 lượt |
-| 5 | `p5-ch05` Phòng Tuyến Như Nguyệt (1076) | Dựng 4 lớp phòng tuyến, mỗi lớp 2 chỗ | Đứng vào nền là dựng; bãi cọc ngầm chỉ thuyền tới được; quân Tống thăm dò lượt 6, 8 | Dựng xong cả 8 chỗ trước lượt 8 |
-| 6 | `p5-ch06` Du Kích Rừng Sâu Chi Lăng | Phá ít nhất 5 trong 10 xe lương, giữ Thân Cảnh Phúc | Xe lương chạy về lối ra phía nam; Thân Cảnh Phúc bắn từ rừng không bị phản đòn; đêm (tầm nhìn 4) | Không ai gục |
-| 7 | `p5-ch07` Thủy Chiến Sông Đông Kênh | Đánh lui soái hạm Hòa Mân | Hỏa công theo gió; Lý Kế Nguyên đẩy lùi thuyền địch 1 ô, đẩy vào bãi lầy thì thuyền chậm | Đánh lui soái hạm trước lượt 9 |
-| 8 | `p5-ch08` Tử Thủ Bờ Nam Như Nguyệt | Giữ 3 chiến lũy tới hết lượt 12 | Lượt 3 và 7 quân Tống bắc cầu phao; hạ dây néo đầu cầu thì cầu trôi, lính trên cầu mất máu; lượt 10 vượt sông bằng bè | Cắt cả hai cầu |
-| 9 | `p5-ch09` Đêm Thiêng: Nam Quốc Sơn Hà | Tới đền Trương tướng quân, rồi phá 3 trại Tống | Đêm; tới đền thì bài thơ vang (Sĩ khí ta +15, Tống −20, tầm nhìn 6); vượt sông ở bến đò | Hạ 3 phó tướng trong 2 lượt đầu |
-| 10 | `p5-ch10` "Dùng Biện Sĩ Bàn Hòa" (1077) | Sứ giả thuyết 3 viên quan rồi tới trước trại Quách Quỳ, không đánh Quách Quỳ | Đối thoại: viên quan thu quân về trại; tuần binh nhắm vào sứ giả | Xong trong 8 lượt |
+| 3 | `p5-ch03` Vượt Biển Sang Khâm Châu (1075) | mới (trận phi chiến đấu, 08/12/2026) | Đưa thuyền chở Lý Thường Kiệt tới bãi đổ bộ | thú hoang; xem [tran-phi-chien.md](tran-phi-chien.md) |
+| 4 | `p5-ch04` Tiên Phát Chế Nhân: Khâm – Liêm | Chiếm sở trị cả hai châu trong 10 lượt | Chiếm một thành mà hết lượt chưa có thành kia thì tin báo tới, thành kia có viện binh | Phá 3 kho lương |
+| 5 | `p5-ch05` Vây Hãm Thành Ung Châu (1076) | Hạ thành, đánh bại Tô Giám | Chồng 3 đống bao đất dưới chân tường thì tường giữa thành dốc đất; lượt 3 Trương Thủ Tiết đánh sau lưng | Xong trong 12 lượt |
+| 6 | `p5-ch06` Phòng Tuyến Như Nguyệt (1076) | Dựng 4 lớp phòng tuyến, mỗi lớp 2 chỗ | Đứng vào nền là dựng; bãi cọc ngầm chỉ thuyền tới được; quân Tống thăm dò lượt 6, 8 | Dựng xong cả 8 chỗ trước lượt 8 |
+| 7 | `p5-ch07` Du Kích Rừng Sâu Chi Lăng | Phá ít nhất 5 trong 10 xe lương, giữ Thân Cảnh Phúc | Xe lương chạy về lối ra phía nam; Thân Cảnh Phúc bắn từ rừng không bị phản đòn; đêm (tầm nhìn 4) | Không ai gục |
+| 8 | `p5-ch08` Thủy Chiến Sông Đông Kênh | Đánh lui soái hạm Hòa Mân | Hỏa công theo gió; Lý Kế Nguyên đẩy lùi thuyền địch 1 ô, đẩy vào bãi lầy thì thuyền chậm | Đánh lui soái hạm trước lượt 9 |
+| 9 | `p5-ch09` Tử Thủ Bờ Nam Như Nguyệt | Giữ 3 chiến lũy tới hết lượt 12 | Lượt 3 và 7 quân Tống bắc cầu phao; hạ dây néo đầu cầu thì cầu trôi, lính trên cầu mất máu; lượt 10 vượt sông bằng bè | Cắt cả hai cầu |
+| 10 | `p5-ch10` Đêm Thiêng: Nam Quốc Sơn Hà | Tới đền Trương tướng quân, rồi phá 3 trại Tống | Đêm; tới đền thì bài thơ vang (Sĩ khí ta +15, Tống −20, tầm nhìn 6); vượt sông ở bến đò | Hạ 3 phó tướng trong 2 lượt đầu |
+| 11 | `p5-ch11` "Dùng Biện Sĩ Bàn Hòa" (1077) | Sứ giả thuyết 3 viên quan rồi tới trước trại Quách Quỳ, không đánh Quách Quỳ | Đối thoại: viên quan thu quân về trại; tuần binh nhắm vào sứ giả | Xong trong 8 lượt |
 
 ## 4. Ghi chú
 

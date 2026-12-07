@@ -127,6 +127,53 @@
     },
     {
       "id": "p5-ch03-pre",
+      "title": "Đêm trước khi vượt vịnh",
+      "setting": "Bến biển phía bắc Đại Việt, cuối năm 1075. Đoàn thuyền đã chất đủ quân.",
+      "lines": [
+        {
+          "speaker": "Lý Thường Kiệt",
+          "text": "Tông Đản đi đường bộ. Ta theo đường biển, đánh thẳng vào Khâm Châu trước khi giặc kịp hay."
+        },
+        {
+          "speaker": "Lý Kế Nguyên",
+          "text": "Giữa vịnh có cá mập theo đàn cá, hai bên bãi có thuyền tuần của Tống. Thuyền nhẹ đi khéo thì lọt."
+        },
+        {
+          "speaker": "Lý Thường Kiệt",
+          "text": "Đừng đụng thuyền tuần. Đổ bộ được rồi hẵng đánh.",
+          "note": "Hai cánh thủy bộ năm 1075 có trong sử; chuyến vượt vịnh trong trận là chi tiết của game."
+        }
+      ]
+    },
+    {
+      "id": "p5-ch03-len-bo",
+      "title": "Lên bãi",
+      "setting": "Thuyền chỉ huy chạm bãi cát Khâm Châu lúc trời chưa sáng.",
+      "lines": [
+        {
+          "speaker": "Lý Kế Nguyên",
+          "text": "Tới bãi rồi! Bờ bên kia chưa đốt một ngọn lửa nào."
+        },
+        {
+          "speaker": "Lý Thường Kiệt",
+          "text": "Cho quân lên. Trời sáng là ta đã ở dưới thành."
+        }
+      ]
+    },
+    {
+      "id": "p5-ch03-post",
+      "title": "Khâm Châu trước mặt",
+      "setting": "Bãi đổ bộ, quân đã lên bờ.",
+      "lines": [
+        {
+          "speaker": "Lý Thường Kiệt",
+          "text": "Ngồi yên chờ giặc đến, chẳng bằng đem quân ra trước để chặn mũi nhọn của giặc.",
+          "note": "Ý \"tiên phát chế nhân\" theo lời Lý Thường Kiệt được các sách đời sau chép lại; lời nói trong cảnh là diễn ý."
+        }
+      ]
+    },
+    {
+      "id": "p5-ch04-pre",
       "title": "Hai cánh quân",
       "setting": "Cuối năm 1075, quân thủy và quân bộ cùng tiến.",
       "lines": [
@@ -150,7 +197,7 @@
       ]
     },
     {
-      "id": "p5-ch03-thanh",
+      "id": "p5-ch04-thanh",
       "title": "Sở trị châu Khâm",
       "setting": "Quân ta vào sở trị châu Khâm.",
       "lines": [
@@ -161,7 +208,7 @@
       ]
     },
     {
-      "id": "p5-ch03-post",
+      "id": "p5-ch04-post",
       "title": "Lộ bố",
       "setting": "Hai châu đã lấy. Quân ta yết bảng ở chợ.",
       "lines": [
@@ -177,7 +224,7 @@
       ]
     },
     {
-      "id": "p5-ch04-pre",
+      "id": "p5-ch05-pre",
       "title": "Dưới chân thành Ung",
       "setting": "Đầu năm 1076, quân ta vây thành Ung đã nhiều ngày.",
       "lines": [
@@ -201,7 +248,7 @@
       ]
     },
     {
-      "id": "p5-ch04-con-lon",
+      "id": "p5-ch05-con-lon",
       "title": "Viện binh Quảng Tây",
       "setting": "Lượt 3. Bụi bốc lên ở phía tây bắc.",
       "lines": [
@@ -213,7 +260,7 @@
       ]
     },
     {
-      "id": "p5-ch04-bao-dat",
+      "id": "p5-ch05-bao-dat",
       "title": "Dốc đất",
       "setting": "Ba đống bao đất đã cao ngang mặt tường.",
       "lines": [
@@ -224,7 +271,7 @@
       ]
     },
     {
-      "id": "p5-ch04-to-giam",
+      "id": "p5-ch05-to-giam",
       "title": "Lửa trong thành",
       "setting": "Thành Ung vỡ. Khói bốc lên từ dinh tri châu.",
       "lines": [
@@ -240,7 +287,7 @@
       ]
     },
     {
-      "id": "p5-ch04-post",
+      "id": "p5-ch05-post",
       "title": "Rút quân",
       "setting": "Quân ta rút khỏi đất Ung, mang theo người ba châu.",
       "lines": [
@@ -260,7 +307,7 @@
       ]
     },
     {
-      "id": "p5-ch05-pre",
+      "id": "p5-ch06-pre",
       "title": "Bờ nam",
       "setting": "Năm 1076, bờ nam sông Như Nguyệt. Quân Tống đã vào cõi.",
       "lines": [
@@ -284,7 +331,7 @@
       ]
     },
     {
-      "id": "p5-ch05-giac",
+      "id": "p5-ch06-giac",
       "title": "Bóng cờ bờ bắc",
       "setting": "Lượt 6. Kỵ binh Tống hiện ở bờ bắc.",
       "lines": [
@@ -299,7 +346,7 @@
       ]
     },
     {
-      "id": "p5-ch05-xong",
+      "id": "p5-ch06-xong",
       "title": "Bốn lớp",
       "setting": "Lớp phòng tuyến cuối cùng đã dựng.",
       "lines": [
@@ -310,7 +357,7 @@
       ]
     },
     {
-      "id": "p5-ch05-post",
+      "id": "p5-ch06-post",
       "title": "Tin xấu từ mạn ngược",
       "setting": "Đêm ở trại bờ nam. Lính trạm từ Quảng Nguyên về.",
       "lines": [
@@ -326,7 +373,7 @@
       ]
     },
     {
-      "id": "p5-ch06-pre",
+      "id": "p5-ch07-pre",
       "title": "Rừng động Giáp",
       "setting": "Cuối năm 1076, quân Quách Quỳ qua ải vào đất Lạng Châu.",
       "lines": [
@@ -342,7 +389,7 @@
       ]
     },
     {
-      "id": "p5-ch06-xe",
+      "id": "p5-ch07-xe",
       "title": "Xe lương đầu tiên",
       "setting": "Chiếc xe lương đầu tiên đổ xuống bên đường.",
       "lines": [
@@ -353,7 +400,7 @@
       ]
     },
     {
-      "id": "p5-ch06-post",
+      "id": "p5-ch07-post",
       "title": "Người không về",
       "setting": "Sau nhiều trận đánh đêm, quân du kích lui sâu vào rừng.",
       "lines": [
@@ -365,7 +412,7 @@
       ]
     },
     {
-      "id": "p5-ch07-pre",
+      "id": "p5-ch08-pre",
       "title": "Cửa sông phía đông",
       "setting": "Thủy quân Tống định vào sông tiếp ứng đại quân ở bờ bắc Như Nguyệt.",
       "lines": [
@@ -385,7 +432,7 @@
       ]
     },
     {
-      "id": "p5-ch07-lui",
+      "id": "p5-ch08-lui",
       "title": "Soái hạm quay đầu",
       "setting": "Soái hạm Tống bốc cháy, quay đầu ra biển.",
       "lines": [
@@ -396,7 +443,7 @@
       ]
     },
     {
-      "id": "p5-ch07-post",
+      "id": "p5-ch08-post",
       "title": "Sông Đông Kênh",
       "setting": "Thủy quân Tống lui ra cửa biển, đợi mãi không thấy đường vào.",
       "lines": [
@@ -411,7 +458,7 @@
       ]
     },
     {
-      "id": "p5-ch08-pre",
+      "id": "p5-ch09-pre",
       "title": "Bờ bắc đông nghịt",
       "setting": "Đầu năm 1077. Quân Tống đóng dọc bờ bắc sông Như Nguyệt.",
       "lines": [
@@ -430,7 +477,7 @@
       ]
     },
     {
-      "id": "p5-ch08-cau",
+      "id": "p5-ch09-cau",
       "title": "Cầu phao thứ nhất",
       "setting": "Lượt 3. Vương Tiến cho bắc cầu phao ở bến tây; quân Miêu Lý tràn qua.",
       "lines": [
@@ -446,7 +493,7 @@
       ]
     },
     {
-      "id": "p5-ch08-cau-2",
+      "id": "p5-ch09-cau-2",
       "title": "Cầu phao thứ hai",
       "setting": "Lượt 7. Quân Tống bắc cầu ở bến đông.",
       "lines": [
@@ -458,7 +505,7 @@
       ]
     },
     {
-      "id": "p5-ch08-post",
+      "id": "p5-ch09-post",
       "title": "Ai bàn đánh sẽ chém",
       "setting": "Bờ bắc im lặng sau nhiều ngày giao tranh.",
       "lines": [
@@ -474,7 +521,7 @@
       ]
     },
     {
-      "id": "p5-ch09-pre",
+      "id": "p5-ch10-pre",
       "title": "Đêm bên đền",
       "setting": "Một đêm năm 1077, quân ta đóng gần đền thờ hai anh em Trương tướng quân bên sông Như Nguyệt.",
       "lines": [
@@ -498,7 +545,7 @@
       ]
     },
     {
-      "id": "p5-ch09-tho",
+      "id": "p5-ch10-tho",
       "title": "Tiếng đọc trong đền",
       "setting": "Lý Thường Kiệt tới trước đền. Giữa đêm, quân sĩ nghe trong đền có tiếng đọc to.",
       "lines": [
@@ -515,7 +562,7 @@
       ]
     },
     {
-      "id": "p5-ch09-trai",
+      "id": "p5-ch10-trai",
       "title": "Lửa ở bờ bắc",
       "setting": "Ba trại tiền đồn của Tống bốc cháy.",
       "lines": [
@@ -527,7 +574,7 @@
       ]
     },
     {
-      "id": "p5-ch09-post",
+      "id": "p5-ch10-post",
       "title": "Bờ bắc lặng",
       "setting": "Sáng hôm sau, bên kia sông chỉ còn khói.",
       "lines": [
@@ -543,7 +590,7 @@
       ]
     },
     {
-      "id": "p5-ch10-pre",
+      "id": "p5-ch11-pre",
       "title": "Biện sĩ",
       "setting": "Năm 1077, ở trại bờ nam. Lý Thường Kiệt chọn người sang trại Quách Quỳ.",
       "lines": [
@@ -563,7 +610,7 @@
       ]
     },
     {
-      "id": "p5-ch10-ly-le",
+      "id": "p5-ch11-ly-le",
       "title": "Một lý lẽ",
       "setting": "Sứ giả đứng trước một viên quan Tống.",
       "lines": [
@@ -578,7 +625,7 @@
       ]
     },
     {
-      "id": "p5-ch10-post",
+      "id": "p5-ch11-post",
       "title": "Lui quân",
       "setting": "Quách Quỳ nhận lời, lui quân về bắc.",
       "lines": [

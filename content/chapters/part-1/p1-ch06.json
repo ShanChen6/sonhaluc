@@ -3,38 +3,37 @@
   "part": 1,
   "stage": 2,
   "number": 6,
-  "title": "Diệt Trừ Nội Phản (938)",
-  "context": "Năm 938 Ngô Quyền đem quân từ Ái Châu ra đánh Kiều Công Tiễn ở Đại La, giết Công Tiễn trước khi quân Nam Hán kịp sang cứu. Nguyễn Tất Tố là nhân vật theo thần tích địa phương, Toàn thư không chép.",
-  "seed": 936,
+  "title": "Mật Thám Thành Đại La",
+  "context": "Năm 937 nha tướng Kiều Công Tiễn giết Dương Đình Nghệ, chiếm thành Đại La. Ngô Quyền dẫn vài người lẻn vào thành dò thực hư. Mật thư Công Tiễn gửi Nam Hán là hư cấu; sử chỉ chép Công Tiễn sai người cầu cứu Nam Hán.",
+  "seed": 935,
   "map": {
     "rows": [
-      "fffff.....hhhhh...ffffff..llrrrr",
-      "fffff.....hhhhh...ffffff..llrrrr",
-      "fffff..wwwwwwwwwbwwwwwwwwwllrrrr",
-      "fffff..wWWWWWWWWGWWWWWWWWwllrrrr",
-      "hh.....wW.......=...WWWWWwllrrrr",
-      "hh.....wWR.Lvv..=...W..WWw..rrrr",
-      "hh..v..wRR......=...W..WWw..rrrr",
-      "...L...wWR...F..=...WgWWWw.Brrrr",
-      ".......wWR.....P=PP.....Ww.Brrrr",
-      ".......wWR.....P=PP.....Ww.Brrrr",
-      "=======bgR==============W===rrrr",
-      ".......wWR.....P=PP.....Ww.Brrrr",
-      ".......wWR......=.......Ww.Brrrr",
-      ".......wWR...F..=..F....Ww.Brrrr",
-      ".......wRR......=.fff.v.Ww..rrrr",
-      "WWWWWWWwWR..v...=.fff.v.Ww..rrrr",
-      "W..F..WwW.......=.......Ww..rrrr",
-      "W.....WwWWWWWWWWWWWWGWWWWw..rrrr",
-      "W.....gwwwwwwwwwwwwwwwwwww..rrrr",
-      "W.....W.sssssss.fffffffhhhh.rrrr",
-      "W.....W.sssssss.fffffffhhhh.rrrr",
-      "WWWWWWW.sssssss.fffffffhhhh.rrrr"
+      "...............v....hhhhh....fff",
+      ".............vv.....hhhhh....fff",
+      "fffff........................fff",
+      "fffff...wwwwwwwwwwwwwwwwwwww.fff",
+      "fffff...wWWWWWWWWWWWWWWWWWWw.fff",
+      "........wW..Lv...=....WWWWWw.fff",
+      "........wR.......=..F.W..WWw.fff",
+      "........wW.......=....W..WWw....",
+      "........wW....F..=....WGWWWw....",
+      "........wW......P=PP......Ww....",
+      "========bg================Ww.hhh",
+      "........wW......P=PP......Ww.hhh",
+      "........wW.......=........Ww.hhh",
+      "hhhh....wW.F.fff.=........Ww.hhh",
+      "hhhh....wR...fff.=........Ww.hhh",
+      "hhhh....wW.v.fff.=..vv....Ww....",
+      "hhhh....wW..v....=........Ww....",
+      "........wWWWWWWWWWWWWWWWWWWw....",
+      "....fff.wwwwwwwwwwwwwwwwwwww....",
+      "....fff.....................rrrr",
+      "....fff...sssssssssss.......rrrr",
+      "..........sssssssssss.......rrrr"
     ],
     "legend": {
       "b": "bridge",
       "W": "citadel-wall",
-      "B": "ferry",
       "f": "forest",
       "F": "fort",
       "g": "gate",
@@ -43,7 +42,6 @@
       "P": "palace",
       ".": "plain",
       "R": "rampart",
-      "l": "reeds",
       "r": "river",
       "=": "road",
       "w": "shallow-water",
@@ -53,96 +51,48 @@
     }
   },
   "areas": {
+    "thoat": {
+      "rect": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
     "command": {
       "rect": [
-        15,
-        8,
-        18,
+        16,
+        9,
+        19,
         11
       ]
     },
-    "walls": {
-      "tiles": [
-        [
-          9,
-          5
-        ],
-        [
-          8,
-          6
-        ],
-        [
-          9,
-          6
-        ],
-        [
-          9,
-          7
-        ],
-        [
-          9,
-          8
-        ],
-        [
-          9,
-          9
-        ],
-        [
-          9,
-          10
-        ],
-        [
-          9,
-          11
-        ],
-        [
-          9,
-          12
-        ],
-        [
-          9,
-          13
-        ],
-        [
-          8,
-          14
-        ],
-        [
-          9,
-          14
-        ],
-        [
-          9,
-          15
-        ]
-      ]
-    },
-    "side-gate-tile": {
-      "tiles": [
-        [
-          16,
-          3
-        ]
-      ]
-    },
-    "nguc": {
+    "quan-ruou": {
       "rect": [
+        13,
         1,
-        16,
-        6,
-        20
+        14,
+        1
       ]
     },
-    "cong-nuoc": {
+    "thang-day": {
       "tiles": [
         [
-          20,
-          17
+          14,
+          4
+        ]
+      ]
+    },
+    "kho-vu-khi": {
+      "tiles": [
+        [
+          23,
+          8
         ]
       ]
     }
   },
-  "turnLimit": 12,
+  "turnLimit": 14,
   "startingSupply": 70,
   "startingMorale": 65,
   "player": [
@@ -150,32 +100,16 @@
       "id": "ngo-quyen",
       "unitId": "ngo-quyen",
       "at": [
-        2,
-        10
+        1,
+        20
       ]
     },
     {
       "id": "dinh-cong-tru",
       "unitId": "dinh-cong-tru",
       "at": [
-        3,
-        9
-      ]
-    },
-    {
-      "id": "duong-tam-kha",
-      "unitId": "duong-tam-kha",
-      "at": [
-        3,
-        11
-      ]
-    },
-    {
-      "id": "duong-nhu-ngoc",
-      "unitId": "duong-nhu-ngoc",
-      "at": [
-        1,
-        10
+        0,
+        19
       ]
     },
     {
@@ -183,33 +117,16 @@
       "unitId": "no-thu-ai-chau",
       "at": [
         2,
-        8
-      ]
-    },
-    {
-      "id": "nghia-binh-1",
-      "unitId": "nghia-binh-ai-chau",
-      "at": [
-        2,
-        12
+        21
       ]
     }
   ],
   "enemies": [
     {
-      "id": "cong-tay",
-      "unitId": "then-cong",
-      "at": [
-        8,
-        10
-      ],
-      "tag": "cong"
-    },
-    {
       "id": "thap-1",
       "unitId": "thap-no",
       "at": [
-        8,
+        9,
         6
       ],
       "behavior": "hold"
@@ -218,103 +135,91 @@
       "id": "thap-2",
       "unitId": "thap-no",
       "at": [
-        8,
+        9,
         14
       ],
       "behavior": "hold"
     },
     {
-      "id": "thu-1",
-      "unitId": "linh-thu-thanh",
+      "id": "gac-1",
+      "unitId": "linh-gac-dem",
       "at": [
-        9,
+        15,
         9
       ],
-      "behavior": "hold"
+      "behavior": "guard-area",
+      "guardArea": "command"
     },
     {
-      "id": "thu-2",
-      "unitId": "linh-thu-thanh",
+      "id": "gac-2",
+      "unitId": "linh-gac-dem",
       "at": [
-        9,
+        15,
         11
       ],
+      "behavior": "guard-area",
+      "guardArea": "command"
+    },
+    {
+      "id": "gac-3",
+      "unitId": "linh-gac-dem",
+      "at": [
+        17,
+        6
+      ],
       "behavior": "hold"
     },
     {
-      "id": "thu-3",
-      "unitId": "linh-dao-don",
-      "at": [
-        14,
-        9
-      ],
-      "behavior": "guard-area",
-      "guardArea": "command"
-    },
-    {
-      "id": "thu-4",
-      "unitId": "linh-thu-thanh",
+      "id": "gac-4",
+      "unitId": "linh-gac-dem",
       "at": [
         17,
-        13
+        14
       ],
-      "behavior": "guard-area",
-      "guardArea": "command"
+      "behavior": "hold"
     },
     {
-      "id": "cung-thanh",
+      "id": "gac-5",
       "unitId": "cung-thu-don",
       "at": [
-        16,
-        6
+        20,
+        10
       ],
       "behavior": "in-range"
     },
     {
-      "id": "kieu-cong-tien",
-      "unitId": "kieu-cong-tien",
-      "at": [
-        16,
-        9
-      ],
-      "behavior": "hold",
-      "isBoss": true
-    },
-    {
-      "id": "nguc-1",
-      "unitId": "nguc-giam",
-      "at": [
-        2,
-        19
-      ],
-      "tag": "nguc"
-    },
-    {
-      "id": "gac-nguc",
-      "unitId": "cai-nguc",
-      "at": [
-        4,
-        18
-      ],
-      "behavior": "guard-area",
-      "guardArea": "nguc"
-    },
-    {
-      "id": "gac-nguc-2",
-      "unitId": "linh-khien-don",
+      "id": "tuan-1",
+      "unitId": "linh-gac-dem",
       "at": [
         5,
-        17
+        10
       ],
-      "behavior": "guard-area",
-      "guardArea": "nguc"
+      "behavior": "hold"
+    },
+    {
+      "id": "gac-6",
+      "unitId": "linh-gac-dem",
+      "at": [
+        10,
+        10
+      ],
+      "behavior": "hold"
     },
     {
       "id": "gac-kho",
-      "unitId": "linh-dao-don",
+      "unitId": "linh-khien-don",
       "at": [
-        21,
-        8
+        23,
+        9
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "tuan-2",
+      "unitId": "linh-gac-dem",
+      "at": [
+        14,
+        2
       ],
       "behavior": "hold"
     }
@@ -322,90 +227,48 @@
   "reinforcements": [],
   "events": [
     {
-      "id": "giai-cuu",
+      "id": "lay-thu",
       "trigger": {
-        "defeated": "nguc-1"
+        "counter": "collected:mat-thu",
+        "atLeast": 1
       },
       "effects": [
         {
-          "type": "scene",
-          "id": "p1-ch06-tat-to"
+          "type": "notice",
+          "text": "Mất mật thư: trong thành nổi trống báo động."
         },
         {
-          "type": "spawn",
-          "faction": "player",
+          "type": "set-behavior",
           "units": [
-            {
-              "id": "nguyen-tat-to",
-              "unitId": "nguyen-tat-to",
-              "at": [
-                2,
-                19
-              ],
-              "moveType": "amphibious"
-            }
-          ]
-        },
-        {
-          "type": "counter",
-          "name": "thu-phuc-tat-to",
-          "add": 1
-        },
-        {
-          "type": "set-tiles",
-          "area": "cong-nuoc",
-          "terrain": "gate"
-        },
-        {
-          "type": "notice",
-          "text": "Nguyễn Tất Tố chỉ cống nước dưới tường nam: cống đã mở."
-        }
-      ]
-    },
-    {
-      "id": "cong-phu",
-      "trigger": {
-        "turn": 5,
-        "phase": "enemy"
-      },
-      "effects": [
-        {
-          "type": "notice",
-          "text": "Cổng phụ phía bắc mở: quân trong thành đánh ra."
-        },
-        {
-          "type": "set-tiles",
-          "area": "side-gate-tile",
-          "terrain": "gate"
+            "gac-1",
+            "gac-2",
+            "gac-3",
+            "gac-4",
+            "tuan-1",
+            "gac-6",
+            "tuan-2"
+          ],
+          "behavior": "charge"
         },
         {
           "type": "spawn",
           "faction": "enemy",
           "units": [
             {
-              "id": "phan-cong-1",
-              "unitId": "linh-thu-thanh",
+              "id": "duoi-1",
+              "unitId": "linh-gac-dem",
               "at": [
                 16,
-                4
+                5
               ],
               "behavior": "charge"
             },
             {
-              "id": "phan-cong-2",
-              "unitId": "linh-dao-don",
+              "id": "duoi-2",
+              "unitId": "linh-gac-dem",
               "at": [
-                15,
-                4
-              ],
-              "behavior": "charge"
-            },
-            {
-              "id": "phan-cong-3",
-              "unitId": "cung-thu-don",
-              "at": [
-                17,
-                4
+                18,
+                5
               ],
               "behavior": "charge"
             }
@@ -414,123 +277,119 @@
       ]
     },
     {
-      "id": "ke-vai",
+      "id": "thang-day",
       "trigger": {
-        "defeated": "kieu-cong-tien"
-      },
-      "if": {
-        "type": "adjacent",
-        "a": "dinh-cong-tru",
-        "b": "ngo-quyen"
+        "reached": "quan-ruou"
       },
       "effects": [
         {
-          "type": "counter",
-          "name": "cong-tru-ke-vai",
-          "add": 1
-        }
-      ]
-    },
-    {
-      "id": "vien-nam-han",
-      "trigger": {
-        "turn": 6,
-        "phase": "enemy"
-      },
-      "effects": [
-        {
-          "type": "notice",
-          "text": "Thuyền Nam Hán cập bến phía đông: viện binh đã tới."
+          "type": "set-tiles",
+          "area": "thang-day",
+          "terrain": "rampart"
         },
         {
-          "type": "spawn",
-          "faction": "enemy",
-          "units": [
-            {
-              "id": "vien-1",
-              "unitId": "thuyen-nhe-nam-han",
-              "at": [
-                29,
-                9
-              ],
-              "behavior": "charge"
-            },
-            {
-              "id": "vien-2",
-              "unitId": "thuyen-nhe-nam-han",
-              "at": [
-                29,
-                12
-              ],
-              "behavior": "charge"
-            },
-            {
-              "id": "vien-3",
-              "unitId": "linh-tuan-nam-han",
-              "at": [
-                27,
-                8
-              ],
-              "behavior": "charge"
-            },
-            {
-              "id": "vien-4",
-              "unitId": "cung-tuan-nam-han",
-              "at": [
-                27,
-                12
-              ],
-              "behavior": "charge"
-            }
-          ]
+          "type": "scene",
+          "id": "p1-ch06-thang-day"
+        }
+      ]
+    },
+    {
+      "id": "mo-kho",
+      "trigger": {
+        "counter": "collected:chia-khoa",
+        "atLeast": 1
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "kho-vu-khi",
+          "terrain": "gate"
+        },
+        {
+          "type": "notice",
+          "text": "Chìa khóa vừa ổ: cửa kho vũ khí mở."
         }
       ]
     }
   ],
+  "vision": 2,
   "items": [
+    {
+      "id": "mat-thu",
+      "tag": "mat-thu",
+      "name": "Mật thư của Kiều Công Tiễn",
+      "at": [
+        17,
+        10
+      ]
+    },
+    {
+      "id": "chia-khoa",
+      "tag": "chia-khoa",
+      "name": "Chìa khóa kho vũ khí",
+      "at": [
+        11,
+        13
+      ]
+    },
     {
       "id": "ruong-hiem",
       "tag": "ruong",
-      "name": "Rương binh khí trong thành",
+      "name": "Rương thợ rèn bỏ lại",
       "at": [
-        22,
-        5
+        24,
+        6
       ],
       "loot": {
-        "weapon": "dai-dao"
+        "materials": 3
       }
     }
   ],
   "objectives": {
     "primary": {
       "id": "main",
-      "text": "Hạ Kiều Công Tiễn trước lượt 13",
+      "text": "Lấy Mật Thư ở điện giữa thành rồi đưa một người ra vùng thoát góc tây bắc",
       "condition": {
-        "type": "defeat-unit",
-        "unitId": "kieu-cong-tien"
+        "type": "all",
+        "of": [
+          {
+            "type": "collect",
+            "itemTag": "mat-thu",
+            "count": 1
+          },
+          {
+            "type": "units-in-area",
+            "area": "thoat"
+          }
+        ]
       }
     },
     "secondary": [
       {
-        "id": "tat-to",
-        "text": "Phá ngục phía tây nam, thu phục Nguyễn Tất Tố",
+        "id": "chia-khoa",
+        "text": "Trộm Chìa Khóa Kho Vũ Khí",
         "condition": {
-          "type": "counter-at-least",
-          "counter": "thu-phuc-tat-to",
-          "value": 1
+          "type": "collect",
+          "itemTag": "chia-khoa",
+          "count": 1
         },
         "reward": {
-          "materials": 2
+          "weapons": [
+            "no-cung"
+          ]
         }
       }
     ],
     "character": [
       {
-        "id": "cong-tru",
-        "text": "Đinh Công Trứ đứng kề Ngô Quyền khi Kiều Công Tiễn gục",
+        "id": "no-thu",
+        "text": "Nỏ thủ Ái Châu hạ một lính gác",
         "condition": {
-          "type": "counter-at-least",
-          "counter": "cong-tru-ke-vai",
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "no-thu"
+          ],
           "value": 1
         },
         "reward": {
@@ -540,11 +399,19 @@
     ],
     "mastery": [
       {
-        "id": "truoc-vien",
-        "text": "Hạ Kiều Công Tiễn trước khi viện binh Nam Hán tới (xong trong 7 lượt)",
+        "id": "lang-le",
+        "text": "Không đơn vị nào gục, xong trong 11 lượt",
         "condition": {
-          "type": "turns-at-most",
-          "value": 7
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 11
+            }
+          ]
         },
         "reward": {
           "items": {
@@ -555,12 +422,13 @@
     ]
   },
   "hints": [
-    "Then cổng tây phải phá mới vào được. Lượt 6 thuyền Nam Hán cập bến phía đông.",
-    "Ngục ở góc tây nam: phá cửa ngục thì Nguyễn Tất Tố theo về phe ta, ông biết một lối vào thành khác.",
-    "Cổng phụ phía bắc mở ở lượt 5."
+    "Trận đêm: chỉ thấy địch trong 2 ô quanh quân ta.",
+    "Cửa tây có lính gác. Phố quán ngoài cửa bắc đông người qua lại, có khi có người giúp.",
+    "Lấy mật thư là cả thành báo động: tính đường rút trước khi vào điện.",
+    "Chỉ cần một người đứng ở vùng thoát (góc tây bắc) sau khi đã có mật thư. Kho vũ khí mở bằng chìa khóa."
   ],
   "rewards": {
-    "materials": 2
+    "materials": 1
   },
   "deployment": {
     "forced": [
@@ -573,14 +441,14 @@
   },
   "finds": [
     {
-      "id": "lo-ren-ngoai-o",
+      "id": "lo-ren-thanh",
       "at": [
-        3,
-        7
+        12,
+        5
       ],
-      "name": "Lò rèn ngoại ô",
+      "name": "Lò rèn trong thành",
       "loot": {
-        "weapon": "giao-sat"
+        "weapon": "kiem-sat"
       }
     }
   ]

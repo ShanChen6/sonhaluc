@@ -34,7 +34,8 @@
         "p7-ch07",
         "p7-ch08",
         "p7-ch09",
-        "p7-ch10"
+        "p7-ch10",
+        "p7-ch11"
       ],
       "stats": {
         "hp": 28,
@@ -84,7 +85,8 @@
         "p7-ch07",
         "p7-ch08",
         "p7-ch09",
-        "p7-ch10"
+        "p7-ch10",
+        "p7-ch11"
       ],
       "stats": {
         "hp": 29,
@@ -135,7 +137,8 @@
         "p7-ch07",
         "p7-ch08",
         "p7-ch09",
-        "p7-ch10"
+        "p7-ch10",
+        "p7-ch11"
       ],
       "stats": {
         "hp": 27,
@@ -232,8 +235,8 @@
         "p7-ch05",
         "p7-ch06",
         "p7-ch07",
-        "p7-ch09",
-        "p7-ch10"
+        "p7-ch10",
+        "p7-ch11"
       ],
       "stats": {
         "hp": 23,
@@ -284,7 +287,8 @@
         "p7-ch07",
         "p7-ch08",
         "p7-ch09",
-        "p7-ch10"
+        "p7-ch10",
+        "p7-ch11"
       ],
       "stats": {
         "hp": 24,
@@ -352,8 +356,8 @@
       "transient": true,
       "legacyOf": "tran-nguyen-han",
       "chapters": [
-        "p7-ch08",
-        "p7-ch10"
+        "p7-ch09",
+        "p7-ch11"
       ],
       "stats": {
         "hp": 20,
@@ -628,6 +632,30 @@
         "spd": 40,
         "lck": 30,
         "mov": 0
+      }
+    },
+    {
+      "id": "dan-phu-tay-do",
+      "name": "Dân phu chở đá",
+      "label": "Phu",
+      "part": 7,
+      "isHistorical": false,
+      "archetypes": [
+        "support"
+      ],
+      "moveType": "foot",
+      "weaponId": "quat-lenh",
+      "level": 5,
+      "transient": true,
+      "stats": {
+        "hp": 20,
+        "atk": 3,
+        "def": 4,
+        "res": 1,
+        "dex": 4,
+        "spd": 5,
+        "lck": 3,
+        "mov": 5
       }
     }
   ]

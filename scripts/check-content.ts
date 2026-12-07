@@ -218,6 +218,7 @@ function checkChapter(f: string, c: ChapterDef): void {
     const t = e.trigger;
     if ("defeated" in t && !ids.has(t.defeated)) err(`${at}: không có quân ${t.defeated}`);
     if ("reached" in t && !(t.reached in c.areas)) err(`${at}: không có vùng ${t.reached}`);
+    if ("held" in t && !(t.held in c.areas)) err(`${at}: không có vùng ${t.held}`);
     if ("turn" in t && t.turn > c.turnLimit + 1) err(`${at}: lượt ${t.turn} quá giới hạn ${c.turnLimit}`);
     if (e.if) {
       const refs = { units: [] as string[], areas: [] as string[], loose: [] as string[] };

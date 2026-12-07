@@ -35,15 +35,16 @@ Lớp mới: Lộc Khê Hầu, Hổ Trướng Khu Cơ tổ sư, Chiêu Quận C�
 | Ch | id | Mục tiêu chính | Cơ chế | Nhiệm vụ phụ |
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | `p9-ch01` Rời Đất Bắc Vào Nam (1625) | Đưa Đào Duy Từ qua sông tới mép nam | Đêm (tầm nhìn 3); lính tuần canh hai bến đò | Đuổi toán cướp ở làng |
-| 2 | `p9-ch02` Chiếu Hoa Đón Hiền Tài (1627) | Phá ba trận diễn tập | Diễn tập (`practice`): không ai chết, vũ khí không mòn | Không ai bị đánh ra |
-| 3 | `p9-ch03` Kế Trả Sắc Phong (1630) | Đưa Văn Khuông ra bến | Lượt 3 người Trịnh mở mâm, cấm binh và kỵ đuổi | Lấy bản đồ bố phòng (hư cấu) |
-| 4 | `p9-ch04` Kiến Tạo Lũy Trường Dục (1630) | Đắp 5 đoạn lũy | Tới mốc thì ô ấy thành lũy | Xong trước lượt 8 |
-| 5 | `p9-ch05` Lấy Nam Bố Chính (1630) | Hạ tướng giữ châu | Đồn có cổng phía nam; thuyền Trịnh tới lượt 4 | Vào đồn |
-| 6 | `p9-ch06` Đỉnh Cao: Lũy Thầy (1631) | 4 pháo thủ lên 4 pháo đài, giữ hết lượt 8 | Lượt 4 quân Trịnh thử lũy; cuộn xích biến cửa biển thành bãi cọc | Kéo xích sắt |
-| 7 | `p9-ch07` Đại Chiến Cửa Biển Nhật Lệ (1633) | Giữ tới lượt 7, hạ tướng Trịnh | Phúc Kiều đóng cọc, Hữu Dật đắp lũy Trường Sa; lượt 5 quân Trịnh đứng chờ nội ứng | Hạ 10 quân Trịnh |
-| 8 | `p9-ch08` Khúc Ca Cuối Lộc Khê Hầu (1634) | Giữ hết lượt 9 | Đào Duy Từ ngồi trong trướng; ba đợt tấn công (hư cấu) | Duy Từ ở trong trướng suốt trận |
-| 9 | `p9-ch09` Cái Bẫy Di Sản: Trường Dục (1648) | Bắt sống tướng Gia, Lý | Đêm (tầm nhìn 4); bốn voi đánh úp từ nam; Phúc Phấn giữ lũy | Phúc Phấn không gục; đánh lui Trịnh Đào |
-| 10 | `p9-ch10` Chiến Dịch Vượt Sông Gianh (1655) | Lấy Hà Trung, đánh lui Lê Hữu Đức | Vượt sông qua hai bến; vào Hà Trung thì Trịnh Đào chạy lên bắc; Đối thoại với Phạm Tất Đồng | Chiêu hàng Tất Đồng; đánh trúng Trịnh Đào |
+| 2 | `p9-ch02` Chăn Trâu Ở Hoài Nhân | mới (trận phi chiến đấu, 08/12/2026) | Lùa ít nhất 4 trâu về chuồng | thú hoang; xem [tran-phi-chien.md](tran-phi-chien.md) |
+| 3 | `p9-ch03` Chiếu Hoa Đón Hiền Tài (1627) | Phá ba trận diễn tập | Diễn tập (`practice`): không ai chết, vũ khí không mòn | Không ai bị đánh ra |
+| 4 | `p9-ch04` Kế Trả Sắc Phong (1630) | Đưa Văn Khuông ra bến | Lượt 3 người Trịnh mở mâm, cấm binh và kỵ đuổi | Lấy bản đồ bố phòng (hư cấu) |
+| 5 | `p9-ch05` Kiến Tạo Lũy Trường Dục (1630) | Đắp 5 đoạn lũy | Tới mốc thì ô ấy thành lũy | Xong trước lượt 8 |
+| 6 | `p9-ch06` Lấy Nam Bố Chính (1630) | Hạ tướng giữ châu | Đồn có cổng phía nam; thuyền Trịnh tới lượt 4 | Vào đồn |
+| 7 | `p9-ch07` Đỉnh Cao: Lũy Thầy (1631) | 4 pháo thủ lên 4 pháo đài, giữ hết lượt 8 | Lượt 4 quân Trịnh thử lũy; cuộn xích biến cửa biển thành bãi cọc | Kéo xích sắt |
+| 8 | `p9-ch08` Đại Chiến Cửa Biển Nhật Lệ (1633) | Giữ tới lượt 7, hạ tướng Trịnh | Phúc Kiều đóng cọc, Hữu Dật đắp lũy Trường Sa; lượt 5 quân Trịnh đứng chờ nội ứng | Hạ 10 quân Trịnh |
+| 9 | `p9-ch09` Khúc Ca Cuối Lộc Khê Hầu (1634) | Giữ hết lượt 9 | Đào Duy Từ ngồi trong trướng; ba đợt tấn công (hư cấu) | Duy Từ ở trong trướng suốt trận |
+| 10 | `p9-ch10` Cái Bẫy Di Sản: Trường Dục (1648) | Bắt sống tướng Gia, Lý | Đêm (tầm nhìn 4); bốn voi đánh úp từ nam; Phúc Phấn giữ lũy | Phúc Phấn không gục; đánh lui Trịnh Đào |
+| 11 | `p9-ch11` Chiến Dịch Vượt Sông Gianh (1655) | Lấy Hà Trung, đánh lui Lê Hữu Đức | Vượt sông qua hai bến; vào Hà Trung thì Trịnh Đào chạy lên bắc; Đối thoại với Phạm Tất Đồng | Chiêu hàng Tất Đồng; đánh trúng Trịnh Đào |
 
 ## 4. Ghi chú
 

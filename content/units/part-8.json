@@ -29,8 +29,9 @@
         "p8-ch03",
         "p8-ch04",
         "p8-ch05",
-        "p8-ch07",
-        "p8-ch12"
+        "p8-ch06",
+        "p8-ch08",
+        "p8-ch13"
       ],
       "stats": {
         "hp": 28,
@@ -76,7 +77,8 @@
       "chapters": [
         "p8-ch01",
         "p8-ch02",
-        "p8-ch03"
+        "p8-ch03",
+        "p8-ch04"
       ],
       "stats": {
         "hp": 30,
@@ -119,10 +121,10 @@
       },
       "level": 8,
       "chapters": [
-        "p8-ch04",
-        "p8-ch07",
+        "p8-ch05",
         "p8-ch08",
-        "p8-ch12"
+        "p8-ch09",
+        "p8-ch13"
       ],
       "stats": {
         "hp": 22,
@@ -167,11 +169,11 @@
       },
       "level": 9,
       "chapters": [
-        "p8-ch04",
         "p8-ch05",
-        "p8-ch07",
-        "p8-ch11",
-        "p8-ch12"
+        "p8-ch06",
+        "p8-ch08",
+        "p8-ch12",
+        "p8-ch13"
       ],
       "stats": {
         "hp": 27,
@@ -216,10 +218,11 @@
       "level": 7,
       "chapters": [
         "p8-ch01",
-        "p8-ch03",
-        "p8-ch06",
+        "p8-ch02",
+        "p8-ch04",
         "p8-ch07",
-        "p8-ch12"
+        "p8-ch08",
+        "p8-ch13"
       ],
       "stats": {
         "hp": 27,
@@ -264,10 +267,10 @@
       },
       "level": 8,
       "chapters": [
-        "p8-ch03",
-        "p8-ch05",
+        "p8-ch04",
         "p8-ch06",
-        "p8-ch07"
+        "p8-ch07",
+        "p8-ch08"
       ],
       "stats": {
         "hp": 27,
@@ -311,9 +314,9 @@
       },
       "level": 8,
       "chapters": [
-        "p8-ch05",
         "p8-ch06",
-        "p8-ch07"
+        "p8-ch07",
+        "p8-ch08"
       ],
       "stats": {
         "hp": 26,
@@ -358,8 +361,8 @@
       },
       "level": 9,
       "chapters": [
-        "p8-ch10",
-        "p8-ch12"
+        "p8-ch11",
+        "p8-ch13"
       ],
       "stats": {
         "hp": 24,
@@ -398,8 +401,8 @@
       "weaponId": "dai-dao",
       "level": 9,
       "chapters": [
-        "p8-ch09",
-        "p8-ch11"
+        "p8-ch10",
+        "p8-ch12"
       ],
       "stats": {
         "hp": 28,
@@ -436,8 +439,8 @@
       "weaponId": "giao-sat",
       "level": 9,
       "chapters": [
-        "p8-ch09",
-        "p8-ch11"
+        "p8-ch10",
+        "p8-ch12"
       ],
       "stats": {
         "hp": 27,
@@ -475,7 +478,7 @@
       "level": 9,
       "transient": true,
       "chapters": [
-        "p8-ch09"
+        "p8-ch10"
       ],
       "stats": {
         "hp": 25,
@@ -502,7 +505,7 @@
       "level": 10,
       "transient": true,
       "chapters": [
-        "p8-ch10"
+        "p8-ch11"
       ],
       "stats": {
         "hp": 27,

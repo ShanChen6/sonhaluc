@@ -1,372 +1,410 @@
 {
   "id": "p6-ch06",
   "part": 6,
-  "stage": 2,
+  "stage": 1,
   "number": 6,
-  "title": "Thoát Vòng Vây Vạn Kiếp (1285)",
-  "context": "Cuối năm 1284 quân Nguyên của Thoát Hoan phá các ải, quân ta lui về Vạn Kiếp; Yết Kiêu giữ thuyền ở Bãi Tân chờ Hưng Đạo Vương. Đầu năm 1285 thế giặc bức bách, hai vua ngầm đi thuyền nhỏ đến Tam Trĩ, sai người đưa thuyền ngự ra Ngọc Sơn để đánh lừa giặc (Toàn thư). Trận trong sương và thuyền chỉ huy là chi tiết của game; GDD ghi \"50 vạn quân\" theo lời phao của giặc.",
-  "seed": 6106,
+  "title": "Hội Nghị Bình Than (1282)",
+  "context": "Tháng 10 năm 1282 vua Nhân Tông họp vương hầu, trăm quan ở Bình Than bàn kế đánh giữ; Trần Khánh Dư được tha tội, làm Phó đô tướng quân; Trần Quốc Toản còn nhỏ không được dự, bóp nát quả cam vua ban, về dựng cờ \"Phá cường địch, báo hoàng ân\" (Toàn thư). Buổi tập trận là chi tiết của game; chuyện Phạm Ngũ Lão đan sọt bên đường là truyền thuyết; chuyện Quốc Tuấn và Quang Khải tắm cho nhau Toàn thư chép mà không ghi năm.",
+  "seed": 6105,
   "map": {
     "legend": {
       ".": "plain",
       "h": "hill",
       "f": "forest",
-      "r": "reeds",
-      "R": "river"
+      "v": "village",
+      "R": "river",
+      "w": "shallow-water",
+      "=": "road"
     },
     "rows": [
-      "ff..h...f.....ff..rRRR",
-      "f.....r.....rrRRRRRRRR",
-      "..rr......rRRRRR.f.hhh",
-      "RRRRRRRRRRRRRR..f...h.",
-      "RRRRRRRRRRRRRR.h..f...",
-      "RRRRRRRRRRRRRR..f..h..",
-      "RRRRRRRRRRRRRRR..h..f.",
-      "..rr....f...RRRRRR..ff",
-      "f......h..rr...RRRRRRR",
-      "ff..h.......f..rrRRRRR"
+      "RRRRRRRRRRRRRRRRRRRRRR",
+      "wwwwRRRRRRRRRRRRRRwwww",
+      "....wwwwwwwwwwwwww....",
+      "..f.......h.......f...",
+      ".....=========........",
+      "..h..=...v...=....h...",
+      "f....=.......=.......f",
+      "...v.=.......=..v.....",
+      "ff...=========......ff",
+      "fff........f.......fff"
     ]
   },
   "areas": {
-    "tam-tri": {
+    "ben-tam": {
       "rect": [
-        19,
-        8,
-        21,
-        9
-      ]
-    },
-    "ngoc-son": {
-      "rect": [
-        19,
-        0,
-        21,
-        1
+        4,
+        2,
+        17,
+        2
       ]
     }
   },
   "turnLimit": 12,
   "startingSupply": 60,
-  "startingMorale": 55,
+  "startingMorale": 60,
   "player": [
-    {
-      "id": "thuyen-hai-vua",
-      "unitId": "thuyen-hai-vua",
-      "at": [
-        1,
-        5
-      ]
-    },
-    {
-      "id": "thuyen-ngu",
-      "unitId": "thuyen-ngu-gia",
-      "at": [
-        1,
-        3
-      ]
-    },
-    {
-      "id": "yet-kieu",
-      "unitId": "yet-kieu",
-      "at": [
-        3,
-        4
-      ]
-    },
     {
       "id": "tran-hung-dao",
       "unitId": "tran-hung-dao",
       "at": [
-        2,
-        8
-      ]
-    },
-    {
-      "id": "da-tuong",
-      "unitId": "da-tuong",
-      "at": [
-        3,
-        1
-      ]
-    },
-    {
-      "id": "thuy-1",
-      "unitId": "thuy-quan-tran",
-      "at": [
-        2,
-        6
-      ]
-    },
-    {
-      "id": "thuy-2",
-      "unitId": "thuy-quan-tran",
-      "at": [
-        2,
-        3
-      ]
-    },
-    {
-      "id": "tien-1",
-      "unitId": "thuyen-cung-tran",
-      "at": [
-        0,
-        4
+        1,
+        7
       ]
     },
     {
       "id": "cq-1",
       "unitId": "cam-quan-tran",
       "at": [
+        2,
+        6
+      ]
+    },
+    {
+      "id": "cq-2",
+      "unitId": "cam-quan-tran",
+      "at": [
+        2,
+        8
+      ]
+    },
+    {
+      "id": "ky-1",
+      "unitId": "ky-binh-tran",
+      "at": [
+        0,
+        6
+      ]
+    },
+    {
+      "id": "cung-1",
+      "unitId": "cung-thu-tran",
+      "at": [
         1,
+        8
+      ]
+    },
+    {
+      "id": "dan-1",
+      "unitId": "dan-binh-tran",
+      "at": [
+        3,
         7
       ]
     }
   ],
   "enemies": [
     {
-      "id": "ch-1",
-      "unitId": "thuyen-chi-huy-nguyen",
+      "id": "vh-1",
+      "unitId": "vuong-hau-tran",
+      "at": [
+        7,
+        3
+      ],
+      "behavior": "hold",
+      "tag": "vh1"
+    },
+    {
+      "id": "vh1-a",
+      "unitId": "cam-quan-tran",
+      "at": [
+        6,
+        3
+      ],
+      "behavior": "hold",
+      "tag": "vh1"
+    },
+    {
+      "id": "vh1-b",
+      "unitId": "cung-thu-tran",
+      "at": [
+        7,
+        2
+      ],
+      "behavior": "in-range",
+      "tag": "vh1"
+    },
+    {
+      "id": "vh-2",
+      "unitId": "vuong-hau-tran",
+      "at": [
+        9,
+        7
+      ],
+      "behavior": "hold",
+      "tag": "vh2"
+    },
+    {
+      "id": "vh2-a",
+      "unitId": "cam-quan-tran",
+      "at": [
+        8,
+        7
+      ],
+      "behavior": "hold",
+      "tag": "vh2"
+    },
+    {
+      "id": "vh2-b",
+      "unitId": "dan-binh-tran",
+      "at": [
+        9,
+        8
+      ],
+      "behavior": "hold",
+      "tag": "vh2"
+    },
+    {
+      "id": "vh-3",
+      "unitId": "vuong-hau-tran",
+      "at": [
+        13,
+        4
+      ],
+      "behavior": "hold",
+      "tag": "vh3"
+    },
+    {
+      "id": "vh3-a",
+      "unitId": "cam-quan-tran",
       "at": [
         12,
         4
       ],
       "behavior": "hold",
-      "tag": "chi-huy"
+      "tag": "vh3"
     },
     {
-      "id": "ch-2",
-      "unitId": "thuyen-chi-huy-nguyen",
-      "at": [
-        15,
-        1
-      ],
-      "behavior": "hold",
-      "tag": "chi-huy"
-    },
-    {
-      "id": "ch-3",
-      "unitId": "thuyen-chi-huy-nguyen",
-      "at": [
-        14,
-        7
-      ],
-      "behavior": "hold",
-      "tag": "chi-huy"
-    },
-    {
-      "id": "tn-1",
-      "unitId": "thuyen-nguyen",
-      "at": [
-        9,
-        3
-      ],
-      "behavior": "charge"
-    },
-    {
-      "id": "tn-2",
-      "unitId": "thuyen-nguyen",
-      "at": [
-        10,
-        6
-      ],
-      "behavior": "charge"
-    },
-    {
-      "id": "tn-3",
-      "unitId": "thuyen-nguyen",
+      "id": "vh3-b",
+      "unitId": "ky-binh-tran",
       "at": [
         13,
-        2
+        5
       ],
-      "behavior": "charge"
+      "behavior": "charge",
+      "tag": "vh3"
     },
     {
-      "id": "tn-4",
-      "unitId": "thuyen-nguyen",
-      "at": [
-        16,
-        8
-      ],
-      "behavior": "charge"
-    },
-    {
-      "id": "lt-1",
-      "unitId": "lau-thuyen-nguyen",
+      "id": "tran-quang-khai",
+      "unitId": "tran-quang-khai",
       "at": [
         18,
-        1
+        6
       ],
-      "behavior": "hold"
+      "behavior": "hold",
+      "isBoss": true,
+      "tag": "qk"
     },
     {
-      "id": "lt-2",
-      "unitId": "lau-thuyen-nguyen",
+      "id": "qk-a",
+      "unitId": "ky-binh-tran",
       "at": [
         18,
-        8
+        5
       ],
-      "behavior": "hold"
+      "behavior": "hold",
+      "tag": "qk"
     },
     {
-      "id": "kb-1",
-      "unitId": "ky-nguyen",
+      "id": "qk-b",
+      "unitId": "cam-quan-tran",
       "at": [
-        9,
-        0
+        17,
+        6
       ],
-      "behavior": "charge"
+      "behavior": "hold",
+      "tag": "qk"
     },
     {
-      "id": "kb-2",
-      "unitId": "ky-nguyen",
+      "id": "qk-c",
+      "unitId": "cung-thu-tran",
       "at": [
-        8,
+        19,
+        6
+      ],
+      "behavior": "in-range",
+      "tag": "qk"
+    },
+    {
+      "id": "pham-ngu-lao",
+      "unitId": "pham-ngu-lao",
+      "at": [
+        5,
         9
       ],
-      "behavior": "charge"
-    },
-    {
-      "id": "cn-1",
-      "unitId": "cung-nguyen",
-      "at": [
-        16,
-        4
-      ],
-      "behavior": "in-range"
-    },
-    {
-      "id": "cn-2",
-      "unitId": "cung-nguyen",
-      "at": [
-        11,
-        8
-      ],
-      "behavior": "in-range"
+      "behavior": "hold",
+      "tag": "ngu-lao"
     }
   ],
-  "reinforcements": [
-    {
-      "turn": 4,
-      "units": [
-        {
-          "id": "tn-5",
-          "unitId": "thuyen-nguyen",
-          "at": [
-            0,
-            3
-          ],
-          "behavior": "charge"
-        },
-        {
-          "id": "tn-6",
-          "unitId": "thuyen-nguyen",
-          "at": [
-            0,
-            6
-          ],
-          "behavior": "charge"
-        }
-      ]
-    },
-    {
-      "turn": 7,
-      "units": [
-        {
-          "id": "kb-3",
-          "unitId": "ky-nguyen",
-          "at": [
-            0,
-            0
-          ],
-          "behavior": "charge"
-        },
-        {
-          "id": "kb-4",
-          "unitId": "ky-nguyen",
-          "at": [
-            0,
-            9
-          ],
-          "behavior": "charge"
-        },
-        {
-          "id": "tn-7",
-          "unitId": "thuyen-nguyen",
-          "at": [
-            21,
-            1
-          ],
-          "behavior": "charge"
-        }
-      ]
-    }
-  ],
+  "reinforcements": [],
   "events": [
     {
-      "id": "nghi-binh",
+      "id": "quoc-toan",
       "trigger": {
-        "reached": "ngoc-son",
-        "unitId": "thuyen-ngu"
-      },
-      "effects": [
-        {
-          "type": "notice",
-          "text": "Thuyền ngự đã ra tới Ngọc Sơn. Giặc tưởng hai vua đi đường ấy."
-        },
-        {
-          "type": "counter",
-          "name": "nghi-binh",
-          "add": 1
-        }
-      ]
-    },
-    {
-      "id": "thoat",
-      "trigger": {
-        "reached": "tam-tri",
-        "unitId": "thuyen-hai-vua"
+        "turn": 3,
+        "phase": "player"
       },
       "effects": [
         {
           "type": "scene",
-          "id": "p6-ch06-tam-tri"
+          "id": "p6-ch06-quoc-toan"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "tran-quoc-toan",
+              "unitId": "tran-quoc-toan",
+              "at": [
+                0,
+                4
+              ]
+            },
+            {
+              "id": "gia-no-1",
+              "unitId": "ky-binh-tran",
+              "at": [
+                0,
+                3
+              ]
+            },
+            {
+              "id": "gia-no-2",
+              "unitId": "dan-binh-tran",
+              "at": [
+                1,
+                3
+              ]
+            }
+          ]
         }
       ]
     },
     {
-      "id": "truy",
+      "id": "giai-hoa",
       "trigger": {
-        "turn": 4,
-        "phase": "enemy"
+        "counter": "talk:tran-quang-khai",
+        "atLeast": 1
       },
       "effects": [
         {
           "type": "notice",
-          "text": "Thuyền Nguyên từ Vạn Kiếp đuổi theo sau lưng."
+          "text": "Hai vương giải hòa. (Toàn thư chép chuyện tắm cho nhau mà không ghi năm.)"
         }
       ]
     }
   ],
-  "vision": 3,
+  "practice": true,
+  "talks": [
+    {
+      "by": "tran-hung-dao",
+      "target": "vh-1",
+      "tag": "vh1",
+      "join": true,
+      "scene": "p6-ch06-hau-a"
+    },
+    {
+      "by": "tran-hung-dao",
+      "target": "vh-2",
+      "tag": "vh2",
+      "join": true,
+      "scene": "p6-ch06-hau-b"
+    },
+    {
+      "by": "tran-hung-dao",
+      "target": "vh-3",
+      "tag": "vh3",
+      "join": true,
+      "scene": "p6-ch06-hau-c"
+    },
+    {
+      "by": "tran-hung-dao",
+      "target": "pham-ngu-lao",
+      "join": true,
+      "scene": "p6-ch06-ngu-lao"
+    },
+    {
+      "by": "tran-hung-dao",
+      "target": "tran-quang-khai",
+      "tag": "qk",
+      "join": true,
+      "scene": "p6-ch06-giai-hoa"
+    }
+  ],
   "items": [],
   "objectives": {
     "primary": {
       "id": "main",
-      "text": "Đưa thuyền nhỏ của hai vua tới Tam Trĩ (góc đông nam)",
+      "text": "Đối thoại giải hòa với Trần Quang Khải sau khi thuyết được ít nhất 2 vương hầu",
       "condition": {
-        "type": "reach-tile",
-        "unitId": "thuyen-hai-vua",
-        "area": "tam-tri"
+        "type": "all",
+        "of": [
+          {
+            "type": "counter-at-least",
+            "counter": "talk:tran-quang-khai",
+            "value": 1
+          },
+          {
+            "type": "any",
+            "of": [
+              {
+                "type": "all",
+                "of": [
+                  {
+                    "type": "counter-at-least",
+                    "counter": "talk:vh-1",
+                    "value": 1
+                  },
+                  {
+                    "type": "counter-at-least",
+                    "counter": "talk:vh-2",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "type": "all",
+                "of": [
+                  {
+                    "type": "counter-at-least",
+                    "counter": "talk:vh-1",
+                    "value": 1
+                  },
+                  {
+                    "type": "counter-at-least",
+                    "counter": "talk:vh-3",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "type": "all",
+                "of": [
+                  {
+                    "type": "counter-at-least",
+                    "counter": "talk:vh-2",
+                    "value": 1
+                  },
+                  {
+                    "type": "counter-at-least",
+                    "counter": "talk:vh-3",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       }
     },
     "secondary": [
       {
-        "id": "chi-huy",
-        "text": "Đánh chìm 3 thuyền chỉ huy của giặc",
+        "id": "ngu-lao",
+        "text": "Thu phục Phạm Ngũ Lão (Đối thoại với người đan sọt bên đường)",
         "condition": {
           "type": "counter-at-least",
-          "counter": "down:chi-huy",
-          "value": 3
+          "counter": "talk:pham-ngu-lao",
+          "value": 1
         },
         "reward": {
           "materials": 2
@@ -375,12 +413,27 @@
     ],
     "character": [
       {
-        "id": "nghi-binh",
-        "text": "Thuyền ngự đi nghi binh ra tới Ngọc Sơn (góc đông bắc)",
+        "id": "vh",
+        "text": "Thuyết được cả 3 vương hầu",
         "condition": {
-          "type": "counter-at-least",
-          "counter": "nghi-binh",
-          "value": 1
+          "type": "all",
+          "of": [
+            {
+              "type": "counter-at-least",
+              "counter": "talk:vh-1",
+              "value": 1
+            },
+            {
+              "type": "counter-at-least",
+              "counter": "talk:vh-2",
+              "value": 1
+            },
+            {
+              "type": "counter-at-least",
+              "counter": "talk:vh-3",
+              "value": 1
+            }
+          ]
         },
         "reward": {
           "materials": 1
@@ -389,44 +442,37 @@
     ],
     "mastery": [
       {
-        "id": "kieu",
-        "text": "Yết Kiêu đánh chìm ít nhất 2 thuyền, không ai gục",
+        "id": "nhanh",
+        "text": "Xong trong 8 lượt, không ai rời sân",
         "condition": {
           "type": "all",
           "of": [
             {
-              "type": "feat-at-least",
-              "feat": "kill",
-              "units": [
-                "yet-kieu"
-              ],
-              "value": 2
+              "type": "no-unit-lost"
             },
             {
-              "type": "no-unit-lost"
+              "type": "turns-at-most",
+              "value": 8
             }
           ]
         },
         "reward": {
           "items": {
-            "an-trien": 1
+            "chien-ma-lenh": 1
           }
         }
       }
     ]
   },
   "hints": [
-    "Sương mù: chỉ thấy địch trong 3 ô. Thuyền nhỏ của hai vua đi nhánh sông phía nam ra Tam Trĩ; thuyền ngự đi nhánh phía bắc ra Ngọc Sơn để nghi binh.",
-    "Yết Kiêu đi được cả dưới nước và đánh thuyền rất mạnh. Thuyền hai vua gục là thua."
+    "Trận tập: không mất Độ bền, ai về 0 HP thì rời sân. Đứng kề một vương hầu và chọn Đối thoại để thuyết ông: cả đội của ông sang phe ta.",
+    "Trần Quang Khải giữ đầu bãi phía đông. Lượt 3 Trần Quốc Toản dựng cờ kéo tới. Người đan sọt ở mép nam bãi không tránh đường."
   ],
   "rewards": {
     "materials": 2
   },
   "deployment": {
     "forced": [
-      "thuyen-hai-vua",
-      "thuyen-ngu",
-      "yet-kieu",
       "tran-hung-dao"
     ]
   },

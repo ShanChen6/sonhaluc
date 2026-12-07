@@ -39,7 +39,7 @@ Mỗi chương trong GDD đã có đủ 6 trường (Bối cảnh, Bản đồ &
 Viết ở `docs/design/chapter-dialogues/part-<n>.md`, rồi chạy `pnpm story:build` để sinh `content/dialogues/story/part-<n>.json`. `pnpm content:check` báo lỗi nếu JSON chưa khớp với Markdown. Định dạng:
 
 ```
-## <id cảnh> — <tiêu đề>                      id dạng p1-ch06-pre / p1-ch06-post; cảnh giữa trận p1-ch11-t1 (t + số lượt), gọi bằng hiệu ứng `scene` trong `events` của chương
+## <id cảnh> — <tiêu đề>                      id dạng p1-ch07-pre / p1-ch07-post; cảnh giữa trận p1-ch12-t1 (t + số lượt), gọi bằng hiệu ứng `scene` trong `events` của chương
 * **Bối cảnh:** <một câu>
 * **<Người nói>:** <lời thoại>
 * *(Ghi chú: <ghi chú lịch sử cho câu ngay trên>)*

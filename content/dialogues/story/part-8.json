@@ -51,6 +51,42 @@
     },
     {
       "id": "p8-ch02-pre",
+      "title": "Trên núi Chí Linh",
+      "setting": "Núi Chí Linh năm 1418. Bếp đã nguội mấy hôm.",
+      "lines": [
+        {
+          "speaker": "Lê Lai",
+          "text": "Gạo hết rồi. Anh em đào củ mài, ăn rau rừng cầm hơi."
+        },
+        {
+          "speaker": "Lê Lợi",
+          "text": "Rừng này có lợn, có gấu, có hổ. Quân Minh đi lùng dọc hai con đường lớn."
+        },
+        {
+          "speaker": "Nguyễn Xí",
+          "text": "Đi săn thì phải tránh đường lớn. Không để chúng thấy khói.",
+          "note": "Toàn thư chép năm 1418 vua hết lương, không còn gì nổi lửa; Bình Ngô đại cáo có câu \"Khi Linh Sơn lương hết mấy tuần\". Việc đi săn, lục hang là chi tiết của game."
+        }
+      ]
+    },
+    {
+      "id": "p8-ch02-post",
+      "title": "Lửa lại cháy",
+      "setting": "Đêm trong hang, nồi cháo củ sôi.",
+      "lines": [
+        {
+          "speaker": "Lê Lợi",
+          "text": "Ăn đi. Còn sống thì còn đánh."
+        },
+        {
+          "speaker": "Lê Lai",
+          "text": "Quân Minh rút về rồi. Chúng tưởng mình đã tan.",
+          "note": "Sau đó quân Minh lui, Lê Lợi về đắp thành đất ở Lam Sơn (Toàn thư 1418). Lời nói trong cảnh là hư cấu."
+        }
+      ]
+    },
+    {
+      "id": "p8-ch03-pre",
       "title": "Tin Lý Bân",
       "setting": "Tháng 9 năm 1418, Tổng binh Lý Bân đem quân tới đánh.",
       "lines": [
@@ -66,7 +102,7 @@
       ]
     },
     {
-      "id": "p8-ch02-mai-phuc",
+      "id": "p8-ch03-mai-phuc",
       "title": "Trong hẻm",
       "setting": "Đầu đoàn quân Minh đã lọt vào hẻm núi.",
       "lines": [
@@ -82,7 +118,7 @@
       ]
     },
     {
-      "id": "p8-ch02-post",
+      "id": "p8-ch03-post",
       "title": "Lý Bân rút",
       "setting": "Quân Minh bỏ lại xe lương, lui về.",
       "lines": [
@@ -93,7 +129,7 @@
       ]
     },
     {
-      "id": "p8-ch03-pre",
+      "id": "p8-ch04-pre",
       "title": "Núi Chí Linh",
       "setting": "Quân Minh vây núi Chí Linh, trong trại đã hết lương.",
       "lines": [
@@ -110,7 +146,7 @@
       ]
     },
     {
-      "id": "p8-ch03-ao-vua",
+      "id": "p8-ch04-ao-vua",
       "title": "Áo bào",
       "setting": "Một người mặc áo bào đỏ, cưỡi voi xông ra cửa đèo phía bắc.",
       "lines": [
@@ -126,7 +162,7 @@
       ]
     },
     {
-      "id": "p8-ch03-post",
+      "id": "p8-ch04-post",
       "title": "Lời dặn",
       "setting": "Chân núi phía nam, tàn quân tụ lại trong đêm.",
       "lines": [
@@ -138,7 +174,7 @@
       ]
     },
     {
-      "id": "p8-ch04-pre",
+      "id": "p8-ch05-pre",
       "title": "Vào Nghệ An",
       "setting": "Mùa đông năm 1424, nghĩa quân vây thành Trà Lân.",
       "lines": [
@@ -154,7 +190,7 @@
       ]
     },
     {
-      "id": "p8-ch04-be-thu",
+      "id": "p8-ch05-be-thu",
       "title": "Bè thư",
       "setting": "Một chiếc bè nhỏ buộc thư thả xuống dòng sông.",
       "lines": [
@@ -166,7 +202,7 @@
       ]
     },
     {
-      "id": "p8-ch04-cam-banh",
+      "id": "p8-ch05-cam-banh",
       "title": "Mở cửa thành",
       "setting": "Cửa rào lũy hé mở, một người đứng tuổi bước ra.",
       "lines": [
@@ -182,7 +218,7 @@
       ]
     },
     {
-      "id": "p8-ch04-post",
+      "id": "p8-ch05-post",
       "title": "Đất đứng chân",
       "setting": "Nghĩa quân vào thành Trà Lân.",
       "lines": [
@@ -197,7 +233,7 @@
       ]
     },
     {
-      "id": "p8-ch05-pre",
+      "id": "p8-ch06-pre",
       "title": "Ba cánh quân",
       "setting": "Năm 1425, trong trướng ở Nghệ An.",
       "lines": [
@@ -213,7 +249,7 @@
       ]
     },
     {
-      "id": "p8-ch05-tay-do",
+      "id": "p8-ch06-tay-do",
       "title": "Cửa Tây Đô",
       "setting": "Quân ta lọt qua cửa thành Tây Đô.",
       "lines": [
@@ -225,7 +261,7 @@
       ]
     },
     {
-      "id": "p8-ch05-post",
+      "id": "p8-ch06-post",
       "title": "Thế đã thành",
       "setting": "Tin thắng từ ba nơi gửi về.",
       "lines": [
@@ -241,7 +277,7 @@
       ]
     },
     {
-      "id": "p8-ch06-pre",
+      "id": "p8-ch07-pre",
       "title": "Vương Thông sang",
       "setting": "Tháng 10 năm 1426, Vương Thông đem hơn 10 vạn quân chia ba đường.",
       "lines": [
@@ -257,7 +293,7 @@
       ]
     },
     {
-      "id": "p8-ch06-bun",
+      "id": "p8-ch07-bun",
       "title": "Ruộng Tam La",
       "setting": "Quân Minh đuổi qua cầu, sa xuống ruộng bùn.",
       "lines": [
@@ -269,7 +305,7 @@
       ]
     },
     {
-      "id": "p8-ch06-gian-diep",
+      "id": "p8-ch07-gian-diep",
       "title": "Tên gián điệp",
       "setting": "Một kẻ áo nâu bị trói giải tới.",
       "lines": [
@@ -281,7 +317,7 @@
       ]
     },
     {
-      "id": "p8-ch06-post",
+      "id": "p8-ch07-post",
       "title": "Tốt Động, Chúc Động",
       "setting": "Đồng ruộng đầy cờ Minh bỏ lại.",
       "lines": [
@@ -297,7 +333,7 @@
       ]
     },
     {
-      "id": "p8-ch07-pre",
+      "id": "p8-ch08-pre",
       "title": "Bốn cửa",
       "setting": "Tháng 1 năm 1427, dinh Bồ Đề bên kia sông nhìn sang thành Đông Quan.",
       "lines": [
@@ -314,7 +350,7 @@
       ]
     },
     {
-      "id": "p8-ch07-cao-dong",
+      "id": "p8-ch08-cao-dong",
       "title": "Tin Cảo Động",
       "setting": "Một người chạy về báo tin từ phía tây.",
       "lines": [
@@ -330,7 +366,7 @@
       ]
     },
     {
-      "id": "p8-ch07-post",
+      "id": "p8-ch08-post",
       "title": "Thành chưa hạ",
       "setting": "Đông Quan vẫn đóng cửa.",
       "lines": [
@@ -346,7 +382,7 @@
       ]
     },
     {
-      "id": "p8-ch08-pre",
+      "id": "p8-ch09-pre",
       "title": "Thư dụ hàng",
       "setting": "Năm 1427, trên đường tới các thành Tam Giang, Thị Cầu, Điêu Diêu.",
       "lines": [
@@ -358,7 +394,7 @@
       ]
     },
     {
-      "id": "p8-ch08-tam-giang",
+      "id": "p8-ch09-tam-giang",
       "title": "Tam Giang",
       "setting": "Lưu Thanh đứng sau cổng thành.",
       "lines": [
@@ -373,7 +409,7 @@
       ]
     },
     {
-      "id": "p8-ch08-thi-cau",
+      "id": "p8-ch09-thi-cau",
       "title": "Thị Cầu",
       "setting": "Đường Bảo Trinh ra đầu thành.",
       "lines": [
@@ -388,7 +424,7 @@
       ]
     },
     {
-      "id": "p8-ch08-dieu-dieu",
+      "id": "p8-ch09-dieu-dieu",
       "title": "Điêu Diêu",
       "setting": "Trương Lân nhìn quân ta đứng ngoài tầm tên.",
       "lines": [
@@ -404,7 +440,7 @@
       ]
     },
     {
-      "id": "p8-ch08-post",
+      "id": "p8-ch09-post",
       "title": "Đánh vào lòng người",
       "setting": "Cờ nghĩa quân cắm trên ba thành.",
       "lines": [
@@ -415,7 +451,7 @@
       ]
     },
     {
-      "id": "p8-ch09-pre",
+      "id": "p8-ch10-pre",
       "title": "Liễu Thăng qua Pha Lũy",
       "setting": "Tháng 9 năm 1427, quân Liễu Thăng vào cửa Pha Lũy.",
       "lines": [
@@ -431,7 +467,7 @@
       ]
     },
     {
-      "id": "p8-ch09-phuc-binh",
+      "id": "p8-ch10-phuc-binh",
       "title": "Phục binh nổi dậy",
       "setting": "Kỵ binh Liễu Thăng tràn vào giữa thung.",
       "lines": [
@@ -442,7 +478,7 @@
       ]
     },
     {
-      "id": "p8-ch09-post",
+      "id": "p8-ch10-post",
       "title": "Núi Mã Yên",
       "setting": "Ấn tín của Liễu Thăng nằm trong tay quân ta.",
       "lines": [
@@ -454,7 +490,7 @@
       ]
     },
     {
-      "id": "p8-ch10-pre",
+      "id": "p8-ch11-pre",
       "title": "Lê Hoa",
       "setting": "Mộc Thạnh đem 5 vạn quân tới cửa Lê Hoa.",
       "lines": [
@@ -470,7 +506,7 @@
       ]
     },
     {
-      "id": "p8-ch10-an-tin",
+      "id": "p8-ch11-an-tin",
       "title": "Ấn tín từ Chi Lăng",
       "setting": "Một kỵ sĩ phi tới, mang theo phù ấn của Liễu Thăng cùng mấy viên tướng Minh bị bắt.",
       "lines": [
@@ -482,7 +518,7 @@
       ]
     },
     {
-      "id": "p8-ch10-tan-chay",
+      "id": "p8-ch11-tan-chay",
       "title": "Mộc Thạnh tan chạy",
       "setting": "Trại Minh náo loạn, cờ đổ.",
       "lines": [
@@ -493,7 +529,7 @@
       ]
     },
     {
-      "id": "p8-ch10-post",
+      "id": "p8-ch11-post",
       "title": "Lãnh Câu, Đan Xá",
       "setting": "Đường lên bắc đầy giáp trụ bỏ lại.",
       "lines": [
@@ -505,7 +541,7 @@
       ]
     },
     {
-      "id": "p8-ch11-pre",
+      "id": "p8-ch12-pre",
       "title": "Lũy giữa đồng",
       "setting": "Tháng 10 năm 1427, tàn quân Thôi Tụ, Hoàng Phúc đắp lũy giữa cánh đồng Xương Giang.",
       "lines": [
@@ -521,7 +557,7 @@
       ]
     },
     {
-      "id": "p8-ch11-mua",
+      "id": "p8-ch12-mua",
       "title": "Mưa to",
       "setting": "Mưa to gió lớn suốt mấy ngày, ruộng ngập nước.",
       "lines": [
@@ -533,7 +569,7 @@
       ]
     },
     {
-      "id": "p8-ch11-post",
+      "id": "p8-ch12-post",
       "title": "Bắt sống",
       "setting": "Thôi Tụ, Hoàng Phúc bị trói giải tới.",
       "lines": [
@@ -549,7 +585,7 @@
       ]
     },
     {
-      "id": "p8-ch12-pre",
+      "id": "p8-ch13-pre",
       "title": "Đòi giết",
       "setting": "Tháng 12 năm 1427, Vương Thông xin hòa, hẹn ngày rút quân.",
       "lines": [
@@ -565,7 +601,7 @@
       ]
     },
     {
-      "id": "p8-ch12-hoi-the",
+      "id": "p8-ch13-hoi-the",
       "title": "Hội thề",
       "setting": "Phía nam thành Đông Quan, hai bên lập đàn thề.",
       "lines": [
@@ -577,7 +613,7 @@
       ]
     },
     {
-      "id": "p8-ch12-khong-rut",
+      "id": "p8-ch13-khong-rut",
       "title": "Bỏ giáo",
       "setting": "Một toán lính Minh cố thủ ở gò phía đông.",
       "lines": [
@@ -589,7 +625,7 @@
       ]
     },
     {
-      "id": "p8-ch12-post",
+      "id": "p8-ch13-post",
       "title": "Bình Ngô",
       "setting": "Ngày 17 tháng 12, đoàn thuyền cuối cùng ngược sông về bắc.",
       "lines": [

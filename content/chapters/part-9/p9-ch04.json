@@ -1,189 +1,166 @@
 {
   "id": "p9-ch04",
   "part": 9,
-  "stage": 2,
+  "stage": 1,
   "number": 4,
-  "title": "Kiến Tạo Lũy Trường Dục (1630)",
-  "context": "Đào Duy Từ khuyên chúa Sãi thôi nộp thuế cho họ Trịnh và dâng bản vẽ: đem quân dân hai trấn đắp lũy từ chân núi Trường Dục xuống bãi cát Hạc Hải. Tháng 3 năm 1630 lũy Trường Dục được đắp, hơn một tháng thì xong (Đại Nam thực lục, Tiền biên). Toán do thám Trịnh quấy phá và Mạc Cảnh Huống có mặt là cách kể của game.",
-  "seed": 9104,
+  "title": "Kế Trả Sắc Phong (1630)",
+  "context": "Cuối năm 1629 họ Trịnh mượn sắc vua Lê phong chúa Sãi làm Tiết chế và đòi ra Đông Đô. Đào Duy Từ khuyên tạm nhận, rồi bày kế đúc mâm đồng hai đáy giấu sắc bên trong, sai Văn Khuông đem dâng Trịnh Tráng. Văn Khuông ứng đối trôi chảy, dâng mâm rồi ngay hôm ấy lẻn ra khỏi thành, theo đường biển về; người Trịnh tách mâm thấy sắc và tờ thiếp bốn câu, Phùng Khắc Khoan đọc ra nghĩa \"ta chẳng nhận sắc\" (Đại Nam thực lục, Tiền biên). Toán tùy tùng, cuộc đuổi bắt và bản đồ bố phòng là hư cấu.",
+  "seed": 9103,
   "map": {
     "legend": {
       ".": "plain",
       "f": "forest",
-      "h": "hill",
-      "M": "mountain",
-      "s": "swamp",
-      "v": "village"
+      "W": "citadel-wall",
+      "P": "palace",
+      "G": "gate",
+      "v": "village",
+      "w": "shallow-water",
+      "R": "river"
     },
     "rows": [
-      "hhMM.....f......f..MMM",
-      "hMM..f.......f.....hMM",
-      "M.....................",
-      "..f....f......f....f..",
-      "......................",
-      "....f......ss....f....",
-      "..........ssss........",
-      "..f...f..........f..f.",
-      "........f....f........",
-      "ff..v.............v.ff"
+      "WWWWWWW.....f....wwRRR",
+      "WPPPPPW...v......wwRRR",
+      "WPPPPPW.....f...wwwRRR",
+      "WPPPPPG.....v...wwRRRR",
+      "WPPPPPW..f.......wRRRR",
+      "WWWWWWW.......f..wwRRR",
+      "..f......v.......wwRRR",
+      "....f........f...wwRRR",
+      ".......f..........wRRR",
+      "..v.......f.......wRRR"
     ]
   },
   "areas": {
-    "s1": {
-      "tiles": [
-        [
-          2,
-          4
-        ]
-      ]
-    },
-    "s2": {
-      "tiles": [
-        [
-          6,
-          4
-        ]
-      ]
-    },
-    "s3": {
-      "tiles": [
-        [
-          10,
-          4
-        ]
-      ]
-    },
-    "s4": {
-      "tiles": [
-        [
-          14,
-          4
-        ]
-      ]
-    },
-    "s5": {
-      "tiles": [
-        [
-          18,
-          4
-        ]
-      ]
-    },
-    "luy": {
+    "ben": {
       "rect": [
-        0,
-        4,
-        21,
+        17,
+        6,
+        18,
+        9
+      ]
+    },
+    "phu": {
+      "rect": [
+        1,
+        1,
+        5,
         4
+      ]
+    },
+    "gac-tuan-1": {
+      "rect": [
+        8,
+        0,
+        13,
+        4
+      ]
+    },
+    "gac-tuan-2": {
+      "rect": [
+        7,
+        5,
+        12,
+        9
+      ]
+    },
+    "gac-tuan-3": {
+      "rect": [
+        13,
+        3,
+        16,
+        8
       ]
     }
   },
   "turnLimit": 10,
-  "startingSupply": 50,
-  "startingMorale": 60,
+  "startingSupply": 40,
+  "startingMorale": 55,
   "player": [
     {
-      "id": "dao-duy-tu",
-      "unitId": "dao-duy-tu",
-      "at": [
-        10,
-        8
-      ]
-    },
-    {
-      "id": "nguyen-huu-dat",
-      "unitId": "nguyen-huu-dat",
-      "at": [
-        11,
-        8
-      ]
-    },
-    {
-      "id": "mac-canh-huong",
-      "unitId": "mac-canh-huong",
-      "at": [
-        9,
-        7
-      ]
-    },
-    {
-      "id": "phu-1",
-      "unitId": "dan-phu-dap-luy",
+      "id": "van-khuong",
+      "unitId": "van-khuong",
       "at": [
         4,
-        8
+        3
       ]
     },
     {
-      "id": "phu-2",
-      "unitId": "dan-phu-dap-luy",
-      "at": [
-        10,
-        9
-      ]
-    },
-    {
-      "id": "phu-3",
-      "unitId": "dan-phu-dap-luy",
-      "at": [
-        17,
-        8
-      ]
-    },
-    {
-      "id": "bb-1",
+      "id": "tuy-1",
       "unitId": "bo-binh-dang-trong",
       "at": [
-        6,
-        7
+        5,
+        2
       ]
     },
     {
-      "id": "bb-2",
+      "id": "tuy-2",
       "unitId": "bo-binh-dang-trong",
       "at": [
-        14,
-        7
+        5,
+        4
       ]
     },
     {
-      "id": "hm-1",
-      "unitId": "hoa-mai-dang-trong",
+      "id": "tuy-3",
+      "unitId": "cung-thu-dang-trong",
       "at": [
-        12,
-        8
+        3,
+        2
       ]
     }
   ],
   "enemies": [
     {
-      "id": "tham-1",
-      "unitId": "do-tham-trinh",
+      "id": "cam-1",
+      "unitId": "cam-binh-trinh",
       "at": [
-        3,
-        0
+        2,
+        1
       ],
-      "behavior": "charge",
+      "behavior": "hold",
       "tag": "trinh"
     },
     {
-      "id": "tham-2",
-      "unitId": "do-tham-trinh",
+      "id": "cam-2",
+      "unitId": "cam-binh-trinh",
       "at": [
-        17,
-        0
+        2,
+        4
       ],
-      "behavior": "charge",
+      "behavior": "hold",
       "tag": "trinh"
     },
     {
-      "id": "tham-3",
-      "unitId": "do-tham-trinh",
+      "id": "tuan-1",
+      "unitId": "tuan-trinh",
       "at": [
         10,
-        0
+        2
       ],
-      "behavior": "charge",
+      "behavior": "guard-area",
+      "guardArea": "gac-tuan-1",
+      "tag": "trinh"
+    },
+    {
+      "id": "tuan-2",
+      "unitId": "tuan-trinh",
+      "at": [
+        9,
+        7
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-tuan-2",
+      "tag": "trinh"
+    },
+    {
+      "id": "tuan-3",
+      "unitId": "tuan-trinh",
+      "at": [
+        15,
+        5
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-tuan-3",
       "tag": "trinh"
     }
   ],
@@ -192,21 +169,21 @@
       "turn": 3,
       "units": [
         {
-          "id": "tham-4",
-          "unitId": "do-tham-trinh",
+          "id": "duoi-1",
+          "unitId": "ky-trinh",
           "at": [
-            5,
-            0
+            6,
+            3
           ],
           "behavior": "charge",
           "tag": "trinh"
         },
         {
-          "id": "tham-5",
-          "unitId": "linh-trinh",
+          "id": "duoi-2",
+          "unitId": "cam-binh-trinh",
           "at": [
-            15,
-            0
+            5,
+            3
           ],
           "behavior": "charge",
           "tag": "trinh"
@@ -217,30 +194,30 @@
       "turn": 5,
       "units": [
         {
-          "id": "tham-6",
+          "id": "duoi-3",
           "unitId": "ky-trinh",
           "at": [
-            4,
-            2
+            6,
+            3
           ],
           "behavior": "charge",
           "tag": "trinh"
         },
         {
-          "id": "tham-7",
+          "id": "duoi-4",
           "unitId": "ky-trinh",
           "at": [
-            18,
-            2
+            7,
+            0
           ],
           "behavior": "charge",
           "tag": "trinh"
         },
         {
-          "id": "tham-8",
-          "unitId": "linh-trinh",
+          "id": "duoi-5",
+          "unitId": "thuyen-trinh",
           "at": [
-            10,
+            20,
             0
           ],
           "behavior": "charge",
@@ -251,144 +228,56 @@
   ],
   "events": [
     {
-      "id": "luy-1",
+      "id": "mam",
       "trigger": {
-        "reached": "s1"
+        "turn": 3,
+        "phase": "enemy"
       },
       "effects": [
         {
-          "type": "set-tiles",
-          "area": "s1",
-          "terrain": "rampart"
+          "type": "scene",
+          "id": "p9-ch04-mam"
         },
         {
-          "type": "counter",
-          "name": "luy",
-          "add": 1
-        },
-        {
-          "type": "notice",
-          "text": "Đắp xong đoạn lũy thứ 1."
-        }
-      ]
-    },
-    {
-      "id": "luy-2",
-      "trigger": {
-        "reached": "s2"
-      },
-      "effects": [
-        {
-          "type": "set-tiles",
-          "area": "s2",
-          "terrain": "rampart"
-        },
-        {
-          "type": "counter",
-          "name": "luy",
-          "add": 1
-        },
-        {
-          "type": "notice",
-          "text": "Đắp xong đoạn lũy thứ 2."
-        }
-      ]
-    },
-    {
-      "id": "luy-3",
-      "trigger": {
-        "reached": "s3"
-      },
-      "effects": [
-        {
-          "type": "set-tiles",
-          "area": "s3",
-          "terrain": "rampart"
-        },
-        {
-          "type": "counter",
-          "name": "luy",
-          "add": 1
-        },
-        {
-          "type": "notice",
-          "text": "Đắp xong đoạn lũy thứ 3."
-        }
-      ]
-    },
-    {
-      "id": "luy-4",
-      "trigger": {
-        "reached": "s4"
-      },
-      "effects": [
-        {
-          "type": "set-tiles",
-          "area": "s4",
-          "terrain": "rampart"
-        },
-        {
-          "type": "counter",
-          "name": "luy",
-          "add": 1
-        },
-        {
-          "type": "notice",
-          "text": "Đắp xong đoạn lũy thứ 4."
-        }
-      ]
-    },
-    {
-      "id": "luy-5",
-      "trigger": {
-        "reached": "s5"
-      },
-      "effects": [
-        {
-          "type": "set-tiles",
-          "area": "s5",
-          "terrain": "rampart"
-        },
-        {
-          "type": "counter",
-          "name": "luy",
-          "add": 1
-        },
-        {
-          "type": "notice",
-          "text": "Đắp xong đoạn lũy thứ 5."
+          "type": "set-behavior",
+          "units": [
+            "cam-1",
+            "cam-2"
+          ],
+          "behavior": "charge"
         }
       ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "ban-do",
+      "tag": "ban-do",
+      "name": "Bản đồ bố phòng",
+      "at": [
+        2,
+        9
+      ]
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
-      "text": "Đắp đủ 5 đoạn lũy (đưa người tới 5 mốc trên hàng giữa)",
+      "text": "Đưa Văn Khuông ra bến phía đông trước khi bị bắt",
       "condition": {
-        "type": "counter-at-least",
-        "counter": "luy",
-        "value": 5
+        "type": "reach-tile",
+        "unitId": "van-khuong",
+        "area": "ben"
       }
     },
     "secondary": [
       {
-        "id": "nhanh",
-        "text": "Đắp xong trước lượt 8",
+        "id": "ban-do",
+        "text": "Lấy bản đồ bố phòng ở làng phía nam",
         "condition": {
-          "type": "all",
-          "of": [
-            {
-              "type": "counter-at-least",
-              "counter": "luy",
-              "value": 5
-            },
-            {
-              "type": "turns-at-most",
-              "value": 7
-            }
-          ]
+          "type": "collect",
+          "itemTag": "ban-do",
+          "count": 1
         },
         "reward": {
           "materials": 2
@@ -397,15 +286,21 @@
     ],
     "character": [
       {
-        "id": "huong",
-        "text": "Mạc Cảnh Huống hạ ít nhất 2 do thám",
+        "id": "nhanh",
+        "text": "Văn Khuông tới bến trong 6 lượt",
         "condition": {
-          "type": "feat-at-least",
-          "feat": "kill",
-          "units": [
-            "mac-canh-huong"
-          ],
-          "value": 2
+          "type": "all",
+          "of": [
+            {
+              "type": "reach-tile",
+              "unitId": "van-khuong",
+              "area": "ben"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 6
+            }
+          ]
         },
         "reward": {
           "materials": 1
@@ -415,30 +310,28 @@
     "mastery": [
       {
         "id": "ven-toan",
-        "text": "Không ai gục, kể cả dân phu",
+        "text": "Không ai gục",
         "condition": {
           "type": "no-unit-lost"
         },
         "reward": {
           "items": {
-            "an-trien": 1
+            "chien-ma-lenh": 1
           }
         }
       }
     ]
   },
   "hints": [
-    "Năm mốc lũy nằm trên hàng giữa bàn cờ. Ai trong quân ta tới mốc thì đoạn lũy ấy đắp xong, thành ô lũy.",
-    "Do thám Trịnh từ phía bắc xuống quấy phá, lượt 5 có kỵ binh. Đào Duy Từ gục là thua."
+    "Lượt 3 người Trịnh mở mâm ra: cấm binh trong phủ và kỵ binh đuổi theo. Đi trước khi bị đuổi kịp.",
+    "Lính tuần chỉ đuổi khi bị chạm vùng canh. Văn Khuông gục là thua."
   ],
   "rewards": {
     "materials": 2
   },
   "deployment": {
     "forced": [
-      "dao-duy-tu",
-      "nguyen-huu-dat",
-      "mac-canh-huong"
+      "van-khuong"
     ]
   },
   "dialogues": {

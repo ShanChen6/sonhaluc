@@ -41,7 +41,7 @@ export const unitDefSchema = z
     /** Cùng một nhân vật lịch sử ở phần khác (id UnitDef gốc), để tính Di sản nhân vật. */
     legacyOf: z.string().optional(),
     /** Các chương nhân vật có mặt ở phe ta (đổi quân ở màn chuẩn bị chỉ đưa ra được trong các chương này). */
-    chapters: z.array(z.string().regex(/^p([1-9]|10)-ch(0[1-9]|1[0-5])$/)).optional(),
+    chapters: z.array(z.string().regex(/^p([1-9]|10)-ch(0[1-9]|1[0-9]|20)$/)).optional(),
     stats,
     growthRates: stats.optional(),
   })
@@ -114,6 +114,7 @@ const trigger = z.union([
   z.object({ turn: z.number().int().positive(), phase: faction.optional(), every: z.number().int().positive().optional() }).strict(),
   z.object({ defeated: z.string() }).strict(),
   z.object({ reached: z.string(), unitId: z.string().optional() }).strict(),
+  z.object({ held: z.string(), unitId: z.string(), turns: z.number().int().positive() }).strict(),
   z.object({ counter: z.string(), atLeast: z.number().int() }).strict(),
 ]);
 
@@ -140,10 +141,10 @@ const tide = z.enum(["high", "low"]);
 
 export const chapterSchema = z
   .object({
-    id: z.string().regex(/^p([1-9]|10)-ch(0[1-9]|1[0-5])$/),
+    id: z.string().regex(/^p([1-9]|10)-ch(0[1-9]|1[0-9]|20)$/),
     part: z.number().int().min(1).max(10),
     stage: z.union([z.literal(1), z.literal(2), z.literal(3)]),
-    number: z.number().int().min(1).max(15),
+    number: z.number().int().min(1).max(20),
     /** Ngoại truyện: chơi sau chương cuối, không tính vào Ấn Biên niên. */
     side: z.boolean().optional(),
     title: z.string().min(1),
@@ -262,7 +263,7 @@ export const supportFileSchema = z
               z
                 .object({
                   rank: z.enum(["C", "B", "A"]),
-                  chapterRange: z.tuple([z.number().int().min(1).max(15), z.number().int().min(1).max(15)]),
+                  chapterRange: z.tuple([z.number().int().min(1).max(20), z.number().int().min(1).max(20)]),
                   title: z.string(),
                   setting: z.string().min(1),
                   lines: z.array(dialogueLine).min(1),

@@ -616,6 +616,7 @@ function triggerReady(s: BattleState, ev: ScriptEvent, turnStart: Side | null): 
     return u && (u.hp <= 0 || u.gone || u.surrendered) ? ev.id : null;
   }
   if ("reached" in t) return s.reached.includes(`${t.unitId ?? "*"}@${t.reached}`) ? ev.id : null;
+  if ("held" in t) return (s.holdStreak[`${t.unitId}@${t.held}`] ?? 0) >= t.turns ? ev.id : null;
   return (s.counters[t.counter] ?? 0) >= t.atLeast ? ev.id : null;
 }
 

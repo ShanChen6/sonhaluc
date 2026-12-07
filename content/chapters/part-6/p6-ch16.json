@@ -1,0 +1,368 @@
+{
+  "id": "p6-ch16",
+  "part": 6,
+  "stage": 3,
+  "number": 16,
+  "side": true,
+  "title": "Ngoại Truyện: Huyền Trân Công Chúa (1307)",
+  "context": "Năm 1306 công chúa Huyền Trân được gả cho chúa Chiêm Chế Mân; năm 1307 Chế Mân mất. Theo tục Chiêm, hoàng hậu phải lên giàn thiêu chết theo; vua sai Trần Khắc Chung, An phủ Đặng Văn sang, mượn cớ ra bờ biển chiêu hồn rồi dùng thuyền nhẹ đưa công chúa về (Toàn thư). Trận đánh ở bờ biển và tấm bản đồ là hư cấu; GDD đặt trận ở Đồ Bàn, Toàn thư chép là bờ biển.",
+  "seed": 6115,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "h": "hill",
+      "f": "forest",
+      "v": "village",
+      "=": "road",
+      "K": "fort",
+      "w": "shallow-water",
+      "R": "river"
+    },
+    "rows": [
+      "ff..h.....f.....h..www",
+      "f...v..........f...wRR",
+      "..f.....=====.....wwRR",
+      "........=...=.....wRRR",
+      "..h..v..=.K.=....wwRRR",
+      "........=...=.....wRRR",
+      "..f.....=====.....wwRR",
+      "f...v..........f...wRR",
+      "ff..h.....f.....h..wRR",
+      "fff.....h.......f..www"
+    ]
+  },
+  "areas": {
+    "thuyen": {
+      "rect": [
+        17,
+        3,
+        19,
+        6
+      ]
+    }
+  },
+  "turnLimit": 10,
+  "startingSupply": 50,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "huyen-tran",
+      "unitId": "huyen-tran",
+      "at": [
+        10,
+        4
+      ]
+    },
+    {
+      "id": "tran-khac-chung",
+      "unitId": "tran-khac-chung",
+      "at": [
+        12,
+        4
+      ]
+    },
+    {
+      "id": "dang-van",
+      "unitId": "dang-van",
+      "at": [
+        13,
+        5
+      ]
+    },
+    {
+      "id": "cq-1",
+      "unitId": "cam-quan-tran",
+      "at": [
+        13,
+        3
+      ]
+    },
+    {
+      "id": "cung-1",
+      "unitId": "cung-thu-tran",
+      "at": [
+        14,
+        4
+      ]
+    },
+    {
+      "id": "thuy-1",
+      "unitId": "thuy-quan-tran",
+      "at": [
+        20,
+        4
+      ]
+    },
+    {
+      "id": "thuy-2",
+      "unitId": "thuy-quan-tran",
+      "at": [
+        20,
+        5
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "ve-1",
+      "unitId": "ve-binh-chiem",
+      "at": [
+        9,
+        2
+      ],
+      "behavior": "hold",
+      "tag": "ve"
+    },
+    {
+      "id": "ve-2",
+      "unitId": "ve-binh-chiem",
+      "at": [
+        11,
+        6
+      ],
+      "behavior": "hold",
+      "tag": "ve"
+    },
+    {
+      "id": "ve-3",
+      "unitId": "ve-binh-chiem",
+      "at": [
+        8,
+        4
+      ],
+      "behavior": "hold",
+      "tag": "ve"
+    },
+    {
+      "id": "ve-4",
+      "unitId": "ve-binh-chiem",
+      "at": [
+        6,
+        6
+      ],
+      "behavior": "hold",
+      "tag": "ve"
+    },
+    {
+      "id": "cc-1",
+      "unitId": "cung-chiem-p5",
+      "at": [
+        5,
+        3
+      ],
+      "behavior": "hold",
+      "tag": "ve"
+    },
+    {
+      "id": "lc-1",
+      "unitId": "linh-chiem",
+      "at": [
+        3,
+        5
+      ],
+      "behavior": "hold",
+      "tag": "ve"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 4,
+      "units": [
+        {
+          "id": "lc-2",
+          "unitId": "linh-chiem",
+          "at": [
+            0,
+            2
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "lc-3",
+          "unitId": "linh-chiem",
+          "at": [
+            0,
+            7
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "tc-1",
+          "unitId": "thuyen-chiem-p5",
+          "at": [
+            21,
+            0
+          ],
+          "behavior": "charge"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "units": [
+        {
+          "id": "lc-4",
+          "unitId": "linh-chiem",
+          "at": [
+            0,
+            4
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "cc-2",
+          "unitId": "cung-chiem-p5",
+          "at": [
+            0,
+            5
+          ],
+          "behavior": "in-range"
+        },
+        {
+          "id": "tc-2",
+          "unitId": "thuyen-chiem-p5",
+          "at": [
+            21,
+            9
+          ],
+          "behavior": "charge"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "lo",
+      "trigger": {
+        "turn": 3,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p6-ch16-lo"
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "ve-1",
+            "ve-2",
+            "ve-3",
+            "ve-4",
+            "cc-1",
+            "lc-1"
+          ],
+          "behavior": "charge"
+        }
+      ]
+    },
+    {
+      "id": "ra-khoi",
+      "trigger": {
+        "reached": "thuyen",
+        "unitId": "huyen-tran"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p6-ch16-ra-khoi"
+        }
+      ]
+    }
+  ],
+  "vision": 5,
+  "items": [
+    {
+      "id": "ban-do",
+      "tag": "ban-do",
+      "name": "Bản Đồ Châu Ô – Châu Lý (hư cấu)",
+      "at": [
+        4,
+        7
+      ]
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Đưa công chúa Huyền Trân xuống thuyền nhẹ ở mép biển phía đông",
+      "condition": {
+        "type": "reach-tile",
+        "unitId": "huyen-tran",
+        "area": "thuyen"
+      }
+    },
+    "secondary": [
+      {
+        "id": "ban-do",
+        "text": "Lấy Bản Đồ Châu Ô – Châu Lý (hư cấu)",
+        "condition": {
+          "type": "collect",
+          "itemTag": "ban-do",
+          "count": 1
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "dang-van",
+        "text": "Đặng Văn hạ ít nhất 2 địch",
+        "condition": {
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "dang-van"
+          ],
+          "value": 2
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "nhanh",
+        "text": "Không ai gục, xong trong 7 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 7
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "thien-menh-an": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Lễ chiêu hồn ở đàn giữa bãi. Lượt 3 vệ binh Chiêm biết là bị lừa và đuổi theo.",
+    "Thuyền nhẹ chờ ở mép biển phía đông. Công chúa hoặc Trần Khắc Chung gục là thua."
+  ],
+  "rewards": {
+    "materials": 3
+  },
+  "deployment": {
+    "forced": [
+      "huyen-tran",
+      "tran-khac-chung",
+      "dang-van"
+    ]
+  },
+  "dialogues": {
+    "pre": "p6-ch16-pre",
+    "post": "p6-ch16-post"
+  }
+}

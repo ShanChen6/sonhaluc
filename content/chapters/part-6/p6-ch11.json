@@ -1,246 +1,253 @@
 {
   "id": "p6-ch11",
   "part": 6,
-  "stage": 2,
+  "stage": 3,
   "number": 11,
-  "title": "Phục Kích Vân Đồn (1287)",
-  "context": "Cuối năm 1287 thủy quân Nguyên vượt biển sang. Phó tướng Trần Khánh Dư giữ Vân Đồn đánh không được, xin khất vài ngày lập công; ông đoán thuyền lương theo sau, đón đánh, bắt được rất nhiều quân lương, khí giới của Trương Văn Hổ (Toàn thư). Đảo đá, lau sậy và hỏa công là chi tiết của game.",
-  "seed": 6111,
+  "title": "Trận Tây Kết: Chém Toa Đô (1285)",
+  "context": "Tháng 5 năm 1285 quân ta đánh bại giặc ở Tây Kết, chém đầu Nguyên soái Toa Đô; nửa đêm Ô Mã Nhi trốn qua cửa sông, chỉ còn một chiếc thuyền vượt biển thoát (Toàn thư). Toàn thư chép trận tháng 4 ở bến Tây Kết có Chiêu Thành Vương, Hoài Văn hầu Quốc Toản, tướng quân Nguyễn Khoái; Hưng Đạo, Quang Khải, Nhật Duật, Phạm Ngũ Lão có mặt là suy diễn. Toàn thư chép Dã Tượng có dự công dẹp Toa Đô. Ba cửa lạch là chi tiết của game.",
+  "seed": 6110,
   "map": {
     "legend": {
+      ".": "plain",
+      "h": "hill",
+      "f": "forest",
+      "v": "village",
       "R": "river",
-      "M": "mountain",
-      "r": "reeds"
+      "w": "shallow-water",
+      "s": "swamp",
+      "=": "bridge"
     },
     "rows": [
-      "RRRRRRRRRRRRRRRRRRRRRR",
-      "RRRMMrRRRRRRRMMMrRRRRR",
-      "RRrMMRRRRRRRRrMMRRRRRR",
-      "RRRRRRRRRMMrRRRRRRRRRR",
-      "RRRRRRRRrMMRRRRRRRRRRR",
-      "RRRRRRRRRRRRRRRRRMMRRR",
-      "RRRRRMMrRRRRRRRRrMMRRR",
-      "RRRRrMMRRRRRRRRRRRRRRR",
-      "RRRRRRRRRRRMMMrRRRRRRR",
-      "RRRRRRRRRRRRRRRRRRRRRR"
+      "ff..h.....RR....www..R",
+      "f....f....RR.........R",
+      "..h.......RR..s.www..R",
+      "..........==....www..R",
+      ".....v....RR.........R",
+      "..f.......RR..s......R",
+      "..........==....www..R",
+      ".h........RR....www..R",
+      "f....f....RR.........R",
+      "ff..h.....RR....www..R"
     ]
   },
   "areas": {
-    "cang": {
+    "bien": {
       "rect": [
+        19,
         0,
-        0,
-        0,
+        20,
         9
+      ]
+    },
+    "khoi": {
+      "tiles": [
+        [
+          21,
+          0
+        ]
       ]
     }
   },
   "turnLimit": 12,
   "startingSupply": 60,
-  "startingMorale": 55,
+  "startingMorale": 60,
   "player": [
     {
-      "id": "tran-khanh-du",
-      "unitId": "tran-khanh-du",
+      "id": "tran-hung-dao",
+      "unitId": "tran-hung-dao",
       "at": [
-        8,
+        2,
         4
       ]
     },
     {
-      "id": "thuy-1",
-      "unitId": "thuy-quan-tran",
+      "id": "da-tuong",
+      "unitId": "da-tuong",
       "at": [
-        2,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "tran-quoc-toan",
+      "unitId": "tran-quoc-toan",
+      "at": [
+        1,
         2
       ]
     },
     {
-      "id": "thuy-2",
-      "unitId": "thuy-quan-tran",
+      "id": "nguyen-khoai",
+      "unitId": "nguyen-khoai",
       "at": [
-        4,
-        7
-      ]
-    },
-    {
-      "id": "thuy-3",
-      "unitId": "thuy-quan-tran",
-      "at": [
-        13,
-        2
-      ]
-    },
-    {
-      "id": "tien-1",
-      "unitId": "thuyen-cung-tran",
-      "at": [
-        7,
-        6
-      ]
-    },
-    {
-      "id": "tien-2",
-      "unitId": "thuyen-cung-tran",
-      "at": [
-        11,
+        3,
         3
       ]
     },
     {
-      "id": "tien-3",
-      "unitId": "thuyen-cung-tran",
+      "id": "tran-quang-khai",
+      "unitId": "tran-quang-khai",
       "at": [
-        14,
+        1,
+        6
+      ]
+    },
+    {
+      "id": "tran-nhat-duat",
+      "unitId": "tran-nhat-duat",
+      "at": [
+        0,
+        4
+      ]
+    },
+    {
+      "id": "pham-ngu-lao",
+      "unitId": "pham-ngu-lao",
+      "at": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "cq-1",
+      "unitId": "cam-quan-tran",
+      "at": [
+        2,
         8
+      ]
+    },
+    {
+      "id": "cung-1",
+      "unitId": "cung-thu-tran",
+      "at": [
+        0,
+        5
       ]
     }
   ],
   "enemies": [
     {
-      "id": "luong-1",
-      "unitId": "thuyen-luong-nguyen",
+      "id": "toa-do",
+      "unitId": "toa-do",
       "at": [
-        19,
-        1
-      ],
-      "behavior": "flee",
-      "goalArea": "cang",
-      "tag": "luong"
-    },
-    {
-      "id": "luong-2",
-      "unitId": "thuyen-luong-nguyen",
-      "at": [
-        20,
-        3
-      ],
-      "behavior": "flee",
-      "goalArea": "cang",
-      "tag": "luong"
-    },
-    {
-      "id": "luong-3",
-      "unitId": "thuyen-luong-nguyen",
-      "at": [
-        21,
+        14,
         4
       ],
-      "behavior": "flee",
-      "goalArea": "cang",
-      "tag": "luong"
+      "behavior": "hold",
+      "isBoss": true,
+      "goalArea": "bien"
     },
     {
-      "id": "luong-4",
-      "unitId": "thuyen-luong-nguyen",
+      "id": "o-ma-nhi",
+      "unitId": "o-ma-nhi",
       "at": [
-        19,
+        21,
         6
       ],
-      "behavior": "flee",
-      "goalArea": "cang",
-      "tag": "luong"
+      "behavior": "hold",
+      "onZeroHp": "retreat",
+      "goalArea": "khoi"
     },
     {
-      "id": "luong-5",
-      "unitId": "thuyen-luong-nguyen",
+      "id": "ln-1",
+      "unitId": "linh-nguyen",
       "at": [
-        20,
-        7
+        9,
+        3
       ],
-      "behavior": "flee",
-      "goalArea": "cang",
-      "tag": "luong"
+      "behavior": "hold"
     },
     {
-      "id": "luong-6",
-      "unitId": "thuyen-luong-nguyen",
+      "id": "ln-2",
+      "unitId": "linh-nguyen",
       "at": [
-        21,
-        8
+        9,
+        6
       ],
-      "behavior": "flee",
-      "goalArea": "cang",
-      "tag": "luong"
+      "behavior": "hold"
     },
     {
-      "id": "luong-7",
-      "unitId": "thuyen-luong-nguyen",
+      "id": "ln-3",
+      "unitId": "linh-nguyen",
       "at": [
-        21,
-        2
-      ],
-      "behavior": "flee",
-      "goalArea": "cang",
-      "tag": "luong"
-    },
-    {
-      "id": "truong-van-ho",
-      "unitId": "truong-van-ho",
-      "at": [
-        21,
-        5
-      ],
-      "behavior": "flee",
-      "goalArea": "cang",
-      "isBoss": true,
-      "onZeroHp": "retreat"
-    },
-    {
-      "id": "ho-1",
-      "unitId": "tuan-thuyen-nguyen",
-      "at": [
-        18,
+        13,
         2
       ],
       "behavior": "charge"
     },
     {
-      "id": "ho-2",
-      "unitId": "tuan-thuyen-nguyen",
+      "id": "ln-4",
+      "unitId": "linh-nguyen",
       "at": [
-        18,
+        13,
         7
       ],
       "behavior": "charge"
     },
     {
-      "id": "ho-3",
-      "unitId": "thuyen-nguyen",
+      "id": "cn-1",
+      "unitId": "cung-nguyen",
       "at": [
-        17,
+        12,
         4
       ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "cn-2",
+      "unitId": "cung-nguyen",
+      "at": [
+        12,
+        5
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "kn-1",
+      "unitId": "ky-nguyen",
+      "at": [
+        15,
+        1
+      ],
       "behavior": "charge"
     },
     {
-      "id": "ho-4",
-      "unitId": "thuyen-nguyen",
+      "id": "kn-2",
+      "unitId": "ky-nguyen",
       "at": [
-        20,
-        0
+        15,
+        8
       ],
       "behavior": "charge"
+    },
+    {
+      "id": "pho-1",
+      "unitId": "pho-tuong-nguyen",
+      "at": [
+        14,
+        5
+      ],
+      "behavior": "hold"
     }
   ],
   "reinforcements": [
     {
-      "turn": 5,
+      "turn": 3,
       "units": [
         {
-          "id": "ho-5",
-          "unitId": "tuan-thuyen-nguyen",
+          "id": "kn-3",
+          "unitId": "ky-nguyen",
           "at": [
-            21,
+            15,
             0
           ],
           "behavior": "charge"
         },
         {
-          "id": "ho-6",
-          "unitId": "tuan-thuyen-nguyen",
+          "id": "kn-4",
+          "unitId": "ky-nguyen",
           "at": [
-            21,
+            15,
             9
           ],
           "behavior": "charge"
@@ -250,72 +257,98 @@
   ],
   "events": [
     {
-      "id": "thoat",
+      "id": "chay",
       "trigger": {
-        "counter": "escaped:luong",
-        "atLeast": 1
-      },
-      "effects": [
-        {
-          "type": "notice",
-          "text": "Một thuyền lương đã lọt vào cảng phía tây."
-        }
-      ]
-    },
-    {
-      "id": "nam",
-      "trigger": {
-        "counter": "down:luong",
-        "atLeast": 5
+        "turn": 4,
+        "phase": "enemy"
       },
       "effects": [
         {
           "type": "scene",
-          "id": "p6-ch11-nam"
+          "id": "p6-ch11-chay"
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "toa-do"
+          ],
+          "behavior": "flee",
+          "goalArea": "bien"
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "o-ma-nhi"
+          ],
+          "behavior": "flee",
+          "goalArea": "khoi"
+        }
+      ]
+    },
+    {
+      "id": "thoat",
+      "trigger": {
+        "reached": "bien",
+        "unitId": "toa-do"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Toa Đô đã chạy ra tới bờ biển. Không còn chặn được nữa."
+        }
+      ]
+    },
+    {
+      "id": "som",
+      "trigger": {
+        "defeated": "toa-do"
+      },
+      "if": {
+        "type": "not",
+        "of": {
+          "type": "turn-reached",
+          "value": 8
+        }
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "toa-do-som",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "chem",
+      "trigger": {
+        "defeated": "toa-do"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p6-ch11-chem"
         }
       ]
     }
   ],
-  "fire": {
-    "damage": 9,
-    "winds": [
-      "w",
-      "e",
-      "w",
-      "w",
-      "n",
-      "w",
-      "w",
-      "s",
-      "w",
-      "w",
-      "e",
-      "w",
-      "w",
-      "w",
-      "n",
-      "w"
-    ]
-  },
   "items": [],
   "objectives": {
     "primary": {
       "id": "main",
-      "text": "Đốt hoặc đánh chìm ít nhất 5 thuyền lương của Trương Văn Hổ",
+      "text": "Hạ Nguyên soái Toa Đô trước khi ông chạy ra bờ biển",
       "condition": {
-        "type": "counter-at-least",
-        "counter": "down:luong",
-        "value": 5
+        "type": "defeat-unit",
+        "unitId": "toa-do"
       }
     },
     "secondary": [
       {
-        "id": "ca-7",
-        "text": "Không để thuyền lương nào thoát: hạ cả 7 trước khi xong trận",
+        "id": "som",
+        "text": "Hạ Toa Đô trước lượt 8",
         "condition": {
           "type": "counter-at-least",
-          "counter": "down:luong",
-          "value": 7
+          "counter": "toa-do-som",
+          "value": 1
         },
         "reward": {
           "materials": 2
@@ -324,14 +357,11 @@
     ],
     "character": [
       {
-        "id": "khanh-du",
-        "text": "Trần Khánh Dư hạ ít nhất 2 thuyền lương",
+        "id": "tuong",
+        "text": "Dã Tượng húc lùi kỵ binh ít nhất 2 lần",
         "condition": {
-          "type": "feat-at-least",
-          "feat": "kill",
-          "units": [
-            "tran-khanh-du"
-          ],
+          "type": "counter-at-least",
+          "counter": "tuong-binh-xung-kich",
           "value": 2
         },
         "reward": {
@@ -341,39 +371,31 @@
     ],
     "mastery": [
       {
-        "id": "lua",
-        "text": "Một mũi tên lửa đốt cùng lúc từ 3 thuyền, không ai gục",
+        "id": "ven-toan",
+        "text": "Không đơn vị nào gục",
         "condition": {
-          "type": "all",
-          "of": [
-            {
-              "type": "counter-at-least",
-              "counter": "fire-max",
-              "value": 3
-            },
-            {
-              "type": "no-unit-lost"
-            }
-          ]
+          "type": "no-unit-lost"
         },
         "reward": {
           "items": {
-            "an-trien": 1
+            "binh-phu": 1
           }
         }
       }
     ]
   },
   "hints": [
-    "Thuyền lương chạy về cảng phía tây; thuyền hộ tống lao vào đánh quân ta. Bỏ qua thuyền chiến, đánh thuyền lương trước.",
-    "Trần Khánh Dư đánh từ ô lau sậy cạnh đảo thì địch không phản đòn. Thuyền cung ta dùng Hỏa công theo gió (gió phần nhiều thổi về tây)."
+    "Lượt 4 Toa Đô bỏ doanh chạy ra bãi biển qua ba khe giữa dải nước phía đông; chặn các khe ấy. Toa Đô chạm bờ biển là không bắt được nữa.",
+    "Ô Mã Nhi cũng chạy ra biển: sử chép ông thoát được. Dã Tượng húc kỵ binh lùi 1 ô."
   ],
   "rewards": {
     "materials": 2
   },
   "deployment": {
     "forced": [
-      "tran-khanh-du"
+      "tran-hung-dao",
+      "da-tuong",
+      "tran-quang-khai"
     ]
   },
   "dialogues": {

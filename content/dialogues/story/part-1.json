@@ -79,6 +79,42 @@
     },
     {
       "id": "p1-ch02-pre",
+      "title": "Rời Đường Lâm",
+      "setting": "Đầu xóm Đường Lâm, sáng sớm. Mấy người làng gánh gồng theo sau Ngô Quyền.",
+      "lines": [
+        {
+          "speaker": "Ngô Quyền",
+          "text": "Dương công gọi vào Ái Châu. Ai muốn theo thì theo, đường rừng xa, đừng tụt lại."
+        },
+        {
+          "speaker": "Hương binh",
+          "text": "Rừng giữa có hổ, bãi lầy phía đông có lợn rừng phá ruộng. Đi vòng thì lâu, đi thẳng thì phải đuổi được chúng."
+        },
+        {
+          "speaker": "Ngô Quyền",
+          "text": "Người đi trước, thú đi sau. Đừng chọc vào ổ của chúng nếu không cần.",
+          "note": "Ngô Quyền theo Dương Đình Nghệ và được giao coi Ái Châu theo Toàn thư; chuyến đi này là hư cấu."
+        }
+      ]
+    },
+    {
+      "id": "p1-ch02-post",
+      "title": "Trại Ái Châu",
+      "setting": "Cổng trại Ái Châu. Người Đường Lâm đặt gánh xuống.",
+      "lines": [
+        {
+          "speaker": "Hương binh",
+          "text": "Tới rồi. Chân ai cũng rớm máu, nhưng không ai bị bỏ lại giữa rừng."
+        },
+        {
+          "speaker": "Ngô Quyền",
+          "text": "Từ nay đây là nhà. Nghỉ một đêm, sáng mai ra mắt Dương công.",
+          "note": "Hư cấu của game."
+        }
+      ]
+    },
+    {
+      "id": "p1-ch03-pre",
       "title": "Người Ái Châu ra đón",
       "setting": "Năm 930–931. Ngô Quyền đi về phía nam. Ở chân đèo, hai người của Dương Đình Nghệ đã chờ sẵn.",
       "lines": [
@@ -106,7 +142,7 @@
       ]
     },
     {
-      "id": "p1-ch02-ham-da",
+      "id": "p1-ch03-ham-da",
       "title": "Hầm đá của thợ săn",
       "setting": "Trong lều thợ săn ở thung lũng phía tây, một người thợ săn già đang vá lưới.",
       "lines": [
@@ -126,7 +162,7 @@
       ]
     },
     {
-      "id": "p1-ch02-post",
+      "id": "p1-ch03-post",
       "title": "Trên đỉnh đèo",
       "setting": "Qua được đèo. Phía nam là đồng bằng Ái Châu.",
       "lines": [
@@ -146,7 +182,7 @@
       ]
     },
     {
-      "id": "p1-ch03-pre",
+      "id": "p1-ch04-pre",
       "title": "Trước thành Đại La, năm 931",
       "setting": "Năm 931. Dương Đình Nghệ đem quân vây Đại La, nơi thứ sử Nam Hán Lý Tiến đang giữ.",
       "lines": [
@@ -171,7 +207,7 @@
       ]
     },
     {
-      "id": "p1-ch03-cong",
+      "id": "p1-ch04-cong",
       "title": "Cổng tây mở",
       "setting": "Hai tháp nỏ đã đổ. Cổng tây bật then.",
       "lines": [
@@ -186,7 +222,7 @@
       ]
     },
     {
-      "id": "p1-ch03-cong-ngam",
+      "id": "p1-ch04-cong-ngam",
       "title": "Cống ngầm dưới tường nam",
       "setting": "Ở xóm chài ven sông, một người đàn bà chèo đò chỉ về phía tường nam.",
       "lines": [
@@ -202,7 +238,7 @@
       ]
     },
     {
-      "id": "p1-ch03-post",
+      "id": "p1-ch04-post",
       "title": "Trần Bảo ngã ngựa",
       "setting": "Trần Bảo đã chết. Đại La về tay họ Dương.",
       "lines": [
@@ -222,7 +258,7 @@
       ]
     },
     {
-      "id": "p1-ch04-pre",
+      "id": "p1-ch05-pre",
       "title": "Ái Châu",
       "setting": "Những năm sau 931. Dương Đình Nghệ gả con gái cho Ngô Quyền và giao ông giữ Ái Châu.",
       "lines": [
@@ -248,7 +284,7 @@
       ]
     },
     {
-      "id": "p1-ch04-tu-truong-1",
+      "id": "p1-ch05-tu-truong-1",
       "title": "Bản phía tây bắc",
       "setting": "Ngô Quyền đứng trước tù trưởng bản tây bắc.",
       "lines": [
@@ -267,7 +303,7 @@
       ]
     },
     {
-      "id": "p1-ch04-tu-truong-2",
+      "id": "p1-ch05-tu-truong-2",
       "title": "Bản phía đông bắc",
       "setting": "Ngô Quyền đứng trước tù trưởng bản đông bắc.",
       "lines": [
@@ -286,7 +322,7 @@
       ]
     },
     {
-      "id": "p1-ch04-tu-truong-3",
+      "id": "p1-ch05-tu-truong-3",
       "title": "Bản phía đông nam",
       "setting": "Ngô Quyền đứng trước tù trưởng bản đông nam.",
       "lines": [
@@ -305,7 +341,7 @@
       ]
     },
     {
-      "id": "p1-ch04-post",
+      "id": "p1-ch05-post",
       "title": "Ba bản một lòng",
       "setting": "Ba bản đã theo, toán cướp tan.",
       "lines": [
@@ -320,7 +356,7 @@
       ]
     },
     {
-      "id": "p1-ch05-pre",
+      "id": "p1-ch06-pre",
       "title": "Tin dữ từ Đại La",
       "setting": "Năm 937. Tin từ Đại La: nha tướng Kiều Công Tiễn đã giết Dương Đình Nghệ.",
       "lines": [
@@ -345,7 +381,7 @@
       ]
     },
     {
-      "id": "p1-ch05-thang-day",
+      "id": "p1-ch06-thang-day",
       "title": "Thang dây ở tường bắc",
       "setting": "Phố quán ngoài cửa bắc. Chủ quán, người từng theo Dương Đình Nghệ, nhận ra Ngô Quyền.",
       "lines": [
@@ -361,7 +397,7 @@
       ]
     },
     {
-      "id": "p1-ch05-post",
+      "id": "p1-ch06-post",
       "title": "Lá thư gửi Nam Hán",
       "setting": "Về tới Ái Châu. Lá thư được mở ra dưới đèn.",
       "lines": [
@@ -380,7 +416,7 @@
       ]
     },
     {
-      "id": "p1-ch06-pre",
+      "id": "p1-ch07-pre",
       "title": "Trước thành Đại La, năm 938",
       "setting": "Cuối năm 938. Kiều Công Tiễn cố thủ trong thành Đại La, chờ viện binh Nam Hán.",
       "lines": [
@@ -409,7 +445,7 @@
       ]
     },
     {
-      "id": "p1-ch06-tat-to",
+      "id": "p1-ch07-tat-to",
       "title": "Người trong ngục",
       "setting": "Cửa ngục vỡ. Một người đàn ông đen sạm bước ra.",
       "lines": [
@@ -433,7 +469,7 @@
       ]
     },
     {
-      "id": "p1-ch06-post",
+      "id": "p1-ch07-post",
       "title": "Lời chưa nói hết",
       "setting": "Kiều Công Tiễn đã bị giết. Đêm ấy, trên lũy thành Đại La.",
       "lines": [
@@ -465,7 +501,7 @@
       ]
     },
     {
-      "id": "p1-ch07-pre",
+      "id": "p1-ch08-pre",
       "title": "Đêm cắm cọc",
       "setting": "Đêm trước trận Bạch Đằng. Cửa sông tối, chỉ có tiếng nước.",
       "lines": [
@@ -498,7 +534,7 @@
       ]
     },
     {
-      "id": "p1-ch07-cat-ngam",
+      "id": "p1-ch08-cat-ngam",
       "title": "Dải cát ngầm",
       "setting": "Xóm chài ở cửa biển. Một ngư dân đang buộc thuyền, nhìn mực nước.",
       "lines": [
@@ -514,7 +550,7 @@
       ]
     },
     {
-      "id": "p1-ch07-post",
+      "id": "p1-ch08-post",
       "title": "Trời sáng ở cửa sông",
       "setting": "Trời hửng sáng. Nước bắt đầu lên, cọc chìm dần.",
       "lines": [
@@ -537,7 +573,7 @@
       ]
     },
     {
-      "id": "p1-ch08-pre",
+      "id": "p1-ch09-pre",
       "title": "Cọc dưới sông Bạch Đằng",
       "setting": "Cuối năm 938. Kiều Công Tiễn đã bị giết ở Đại La; thuyền Nam Hán do Lưu Hoằng Tháo cầm đầu đang theo sông Bạch Đằng vào.",
       "lines": [
@@ -570,7 +606,7 @@
       ]
     },
     {
-      "id": "p1-ch08-vong-gac",
+      "id": "p1-ch09-vong-gac",
       "title": "Chòi canh núi đền",
       "setting": "Trên chòi canh ở núi bờ nam, nhìn xuống cả khúc sông và cửa biển.",
       "lines": [
@@ -586,7 +622,7 @@
       ]
     },
     {
-      "id": "p1-ch08-post",
+      "id": "p1-ch09-post",
       "title": "Nước rút",
       "setting": "Triều đã rút hẳn. Thuyền lớn của Nam Hán mắc trên bãi cọc, nhiều chiếc lật úp.",
       "lines": [
@@ -614,7 +650,7 @@
       ]
     },
     {
-      "id": "p1-ch09-pre",
+      "id": "p1-ch10-pre",
       "title": "Mùa xuân ở Loa Thành",
       "setting": "Mùa xuân năm 939. Ngô Quyền xưng vương, đóng đô ở Loa Thành.",
       "lines": [
@@ -648,7 +684,7 @@
       ]
     },
     {
-      "id": "p1-ch09-gieng-ngoc",
+      "id": "p1-ch10-gieng-ngoc",
       "title": "Giếng cổ trong thành",
       "setting": "Bên giếng cổ trong vòng thành giữa. Một cụ già giữ giếng đang múc nước.",
       "lines": [
@@ -664,7 +700,7 @@
       ]
     },
     {
-      "id": "p1-ch09-post",
+      "id": "p1-ch10-post",
       "title": "Đêm đầu ở Cổ Loa",
       "setting": "Lễ xong. Đêm đầu tiên Ngô Vương ngủ ở Cổ Loa.",
       "lines": [
@@ -680,7 +716,7 @@
       ]
     },
     {
-      "id": "p1-ch10-pre",
+      "id": "p1-ch11-pre",
       "title": "Khói ở biên viễn",
       "setting": "Những năm Ngô Vương trị nước (939–944). Tin báo một thủ lĩnh ở miền núi biên viễn nổi lên, cướp các kho lương.",
       "lines": [
@@ -704,7 +740,7 @@
       ]
     },
     {
-      "id": "p1-ch10-ban-thuong",
+      "id": "p1-ch11-ban-thuong",
       "title": "Người Bản Thượng",
       "setting": "Bản Thượng trên sườn đồi phía đông bắc. Già bản ra đón quân Ngô Vương.",
       "lines": [
@@ -720,7 +756,7 @@
       ]
     },
     {
-      "id": "p1-ch10-post",
+      "id": "p1-ch11-post",
       "title": "Lời gửi gắm, năm 944",
       "setting": "Năm 944. Ngô Vương bệnh nặng ở Cổ Loa, gọi Dương Tam Kha vào.",
       "lines": [

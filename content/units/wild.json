@@ -196,6 +196,29 @@
         "lck": 2,
         "mov": 5
       }
+    },
+    {
+      "id": "trau-nha",
+      "name": "Trâu nhà",
+      "label": "Trâu",
+      "part": 2,
+      "isHistorical": false,
+      "archetypes": [
+        "support"
+      ],
+      "moveType": "foot",
+      "weaponId": "sung-trau",
+      "transient": true,
+      "stats": {
+        "hp": 24,
+        "atk": 3,
+        "def": 4,
+        "res": 1,
+        "dex": 3,
+        "spd": 2,
+        "lck": 3,
+        "mov": 4
+      }
     }
   ]
 }

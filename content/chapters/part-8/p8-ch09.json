@@ -3,296 +3,229 @@
   "part": 8,
   "stage": 3,
   "number": 9,
-  "title": "Ải Chi Lăng (1427)",
-  "context": "Tháng 9 năm 1427 Liễu Thăng đem hơn 10 vạn quân qua Pha Lũy. Lê Sát, Lê Nhân Chú, Lê Lãnh, Lê Liệt, Lê Thụ đem 1 vạn quân, 5 voi phục ở Chi Lăng; Lê Lựu từ Pha Lũy lui dần về Chi Lăng, giả thua; ngày 20 Liễu Thăng đuổi theo, bị chém ở núi Mã Yên; sau đó Lương Minh cũng bị chém (Toàn thư). Lê Lợi không có mặt ở trận này. Bãi lầy giữa thung là địa hình game thêm.",
-  "seed": 8109,
+  "title": "Tâm Công (1427)",
+  "context": "Năm 1427 Nguyễn Trãi viết thư dụ hàng các thành; tháng 2 ông cùng viên chỉ huy họ Tăng đã hàng tới chiêu dụ thành Tam Giang; các thành Thị Cầu, Điêu Diêu hàng; tháng 6 Lưu Thanh giữ Tam Giang hàng (Toàn thư). Ghép ba cuộc chiêu dụ vào một trận, và toán quân Minh cố đánh chặn, là cách kể của game.",
+  "seed": 8108,
   "map": {
     "legend": {
       ".": "plain",
-      "M": "mountain",
-      "h": "hill",
-      "H": "hill",
       "f": "forest",
-      "s": "swamp",
+      "h": "hill",
+      "R": "river",
+      "#": "rampart",
+      "K": "fort",
+      "G": "gate",
       "=": "road"
     },
     "rows": [
-      "MMMM..==..MMMMMMMMMMMM",
-      "MMMh..==...hMMMMMMMMMM",
-      "MMhh...==...hhMMMMMMMM",
-      "MMf.....==....fhMMMMMM",
-      "Mff......==.....ffMMMM",
-      "Mf.ssss...==.ssss.fMMM",
-      "Mf.sssss...==sssss.fMM",
-      "Mff.ssss....==ssss.ffM",
-      "MMf..........==....fMM",
-      "MMhh....hh....==..hhMM",
-      "MMMh...hHHh....==.hMMM",
-      "MMMMf..hHHh.....==fMMM"
+      "..f....h.....h....f...",
+      "f....f....hh.....f...f",
+      "..RR..............f...",
+      ".RRR..####...####.....",
+      "RRR..#KKK#..#KKK#..h..",
+      "RR...#KKK#..#KKK#.....",
+      "R.....#G#....#G#..####",
+      "..f..............#KKK#",
+      "....f....f.......#KKK#",
+      "..h........f......#G#.",
+      ".f....h.........f.....",
+      "ff.......=========..ff"
     ]
   },
-  "areas": {
-    "chi-lang": {
-      "rect": [
-        2,
-        8,
-        19,
-        11
-      ]
-    },
-    "ma-yen": {
-      "rect": [
-        8,
-        10,
-        9,
-        11
-      ]
-    },
-    "pha-luy": {
-      "rect": [
-        4,
-        0,
-        9,
-        1
-      ]
-    }
-  },
+  "areas": {},
   "turnLimit": 12,
-  "startingSupply": 55,
+  "startingSupply": 50,
   "startingMorale": 60,
   "player": [
     {
-      "id": "le-luu",
-      "unitId": "le-luu",
+      "id": "nguyen-trai",
+      "unitId": "nguyen-trai",
       "at": [
-        8,
-        4
-      ]
-    },
-    {
-      "id": "lq-1",
-      "unitId": "nghia-quan-lam-son",
-      "at": [
-        9,
-        5
-      ]
-    },
-    {
-      "id": "le-sat",
-      "unitId": "le-sat",
-      "at": [
-        3,
-        4
-      ]
-    },
-    {
-      "id": "cung-1",
-      "unitId": "cung-thu-lam-son",
-      "at": [
-        2,
-        5
-      ]
-    },
-    {
-      "id": "voi-1",
-      "unitId": "voi-lam-son",
-      "at": [
-        2,
-        6
-      ]
-    },
-    {
-      "id": "nq-1",
-      "unitId": "nghia-quan-lam-son",
-      "at": [
-        3,
-        8
-      ]
-    },
-    {
-      "id": "le-nhan-chu",
-      "unitId": "le-nhan-chu",
-      "at": [
-        18,
-        6
-      ]
-    },
-    {
-      "id": "cung-2",
-      "unitId": "cung-thu-lam-son",
-      "at": [
-        19,
-        7
-      ]
-    },
-    {
-      "id": "voi-2",
-      "unitId": "voi-lam-son",
-      "at": [
-        17,
-        4
+        11,
+        11
       ]
     },
     {
       "id": "td-1",
       "unitId": "thiet-dot-lam-son",
       "at": [
-        19,
-        8
+        10,
+        10
       ]
     },
     {
-      "id": "hoa-1",
-      "unitId": "hoa-thu-lam-son",
+      "id": "td-2",
+      "unitId": "thiet-dot-lam-son",
+      "at": [
+        12,
+        10
+      ]
+    },
+    {
+      "id": "cung-1",
+      "unitId": "cung-thu-lam-son",
       "at": [
         9,
+        11
+      ]
+    },
+    {
+      "id": "nq-1",
+      "unitId": "nghia-quan-lam-son",
+      "at": [
+        13,
+        11
+      ]
+    },
+    {
+      "id": "nq-2",
+      "unitId": "nghia-quan-lam-son",
+      "at": [
+        8,
+        10
+      ]
+    },
+    {
+      "id": "voi-1",
+      "unitId": "voi-lam-son",
+      "at": [
+        14,
         10
       ]
     }
   ],
   "enemies": [
     {
-      "id": "lieu-thang",
-      "unitId": "lieu-thang",
-      "at": [
-        6,
-        0
-      ],
-      "behavior": "hold",
-      "isBoss": true,
-      "tag": "minh"
-    },
-    {
-      "id": "cl-1",
-      "unitId": "ky-minh",
-      "at": [
-        5,
-        0
-      ],
-      "behavior": "hold",
-      "tag": "minh"
-    },
-    {
-      "id": "cl-2",
-      "unitId": "ky-minh",
+      "id": "luu-thanh",
+      "unitId": "luu-thanh",
       "at": [
         7,
-        0
+        4
       ],
       "behavior": "hold",
+      "tag": "tam-giang"
+    },
+    {
+      "id": "tam-giang-1",
+      "unitId": "linh-minh",
+      "at": [
+        6,
+        5
+      ],
+      "behavior": "hold",
+      "tag": "tam-giang"
+    },
+    {
+      "id": "tam-giang-2",
+      "unitId": "no-minh",
+      "at": [
+        8,
+        5
+      ],
+      "behavior": "hold",
+      "tag": "tam-giang"
+    },
+    {
+      "id": "duong-bao-trinh",
+      "unitId": "duong-bao-trinh",
+      "at": [
+        14,
+        4
+      ],
+      "behavior": "hold",
+      "tag": "thi-cau"
+    },
+    {
+      "id": "thi-cau-1",
+      "unitId": "linh-minh",
+      "at": [
+        13,
+        5
+      ],
+      "behavior": "hold",
+      "tag": "thi-cau"
+    },
+    {
+      "id": "thi-cau-2",
+      "unitId": "no-minh",
+      "at": [
+        15,
+        5
+      ],
+      "behavior": "hold",
+      "tag": "thi-cau"
+    },
+    {
+      "id": "truong-lan",
+      "unitId": "truong-lan",
+      "at": [
+        19,
+        7
+      ],
+      "behavior": "hold",
+      "tag": "dieu-dieu"
+    },
+    {
+      "id": "dieu-dieu-1",
+      "unitId": "linh-minh",
+      "at": [
+        20,
+        8
+      ],
+      "behavior": "hold",
+      "tag": "dieu-dieu"
+    },
+    {
+      "id": "dieu-dieu-2",
+      "unitId": "sung-minh",
+      "at": [
+        18,
+        8
+      ],
+      "behavior": "hold",
+      "tag": "dieu-dieu"
+    },
+    {
+      "id": "kr-1",
+      "unitId": "quan-minh-khong-rut",
+      "at": [
+        3,
+        1
+      ],
+      "behavior": "charge",
       "tag": "minh"
     },
     {
-      "id": "cl-3",
-      "unitId": "ky-minh",
+      "id": "kr-2",
+      "unitId": "quan-minh-khong-rut",
       "at": [
-        6,
-        1
+        16,
+        0
       ],
-      "behavior": "hold",
+      "behavior": "charge",
       "tag": "minh"
     }
   ],
   "reinforcements": [
     {
-      "turn": 2,
+      "turn": 4,
       "units": [
         {
-          "id": "cl-4",
-          "unitId": "linh-minh",
+          "id": "kr-3",
+          "unitId": "quan-minh-khong-rut",
           "at": [
-            6,
-            0
+            0,
+            8
           ],
           "behavior": "charge",
           "tag": "minh"
         },
         {
-          "id": "cl-5",
-          "unitId": "linh-minh",
-          "at": [
-            7,
-            0
-          ],
-          "behavior": "charge",
-          "tag": "minh"
-        },
-        {
-          "id": "cl-6",
-          "unitId": "no-minh",
-          "at": [
-            5,
-            1
-          ],
-          "behavior": "in-range",
-          "tag": "minh"
-        }
-      ]
-    },
-    {
-      "turn": 3,
-      "units": [
-        {
-          "id": "luong-minh",
-          "unitId": "tuong-minh",
-          "at": [
-            6,
-            0
-          ],
-          "behavior": "charge",
-          "tag": "minh"
-        },
-        {
-          "id": "cl-7",
-          "unitId": "linh-minh",
-          "at": [
-            7,
-            0
-          ],
-          "behavior": "charge",
-          "tag": "minh"
-        },
-        {
-          "id": "cl-8",
-          "unitId": "sung-minh",
-          "at": [
-            4,
-            1
-          ],
-          "behavior": "in-range",
-          "tag": "minh"
-        }
-      ]
-    },
-    {
-      "turn": 5,
-      "units": [
-        {
-          "id": "cl-9",
-          "unitId": "linh-minh",
-          "at": [
-            6,
-            0
-          ],
-          "behavior": "charge",
-          "tag": "minh"
-        },
-        {
-          "id": "cl-10",
-          "unitId": "linh-minh",
-          "at": [
-            7,
-            0
-          ],
-          "behavior": "charge",
-          "tag": "minh"
-        },
-        {
-          "id": "cl-11",
+          "id": "kr-4",
           "unitId": "ky-minh",
           "at": [
-            6,
-            1
+            21,
+            0
           ],
           "behavior": "charge",
           "tag": "minh"
@@ -302,93 +235,100 @@
   ],
   "events": [
     {
-      "id": "duoi",
+      "id": "ba",
       "trigger": {
-        "turn": 2,
-        "phase": "enemy"
-      },
-      "effects": [
-        {
-          "type": "set-behavior",
-          "units": [
-            "lieu-thang",
-            "cl-1",
-            "cl-2",
-            "cl-3"
-          ],
-          "behavior": "charge"
-        },
-        {
-          "type": "notice",
-          "text": "Liễu Thăng thấy quân ta lui, thúc kỵ binh đuổi theo."
-        }
-      ]
-    },
-    {
-      "id": "phuc",
-      "trigger": {
-        "reached": "chi-lang",
-        "unitId": "le-luu"
-      },
-      "effects": [
-        {
-          "type": "scene",
-          "id": "p8-ch09-phuc-binh"
-        },
-        {
-          "type": "morale",
-          "faction": "enemy",
-          "value": -15
-        }
-      ]
-    },
-    {
-      "id": "ma-yen",
-      "trigger": {
-        "defeated": "lieu-thang"
+        "counter": "talked",
+        "atLeast": 3
       },
       "effects": [
         {
           "type": "notice",
-          "text": "Liễu Thăng bị chém ở núi Mã Yên. Quân Minh rối loạn."
-        },
-        {
-          "type": "morale",
-          "faction": "enemy",
-          "value": -20
+          "text": "Ba thành đã mở cửa ra hàng."
         }
       ]
+    }
+  ],
+  "talks": [
+    {
+      "by": "nguyen-trai",
+      "target": "luu-thanh",
+      "tag": "tam-giang",
+      "scene": "p8-ch09-tam-giang"
+    },
+    {
+      "by": "nguyen-trai",
+      "target": "duong-bao-trinh",
+      "tag": "thi-cau",
+      "scene": "p8-ch09-thi-cau"
+    },
+    {
+      "by": "nguyen-trai",
+      "target": "truong-lan",
+      "tag": "dieu-dieu",
+      "scene": "p8-ch09-dieu-dieu"
     }
   ],
   "items": [],
   "objectives": {
     "primary": {
       "id": "main",
-      "text": "Chém Liễu Thăng",
+      "text": "Nguyễn Trãi chiêu dụ cả ba thành: đứng kề Lưu Thanh, Đường Bảo Trinh, Trương Lân và chọn Đối thoại",
       "condition": {
-        "type": "defeat-unit",
-        "unitId": "lieu-thang"
+        "type": "all",
+        "of": [
+          {
+            "type": "counter-at-least",
+            "counter": "talk:luu-thanh",
+            "value": 1
+          },
+          {
+            "type": "counter-at-least",
+            "counter": "talk:duong-bao-trinh",
+            "value": 1
+          },
+          {
+            "type": "counter-at-least",
+            "counter": "talk:truong-lan",
+            "value": 1
+          }
+        ]
       }
     },
     "secondary": [
       {
-        "id": "luong-minh",
-        "text": "Hạ cả Lương Minh",
+        "id": "it-giet",
+        "text": "Hạ không quá 3 quân Minh",
         "condition": {
-          "type": "defeat-unit",
-          "unitId": "luong-minh"
+          "type": "counter-at-most",
+          "counter": "down:minh",
+          "value": 3
         },
         "reward": {
           "materials": 2
         }
       },
       {
-        "id": "muoi-hai",
-        "text": "Hạ ít nhất 12 địch",
+        "id": "khong-thanh",
+        "text": "Không hạ quân giữ thành nào",
         "condition": {
-          "type": "counter-at-least",
-          "counter": "down:minh",
-          "value": 12
+          "type": "all",
+          "of": [
+            {
+              "type": "counter-at-most",
+              "counter": "down:tam-giang",
+              "value": 0
+            },
+            {
+              "type": "counter-at-most",
+              "counter": "down:thi-cau",
+              "value": 0
+            },
+            {
+              "type": "counter-at-most",
+              "counter": "down:dieu-dieu",
+              "value": 0
+            }
+          ]
         },
         "reward": {
           "materials": 2
@@ -397,12 +337,11 @@
     ],
     "character": [
       {
-        "id": "luu",
-        "text": "Lê Lựu giả thua, chạy về tới ải Chi Lăng (nửa nam bàn cờ)",
+        "id": "nhanh",
+        "text": "Chiêu dụ xong trong 8 lượt",
         "condition": {
-          "type": "reach-tile",
-          "unitId": "le-luu",
-          "area": "chi-lang"
+          "type": "turns-at-most",
+          "value": 8
         },
         "reward": {
           "materials": 1
@@ -412,7 +351,7 @@
     "mastery": [
       {
         "id": "ven-toan",
-        "text": "Không ai gục, xong trong 9 lượt",
+        "text": "Không ai gục, hạ không quá 3 quân Minh",
         "condition": {
           "type": "all",
           "of": [
@@ -420,31 +359,30 @@
               "type": "no-unit-lost"
             },
             {
-              "type": "turns-at-most",
-              "value": 9
+              "type": "counter-at-most",
+              "counter": "down:minh",
+              "value": 3
             }
           ]
         },
         "reward": {
           "items": {
-            "thien-menh-an": 1
+            "binh-phu": 1
           }
         }
       }
     ]
   },
   "hints": [
-    "Lê Lựu ở gần Pha Lũy phía bắc: lui dọc đường về nam, kéo kỵ binh Liễu Thăng vào thung. Lê Lựu tới nửa nam bàn cờ thì phục binh nổi dậy, sĩ khí giặc giảm.",
-    "Lê Sát (tây) và Lê Nhân Chú (đông) nấp trong rừng hai bên thung. Lê Sát hoặc Lê Lựu gục là thua."
+    "Ba tướng giữ thành đứng yên trong thành. Đưa Nguyễn Trãi tới kề mỗi người và chọn Đối thoại: quân thành ấy sang phe ta.",
+    "Toán quân Minh không chịu hàng đổ tới từ phía bắc và phía tây. Hạ quá 3 quân Minh là mất nhiệm vụ phụ: chắn đường và che Nguyễn Trãi."
   ],
   "rewards": {
     "materials": 3
   },
   "deployment": {
     "forced": [
-      "le-luu",
-      "le-sat",
-      "le-nhan-chu"
+      "nguyen-trai"
     ]
   },
   "dialogues": {

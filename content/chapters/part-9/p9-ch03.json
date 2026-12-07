@@ -3,281 +3,288 @@
   "part": 9,
   "stage": 1,
   "number": 3,
-  "title": "Kế Trả Sắc Phong (1630)",
-  "context": "Cuối năm 1629 họ Trịnh mượn sắc vua Lê phong chúa Sãi làm Tiết chế và đòi ra Đông Đô. Đào Duy Từ khuyên tạm nhận, rồi bày kế đúc mâm đồng hai đáy giấu sắc bên trong, sai Văn Khuông đem dâng Trịnh Tráng. Văn Khuông ứng đối trôi chảy, dâng mâm rồi ngay hôm ấy lẻn ra khỏi thành, theo đường biển về; người Trịnh tách mâm thấy sắc và tờ thiếp bốn câu, Phùng Khắc Khoan đọc ra nghĩa \"ta chẳng nhận sắc\" (Đại Nam thực lục, Tiền biên). Toán tùy tùng, cuộc đuổi bắt và bản đồ bố phòng là hư cấu.",
-  "seed": 9103,
+  "title": "Chiếu Hoa Đón Hiền Tài (1627)",
+  "context": "Tháng 3 năm 1627 quân Trịnh đánh vào Nhật Lệ và bị đẩy lui. Trần Đức Hòa đem bài Ngọa Long cương của Đào Duy Từ dâng chúa Sãi; chúa vời ông tới, mặc áo trắng đứng chờ ở cửa nách, thấy ông dừng lại không vào, liền chỉnh tề áo mũ ra đón, phong Nha úy, tước Lộc Khê hầu (Đại Nam thực lục, Tiền biên). Ba trận diễn tập trên sa bàn là hư cấu, đánh bằng gậy tre, không ai chết.",
+  "seed": 9102,
   "map": {
     "legend": {
       ".": "plain",
       "f": "forest",
-      "W": "citadel-wall",
-      "P": "palace",
-      "G": "gate",
-      "v": "village",
+      "h": "hill",
       "w": "shallow-water",
-      "R": "river"
+      "v": "village"
     },
     "rows": [
-      "WWWWWWW.....f....wwRRR",
-      "WPPPPPW...v......wwRRR",
-      "WPPPPPW.....f...wwwRRR",
-      "WPPPPPG.....v...wwRRRR",
-      "WPPPPPW..f.......wRRRR",
-      "WWWWWWW.......f..wwRRR",
-      "..f......v.......wwRRR",
-      "....f........f...wwRRR",
-      ".......f..........wRRR",
-      "..v.......f.......wRRR"
+      "......................",
+      "..hh....f......hh.....",
+      "..h......f.....h......",
+      "......................",
+      "....f..........f......",
+      ".........ww...........",
+      ".........ww...........",
+      "....f..........f......",
+      "......................",
+      "......................",
+      ".........vv..........."
     ]
   },
-  "areas": {
-    "ben": {
-      "rect": [
-        17,
-        6,
-        18,
+  "areas": {},
+  "turnLimit": 10,
+  "startingSupply": 50,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "dao-duy-tu",
+      "unitId": "dao-duy-tu",
+      "at": [
+        10,
+        10
+      ]
+    },
+    {
+      "id": "nguyen-huu-dat",
+      "unitId": "nguyen-huu-dat",
+      "at": [
+        11,
+        10
+      ]
+    },
+    {
+      "id": "bb-1",
+      "unitId": "bo-binh-dang-trong",
+      "at": [
+        9,
         9
       ]
     },
-    "phu": {
-      "rect": [
-        1,
-        1,
-        5,
-        4
-      ]
-    },
-    "gac-tuan-1": {
-      "rect": [
-        8,
-        0,
-        13,
-        4
-      ]
-    },
-    "gac-tuan-2": {
-      "rect": [
-        7,
-        5,
+    {
+      "id": "bb-2",
+      "unitId": "bo-binh-dang-trong",
+      "at": [
         12,
         9
       ]
     },
-    "gac-tuan-3": {
-      "rect": [
+    {
+      "id": "bb-3",
+      "unitId": "bo-binh-dang-trong",
+      "at": [
+        10,
+        9
+      ]
+    },
+    {
+      "id": "hm-1",
+      "unitId": "hoa-mai-dang-trong",
+      "at": [
+        8,
+        10
+      ]
+    },
+    {
+      "id": "hm-2",
+      "unitId": "hoa-mai-dang-trong",
+      "at": [
         13,
-        3,
-        16,
-        8
-      ]
-    }
-  },
-  "turnLimit": 10,
-  "startingSupply": 40,
-  "startingMorale": 55,
-  "player": [
-    {
-      "id": "van-khuong",
-      "unitId": "van-khuong",
-      "at": [
-        4,
-        3
+        10
       ]
     },
     {
-      "id": "tuy-1",
-      "unitId": "bo-binh-dang-trong",
+      "id": "voi-1",
+      "unitId": "voi-dang-trong",
       "at": [
-        5,
-        2
-      ]
-    },
-    {
-      "id": "tuy-2",
-      "unitId": "bo-binh-dang-trong",
-      "at": [
-        5,
-        4
-      ]
-    },
-    {
-      "id": "tuy-3",
-      "unitId": "cung-thu-dang-trong",
-      "at": [
-        3,
-        2
+        11,
+        9
       ]
     }
   ],
   "enemies": [
     {
-      "id": "cam-1",
-      "unitId": "cam-binh-trinh",
+      "id": "tran-bat-quai",
+      "unitId": "tuong-dien-tap",
+      "at": [
+        3,
+        2
+      ],
+      "behavior": "hold",
+      "tag": "bat-quai"
+    },
+    {
+      "id": "bat-quai-1",
+      "unitId": "quan-dien-tap",
       "at": [
         2,
         1
       ],
       "behavior": "hold",
-      "tag": "trinh"
+      "tag": "bat-quai"
     },
     {
-      "id": "cam-2",
-      "unitId": "cam-binh-trinh",
+      "id": "bat-quai-2",
+      "unitId": "quan-dien-tap",
       "at": [
-        2,
-        4
+        4,
+        1
       ],
       "behavior": "hold",
-      "tag": "trinh"
+      "tag": "bat-quai"
     },
     {
-      "id": "tuan-1",
-      "unitId": "tuan-trinh",
+      "id": "bat-quai-3",
+      "unitId": "quan-dien-tap",
+      "at": [
+        2,
+        3
+      ],
+      "behavior": "hold",
+      "tag": "bat-quai"
+    },
+    {
+      "id": "bat-quai-4",
+      "unitId": "quan-dien-tap",
+      "at": [
+        4,
+        3
+      ],
+      "behavior": "hold",
+      "tag": "bat-quai"
+    },
+    {
+      "id": "tran-xa-luan",
+      "unitId": "tuong-dien-tap",
       "at": [
         10,
-        2
+        3
       ],
-      "behavior": "guard-area",
-      "guardArea": "gac-tuan-1",
-      "tag": "trinh"
+      "behavior": "hold",
+      "tag": "xa-luan"
     },
     {
-      "id": "tuan-2",
-      "unitId": "tuan-trinh",
+      "id": "xa-luan-1",
+      "unitId": "quan-dien-tap",
       "at": [
         9,
-        7
+        2
       ],
-      "behavior": "guard-area",
-      "guardArea": "gac-tuan-2",
-      "tag": "trinh"
+      "behavior": "charge",
+      "tag": "xa-luan"
     },
     {
-      "id": "tuan-3",
-      "unitId": "tuan-trinh",
+      "id": "xa-luan-2",
+      "unitId": "quan-dien-tap",
       "at": [
-        15,
-        5
+        11,
+        2
       ],
-      "behavior": "guard-area",
-      "guardArea": "gac-tuan-3",
-      "tag": "trinh"
-    }
-  ],
-  "reinforcements": [
-    {
-      "turn": 3,
-      "units": [
-        {
-          "id": "duoi-1",
-          "unitId": "ky-trinh",
-          "at": [
-            6,
-            3
-          ],
-          "behavior": "charge",
-          "tag": "trinh"
-        },
-        {
-          "id": "duoi-2",
-          "unitId": "cam-binh-trinh",
-          "at": [
-            5,
-            3
-          ],
-          "behavior": "charge",
-          "tag": "trinh"
-        }
-      ]
+      "behavior": "charge",
+      "tag": "xa-luan"
     },
     {
-      "turn": 5,
-      "units": [
-        {
-          "id": "duoi-3",
-          "unitId": "ky-trinh",
-          "at": [
-            6,
-            3
-          ],
-          "behavior": "charge",
-          "tag": "trinh"
-        },
-        {
-          "id": "duoi-4",
-          "unitId": "ky-trinh",
-          "at": [
-            7,
-            0
-          ],
-          "behavior": "charge",
-          "tag": "trinh"
-        },
-        {
-          "id": "duoi-5",
-          "unitId": "thuyen-trinh",
-          "at": [
-            20,
-            0
-          ],
-          "behavior": "charge",
-          "tag": "trinh"
-        }
-      ]
+      "id": "xa-luan-3",
+      "unitId": "quan-dien-tap",
+      "at": [
+        10,
+        4
+      ],
+      "behavior": "charge",
+      "tag": "xa-luan"
+    },
+    {
+      "id": "tran-thuy-hoa",
+      "unitId": "tuong-dien-tap",
+      "at": [
+        17,
+        2
+      ],
+      "behavior": "hold",
+      "tag": "thuy-hoa"
+    },
+    {
+      "id": "thuy-hoa-1",
+      "unitId": "quan-dien-tap",
+      "at": [
+        16,
+        1
+      ],
+      "behavior": "in-range",
+      "tag": "thuy-hoa"
+    },
+    {
+      "id": "thuy-hoa-2",
+      "unitId": "quan-dien-tap",
+      "at": [
+        18,
+        1
+      ],
+      "behavior": "hold",
+      "tag": "thuy-hoa"
+    },
+    {
+      "id": "thuy-hoa-3",
+      "unitId": "quan-dien-tap",
+      "at": [
+        16,
+        3
+      ],
+      "behavior": "hold",
+      "tag": "thuy-hoa"
+    },
+    {
+      "id": "thuy-hoa-4",
+      "unitId": "quan-dien-tap",
+      "at": [
+        18,
+        3
+      ],
+      "behavior": "in-range",
+      "tag": "thuy-hoa"
     }
   ],
+  "reinforcements": [],
   "events": [
     {
-      "id": "mam",
+      "id": "xa-luan",
       "trigger": {
-        "turn": 3,
-        "phase": "enemy"
+        "defeated": "tran-xa-luan"
       },
       "effects": [
         {
-          "type": "scene",
-          "id": "p9-ch03-mam"
-        },
-        {
-          "type": "set-behavior",
-          "units": [
-            "cam-1",
-            "cam-2"
-          ],
-          "behavior": "charge"
+          "type": "notice",
+          "text": "Trận Xa luân đã phá. Còn hai trận hai bên."
         }
       ]
     }
   ],
-  "items": [
-    {
-      "id": "ban-do",
-      "tag": "ban-do",
-      "name": "Bản đồ bố phòng",
-      "at": [
-        2,
-        9
-      ]
-    }
-  ],
+  "practice": true,
+  "items": [],
   "objectives": {
     "primary": {
       "id": "main",
-      "text": "Đưa Văn Khuông ra bến phía đông trước khi bị bắt",
+      "text": "Phá cả ba trận: hạ ba tướng giữ trận",
       "condition": {
-        "type": "reach-tile",
-        "unitId": "van-khuong",
-        "area": "ben"
+        "type": "all",
+        "of": [
+          {
+            "type": "defeat-unit",
+            "unitId": "tran-bat-quai"
+          },
+          {
+            "type": "defeat-unit",
+            "unitId": "tran-xa-luan"
+          },
+          {
+            "type": "defeat-unit",
+            "unitId": "tran-thuy-hoa"
+          }
+        ]
       }
     },
     "secondary": [
       {
-        "id": "ban-do",
-        "text": "Lấy bản đồ bố phòng ở làng phía nam",
+        "id": "ven-toan",
+        "text": "Không ai bị đánh ra khỏi sân",
         "condition": {
-          "type": "collect",
-          "itemTag": "ban-do",
-          "count": 1
+          "type": "no-unit-lost"
         },
         "reward": {
           "materials": 2
@@ -286,21 +293,13 @@
     ],
     "character": [
       {
-        "id": "nhanh",
-        "text": "Văn Khuông tới bến trong 6 lượt",
+        "id": "dat",
+        "text": "Nguyễn Hữu Dật đứng kề Đào Duy Từ 3 lượt",
         "condition": {
-          "type": "all",
-          "of": [
-            {
-              "type": "reach-tile",
-              "unitId": "van-khuong",
-              "area": "ben"
-            },
-            {
-              "type": "turns-at-most",
-              "value": 6
-            }
-          ]
+          "type": "adjacent-turns",
+          "a": "dao-duy-tu",
+          "b": "nguyen-huu-dat",
+          "turns": 3
         },
         "reward": {
           "materials": 1
@@ -309,29 +308,39 @@
     ],
     "mastery": [
       {
-        "id": "ven-toan",
-        "text": "Không ai gục",
+        "id": "nhanh",
+        "text": "Xong trong 8 lượt, không ai bị đánh ra",
         "condition": {
-          "type": "no-unit-lost"
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 8
+            }
+          ]
         },
         "reward": {
           "items": {
-            "chien-ma-lenh": 1
+            "binh-phu": 1
           }
         }
       }
     ]
   },
   "hints": [
-    "Lượt 3 người Trịnh mở mâm ra: cấm binh trong phủ và kỵ binh đuổi theo. Đi trước khi bị đuổi kịp.",
-    "Lính tuần chỉ đuổi khi bị chạm vùng canh. Văn Khuông gục là thua."
+    "Diễn tập: đơn vị về 0 HP chỉ bị đánh ra khỏi sân, vũ khí không mòn.",
+    "Trận Bát quái (tây) đứng yên giữ thế; trận Xa luân (giữa) xoay vòng xông ra; trận Thủy hỏa (đông) có quân bắn từ xa."
   ],
   "rewards": {
     "materials": 2
   },
   "deployment": {
     "forced": [
-      "van-khuong"
+      "dao-duy-tu",
+      "nguyen-huu-dat"
     ]
   },
   "dialogues": {

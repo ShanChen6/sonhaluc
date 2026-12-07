@@ -3,202 +3,257 @@
   "part": 5,
   "stage": 2,
   "number": 5,
-  "title": "Phòng Tuyến Như Nguyệt (1076)",
-  "context": "Năm 1076 nhà Tống sai Quách Quỳ, Triệu Tiết đem quân sang báo thù. Lý Thường Kiệt đón ở sông Như Nguyệt; người đời truyền rằng ông làm hàng rào dọc sông để cố thủ (Toàn thư). Bốn lớp phòng tuyến và cách dựng là chi tiết của game.",
-  "seed": 5105,
+  "title": "Vây Hãm Thành Ung Châu (1076)",
+  "context": "Tông Đản vây châu Ung; Đô giám Quảng Tây Trương Thủ Tiết đem quân đến cứu, bị Lý Thường Kiệt đón đánh ở ải Côn Lôn, chém tại trận. Tri châu Tô Giám cố thủ hơn 40 ngày; quân ta chồng bao đất trèo lên thành, thành vỡ đầu năm 1076 (Toàn thư). Trận gộp ải Côn Lôn vào trận vây thành.",
+  "seed": 5104,
   "map": {
     "legend": {
       "f": "forest",
       "h": "hill",
       ".": "plain",
-      "v": "village",
       "=": "road",
-      "R": "river",
-      "w": "shallow-water"
+      "#": "citadel-wall",
+      "D": "gate-closed",
+      "P": "palace"
     },
     "rows": [
-      "ff...h......v...h...ff",
-      "f.......f.......f....f",
-      "......=========.......",
-      "RRRRRRwRRRRRRRwRRRRRRR",
-      "RRRRRRwRRRRRRRwRRRRRRR",
-      "......................",
-      "..f...............f...",
-      "....v....=====....v...",
-      "f..h.....=...=....h..f",
-      "ff.......=...=......ff"
+      "ff..hh......f.ffff..ff",
+      "f.......f....#########",
+      "..h..........#.......#",
+      "....f........#..=....#",
+      "=============D==PPP..#",
+      "......f......#..PPP..#",
+      "..h..........#..=....#",
+      "......f......#.......#",
+      "f.......h....#########",
+      "ff....hh.....ff..ff..f"
     ]
   },
   "areas": {
-    "coc-1": {
+    "bao-1": {
       "tiles": [
         [
-          6,
-          4
+          12,
+          2
         ]
       ]
     },
-    "coc-2": {
+    "bao-2": {
       "tiles": [
         [
-          14,
-          4
-        ]
-      ]
-    },
-    "luy-1": {
-      "tiles": [
-        [
-          5,
+          12,
           5
         ]
       ]
     },
-    "luy-2": {
+    "bao-3": {
       "tiles": [
         [
-          15,
+          12,
+          7
+        ]
+      ]
+    },
+    "doc": {
+      "tiles": [
+        [
+          13,
           5
-        ]
-      ]
-    },
-    "chong-1": {
-      "tiles": [
-        [
-          7,
-          6
-        ]
-      ]
-    },
-    "chong-2": {
-      "tiles": [
+        ],
         [
           13,
           6
         ]
       ]
-    },
-    "dai-1": {
-      "tiles": [
-        [
-          8,
-          8
-        ]
-      ]
-    },
-    "dai-2": {
-      "tiles": [
-        [
-          14,
-          8
-        ]
-      ]
-    },
-    "bo-nam": {
-      "rect": [
-        0,
-        5,
-        21,
-        9
-      ]
     }
   },
-  "turnLimit": 12,
-  "startingSupply": 60,
-  "startingMorale": 60,
+  "turnLimit": 15,
+  "startingSupply": 70,
+  "startingMorale": 65,
   "player": [
     {
       "id": "ly-thuong-kiet",
       "unitId": "ly-thuong-kiet",
       "at": [
-        10,
-        8
+        2,
+        4
       ]
     },
     {
       "id": "tong-dan",
       "unitId": "tong-dan",
       "at": [
-        11,
-        8
-      ]
-    },
-    {
-      "id": "ly-ke-nguyen",
-      "unitId": "ly-ke-nguyen",
-      "at": [
-        0,
+        3,
         3
       ]
     },
     {
-      "id": "thuy-1",
-      "unitId": "thuy-quan-p5",
+      "id": "than-canh-phuc",
+      "unitId": "than-canh-phuc",
       "at": [
-        21,
-        4
+        1,
+        5
+      ]
+    },
+    {
+      "id": "hoang-kim-man",
+      "unitId": "hoang-kim-man",
+      "at": [
+        3,
+        5
+      ]
+    },
+    {
+      "id": "luu-ky",
+      "unitId": "luu-ky",
+      "at": [
+        3,
+        6
       ]
     },
     {
       "id": "cq-1",
       "unitId": "cam-quan-ly",
       "at": [
-        9,
-        7
-      ]
-    },
-    {
-      "id": "cq-2",
-      "unitId": "cam-quan-ly",
-      "at": [
-        12,
-        7
+        2,
+        3
       ]
     },
     {
       "id": "cung-1",
       "unitId": "cung-thu-ly",
       "at": [
-        10,
-        9
+        1,
+        4
       ]
     },
     {
       "id": "ky-1",
       "unitId": "ky-binh-ly",
       "at": [
-        11,
-        9
+        0,
+        5
       ]
     }
   ],
   "enemies": [
     {
-      "id": "do-1",
-      "unitId": "cung-tong-p5",
+      "id": "to-giam",
+      "unitId": "to-giam",
       "at": [
-        7,
-        1
+        17,
+        4
+      ],
+      "behavior": "hold",
+      "isBoss": true
+    },
+    {
+      "id": "u-1",
+      "unitId": "linh-tong",
+      "at": [
+        15,
+        3
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "u-2",
+      "unitId": "linh-tong",
+      "at": [
+        15,
+        6
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "u-3",
+      "unitId": "linh-tong",
+      "at": [
+        19,
+        2
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "u-4",
+      "unitId": "linh-tong",
+      "at": [
+        19,
+        7
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "uc-1",
+      "unitId": "no-tong",
+      "at": [
+        14,
+        2
       ],
       "behavior": "in-range"
     },
     {
-      "id": "do-2",
-      "unitId": "cung-tong-p5",
+      "id": "uc-2",
+      "unitId": "no-tong",
       "at": [
         14,
-        1
+        5
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "uc-3",
+      "unitId": "no-tong",
+      "at": [
+        14,
+        7
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "uc-4",
+      "unitId": "cung-tong-p5",
+      "at": [
+        16,
+        2
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "ngoai-1",
+      "unitId": "linh-tong",
+      "at": [
+        9,
+        2
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "ngoai-2",
+      "unitId": "linh-tong",
+      "at": [
+        9,
+        7
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "ngoai-3",
+      "unitId": "cung-tong-p5",
+      "at": [
+        10,
+        5
       ],
       "behavior": "in-range"
     }
   ],
   "reinforcements": [
     {
-      "turn": 6,
+      "turn": 3,
       "units": [
         {
-          "id": "do-3",
-          "unitId": "ky-tong-p5",
+          "id": "truong-thu-tiet",
+          "unitId": "truong-thu-tiet",
           "at": [
             0,
             0
@@ -206,61 +261,29 @@
           "behavior": "charge"
         },
         {
-          "id": "do-4",
+          "id": "cuu-1",
           "unitId": "ky-tong-p5",
           "at": [
-            21,
+            1,
             0
           ],
           "behavior": "charge"
         },
         {
-          "id": "tt-1",
-          "unitId": "thuyen-tong",
-          "at": [
-            21,
-            3
-          ],
-          "behavior": "charge"
-        }
-      ]
-    },
-    {
-      "turn": 8,
-      "units": [
-        {
-          "id": "do-5",
-          "unitId": "linh-tong",
-          "at": [
-            6,
-            2
-          ],
-          "behavior": "charge"
-        },
-        {
-          "id": "do-6",
-          "unitId": "linh-tong",
-          "at": [
-            14,
-            2
-          ],
-          "behavior": "charge"
-        },
-        {
-          "id": "do-7",
-          "unitId": "no-tong",
-          "at": [
-            10,
-            1
-          ],
-          "behavior": "in-range"
-        },
-        {
-          "id": "tt-2",
-          "unitId": "thuyen-tong",
+          "id": "cuu-2",
+          "unitId": "ky-tong-p5",
           "at": [
             0,
-            4
+            9
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "cuu-3",
+          "unitId": "linh-tong",
+          "at": [
+            2,
+            0
           ],
           "behavior": "charge"
         }
@@ -269,381 +292,117 @@
   ],
   "events": [
     {
-      "id": "xay-coc-1",
+      "id": "bao-1",
       "trigger": {
-        "reached": "coc-1"
+        "reached": "bao-1"
       },
       "effects": [
         {
-          "type": "set-tiles",
-          "area": "coc-1",
-          "terrain": "stake-hidden"
-        },
-        {
           "type": "counter",
-          "name": "coc",
-          "add": 1
-        },
-        {
-          "type": "counter",
-          "name": "xay",
+          "name": "bao",
           "add": 1
         },
         {
           "type": "notice",
-          "text": "Dựng xong bãi cọc ngầm ở bến tây."
+          "text": "Đã chồng xong đống bao đất thứ 1 dưới chân thành."
         }
       ]
     },
     {
-      "id": "xay-coc-2",
+      "id": "bao-2",
       "trigger": {
-        "reached": "coc-2"
+        "reached": "bao-2"
       },
       "effects": [
         {
-          "type": "set-tiles",
-          "area": "coc-2",
-          "terrain": "stake-hidden"
-        },
-        {
           "type": "counter",
-          "name": "coc",
-          "add": 1
-        },
-        {
-          "type": "counter",
-          "name": "xay",
+          "name": "bao",
           "add": 1
         },
         {
           "type": "notice",
-          "text": "Dựng xong bãi cọc ngầm ở bến đông."
+          "text": "Đã chồng xong đống bao đất thứ 2 dưới chân thành."
         }
       ]
     },
     {
-      "id": "xay-luy-1",
+      "id": "bao-3",
       "trigger": {
-        "reached": "luy-1"
+        "reached": "bao-3"
       },
       "effects": [
         {
+          "type": "counter",
+          "name": "bao",
+          "add": 1
+        },
+        {
+          "type": "notice",
+          "text": "Đã chồng xong đống bao đất thứ 3 dưới chân thành."
+        }
+      ]
+    },
+    {
+      "id": "len-thanh",
+      "trigger": {
+        "counter": "bao",
+        "atLeast": 3
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p5-ch05-bao-dat"
+        },
+        {
           "type": "set-tiles",
-          "area": "luy-1",
+          "area": "doc",
           "terrain": "rampart"
-        },
-        {
-          "type": "counter",
-          "name": "luy",
-          "add": 1
-        },
-        {
-          "type": "counter",
-          "name": "xay",
-          "add": 1
-        },
-        {
-          "type": "notice",
-          "text": "Dựng xong lũy tre bờ tây."
         }
       ]
     },
     {
-      "id": "xay-luy-2",
+      "id": "con-lon",
       "trigger": {
-        "reached": "luy-2"
-      },
-      "effects": [
-        {
-          "type": "set-tiles",
-          "area": "luy-2",
-          "terrain": "rampart"
-        },
-        {
-          "type": "counter",
-          "name": "luy",
-          "add": 1
-        },
-        {
-          "type": "counter",
-          "name": "xay",
-          "add": 1
-        },
-        {
-          "type": "notice",
-          "text": "Dựng xong lũy tre bờ đông."
-        }
-      ]
-    },
-    {
-      "id": "xay-chong-1",
-      "trigger": {
-        "reached": "chong-1"
-      },
-      "effects": [
-        {
-          "type": "set-tiles",
-          "area": "chong-1",
-          "terrain": "swamp"
-        },
-        {
-          "type": "counter",
-          "name": "chong",
-          "add": 1
-        },
-        {
-          "type": "counter",
-          "name": "xay",
-          "add": 1
-        },
-        {
-          "type": "notice",
-          "text": "Dựng xong bãi hố chông phía tây."
-        }
-      ]
-    },
-    {
-      "id": "xay-chong-2",
-      "trigger": {
-        "reached": "chong-2"
-      },
-      "effects": [
-        {
-          "type": "set-tiles",
-          "area": "chong-2",
-          "terrain": "swamp"
-        },
-        {
-          "type": "counter",
-          "name": "chong",
-          "add": 1
-        },
-        {
-          "type": "counter",
-          "name": "xay",
-          "add": 1
-        },
-        {
-          "type": "notice",
-          "text": "Dựng xong bãi hố chông phía đông."
-        }
-      ]
-    },
-    {
-      "id": "xay-dai-1",
-      "trigger": {
-        "reached": "dai-1"
-      },
-      "effects": [
-        {
-          "type": "set-tiles",
-          "area": "dai-1",
-          "terrain": "fort"
-        },
-        {
-          "type": "counter",
-          "name": "dai",
-          "add": 1
-        },
-        {
-          "type": "counter",
-          "name": "xay",
-          "add": 1
-        },
-        {
-          "type": "notice",
-          "text": "Dựng xong chiến lũy phía tây."
-        }
-      ]
-    },
-    {
-      "id": "xay-dai-2",
-      "trigger": {
-        "reached": "dai-2"
-      },
-      "effects": [
-        {
-          "type": "set-tiles",
-          "area": "dai-2",
-          "terrain": "fort"
-        },
-        {
-          "type": "counter",
-          "name": "dai",
-          "add": 1
-        },
-        {
-          "type": "counter",
-          "name": "xay",
-          "add": 1
-        },
-        {
-          "type": "notice",
-          "text": "Dựng xong chiến lũy phía đông."
-        }
-      ]
-    },
-    {
-      "id": "du-8",
-      "trigger": {
-        "counter": "xay",
-        "atLeast": 8
-      },
-      "if": {
-        "type": "not",
-        "of": {
-          "type": "turn-reached",
-          "value": 8
-        }
-      },
-      "effects": [
-        {
-          "type": "counter",
-          "name": "xay-som",
-          "add": 1
-        }
-      ]
-    },
-    {
-      "id": "giac-den",
-      "trigger": {
-        "turn": 6,
+        "turn": 3,
         "phase": "enemy"
       },
       "effects": [
         {
           "type": "scene",
-          "id": "p5-ch05-giac"
+          "id": "p5-ch05-con-lon"
         }
       ]
     },
     {
-      "id": "xong",
+      "id": "to-giam",
       "trigger": {
-        "counter": "xay",
-        "atLeast": 8
+        "defeated": "to-giam"
       },
       "effects": [
         {
           "type": "scene",
-          "id": "p5-ch05-xong"
+          "id": "p5-ch05-to-giam"
         }
       ]
     }
   ],
-  "items": [
-    {
-      "id": "coc-1",
-      "tag": "nen",
-      "name": "Nền bãi cọc ngầm ở bến tây",
-      "at": [
-        6,
-        4
-      ]
-    },
-    {
-      "id": "coc-2",
-      "tag": "nen",
-      "name": "Nền bãi cọc ngầm ở bến đông",
-      "at": [
-        14,
-        4
-      ]
-    },
-    {
-      "id": "luy-1",
-      "tag": "nen",
-      "name": "Nền lũy tre bờ tây",
-      "at": [
-        5,
-        5
-      ]
-    },
-    {
-      "id": "luy-2",
-      "tag": "nen",
-      "name": "Nền lũy tre bờ đông",
-      "at": [
-        15,
-        5
-      ]
-    },
-    {
-      "id": "chong-1",
-      "tag": "nen",
-      "name": "Nền bãi hố chông phía tây",
-      "at": [
-        7,
-        6
-      ]
-    },
-    {
-      "id": "chong-2",
-      "tag": "nen",
-      "name": "Nền bãi hố chông phía đông",
-      "at": [
-        13,
-        6
-      ]
-    },
-    {
-      "id": "dai-1",
-      "tag": "nen",
-      "name": "Nền chiến lũy phía tây",
-      "at": [
-        8,
-        8
-      ]
-    },
-    {
-      "id": "dai-2",
-      "tag": "nen",
-      "name": "Nền chiến lũy phía đông",
-      "at": [
-        14,
-        8
-      ]
-    }
-  ],
+  "items": [],
   "objectives": {
     "primary": {
       "id": "main",
-      "text": "Dựng đủ 4 lớp phòng tuyến bờ nam (mỗi lớp 2 chỗ)",
+      "text": "Hạ thành Ung, đánh bại Tô Giám",
       "condition": {
-        "type": "all",
-        "of": [
-          {
-            "type": "counter-at-least",
-            "counter": "coc",
-            "value": 2
-          },
-          {
-            "type": "counter-at-least",
-            "counter": "luy",
-            "value": 2
-          },
-          {
-            "type": "counter-at-least",
-            "counter": "chong",
-            "value": 2
-          },
-          {
-            "type": "counter-at-least",
-            "counter": "dai",
-            "value": 2
-          }
-        ]
+        "type": "defeat-unit",
+        "unitId": "to-giam"
       }
     },
     "secondary": [
       {
-        "id": "som",
-        "text": "Dựng xong cả 8 chỗ trước lượt 8",
+        "id": "nhanh",
+        "text": "Xong trong 12 lượt",
         "condition": {
-          "type": "counter-at-least",
-          "counter": "xay-som",
-          "value": 1
+          "type": "turns-at-most",
+          "value": 12
         },
         "reward": {
           "materials": 2
@@ -652,22 +411,12 @@
     ],
     "character": [
       {
-        "id": "ke-nguyen",
-        "text": "Lý Kế Nguyên cắm cả hai bãi cọc ngầm",
+        "id": "kiet",
+        "text": "Lý Thường Kiệt tự tay hạ Trương Thủ Tiết",
         "condition": {
-          "type": "all",
-          "of": [
-            {
-              "type": "reach-tile",
-              "unitId": "ly-ke-nguyen",
-              "area": "coc-1"
-            },
-            {
-              "type": "reach-tile",
-              "unitId": "ly-ke-nguyen",
-              "area": "coc-2"
-            }
-          ]
+          "type": "counter-at-least",
+          "counter": "down-by:ly-thuong-kiet:truong-thu-tiet",
+          "value": 1
         },
         "reward": {
           "materials": 1
@@ -677,7 +426,7 @@
     "mastery": [
       {
         "id": "ven-toan",
-        "text": "Không ai gục, Lương thảo dùng không quá 30",
+        "text": "Không ai gục, xong trong 10 lượt",
         "condition": {
           "type": "all",
           "of": [
@@ -685,22 +434,22 @@
               "type": "no-unit-lost"
             },
             {
-              "type": "supply-used-at-most",
-              "value": 30
+              "type": "turns-at-most",
+              "value": 10
             }
           ]
         },
         "reward": {
           "items": {
-            "an-trien": 1
+            "binh-phu": 1
           }
         }
       }
     ]
   },
   "hints": [
-    "Đứng vào một nền là dựng xong chỗ ấy. Bãi cọc ngầm nằm giữa hai chỗ lội qua sông: chỉ thuyền tới được, cắm xong thì bộ binh Tống không lội qua nữa.",
-    "Lượt 6 và 8 quân Tống thăm dò ở bờ bắc và trên sông."
+    "Cổng thành đóng chặt. Đứng vào ba ô dưới chân tường tây (bắc, giữa, nam) là chồng bao đất; đủ 3 đống thì hai ô tường giữa thành dốc đất cho bộ binh trèo lên (kỵ binh không lên được).",
+    "Lượt 3 Trương Thủ Tiết từ phía tây bắc đánh vào sau lưng ta."
   ],
   "rewards": {
     "materials": 2
@@ -708,7 +457,8 @@
   "deployment": {
     "forced": [
       "ly-thuong-kiet",
-      "ly-ke-nguyen"
+      "tong-dan",
+      "than-canh-phuc"
     ]
   },
   "dialogues": {

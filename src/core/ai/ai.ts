@@ -68,7 +68,8 @@ function candidatesFor(setup: BattleSetup, s: BattleState, me: UnitState, threat
   const reach = reachable(board, setup.set, s.units, me);
   const all: Pos[] = behavior === "hold" || me.structure ? [me.pos] : [...reach.cost.keys()].map(unKey);
   // Thú hoang có lãnh thổ: không bước ra ngoài vùng, chỉ nhắm ai đang đứng trong vùng.
-  const territory = me.faction === "wild" ? me.territory : undefined;
+  // Thú hoang không bao giờ chủ động đi tìm người: không có vùng thì vùng chỉ là chỗ nó đang đứng.
+  const territory = me.faction === "wild" ? (me.territory ?? [me.pos]) : undefined;
   const stands = territory ? all.filter((p) => inTiles(territory, p) || (p[0] === me.pos[0] && p[1] === me.pos[1])) : all;
 
   // Chạy trốn: không đánh, chỉ đi gần vùng đích nhất (tới nơi thì rời bản đồ).

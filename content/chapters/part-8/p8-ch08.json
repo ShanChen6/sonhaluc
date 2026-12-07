@@ -3,61 +3,103 @@
   "part": 8,
   "stage": 3,
   "number": 8,
-  "title": "Tâm Công (1427)",
-  "context": "Năm 1427 Nguyễn Trãi viết thư dụ hàng các thành; tháng 2 ông cùng viên chỉ huy họ Tăng đã hàng tới chiêu dụ thành Tam Giang; các thành Thị Cầu, Điêu Diêu hàng; tháng 6 Lưu Thanh giữ Tam Giang hàng (Toàn thư). Ghép ba cuộc chiêu dụ vào một trận, và toán quân Minh cố đánh chặn, là cách kể của game.",
-  "seed": 8108,
+  "title": "Vây Đông Quan (1427)",
+  "context": "Sau Tốt Động Vương Thông chạy về Đông Quan. Tháng 1 năm 1427 nghĩa quân vây thành bốn mặt: Lê Khả cửa Đông, Lê Lễ (Đinh Lễ) cửa Nam, Lê Chửng cửa Tây, Lê Triện (Lý Triện) cửa Bắc; Lê Lợi đóng dinh ở Bồ Đề; Nguyễn Trãi ngồi ở tầng hai lầu dinh soạn thư từ (Toàn thư). Tháng 2 Phương Chính đánh úp Cảo Động, Lý Triện tử trận. Game đặt Nguyễn Xí ở cửa Tây, Trần Nguyên Hãn ở cửa Đông thay Lê Chửng, Lê Khả; Lê Lợi đứng cửa Nam; sứ giả ra thành gọi viện là cách kể của game.",
+  "seed": 8107,
   "map": {
     "legend": {
       ".": "plain",
       "f": "forest",
       "h": "hill",
-      "R": "river",
-      "#": "rampart",
-      "K": "fort",
+      "W": "citadel-wall",
       "G": "gate",
-      "=": "road"
+      "P": "palace",
+      "R": "river",
+      "v": "village"
     },
     "rows": [
-      "..f....h.....h....f...",
-      "f....f....hh.....f...f",
-      "..RR..............f...",
-      ".RRR..####...####.....",
-      "RRR..#KKK#..#KKK#..h..",
-      "RR...#KKK#..#KKK#.....",
-      "R.....#G#....#G#..####",
-      "..f..............#KKK#",
-      "....f....f.......#KKK#",
-      "..h........f......#G#.",
-      ".f....h.........f.....",
-      "ff.......=========..ff"
+      "f....h......f....RRR..",
+      ".f.........h.....RRR.v",
+      "....f............RRR..",
+      ".....WWWGWWWW....RRR..",
+      ".....W......W....RRRvv",
+      "..f..W..PP..W....RRRvv",
+      ".....G..PP..G....RRR..",
+      ".....W......W....RRR..",
+      "..h..W......W..f.RRR..",
+      ".....WWWGWWWW....RRR.f",
+      "..f.........f....RRR..",
+      ".f.....h.........RRR..",
+      "f...f.....f......RRR.."
     ]
   },
-  "areas": {},
-  "turnLimit": 12,
-  "startingSupply": 50,
+  "areas": {
+    "bo-de": {
+      "rect": [
+        20,
+        4,
+        21,
+        5
+      ]
+    },
+    "bien-bac": {
+      "rect": [
+        0,
+        0,
+        16,
+        0
+      ]
+    },
+    "bien-tay": {
+      "rect": [
+        0,
+        0,
+        0,
+        12
+      ]
+    },
+    "bien-nam": {
+      "rect": [
+        0,
+        12,
+        16,
+        12
+      ]
+    },
+    "thanh": {
+      "rect": [
+        6,
+        4,
+        11,
+        8
+      ]
+    }
+  },
+  "turnLimit": 10,
+  "startingSupply": 60,
   "startingMorale": 60,
   "player": [
     {
-      "id": "nguyen-trai",
-      "unitId": "nguyen-trai",
+      "id": "le-loi",
+      "unitId": "le-loi",
       "at": [
-        11,
+        8,
         11
       ]
     },
     {
-      "id": "td-1",
-      "unitId": "thiet-dot-lam-son",
+      "id": "dinh-le",
+      "unitId": "dinh-le",
       "at": [
-        10,
+        8,
         10
       ]
     },
     {
-      "id": "td-2",
-      "unitId": "thiet-dot-lam-son",
+      "id": "nq-1",
+      "unitId": "nghia-quan-lam-son",
       "at": [
-        12,
+        7,
         10
       ]
     },
@@ -70,225 +112,337 @@
       ]
     },
     {
-      "id": "nq-1",
-      "unitId": "nghia-quan-lam-son",
+      "id": "ly-trien",
+      "unitId": "ly-trien",
       "at": [
-        13,
-        11
+        8,
+        1
       ]
     },
     {
       "id": "nq-2",
       "unitId": "nghia-quan-lam-son",
       "at": [
-        8,
-        10
+        7,
+        2
       ]
     },
     {
-      "id": "voi-1",
-      "unitId": "voi-lam-son",
+      "id": "cung-2",
+      "unitId": "cung-thu-lam-son",
+      "at": [
+        9,
+        1
+      ]
+    },
+    {
+      "id": "nguyen-xi",
+      "unitId": "nguyen-xi",
+      "at": [
+        3,
+        6
+      ]
+    },
+    {
+      "id": "td-1",
+      "unitId": "thiet-dot-lam-son",
+      "at": [
+        3,
+        5
+      ]
+    },
+    {
+      "id": "nq-3",
+      "unitId": "nghia-quan-lam-son",
+      "at": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "tran-nguyen-han",
+      "unitId": "tran-nguyen-han",
       "at": [
         14,
-        10
+        6
+      ]
+    },
+    {
+      "id": "tq-1",
+      "unitId": "thuy-quan-lam-son",
+      "at": [
+        18,
+        3
+      ]
+    },
+    {
+      "id": "tq-2",
+      "unitId": "thuy-quan-lam-son",
+      "at": [
+        18,
+        9
+      ]
+    },
+    {
+      "id": "nguyen-trai",
+      "unitId": "nguyen-trai",
+      "at": [
+        21,
+        4
       ]
     }
   ],
   "enemies": [
     {
-      "id": "luu-thanh",
-      "unitId": "luu-thanh",
-      "at": [
-        7,
-        4
-      ],
-      "behavior": "hold",
-      "tag": "tam-giang"
-    },
-    {
-      "id": "tam-giang-1",
-      "unitId": "linh-minh",
-      "at": [
-        6,
-        5
-      ],
-      "behavior": "hold",
-      "tag": "tam-giang"
-    },
-    {
-      "id": "tam-giang-2",
-      "unitId": "no-minh",
+      "id": "vuong-thong-dq",
+      "unitId": "vuong-thong",
       "at": [
         8,
         5
       ],
       "behavior": "hold",
-      "tag": "tam-giang"
-    },
-    {
-      "id": "duong-bao-trinh",
-      "unitId": "duong-bao-trinh",
-      "at": [
-        14,
-        4
-      ],
-      "behavior": "hold",
-      "tag": "thi-cau"
-    },
-    {
-      "id": "thi-cau-1",
-      "unitId": "linh-minh",
-      "at": [
-        13,
-        5
-      ],
-      "behavior": "hold",
-      "tag": "thi-cau"
-    },
-    {
-      "id": "thi-cau-2",
-      "unitId": "no-minh",
-      "at": [
-        15,
-        5
-      ],
-      "behavior": "hold",
-      "tag": "thi-cau"
-    },
-    {
-      "id": "truong-lan",
-      "unitId": "truong-lan",
-      "at": [
-        19,
-        7
-      ],
-      "behavior": "hold",
-      "tag": "dieu-dieu"
-    },
-    {
-      "id": "dieu-dieu-1",
-      "unitId": "linh-minh",
-      "at": [
-        20,
-        8
-      ],
-      "behavior": "hold",
-      "tag": "dieu-dieu"
-    },
-    {
-      "id": "dieu-dieu-2",
-      "unitId": "sung-minh",
-      "at": [
-        18,
-        8
-      ],
-      "behavior": "hold",
-      "tag": "dieu-dieu"
-    },
-    {
-      "id": "kr-1",
-      "unitId": "quan-minh-khong-rut",
-      "at": [
-        3,
-        1
-      ],
-      "behavior": "charge",
+      "isBoss": true,
       "tag": "minh"
     },
     {
-      "id": "kr-2",
-      "unitId": "quan-minh-khong-rut",
+      "id": "dq-1",
+      "unitId": "linh-minh",
       "at": [
-        16,
-        0
+        8,
+        4
       ],
-      "behavior": "charge",
+      "behavior": "hold",
+      "tag": "minh"
+    },
+    {
+      "id": "dq-2",
+      "unitId": "linh-minh",
+      "at": [
+        8,
+        8
+      ],
+      "behavior": "hold",
+      "tag": "minh"
+    },
+    {
+      "id": "dq-3",
+      "unitId": "linh-minh",
+      "at": [
+        6,
+        6
+      ],
+      "behavior": "hold",
+      "tag": "minh"
+    },
+    {
+      "id": "dq-4",
+      "unitId": "linh-minh",
+      "at": [
+        11,
+        6
+      ],
+      "behavior": "hold",
+      "tag": "minh"
+    },
+    {
+      "id": "dq-5",
+      "unitId": "no-minh",
+      "at": [
+        7,
+        5
+      ],
+      "behavior": "hold",
+      "tag": "minh"
+    },
+    {
+      "id": "dq-6",
+      "unitId": "no-minh",
+      "at": [
+        10,
+        7
+      ],
+      "behavior": "hold",
+      "tag": "minh"
+    },
+    {
+      "id": "dq-7",
+      "unitId": "sung-minh",
+      "at": [
+        9,
+        5
+      ],
+      "behavior": "hold",
+      "tag": "minh"
+    },
+    {
+      "id": "dq-8",
+      "unitId": "ky-minh",
+      "at": [
+        9,
+        6
+      ],
+      "behavior": "hold",
       "tag": "minh"
     }
   ],
   "reinforcements": [
     {
+      "turn": 2,
+      "units": [
+        {
+          "id": "su-1",
+          "unitId": "gian-diep-minh",
+          "at": [
+            7,
+            4
+          ],
+          "behavior": "flee",
+          "goalArea": "bien-bac",
+          "tag": "su"
+        },
+        {
+          "id": "su-2",
+          "unitId": "gian-diep-minh",
+          "at": [
+            6,
+            7
+          ],
+          "behavior": "flee",
+          "goalArea": "bien-tay",
+          "tag": "su"
+        }
+      ]
+    },
+    {
       "turn": 4,
       "units": [
         {
-          "id": "kr-3",
-          "unitId": "quan-minh-khong-rut",
+          "id": "su-3",
+          "unitId": "gian-diep-minh",
           "at": [
-            0,
+            9,
             8
           ],
-          "behavior": "charge",
-          "tag": "minh"
+          "behavior": "flee",
+          "goalArea": "bien-nam",
+          "tag": "su"
         },
         {
-          "id": "kr-4",
-          "unitId": "ky-minh",
+          "id": "su-4",
+          "unitId": "gian-diep-minh",
           "at": [
-            21,
-            0
+            11,
+            4
           ],
-          "behavior": "charge",
-          "tag": "minh"
+          "behavior": "flee",
+          "goalArea": "bien-bac",
+          "tag": "su"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "units": [
+        {
+          "id": "su-5",
+          "unitId": "gian-diep-minh",
+          "at": [
+            10,
+            4
+          ],
+          "behavior": "flee",
+          "goalArea": "bien-tay",
+          "tag": "su"
+        },
+        {
+          "id": "su-6",
+          "unitId": "gian-diep-minh",
+          "at": [
+            7,
+            8
+          ],
+          "behavior": "flee",
+          "goalArea": "bien-nam",
+          "tag": "su"
         }
       ]
     }
   ],
   "events": [
     {
-      "id": "ba",
+      "id": "xuat",
       "trigger": {
-        "counter": "talked",
-        "atLeast": 3
+        "turn": 3,
+        "phase": "enemy"
       },
       "effects": [
         {
+          "type": "set-behavior",
+          "units": [
+            "dq-1",
+            "dq-3",
+            "dq-8"
+          ],
+          "behavior": "charge"
+        },
+        {
           "type": "notice",
-          "text": "Ba thành đã mở cửa ra hàng."
+          "text": "Quân trong thành mở cửa xông ra phá vây."
         }
       ]
-    }
-  ],
-  "talks": [
-    {
-      "by": "nguyen-trai",
-      "target": "luu-thanh",
-      "tag": "tam-giang",
-      "scene": "p8-ch08-tam-giang"
     },
     {
-      "by": "nguyen-trai",
-      "target": "duong-bao-trinh",
-      "tag": "thi-cau",
-      "scene": "p8-ch08-thi-cau"
+      "id": "xuat2",
+      "trigger": {
+        "turn": 6,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "set-behavior",
+          "units": [
+            "dq-2",
+            "dq-4",
+            "dq-5",
+            "dq-6"
+          ],
+          "behavior": "charge"
+        },
+        {
+          "type": "notice",
+          "text": "Vương Thông cho quân ra đánh lần nữa."
+        }
+      ]
     },
     {
-      "by": "nguyen-trai",
-      "target": "truong-lan",
-      "tag": "dieu-dieu",
-      "scene": "p8-ch08-dieu-dieu"
+      "id": "cao-dong",
+      "trigger": {
+        "turn": 5,
+        "phase": "player"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p8-ch08-cao-dong"
+        }
+      ]
     }
   ],
   "items": [],
   "objectives": {
     "primary": {
       "id": "main",
-      "text": "Nguyễn Trãi chiêu dụ cả ba thành: đứng kề Lưu Thanh, Đường Bảo Trinh, Trương Lân và chọn Đối thoại",
+      "text": "Giữ vòng vây hết lượt 9, không để quá 1 sứ giả lọt ra ngoài gọi viện",
       "condition": {
         "type": "all",
         "of": [
           {
-            "type": "counter-at-least",
-            "counter": "talk:luu-thanh",
-            "value": 1
+            "type": "turn-reached",
+            "value": 10
           },
           {
-            "type": "counter-at-least",
-            "counter": "talk:duong-bao-trinh",
-            "value": 1
-          },
-          {
-            "type": "counter-at-least",
-            "counter": "talk:truong-lan",
+            "type": "counter-at-most",
+            "counter": "escaped:su",
             "value": 1
           }
         ]
@@ -296,39 +450,24 @@
     },
     "secondary": [
       {
-        "id": "it-giet",
-        "text": "Hạ không quá 3 quân Minh",
+        "id": "kin",
+        "text": "Không sứ giả nào lọt ra",
         "condition": {
           "type": "counter-at-most",
-          "counter": "down:minh",
-          "value": 3
+          "counter": "escaped:su",
+          "value": 0
         },
         "reward": {
           "materials": 2
         }
       },
       {
-        "id": "khong-thanh",
-        "text": "Không hạ quân giữ thành nào",
+        "id": "muoi",
+        "text": "Hạ ít nhất 10 địch",
         "condition": {
-          "type": "all",
-          "of": [
-            {
-              "type": "counter-at-most",
-              "counter": "down:tam-giang",
-              "value": 0
-            },
-            {
-              "type": "counter-at-most",
-              "counter": "down:thi-cau",
-              "value": 0
-            },
-            {
-              "type": "counter-at-most",
-              "counter": "down:dieu-dieu",
-              "value": 0
-            }
-          ]
+          "type": "counter-at-least",
+          "counter": "down:minh",
+          "value": 10
         },
         "reward": {
           "materials": 2
@@ -337,11 +476,14 @@
     ],
     "character": [
       {
-        "id": "nhanh",
-        "text": "Chiêu dụ xong trong 8 lượt",
+        "id": "trai",
+        "text": "Nguyễn Trãi ở lầu dinh Bồ Đề hết lượt ít nhất 6 lượt (soạn thư)",
         "condition": {
-          "type": "turns-at-most",
-          "value": 8
+          "type": "unit-action",
+          "unitId": "nguyen-trai",
+          "action": "stand-on",
+          "area": "bo-de",
+          "turns": 6
         },
         "reward": {
           "materials": 1
@@ -351,37 +493,32 @@
     "mastery": [
       {
         "id": "ven-toan",
-        "text": "Không ai gục, hạ không quá 3 quân Minh",
+        "text": "Không đơn vị nào gục",
         "condition": {
-          "type": "all",
-          "of": [
-            {
-              "type": "no-unit-lost"
-            },
-            {
-              "type": "counter-at-most",
-              "counter": "down:minh",
-              "value": 3
-            }
-          ]
+          "type": "no-unit-lost"
         },
         "reward": {
           "items": {
-            "binh-phu": 1
+            "thien-menh-an": 1
           }
         }
       }
     ]
   },
   "hints": [
-    "Ba tướng giữ thành đứng yên trong thành. Đưa Nguyễn Trãi tới kề mỗi người và chọn Đối thoại: quân thành ấy sang phe ta.",
-    "Toán quân Minh không chịu hàng đổ tới từ phía bắc và phía tây. Hạ quá 3 quân Minh là mất nhiệm vụ phụ: chắn đường và che Nguyễn Trãi."
+    "Lượt 2, 4, 6 có sứ giả trong thành lẻn ra bằng bốn cửa, chạy về mép bắc, tây hoặc nam. Chặn ở cửa là chắc nhất.",
+    "Lượt 3 và lượt 6 quân trong thành xông ra. Nguyễn Trãi ở lầu Bồ Đề bên kia sông: để ông ở đó cho trọn nhiệm vụ nhân vật."
   ],
   "rewards": {
     "materials": 3
   },
   "deployment": {
     "forced": [
+      "le-loi",
+      "dinh-le",
+      "ly-trien",
+      "nguyen-xi",
+      "tran-nguyen-han",
       "nguyen-trai"
     ]
   },

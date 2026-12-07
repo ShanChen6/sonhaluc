@@ -3,545 +3,534 @@
   "part": 1,
   "stage": 2,
   "number": 7,
-  "title": "Khảo Sát Bạch Đằng",
-  "context": "Năm 938 nghe tin Lưu Hoằng Tháo sắp đem thủy quân vào, Ngô Quyền sai đóng cọc lớn đầu vạt nhọn bịt sắt ở cửa sông Bạch Đằng, chờ nước triều lên thì cọc chìm. Việc cắm cọc trong đêm là diễn giải của game.",
-  "seed": 937,
+  "title": "Diệt Trừ Nội Phản (938)",
+  "context": "Năm 938 Ngô Quyền đem quân từ Ái Châu ra đánh Kiều Công Tiễn ở Đại La, giết Công Tiễn trước khi quân Nam Hán kịp sang cứu. Nguyễn Tất Tố là nhân vật theo thần tích địa phương, Toàn thư không chép.",
+  "seed": 936,
   "map": {
     "rows": [
-      "hh...ff...hhh....f...hh.fff...hh",
-      "....v.......f....fvv....fffvv.hh",
-      "....vL......f.....vv..........rr",
-      "mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrr",
-      "rrrrrrrrmmmrrrrrmmmrrrrrrrrrrrrr",
-      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
-      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
-      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
-      "rrrrrrrrmmmrrrrrrrrrrrrrrrrrrrrr",
-      "rrrrrrrrmmmrrrrrrrrrrrrrrrrrrrrr",
-      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
-      "rrrrrrrrrrrrrrrrrrrmmmrrrrrrrrrr",
-      "lllrrrrrrrrrrrrrrrrmmmrrrrrrrrrr",
-      "lllrrrrrrrrrrrrrrrrrrrrrrrllllrr",
-      "lllrrrrrrrrrrrrrrrrrrrrrrrllllrr",
-      "lllrmmmmrrrrrrrmmmrrrrrrrrllllrr",
-      "mmmmmmmmmmmmmmrrmmmmmmmmmmmmmmrr",
-      "..........hhh.rr..............rr",
-      "..fff..v..hhh.rr....ffff......rr",
-      "..fff.........bb....ffff.hhhhhrr",
-      ".......ffffff.rrvv..ffff.hhhhhrr",
-      ".......ffffff.rr....ffff.hhhhhrr"
+      "fffff.....hhhhh...ffffff..llrrrr",
+      "fffff.....hhhhh...ffffff..llrrrr",
+      "fffff..wwwwwwwwwbwwwwwwwwwllrrrr",
+      "fffff..wWWWWWWWWGWWWWWWWWwllrrrr",
+      "hh.....wW.......=...WWWWWwllrrrr",
+      "hh.....wWR.Lvv..=...W..WWw..rrrr",
+      "hh..v..wRR......=...W..WWw..rrrr",
+      "...L...wWR...F..=...WgWWWw.Brrrr",
+      ".......wWR.....P=PP.....Ww.Brrrr",
+      ".......wWR.....P=PP.....Ww.Brrrr",
+      "=======bgR==============W===rrrr",
+      ".......wWR.....P=PP.....Ww.Brrrr",
+      ".......wWR......=.......Ww.Brrrr",
+      ".......wWR...F..=..F....Ww.Brrrr",
+      ".......wRR......=.fff.v.Ww..rrrr",
+      "WWWWWWWwWR..v...=.fff.v.Ww..rrrr",
+      "W..F..WwW.......=.......Ww..rrrr",
+      "W.....WwWWWWWWWWWWWWGWWWWw..rrrr",
+      "W.....gwwwwwwwwwwwwwwwwwww..rrrr",
+      "W.....W.sssssss.fffffffhhhh.rrrr",
+      "W.....W.sssssss.fffffffhhhh.rrrr",
+      "WWWWWWW.sssssss.fffffffhhhh.rrrr"
     ],
-    "current": "E",
     "legend": {
       "b": "bridge",
+      "W": "citadel-wall",
+      "B": "ferry",
       "f": "forest",
+      "F": "fort",
+      "g": "gate",
+      "G": "gate-closed",
       "h": "hill",
-      "m": "mudflat",
+      "P": "palace",
       ".": "plain",
+      "R": "rampart",
       "l": "reeds",
       "r": "river",
+      "=": "road",
+      "w": "shallow-water",
       "L": "smithy",
+      "s": "swamp",
       "v": "village"
     }
   },
   "areas": {
-    "site-a": {
+    "command": {
       "rect": [
-        3,
-        3,
-        6,
-        5
-      ]
-    },
-    "site-b": {
-      "rect": [
-        10,
-        14,
-        14,
-        16
-      ]
-    },
-    "site-c": {
-      "rect": [
-        22,
-        3,
-        25,
-        5
-      ]
-    },
-    "site-d": {
-      "rect": [
-        7,
-        7,
-        11,
-        10
-      ]
-    },
-    "site-e": {
-      "rect": [
-        12,
-        3,
         15,
-        5
-      ]
-    },
-    "site-f": {
-      "rect": [
+        8,
         18,
-        10,
-        22,
-        13
+        11
       ]
     },
-    "stake-zone": {
-      "rect": [
-        2,
-        3,
-        29,
-        16
+    "walls": {
+      "tiles": [
+        [
+          9,
+          5
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          7
+        ],
+        [
+          9,
+          8
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          9,
+          12
+        ],
+        [
+          9,
+          13
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          9,
+          14
+        ],
+        [
+          9,
+          15
+        ]
       ]
     },
-    "exit-east": {
-      "rect": [
-        31,
-        4,
-        31,
-        15
+    "side-gate-tile": {
+      "tiles": [
+        [
+          16,
+          3
+        ]
       ]
     },
-    "lang-chai": {
+    "nguc": {
       "rect": [
-        27,
         1,
-        28,
-        1
+        16,
+        6,
+        20
       ]
     },
-    "cat-ngam": {
-      "rect": [
-        27,
-        4,
-        27,
-        15
+    "cong-nuoc": {
+      "tiles": [
+        [
+          20,
+          17
+        ]
       ]
     }
   },
-  "turnLimit": 14,
-  "startingSupply": 60,
-  "startingMorale": 60,
+  "turnLimit": 12,
+  "startingSupply": 70,
+  "startingMorale": 65,
   "player": [
     {
       "id": "ngo-quyen",
       "unitId": "ngo-quyen",
       "at": [
         2,
-        1
-      ]
-    },
-    {
-      "id": "thuy-tuong-1",
-      "unitId": "thuy-tuong-ven-song",
-      "at": [
-        1,
-        5
-      ]
-    },
-    {
-      "id": "thuy-tuong-2",
-      "unitId": "thuy-tuong-ven-song",
-      "at": [
-        1,
-        8
-      ]
-    },
-    {
-      "id": "nguyen-tat-to",
-      "unitId": "nguyen-tat-to",
-      "at": [
-        1,
-        7
-      ],
-      "moveType": "amphibious"
-    },
-    {
-      "id": "duong-tam-kha",
-      "unitId": "duong-tam-kha",
-      "at": [
-        1,
-        17
+        10
       ]
     },
     {
       "id": "dinh-cong-tru",
       "unitId": "dinh-cong-tru",
       "at": [
-        2,
-        17
+        3,
+        9
+      ]
+    },
+    {
+      "id": "duong-tam-kha",
+      "unitId": "duong-tam-kha",
+      "at": [
+        3,
+        11
+      ]
+    },
+    {
+      "id": "duong-nhu-ngoc",
+      "unitId": "duong-nhu-ngoc",
+      "at": [
+        1,
+        10
       ]
     },
     {
       "id": "no-thu",
       "unitId": "no-thu-ai-chau",
       "at": [
-        3,
-        1
+        2,
+        8
+      ]
+    },
+    {
+      "id": "nghia-binh-1",
+      "unitId": "nghia-binh-ai-chau",
+      "at": [
+        2,
+        12
       ]
     }
   ],
   "enemies": [
     {
-      "id": "tham-1",
-      "unitId": "thuyen-do-tham",
-      "at": [
-        26,
-        7
-      ],
-      "behavior": "raid",
-      "tag": "do-tham"
-    },
-    {
-      "id": "tham-2",
-      "unitId": "thuyen-do-tham",
-      "at": [
-        28,
-        11
-      ],
-      "behavior": "in-range",
-      "tag": "do-tham"
-    },
-    {
-      "id": "tham-3",
-      "unitId": "thuyen-do-tham",
-      "at": [
-        24,
-        14
-      ],
-      "behavior": "in-range",
-      "tag": "do-tham"
-    },
-    {
-      "id": "tuan-bo-1",
-      "unitId": "linh-tuan-nam-han",
+      "id": "cong-tay",
+      "unitId": "then-cong",
       "at": [
         8,
-        18
+        10
+      ],
+      "tag": "cong"
+    },
+    {
+      "id": "thap-1",
+      "unitId": "thap-no",
+      "at": [
+        8,
+        6
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "thap-2",
+      "unitId": "thap-no",
+      "at": [
+        8,
+        14
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "thu-1",
+      "unitId": "linh-thu-thanh",
+      "at": [
+        9,
+        9
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "thu-2",
+      "unitId": "linh-thu-thanh",
+      "at": [
+        9,
+        11
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "thu-3",
+      "unitId": "linh-dao-don",
+      "at": [
+        14,
+        9
+      ],
+      "behavior": "guard-area",
+      "guardArea": "command"
+    },
+    {
+      "id": "thu-4",
+      "unitId": "linh-thu-thanh",
+      "at": [
+        17,
+        13
+      ],
+      "behavior": "guard-area",
+      "guardArea": "command"
+    },
+    {
+      "id": "cung-thanh",
+      "unitId": "cung-thu-don",
+      "at": [
+        16,
+        6
       ],
       "behavior": "in-range"
     },
     {
-      "id": "tuan-bo-2",
-      "unitId": "cung-tuan-nam-han",
+      "id": "kieu-cong-tien",
+      "unitId": "kieu-cong-tien",
       "at": [
-        9,
+        16,
+        9
+      ],
+      "behavior": "hold",
+      "isBoss": true
+    },
+    {
+      "id": "nguc-1",
+      "unitId": "nguc-giam",
+      "at": [
+        2,
         19
       ],
-      "behavior": "in-range"
+      "tag": "nguc"
+    },
+    {
+      "id": "gac-nguc",
+      "unitId": "cai-nguc",
+      "at": [
+        4,
+        18
+      ],
+      "behavior": "guard-area",
+      "guardArea": "nguc"
+    },
+    {
+      "id": "gac-nguc-2",
+      "unitId": "linh-khien-don",
+      "at": [
+        5,
+        17
+      ],
+      "behavior": "guard-area",
+      "guardArea": "nguc"
+    },
+    {
+      "id": "gac-kho",
+      "unitId": "linh-dao-don",
+      "at": [
+        21,
+        8
+      ],
+      "behavior": "hold"
     }
   ],
   "reinforcements": [],
   "events": [
     {
-      "id": "coc-a",
+      "id": "giai-cuu",
       "trigger": {
-        "counter": "presence:site-a",
-        "atLeast": 2
+        "defeated": "nguc-1"
       },
       "effects": [
-        {
-          "type": "spawn",
-          "faction": "player",
-          "units": [
-            {
-              "id": "coc-a",
-              "unitId": "cum-coc",
-              "at": [
-                5,
-                4
-              ],
-              "moveType": "amphibious",
-              "tag": "cum-coc"
-            }
-          ]
-        },
-        {
-          "type": "counter",
-          "name": "stakes-built",
-          "add": 1
-        },
-        {
-          "type": "notice",
-          "text": "Hàng cọc thứ nhất đã cắm xong."
-        }
-      ]
-    },
-    {
-      "id": "coc-b",
-      "trigger": {
-        "counter": "presence:site-b",
-        "atLeast": 2
-      },
-      "effects": [
-        {
-          "type": "spawn",
-          "faction": "player",
-          "units": [
-            {
-              "id": "coc-b",
-              "unitId": "cum-coc",
-              "at": [
-                12,
-                14
-              ],
-              "moveType": "amphibious",
-              "tag": "cum-coc"
-            }
-          ]
-        },
-        {
-          "type": "counter",
-          "name": "stakes-built",
-          "add": 1
-        },
-        {
-          "type": "notice",
-          "text": "Hàng cọc thứ hai đã cắm xong."
-        }
-      ]
-    },
-    {
-      "id": "coc-c",
-      "trigger": {
-        "counter": "presence:site-c",
-        "atLeast": 2
-      },
-      "effects": [
-        {
-          "type": "spawn",
-          "faction": "player",
-          "units": [
-            {
-              "id": "coc-c",
-              "unitId": "cum-coc",
-              "at": [
-                23,
-                4
-              ],
-              "moveType": "amphibious",
-              "tag": "cum-coc"
-            }
-          ]
-        },
-        {
-          "type": "counter",
-          "name": "stakes-built",
-          "add": 1
-        },
-        {
-          "type": "notice",
-          "text": "Hàng cọc thứ ba đã cắm xong."
-        }
-      ]
-    },
-    {
-      "id": "coc-d",
-      "trigger": {
-        "counter": "presence:site-d",
-        "atLeast": 2
-      },
-      "effects": [
-        {
-          "type": "spawn",
-          "faction": "player",
-          "units": [
-            {
-              "id": "coc-d",
-              "unitId": "cum-coc",
-              "at": [
-                9,
-                7
-              ],
-              "moveType": "amphibious",
-              "tag": "cum-coc"
-            }
-          ]
-        },
-        {
-          "type": "counter",
-          "name": "stakes-built",
-          "add": 1
-        },
-        {
-          "type": "notice",
-          "text": "Hàng cọc thứ tư đã cắm xong."
-        }
-      ]
-    },
-    {
-      "id": "coc-e",
-      "trigger": {
-        "counter": "presence:site-e",
-        "atLeast": 2
-      },
-      "effects": [
-        {
-          "type": "spawn",
-          "faction": "player",
-          "units": [
-            {
-              "id": "coc-e",
-              "unitId": "cum-coc",
-              "at": [
-                13,
-                4
-              ],
-              "moveType": "amphibious",
-              "tag": "cum-coc"
-            }
-          ]
-        },
-        {
-          "type": "counter",
-          "name": "stakes-built",
-          "add": 1
-        },
-        {
-          "type": "notice",
-          "text": "Hàng cọc thứ năm đã cắm xong."
-        }
-      ]
-    },
-    {
-      "id": "coc-f",
-      "trigger": {
-        "counter": "presence:site-f",
-        "atLeast": 2
-      },
-      "effects": [
-        {
-          "type": "spawn",
-          "faction": "player",
-          "units": [
-            {
-              "id": "coc-f",
-              "unitId": "cum-coc",
-              "at": [
-                20,
-                10
-              ],
-              "moveType": "amphibious",
-              "tag": "cum-coc"
-            }
-          ]
-        },
-        {
-          "type": "counter",
-          "name": "stakes-built",
-          "add": 1
-        },
-        {
-          "type": "notice",
-          "text": "Hàng cọc thứ sáu đã cắm xong."
-        }
-      ]
-    },
-    {
-      "id": "thuy-tuong-coc",
-      "trigger": {
-        "counter": "stakes-built",
-        "atLeast": 6
-      },
-      "if": {
-        "type": "any",
-        "of": [
-          {
-            "type": "units-in-area",
-            "area": "stake-zone",
-            "units": [
-              "thuy-tuong-1"
-            ]
-          },
-          {
-            "type": "units-in-area",
-            "area": "stake-zone",
-            "units": [
-              "thuy-tuong-2"
-            ]
-          }
-        ]
-      },
-      "effects": [
-        {
-          "type": "counter",
-          "name": "thuy-tuong-o-coc",
-          "add": 1
-        }
-      ]
-    },
-    {
-      "id": "cat-ngam",
-      "trigger": {
-        "reached": "lang-chai"
-      },
-      "effects": [
-        {
-          "type": "set-tiles",
-          "area": "cat-ngam",
-          "terrain": "shallow-water"
-        },
         {
           "type": "scene",
-          "id": "p1-ch07-cat-ngam"
+          "id": "p1-ch07-tat-to"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "nguyen-tat-to",
+              "unitId": "nguyen-tat-to",
+              "at": [
+                2,
+                19
+              ],
+              "moveType": "amphibious"
+            }
+          ]
+        },
+        {
+          "type": "counter",
+          "name": "thu-phuc-tat-to",
+          "add": 1
+        },
+        {
+          "type": "set-tiles",
+          "area": "cong-nuoc",
+          "terrain": "gate"
+        },
+        {
+          "type": "notice",
+          "text": "Nguyễn Tất Tố chỉ cống nước dưới tường nam: cống đã mở."
+        }
+      ]
+    },
+    {
+      "id": "cong-phu",
+      "trigger": {
+        "turn": 5,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Cổng phụ phía bắc mở: quân trong thành đánh ra."
+        },
+        {
+          "type": "set-tiles",
+          "area": "side-gate-tile",
+          "terrain": "gate"
+        },
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "phan-cong-1",
+              "unitId": "linh-thu-thanh",
+              "at": [
+                16,
+                4
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "phan-cong-2",
+              "unitId": "linh-dao-don",
+              "at": [
+                15,
+                4
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "phan-cong-3",
+              "unitId": "cung-thu-don",
+              "at": [
+                17,
+                4
+              ],
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ke-vai",
+      "trigger": {
+        "defeated": "kieu-cong-tien"
+      },
+      "if": {
+        "type": "adjacent",
+        "a": "dinh-cong-tru",
+        "b": "ngo-quyen"
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "cong-tru-ke-vai",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "vien-nam-han",
+      "trigger": {
+        "turn": 6,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Thuyền Nam Hán cập bến phía đông: viện binh đã tới."
+        },
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "vien-1",
+              "unitId": "thuyen-nhe-nam-han",
+              "at": [
+                29,
+                9
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "vien-2",
+              "unitId": "thuyen-nhe-nam-han",
+              "at": [
+                29,
+                12
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "vien-3",
+              "unitId": "linh-tuan-nam-han",
+              "at": [
+                27,
+                8
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "vien-4",
+              "unitId": "cung-tuan-nam-han",
+              "at": [
+                27,
+                12
+              ],
+              "behavior": "charge"
+            }
+          ]
         }
       ]
     }
   ],
-  "vision": 3,
   "items": [
     {
       "id": "ruong-hiem",
       "tag": "ruong",
-      "name": "Hòm rượu của lái buôn",
+      "name": "Rương binh khí trong thành",
       "at": [
-        24,
-        0
+        22,
+        5
       ],
       "loot": {
-        "item": "ruou-khao-quan"
+        "weapon": "dai-dao"
       }
     }
   ],
   "objectives": {
     "primary": {
       "id": "main",
-      "text": "Cắm đủ 6 hàng cọc (đứng ở mỗi chỗ cắm cọc 2 lượt)",
+      "text": "Hạ Kiều Công Tiễn trước lượt 13",
       "condition": {
-        "type": "counter-at-least",
-        "counter": "stakes-built",
-        "value": 6
+        "type": "defeat-unit",
+        "unitId": "kieu-cong-tien"
       }
     },
     "secondary": [
       {
-        "id": "nhanh",
-        "text": "Hoàn thành trong 10 lượt",
+        "id": "tat-to",
+        "text": "Phá ngục phía tây nam, thu phục Nguyễn Tất Tố",
         "condition": {
-          "type": "turns-at-most",
-          "value": 10
+          "type": "counter-at-least",
+          "counter": "thu-phuc-tat-to",
+          "value": 1
         },
         "reward": {
-          "items": {
-            "binh-phu": 1
-          }
+          "materials": 2
         }
       }
     ],
     "character": [
       {
-        "id": "thuy-tuong",
-        "text": "Có Thủy tướng ven sông ở khu bãi cọc khi hàng cọc cuối cùng xong",
+        "id": "cong-tru",
+        "text": "Đinh Công Trứ đứng kề Ngô Quyền khi Kiều Công Tiễn gục",
         "condition": {
           "type": "counter-at-least",
-          "counter": "thuy-tuong-o-coc",
+          "counter": "cong-tru-ke-vai",
           "value": 1
         },
         "reward": {
@@ -551,40 +540,27 @@
     ],
     "mastery": [
       {
-        "id": "coc",
-        "text": "Không để hàng cọc nào bị phá, không thuyền do thám nào thoát",
+        "id": "truoc-vien",
+        "text": "Hạ Kiều Công Tiễn trước khi viện binh Nam Hán tới (xong trong 7 lượt)",
         "condition": {
-          "type": "all",
-          "of": [
-            {
-              "type": "counter-at-most",
-              "counter": "down:cum-coc",
-              "value": 0
-            },
-            {
-              "type": "counter-at-most",
-              "counter": "escaped:do-tham",
-              "value": 0
-            }
-          ]
+          "type": "turns-at-most",
+          "value": 7
         },
         "reward": {
-          "weapons": [
-            "no-cung"
-          ]
+          "items": {
+            "chien-ma-lenh": 1
+          }
         }
       }
     ]
   },
   "hints": [
-    "Trận đêm: chỉ thấy địch trong 3 ô quanh quân ta.",
-    "Mỗi hàng cọc cần quân ta đứng ở chỗ cắm cọc 2 lượt ta, cộng dồn: chia quân ra nhiều chỗ cùng lúc.",
-    "Bộ binh chỉ đứng được trên bãi bồi hai bên bờ; thuyền và Nguyễn Tất Tố xuống được giữa sông.",
-    "Ngư dân ở xóm cửa biển (góc đông bắc) biết lúc nước rút có dải cát ngầm lội được sang bờ nam.",
-    "Chở quân qua sông: bộ binh đứng kề thuyền chọn \"Lên thuyền\" (thuyền nhẹ chở 1 người, chở người thì đi ít đi 1 ô); thuyền tới bờ kia chọn \"Thả … lên bờ\"."
+    "Then cổng tây phải phá mới vào được. Lượt 6 thuyền Nam Hán cập bến phía đông.",
+    "Ngục ở góc tây nam: phá cửa ngục thì Nguyễn Tất Tố theo về phe ta, ông biết một lối vào thành khác.",
+    "Cổng phụ phía bắc mở ở lượt 5."
   ],
   "rewards": {
-    "materials": 1
+    "materials": 2
   },
   "deployment": {
     "forced": [
@@ -597,14 +573,14 @@
   },
   "finds": [
     {
-      "id": "do-lang",
+      "id": "lo-ren-ngoai-o",
       "at": [
-        16,
-        20
+        3,
+        7
       ],
-      "name": "Nhà ngư dân",
+      "name": "Lò rèn ngoại ô",
       "loot": {
-        "item": "luong-kho"
+        "weapon": "giao-sat"
       }
     }
   ]

@@ -42,9 +42,10 @@ Vũ khí mới: Hỏa súng (`firearm`, tầm 1–2), Hỏa pháo (`siege`, tầ
 | 5 | `p7-ch05` Trinh Sát Bến Hải Triều (1390) | Đưa Ba Lậu Kê về doanh ta | Đêm (tầm nhìn 4); lính gác chỉ đánh khi bị chạm; lượt 4 doanh Chiêm biết và đổ ra | Bắt sống tiểu tướng Chiêm (hư cấu) |
 | 6 | `p7-ch06` Đại Chiến Sông Hải Triều (1390) | Hạ thuyền sơn xanh của Chế Bồng Nga | Sương (tầm nhìn 4); Ba Lậu Kê lên gò giữa đê thì thuyền xanh luôn hiện; hỏa khí bắn từ bờ | Hạ Chế Bồng Nga trước lượt 10 |
 | 7 | `p7-ch07` Dẹp Loạn Nông Cống (1390) | Hạ Nguyễn Kỵ (Lỗ Vương) | Đồn núi; Thần Cơ Pháo phá đồn mạnh | Không mất đơn vị nào |
-| 8 | `p7-ch08` Sóng Ngầm Tây Đô (1397) | Đưa cậu bé Trần Nguyên Hãn ra bìa rừng | Đêm (tầm nhìn 3); vùng đuốc quanh lính tuần, bước vào là báo động | Không bị phát hiện |
-| 9 | `p7-ch09` Mật Mưu Đốn Sơn (1399) | Ba mật sứ tới đúng ba phủ | Đêm; hai vùng đèn; lượt 3 đổi gác, hai chốt giữa bỏ trống tới lượt 5 | Lấy Danh Sách Thanh Trừng (hư cấu) |
-| 10 | `p7-ch10` Hội Thề Đốn Sơn (1399) | Đưa Trần Nguyên Hãn xuống bến sông | Cấm vệ kéo tới mọi phía mỗi 2 lượt; kết chương đúng sử (Khát Chân bị bắt, bị giết) | Hạ tướng cấm vệ (hư cấu) |
+| 8 | `p7-ch08` Đá Cho Thành Tây Đô (1397) | mới (trận phi chiến đấu, 08/12/2026) | Lấy đủ 5 khối đá ở các mỏ | thú hoang; xem [tran-phi-chien.md](tran-phi-chien.md) |
+| 9 | `p7-ch09` Sóng Ngầm Tây Đô (1397) | Đưa cậu bé Trần Nguyên Hãn ra bìa rừng | Đêm (tầm nhìn 3); vùng đuốc quanh lính tuần, bước vào là báo động | Không bị phát hiện |
+| 10 | `p7-ch10` Mật Mưu Đốn Sơn (1399) | Ba mật sứ tới đúng ba phủ | Đêm; hai vùng đèn; lượt 3 đổi gác, hai chốt giữa bỏ trống tới lượt 5 | Lấy Danh Sách Thanh Trừng (hư cấu) |
+| 11 | `p7-ch11` Hội Thề Đốn Sơn (1399) | Đưa Trần Nguyên Hãn xuống bến sông | Cấm vệ kéo tới mọi phía mỗi 2 lượt; kết chương đúng sử (Khát Chân bị bắt, bị giết) | Hạ tướng cấm vệ (hư cấu) |
 
 ## 4. Ghi chú
 

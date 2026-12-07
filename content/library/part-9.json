@@ -12,6 +12,15 @@
     },
     {
       "chapterId": "p9-ch02",
+      "title": "Chăn trâu ở Hoài Nhân",
+      "paragraphs": [
+        "Vào Nam năm 1625, Đào Duy Từ tới Hoài Nhân, ở chăn trâu cho một nhà giàu. Người chủ thấy ông có học, tiến cử với Khám lý Trần Đức Hòa; Đức Hòa quý ông, gả con gái và về sau dâng bài *Ngọa Long cương* của ông lên chúa Sãi."
+      ],
+      "source": "*Đại Nam thực lục*, Tiền biên.",
+      "inGame": "Trận lùa trâu qua khe suối, giữ đàn khỏi hổ và lợn rừng là hư cấu."
+    },
+    {
+      "chapterId": "p9-ch03",
       "title": "Ngọa Long cương",
       "paragraphs": [
         "Ở Hoài Nhân, Đào Duy Từ chăn trâu cho một phú ông, được khám lý Trần Đức Hòa gả con gái. Năm 1627 Đức Hòa dâng chúa bài Ngọa Long cương của ông. Chúa vời tới, phong Nha úy, tước Lộc Khê hầu, giao trông coi việc quân trong ngoài."
@@ -20,7 +29,7 @@
       "inGame": "Ba trận sa bàn là hư cấu."
     },
     {
-      "chapterId": "p9-ch03",
+      "chapterId": "p9-ch04",
       "title": "Ta chẳng nhận sắc",
       "paragraphs": [
         "Năm 1630 Đào Duy Từ bày kế trả sắc phong của họ Trịnh: đúc mâm đồng hai đáy giấu sắc, sai Văn Khuông đem dâng chúa Trịnh. Văn Khuông ứng đối trôi chảy rồi lẻn về; người Trịnh tách mâm thấy bốn câu ẩn ngữ, ghép lại thành \"ta chẳng nhận sắc\"."
@@ -29,7 +38,7 @@
       "inGame": "Cuộc đuổi bắt và bản đồ bố phòng là hư cấu."
     },
     {
-      "chapterId": "p9-ch04",
+      "chapterId": "p9-ch05",
       "title": "Lũy Trường Dục",
       "paragraphs": [
         "Đào Duy Từ khuyên chúa thôi nộp thuế cho họ Trịnh và đắp lũy giữ biên. Tháng 3 năm 1630 quân dân hai trấn đắp lũy từ chân núi Trường Dục tới bãi cát Hạc Hải, hơn một tháng thì xong."
@@ -38,7 +47,7 @@
       "inGame": "Toán do thám quấy phá và Mạc Cảnh Huống có mặt là cách kể của game."
     },
     {
-      "chapterId": "p9-ch05",
+      "chapterId": "p9-ch06",
       "title": "Nam Bố Chính",
       "paragraphs": [
         "Tháng 9 năm 1630, theo lời Đào Duy Từ, chúa sai Nguyễn Đình Hùng đánh lấy châu Nam Bố Chính để giữ vững sông Gianh. Đình Hùng chém tướng giữ châu, lập dinh Bố Chính. Từ đây sông Gianh thành ranh giới hai miền."
@@ -47,7 +56,7 @@
       "inGame": "Thay cho trận \"vượt sông Gianh năm 1633\" của thiết kế cũ, không có trong sử."
     },
     {
-      "chapterId": "p9-ch06",
+      "chapterId": "p9-ch07",
       "title": "Lũy Thầy",
       "paragraphs": [
         "Năm 1631 Đào Duy Từ và Nguyễn Hữu Dật đắp lũy Nhật Lệ, từ cửa biển tới núi Đâu Mâu, dài hơn 3.000 trượng, ngoài đóng gỗ lim, trong đắp đất, nhiều pháo đài; lại đặt xích sắt chắn cửa biển. Dân gian gọi là Lũy Thầy. Cùng thời, chúa lập ty Nội pháo tượng đúc súng."
@@ -56,7 +65,7 @@
       "inGame": "Trận quân Trịnh thử lũy là hư cấu."
     },
     {
-      "chapterId": "p9-ch07",
+      "chapterId": "p9-ch08",
       "title": "Nhật Lệ năm 1633",
       "paragraphs": [
         "Cuối năm 1633 Trịnh Tráng đem đại quân tới cửa Nhật Lệ, hẹn một hoàng tử Nguyễn làm nội ứng. Nguyễn Phúc Kiều đóng cọc chặn cửa biển, Nguyễn Hữu Dật đắp thêm lũy Trường Sa. Không thấy nội ứng, quân Trịnh đứng chờ hơn một tuần rồi chán nản; quân Nguyễn xông ra, quân Trịnh chết quá nửa."
@@ -65,7 +74,7 @@
       "inGame": "Đào Duy Từ, Nguyễn Hữu Tiến, Mạc Cảnh Huống có mặt là suy diễn."
     },
     {
-      "chapterId": "p9-ch08",
+      "chapterId": "p9-ch09",
       "title": "Hổ trướng khu cơ",
       "paragraphs": [
         "Tháng 10 năm 1634 Đào Duy Từ mất, thọ 63 tuổi. Ông giúp chúa Nguyễn 8 năm, đứng đầu công thần khai quốc. Tập binh thư *Hổ trướng khu cơ* của ông còn truyền lại; đời Minh Mệnh ông được truy phong Hoằng quốc công."
@@ -74,7 +83,7 @@
       "inGame": "Trận mùa mưa và cảnh trao sách là hư cấu."
     },
     {
-      "chapterId": "p9-ch09",
+      "chapterId": "p9-ch10",
       "title": "Phấn cô trì",
       "paragraphs": [
         "Năm 1648 quân Trịnh Đào đánh vào Quảng Bình. Trương Phúc Phấn giữ lũy Trường Dục, giặc đánh dữ mà không lấy được. Đêm ấy Nguyễn Hữu Tiến đem hơn trăm voi đánh úp doanh Trịnh, bắt được hai tướng; ĐNTL gọi đây là trận thắng lớn nhất từ khi chia cõi. Tù binh được đưa vào nam khai hoang."
@@ -83,7 +92,7 @@
       "inGame": "Đập xả lũ, pháo đài ngụy trang trong thiết kế cũ là hư cấu nên đã bỏ."
     },
     {
-      "chapterId": "p9-ch10",
+      "chapterId": "p9-ch11",
       "title": "Bảy huyện Nghệ An",
       "paragraphs": [
         "Năm 1655 quân Nguyễn do Nguyễn Hữu Tiến, Nguyễn Hữu Dật cầm đầu vượt sông Gianh, lấy dinh Hà Trung, tiến ra Nghệ An, giữ bảy huyện phía nam sông Lam. Năm 1660 quân Trịnh phản công, Hữu Tiến rút về; bảy huyện trở về Bắc Hà, sông Gianh vẫn là ranh giới."

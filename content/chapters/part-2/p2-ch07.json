@@ -3,95 +3,85 @@
   "part": 2,
   "stage": 2,
   "number": 7,
-  "title": "Huyết Chiến Tây Phù Liệt",
-  "context": "Sứ quân Nguyễn Siêu (Nguyễn Hữu Công) giữ Tây Phù Liệt. Theo truyền thống, Bộ Lĩnh đánh trại Tây Phù Liệt, Nguyễn Siêu thua chạy rồi chết. Trận đêm và các tháp đèn hiệu là diễn giải của game.",
-  "seed": 2207,
+  "title": "Kế Sách \"Hòa Thân\"",
+  "context": "Ngô Nhật Khánh giữ Đường Lâm, Ngô Xương Xí giữ Bình Kiều, đều là dòng dõi Ngô Vương. Toàn thư chép Nhật Khánh về hàng; Bộ Lĩnh lấy mẹ Nhật Khánh làm vợ, gả con gái cho Nhật Khánh để ràng buộc. Việc gặp cả hai trên một bản đồ là sắp đặt của game.",
+  "seed": 2206,
   "map": {
     "legend": {
-      "c": "cave",
       "W": "citadel-wall",
-      "x": "cliff",
       "f": "forest",
       "F": "fort",
       "g": "gate",
       "G": "gate-closed",
       "h": "hill",
-      "M": "mountain",
       "P": "palace",
       ".": "plain",
+      "l": "reeds",
       "=": "road",
       "L": "smithy",
       "s": "swamp",
       "v": "village"
     },
     "rows": [
-      "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM",
-      "M...............................",
-      "M.fff....................hhhh...",
-      "M.fff.......===========..hhhh...",
-      "M.fff....xxx=.........=..hhhh...",
-      "M........xxx=.........=.........",
-      "M........xxx=..fff..MM.WWWWWWWWx",
-      "M........xxx=..fff..MM.WF.....Wx",
-      "M........xxx=..fff..MM.W......Wx",
-      "M...........=.......MM.W..PPP.Wx",
-      "M===MMMM....===========g..PPP.Wx",
-      "M..=MMMM....=..........W..PPP.Wx",
-      "M..=MMMM....=...xxxx...W......Wx",
-      "M..=........=...xxxx...W.....FWx",
-      "M..==========...xxxx...WWWWGWWWx",
-      "M.....ssss......xxxx..xxxxxxxxxx",
-      "M.....ssss...fff......xxxxxxxxxx",
-      "M.....ssss...fff...............x",
-      "M............fff...............x",
-      "M.vL.........fff...............x",
-      "M.............c................x",
-      "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM"
+      ".............fff.............fff",
+      ".vv...........P..............fff",
+      ".v..........hhhhh...WWWWGWWWWfff",
+      "..............=.....WF......Wfff",
+      "..............=.....W...PPP.Wfff",
+      "..............=....=g...PPP.W...",
+      "..............=....=W...PPP.W...",
+      "====================W.......W...",
+      ".....=.............=W......FW...",
+      ".....=...ffff......=WWWWWWWWW...",
+      ".....=...ffff......=............",
+      ".....=...ffff..hhh.=..ffff......",
+      ".....=.........hhh.=..ffff....Lv",
+      "..WWWgWWWW.....hhh.=............",
+      "..W......W.........=............",
+      "..W......W.........==========...",
+      "..W.PPP..W......................",
+      "..W.PPP..W.sssss.........lllllll",
+      "..W......W.sssss.........ll...ll",
+      "..WF.....W.sssss.........ll.v.ll",
+      "..WWWWWWWW...............ll...ll",
+      ".........................lllllll"
     ]
   },
   "areas": {
-    "trai": {
+    "trong": {
       "rect": [
-        24,
-        7,
-        29,
-        13
+        21,
+        3,
+        27,
+        8
       ]
     },
-    "bac": {
+    "su-gia-vung": {
       "rect": [
-        12,
-        1,
-        22,
-        5
+        25,
+        17,
+        31,
+        21
       ]
     },
-    "am-tu": {
+    "den-tho": {
       "tiles": [
         [
           14,
-          20
+          1
         ]
       ]
     },
-    "loi-sau": {
+    "cong-bac": {
       "tiles": [
         [
-          27,
-          14
-        ],
-        [
-          27,
-          15
-        ],
-        [
-          27,
-          16
+          24,
+          2
         ]
       ]
     }
   },
-  "turnLimit": 16,
+  "turnLimit": 10,
   "startingSupply": 60,
   "startingMorale": 60,
   "player": [
@@ -99,8 +89,24 @@
       "id": "dinh-bo-linh",
       "unitId": "dinh-bo-linh",
       "at": [
-        2,
-        10
+        3,
+        7
+      ]
+    },
+    {
+      "id": "dinh-lien",
+      "unitId": "dinh-lien",
+      "at": [
+        3,
+        6
+      ]
+    },
+    {
+      "id": "pham-phong-at",
+      "unitId": "pham-phong-at",
+      "at": [
+        4,
+        7
       ]
     },
     {
@@ -108,39 +114,23 @@
       "unitId": "nguyen-bac",
       "at": [
         2,
-        9
+        8
       ]
     },
     {
       "id": "dinh-dien",
       "unitId": "dinh-dien",
       "at": [
-        2,
-        11
-      ]
-    },
-    {
-      "id": "dinh-lien",
-      "unitId": "dinh-lien",
-      "at": [
-        1,
-        10
-      ]
-    },
-    {
-      "id": "pham-phong-at",
-      "unitId": "pham-phong-at",
-      "at": [
         3,
-        9
+        8
       ]
     },
     {
       "id": "luu-co",
       "unitId": "luu-co",
       "at": [
-        1,
-        9
+        2,
+        7
       ]
     },
     {
@@ -148,381 +138,430 @@
       "unitId": "trinh-tu",
       "at": [
         1,
-        11
+        7
       ]
     }
   ],
   "enemies": [
     {
-      "id": "thap-1",
-      "unitId": "thap-den-hieu",
+      "id": "nhat-khanh",
+      "unitId": "ngo-nhat-khanh",
       "at": [
-        6,
-        2
-      ],
-      "tag": "thap"
-    },
-    {
-      "id": "thap-2",
-      "unitId": "thap-den-hieu",
-      "at": [
-        5,
-        18
-      ],
-      "tag": "thap"
-    },
-    {
-      "id": "thap-3",
-      "unitId": "thap-den-hieu",
-      "at": [
-        14,
-        9
-      ],
-      "tag": "thap"
-    },
-    {
-      "id": "thap-4",
-      "unitId": "thap-den-hieu",
-      "at": [
-        20,
-        2
-      ],
-      "tag": "thap"
-    },
-    {
-      "id": "nguyen-sieu",
-      "unitId": "nguyen-sieu",
-      "at": [
-        27,
-        10
+        25,
+        5
       ],
       "behavior": "hold",
-      "isBoss": true
+      "isBoss": true,
+      "tag": "duong-lam"
     },
     {
-      "id": "ve-1",
-      "unitId": "quan-tay-phu-liet",
+      "id": "lam-1",
+      "unitId": "quan-duong-lam",
       "at": [
-        26,
-        9
+        19,
+        4
       ],
-      "behavior": "hold"
+      "behavior": "hold",
+      "tag": "duong-lam"
     },
     {
-      "id": "ve-2",
-      "unitId": "quan-tay-phu-liet",
+      "id": "lam-2",
+      "unitId": "quan-duong-lam",
       "at": [
-        26,
-        11
+        19,
+        6
       ],
-      "behavior": "hold"
+      "behavior": "hold",
+      "tag": "duong-lam"
     },
     {
-      "id": "tpl-1",
-      "unitId": "quan-tay-phu-liet",
-      "at": [
-        8,
-        8
-      ],
-      "behavior": "charge"
-    },
-    {
-      "id": "tpl-2",
-      "unitId": "quan-tay-phu-liet",
-      "at": [
-        16,
-        3
-      ],
-      "behavior": "guard-area",
-      "guardArea": "bac"
-    },
-    {
-      "id": "tpl-3",
-      "unitId": "quan-tay-phu-liet",
-      "at": [
-        15,
-        12
-      ],
-      "behavior": "charge"
-    },
-    {
-      "id": "tpl-cung-1",
-      "unitId": "cung-tay-phu-liet",
+      "id": "lam-3",
+      "unitId": "cung-duong-lam",
       "at": [
         22,
-        8
+        6
       ],
-      "behavior": "in-range"
+      "behavior": "in-range",
+      "tag": "duong-lam"
     },
     {
-      "id": "tpl-cung-2",
-      "unitId": "cung-tay-phu-liet",
-      "at": [
-        10,
-        16
-      ],
-      "behavior": "in-range"
-    },
-    {
-      "id": "tpl-4",
-      "unitId": "quan-tay-phu-liet",
-      "at": [
-        22,
-        10
-      ],
-      "behavior": "hold"
-    },
-    {
-      "id": "tpl-cung-3",
-      "unitId": "cung-tay-phu-liet",
+      "id": "lam-4",
+      "unitId": "quan-duong-lam",
       "at": [
         24,
-        13
+        3
       ],
-      "behavior": "in-range"
+      "behavior": "hold",
+      "tag": "duong-lam"
+    },
+    {
+      "id": "xuong-xi",
+      "unitId": "ngo-xuong-xi",
+      "at": [
+        5,
+        16
+      ],
+      "behavior": "hold",
+      "isBoss": true,
+      "tag": "binh-kieu"
+    },
+    {
+      "id": "kieu-1",
+      "unitId": "quan-binh-kieu",
+      "at": [
+        5,
+        14
+      ],
+      "behavior": "hold",
+      "tag": "binh-kieu"
+    },
+    {
+      "id": "kieu-2",
+      "unitId": "quan-binh-kieu",
+      "at": [
+        4,
+        12
+      ],
+      "behavior": "hold",
+      "tag": "binh-kieu"
+    },
+    {
+      "id": "kieu-3",
+      "unitId": "quan-binh-kieu",
+      "at": [
+        6,
+        12
+      ],
+      "behavior": "hold",
+      "tag": "binh-kieu"
+    },
+    {
+      "id": "giac-1",
+      "unitId": "giac-bien",
+      "at": [
+        27,
+        18
+      ],
+      "behavior": "guard-area",
+      "guardArea": "su-gia-vung"
+    },
+    {
+      "id": "giac-2",
+      "unitId": "giac-bien",
+      "at": [
+        28,
+        20
+      ],
+      "behavior": "guard-area",
+      "guardArea": "su-gia-vung"
     }
   ],
   "reinforcements": [],
   "events": [
     {
-      "id": "cuu-3",
+      "id": "ha-nhat-khanh",
       "trigger": {
-        "turn": 3,
-        "phase": "enemy"
+        "defeated": "nhat-khanh"
       },
       "if": {
-        "type": "counter-at-most",
-        "counter": "down:thap",
-        "value": 3
+        "type": "not",
+        "of": {
+          "type": "counter-at-least",
+          "counter": "talk:nhat-khanh",
+          "value": 1
+        }
       },
       "effects": [
         {
-          "type": "notice",
-          "text": "Đèn hiệu còn sáng: trại bên cạnh đem quân sang cứu."
-        },
-        {
-          "type": "spawn",
-          "faction": "enemy",
-          "units": [
-            {
-              "id": "cuu-3-0",
-              "unitId": "quan-tay-phu-liet",
-              "at": [
-                26,
-                2
-              ],
-              "behavior": "charge"
-            },
-            {
-              "id": "cuu-3-1",
-              "unitId": "quan-tay-phu-liet",
-              "at": [
-                27,
-                2
-              ],
-              "behavior": "charge"
-            }
-          ]
+          "type": "counter",
+          "name": "ngo-ha",
+          "add": 1
         }
       ]
     },
     {
-      "id": "cuu-5",
+      "id": "ha-lam-1",
       "trigger": {
-        "turn": 5,
-        "phase": "enemy"
+        "defeated": "lam-1"
       },
       "if": {
-        "type": "counter-at-most",
-        "counter": "down:thap",
-        "value": 3
+        "type": "not",
+        "of": {
+          "type": "counter-at-least",
+          "counter": "talk:nhat-khanh",
+          "value": 1
+        }
       },
       "effects": [
         {
-          "type": "notice",
-          "text": "Đèn hiệu còn sáng: trại bên cạnh đem quân sang cứu."
-        },
-        {
-          "type": "spawn",
-          "faction": "enemy",
-          "units": [
-            {
-              "id": "cuu-5-0",
-              "unitId": "quan-tay-phu-liet",
-              "at": [
-                23,
-                18
-              ],
-              "behavior": "charge"
-            },
-            {
-              "id": "cuu-5-1",
-              "unitId": "quan-tay-phu-liet",
-              "at": [
-                24,
-                18
-              ],
-              "behavior": "charge"
-            }
-          ]
+          "type": "counter",
+          "name": "ngo-ha",
+          "add": 1
         }
       ]
     },
     {
-      "id": "cuu-7",
+      "id": "ha-lam-2",
       "trigger": {
-        "turn": 7,
-        "phase": "enemy"
+        "defeated": "lam-2"
       },
       "if": {
-        "type": "counter-at-most",
-        "counter": "down:thap",
-        "value": 3
+        "type": "not",
+        "of": {
+          "type": "counter-at-least",
+          "counter": "talk:nhat-khanh",
+          "value": 1
+        }
       },
       "effects": [
         {
-          "type": "notice",
-          "text": "Đèn hiệu còn sáng: trại bên cạnh đem quân sang cứu."
-        },
-        {
-          "type": "spawn",
-          "faction": "enemy",
-          "units": [
-            {
-              "id": "cuu-7-0",
-              "unitId": "quan-tay-phu-liet",
-              "at": [
-                21,
-                1
-              ],
-              "behavior": "charge"
-            },
-            {
-              "id": "cuu-7-1",
-              "unitId": "quan-tay-phu-liet",
-              "at": [
-                29,
-                18
-              ],
-              "behavior": "charge"
-            }
-          ]
+          "type": "counter",
+          "name": "ngo-ha",
+          "add": 1
         }
       ]
     },
     {
-      "id": "cuu-9",
+      "id": "ha-lam-3",
       "trigger": {
-        "turn": 9,
-        "phase": "enemy"
+        "defeated": "lam-3"
       },
       "if": {
-        "type": "counter-at-most",
-        "counter": "down:thap",
-        "value": 3
+        "type": "not",
+        "of": {
+          "type": "counter-at-least",
+          "counter": "talk:nhat-khanh",
+          "value": 1
+        }
       },
       "effects": [
         {
-          "type": "notice",
-          "text": "Đèn hiệu còn sáng: trại bên cạnh đem quân sang cứu."
-        },
-        {
-          "type": "spawn",
-          "faction": "enemy",
-          "units": [
-            {
-              "id": "cuu-9-0",
-              "unitId": "quan-tay-phu-liet",
-              "at": [
-                22,
-                19
-              ],
-              "behavior": "charge"
-            },
-            {
-              "id": "cuu-9-1",
-              "unitId": "quan-tay-phu-liet",
-              "at": [
-                28,
-                3
-              ],
-              "behavior": "charge"
-            }
-          ]
+          "type": "counter",
+          "name": "ngo-ha",
+          "add": 1
         }
       ]
     },
     {
-      "id": "tat-den",
+      "id": "ha-lam-4",
       "trigger": {
-        "counter": "down:thap",
+        "defeated": "lam-4"
+      },
+      "if": {
+        "type": "not",
+        "of": {
+          "type": "counter-at-least",
+          "counter": "talk:nhat-khanh",
+          "value": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "ngo-ha",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "ha-xuong-xi",
+      "trigger": {
+        "defeated": "xuong-xi"
+      },
+      "if": {
+        "type": "not",
+        "of": {
+          "type": "counter-at-least",
+          "counter": "talk:xuong-xi",
+          "value": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "ngo-ha",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "ha-kieu-1",
+      "trigger": {
+        "defeated": "kieu-1"
+      },
+      "if": {
+        "type": "not",
+        "of": {
+          "type": "counter-at-least",
+          "counter": "talk:xuong-xi",
+          "value": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "ngo-ha",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "ha-kieu-2",
+      "trigger": {
+        "defeated": "kieu-2"
+      },
+      "if": {
+        "type": "not",
+        "of": {
+          "type": "counter-at-least",
+          "counter": "talk:xuong-xi",
+          "value": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "ngo-ha",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "ha-kieu-3",
+      "trigger": {
+        "defeated": "kieu-3"
+      },
+      "if": {
+        "type": "not",
+        "of": {
+          "type": "counter-at-least",
+          "counter": "talk:xuong-xi",
+          "value": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "ngo-ha",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "qua-tay",
+      "trigger": {
+        "counter": "ngo-ha",
         "atLeast": 4
       },
       "effects": [
         {
-          "type": "scene",
-          "id": "p2-ch07-den"
-        },
-        {
           "type": "notice",
-          "text": "Bốn tháp đèn hiệu đã tắt: các trại không còn gọi nhau được."
-        },
-        {
-          "type": "morale",
-          "faction": "enemy",
-          "value": -15
+          "text": "Máu họ Ngô đã đổ quá nhiều: không còn đường hòa thân. Hãy rút quân làm lại."
         }
       ]
     },
     {
-      "id": "am-tu",
+      "id": "den-tho",
       "trigger": {
-        "reached": "am-tu"
+        "reached": "den-tho"
       },
       "effects": [
         {
+          "type": "scene",
+          "id": "p2-ch07-den-tho"
+        },
+        {
           "type": "set-tiles",
-          "area": "loi-sau",
+          "area": "cong-bac",
           "terrain": "gate"
         },
         {
-          "type": "scene",
-          "id": "p2-ch07-am-tu"
+          "type": "morale",
+          "faction": "player",
+          "value": 5
         }
       ]
     }
   ],
-  "vision": 2,
+  "talks": [
+    {
+      "by": "dinh-bo-linh",
+      "target": "nhat-khanh",
+      "tag": "duong-lam",
+      "join": false,
+      "scene": "p2-ch07-nhat-khanh"
+    },
+    {
+      "by": "dinh-bo-linh",
+      "target": "xuong-xi",
+      "tag": "binh-kieu",
+      "join": false,
+      "scene": "p2-ch07-xuong-xi"
+    },
+    {
+      "by": "luu-co",
+      "target": "xuong-xi",
+      "tag": "binh-kieu",
+      "join": false,
+      "scene": "p2-ch07-xuong-xi"
+    }
+  ],
   "items": [
+    {
+      "id": "su-gia",
+      "tag": "su-gia",
+      "name": "Sứ giả họ Ngô bị giặc trói",
+      "at": [
+        29,
+        19
+      ]
+    },
     {
       "id": "ruong-hiem",
       "tag": "ruong",
-      "name": "Rương trong am",
+      "name": "Rương của giặc biển",
       "at": [
-        13,
-        20
+        31,
+        21
       ],
       "loot": {
-        "promo": "chien-ma-lenh"
+        "promo": "binh-phu"
       }
     }
   ],
   "objectives": {
     "primary": {
       "id": "main",
-      "text": "Hạ Nguyễn Siêu",
+      "text": "Đối thoại thu phục Ngô Nhật Khánh và Ngô Xương Xí, hạ không quá 3 lính họ Ngô",
       "condition": {
-        "type": "defeat-unit",
-        "unitId": "nguyen-sieu"
+        "type": "all",
+        "of": [
+          {
+            "type": "counter-at-least",
+            "counter": "talk:nhat-khanh",
+            "value": 1
+          },
+          {
+            "type": "counter-at-least",
+            "counter": "talk:xuong-xi",
+            "value": 1
+          },
+          {
+            "type": "counter-at-most",
+            "counter": "ngo-ha",
+            "value": 3
+          }
+        ]
       }
     },
     "secondary": [
       {
-        "id": "nhanh",
-        "text": "Xong trong 12 lượt",
+        "id": "su-gia",
+        "text": "Cứu sứ giả họ Ngô bị giặc trói ở góc đông nam",
         "condition": {
-          "type": "turns-at-most",
-          "value": 12
+          "type": "collect",
+          "itemTag": "su-gia",
+          "count": 1
         },
         "reward": {
           "materials": 2
@@ -531,32 +570,13 @@
     ],
     "character": [
       {
-        "id": "tu-thap",
-        "text": "Trịnh Tú phá ít nhất một tháp đèn hiệu",
+        "id": "muu-si",
+        "text": "Lưu Cơ đứng kề Đinh Bộ Lĩnh khi hết lượt ít nhất 2 lượt",
         "condition": {
-          "type": "any",
-          "of": [
-            {
-              "type": "counter-at-least",
-              "counter": "down-by:trinh-tu:thap-1",
-              "value": 1
-            },
-            {
-              "type": "counter-at-least",
-              "counter": "down-by:trinh-tu:thap-2",
-              "value": 1
-            },
-            {
-              "type": "counter-at-least",
-              "counter": "down-by:trinh-tu:thap-3",
-              "value": 1
-            },
-            {
-              "type": "counter-at-least",
-              "counter": "down-by:trinh-tu:thap-4",
-              "value": 1
-            }
-          ]
+          "type": "adjacent-turns",
+          "a": "luu-co",
+          "b": "dinh-bo-linh",
+          "turns": 2
         },
         "reward": {
           "materials": 1
@@ -565,41 +585,43 @@
     ],
     "mastery": [
       {
-        "id": "tat-den",
-        "text": "Phá cả 4 tháp đèn hiệu, không đơn vị nào gục",
+        "id": "khong-mau",
+        "text": "Không hạ lính họ Ngô nào, xong trong 8 lượt",
         "condition": {
           "type": "all",
           "of": [
             {
-              "type": "counter-at-least",
-              "counter": "down:thap",
-              "value": 4
+              "type": "counter-at-most",
+              "counter": "ngo-ha",
+              "value": 0
             },
             {
-              "type": "no-unit-lost"
+              "type": "turns-at-most",
+              "value": 8
             }
           ]
         },
         "reward": {
           "items": {
-            "binh-phu": 1
+            "an-trien": 1
           }
         }
       }
     ]
   },
   "hints": [
-    "Trận đêm: chỉ thấy địch trong 2 ô quanh quân ta.",
-    "Còn tháp đèn hiệu nào sáng thì lượt 3, 5, 7, 9 trại bên cạnh lại đem quân sang cứu.",
-    "Thắng chương này mở thăng cấp Vạn Thắng Vương cho Đinh Bộ Lĩnh.",
-    "Trại Tây Phù Liệt có vách đá che phía nam. Người tu trong am dưới chân núi phía nam biết lối mòn lên cổng sau."
+    "Đinh Bộ Lĩnh đứng kề Ngô Nhật Khánh hoặc Ngô Xương Xí rồi chọn \"Đối thoại\". Lưu Cơ cũng thuyết được Ngô Xương Xí.",
+    "Lính họ Ngô đứng giữ chỗ, chỉ đánh người tới gần: đi vòng, đừng giết quá 3 người.",
+    "Trên đồi phía bắc có đền thờ Ngô Vương. Người giữ đền quen người trong trại Đường Lâm.",
+    "Hai người họ Ngô không theo đội sang chương sau."
   ],
   "rewards": {
     "materials": 2
   },
   "deployment": {
     "forced": [
-      "dinh-bo-linh"
+      "dinh-bo-linh",
+      "luu-co"
     ]
   },
   "dialogues": {
@@ -610,12 +632,23 @@
     {
       "id": "lo-ren",
       "at": [
-        3,
-        19
+        30,
+        12
       ],
-      "name": "Lò rèn xóm núi",
+      "name": "Lò rèn ven đường",
       "loot": {
-        "weapon": "dao-phu"
+        "weapon": "kiem-sat"
+      }
+    },
+    {
+      "id": "xom-tay",
+      "at": [
+        1,
+        1
+      ],
+      "name": "Xóm tây",
+      "loot": {
+        "item": "thuoc-tri-thuong"
       }
     }
   ]

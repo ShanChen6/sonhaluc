@@ -28,12 +28,12 @@
         "p6-ch02",
         "p6-ch03",
         "p6-ch04",
-        "p6-ch05",
         "p6-ch06",
-        "p6-ch08",
-        "p6-ch10",
-        "p6-ch13",
-        "p6-ch14"
+        "p6-ch07",
+        "p6-ch09",
+        "p6-ch11",
+        "p6-ch14",
+        "p6-ch15"
       ],
       "stats": {
         "hp": 29,
@@ -77,10 +77,10 @@
       },
       "level": 9,
       "chapters": [
-        "p6-ch06",
-        "p6-ch12",
+        "p6-ch07",
         "p6-ch13",
-        "p6-ch14"
+        "p6-ch14",
+        "p6-ch15"
       ],
       "stats": {
         "hp": 25,
@@ -125,10 +125,10 @@
       },
       "level": 9,
       "chapters": [
-        "p6-ch06",
-        "p6-ch10",
-        "p6-ch13",
-        "p6-ch14"
+        "p6-ch07",
+        "p6-ch11",
+        "p6-ch14",
+        "p6-ch15"
       ],
       "stats": {
         "hp": 33,
@@ -174,9 +174,9 @@
       },
       "level": 10,
       "chapters": [
-        "p6-ch08",
         "p6-ch09",
-        "p6-ch10"
+        "p6-ch10",
+        "p6-ch11"
       ],
       "stats": {
         "hp": 28,
@@ -220,11 +220,11 @@
       },
       "level": 8,
       "chapters": [
-        "p6-ch08",
         "p6-ch09",
         "p6-ch10",
-        "p6-ch13",
-        "p6-ch14"
+        "p6-ch11",
+        "p6-ch14",
+        "p6-ch15"
       ],
       "stats": {
         "hp": 28,
@@ -269,8 +269,8 @@
       },
       "level": 9,
       "chapters": [
-        "p6-ch08",
-        "p6-ch10"
+        "p6-ch09",
+        "p6-ch11"
       ],
       "stats": {
         "hp": 24,
@@ -314,9 +314,9 @@
       },
       "level": 6,
       "chapters": [
-        "p6-ch08",
         "p6-ch09",
-        "p6-ch10"
+        "p6-ch10",
+        "p6-ch11"
       ],
       "stats": {
         "hp": 22,
@@ -362,9 +362,9 @@
       },
       "level": 10,
       "chapters": [
-        "p6-ch11",
         "p6-ch12",
-        "p6-ch13"
+        "p6-ch13",
+        "p6-ch14"
       ],
       "stats": {
         "hp": 27,
@@ -401,9 +401,9 @@
       "weaponId": "giao-sat",
       "level": 9,
       "chapters": [
-        "p6-ch10",
-        "p6-ch13",
-        "p6-ch14"
+        "p6-ch11",
+        "p6-ch14",
+        "p6-ch15"
       ],
       "stats": {
         "hp": 27,
@@ -441,7 +441,7 @@
       "weaponId": "quat-lenh",
       "level": 10,
       "chapters": [
-        "p6-ch15"
+        "p6-ch16"
       ],
       "stats": {
         "hp": 24,
@@ -478,7 +478,7 @@
       "weaponId": "kiem-sat",
       "level": 9,
       "chapters": [
-        "p6-ch15"
+        "p6-ch16"
       ],
       "stats": {
         "hp": 26,
@@ -951,6 +951,55 @@
         "spd": 40,
         "lck": 30,
         "mov": 0
+      }
+    },
+    {
+      "id": "nguyen-thuyen",
+      "name": "Nguyễn Thuyên (Hàn Thuyên)",
+      "label": "Thuyên",
+      "part": 6,
+      "isHistorical": true,
+      "isProtected": true,
+      "archetypes": [
+        "tactician",
+        "support"
+      ],
+      "moveType": "foot",
+      "weaponId": "quat-lenh",
+      "level": 8,
+      "transient": true,
+      "stats": {
+        "hp": 22,
+        "atk": 4,
+        "def": 4,
+        "res": 6,
+        "dex": 8,
+        "spd": 6,
+        "lck": 6,
+        "mov": 5
+      }
+    },
+    {
+      "id": "dan-chai-song-lo",
+      "name": "Dân chài sông Lô",
+      "label": "Chài",
+      "part": 6,
+      "isHistorical": false,
+      "archetypes": [
+        "support"
+      ],
+      "moveType": "foot",
+      "weaponId": "giao-sat",
+      "transient": true,
+      "stats": {
+        "hp": 16,
+        "atk": 3,
+        "def": 2,
+        "res": 1,
+        "dex": 4,
+        "spd": 4,
+        "lck": 3,
+        "mov": 4
       }
     }
   ]

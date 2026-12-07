@@ -101,7 +101,7 @@ async function seedCleared(page: Page, name: string, n: number, difficulty = "no
 }
 
 
-test("chiến dịch độc lập: chưa thắng chương nào vẫn nhảy thẳng sang Phần II, chọn độ khó, vào Chương 1 có bãi lau", async ({ page }) => {
+test("chiến dịch độc lập: chưa thắng chương nào vẫn nhảy thẳng sang Phần II, chọn độ khó, vào Chương 1 lùa trâu", async ({ page }) => {
   const save = { version: 3, playerName: "Minh", cleared: {}, difficulty: { "1": "normal" }, campaigns: {} };
   await page.addInitScript((s) => window.localStorage.setItem("sonhaluc.save", s), JSON.stringify(save));
   await page.goto("/game");
@@ -116,14 +116,14 @@ test("chiến dịch độc lập: chưa thắng chương nào vẫn nhảy th�
   await expect(page.getByTestId("chapter-p2-ch02")).toBeDisabled();
   await page.getByTestId("chapter-p2-ch01").click();
   await skipToBattle(page);
-  await expect(page.getByTestId("objectives")).toContainText("đầu trò làng bên");
+  await expect(page.getByTestId("objectives")).toContainText("trâu về chuồng");
   const tap = await tapper(page);
-  await tap(4, 10);
+  await tap(14, 6);
   await expect(page.getByTestId("unit-card")).toContainText("Đinh Bộ Lĩnh");
 });
 
 test("Phần 4 Lý Công Uẩn: vào Chương 1, mục tiêu giữ Thái tử Long Việt", async ({ page }) => {
-  const save = { version: 5, playerName: "Minh", cleared: {}, difficulty: { "1": "normal" }, campaigns: {} };
+  const save = { version: 6, playerName: "Minh", cleared: {}, difficulty: { "1": "normal" }, campaigns: {} };
   await page.addInitScript((s) => window.localStorage.setItem("sonhaluc.save", s), JSON.stringify(save));
   await page.goto("/game");
   await page.getByRole("button", { name: "Tiếp tục (Minh)" }).click();
@@ -136,7 +136,7 @@ test("Phần 4 Lý Công Uẩn: vào Chương 1, mục tiêu giữ Thái tử Lo
 });
 
 test("Phần 5 Lý Thường Kiệt: vào Chương 1, mục tiêu bắt sống Chế Củ", async ({ page }) => {
-  const save = { version: 5, playerName: "Minh", cleared: {}, difficulty: { "1": "normal" }, campaigns: {} };
+  const save = { version: 6, playerName: "Minh", cleared: {}, difficulty: { "1": "normal" }, campaigns: {} };
   await page.addInitScript((s) => window.localStorage.setItem("sonhaluc.save", s), JSON.stringify(save));
   await page.goto("/game");
   await page.getByRole("button", { name: "Tiếp tục (Minh)" }).click();
@@ -149,7 +149,7 @@ test("Phần 5 Lý Thường Kiệt: vào Chương 1, mục tiêu bắt sống C
 });
 
 test("Phần 6 Trần Hưng Đạo: vào Chương 1, mục tiêu cầm cự 7 lượt", async ({ page }) => {
-  const save = { version: 5, playerName: "Minh", cleared: {}, difficulty: { "1": "normal" }, campaigns: {} };
+  const save = { version: 6, playerName: "Minh", cleared: {}, difficulty: { "1": "normal" }, campaigns: {} };
   await page.addInitScript((s) => window.localStorage.setItem("sonhaluc.save", s), JSON.stringify(save));
   await page.goto("/game");
   await page.getByRole("button", { name: "Tiếp tục (Minh)" }).click();
@@ -161,17 +161,17 @@ test("Phần 6 Trần Hưng Đạo: vào Chương 1, mục tiêu cầm cự 7 l�
   await expect(page.getByTestId("objectives")).toContainText("Cầm cự hết lượt 7");
 });
 
-test("Phần 2 đã thắng 10 chương: mở Chương 11, hai cảnh trước trận chiếu lần lượt", async ({ page }) => {
+test("Phần 2 đã thắng 11 chương: mở Chương 12, hai cảnh trước trận chiếu lần lượt", async ({ page }) => {
   const done = { bestTurns: 9, achieved: ["main"] };
-  const ids = Array.from({ length: 10 }, (_, i) => `p2-ch${String(i + 1).padStart(2, "0")}`);
-  const save = { version: 5, playerName: "Minh", cleared: Object.fromEntries(ids.map((id) => [id, done])), difficulty: { "2": "normal" }, campaigns: {} };
+  const ids = Array.from({ length: 11 }, (_, i) => `p2-ch${String(i + 1).padStart(2, "0")}`);
+  const save = { version: 6, playerName: "Minh", cleared: Object.fromEntries(ids.map((id) => [id, done])), difficulty: { "2": "normal" }, campaigns: {} };
   await page.addInitScript((s) => window.localStorage.setItem("sonhaluc.save", s), JSON.stringify(save));
   await page.goto("/game");
   await page.getByRole("button", { name: "Tiếp tục (Minh)" }).click();
   await page.getByTestId("part-2").click();
   await expect(page.getByRole("heading", { name: "Phần II · Đinh Bộ Lĩnh" })).toBeVisible();
-  await expect(page.getByTestId("chapter-p2-ch11")).toBeEnabled();
-  await page.getByTestId("chapter-p2-ch11").click();
+  await expect(page.getByTestId("chapter-p2-ch12")).toBeEnabled();
+  await page.getByTestId("chapter-p2-ch12").click();
   await expect(page.getByTestId("speaker")).toHaveText("Đinh Bộ Lĩnh");
   await page.getByRole("button", { name: "Bỏ qua" }).click();
   await expect(page.getByTestId("speaker")).toHaveText("Nguyễn Bặc");
@@ -180,7 +180,7 @@ test("Phần 2 đã thắng 10 chương: mở Chương 11, hai cảnh trước t
 });
 
 test("Phần 3 Ch.2: Hồng Hiến báo trước hướng gió hai lượt tới", async ({ page }) => {
-  const save = { version: 5, playerName: "Minh", cleared: { "p3-ch01": { bestTurns: 9, achieved: ["main"] } }, difficulty: { "3": "normal" }, campaigns: {} };
+  const save = { version: 6, playerName: "Minh", cleared: { "p3-ch01": { bestTurns: 9, achieved: ["main"] } }, difficulty: { "3": "normal" }, campaigns: {} };
   await page.addInitScript((s) => window.localStorage.setItem("sonhaluc.save", s), JSON.stringify(save));
   await page.goto("/game");
   await page.getByRole("button", { name: "Tiếp tục (Minh)" }).click();
@@ -194,14 +194,14 @@ test("Phần 3 Ch.2: Hồng Hiến báo trước hướng gió hai lượt tới
 test("chương mở lần lượt: chơi mới chỉ mở Chương 1", async ({ page }) => {
   await newGame(page, "An");
   await expect(page.getByTestId("chapter-p1-ch01")).toBeEnabled();
-  await expect(page.getByTestId("chapter-p1-ch02")).toBeDisabled();
-  await expect(page.getByTestId("chapter-p1-ch10")).toBeDisabled();
-  await expect(page.getByTestId("chapter-p1-ch11")).toHaveCount(0);
+  await expect(page.getByTestId("chapter-p1-ch03")).toBeDisabled();
+  await expect(page.getByTestId("chapter-p1-ch11")).toBeDisabled();
+  await expect(page.getByTestId("chapter-p1-ch12")).toHaveCount(0);
 });
 
 test("Ch.4 Trấn Giữ Ái Châu: nhiệm vụ Đối thoại, Dương Như Ngọc và ba làng phải giữ", async ({ page }) => {
   await seedCleared(page, "Minh", 4);
-  await page.getByTestId("chapter-p1-ch04").click();
+  await page.getByTestId("chapter-p1-ch05").click();
   await skipToBattle(page);
   await expect(page.getByTestId("objectives")).toContainText("Đối thoại");
   const tap = await tapper(page);
@@ -214,7 +214,7 @@ test("Ch.4 Trấn Giữ Ái Châu: nhiệm vụ Đối thoại, Dương Như Ng�
 
 test("Ch.8 Bạch Đằng: hiện con nước và đếm lượt tới khi nước rút", async ({ page }) => {
   await seedCleared(page, "An", 8, "hard");
-  await page.getByRole("button", { name: /Chương 8:/ }).click();
+  await page.getByRole("button", { name: /Chương 9:/ }).click();
   await skipToBattle(page);
   await expect(page.getByTestId("tide")).toContainText("Nước lên");
   await expect(page.getByTestId("tide")).toContainText("sau 4 lượt");
@@ -229,11 +229,11 @@ test("Ch.8 Bạch Đằng: hiện con nước và đếm lượt tới khi nư�
 
 test("bản lưu có điểm Support: xem hội thoại C ở chuẩn bị trận, lên bậc; Thư viện mở trang Ch.1", async ({ page }) => {
   const save = {
-    version: 2,
+    version: 6,
     playerName: "Minh",
-    cleared: { "p1-ch01": { bestTurns: 9, achieved: ["main"] } },
+    cleared: { "p1-ch01": { bestTurns: 9, achieved: ["main"] }, "p1-ch02": { bestTurns: 9, achieved: ["main"] } },
     difficulty: { "1": "easy" },
-    progress: { roster: { "ngo-quyen": { level: 3, exp: 40, stats: { hp: 30, atk: 10, def: 7, res: 3, dex: 9, spd: 9, lck: 7, mov: 5 } } }, supports: { "dinh-cong-tru--ngo-quyen": { points: 11, rank: null } } },
+    campaigns: { "1": { roster: { "ngo-quyen": { level: 3, exp: 40, stats: { hp: 30, atk: 10, def: 7, res: 3, dex: 9, spd: 9, lck: 7, mov: 5 } } }, supports: { "dinh-cong-tru--ngo-quyen": { points: 11, rank: null } } } },
   };
   await page.addInitScript((s) => window.localStorage.setItem("sonhaluc.save", s), JSON.stringify(save));
   await page.goto("/game");
@@ -245,7 +245,7 @@ test("bản lưu có điểm Support: xem hội thoại C ở chuẩn bị trậ
   await expect(page.getByTestId("library")).not.toContainText("Bạch Đằng năm 938");
   await page.getByRole("button", { name: "Về danh sách chương" }).click();
 
-  await page.getByRole("button", { name: /Chương 2:/ }).click();
+  await page.getByRole("button", { name: /Chương 3:/ }).click();
   await page.getByRole("button", { name: "Bỏ qua" }).click();
   await expect(page.getByTestId("prep")).toContainText("Cấp 3");
   const pair = page.getByTestId("support-dinh-cong-tru--ngo-quyen");
@@ -341,7 +341,7 @@ test("ghé lò rèn có đồ đặt sẵn: nhận vũ khí vào túi, không h�
 
 test("Ch.7: bộ binh lên thuyền đứng kề rồi thuyền thả người lên bờ", async ({ page }) => {
   await seedCleared(page, "Lâm", 7);
-  await page.getByTestId("chapter-p1-ch07").click();
+  await page.getByTestId("chapter-p1-ch08").click();
   await skipToBattle(page);
   const tap = await tapper(page);
   const menu = page.getByTestId("action-menu");
@@ -361,23 +361,23 @@ test("Ch.7: bộ binh lên thuyền đứng kề rồi thuyền thả người l
 test("chuẩn bị trận: sửa vũ khí, đổi vũ khí từ kho, thăng cấp Dương Tam Kha", async ({ page }) => {
   const stats = { hp: 24, atk: 7, def: 5, res: 9, dex: 10, spd: 9, lck: 10, mov: 5 };
   const save = {
-    version: 2,
+    version: 6,
     playerName: "Minh",
-    cleared: { "p1-ch01": { bestTurns: 9, achieved: ["main"] } },
+    cleared: { "p1-ch01": { bestTurns: 9, achieved: ["main"] }, "p1-ch02": { bestTurns: 9, achieved: ["main"] } },
     difficulty: { "1": "normal" },
-    progress: {
+    campaigns: { "1": {
       roster: {
         "duong-tam-kha": { unitId: "duong-tam-kha", level: 10, exp: 0, stats, weapon: { weaponId: "dao-phu", durability: 30 } },
         "ngo-quyen": { unitId: "ngo-quyen", level: 2, exp: 0, stats, weapon: { weaponId: "kiem-sat", durability: 5 } },
       },
       supports: {},
       inventory: { convoy: [{ weaponId: "giao-sat", durability: 20 }], materials: 2, items: { "binh-phu": 1 } },
-    },
+    } },
   };
   await page.addInitScript((s) => window.localStorage.setItem("sonhaluc.save", s), JSON.stringify(save));
   await page.goto("/game");
   await page.getByRole("button", { name: "Tiếp tục (Minh)" }).click();
-  await page.getByRole("button", { name: /Chương 2:/ }).click();
+  await page.getByRole("button", { name: /Chương 3:/ }).click();
   await page.getByRole("button", { name: "Bỏ qua" }).click();
   await expect(page.getByTestId("inventory")).toContainText("Vật liệu rèn: 2");
 
@@ -398,7 +398,7 @@ test("chuẩn bị trận: sửa vũ khí, đổi vũ khí từ kho, thăng cấ
 });
 
 test("Phần 7 Trần Khát Chân: vào Chương 1, mục tiêu cầm cự 7 lượt", async ({ page }) => {
-  const save = { version: 5, playerName: "Minh", cleared: {}, difficulty: { "1": "normal" }, campaigns: {} };
+  const save = { version: 6, playerName: "Minh", cleared: {}, difficulty: { "1": "normal" }, campaigns: {} };
   await page.addInitScript((s) => window.localStorage.setItem("sonhaluc.save", s), JSON.stringify(save));
   await page.goto("/game");
   await page.getByRole("button", { name: "Tiếp tục (Minh)" }).click();
@@ -411,7 +411,7 @@ test("Phần 7 Trần Khát Chân: vào Chương 1, mục tiêu cầm cự 7 lư
 });
 
 test("Phần 8 Lê Lợi & Nguyễn Trãi: vào Chương 1, mục tiêu hạ Mã Kỳ", async ({ page }) => {
-  const save = { version: 5, playerName: "Minh", cleared: {}, difficulty: { "1": "normal" }, campaigns: {} };
+  const save = { version: 6, playerName: "Minh", cleared: {}, difficulty: { "1": "normal" }, campaigns: {} };
   await page.addInitScript((s) => window.localStorage.setItem("sonhaluc.save", s), JSON.stringify(save));
   await page.goto("/game");
   await page.getByRole("button", { name: "Tiếp tục (Minh)" }).click();
@@ -424,7 +424,7 @@ test("Phần 8 Lê Lợi & Nguyễn Trãi: vào Chương 1, mục tiêu hạ Mã
 });
 
 test("Phần 9 Đào Duy Từ: vào Chương 1, mục tiêu đưa Đào Duy Từ qua sông", async ({ page }) => {
-  const save = { version: 5, playerName: "Minh", cleared: {}, difficulty: { "1": "normal" }, campaigns: {} };
+  const save = { version: 6, playerName: "Minh", cleared: {}, difficulty: { "1": "normal" }, campaigns: {} };
   await page.addInitScript((s) => window.localStorage.setItem("sonhaluc.save", s), JSON.stringify(save));
   await page.goto("/game");
   await page.getByRole("button", { name: "Tiếp tục (Minh)" }).click();
@@ -437,7 +437,7 @@ test("Phần 9 Đào Duy Từ: vào Chương 1, mục tiêu đưa Đào Duy Từ
 });
 
 test("Phần 10 Quang Trung: vào Chương 1, mục tiêu chiếm đồn phủ", async ({ page }) => {
-  const save = { version: 5, playerName: "Minh", cleared: {}, difficulty: { "1": "normal" }, campaigns: {} };
+  const save = { version: 6, playerName: "Minh", cleared: {}, difficulty: { "1": "normal" }, campaigns: {} };
   await page.addInitScript((s) => window.localStorage.setItem("sonhaluc.save", s), JSON.stringify(save));
   await page.goto("/game");
   await page.getByRole("button", { name: "Tiếp tục (Minh)" }).click();
@@ -451,7 +451,7 @@ test("Phần 10 Quang Trung: vào Chương 1, mục tiêu chiếm đồn phủ",
 
 test("NPC tự hành: kết thúc lượt thì voi đồng minh tự đi rồi mới sang lượt địch (Phần 10 Ch.12)", async ({ page }) => {
   const cleared = Object.fromEntries(Array.from({ length: 11 }, (_, i) => [`p10-ch${String(i + 1).padStart(2, "0")}`, { bestTurns: 5, achieved: ["main"] }]));
-  const save = { version: 5, playerName: "Minh", cleared, difficulty: { "10": "normal" }, campaigns: {} };
+  const save = { version: 6, playerName: "Minh", cleared, difficulty: { "10": "normal" }, campaigns: {} };
   await page.addInitScript((s) => window.localStorage.setItem("sonhaluc.save", s), JSON.stringify(save));
   await page.goto("/game");
   await page.getByRole("button", { name: "Tiếp tục (Minh)" }).click();
@@ -466,7 +466,7 @@ test("NPC tự hành: kết thúc lượt thì voi đồng minh tự đi rồi m
 });
 
 test("cửa hàng: mua thuốc trị thương rồi cho vào túi Ngô Quyền", async ({ page }) => {
-  const save = { version: 5, playerName: "Minh", cleared: { "p1-ch01": { bestTurns: 9, achieved: ["main"] } }, difficulty: { "1": "normal" }, campaigns: { "1": { roster: {}, supports: {}, inventory: { convoy: [], materials: 0, money: 500 } } } };
+  const save = { version: 6, playerName: "Minh", cleared: { "p1-ch01": { bestTurns: 9, achieved: ["main"] } }, difficulty: { "1": "normal" }, campaigns: { "1": { roster: {}, supports: {}, inventory: { convoy: [], materials: 0, money: 500 } } } };
   await page.addInitScript((s) => window.localStorage.setItem("sonhaluc.save", s), JSON.stringify(save));
   await page.goto("/game");
   await page.getByRole("button", { name: "Tiếp tục (Minh)" }).click();
@@ -485,7 +485,7 @@ test("cửa hàng: mua thuốc trị thương rồi cho vào túi Ngô Quyền",
 test("Diễn võ trường: mở sau Chương 1, vào trận thao luyện mức Vừa", async ({ page }) => {
   const errors: string[] = [];
   page.on("pageerror", (e) => errors.push(e.message));
-  const save = { version: 5, playerName: "Minh", cleared: { "p1-ch01": { bestTurns: 6, achieved: ["main"] } }, difficulty: { "1": "normal", "2": "normal" }, campaigns: {} };
+  const save = { version: 6, playerName: "Minh", cleared: { "p1-ch01": { bestTurns: 6, achieved: ["main"] } }, difficulty: { "1": "normal", "2": "normal" }, campaigns: {} };
   await page.addInitScript((s) => window.localStorage.setItem("sonhaluc.save", s), JSON.stringify(save));
   await page.goto("/game");
   await page.getByRole("button", { name: "Tiếp tục (Minh)" }).click();

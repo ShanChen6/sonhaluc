@@ -179,6 +179,53 @@
     },
     {
       "id": "p6-ch05-pre",
+      "title": "Cá sấu ở sông Lô",
+      "setting": "Bến sông Lô năm 1282. Dân chài không dám buông lưới.",
+      "lines": [
+        {
+          "speaker": "Dân chài",
+          "text": "Cá sấu ở đâu kéo về, nằm đầy bãi bùn. Hôm qua nó lôi mất một con trâu."
+        },
+        {
+          "speaker": "Nguyễn Thuyên",
+          "text": "Vua sai ta làm bài văn ném xuống sông. Đưa ta ra đàn tế ở mỏm đất bờ tây."
+        },
+        {
+          "speaker": "Cấm quân",
+          "text": "Đàn tế sát bãi bùn. Xin ông đứng yên đọc, chúng tôi đứng che.",
+          "note": "Toàn thư chép năm 1282 có cá sấu đến sông Lô, Nguyễn Thuyên làm văn ném xuống sông, cá sấu bỏ đi. Việc hộ tống và giữ dân chài là chi tiết của game."
+        }
+      ]
+    },
+    {
+      "id": "p6-ch05-van-te",
+      "title": "Văn ném xuống sông",
+      "setting": "Đàn tế bên sông. Nguyễn Thuyên đọc xong, cuộn bài văn ném xuống nước.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Thuyên",
+          "text": "Sông này là sông của dân. Đi đi."
+        },
+        {
+          "speaker": "Dân chài",
+          "text": "Nó lặn rồi... nó bơi ra xa rồi!"
+        }
+      ]
+    },
+    {
+      "id": "p6-ch05-post",
+      "title": "Hàn Thuyên",
+      "setting": "Triều đình, mấy hôm sau.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Thuyên",
+          "text": "Cá sấu đã bỏ sông Lô, dân chài lại buông lưới.",
+          "note": "Vua cho việc này giống việc Hàn Dũ nên ban gọi là Hàn Thuyên; ông còn giỏi làm thơ phú quốc ngữ (Toàn thư, 1282). Lời nói trong cảnh là diễn ý."
+        }
+      ]
+    },
+    {
+      "id": "p6-ch06-pre",
       "title": "Bến Bình Than",
       "setting": "Tháng 10 năm 1282, vua Nhân Tông họp vương hầu, trăm quan ở Bình Than.",
       "lines": [
@@ -195,7 +242,7 @@
       ]
     },
     {
-      "id": "p6-ch05-hau-a",
+      "id": "p6-ch06-hau-a",
       "title": "Vương hầu thứ nhất",
       "setting": "Một vương hầu chống kiếm giữa đội tập trận.",
       "lines": [
@@ -210,7 +257,7 @@
       ]
     },
     {
-      "id": "p6-ch05-hau-b",
+      "id": "p6-ch06-hau-b",
       "title": "Vương hầu thứ hai",
       "setting": "Đội tập trận thứ hai giữ khúc đường giữa bãi.",
       "lines": [
@@ -225,7 +272,7 @@
       ]
     },
     {
-      "id": "p6-ch05-hau-c",
+      "id": "p6-ch06-hau-c",
       "title": "Vương hầu thứ ba",
       "setting": "Đội tập trận thứ ba trên gò.",
       "lines": [
@@ -240,7 +287,7 @@
       ]
     },
     {
-      "id": "p6-ch05-quoc-toan",
+      "id": "p6-ch06-quoc-toan",
       "title": "Cờ sáu chữ",
       "setting": "Một đội người ngựa kéo tới, giương lá cờ lớn.",
       "lines": [
@@ -252,7 +299,7 @@
       ]
     },
     {
-      "id": "p6-ch05-ngu-lao",
+      "id": "p6-ch06-ngu-lao",
       "title": "Người đan sọt",
       "setting": "Bên đường, một người ngồi đan sọt, quân đi qua đâm giáo vào đùi mà không tránh.",
       "lines": [
@@ -272,7 +319,7 @@
       ]
     },
     {
-      "id": "p6-ch05-giai-hoa",
+      "id": "p6-ch06-giai-hoa",
       "title": "Giải hòa",
       "setting": "Hai vương đứng đối mặt ở đầu bãi.",
       "lines": [
@@ -292,7 +339,7 @@
       ]
     },
     {
-      "id": "p6-ch05-post",
+      "id": "p6-ch06-post",
       "title": "Người bán than",
       "setting": "Chiều ở bến Bình Than, triều rút, một thuyền chở than đi qua.",
       "lines": [
@@ -308,7 +355,7 @@
       ]
     },
     {
-      "id": "p6-ch06-pre",
+      "id": "p6-ch07-pre",
       "title": "Bãi Tân",
       "setting": "Cuối năm 1284, quân ta thua ở các ải, thủy quân tan cả. Hưng Đạo Vương tới Bãi Tân.",
       "lines": [
@@ -332,7 +379,7 @@
       ]
     },
     {
-      "id": "p6-ch06-tam-tri",
+      "id": "p6-ch07-tam-tri",
       "title": "Tam Trĩ",
       "setting": "Thuyền nhỏ của hai vua ra khỏi sương ở cửa sông phía nam.",
       "lines": [
@@ -343,7 +390,7 @@
       ]
     },
     {
-      "id": "p6-ch06-post",
+      "id": "p6-ch07-post",
       "title": "Gậy bịt sắt",
       "setting": "Trên đường theo xa giá, có người nhìn Quốc Tuấn đầy nghi ngại.",
       "lines": [
@@ -355,7 +402,7 @@
       ]
     },
     {
-      "id": "p6-ch07-pre",
+      "id": "p6-ch08-pre",
       "title": "Bãi Đà Mạc",
       "setting": "Năm 1285, quân Nguyên đuổi gấp; Bảo Nghĩa Vương Trần Bình Trọng giữ bãi Đà Mạc.",
       "lines": [
@@ -367,7 +414,7 @@
       ]
     },
     {
-      "id": "p6-ch07-cuoi",
+      "id": "p6-ch08-cuoi",
       "title": "Lượt cuối",
       "setting": "Lũy tre đã gãy nhiều chỗ, giặc tràn lên từ bãi lầy.",
       "lines": [
@@ -378,7 +425,7 @@
       ]
     },
     {
-      "id": "p6-ch07-post",
+      "id": "p6-ch08-post",
       "title": "Ma nước Nam",
       "setting": "Trần Bình Trọng bị bắt, không chịu ăn, không trả lời việc nước.",
       "lines": [
@@ -394,7 +441,7 @@
       ]
     },
     {
-      "id": "p6-ch08-pre",
+      "id": "p6-ch09-pre",
       "title": "Hàm Tử",
       "setting": "Tháng 4 năm 1285, ở bến Hàm Tử, lau sậy cao quá đầu người.",
       "lines": [
@@ -415,7 +462,7 @@
       ]
     },
     {
-      "id": "p6-ch08-quan-that",
+      "id": "p6-ch09-quan-that",
       "title": "\"Quân Thát của Chiêu Văn\"",
       "setting": "Quân Nguyên thấy người mặc áo Tống trong hàng ngũ ta.",
       "lines": [
@@ -427,7 +474,7 @@
       ]
     },
     {
-      "id": "p6-ch08-post",
+      "id": "p6-ch09-post",
       "title": "Công đầu",
       "setting": "Sau trận, bến Hàm Tử ngổn ngang thuyền giặc.",
       "lines": [
@@ -443,7 +490,7 @@
       ]
     },
     {
-      "id": "p6-ch09-pre",
+      "id": "p6-ch10-pre",
       "title": "Chương Dương",
       "setting": "Tháng 5 năm 1285, quân Thượng tướng Quang Khải đến bờ sông Chương Dương.",
       "lines": [
@@ -459,7 +506,7 @@
       ]
     },
     {
-      "id": "p6-ch09-xong",
+      "id": "p6-ch10-xong",
       "title": "Trại cuối",
       "setting": "Doanh trại cuối cùng bốc cháy.",
       "lines": [
@@ -470,7 +517,7 @@
       ]
     },
     {
-      "id": "p6-ch09-post",
+      "id": "p6-ch10-post",
       "title": "Đoạt giáo Chương Dương",
       "setting": "Quang Khải đứng ở bến, đọc mấy câu thơ.",
       "lines": [
@@ -486,7 +533,7 @@
       ]
     },
     {
-      "id": "p6-ch10-pre",
+      "id": "p6-ch11-pre",
       "title": "Tây Kết",
       "setting": "Tháng 5 năm 1285, Toa Đô từ Thanh Hóa kéo ra, Ô Mã Nhi theo đường biển.",
       "lines": [
@@ -502,7 +549,7 @@
       ]
     },
     {
-      "id": "p6-ch10-chay",
+      "id": "p6-ch11-chay",
       "title": "Toa Đô bỏ doanh",
       "setting": "Doanh trại Toa Đô náo loạn.",
       "lines": [
@@ -513,7 +560,7 @@
       ]
     },
     {
-      "id": "p6-ch10-chem",
+      "id": "p6-ch11-chem",
       "title": "Toa Đô ngã",
       "setting": "Toa Đô ngã ở bãi Tây Kết.",
       "lines": [
@@ -525,7 +572,7 @@
       ]
     },
     {
-      "id": "p6-ch10-post",
+      "id": "p6-ch11-post",
       "title": "Áo ngự",
       "setting": "Thượng hoàng nhìn thủ cấp Toa Đô.",
       "lines": [
@@ -537,7 +584,7 @@
       ]
     },
     {
-      "id": "p6-ch11-pre",
+      "id": "p6-ch12-pre",
       "title": "Xin khất ba ngày",
       "setting": "Cuối năm 1287, thủy quân Nguyên qua Vân Đồn. Trung sứ đến xiềng Trần Khánh Dư.",
       "lines": [
@@ -553,7 +600,7 @@
       ]
     },
     {
-      "id": "p6-ch11-nam",
+      "id": "p6-ch12-nam",
       "title": "Năm chiếc",
       "setting": "Khói đen bốc lên từ đoàn thuyền lương.",
       "lines": [
@@ -564,7 +611,7 @@
       ]
     },
     {
-      "id": "p6-ch11-post",
+      "id": "p6-ch12-post",
       "title": "Thả tù báo tin",
       "setting": "Tin thắng trận về tới Thượng hoàng.",
       "lines": [
@@ -576,7 +623,7 @@
       ]
     },
     {
-      "id": "p6-ch12-pre",
+      "id": "p6-ch13-pre",
       "title": "Trúc Động",
       "setting": "Đêm đầu năm 1288, bốn chiến thuyền lớn của Ô Mã Nhi neo ở khúc sông vắng.",
       "lines": [
@@ -592,7 +639,7 @@
       ]
     },
     {
-      "id": "p6-ch12-so-do",
+      "id": "p6-ch13-so-do",
       "title": "Sơ đồ đường thủy",
       "setting": "Trong khoang thuyền tuần, một tấm bản đồ vẽ các nhánh sông.",
       "lines": [
@@ -604,7 +651,7 @@
       ]
     },
     {
-      "id": "p6-ch12-post",
+      "id": "p6-ch13-post",
       "title": "Về báo",
       "setting": "Gần sáng, Yết Kiêu về tới trại.",
       "lines": [
@@ -619,7 +666,7 @@
       ]
     },
     {
-      "id": "p6-ch13-pre",
+      "id": "p6-ch14-pre",
       "title": "Cọc Bạch Đằng",
       "setting": "Tháng 3 năm 1288, ở sông Bạch Đằng.",
       "lines": [
@@ -635,7 +682,7 @@
       ]
     },
     {
-      "id": "p6-ch13-coc",
+      "id": "p6-ch14-coc",
       "title": "Tám hàng cọc",
       "setting": "Hàng cọc cuối cùng đã cắm xong.",
       "lines": [
@@ -646,7 +693,7 @@
       ]
     },
     {
-      "id": "p6-ch13-post",
+      "id": "p6-ch14-post",
       "title": "Đêm trước",
       "setting": "Đêm trước trận, trên bờ sông.",
       "lines": [
@@ -661,7 +708,7 @@
       ]
     },
     {
-      "id": "p6-ch14-pre",
+      "id": "p6-ch15-pre",
       "title": "Khiêu chiến",
       "setting": "Ngày 8 tháng 3 năm 1288, nước triều đang lên, đoàn thuyền Nguyên vào sông Bạch Đằng.",
       "lines": [
@@ -673,7 +720,7 @@
       ]
     },
     {
-      "id": "p6-ch14-trieu-rut",
+      "id": "p6-ch15-trieu-rut",
       "title": "Triều rút",
       "setting": "Nước sông rút nhanh, cọc nhô lên khỏi mặt nước.",
       "lines": [
@@ -685,7 +732,7 @@
       ]
     },
     {
-      "id": "p6-ch14-bat",
+      "id": "p6-ch15-bat",
       "title": "Bắt Ô Mã Nhi",
       "setting": "Soái thuyền của Ô Mã Nhi nghiêng trên bãi cọc.",
       "lines": [
@@ -697,7 +744,7 @@
       ]
     },
     {
-      "id": "p6-ch14-post",
+      "id": "p6-ch15-post",
       "title": "Ngựa đá Chiêu Lăng",
       "setting": "Ngày 17 tháng 3, dâng thắng trận ở Chiêu Lăng; tướng bị bắt có Ô Mã Nhi, Sầm Đoàn, Phàn Tiếp.",
       "lines": [
@@ -717,7 +764,7 @@
       ]
     },
     {
-      "id": "p6-ch15-pre",
+      "id": "p6-ch16-pre",
       "title": "Lễ chiêu hồn",
       "setting": "Năm 1307, chúa Chiêm Chế Mân mất; theo tục Chiêm, hoàng hậu phải lên giàn thiêu.",
       "lines": [
@@ -733,7 +780,7 @@
       ]
     },
     {
-      "id": "p6-ch15-lo",
+      "id": "p6-ch16-lo",
       "title": "Bị lộ",
       "setting": "Vệ binh Chiêm thấy thuyền lạ ở mép nước.",
       "lines": [
@@ -745,7 +792,7 @@
       ]
     },
     {
-      "id": "p6-ch15-ra-khoi",
+      "id": "p6-ch16-ra-khoi",
       "title": "Ra khơi",
       "setting": "Thuyền nhẹ rời bờ.",
       "lines": [
@@ -756,7 +803,7 @@
       ]
     },
     {
-      "id": "p6-ch15-post",
+      "id": "p6-ch16-post",
       "title": "Đường biển về",
       "setting": "Thuyền đi đường biển về Đại Việt.",
       "lines": [

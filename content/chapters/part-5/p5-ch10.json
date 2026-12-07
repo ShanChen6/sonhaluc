@@ -3,83 +3,100 @@
   "part": 5,
   "stage": 3,
   "number": 10,
-  "title": "\"Dùng Biện Sĩ Bàn Hòa\" (1077)",
-  "context": "Quân Tống đóng ở bờ bắc sông Như Nguyệt, lương cạn, người chết vì bệnh nhiều. Lý Thường Kiệt sai người sang bàn hòa; Quách Quỳ lui quân, nhưng lấy châu Quảng Nguyên của ta (Toàn thư chép quân Tống lui; việc sai sứ chép trong sách Tống và Việt sử lược). Ba lý lẽ và đường đi của sứ giả là chi tiết của game.",
-  "seed": 5110,
+  "title": "Đêm Thiêng: Nam Quốc Sơn Hà (1077)",
+  "context": "Người đời truyền rằng khi Lý Thường Kiệt làm hàng rào dọc sông Như Nguyệt, một đêm quân sĩ nghe trong đền thờ Trương tướng quân có tiếng đọc bài thơ \"Nam quốc sơn hà\"; sau đó quả nhiên quân Tống thua (Toàn thư chép là lời truyền). Đây là truyền thuyết. Trận đêm vượt sông phá trại là chi tiết của game.",
+  "seed": 5109,
   "map": {
     "legend": {
       "f": "forest",
-      "h": "hill",
       ".": "plain",
       "=": "road",
       "k": "fort",
+      "R": "river",
+      "x": "ferry",
       "P": "palace",
-      "v": "village"
+      "h": "hill"
     },
     "rows": [
-      "ff....h......f..kkkkff",
-      "f...f.....h.....kPPk.f",
-      "......===........kkk..",
-      "..f..=...=...f........",
-      "=====.....=====.......",
-      "..h........f...=..h...",
-      ".....f.........=......",
-      "..v.....h......=..f...",
-      "f...........====.....f",
-      "ff..h.....f.........ff"
+      "ff.....ff.........ff.f",
+      "f..k......f....k.....f",
+      "....=====..======.....",
+      "..f.....k.........f...",
+      "RRRRRRRRRRxxRRRRRRRRRR",
+      "RRRRRRRRRRxxRRRRRRRRRR",
+      "...f..............f...",
+      "..P.....=========.....",
+      "f.....f.......h.....ff",
+      "ff..h.........h.....ff"
     ]
   },
   "areas": {
-    "truoc-trai": {
-      "rect": [
-        17,
-        2,
-        19,
-        2
+    "den": {
+      "tiles": [
+        [
+          2,
+          7
+        ]
       ]
     }
   },
-  "turnLimit": 10,
+  "turnLimit": 15,
   "startingSupply": 60,
   "startingMorale": 60,
   "player": [
     {
-      "id": "su-gia",
-      "unitId": "su-gia-ly",
+      "id": "ly-thuong-kiet",
+      "unitId": "ly-thuong-kiet",
       "at": [
-        1,
+        15,
         8
       ]
     },
     {
-      "id": "ly-thuong-kiet",
-      "unitId": "ly-thuong-kiet",
+      "id": "tong-dan",
+      "unitId": "tong-dan",
       "at": [
-        2,
+        16,
         8
+      ]
+    },
+    {
+      "id": "ly-ke-nguyen",
+      "unitId": "ly-ke-nguyen",
+      "at": [
+        21,
+        5
+      ]
+    },
+    {
+      "id": "thuy-1",
+      "unitId": "thuy-quan-p5",
+      "at": [
+        20,
+        4
       ]
     },
     {
       "id": "cq-1",
       "unitId": "cam-quan-ly",
       "at": [
-        1,
-        7
+        14,
+        9
       ]
     },
     {
       "id": "cq-2",
       "unitId": "cam-quan-ly",
       "at": [
-        3,
-        8
+        17,
+        9
       ]
     },
     {
       "id": "cung-1",
       "unitId": "cung-thu-ly",
       "at": [
-        2,
+        15,
         9
       ]
     },
@@ -87,17 +104,17 @@
       "id": "ky-1",
       "unitId": "ky-binh-ly",
       "at": [
-        0,
-        7
+        18,
+        8
       ]
     }
   ],
   "enemies": [
     {
-      "id": "quach-quy",
-      "unitId": "quach-quy",
+      "id": "trieu-tiet",
+      "unitId": "trieu-tiet",
       "at": [
-        17,
+        11,
         1
       ],
       "behavior": "hold",
@@ -105,107 +122,137 @@
       "onZeroHp": "retreat"
     },
     {
-      "id": "ve-1",
-      "unitId": "canh-tong",
+      "id": "trai-1",
+      "unitId": "trai-tong",
       "at": [
-        16,
+        3,
         1
       ],
-      "behavior": "hold"
+      "tag": "trai"
     },
     {
-      "id": "ve-2",
-      "unitId": "canh-tong",
-      "at": [
-        19,
-        1
-      ],
-      "behavior": "hold"
-    },
-    {
-      "id": "si-1",
-      "unitId": "si-quan-tong",
-      "at": [
-        6,
-        3
-      ],
-      "behavior": "hold",
-      "tag": "si-1"
-    },
-    {
-      "id": "si-1-b",
-      "unitId": "linh-tong",
-      "at": [
-        7,
-        3
-      ],
-      "behavior": "hold",
-      "tag": "si-1"
-    },
-    {
-      "id": "si-2",
-      "unitId": "si-quan-tong",
-      "at": [
-        11,
-        5
-      ],
-      "behavior": "hold",
-      "tag": "si-2"
-    },
-    {
-      "id": "si-2-b",
-      "unitId": "linh-tong",
-      "at": [
-        12,
-        5
-      ],
-      "behavior": "hold",
-      "tag": "si-2"
-    },
-    {
-      "id": "si-3",
-      "unitId": "si-quan-tong",
+      "id": "trai-2",
+      "unitId": "trai-tong",
       "at": [
         15,
-        3
+        1
       ],
-      "behavior": "hold",
-      "tag": "si-3"
+      "tag": "trai"
     },
     {
-      "id": "si-3-b",
+      "id": "trai-3",
+      "unitId": "trai-tong",
+      "at": [
+        8,
+        3
+      ],
+      "tag": "trai"
+    },
+    {
+      "id": "pho-1",
+      "unitId": "pho-tuong-tong",
+      "at": [
+        6,
+        6
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "pho-2",
+      "unitId": "pho-tuong-tong",
+      "at": [
+        11,
+        6
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "pho-3",
+      "unitId": "pho-tuong-tong",
+      "at": [
+        13,
+        7
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "n-1",
+      "unitId": "linh-tong",
+      "at": [
+        5,
+        2
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "n-2",
+      "unitId": "linh-tong",
+      "at": [
+        9,
+        2
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "n-3",
+      "unitId": "linh-tong",
+      "at": [
+        13,
+        2
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "n-4",
+      "unitId": "linh-tong",
+      "at": [
+        17,
+        2
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "nc-1",
+      "unitId": "no-tong",
+      "at": [
+        7,
+        1
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "nc-2",
       "unitId": "no-tong",
       "at": [
         14,
         3
       ],
-      "behavior": "hold",
-      "tag": "si-3"
+      "behavior": "in-range"
     },
     {
-      "id": "tuan-1",
+      "id": "nk-1",
       "unitId": "ky-tong-p5",
       "at": [
-        10,
-        0
+        19,
+        1
       ],
       "behavior": "charge"
     },
     {
-      "id": "tuan-2",
-      "unitId": "ky-tong-p5",
-      "at": [
-        20,
-        6
-      ],
-      "behavior": "charge"
-    },
-    {
-      "id": "tuan-3",
+      "id": "s-1",
       "unitId": "linh-tong",
       "at": [
-        9,
-        8
+        7,
+        6
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "s-2",
+      "unitId": "linh-tong",
+      "at": [
+        10,
+        7
       ],
       "behavior": "charge"
     }
@@ -215,20 +262,20 @@
       "turn": 4,
       "units": [
         {
-          "id": "tuan-4",
-          "unitId": "ky-tong-p5",
+          "id": "tb-1",
+          "unitId": "thuyen-tong",
           "at": [
             21,
-            3
+            4
           ],
           "behavior": "charge"
         },
         {
-          "id": "tuan-5",
-          "unitId": "linh-tong",
+          "id": "tb-2",
+          "unitId": "thuyen-tong",
           "at": [
-            13,
-            0
+            0,
+            5
           ],
           "behavior": "charge"
         }
@@ -237,228 +284,141 @@
   ],
   "events": [
     {
-      "id": "ve-trai-1",
+      "id": "tho",
       "trigger": {
-        "counter": "talk:si-1",
-        "atLeast": 1
+        "reached": "den",
+        "unitId": "ly-thuong-kiet"
       },
       "effects": [
         {
-          "type": "remove",
-          "units": [
-            "si-1",
-            "si-1-b"
-          ],
-          "text": "Viên quan Tống thu quân về trại, đem lời sứ giả báo lên Quách Quỳ."
-        }
-      ]
-    },
-    {
-      "id": "ve-trai-2",
-      "trigger": {
-        "counter": "talk:si-2",
-        "atLeast": 1
-      },
-      "effects": [
+          "type": "scene",
+          "id": "p5-ch10-tho"
+        },
         {
-          "type": "remove",
-          "units": [
-            "si-2",
-            "si-2-b"
-          ],
-          "text": "Viên quan Tống thu quân về trại, đem lời sứ giả báo lên Quách Quỳ."
-        }
-      ]
-    },
-    {
-      "id": "ve-trai-3",
-      "trigger": {
-        "counter": "talk:si-3",
-        "atLeast": 1
-      },
-      "effects": [
+          "type": "morale",
+          "faction": "player",
+          "value": 15
+        },
         {
-          "type": "remove",
-          "units": [
-            "si-3",
-            "si-3-b"
-          ],
-          "text": "Viên quan Tống thu quân về trại, đem lời sứ giả báo lên Quách Quỳ."
-        }
-      ]
-    },
-    {
-      "id": "giet-tuan-1",
-      "trigger": {
-        "defeated": "tuan-1"
-      },
-      "effects": [
+          "type": "morale",
+          "faction": "enemy",
+          "value": -20
+        },
+        {
+          "type": "set-vision",
+          "value": 6
+        },
         {
           "type": "counter",
-          "name": "giet",
+          "name": "tho",
           "add": 1
         }
       ]
     },
     {
-      "id": "giet-tuan-2",
+      "id": "pho-1",
       "trigger": {
-        "defeated": "tuan-2"
+        "defeated": "pho-1"
+      },
+      "if": {
+        "type": "not",
+        "of": {
+          "type": "turn-reached",
+          "value": 3
+        }
       },
       "effects": [
         {
           "type": "counter",
-          "name": "giet",
+          "name": "pho-som",
           "add": 1
         }
       ]
     },
     {
-      "id": "giet-tuan-3",
+      "id": "pho-2",
       "trigger": {
-        "defeated": "tuan-3"
+        "defeated": "pho-2"
+      },
+      "if": {
+        "type": "not",
+        "of": {
+          "type": "turn-reached",
+          "value": 3
+        }
       },
       "effects": [
         {
           "type": "counter",
-          "name": "giet",
+          "name": "pho-som",
           "add": 1
         }
       ]
     },
     {
-      "id": "giet-tuan-4",
+      "id": "pho-3",
       "trigger": {
-        "defeated": "tuan-4"
+        "defeated": "pho-3"
+      },
+      "if": {
+        "type": "not",
+        "of": {
+          "type": "turn-reached",
+          "value": 3
+        }
       },
       "effects": [
         {
           "type": "counter",
-          "name": "giet",
+          "name": "pho-som",
           "add": 1
         }
       ]
     },
     {
-      "id": "giet-tuan-5",
+      "id": "trai",
       "trigger": {
-        "defeated": "tuan-5"
-      },
-      "effects": [
-        {
-          "type": "counter",
-          "name": "giet",
-          "add": 1
-        }
-      ]
-    },
-    {
-      "id": "giet-ve-1",
-      "trigger": {
-        "defeated": "ve-1"
-      },
-      "effects": [
-        {
-          "type": "counter",
-          "name": "giet",
-          "add": 1
-        }
-      ]
-    },
-    {
-      "id": "giet-ve-2",
-      "trigger": {
-        "defeated": "ve-2"
-      },
-      "effects": [
-        {
-          "type": "counter",
-          "name": "giet",
-          "add": 1
-        }
-      ]
-    },
-    {
-      "id": "du-ly",
-      "trigger": {
-        "counter": "talked",
+        "counter": "down:trai",
         "atLeast": 3
       },
       "effects": [
         {
-          "type": "notice",
-          "text": "Ba lý lẽ đã tới tai Quách Quỳ. Đưa sứ giả tới trước trại."
-        }
-      ]
-    },
-    {
-      "id": "giet-quy",
-      "trigger": {
-        "defeated": "quach-quy"
-      },
-      "effects": [
-        {
-          "type": "notice",
-          "text": "Quách Quỳ bị đánh bỏ chạy. Không còn ai để bàn hòa."
+          "type": "scene",
+          "id": "p5-ch10-trai"
         }
       ]
     }
   ],
-  "talks": [
-    {
-      "by": "su-gia",
-      "target": "si-1",
-      "tag": "si-1",
-      "scene": "p5-ch10-ly-le"
-    },
-    {
-      "by": "su-gia",
-      "target": "si-2",
-      "tag": "si-2",
-      "scene": "p5-ch10-ly-le"
-    },
-    {
-      "by": "su-gia",
-      "target": "si-3",
-      "tag": "si-3",
-      "scene": "p5-ch10-ly-le"
-    }
-  ],
+  "vision": 3,
   "items": [],
   "objectives": {
     "primary": {
       "id": "main",
-      "text": "Sứ giả thuyết đủ 3 viên quan Tống, rồi tới trước trại Quách Quỳ, không đánh Quách Quỳ",
+      "text": "Đưa Lý Thường Kiệt tới đền Trương tướng quân, rồi phá cả 3 trại Tống ở bờ bắc",
       "condition": {
         "type": "all",
         "of": [
           {
             "type": "counter-at-least",
-            "counter": "talked",
+            "counter": "tho",
+            "value": 1
+          },
+          {
+            "type": "counter-at-least",
+            "counter": "down:trai",
             "value": 3
-          },
-          {
-            "type": "reach-tile",
-            "unitId": "su-gia",
-            "area": "truoc-trai"
-          },
-          {
-            "type": "not",
-            "of": {
-              "type": "defeat-unit",
-              "unitId": "quach-quy"
-            }
           }
         ]
       }
     },
     "secondary": [
       {
-        "id": "tam-luot",
-        "text": "Xong trong 8 lượt",
+        "id": "pho",
+        "text": "Hạ 3 phó tướng Tống trong 2 lượt đầu",
         "condition": {
-          "type": "turns-at-most",
-          "value": 8
+          "type": "counter-at-least",
+          "counter": "pho-som",
+          "value": 3
         },
         "reward": {
           "materials": 2
@@ -467,13 +427,15 @@
     ],
     "character": [
       {
-        "id": "ho-tong",
-        "text": "Lý Thường Kiệt đứng kề sứ giả khi hết lượt ít nhất 3 lượt",
+        "id": "tong-dan",
+        "text": "Tông Đản hạ ít nhất 3 địch",
         "condition": {
-          "type": "adjacent-turns",
-          "a": "ly-thuong-kiet",
-          "b": "su-gia",
-          "turns": 3
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "tong-dan"
+          ],
+          "value": 3
         },
         "reward": {
           "materials": 1
@@ -482,8 +444,8 @@
     ],
     "mastery": [
       {
-        "id": "it-mau",
-        "text": "Không ai gục, hạ không quá 2 quân Tống",
+        "id": "ven-toan",
+        "text": "Không ai gục, xong trong 12 lượt",
         "condition": {
           "type": "all",
           "of": [
@@ -491,9 +453,8 @@
               "type": "no-unit-lost"
             },
             {
-              "type": "counter-at-most",
-              "counter": "giet",
-              "value": 2
+              "type": "turns-at-most",
+              "value": 12
             }
           ]
         },
@@ -506,15 +467,14 @@
     ]
   },
   "hints": [
-    "Sứ giả đứng kề một viên quan Tống thì dùng Đối thoại: viên quan thu quân về trại. Đủ 3 người rồi mới đưa sứ giả tới ba ô trước trại Quách Quỳ.",
-    "Đánh Quách Quỳ về 0 HP là hỏng việc bàn hòa. Sứ giả gục là thua."
+    "Đêm: chỉ thấy địch trong 3 ô. Lý Thường Kiệt tới đền (góc tây nam) thì bài thơ vang lên: Sĩ khí ta tăng, Sĩ khí Tống giảm, trăng lên soi rõ hơn.",
+    "Bến đò giữa sông lội qua được. Triệu Tiết về 0 HP thì rút chạy."
   ],
   "rewards": {
     "materials": 2
   },
   "deployment": {
     "forced": [
-      "su-gia",
       "ly-thuong-kiet"
     ]
   },

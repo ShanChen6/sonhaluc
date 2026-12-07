@@ -5,7 +5,7 @@ import { loadChapter } from "../../src/data/chapters";
 import { parseTrainingId, recordTraining, trainingDef, trainingId, trainingReward, trainingStage } from "../../src/data/training";
 
 const stats = { hp: 30, atk: 10, def: 8, res: 3, dex: 10, spd: 10, lck: 5, mov: 5 };
-const cleared = { "p1-ch01": { bestTurns: 6, achieved: ["main"] }, "p1-ch02": { bestTurns: 8, achieved: ["main"] } };
+const cleared = { "p1-ch01": { bestTurns: 6, achieved: ["main"] }, "p1-ch03": { bestTurns: 8, achieved: ["main"] } };
 
 test("Diễn võ trường: id, chặng theo số chương đã thắng", () => {
   assert.deepEqual(parseTrainingId(trainingId(3, "hard")), { part: 3, tier: "hard" });

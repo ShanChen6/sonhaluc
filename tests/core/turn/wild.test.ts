@@ -51,7 +51,7 @@ test("thú hoang không ra khỏi lãnh thổ, ai đứng ngoài thì an toàn",
 
 test("quân địch và thú hoang đánh nhau", () => {
   const setup = mkSetup(OPEN, { type: "turn-reached", value: 9 });
-  const boar = mkUnit("lon", "wild", [4, 2], { weaponId: "nanh-lon-rung" });
+  const boar = mkUnit("lon", "wild", [4, 2], { weaponId: "nanh-lon-rung", territory: area(3, 1, 6, 3) });
   const foe = mkUnit("e", "enemy", [5, 2]);
   const s0 = createBattle([mkUnit("p", "player", [0, 0]), boar, foe], { seed: 5, morale: 50, playerSupply: 20 }, setup);
   let s = applyCommand(setup, s0, { type: "end-turn" }).state;
@@ -92,4 +92,14 @@ test("thú nước chỉ bơi, không lên bờ, không bị phạt bơi", () =>
   const man = mkUnit("p", "player", [1, 0]);
   const s = createBattle([croc, man], { seed: 1, morale: 50, playerSupply: 20 });
   assert.equal(forecast(combatContext(setup, s), man, [2, 0], croc).defender.canStrike, true);
+});
+
+test("thú hoang không có lãnh thổ thì không chủ động tấn công", () => {
+  const setup = mkSetup(OPEN, { type: "turn-reached", value: 9 });
+  const tiger = mkUnit("ho", "wild", [5, 2], { weaponId: "nanh-vuot-ho" });
+  const s0 = createBattle([mkUnit("p", "player", [3, 2], { stats: { hp: 60 } }), tiger], { seed: 3, morale: 50, playerSupply: 20 }, setup);
+  let s = applyCommand(setup, s0, { type: "end-turn" }).state;
+  s = enemyPhase(setup, s);
+  assert.equal(s.units.find((u) => u.id === "p")!.hp, 60);
+  assert.deepEqual(s.units.find((u) => u.id === "ho")!.pos, [5, 2]);
 });

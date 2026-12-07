@@ -3,85 +3,65 @@
   "part": 2,
   "stage": 1,
   "number": 4,
-  "title": "Thu Phục Đằng Châu",
-  "context": "Phạm Phòng Át (Phạm Bạch Hổ) chiếm giữ Đằng Châu, xưng Phạm Phòng Át, là một trong mười hai sứ quân. Toàn thư chép ông về hàng Đinh Bộ Lĩnh. Kho lương và diễn biến trận là hư cấu.",
-  "seed": 2204,
+  "title": "Vượt Biển Sang Bố Hải Khẩu",
+  "context": "Lớn lên, Bộ Lĩnh cùng con trưởng là Liễn sang nương nhờ sứ quân Trần Minh Công (Trần Lãm) ở Bố Hải Khẩu. Minh Công thấy ông khí độ khác thường, giao cho cầm quân. Toán giặc biển chặn đường trong trận là hư cấu.",
+  "seed": 2203,
   "map": {
     "legend": {
-      "W": "citadel-wall",
+      "d": "dike",
       "B": "ferry",
       "f": "forest",
       "F": "fort",
-      "g": "gate",
-      "G": "gate-closed",
       "h": "hill",
       "P": "palace",
       ".": "plain",
-      "R": "rampart",
       "l": "reeds",
       "r": "river",
       "=": "road",
       "w": "shallow-water",
-      "L": "smithy",
       "s": "swamp",
       "v": "village"
     },
     "rows": [
+      "........wrrrrrrrrrrrrrrw........",
+      ".vv.....wrrrrrrrrrrrrrrw........",
+      ".v......wrrrrrrrrrrrrrrw..F..F..",
+      "........wrrrrrrrrrrrrrrw...PP...",
+      "..======ddddBddddddBdddd===PP...",
+      "..=.....wrrrrrrrrrrrrrrw..F..F..",
+      "..=.....wrrrrrrrrrrrrrrw........",
+      "..=.fff.wrrrrrrrrrrrrrrw........",
+      "..=.fff.wrrrrrrrrrrrrrrw.ffff.vv",
+      "..=.fff.wrrrrlllrrrrrrrw.ffff...",
+      "..=.....wrrrrlllrrrrrrrw.ffff...",
+      "hh=.....wrrrrlllrrrrrrrw........",
+      "hh=.....wrrrrrrrrrrrrrrw.....hhh",
+      "..=.....wrrrrrrrrrlllrrw.....hhh",
+      "..=.....wrrrrrrrrrlllrrw.....hhh",
+      "..v.....wrssrrrrrrrrrrrw........",
+      "...vv...wrssrrrrrrrrrrrwssss....",
+      "sssssssswrrrrrrrrrrrrrrwssss....",
+      "sssssssswrrrrrrrrrrrrrrwssss....",
       "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
-      "rrrrrrrrrrrrrrBrrrrrrrrrrrrrrrrr",
-      "wwwwwwwwwwwwwwBwwwwwwwwwwwwwwwww",
-      "................................",
-      "..........vv........WWWWWWWWWW..",
-      "..........v.v.......WF...PPPFW..",
-      "....ffff...=........W....PPP.W..",
-      "....ffff...=........G...=....W..",
-      "....ffff...=.llll...W...=....W..",
-      "...........=.llll...W...=....W..",
-      "...........=.llll...WF..=...FW..",
-      ".==================.WWWWgWWWWW..",
-      "..................=.....=.......",
-      "..................==========....",
-      "...........................=....",
-      "........hhhh.............RRRRRR.",
-      "sssss...hhhh.............R....R.",
-      "sssss...hhhh.............R....R.",
-      "sssss...........fffff....R....R.",
-      "................fffff....RRgRRR.",
-      "..Lv............fffff...........",
-      "................................"
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr"
     ]
   },
   "areas": {
     "trai": {
       "rect": [
-        21,
-        5,
-        28,
-        10
-      ]
-    },
-    "kho-vung": {
-      "rect": [
-        25,
-        14,
-        30,
-        20
-      ]
-    },
-    "lang-dang": {
-      "rect": [
-        10,
-        4,
-        12,
+        26,
+        2,
+        29,
         5
       ]
     },
-    "cong-sau": {
-      "tiles": [
-        [
-          20,
-          7
-        ]
+    "xom-chai": {
+      "rect": [
+        2,
+        15,
+        4,
+        16
       ]
     }
   },
@@ -94,15 +74,7 @@
       "unitId": "dinh-bo-linh",
       "at": [
         3,
-        11
-      ]
-    },
-    {
-      "id": "tran-lam",
-      "unitId": "tran-lam",
-      "at": [
-        2,
-        10
+        4
       ]
     },
     {
@@ -110,40 +82,31 @@
       "unitId": "dinh-lien",
       "at": [
         3,
-        12
+        5
       ]
     },
     {
       "id": "nguyen-bac",
       "unitId": "nguyen-bac",
       "at": [
-        4,
-        10
+        3,
+        3
       ]
     },
     {
       "id": "dinh-dien",
       "unitId": "dinh-dien",
       "at": [
-        4,
-        12
+        2,
+        4
       ]
-    },
-    {
-      "id": "su-gia",
-      "unitId": "su-gia-minh-cong",
-      "at": [
-        1,
-        11
-      ],
-      "tag": "su-gia"
     },
     {
       "id": "dan-1",
       "unitId": "dan-binh",
       "at": [
-        2,
-        12
+        1,
+        5
       ]
     },
     {
@@ -151,213 +114,168 @@
       "unitId": "dan-binh",
       "at": [
         1,
-        10
+        3
       ],
       "weaponId": "cung-go"
+    },
+    {
+      "id": "tran-lam",
+      "unitId": "tran-lam",
+      "at": [
+        27,
+        3
+      ]
     }
   ],
   "enemies": [
     {
-      "id": "dang-1",
-      "unitId": "quan-dang-chau",
+      "id": "thuyen-1",
+      "unitId": "thuyen-giac",
       "at": [
-        15,
-        11
+        10,
+        2
       ],
-      "behavior": "hold",
-      "tag": "dang"
+      "behavior": "charge"
     },
     {
-      "id": "dang-2",
-      "unitId": "quan-dang-chau",
+      "id": "thuyen-2",
+      "unitId": "thuyen-giac",
       "at": [
-        19,
-        13
-      ],
-      "behavior": "hold",
-      "tag": "dang"
-    },
-    {
-      "id": "dang-3",
-      "unitId": "quan-dang-chau",
-      "at": [
-        23,
-        9
-      ],
-      "behavior": "guard-area",
-      "guardArea": "trai",
-      "tag": "dang"
-    },
-    {
-      "id": "dang-cung-1",
-      "unitId": "cung-dang-chau",
-      "at": [
-        26,
-        8
-      ],
-      "behavior": "in-range",
-      "tag": "dang"
-    },
-    {
-      "id": "dang-cung-2",
-      "unitId": "cung-dang-chau",
-      "at": [
-        22,
-        13
-      ],
-      "behavior": "in-range",
-      "tag": "dang"
-    },
-    {
-      "id": "kho",
-      "unitId": "kho-luong-su-quan",
-      "at": [
-        27,
-        17
-      ]
-    },
-    {
-      "id": "dang-4",
-      "unitId": "quan-dang-chau",
-      "at": [
-        27,
-        18
-      ],
-      "behavior": "guard-area",
-      "guardArea": "kho-vung",
-      "tag": "dang"
-    },
-    {
-      "id": "dang-5",
-      "unitId": "quan-dang-chau",
-      "at": [
-        24,
-        12
-      ],
-      "behavior": "hold",
-      "tag": "dang"
-    },
-    {
-      "id": "dang-cung-3",
-      "unitId": "cung-dang-chau",
-      "at": [
-        21,
+        16,
         6
       ],
-      "behavior": "in-range",
-      "tag": "dang"
+      "behavior": "charge"
+    },
+    {
+      "id": "thuyen-3",
+      "unitId": "thuyen-giac",
+      "at": [
+        13,
+        7
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "trum-giac",
+      "unitId": "trum-giac",
+      "at": [
+        17,
+        17
+      ],
+      "behavior": "hold",
+      "isBoss": true
+    },
+    {
+      "id": "giac-1",
+      "unitId": "giac-bien",
+      "at": [
+        24,
+        2
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "giac-2",
+      "unitId": "giac-bien",
+      "at": [
+        24,
+        7
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "giac-3",
+      "unitId": "giac-bien",
+      "at": [
+        25,
+        12
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "thuyen-6",
+      "unitId": "thuyen-giac",
+      "at": [
+        20,
+        10
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "giac-4",
+      "unitId": "giac-bien",
+      "at": [
+        6,
+        12
+      ],
+      "behavior": "charge"
     }
   ],
-  "reinforcements": [],
+  "reinforcements": [
+    {
+      "turn": 4,
+      "units": [
+        {
+          "id": "thuyen-4",
+          "unitId": "thuyen-giac",
+          "at": [
+            15,
+            0
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "thuyen-5",
+          "unitId": "thuyen-giac",
+          "at": [
+            12,
+            20
+          ],
+          "behavior": "charge"
+        }
+      ]
+    }
+  ],
   "events": [
     {
-      "id": "bach-ho-ra",
+      "id": "lam-ra",
       "trigger": {
-        "defeated": "kho"
+        "turn": 3
       },
       "effects": [
         {
           "type": "scene",
-          "id": "p2-ch04-kho"
-        },
-        {
-          "type": "spawn",
-          "faction": "enemy",
-          "units": [
-            {
-              "id": "bach-ho",
-              "unitId": "pham-phong-at-su-quan",
-              "at": [
-                26,
-                6
-              ],
-              "behavior": "charge",
-              "isBoss": true,
-              "onZeroHp": "surrender"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ra-muon",
-      "trigger": {
-        "turn": 8,
-        "phase": "enemy"
-      },
-      "if": {
-        "type": "counter-at-most",
-        "counter": "down:kho",
-        "value": 0
-      },
-      "effects": [
-        {
-          "type": "notice",
-          "text": "Phạm Bạch Hổ nóng ruột, tự mở trại ra đánh."
-        },
-        {
-          "type": "spawn",
-          "faction": "enemy",
-          "units": [
-            {
-              "id": "bach-ho",
-              "unitId": "pham-phong-at-su-quan",
-              "at": [
-                26,
-                6
-              ],
-              "behavior": "charge",
-              "isBoss": true,
-              "onZeroHp": "surrender"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "hang",
-      "trigger": {
-        "defeated": "bach-ho"
-      },
-      "effects": [
-        {
-          "type": "scene",
-          "id": "p2-ch04-hang"
+          "id": "p2-ch04-t3"
         },
         {
           "type": "notice",
-          "text": "Phạm Bạch Hổ chịu hàng. Quân Đằng Châu hạ giáo theo chủ tướng."
-        },
-        {
-          "type": "set-faction",
-          "units": [
-            "dang-1",
-            "dang-2",
-            "dang-3",
-            "dang-4",
-            "dang-cung-1",
-            "dang-cung-2",
-            "dang-5",
-            "dang-cung-3"
-          ],
-          "faction": "player"
+          "text": "Trần Minh Công mở trại, cho người ra đón."
         }
       ]
     },
     {
-      "id": "cong-sau",
+      "id": "do-ngang",
       "trigger": {
-        "reached": "lang-dang"
+        "reached": "xom-chai"
       },
       "effects": [
         {
-          "type": "set-tiles",
-          "area": "cong-sau",
-          "terrain": "gate"
+          "type": "scene",
+          "id": "p2-ch04-do-ngang"
         },
         {
-          "type": "scene",
-          "id": "p2-ch04-cong-sau"
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "do-ngang",
+              "unitId": "do-ngang-bo-hai",
+              "at": [
+                8,
+                16
+              ]
+            }
+          ]
         }
       ]
     }
@@ -366,33 +284,33 @@
     {
       "id": "ruong-hiem",
       "tag": "ruong",
-      "name": "Rương quân nhu Đằng Châu",
+      "name": "Rương của giặc biển",
       "at": [
-        29,
-        16
+        31,
+        13
       ],
       "loot": {
-        "weapon": "dao-phu"
+        "weapon": "giao-ky"
       }
     }
   ],
   "objectives": {
     "primary": {
       "id": "main",
-      "text": "Đưa Phạm Bạch Hổ về 0 HP để ông chịu hàng",
+      "text": "Đưa Đinh Liễn tới trại Trần Minh Công bên kia sông",
       "condition": {
-        "type": "defeat-unit",
-        "unitId": "bach-ho"
+        "type": "reach-tile",
+        "unitId": "dinh-lien",
+        "area": "trai"
       }
     },
     "secondary": [
       {
-        "id": "su-gia",
-        "text": "Giữ sứ giả của Trần Minh Công an toàn",
+        "id": "trum",
+        "text": "Đánh chìm thuyền trùm giặc biển",
         "condition": {
-          "type": "counter-at-most",
-          "counter": "down:su-gia",
-          "value": 0
+          "type": "defeat-unit",
+          "unitId": "trum-giac"
         },
         "reward": {
           "materials": 2
@@ -401,12 +319,12 @@
     ],
     "character": [
       {
-        "id": "lien-kho",
-        "text": "Đinh Liễn phá kho lương Đằng Châu",
+        "id": "minh-cong",
+        "text": "Đinh Bộ Lĩnh và Trần Minh Công đứng kề nhau",
         "condition": {
-          "type": "counter-at-least",
-          "counter": "down-by:dinh-lien:kho",
-          "value": 1
+          "type": "adjacent",
+          "a": "dinh-bo-linh",
+          "b": "tran-lam"
         },
         "reward": {
           "materials": 1
@@ -415,43 +333,41 @@
     ],
     "mastery": [
       {
-        "id": "nhe-tay",
-        "text": "Hạ không quá 2 lính Đằng Châu, xong trong 10 lượt",
+        "id": "ven-toan",
+        "text": "Không đơn vị nào gục, xong trong 9 lượt",
         "condition": {
           "type": "all",
           "of": [
             {
-              "type": "counter-at-most",
-              "counter": "down:dang",
-              "value": 2
+              "type": "no-unit-lost"
             },
             {
               "type": "turns-at-most",
-              "value": 10
+              "value": 9
             }
           ]
         },
         "reward": {
           "items": {
-            "chien-ma-lenh": 1
+            "binh-phu": 1
           }
         }
       }
     ]
   },
   "hints": [
-    "Kho lương ở góc đông nam: phá kho thì Phạm Bạch Hổ rời trại ra đánh. Không phá thì lượt 8 ông mới ra.",
-    "Ông về 0 HP thì chịu hàng, quân Đằng Châu theo về phe ta; từ chương sau ông ở lại đội.",
-    "Bớt giết lính Đằng Châu: họ sẽ là người của ta. Nhiều nhà ở làng Đằng có con em trong trại."
+    "Lối qua sông chính là con đê; thuyền giặc đánh vào người đi trên đê.",
+    "Xóm chài phía tây nam có đò ngang: đò chở được một người, đi xa hơn nhưng chậm lại khi có người.",
+    "Trần Minh Công là khách: ông không theo đội sang chương sau Ch.4."
   ],
   "rewards": {
-    "materials": 2
+    "materials": 1
   },
   "deployment": {
     "forced": [
       "dinh-bo-linh",
-      "tran-lam",
-      "su-gia"
+      "dinh-lien",
+      "tran-lam"
     ]
   },
   "dialogues": {
@@ -460,25 +376,14 @@
   },
   "finds": [
     {
-      "id": "lo-ren",
+      "id": "xom-chai",
       "at": [
-        2,
-        20
+        3,
+        16
       ],
-      "name": "Lò rèn ven bãi",
+      "name": "Xóm chài",
       "loot": {
-        "weapon": "giao-sat"
-      }
-    },
-    {
-      "id": "lang-dang",
-      "at": [
-        10,
-        4
-      ],
-      "name": "Làng Đằng",
-      "loot": {
-        "item": "thuoc-tri-thuong"
+        "item": "luong-kho"
       }
     }
   ]

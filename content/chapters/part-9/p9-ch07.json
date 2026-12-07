@@ -1,11 +1,11 @@
 {
   "id": "p9-ch07",
   "part": 9,
-  "stage": 3,
+  "stage": 2,
   "number": 7,
-  "title": "Đại Chiến Cửa Biển Nhật Lệ (1633)",
-  "context": "Tháng 12 năm 1633 Trịnh Tráng thống lĩnh đại quân thủy bộ đánh thẳng tới cửa biển Nhật Lệ, hẹn hoàng tử Anh làm nội ứng. Chúa sai đại tướng Nguyễn Mỹ Thắng, đốc chiến Nguyễn Hữu Dật chống cự; trấn thủ Nguyễn Phúc Kiều xin đóng cọc gỗ chặn cửa biển; Hữu Dật xin đắp lũy Trường Sa che lũy chính. Quân Trịnh bắn súng làm hiệu mà không thấy Anh tiếp ứng, lui xa lũy chờ; hơn một tuần quân Trịnh chán nản, quân ta xông ra, quân Trịnh vỡ chạy, chết quá nửa (Đại Nam thực lục, Tiền biên). Đào Duy Từ, Nguyễn Hữu Tiến, Mạc Cảnh Huống có mặt là suy diễn; GDD ghi Joao da Cruz nhưng ông tới Đàng Trong muộn hơn nhiều nên game bỏ.",
-  "seed": 9107,
+  "title": "Đỉnh Cao: Lũy Thầy (1631)",
+  "context": "Tháng 8 năm 1631 lũy Nhật Lệ (về sau gọi là Lũy Thầy) đắp xong. Đào Duy Từ và Nguyễn Hữu Dật xem hình thế từ cửa biển Nhật Lệ tới núi Đâu Mâu, đắp lũy cao 1 trượng 5 thước, ngoài đóng gỗ lim, trong đắp đất, dài hơn 3.000 trượng; cách vài trượng lập một pháo đài đặt súng lớn; lại đặt xích sắt chắn các cửa biển Nhật Lệ, Minh Linh. Cùng năm lập ty Nội pháo tượng đúc súng (Đại Nam thực lục, Tiền biên). Trận quân Trịnh thử lũy là hư cấu.",
+  "seed": 9106,
   "map": {
     "legend": {
       ".": "plain",
@@ -15,62 +15,65 @@
       "R": "river",
       "w": "shallow-water",
       "#": "rampart",
-      "v": "village",
-      "x": "stake-hidden"
+      "v": "village"
     },
     "rows": [
-      "RRRRRw......f....h.MMM",
-      "RRRRww..f......f..hhMM",
-      "RRRRw.....f.........hM",
-      "RRRw....h......f......",
+      "RRRRwww.....f....h.MMM",
+      "RRRRww....f.....h..hMM",
+      "RRRww.......f.......hM",
+      "RRRw..................",
       "RRw###################",
-      "RRw..........f........",
-      "RR...v...........v....",
-      "RR.....f....v.........",
-      "Rw....................",
-      "Rw.....f.......f....ff"
+      "RRw.....f.......f.....",
+      "RR..v......f.......v..",
+      "RR.....f.......f......",
+      "Rw...f......v.....f...",
+      "Rw.......f.......f..ff"
     ]
   },
   "areas": {
-    "truong-sa": {
-      "rect": [
-        2,
-        6,
-        4,
-        7
-      ]
-    },
-    "coc": {
-      "rect": [
-        0,
-        4,
-        1,
-        6
-      ]
-    },
-    "bai-coc": {
+    "dai-1": {
       "tiles": [
         [
-          2,
-          5
-        ],
-        [
-          2,
-          6
+          5,
+          4
         ]
       ]
     },
-    "luy": {
+    "dai-2": {
+      "tiles": [
+        [
+          10,
+          4
+        ]
+      ]
+    },
+    "dai-3": {
+      "tiles": [
+        [
+          15,
+          4
+        ]
+      ]
+    },
+    "dai-4": {
+      "tiles": [
+        [
+          20,
+          4
+        ]
+      ]
+    },
+    "cua-bien": {
       "rect": [
-        3,
-        4,
-        21,
-        4
+        0,
+        5,
+        1,
+        9
       ]
     }
   },
-  "turnLimit": 12,
-  "startingSupply": 60,
+  "turnLimit": 10,
+  "startingSupply": 55,
   "startingMorale": 60,
   "player": [
     {
@@ -78,7 +81,7 @@
       "unitId": "dao-duy-tu",
       "at": [
         10,
-        6
+        7
       ]
     },
     {
@@ -86,7 +89,7 @@
       "unitId": "nguyen-huu-dat",
       "at": [
         11,
-        6
+        7
       ]
     },
     {
@@ -94,71 +97,55 @@
       "unitId": "nguyen-huu-tien",
       "at": [
         12,
-        7
-      ]
-    },
-    {
-      "id": "mac-canh-huong",
-      "unitId": "mac-canh-huong",
-      "at": [
-        8,
-        4
-      ]
-    },
-    {
-      "id": "nguyen-phuc-kieu",
-      "unitId": "nguyen-phuc-kieu",
-      "at": [
-        4,
-        5
+        6
       ]
     },
     {
       "id": "phao-1",
       "unitId": "phao-thu-dang-trong",
       "at": [
-        6,
-        4
+        5,
+        8
       ]
     },
     {
       "id": "phao-2",
       "unitId": "phao-thu-dang-trong",
       "at": [
+        9,
+        8
+      ]
+    },
+    {
+      "id": "phao-3",
+      "unitId": "phao-thu-dang-trong",
+      "at": [
         14,
-        4
+        8
+      ]
+    },
+    {
+      "id": "phao-4",
+      "unitId": "phao-thu-dang-trong",
+      "at": [
+        19,
+        8
       ]
     },
     {
       "id": "hm-1",
       "unitId": "hoa-mai-dang-trong",
       "at": [
-        10,
-        4
-      ]
-    },
-    {
-      "id": "hm-2",
-      "unitId": "hoa-mai-dang-trong",
-      "at": [
-        18,
-        4
+        7,
+        6
       ]
     },
     {
       "id": "bb-1",
       "unitId": "bo-binh-dang-trong",
       "at": [
-        12,
+        13,
         5
-      ]
-    },
-    {
-      "id": "voi-1",
-      "unitId": "voi-dang-trong",
-      "at": [
-        15,
-        6
       ]
     },
     {
@@ -172,81 +159,20 @@
   ],
   "enemies": [
     {
-      "id": "tuong-nl",
-      "unitId": "tuong-trinh",
+      "id": "tham-1",
+      "unitId": "do-tham-trinh",
       "at": [
         11,
-        1
-      ],
-      "behavior": "charge",
-      "isBoss": true,
-      "tag": "trinh"
-    },
-    {
-      "id": "nl-1",
-      "unitId": "linh-trinh",
-      "at": [
-        7,
-        2
-      ],
-      "behavior": "charge",
-      "tag": "trinh"
-    },
-    {
-      "id": "nl-2",
-      "unitId": "linh-trinh",
-      "at": [
-        14,
-        2
-      ],
-      "behavior": "charge",
-      "tag": "trinh"
-    },
-    {
-      "id": "nl-3",
-      "unitId": "sung-trinh",
-      "at": [
-        10,
-        2
-      ],
-      "behavior": "in-range",
-      "tag": "trinh"
-    },
-    {
-      "id": "nl-4",
-      "unitId": "no-trinh",
-      "at": [
-        16,
-        1
-      ],
-      "behavior": "in-range",
-      "tag": "trinh"
-    },
-    {
-      "id": "nl-5",
-      "unitId": "voi-trinh",
-      "at": [
-        12,
         0
       ],
       "behavior": "charge",
       "tag": "trinh"
     },
     {
-      "id": "nl-6",
-      "unitId": "thuyen-trinh",
+      "id": "tham-2",
+      "unitId": "do-tham-trinh",
       "at": [
-        1,
-        0
-      ],
-      "behavior": "charge",
-      "tag": "trinh"
-    },
-    {
-      "id": "nl-7",
-      "unitId": "lau-thuyen-trinh",
-      "at": [
-        2,
+        4,
         1
       ],
       "behavior": "charge",
@@ -255,30 +181,75 @@
   ],
   "reinforcements": [
     {
-      "turn": 3,
+      "turn": 4,
       "units": [
         {
-          "id": "nl-8",
-          "unitId": "linh-trinh",
+          "id": "tt-1",
+          "unitId": "thuyen-trinh",
           "at": [
-            5,
+            0,
             0
           ],
           "behavior": "charge",
           "tag": "trinh"
         },
         {
-          "id": "nl-9",
-          "unitId": "ky-trinh",
+          "id": "tt-2",
+          "unitId": "thuyen-trinh",
           "at": [
-            18,
+            1,
+            1
+          ],
+          "behavior": "charge",
+          "tag": "trinh"
+        },
+        {
+          "id": "tt-3",
+          "unitId": "lau-thuyen-trinh",
+          "at": [
+            0,
             2
           ],
           "behavior": "charge",
           "tag": "trinh"
         },
         {
-          "id": "nl-10",
+          "id": "tt-4",
+          "unitId": "linh-trinh",
+          "at": [
+            8,
+            0
+          ],
+          "behavior": "charge",
+          "tag": "trinh"
+        },
+        {
+          "id": "tt-5",
+          "unitId": "linh-trinh",
+          "at": [
+            14,
+            0
+          ],
+          "behavior": "charge",
+          "tag": "trinh"
+        },
+        {
+          "id": "tt-6",
+          "unitId": "no-trinh",
+          "at": [
+            11,
+            1
+          ],
+          "behavior": "in-range",
+          "tag": "trinh"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "units": [
+        {
+          "id": "tt-7",
           "unitId": "thuyen-trinh",
           "at": [
             0,
@@ -286,30 +257,25 @@
           ],
           "behavior": "charge",
           "tag": "trinh"
-        }
-      ]
-    },
-    {
-      "turn": 4,
-      "units": [
+        },
         {
-          "id": "nl-11",
-          "unitId": "linh-trinh",
+          "id": "tt-8",
+          "unitId": "ky-trinh",
           "at": [
-            9,
-            0
+            18,
+            1
           ],
           "behavior": "charge",
           "tag": "trinh"
         },
         {
-          "id": "nl-12",
-          "unitId": "sung-trinh",
+          "id": "tt-9",
+          "unitId": "linh-trinh",
           "at": [
-            15,
+            6,
             0
           ],
-          "behavior": "in-range",
+          "behavior": "charge",
           "tag": "trinh"
         }
       ]
@@ -317,124 +283,98 @@
   ],
   "events": [
     {
-      "id": "coc",
+      "id": "thu",
       "trigger": {
-        "reached": "bai-coc",
-        "unitId": "nguyen-phuc-kieu"
-      },
-      "effects": [
-        {
-          "type": "set-tiles",
-          "area": "coc",
-          "terrain": "stake-hidden"
-        },
-        {
-          "type": "notice",
-          "text": "Nguyễn Phúc Kiều cho đóng cọc gỗ chặn cửa biển."
-        }
-      ]
-    },
-    {
-      "id": "truong-sa",
-      "trigger": {
-        "reached": "truong-sa",
-        "unitId": "nguyen-huu-dat"
-      },
-      "effects": [
-        {
-          "type": "set-tiles",
-          "area": "truong-sa",
-          "terrain": "rampart"
-        },
-        {
-          "type": "notice",
-          "text": "Lũy Trường Sa đã đắp, che sườn lũy chính."
-        }
-      ]
-    },
-    {
-      "id": "hieu",
-      "trigger": {
-        "turn": 5,
-        "phase": "enemy"
-      },
-      "effects": [
-        {
-          "type": "scene",
-          "id": "p9-ch07-tin-hieu"
-        },
-        {
-          "type": "set-behavior",
-          "units": [
-            "tuong-nl",
-            "nl-1",
-            "nl-2",
-            "nl-3",
-            "nl-4",
-            "nl-5",
-            "nl-6",
-            "nl-7",
-            "nl-8",
-            "nl-9",
-            "nl-10",
-            "nl-11",
-            "nl-12"
-          ],
-          "behavior": "hold"
-        },
-        {
-          "type": "morale",
-          "faction": "enemy",
-          "value": -15
-        }
-      ]
-    },
-    {
-      "id": "xong-ra",
-      "trigger": {
-        "turn": 7,
+        "turn": 4,
         "phase": "player"
       },
       "effects": [
         {
+          "type": "scene",
+          "id": "p9-ch07-thu-luy"
+        }
+      ]
+    },
+    {
+      "id": "xich",
+      "trigger": {
+        "counter": "collected:xich",
+        "atLeast": 1
+      },
+      "effects": [
+        {
           "type": "notice",
-          "text": "Quân Trịnh đã chán nản. Xông ra đánh!"
+          "text": "Xích sắt đã chắn ngang cửa biển Nhật Lệ."
         },
         {
-          "type": "morale",
-          "faction": "player",
-          "value": 10
+          "type": "set-tiles",
+          "area": "cua-bien",
+          "terrain": "stake-hidden"
         }
       ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "xich",
+      "tag": "xich",
+      "name": "Cuộn xích sắt",
+      "at": [
+        3,
+        6
+      ]
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
-      "text": "Giữ lũy tới lượt 7, rồi xông ra hạ tướng Trịnh",
+      "text": "Đặt 4 pháo thủ lên 4 pháo đài trên lũy và giữ lũy hết lượt 8",
       "condition": {
         "type": "all",
         "of": [
           {
-            "type": "turn-reached",
-            "value": 7
+            "type": "units-in-area",
+            "area": "dai-1",
+            "units": [
+              "phao-1"
+            ]
           },
           {
-            "type": "defeat-unit",
-            "unitId": "tuong-nl"
+            "type": "units-in-area",
+            "area": "dai-2",
+            "units": [
+              "phao-2"
+            ]
+          },
+          {
+            "type": "units-in-area",
+            "area": "dai-3",
+            "units": [
+              "phao-3"
+            ]
+          },
+          {
+            "type": "units-in-area",
+            "area": "dai-4",
+            "units": [
+              "phao-4"
+            ]
+          },
+          {
+            "type": "turn-reached",
+            "value": 9
           }
         ]
       }
     },
     "secondary": [
       {
-        "id": "muoi",
-        "text": "Hạ ít nhất 10 quân Trịnh",
+        "id": "xich",
+        "text": "Kéo xích sắt chắn cửa biển (lấy cuộn xích ở bến)",
         "condition": {
-          "type": "counter-at-least",
-          "counter": "down:trinh",
-          "value": 10
+          "type": "collect",
+          "itemTag": "xich",
+          "count": 1
         },
         "reward": {
           "materials": 2
@@ -443,12 +383,15 @@
     ],
     "character": [
       {
-        "id": "dat",
-        "text": "Nguyễn Hữu Dật đắp lũy Trường Sa (tới bãi cát phía tây nam)",
+        "id": "tien",
+        "text": "Nguyễn Hữu Tiến hạ ít nhất 2 địch",
         "condition": {
-          "type": "reach-tile",
-          "unitId": "nguyen-huu-dat",
-          "area": "truong-sa"
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "nguyen-huu-tien"
+          ],
+          "value": 2
         },
         "reward": {
           "materials": 1
@@ -458,30 +401,21 @@
     "mastery": [
       {
         "id": "ven-toan",
-        "text": "Không ai gục, xong trong 11 lượt",
+        "text": "Không ai gục",
         "condition": {
-          "type": "all",
-          "of": [
-            {
-              "type": "no-unit-lost"
-            },
-            {
-              "type": "turns-at-most",
-              "value": 11
-            }
-          ]
+          "type": "no-unit-lost"
         },
         "reward": {
           "items": {
-            "thien-menh-an": 1
+            "an-trien": 1
           }
         }
       }
     ]
   },
   "hints": [
-    "Giữ sau lũy: quân bộ không qua được lũy, phải đánh vào ô lũy. Nguyễn Phúc Kiều tới bãi cửa biển thì đóng cọc chặn thuyền; Nguyễn Hữu Dật tới bãi cát tây nam thì đắp lũy Trường Sa.",
-    "Lượt 5 quân Trịnh đợi nội ứng không được, đứng chờ ngoài lũy. Từ lượt 7 xông ra hạ tướng Trịnh. Đào Duy Từ gục là thua."
+    "Bốn pháo đài là bốn ô lũy có đánh dấu trên hàng lũy. Mỗi pháo thủ phải đứng đúng pháo đài của mình khi hết lượt 8.",
+    "Lượt 4 quân Trịnh thử lũy bằng thuyền ở cửa biển phía tây và bộ binh phía bắc. Lấy cuộn xích ở bến thì cửa biển thành bãi cọc chặn thuyền."
   ],
   "rewards": {
     "materials": 3
@@ -490,9 +424,7 @@
     "forced": [
       "dao-duy-tu",
       "nguyen-huu-dat",
-      "nguyen-huu-tien",
-      "mac-canh-huong",
-      "nguyen-phuc-kieu"
+      "nguyen-huu-tien"
     ]
   },
   "dialogues": {

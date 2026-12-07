@@ -51,7 +51,7 @@ test("vùng của nhiệm vụ chính đi tới được (sau khi áp mọi thay
 });
 
 test("Ch.8 Bạch Đằng bắt đầu khi nước lên: bãi cọc là cọc ẩn", () => {
-  const { initial, setup } = loadChapter("p1-ch08");
+  const { initial, setup } = loadChapter("p1-ch09");
   const s = initial();
   assert.equal(s.tide, "high");
   assert.ok(s.tiles?.includes("stake-hidden"));
@@ -89,7 +89,7 @@ for (const c of CHAPTERS) for (const difficulty of ["easy", "normal", "hard"] as
 test("tiến trình đã lưu được áp vào đơn vị và cặp Support khi nạp chương", () => {
   const stats = { hp: 40, atk: 12, def: 9, res: 4, dex: 10, spd: 10, lck: 8, mov: 5 };
   const progress = { roster: { "ngo-quyen": { level: 4, exp: 30, stats } }, supports: { "dinh-cong-tru--ngo-quyen": { points: 12, rank: "C" as const } }, inventory: { convoy: [], materials: 0 } };
-  const { initial, setup } = loadChapter("p1-ch02", { progress });
+  const { initial, setup } = loadChapter("p1-ch03", { progress });
   const nq = initial().units.find((u) => u.id === "ngo-quyen")!;
   assert.equal(nq.level, 4);
   assert.equal(nq.hp, 40);
@@ -100,7 +100,7 @@ test("tiến trình đã lưu được áp vào đơn vị và cặp Support khi
 });
 
 test("chọn quân: chỉ nhân vật chủ chốt ngồi ghế dự bị; đổi ô không bắt buộc, ô bắt buộc giữ nguyên; NPC bỏ qua mục đội hình cũ", () => {
-  const def = chapterById("p1-ch07");
+  const def = chapterById("p1-ch08");
   const stats = { hp: 21, atk: 7, def: 5, res: 2, dex: 6, spd: 6, lck: 3, mov: 5 };
   const progress = {
     roster: {
@@ -116,7 +116,7 @@ test("chọn quân: chỉ nhân vật chủ chốt ngồi ghế dự bị; đổ
   const slot = openSlots(def).find((p) => p.id === "dinh-cong-tru")!;
   assert.equal(canStandAt(def, slot, "duong-nhu-ngoc"), true);
   assert.equal(canStandAt(def, slot, "thuy-tuong-ven-song"), false, "thuyền không lên bờ");
-  const s = loadChapter("p1-ch07", { progress, deploy: { "dinh-cong-tru": "duong-nhu-ngoc", "ngo-quyen": "duong-nhu-ngoc" } }).initial();
+  const s = loadChapter("p1-ch08", { progress, deploy: { "dinh-cong-tru": "duong-nhu-ngoc", "ngo-quyen": "duong-nhu-ngoc" } }).initial();
   const ids = s.units.filter((u) => u.faction === "player").map((u) => u.id);
   assert.ok(ids.includes("duong-nhu-ngoc") && !ids.includes("dinh-cong-tru"));
   assert.equal(s.units.find((u) => u.id === "duong-nhu-ngoc")!.level, 5);
@@ -133,7 +133,7 @@ test("vũ khí đã lưu thay vũ khí mặc định, trừ vũ khí chương c�
   const nq1 = loadChapter("p1-ch01", { progress }).initial().units.find((u) => u.id === "ngo-quyen")!;
   assert.equal(nq1.weapon.id, "giao-sat");
   assert.equal(nq1.durability, 4);
-  const nq6 = loadChapter("p1-ch08", { progress }).initial().units.find((u) => u.id === "ngo-quyen")!;
+  const nq6 = loadChapter("p1-ch09", { progress }).initial().units.find((u) => u.id === "ngo-quyen")!;
   assert.equal(nq6.weapon.id, "thuyen-chi-huy");
 });
 
@@ -146,13 +146,13 @@ test("rewardsFor: thưởng chương và thưởng của nhiệm vụ đã đạ
   assert.deepEqual(two[0], { money: p.moneyChapterClear + p.moneyObjective }, "tiền thưởng thêm cho nhiệm vụ phụ");
 });
 
-test("Phần 3 Lê Hoàn: 11 chương, nhân vật chính có mặt và phải bảo vệ", () => {
+test("Phần 3 Lê Hoàn: 12 chương, nhân vật chính có mặt và phải bảo vệ", () => {
   assert.deepEqual(
     PARTS.map((p) => p.hero),
     ["ngo-quyen", "dinh-bo-linh", "le-hoan", "ly-cong-uan", "ly-thuong-kiet", "tran-hung-dao", "tran-khat-chan", "le-loi", "dao-duy-tu", "nguyen-hue"],
   );
   const p3 = CHAPTERS.filter((c) => c.part === 3);
-  assert.equal(p3.length, 11);
+  assert.equal(p3.length, 12);
   for (const c of p3) assert.ok(loadChapter(c.id).initial().units.find((u) => u.id === "le-hoan")?.isProtected, `${c.id}: Lê Hoàn`);
 });
 
@@ -201,75 +201,75 @@ test("Di sản: Ấn Biên niên của phần khác cộng % EXP, nhân vật đ
   assert.equal(sum(hero(again)), sum(hero(boosted)));
 });
 
-test("Phần 5 Lý Thường Kiệt: 10 chương; Lý Thường Kiệt giữ mọi chương trừ Ch.6, Ch.6 giữ Thân Cảnh Phúc", () => {
+test("Phần 5 Lý Thường Kiệt: 11 chương; Lý Thường Kiệt giữ mọi chương trừ Ch.6, Ch.6 giữ Thân Cảnh Phúc", () => {
   const p5 = chaptersOf(5);
-  assert.equal(p5.length, 10);
+  assert.equal(p5.length, 11);
   for (const c of p5) {
     const units = loadChapter(c.id).initial().units;
-    const key = c.id === "p5-ch06" ? "than-canh-phuc" : "ly-thuong-kiet";
+    const key = c.id === "p5-ch07" ? "than-canh-phuc" : "ly-thuong-kiet";
     assert.ok(units.find((u) => u.id === key)?.isProtected, `${c.id}: ${key}`);
   }
-  const ch10 = loadChapter("p5-ch10").initial().units;
+  const ch10 = loadChapter("p5-ch11").initial().units;
   assert.ok(ch10.find((u) => u.id === "su-gia")?.isProtected, "sứ giả cần bảo vệ");
-  const ch4 = CHAPTERS.find((c) => c.id === "p5-ch04")!;
+  const ch4 = CHAPTERS.find((c) => c.id === "p5-ch05")!;
   assert.ok(ch4.player.some((p) => p.id === "luu-ky") && ch4.player.some((p) => p.id === "hoang-kim-man"), "hai phiên thần còn ở Ch.4");
-  assert.equal(chaptersOf(5).slice(4).some((c) => c.player.some((p) => p.id === "luu-ky" || p.id === "hoang-kim-man")), false, "sau Ch.4 hai người đã hàng Tống");
+  assert.equal(chaptersOf(5).slice(5).some((c) => c.player.some((p) => p.id === "luu-ky" || p.id === "hoang-kim-man")), false, "sau Ch.4 hai người đã hàng Tống");
 });
 
-test("Phần 6 Trần Hưng Đạo: 14 chương + ngoại truyện; ngoại truyện không tính vào Ấn Biên niên", () => {
+test("Phần 6 Trần Hưng Đạo: 15 chương + ngoại truyện; ngoại truyện không tính vào Ấn Biên niên", () => {
   const p6 = chaptersOf(6);
-  assert.equal(p6.length, 15);
+  assert.equal(p6.length, 16);
   assert.deepEqual(
     p6.filter((c) => c.side).map((c) => c.id),
-    ["p6-ch15"],
+    ["p6-ch16"],
   );
-  const lead: Record<string, string> = { "p6-ch07": "tran-binh-trong", "p6-ch09": "tran-quang-khai", "p6-ch11": "tran-khanh-du", "p6-ch12": "yet-kieu", "p6-ch15": "huyen-tran" };
+  const lead: Record<string, string> = { "p6-ch05": "nguyen-thuyen", "p6-ch08": "tran-binh-trong", "p6-ch10": "tran-quang-khai", "p6-ch12": "tran-khanh-du", "p6-ch13": "yet-kieu", "p6-ch16": "huyen-tran" };
   for (const c of p6) {
     const key = lead[c.id] ?? "tran-hung-dao";
     const u = loadChapter(c.id).initial().units.find((x) => x.id === key);
     assert.ok(u && u.faction === "player", `${c.id}: ${key}`);
-    if (key === "tran-hung-dao" || key === "tran-binh-trong" || key === "huyen-tran") assert.ok(u.isProtected, `${c.id}: ${key} cần bảo vệ`);
+    if (key === "tran-hung-dao" || key === "tran-binh-trong" || key === "huyen-tran" || key === "nguyen-thuyen") assert.ok(u.isProtected, `${c.id}: ${key} cần bảo vệ`);
   }
-  const ids = Object.fromEntries(p6.slice(0, 14).map((c) => [c.id, {}]));
-  assert.ok(partSealed(6, ids), "thắng Ch.14 là có Ấn Biên niên");
-  assert.equal(chapterLabel(p6[14]!), "Ngoại truyện");
-  assert.equal(p6.slice(10).some((c) => c.player.some((p) => p.id === "tran-quoc-toan")), false, "Quốc Toản chỉ có mặt tới năm 1285");
+  const ids = Object.fromEntries(p6.slice(0, 15).map((c) => [c.id, {}]));
+  assert.ok(partSealed(6, ids), "thắng Ch.15 là có Ấn Biên niên");
+  assert.equal(chapterLabel(p6[15]!), "Ngoại truyện");
+  assert.equal(p6.slice(11).some((c) => c.player.some((p) => p.id === "tran-quoc-toan")), false, "Quốc Toản chỉ có mặt tới năm 1285");
 });
 
-test("Phần 7 Trần Khát Chân: 10 chương; Nguyên Trừng chỉ Ch.5–7; Nguyên Hãn là khách cần bảo vệ", () => {
+test("Phần 7 Trần Khát Chân: 11 chương; Nguyên Trừng chỉ Ch.5–7; Nguyên Hãn là khách cần bảo vệ", () => {
   const p7 = chaptersOf(7);
-  assert.equal(p7.length, 10);
+  assert.equal(p7.length, 11);
   for (const c of p7) assert.ok(loadChapter(c.id).initial().units.find((u) => u.id === "tran-khat-chan")?.isProtected, `${c.id}: Trần Khát Chân`);
   assert.deepEqual(
     p7.filter((c) => c.player.some((p) => p.id === "ho-nguyen-trung")).map((c) => c.number),
     [5, 6, 7],
   );
-  for (const id of ["p7-ch08", "p7-ch10"]) {
+  for (const id of ["p7-ch09", "p7-ch11"]) {
     const han = loadChapter(id).initial().units.find((u) => u.id === "tran-nguyen-han");
     assert.ok(han?.isProtected && han.transient, `${id}: Nguyên Hãn`);
   }
   assert.ok(partSealed(7, Object.fromEntries(p7.map((c) => [c.id, {}]))));
 });
 
-test("Phần 8 Lê Lợi & Nguyễn Trãi: 12 chương; Lý Triện, Đinh Lễ không có mặt sau năm 1427", () => {
+test("Phần 8 Lê Lợi & Nguyễn Trãi: 13 chương; Lý Triện, Đinh Lễ không có mặt sau năm 1427", () => {
   const p8 = chaptersOf(8);
-  assert.equal(p8.length, 12);
+  assert.equal(p8.length, 13);
   for (const c of p8) assert.ok(loadChapter(c.id).initial().units.some((u) => u.faction === "player" && u.isProtected), `${c.id}: cần người phải bảo vệ`);
   const has = (id: string) => p8.filter((c) => c.player.some((p) => p.id === id)).map((c) => c.number);
-  assert.deepEqual(has("ly-trien"), [5, 6, 7]);
-  assert.deepEqual(has("dinh-le"), [3, 5, 6, 7]);
-  assert.deepEqual(has("le-loi"), [1, 2, 3, 4, 5, 7, 12], "Lê Lợi không ở Tốt Động, Chi Lăng, Lê Hoa, Xương Giang");
+  assert.deepEqual(has("ly-trien"), [6, 7, 8]);
+  assert.deepEqual(has("dinh-le"), [4, 6, 7, 8]);
+  assert.deepEqual(has("le-loi"), [1, 2, 3, 4, 5, 6, 8, 13], "Lê Lợi không ở Tốt Động, Chi Lăng, Lê Hoa, Xương Giang");
   assert.ok(partSealed(8, Object.fromEntries(p8.map((c) => [c.id, {}]))));
 });
 
-test("Phần 9 Đào Duy Từ: 10 chương; Đào Duy Từ mất năm 1634, Hữu Tiến tới sau năm 1631", () => {
+test("Phần 9 Đào Duy Từ: 11 chương; Đào Duy Từ mất năm 1634, Hữu Tiến tới sau năm 1631", () => {
   const p9 = chaptersOf(9);
-  assert.equal(p9.length, 10);
+  assert.equal(p9.length, 11);
   for (const c of p9) assert.ok(loadChapter(c.id).initial().units.some((u) => u.faction === "player" && u.isProtected), `${c.id}: cần người phải bảo vệ`);
   const has = (id: string) => p9.filter((c) => c.player.some((p) => p.id === id)).map((c) => c.number);
-  assert.deepEqual(has("dao-duy-tu"), [1, 2, 4, 5, 6, 7, 8]);
-  assert.deepEqual(has("nguyen-huu-tien"), [6, 7, 8, 9, 10]);
-  assert.ok(chaptersOf(9).find((c) => c.number === 2)?.practice, "Ch.2 là diễn tập");
+  assert.deepEqual(has("dao-duy-tu"), [1, 2, 3, 5, 6, 7, 8, 9]);
+  assert.deepEqual(has("nguyen-huu-tien"), [7, 8, 9, 10, 11]);
+  assert.ok(chaptersOf(9).find((c) => c.number === 3)?.practice, "Ch.3 là diễn tập");
   assert.ok(partSealed(9, Object.fromEntries(p9.map((c) => [c.id, {}]))));
 });
 

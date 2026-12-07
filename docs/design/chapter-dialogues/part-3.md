@@ -180,18 +180,35 @@
 * **Phạm Cự Lạng:** Chép cả trận Bạch Đằng lẫn thành Chiêm bị phá?
 * **Lê Hoàn:** Chép cả. Người đọc sau này tự xét.
 
-## p3-ch11-pre — Cử Long
+## p3-ch11-pre — Núi Đồng Cổ
+* **Bối cảnh:** Chân núi Đồng Cổ, sau chuyến đánh Chiêm trở về. Dân phu vác cuốc thuổng đứng chờ.
+* **Lê Hoàn:** Đường núi người ngựa mỏi mệt, đường biển sóng to. Đào một con kênh qua khe núi, thuyền đi trong đất liền.
+* **Phạm Cự Lạng:** Trên núi có hổ, chiều nào cũng xuống tận khe. Cần người đứng canh cho dân phu.
+* **Lê Hoàn:** Chia năm đoạn mà đào. Quân đứng canh, phu đào.
+* *(Ghi chú: Việc đào kênh qua núi Đồng Cổ tới sông Bà Hòa có trong Toàn thư năm 983; hổ, đá lở và năm đoạn kênh là chi tiết của game.)*
+
+## p3-ch11-thong — Kênh thông
+* **Bối cảnh:** Đoạn kênh cuối vừa đào xong. Nước từ sông Bà Hòa chảy qua khe núi.
+* **Dân phu:** Thông rồi! Thuyền đi được rồi!
+* **Lê Hoàn:** Từ nay quân đi đánh phương nam khỏi phải vượt sóng ngoài biển.
+
+## p3-ch11-post — Thuyền bè thuận tiện
+* **Bối cảnh:** Thuyền đầu tiên đi qua kênh mới.
+* **Lê Hoàn:** Ghi lại: kênh làm xong, thuyền bè đi lại thuận tiện.
+* *(Ghi chú: Toàn thư chép: "đào xong, thuyền bè đi lại đều được thuận tiện" (năm 983).)*
+
+## p3-ch12-pre — Cử Long
 * **Bối cảnh:** Năm 1001. Vùng Cử Long nổi dậy; Lê Đại Hành thân chinh. Sương mù phủ kín núi.
 * **Ngô Tử Canh:** Toán cấm quân đi trước bị vây ở góc đông bắc. Người cầm đầu là một chàng trai trẻ họ Lý.
 * *(Ghi chú: Toàn thư chép năm 1001 vua đánh Cử Long. Thủ lĩnh Cử Long không định danh.)*
 * **Lê Hoàn:** Cứu người trước, đánh giặc sau.
 
-## p3-ch11-uan — Người cấm quân trẻ
+## p3-ch12-uan — Người cấm quân trẻ
 * **Bối cảnh:** Lượt 1. Ở góc đông bắc, một toán cấm quân bị vây trong sương.
 * **Lý Công Uẩn:** Còn đứng được thì còn đánh. Giữ hàng!
 * *(Ghi chú: Lý Công Uẩn sinh năm 974, về sau làm Điện tiền chỉ huy sứ thời Tiền Lê. Việc ông theo Lê Hoàn đánh Cử Long là **suy diễn** của game.)*
 
-## p3-ch11-post — Khép lại một triều
+## p3-ch12-post — Khép lại một triều
 * **Bối cảnh:** Cử Long đã yên. Lê Đại Hành nhìn người cấm quân trẻ.
 * **Lê Hoàn:** Ngươi tên gì?
 * **Lý Công Uẩn:** Thần là Lý Công Uẩn.

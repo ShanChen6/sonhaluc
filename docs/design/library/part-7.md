@@ -66,21 +66,26 @@ Tháng 9 năm 1389 Nguyễn Kỵ người Nông Cống tụ họp bè đảng đ
 * **Nguồn:** *Đại Việt sử ký toàn thư*, Kỷ nhà Trần, Thuận Tông năm Kỷ Tỵ [1389].
 * **Trong game:** Toàn thư không chép ai dẹp Nguyễn Kỵ; trận năm 1390 và vai của Trần Khát Chân là suy diễn. GDD ghi "Phạm Sư Ôn ở Nông Cống 1391" là nhầm nên game đổi thành Nguyễn Kỵ.
 
-## p7-ch08 — Thành Tây Đô
+## p7-ch08 — Xây thành An Tôn
+Tháng giêng năm 1397, Hồ Quý Ly sai Thượng thư Đỗ Tỉnh xem đất, đo đạc động An Tôn ở Thanh Hóa, đắp thành đào hào, lập tông miếu, dựng đàn xã tắc, mở đường phố, định dời kinh đô về đó. Tháng 3 công việc hoàn tất. Thành này về sau gọi là Tây Đô (thành nhà Hồ).
+* **Nguồn:** *Đại việt sử ký toàn thư*, Bản kỷ, Kỷ nhà Trần, năm Đinh Sửu [1397].
+* **Trong game:** Trần Khát Chân hộ dân phu lấy đá, hổ và gấu ở các mỏ đá là hư cấu.
+
+## p7-ch09 — Thành Tây Đô
 
 Tháng giêng năm 1397 Lê Quý Ly sai Đỗ Tỉnh xem đất, xây thành ở động An Tôn, Thanh Hóa, lập tông miếu, đàn xã tắc, có ý dời đô; tháng 3 xong. Nguyễn Nhữ Thuyết dâng thư can rằng "cốt ở đức chứ không cốt ở hiểm", Quý Ly không nghe. Cùng năm Hà Đức Lân nói kín với người nhà rằng phép khai ruộng chỉ để cướp ruộng dân, bị giáng làm Hộ bộ thượng thư.
 
 * **Nguồn:** *Đại Việt sử ký toàn thư*, Kỷ nhà Trần, Thuận Tông năm Đinh Sửu [1397].
 * **Trong game:** Cuộc đưa cậu bé Trần Nguyên Hãn ra khỏi Thanh Hóa là hư cấu; mối nối giữa Nguyên Hãn và Trần Khát Chân là hư cấu.
 
-## p7-ch09 — Mưu trừ Quý Ly
+## p7-ch10 — Mưu trừ Quý Ly
 
 Mùa hạ năm 1399 Quý Ly ép vua Thuận Tông xuất gia, rồi sai Phạm Khả Vĩnh giết vua. Thái bảo Trần Hãng, tướng quân Trần Khát Chân và nhiều quan văn võ ngầm hẹn nhau giết Quý Ly. Sử thần Ngô Sĩ Liên tiếc rằng Trần Hãng đã hẹn ước từ trước mà do dự, đến nỗi bại vong.
 
 * **Nguồn:** *Đại Việt sử ký toàn thư*, Kỷ nhà Trần, Thiếu Đế năm Kỷ Mão [1399].
 * **Trong game:** Cuộc đưa thư trong đêm, giờ đổi gác và Danh Sách Thanh Trừng là hư cấu.
 
-## p7-ch10 — Hội thề Đốn Sơn
+## p7-ch11 — Hội thề Đốn Sơn
 
 Quý Ly họp thề ở Đốn Sơn, ngồi trên lầu nhà Trần Khát Chân để xem. Phạm Tổ Thu (cháu Phạm Khả Vĩnh) và thích khách Phạm Ngưu Tất cầm gươm định xông lên; Khát Chân trừng mắt ngăn lại nên việc không thành. Quý Ly chột dạ, vệ sĩ hộ xuống lầu. Việc lộ, Trần Hãng, Trần Nhật Đôn, Trần Khát Chân, Phạm Khả Vĩnh, Hà Đức Lân, Lương Nguyên Bưu, Phạm Ông Thiện, Phạm Ngưu Tất cùng hơn 370 người bị giết. Người đời truyền rằng khi sắp bị hành hình, Khát Chân lên núi Đốn Sơn gào thét ba tiếng.
 

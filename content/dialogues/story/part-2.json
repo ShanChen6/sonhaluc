@@ -3,6 +3,42 @@
   "scenes": [
     {
       "id": "p2-ch01-pre",
+      "title": "Chiều trên bãi cỏ",
+      "setting": "Bãi cỏ ven sông Đào Áo, nắng đã ngả. Đàn trâu gặm cỏ, mấy đứa trẻ ngồi trên lưng trâu.",
+      "lines": [
+        {
+          "speaker": "Nguyễn Bặc",
+          "text": "Trời sắp tối. Về muộn thì mẹ Bộ Lĩnh lại mắng cả bọn."
+        },
+        {
+          "speaker": "Đinh Điền",
+          "text": "Hôm qua người làng thấy dấu hổ ở rừng phía nam, ngay đường về chuồng."
+        },
+        {
+          "speaker": "Đinh Bộ Lĩnh",
+          "text": "Thì lùa trâu đi vòng, đứa nào khỏe đi trước dọn đường. Không để mất con nào.",
+          "note": "Bộ Lĩnh chăn trâu ở Đào Áo theo Toàn thư; Nguyễn Bặc, Đinh Điền là bạn thuở nhỏ theo truyền thống dân gian. Trận này là hư cấu."
+        }
+      ]
+    },
+    {
+      "id": "p2-ch01-post",
+      "title": "Đàn trâu về chuồng",
+      "setting": "Chuồng trâu cuối làng, đã lên đèn.",
+      "lines": [
+        {
+          "speaker": "Đinh Điền",
+          "text": "Đếm rồi, đủ cả. Con đầu đàn còn húc được một con lợn rừng."
+        },
+        {
+          "speaker": "Đinh Bộ Lĩnh",
+          "text": "Mai ra bãi, mình bày trận cờ lau. Đứa nào thua thì chăn trâu thay.",
+          "note": "Hư cấu của game, dẫn sang trận giả cờ lau."
+        }
+      ]
+    },
+    {
+      "id": "p2-ch02-pre",
       "title": "Cờ lau ở Đào Áo",
       "setting": "Thuở nhỏ của Đinh Bộ Lĩnh, ở động Hoa Lư. Trẻ chăn trâu trong động tụ lại bên bờ sông.",
       "lines": [
@@ -35,7 +71,7 @@
       ]
     },
     {
-      "id": "p2-ch01-loi-trau",
+      "id": "p2-ch02-loi-trau",
       "title": "Bãi tắm trâu",
       "setting": "Bãi tắm trâu ven sông phía nam thôn. Mấy con trâu đang đầm mình.",
       "lines": [
@@ -51,7 +87,7 @@
       ]
     },
     {
-      "id": "p2-ch01-post",
+      "id": "p2-ch02-post",
       "title": "Người cầm cờ",
       "setting": "Trẻ làng bên chịu thua, kéo sang đứng sau lá cờ lau.",
       "lines": [
@@ -71,7 +107,7 @@
       ]
     },
     {
-      "id": "p2-ch02-pre",
+      "id": "p2-ch03-pre",
       "title": "Người chú",
       "setting": "Ít lâu sau. Phụ lão trong vùng thấy Bộ Lĩnh có khí lượng, đem con em theo cậu. Người chú của cậu không ưa.",
       "lines": [
@@ -95,7 +131,7 @@
       ]
     },
     {
-      "id": "p2-ch02-t4",
+      "id": "p2-ch03-t4",
       "title": "Cầu gãy ở Đàm Gia",
       "setting": "Lượt 4. Cầu tre bắc qua chỗ Đàm Gia Nương Loan gãy giữa chừng.",
       "lines": [
@@ -115,7 +151,7 @@
       ]
     },
     {
-      "id": "p2-ch02-chua-hoang",
+      "id": "p2-ch03-chua-hoang",
       "title": "Lối sau hang",
       "setting": "Ngôi chùa hoang giữa đồng. Một ông sư già đang quét lá.",
       "lines": [
@@ -131,7 +167,7 @@
       ]
     },
     {
-      "id": "p2-ch02-post",
+      "id": "p2-ch03-post",
       "title": "Người trưởng sách",
       "setting": "Trong hang núi. Người chú đã thôi đuổi; phụ lão các sách kéo tới.",
       "lines": [
@@ -155,7 +191,7 @@
       ]
     },
     {
-      "id": "p2-ch03-pre",
+      "id": "p2-ch04-pre",
       "title": "Sang Bố Hải Khẩu",
       "setting": "Các hào trưởng nổi lên tranh nhau làm trưởng. Đinh Bộ Lĩnh đem con trưởng là Liễn sang nương sứ quân Trần Minh Công ở Bố Hải Khẩu.",
       "lines": [
@@ -179,7 +215,7 @@
       ]
     },
     {
-      "id": "p2-ch03-t3",
+      "id": "p2-ch04-t3",
       "title": "Minh Công mở trại",
       "setting": "Lượt 3. Trần Minh Công đứng trên cổng trại nhìn sang.",
       "lines": [
@@ -190,7 +226,7 @@
       ]
     },
     {
-      "id": "p2-ch03-do-ngang",
+      "id": "p2-ch04-do-ngang",
       "title": "Đò ngang xóm chài",
       "setting": "Xóm chài bên cửa sông. Một ông lái đò đang tát nước trong khoang.",
       "lines": [
@@ -206,7 +242,7 @@
       ]
     },
     {
-      "id": "p2-ch03-post",
+      "id": "p2-ch04-post",
       "title": "Con nuôi Minh Công",
       "setting": "Trong trại Bố Hải Khẩu.",
       "lines": [
@@ -226,7 +262,7 @@
       ]
     },
     {
-      "id": "p2-ch04-pre",
+      "id": "p2-ch05-pre",
       "title": "Bên kia cửa sông",
       "setting": "Ở Bố Hải Khẩu. Bên kia cửa sông là Đằng Châu, đất của sứ quân Phạm Phòng Át.",
       "lines": [
@@ -246,7 +282,7 @@
       ]
     },
     {
-      "id": "p2-ch04-cong-sau",
+      "id": "p2-ch05-cong-sau",
       "title": "Cổng sau trại Đằng Châu",
       "setting": "Làng Đằng, sát trại của Phạm Bạch Hổ. Mấy bà mẹ có con trong trại ra đón.",
       "lines": [
@@ -262,7 +298,7 @@
       ]
     },
     {
-      "id": "p2-ch04-kho",
+      "id": "p2-ch05-kho",
       "title": "Kho lương cháy",
       "setting": "Khói bốc từ kho lương Đằng Châu. Cửa trại mở, Phạm Bạch Hổ đích thân cầm quân.",
       "lines": [
@@ -278,7 +314,7 @@
       ]
     },
     {
-      "id": "p2-ch04-hang",
+      "id": "p2-ch05-hang",
       "title": "Bạch Hổ hạ giáo",
       "setting": "Phạm Bạch Hổ chống giáo đứng thở.",
       "lines": [
@@ -289,7 +325,7 @@
       ]
     },
     {
-      "id": "p2-ch04-post",
+      "id": "p2-ch05-post",
       "title": "Phòng Át về hàng",
       "setting": "Trong trại Đằng Châu. Phạm Bạch Hổ đem quân về hàng.",
       "lines": [
@@ -310,7 +346,7 @@
       ]
     },
     {
-      "id": "p2-ch05-pre",
+      "id": "p2-ch06-pre",
       "title": "Đỗ Động Giang",
       "setting": "Trần Minh Công đã mất. Bộ Lĩnh đem quân về Hoa Lư. Phía bắc là Đỗ Động Giang của sứ quân Đỗ Cảnh Thạc.",
       "lines": [
@@ -336,7 +372,7 @@
       ]
     },
     {
-      "id": "p2-ch05-leu-tieu",
+      "id": "p2-ch06-leu-tieu",
       "title": "Đường tắt của tiều phu",
       "setting": "Lều tiều phu dưới chân bãi đá. Ông lão tiều đang bó củi.",
       "lines": [
@@ -352,7 +388,7 @@
       ]
     },
     {
-      "id": "p2-ch05-luong",
+      "id": "p2-ch06-luong",
       "title": "Ba kho đã cháy",
       "setting": "Kho lương thứ ba đổ sập trong lửa.",
       "lines": [
@@ -367,7 +403,7 @@
       ]
     },
     {
-      "id": "p2-ch05-post",
+      "id": "p2-ch06-post",
       "title": "Lấy được Đỗ Động",
       "setting": "Quân Đỗ Động đã tan.",
       "lines": [
@@ -386,7 +422,7 @@
       ]
     },
     {
-      "id": "p2-ch06-pre",
+      "id": "p2-ch07-pre",
       "title": "Hai người họ Ngô",
       "setting": "Quân Đinh tới vùng gò đồi Đường Lâm. Ngô Nhật Khánh giữ lũy Đường Lâm; Ngô Xương Xí đem quân Bình Kiều đóng gần đó.",
       "lines": [
@@ -410,7 +446,7 @@
       ]
     },
     {
-      "id": "p2-ch06-den-tho",
+      "id": "p2-ch07-den-tho",
       "title": "Đền thờ Ngô Vương",
       "setting": "Ngôi đền nhỏ trên đồi phía bắc, khói hương còn vương. Ông từ giữ đền nhận ra Lưu Cơ.",
       "lines": [
@@ -426,7 +462,7 @@
       ]
     },
     {
-      "id": "p2-ch06-nhat-khanh",
+      "id": "p2-ch07-nhat-khanh",
       "title": "Đối thoại: Ngô Nhật Khánh",
       "setting": "Đinh Bộ Lĩnh tới trước mặt Ngô Nhật Khánh.",
       "lines": [
@@ -449,7 +485,7 @@
       ]
     },
     {
-      "id": "p2-ch06-xuong-xi",
+      "id": "p2-ch07-xuong-xi",
       "title": "Đối thoại: Ngô Xương Xí",
       "setting": "Người bên Đinh tới trước trại Bình Kiều.",
       "lines": [
@@ -469,7 +505,7 @@
       ]
     },
     {
-      "id": "p2-ch06-post",
+      "id": "p2-ch07-post",
       "title": "Ba cuộc hôn nhân",
       "setting": "Hai người họ Ngô đã về. Về sau, Đinh Bộ Lĩnh lấy mẹ Nhật Khánh làm vợ, gả em gái Khánh cho Đinh Liễn, gả con gái mình cho Khánh.",
       "lines": [
@@ -490,7 +526,7 @@
       ]
     },
     {
-      "id": "p2-ch07-pre",
+      "id": "p2-ch08-pre",
       "title": "Đèn hiệu Tây Phù Liệt",
       "setting": "Đêm. Trước mặt là các trại của sứ quân Nguyễn Siêu ở Tây Phù Liệt; trên các gò có tháp đèn hiệu.",
       "lines": [
@@ -510,7 +546,7 @@
       ]
     },
     {
-      "id": "p2-ch07-am-tu",
+      "id": "p2-ch08-am-tu",
       "title": "Am tu dưới chân núi",
       "setting": "Một cái am nhỏ khoét trong vách núi phía nam. Người tu già ngồi bên ngọn đèn dầu.",
       "lines": [
@@ -526,7 +562,7 @@
       ]
     },
     {
-      "id": "p2-ch07-den",
+      "id": "p2-ch08-den",
       "title": "Tắt đèn",
       "setting": "Tháp đèn hiệu cuối cùng đổ xuống. Trong các trại, quân Tây Phù Liệt gọi nhau mà không ai đáp.",
       "lines": [
@@ -537,7 +573,7 @@
       ]
     },
     {
-      "id": "p2-ch07-post",
+      "id": "p2-ch08-post",
       "title": "Vạn Thắng Vương",
       "setting": "Nguyễn Siêu đã thua chạy.",
       "lines": [
@@ -558,7 +594,7 @@
       ]
     },
     {
-      "id": "p2-ch08-pre",
+      "id": "p2-ch09-pre",
       "title": "Bốn thành",
       "setting": "Phần lớn các sứ quân đã hàng. Còn Kiều Công Hãn giữ Phong Châu, Lý Khuê giữ Siêu Loại, và hai đồn của tàn quân.",
       "lines": [
@@ -587,7 +623,7 @@
       ]
     },
     {
-      "id": "p2-ch08-xom-dan",
+      "id": "p2-ch09-xom-dan",
       "title": "Trai tráng xóm dân",
       "setting": "Xóm nhỏ phía tây nam, nhà cửa xơ xác vì sứ quân thu thuế mãi. Mấy trai tráng cầm gậy tre ra đón.",
       "lines": [
@@ -603,7 +639,7 @@
       ]
     },
     {
-      "id": "p2-ch08-yen",
+      "id": "p2-ch09-yen",
       "title": "Bốn thành đã yên",
       "setting": "Đồn cuối cùng hạ cờ.",
       "lines": [
@@ -618,7 +654,7 @@
       ]
     },
     {
-      "id": "p2-ch08-post",
+      "id": "p2-ch09-post",
       "title": "Lên ngôi ở Hoa Lư",
       "setting": "Năm Mậu Thìn (968). Ở Hoa Lư, Đinh Bộ Lĩnh lên ngôi hoàng đế, đặt quốc hiệu là Đại Cồ Việt.",
       "lines": [
@@ -642,7 +678,7 @@
       ]
     },
     {
-      "id": "p2-ch09-pre",
+      "id": "p2-ch10-pre",
       "title": "Đắp thành",
       "setting": "Năm 968. Kinh đô mới ở Hoa Lư, núi đá bọc quanh, còn mấy khe hở phải đắp tường.",
       "lines": [
@@ -663,7 +699,7 @@
       ]
     },
     {
-      "id": "p2-ch09-mo-da",
+      "id": "p2-ch10-mo-da",
       "title": "Mỏ đá trong núi",
       "setting": "Xóm thợ đá phía tây nam. Một ông thợ già chỉ lên vách núi phía đông bắc.",
       "lines": [
@@ -679,7 +715,7 @@
       ]
     },
     {
-      "id": "p2-ch09-post",
+      "id": "p2-ch10-post",
       "title": "Thập đạo",
       "setting": "Năm đoạn tường đã nối núi.",
       "lines": [
@@ -695,7 +731,7 @@
       ]
     },
     {
-      "id": "p2-ch10-pre",
+      "id": "p2-ch11-pre",
       "title": "Vạc dầu, chuồng hổ",
       "setting": "Những năm đầu nhà Đinh. Trong các làng còn giặc cỏ, có kẻ mạo danh quan thu thuế để vơ vét.",
       "lines": [
@@ -716,7 +752,7 @@
       ]
     },
     {
-      "id": "p2-ch10-yen",
+      "id": "p2-ch11-yen",
       "title": "Làng đã yên",
       "setting": "Đầu sỏ cuối cùng bị bắt.",
       "lines": [
@@ -727,7 +763,7 @@
       ]
     },
     {
-      "id": "p2-ch10-cau-van",
+      "id": "p2-ch11-cau-van",
       "title": "Xóm chài bắc cầu ván",
       "setting": "Xóm chài ven sông. Mấy người đánh cá khiêng ván ra bờ.",
       "lines": [
@@ -743,7 +779,7 @@
       ]
     },
     {
-      "id": "p2-ch10-post",
+      "id": "p2-ch11-post",
       "title": "Lập con nhỏ",
       "setting": "Năm 978, trong cung Hoa Lư.",
       "lines": [
@@ -768,7 +804,7 @@
       ]
     },
     {
-      "id": "p2-ch11-yen",
+      "id": "p2-ch12-yen",
       "title": "Đêm yến cuối cùng",
       "setting": "Mùa đông năm 979, vài tháng sau khi thái tử Hạng Lang bị Đinh Liễn sai người giết. Đêm yến ở Hoa Lư, trước khi Đỗ Thích ra tay.",
       "lines": [
@@ -792,7 +828,7 @@
       ]
     },
     {
-      "id": "p2-ch11-pre",
+      "id": "p2-ch12-pre",
       "title": "Đêm ở cung Hoa Lư",
       "setting": "Mùa đông năm Kỷ Mão (979). Vua và Nam Việt Vương Liễn vừa bị Chi hậu nội nhân Đỗ Thích giết khi vua say nằm ở sân cung. Đỗ Thích biến mất trong cung.",
       "lines": [
@@ -825,7 +861,7 @@
       ]
     },
     {
-      "id": "p2-ch11-mua",
+      "id": "p2-ch12-mua",
       "title": "Mưa",
       "setting": "Lượt 5. Trời đổ mưa. Ở một góc cung có bàn tay thò ra khỏi máng nước hứng nước mưa.",
       "lines": [
@@ -841,7 +877,7 @@
       ]
     },
     {
-      "id": "p2-ch11-vuon",
+      "id": "p2-ch12-vuon",
       "title": "Chìa khóa vườn ngự",
       "setting": "Trại lính canh góc tây nam. Một lính già run tay đưa chùm chìa khóa.",
       "lines": [
@@ -857,7 +893,7 @@
       ]
     },
     {
-      "id": "p2-ch11-post",
+      "id": "p2-ch12-post",
       "title": "Rước Vệ Vương",
       "setting": "Đỗ Thích đã bị bắt và xử tội. Nguyễn Bặc, Đinh Điền và Lê Hoàn rước Vệ Vương Đinh Toàn lên ngôi. Dương Thái hậu ngồi sau rèm.",
       "lines": [

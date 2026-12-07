@@ -44,6 +44,38 @@
     },
     {
       "id": "p9-ch02-pre",
+      "title": "Đàn trâu nhà phú ông",
+      "setting": "Đồi cỏ ở Hoài Nhân. Đào Duy Từ cầm roi tre, sách giắt lưng.",
+      "lines": [
+        {
+          "speaker": "Mục đồng",
+          "text": "Thầy ơi, trâu phải về chuồng trước tối. Rừng giữa có hổ, rừng đông bắc có lợn rừng."
+        },
+        {
+          "speaker": "Đào Duy Từ",
+          "text": "Trâu đi đường ngắn nhất. Ta đi trước nó một bước là được.",
+          "note": "ĐNTL chép ông vào Hoài Nhân chăn trâu cho nhà giàu; trận này là hư cấu."
+        }
+      ]
+    },
+    {
+      "id": "p9-ch02-post",
+      "title": "Người chăn trâu đọc sách",
+      "setting": "Chuồng trâu nhà phú ông, đêm.",
+      "lines": [
+        {
+          "speaker": "Mục đồng",
+          "text": "Thầy chăn trâu mà cũng đọc sách à?"
+        },
+        {
+          "speaker": "Đào Duy Từ",
+          "text": "Trâu ăn cỏ, người ăn chữ. Rồi sẽ có ngày cần đến.",
+          "note": "Hư cấu của game."
+        }
+      ]
+    },
+    {
+      "id": "p9-ch03-pre",
       "title": "Áo trắng ở cửa nách",
       "setting": "Năm 1627, Trần Đức Hòa đưa Đào Duy Từ tới ra mắt chúa Sãi.",
       "lines": [
@@ -65,7 +97,7 @@
       ]
     },
     {
-      "id": "p9-ch02-post",
+      "id": "p9-ch03-post",
       "title": "Lộc Khê hầu",
       "setting": "Ba trận trên sa bàn đều đã phá.",
       "lines": [
@@ -82,7 +114,7 @@
       ]
     },
     {
-      "id": "p9-ch03-pre",
+      "id": "p9-ch04-pre",
       "title": "Mâm đồng hai đáy",
       "setting": "Năm 1630, trong phủ chúa Trịnh ở Đông Đô.",
       "lines": [
@@ -98,7 +130,7 @@
       ]
     },
     {
-      "id": "p9-ch03-mam",
+      "id": "p9-ch04-mam",
       "title": "Bốn câu thiếp",
       "setting": "Người Trịnh tách mâm, thấy đạo sắc và một tờ thiếp bốn câu.",
       "lines": [
@@ -110,7 +142,7 @@
       ]
     },
     {
-      "id": "p9-ch03-post",
+      "id": "p9-ch04-post",
       "title": "Tử Phòng ngày nay",
       "setting": "Văn Khuông về tới Thuận Hóa.",
       "lines": [
@@ -122,7 +154,7 @@
       ]
     },
     {
-      "id": "p9-ch04-pre",
+      "id": "p9-ch05-pre",
       "title": "Bản vẽ lũy",
       "setting": "Năm 1630, chúa Sãi hỏi Đào Duy Từ vì sao khuyên thôi nộp thuế.",
       "lines": [
@@ -139,7 +171,7 @@
       ]
     },
     {
-      "id": "p9-ch04-post",
+      "id": "p9-ch05-post",
       "title": "Lũy Trường Dục",
       "setting": "Năm đoạn lũy nối liền.",
       "lines": [
@@ -154,7 +186,7 @@
       ]
     },
     {
-      "id": "p9-ch05-pre",
+      "id": "p9-ch06-pre",
       "title": "Giữ sông Gianh",
       "setting": "Tháng 9 năm 1630, bên bờ nam sông Gianh.",
       "lines": [
@@ -170,7 +202,7 @@
       ]
     },
     {
-      "id": "p9-ch05-post",
+      "id": "p9-ch06-post",
       "title": "Dinh Bố Chính",
       "setting": "Cờ Đàng Trong cắm trên đồn Nam Bố Chính.",
       "lines": [
@@ -182,7 +214,7 @@
       ]
     },
     {
-      "id": "p9-ch06-pre",
+      "id": "p9-ch07-pre",
       "title": "Từ cửa biển tới núi Đâu Mâu",
       "setting": "Năm 1631, Đào Duy Từ và Nguyễn Hữu Dật đi xem hình thế Quảng Bình.",
       "lines": [
@@ -199,7 +231,7 @@
       ]
     },
     {
-      "id": "p9-ch06-thu-luy",
+      "id": "p9-ch07-thu-luy",
       "title": "Thuyền ở cửa biển",
       "setting": "Thuyền Trịnh hiện ra ngoài cửa biển Nhật Lệ.",
       "lines": [
@@ -211,7 +243,7 @@
       ]
     },
     {
-      "id": "p9-ch06-post",
+      "id": "p9-ch07-post",
       "title": "Lũy Thầy",
       "setting": "Lũy dài hơn 3.000 trượng, cách vài trượng một pháo đài.",
       "lines": [
@@ -223,7 +255,7 @@
       ]
     },
     {
-      "id": "p9-ch07-pre",
+      "id": "p9-ch08-pre",
       "title": "Trịnh Tráng tới Nhật Lệ",
       "setting": "Tháng 12 năm 1633, thuyền và quân Trịnh kéo tới trước lũy.",
       "lines": [
@@ -239,7 +271,7 @@
       ]
     },
     {
-      "id": "p9-ch07-tin-hieu",
+      "id": "p9-ch08-tin-hieu",
       "title": "Tiếng súng làm hiệu",
       "setting": "Quân Trịnh bắn súng làm hiệu, rồi đứng yên chờ.",
       "lines": [
@@ -251,7 +283,7 @@
       ]
     },
     {
-      "id": "p9-ch07-post",
+      "id": "p9-ch08-post",
       "title": "Chết quá nửa",
       "setting": "Quân Trịnh vỡ chạy về bắc.",
       "lines": [
@@ -263,7 +295,7 @@
       ]
     },
     {
-      "id": "p9-ch08-pre",
+      "id": "p9-ch09-pre",
       "title": "Bệnh",
       "setting": "Năm 1634, mùa mưa, Đào Duy Từ ho ra máu trong trướng.",
       "lines": [
@@ -279,7 +311,7 @@
       ]
     },
     {
-      "id": "p9-ch08-mua",
+      "id": "p9-ch09-mua",
       "title": "Mưa",
       "setting": "Mưa xối xuống mặt lũy.",
       "lines": [
@@ -290,7 +322,7 @@
       ]
     },
     {
-      "id": "p9-ch08-binh-thu",
+      "id": "p9-ch09-binh-thu",
       "title": "Hổ trướng khu cơ",
       "setting": "Đào Duy Từ trao cho Nguyễn Hữu Dật một tập sách chép tay.",
       "lines": [
@@ -302,7 +334,7 @@
       ]
     },
     {
-      "id": "p9-ch08-post",
+      "id": "p9-ch09-post",
       "title": "Lộc Khê hầu mất",
       "setting": "Tháng 10 năm 1634, chúa Sãi tới thăm.",
       "lines": [
@@ -314,7 +346,7 @@
       ]
     },
     {
-      "id": "p9-ch09-pre",
+      "id": "p9-ch10-pre",
       "title": "Phấn cô trì",
       "setting": "Đầu năm 1648, quân Trịnh Đào vây lũy Trường Dục.",
       "lines": [
@@ -326,7 +358,7 @@
       ]
     },
     {
-      "id": "p9-ch09-voi",
+      "id": "p9-ch10-voi",
       "title": "Đầu canh năm",
       "setting": "Hơn trăm con voi đực đứng lặng trong bóng tối phía nam.",
       "lines": [
@@ -342,7 +374,7 @@
       ]
     },
     {
-      "id": "p9-ch09-post",
+      "id": "p9-ch10-post",
       "title": "Võ công bực nhất",
       "setting": "Tướng Trịnh tên Gia, Lý bị trói giải tới.",
       "lines": [
@@ -358,7 +390,7 @@
       ]
     },
     {
-      "id": "p9-ch10-pre",
+      "id": "p9-ch11-pre",
       "title": "Điệu hổ ly sơn",
       "setting": "Năm 1655, Nguyễn Hữu Dật trình kế ba đạo.",
       "lines": [
@@ -374,7 +406,7 @@
       ]
     },
     {
-      "id": "p9-ch10-tat-dong",
+      "id": "p9-ch11-tat-dong",
       "title": "Phạm Tất Đồng",
       "setting": "Phạm Tất Đồng đứng giữa toán quân đã tan.",
       "lines": [
@@ -386,7 +418,7 @@
       ]
     },
     {
-      "id": "p9-ch10-ha-trung",
+      "id": "p9-ch11-ha-trung",
       "title": "Dinh Hà Trung",
       "setting": "Quân ta tràn vào dinh Hà Trung.",
       "lines": [
@@ -398,7 +430,7 @@
       ]
     },
     {
-      "id": "p9-ch10-post",
+      "id": "p9-ch11-post",
       "title": "Bảy huyện",
       "setting": "Cờ Đàng Trong tới bờ nam sông Lam.",
       "lines": [

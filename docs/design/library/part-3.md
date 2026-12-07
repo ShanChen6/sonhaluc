@@ -87,7 +87,12 @@ Quân Đại Cồ Việt chém vua Chiêm Bế Mi Thuế tại trận, bắt qu�
 * **Nguồn:** *Đại Việt sử ký toàn thư*, Bản kỷ, Kỷ nhà Lê, năm Nhâm Ngọ [982].
 * **Trong game:** Ba cổng thành và việc phá cổng là chi tiết lối chơi. *Sơn Hà Lục* chép đủ việc thành trì và tông miếu Chiêm bị phá, không tô đẹp.
 
-## p3-ch11 — Cử Long và người cấm quân trẻ
+## p3-ch11 — Kênh Đồng Cổ – Bà Hòa
+Khi đi đánh Chiêm Thành, Lê Hoàn qua núi Đồng Cổ tới sông Bà Hòa. Đường núi hiểm trở, người ngựa mỏi mệt, đường biển thì sóng to, nên vua sai người đào kênh. Năm 983 kênh làm xong, thuyền bè đi lại thuận tiện. Đây là một trong những con kênh đào sớm nhất được sử chép.
+* **Nguồn:** *Đại việt sử ký toàn thư*, Bản kỷ, Kỷ nhà Lê, năm Quý Mùi [983].
+* **Trong game:** Hổ trên núi, đá lở và việc chia kênh thành năm đoạn là chi tiết của game.
+
+## p3-ch12 — Cử Long và người cấm quân trẻ
 
 Năm 1001, Lê Đại Hành thân chinh đánh Cử Long. Ông mất năm 1005. Lý Công Uẩn, sinh năm 974, làm quan dưới triều Tiền Lê, về sau là Điện tiền chỉ huy sứ; năm 1009 ông lên ngôi, mở nhà Lý.
 

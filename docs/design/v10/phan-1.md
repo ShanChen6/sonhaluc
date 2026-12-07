@@ -35,15 +35,16 @@ Nghĩa binh Ái Châu (không định danh) bù chỗ trống như hiện nay.
 | Ch | id | Bản đồ | Mục tiêu chính | Cơ chế | Nhiệm vụ phụ |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1 | `p1-ch01` Đường Lâm Luyện Binh | bản đồ mẫu 20×14 (06/12/2026, trước là 16×10) | Hạ hào trưởng (hư cấu, không định danh) trước hết lượt 11 | 3 ngả đường tới trang hào trưởng, mỗi ngả một loại vũ khí địch để làm quen tam giác Kiếm › Rìu › Thương: bắc qua khe đồi đá ong (giáo, cung), giữa qua cầu (đao), nam lội chỗ cạn của suối (kiếm) | Nhặt 2 rương ở 2 góc (`collect` thẻ `ruong`) |
-| 2 | `p1-ch02` Hào Kiệt Hội Tụ | cũ Ch.2 (16×12) | Ngô Quyền tới vùng tập kết phía Nam | Lính tuần Nam Hán canh vùng (`guardArea`); bước vào vùng canh thì cả đồn bị đánh thức (sự kiện `reach` → `set-behavior`) | Cứu 3 dân làng: đứng kề người bị trói (`collect` thẻ `dan`) |
-| 3 | `p1-ch03` Giải Phóng Đại La (931) | cũ Ch.4 (18×12) | Hạ Trần Bảo | Chiếm 2 tháp canh (`reach-tile`) mở cổng thành (`set-tiles`). Lý Tiến chạy trốn (`flee`) khi cổng mở. Dương Đình Nghệ là khách | Không đơn vị nào gục |
-| 4 | `p1-ch04` Trấn Giữ Ái Châu | cũ Ch.7 (20×12) | Thu phục 3 tù trưởng (hư cấu) trong 12 lượt | Lệnh **Đối thoại** mới: Ngô Quyền đứng kề tù trưởng thì tù trưởng và quân theo về phe ta. Toán cướp đánh 3 làng | Giữ 3 làng (công trình) không bị phá |
-| 5 | `p1-ch05` Mật Thám Thành Đại La | cũ Ch.3 (18×10) | Lấy Mật Thư rồi đưa người cầm thư ra vùng thoát | Đêm (`vision`), chỉ 3 người ra trận; lính gác canh vùng | Nhặt Chìa Khóa Kho Vũ Khí (thưởng vũ khí) |
-| 6 | `p1-ch06` Diệt Trừ Nội Phản (938) | cũ Ch.4 (18×12) | Hạ Kiều Công Tiễn trước lượt 10 | Viện binh Nam Hán tới bến từ lượt 6; ngục phía Đông canh bởi cai ngục | Mở ngục, thu phục Nguyễn Tất Tố (Đối thoại hoặc tới ô ngục) |
-| 7 | `p1-ch07` Khảo Sát Bạch Đằng | cũ Ch.5 (18×10) | Cắm đủ 6 hàng cọc | Như cũ: thủy quân đứng ở ô cọc lúc nước rút để cắm; quân tuần Nam Hán quấy | Xong trong 7 lượt |
-| 8 | `p1-ch08` Quyết Chiến Bạch Đằng | cũ Ch.6 (18×10) | Hạ Lưu Hoằng Tháo | Thủy triều: lượt 1–4 triều lên nhử địch qua bãi cọc, lượt 5–8 triều rút cọc nhô khóa thuyền | Đánh chìm cả 10 thuyền hộ tống |
-| 9 | `p1-ch09` Dựng Đô Cổ Loa | cũ Ch.8 (18×12) | Giữ 4 công trình trong 10 lượt | Cầu treo: đứng ở ô tời thì hạ/nâng cầu (`set-tiles`) chặn đường địch. Trận tập kích là hư cấu | 4 công trình còn trên 50% HP |
-| 10 | `p1-ch10` Giữ Yên Bờ Cõi | cũ Ch.7 (20×12) có sương mù | Hạ thủ lĩnh phản loạn biên viễn (hư cấu) | Núi, suối, sương mù (`vision`) | Ngô Quyền tự tay hạ thủ lĩnh |
+| 2 | `p1-ch02` Đường Vào Ái Châu | mới (trận phi chiến đấu, 08/12/2026) | Đưa Ngô Quyền và người Đường Lâm qua rừng tới trại Ái Châu | thú hoang; xem [tran-phi-chien.md](tran-phi-chien.md) |  |
+| 3 | `p1-ch03` Hào Kiệt Hội Tụ | cũ Ch.2 (16×12) | Ngô Quyền tới vùng tập kết phía Nam | Lính tuần Nam Hán canh vùng (`guardArea`); bước vào vùng canh thì cả đồn bị đánh thức (sự kiện `reach` → `set-behavior`) | Cứu 3 dân làng: đứng kề người bị trói (`collect` thẻ `dan`) |
+| 4 | `p1-ch04` Giải Phóng Đại La (931) | cũ Ch.4 (18×12) | Hạ Trần Bảo | Chiếm 2 tháp canh (`reach-tile`) mở cổng thành (`set-tiles`). Lý Tiến chạy trốn (`flee`) khi cổng mở. Dương Đình Nghệ là khách | Không đơn vị nào gục |
+| 5 | `p1-ch05` Trấn Giữ Ái Châu | cũ Ch.7 (20×12) | Thu phục 3 tù trưởng (hư cấu) trong 12 lượt | Lệnh **Đối thoại** mới: Ngô Quyền đứng kề tù trưởng thì tù trưởng và quân theo về phe ta. Toán cướp đánh 3 làng | Giữ 3 làng (công trình) không bị phá |
+| 6 | `p1-ch06` Mật Thám Thành Đại La | cũ Ch.3 (18×10) | Lấy Mật Thư rồi đưa người cầm thư ra vùng thoát | Đêm (`vision`), chỉ 3 người ra trận; lính gác canh vùng | Nhặt Chìa Khóa Kho Vũ Khí (thưởng vũ khí) |
+| 7 | `p1-ch07` Diệt Trừ Nội Phản (938) | cũ Ch.4 (18×12) | Hạ Kiều Công Tiễn trước lượt 10 | Viện binh Nam Hán tới bến từ lượt 6; ngục phía Đông canh bởi cai ngục | Mở ngục, thu phục Nguyễn Tất Tố (Đối thoại hoặc tới ô ngục) |
+| 8 | `p1-ch08` Khảo Sát Bạch Đằng | cũ Ch.5 (18×10) | Cắm đủ 6 hàng cọc | Như cũ: thủy quân đứng ở ô cọc lúc nước rút để cắm; quân tuần Nam Hán quấy | Xong trong 7 lượt |
+| 9 | `p1-ch09` Quyết Chiến Bạch Đằng | cũ Ch.6 (18×10) | Hạ Lưu Hoằng Tháo | Thủy triều: lượt 1–4 triều lên nhử địch qua bãi cọc, lượt 5–8 triều rút cọc nhô khóa thuyền | Đánh chìm cả 10 thuyền hộ tống |
+| 10 | `p1-ch10` Dựng Đô Cổ Loa | cũ Ch.8 (18×12) | Giữ 4 công trình trong 10 lượt | Cầu treo: đứng ở ô tời thì hạ/nâng cầu (`set-tiles`) chặn đường địch. Trận tập kích là hư cấu | 4 công trình còn trên 50% HP |
+| 11 | `p1-ch11` Giữ Yên Bờ Cõi | cũ Ch.7 (20×12) có sương mù | Hạ thủ lĩnh phản loạn biên viễn (hư cấu) | Núi, suối, sương mù (`vision`) | Ngô Quyền tự tay hạ thủ lĩnh |
 
 **Bản đồ lớn (07/12/2026):** Ch.1–7, 9, 10 là 32×22, Ch.8 (Bạch Đằng) là 40×28. Mỗi chương có một lối khám phá mở bằng sự kiện `reached` → `set-tiles` kèm cảnh ngắn (hư cấu, ghi rõ trong lời thoại): Ch.1 lối mòn xóm Mía, Ch.2 hầm đá thợ săn, Ch.3 cống ngầm tường nam, Ch.4 giữ nguyên bố cục mẫu (thêm xóm, rương thầy mo), Ch.5 thang dây tường bắc + kho vũ khí mở bằng chìa, Ch.6 cống nước nam mở khi cứu Nguyễn Tất Tố, Ch.7 dải cát ngầm, Ch.8 chòi canh núi đền (+Sĩ khí), Ch.9 Giếng Ngọc (truyền thuyết) mở hầm có hòm, thêm tời cổng nam, Ch.10 cầu dây + khe sau thung lũng. Các mốc "xong trong N lượt" chưa chỉnh theo bản đồ mới (làm cùng cân bằng).
 
@@ -62,5 +63,5 @@ Sau Ch.10: cảnh kết Ngô Quyền mất năm 944, di chúc gửi Dương Tam 
 - Lệnh **Đối thoại** (`{ kind: "talk", targetId }`): chương khai báo cặp được nói chuyện (`talks: [{ by, target, scene?, effect }]`). Hiệu quả mặc định: mục tiêu (và nhóm theo `tag`) đổi sang phe ta, tăng bộ đếm `talk:<target>`.
 - Lệnh **An Dân** (`{ kind: "skill", skill: "heal", targetId }`): hồi HP cho đồng minh kề bên, theo hằng số trong `constants.json`.
 - Đơn vị mới: Nỏ thủ Ái Châu, Dương Như Ngọc, Nguyễn Tất Tố, Dương Đình Nghệ; địch: hào trưởng, lính tuần Nam Hán, Lý Tiến, Trần Bảo, tù trưởng, cai ngục, Lưu Hoằng Tháo (đã có), thủ lĩnh biên viễn.
-- Bỏ Ch.9–12 cũ (loạn nhà Ngô) khỏi Phần 1; nội dung ấy thuộc phần mở đầu của Phần 2 theo GDD 10 phần. Bản lưu cũ: id `p1-ch09`…`p1-ch12` cũ không còn khớp, chỉ giữ là đã thắng.
+- Bỏ Ch.9–12 cũ (loạn nhà Ngô) khỏi Phần 1; nội dung ấy thuộc phần mở đầu của Phần 2 theo GDD 10 phần. Bản lưu cũ: id `p1-ch10`…`p1-ch13` cũ không còn khớp, chỉ giữ là đã thắng.
 - Binh chủng Phần 1 theo bảng Phần 1 của [cay-thang-cap.md](cay-thang-cap.md).

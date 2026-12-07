@@ -32,17 +32,18 @@
 
 | Ch | id | Bản đồ | Mục tiêu chính | Cơ chế | Nhiệm vụ phụ |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| 1 | `p2-ch01` Trận Giả Cờ Lau | cũ II-1 | Hạ đầu trò làng bên trong 7 lượt | Diễn tập (không mất Độ bền, gục thì rời sân) | Không ai bị loại |
-| 2 | `p2-ch02` Thoát Vòng Vây Người Chú | cũ II-1 | Bộ Lĩnh tới hang phía tây bắc | Cầu gãy ở lượt 4, phải qua sông trước hoặc lội chỗ cạn | Nhặt *Thanh Gươm Gia Truyền* (hư cấu) |
-| 3 | `p2-ch03` Vượt Biển Sang Bố Hải Khẩu | cũ II-2 | Đưa Đinh Liễn tới trại Trần Lãm | Thuyền giặc (hư cấu) chặn sông | Đánh chìm thuyền trùm giặc |
-| 4 | `p2-ch04` Thu Phục Đằng Châu | cũ II-2 | Thu phục Phạm Bạch Hổ | Phá kho lương thì Bạch Hổ ra thành; về 0 HP thì chịu hàng | Giữ sứ giả Trần Lãm an toàn |
-| 5 | `p2-ch05` Mê Cung Đỗ Động Giang | cũ II-3 | Hạ Đỗ Cảnh Thạc | Phá 3 kho lương trước khi vào chốt | Mở 3 rương |
-| 6 | `p2-ch06` Kế Sách "Hòa Thân" | cũ II-4 | Đối thoại thu phục Ngô Nhật Khánh và Ngô Xương Xí trong 10 lượt, hạ không quá 3 lính họ Ngô | Lệnh Đối thoại | Cứu sứ giả của Ngô Xương Xí |
-| 7 | `p2-ch07` Huyết Chiến Tây Phù Liệt | cũ III-1 | Hạ Nguyễn Siêu | Đêm; phá 4 tháp đèn hiệu thì các trại không cứu nhau | Xong trong 12 lượt |
-| 8 | `p2-ch08` Quét Sạch Phương Bắc | cũ II-5 | Chiếm 4 thành của sứ quân | Bản đồ rộng, cùng Lê Hoàn | Không để làng nào bị phá |
-| 9 | `p2-ch09` Pháo Đài Hoa Lư | cũ III-1 | Xây 5 đoạn tường nối núi trong 10 lượt | Đứng ở chỗ xây 2 lượt thì xong một đoạn; toán cướp quấy | Xong trước lượt 8 |
-| 10 | `p2-ch10` Lập Lại Kỷ Cương | cũ III-3 (phần bờ) | Dẹp 4 ổ giặc và quan tham (hư cấu) | 4 đầu sỏ lẫn trong dân, chỉ lộ mặt khi quân ta tới gần | Thu hồi 4 hòm thuế |
-| 11 | `p2-ch11` Đêm Định Mệnh Ở Hoa Lư | cũ III-2 | Bắt sống Đỗ Thích trước bình minh (8 lượt) | Đêm, Nguyễn Bặc, Đinh Điền, Lưu Cơ; giữ Vệ vương Đinh Toàn | Tìm *Mật Lệnh* (hư cấu) |
+| 1 | `p2-ch01` Giữ Đàn Trâu Đào Áo | mới (trận phi chiến đấu, 08/12/2026) | Lùa ít nhất 4 trâu về chuồng | thú hoang; xem [tran-phi-chien.md](tran-phi-chien.md) |  |
+| 2 | `p2-ch02` Trận Giả Cờ Lau | cũ II-1 | Hạ đầu trò làng bên trong 7 lượt | Diễn tập (không mất Độ bền, gục thì rời sân) | Không ai bị loại |
+| 3 | `p2-ch03` Thoát Vòng Vây Người Chú | cũ II-1 | Bộ Lĩnh tới hang phía tây bắc | Cầu gãy ở lượt 4, phải qua sông trước hoặc lội chỗ cạn | Nhặt *Thanh Gươm Gia Truyền* (hư cấu) |
+| 4 | `p2-ch04` Vượt Biển Sang Bố Hải Khẩu | cũ II-2 | Đưa Đinh Liễn tới trại Trần Lãm | Thuyền giặc (hư cấu) chặn sông | Đánh chìm thuyền trùm giặc |
+| 5 | `p2-ch05` Thu Phục Đằng Châu | cũ II-2 | Thu phục Phạm Bạch Hổ | Phá kho lương thì Bạch Hổ ra thành; về 0 HP thì chịu hàng | Giữ sứ giả Trần Lãm an toàn |
+| 6 | `p2-ch06` Mê Cung Đỗ Động Giang | cũ II-3 | Hạ Đỗ Cảnh Thạc | Phá 3 kho lương trước khi vào chốt | Mở 3 rương |
+| 7 | `p2-ch07` Kế Sách "Hòa Thân" | cũ II-4 | Đối thoại thu phục Ngô Nhật Khánh và Ngô Xương Xí trong 10 lượt, hạ không quá 3 lính họ Ngô | Lệnh Đối thoại | Cứu sứ giả của Ngô Xương Xí |
+| 8 | `p2-ch08` Huyết Chiến Tây Phù Liệt | cũ III-1 | Hạ Nguyễn Siêu | Đêm; phá 4 tháp đèn hiệu thì các trại không cứu nhau | Xong trong 12 lượt |
+| 9 | `p2-ch09` Quét Sạch Phương Bắc | cũ II-5 | Chiếm 4 thành của sứ quân | Bản đồ rộng, cùng Lê Hoàn | Không để làng nào bị phá |
+| 10 | `p2-ch10` Pháo Đài Hoa Lư | cũ III-1 | Xây 5 đoạn tường nối núi trong 10 lượt | Đứng ở chỗ xây 2 lượt thì xong một đoạn; toán cướp quấy | Xong trước lượt 8 |
+| 11 | `p2-ch11` Lập Lại Kỷ Cương | cũ III-3 (phần bờ) | Dẹp 4 ổ giặc và quan tham (hư cấu) | 4 đầu sỏ lẫn trong dân, chỉ lộ mặt khi quân ta tới gần | Thu hồi 4 hòm thuế |
+| 12 | `p2-ch12` Đêm Định Mệnh Ở Hoa Lư | cũ III-2 | Bắt sống Đỗ Thích trước bình minh (8 lượt) | Đêm, Nguyễn Bặc, Đinh Điền, Lưu Cơ; giữ Vệ vương Đinh Toàn | Tìm *Mật Lệnh* (hư cấu) |
 
 ## 4. Ghi chú
 

@@ -22,6 +22,15 @@
     },
     {
       "chapterId": "p5-ch03",
+      "title": "Đường biển sang Khâm Châu",
+      "paragraphs": [
+        "Cuối năm 1075, Lý Thường Kiệt và Tông Đản đem quân thủy bộ cùng tiến đánh nhà Tống. Cánh quân của Lý Thường Kiệt theo đường biển, đổ bộ đánh Khâm Châu, Liêm Châu trước, rồi hợp với cánh bộ vây Ung Châu."
+      ],
+      "source": "*Đại việt sử ký toàn thư*, Bản kỷ, Kỷ nhà Lý, năm Ất Mão [1075]; Hoàng Xuân Hãn, *Lý Thường Kiệt*.",
+      "inGame": "Cá mập, gió ngược và thuyền tuần Tống trên vịnh là chi tiết của game."
+    },
+    {
+      "chapterId": "p5-ch04",
       "title": "Khâm, Liêm",
       "paragraphs": [
         "Vua sai Lý Thường Kiệt và Tông Đản đem hơn mười vạn quân đi đánh; quân thủy, quân bộ đều tiến. Lý Thường Kiệt đánh các châu Khâm, Liêm; Tông Đản vây châu Ung.",
@@ -31,7 +40,7 @@
       "inGame": "Tướng giữ hai châu không định danh. Kho lương và tin báo giữa hai thành là chi tiết lối chơi. Tông Đản đánh Liêm là suy diễn."
     },
     {
-      "chapterId": "p5-ch04",
+      "chapterId": "p5-ch05",
       "title": "Tô Giám giữ thành Ung",
       "paragraphs": [
         "Đô giám Quảng Tây Trương Thủ Tiết đem quân cứu Ung, bị Lý Thường Kiệt đón đánh ở ải Côn Lôn và chém tại trận. Tri châu Ung là Tô Giám cố thủ không hàng. Quân Lý đánh hơn bốn mươi ngày, chồng bao đất trèo lên thành. Thành vỡ, Tô Giám cho người nhà chết trước rồi tự thiêu; người trong thành không ai chịu hàng. Nhà Tống truy tặng Tô Giám tên thụy Trung Dũng.",
@@ -41,7 +50,7 @@
       "inGame": "Trận ải Côn Lôn được gộp vào trận vây thành; ba đống bao đất là cách lối chơi thể hiện việc chồng bao đất."
     },
     {
-      "chapterId": "p5-ch05",
+      "chapterId": "p5-ch06",
       "title": "Hàng rào dọc sông",
       "paragraphs": [
         "Năm 1076 nhà Tống sai Quách Quỳ làm chiêu thảo sứ, Triệu Tiết làm phó, đem quân chín tướng, hẹn với Chiêm Thành và Chân Lạp sang đánh. Lý Thường Kiệt đem quân đón đánh ở sông Như Nguyệt. Người đời truyền rằng ông làm hàng rào dọc sông để cố thủ.",
@@ -51,7 +60,7 @@
       "inGame": "Bốn lớp phòng tuyến (cọc, lũy tre, hố chông, chiến lũy) là chi tiết lối chơi."
     },
     {
-      "chapterId": "p5-ch06",
+      "chapterId": "p5-ch07",
       "title": "Phò mã động Giáp",
       "paragraphs": [
         "Thân Cảnh Phúc là phò mã, châu mục Lạng Châu, người họ Thân (Giáp) đời đời làm châu mục ở đây. Khi quân Quách Quỳ vào cõi, ông đánh chặn ở các ải rồi lui về rừng núi quê mình, đánh tập kích quân Tống. Sách sử chép khác nhau về cuối đời ông; có nơi chép ông tử trận và được dân lập đền thờ."
@@ -60,7 +69,7 @@
       "inGame": "Đoàn xe lương và trận đánh đêm là chi tiết lối chơi."
     },
     {
-      "chapterId": "p5-ch07",
+      "chapterId": "p5-ch08",
       "title": "Thủy chiến Đông Kênh",
       "paragraphs": [
         "Thủy quân Tống do Dương Tùng Tiên, Hòa Mân chỉ huy định vào sông để tiếp ứng đại quân ở bờ bắc Như Nguyệt. Thủy quân Lý do Lý Kế Nguyên chỉ huy chặn đánh nhiều trận; ở sông Đông Kênh quân Tống thua to, phải lui ra cửa biển. Đại quân Quách Quỳ vì thế không có thuyền vượt sông."
@@ -69,7 +78,7 @@
       "inGame": "GDD ghi tên tướng Tống là Hòa Mâu. Hướng gió, bãi lầy và cách đánh lui soái hạm là chi tiết lối chơi."
     },
     {
-      "chapterId": "p5-ch08",
+      "chapterId": "p5-ch09",
       "title": "Cầu phao trên Như Nguyệt",
       "paragraphs": [
         "Theo sách Tống, đầu năm 1077 Vương Tiến cho bắc cầu, quân Miêu Lý vượt sông đánh vỡ một đoạn phòng tuyến, rồi bị quân Lý phản công, cầu bị phá, quân Tống chết nhiều. Lần sau quân Tống dùng bè lớn vượt sông cũng thất bại. Quách Quỳ từ đó giữ thế phòng thủ."
@@ -78,7 +87,7 @@
       "inGame": "Dây néo, cầu thứ hai và thời điểm các lần vượt sông là chi tiết lối chơi."
     },
     {
-      "chapterId": "p5-ch09",
+      "chapterId": "p5-ch10",
       "title": "Nam quốc sơn hà",
       "paragraphs": [
         "Toàn thư chép lời người đời truyền: khi Lý Thường Kiệt làm hàng rào dọc sông, một đêm quân sĩ nghe trong đền Trương tướng quân có tiếng đọc bài thơ bốn câu, nói rằng sông núi nước Nam thì vua Nam ở, đã định rõ ở sách trời, giặc sang xâm phạm sẽ chuốc lấy thất bại. Về sau quả nhiên như vậy. Hai anh em Trương tướng quân là tướng của Triệu Việt Vương; Nam Tấn Vương nhà Ngô lập đền thờ người anh ở cửa sông Như Nguyệt."
@@ -87,7 +96,7 @@
       "inGame": "Bài thơ là truyền thuyết. Trận đêm vượt sông phá trại là chi tiết lối chơi; sách Tống chép một trận quân Lý đánh trại Triệu Tiết bị đẩy lui."
     },
     {
-      "chapterId": "p5-ch10",
+      "chapterId": "p5-ch11",
       "title": "Lui quân và Quảng Nguyên",
       "paragraphs": [
         "Quân Tống ở bờ bắc thiếu lương, chết vì bệnh nhiều. Lý Thường Kiệt sai người sang bàn hòa; Quách Quỳ lui quân, nhưng lấy châu Quảng Nguyên. Năm 1078 vua Lý sai Đào Tống Nguyên đem voi thuần sang biếu, xin trả Quảng Nguyên, Tô Mậu và người bị bắt. Năm 1079 nhà Tống trả Quảng Nguyên, khi ấy đã đổi tên là Thuận Châu; năm 1081 Đại Việt trả người ba châu Ung, Khâm, Liêm bị bắt."

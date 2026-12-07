@@ -11,7 +11,7 @@ export const SAVE_KEY = "sonhaluc.save";
  * v4: Phần 2 làm lại thành 11 chương mới (docs/design/v10/phan-2.md): bỏ tiến độ cũ của Phần 2 và 3.
  * v5: Phần 3 làm lại thành 11 chương mới (docs/design/v10/phan-3.md): bỏ tiến độ cũ của Phần 3.
  */
-export const SAVE_VERSION = 5;
+export const SAVE_VERSION = 6;
 
 export interface ChapterRecord {
   /** Số lượt ít nhất khi thắng. */
@@ -72,6 +72,21 @@ function dropOutdated(cleared: SaveData["cleared"], parts: string[]): SaveData["
   return Object.fromEntries(Object.entries(cleared).filter(([id]) => id !== "p1-ch11" && id !== "p1-ch12" && !parts.some((p) => id.startsWith(`p${p}-`))));
 }
 
+/**
+ * v6 chèn chương mới (trận phi chiến đấu) vào giữa các phần: mỗi cặp [phần, số chương mới] đẩy các chương từ số đó
+ * trở đi lên 1, theo đúng thứ tự đã chèn. Bản lưu cũ đổi id chương đã thắng theo bảng này, không mất tiến độ.
+ */
+const INSERTED_V6: [number, number][] = [[1, 2], [2, 1], [3, 11], [5, 3], [6, 5], [7, 8], [8, 2], [9, 2]];
+
+export function renameChapterV6(id: string): string {
+  const m = /^p(\d+)-ch(\d\d)$/.exec(id);
+  if (!m) return id;
+  const part = Number(m[1]);
+  let n = Number(m[2]);
+  for (const [p, at] of INSERTED_V6) if (p === part && n >= at) n += 1;
+  return `p${part}-ch${String(n).padStart(2, "0")}`;
+}
+
 export function parseSave(text: string | null): SaveData | null {
   if (!text) return null;
   try {
@@ -80,7 +95,9 @@ export function parseSave(text: string | null): SaveData | null {
     if (typeof d.version !== "number" || !Number.isInteger(d.version) || d.version < 1 || d.version > SAVE_VERSION) return null;
     const drop = outdatedParts(d.version);
     const rawCleared = d.cleared as SaveData["cleared"];
-    const base = { version: SAVE_VERSION as typeof SAVE_VERSION, playerName: d.playerName, cleared: d.version === SAVE_VERSION ? rawCleared : dropOutdated(rawCleared, drop) };
+    const kept = d.version === SAVE_VERSION ? rawCleared : dropOutdated(rawCleared, drop);
+    const cleared = d.version < 6 ? Object.fromEntries(Object.entries(kept).map(([id, rec]) => [renameChapterV6(id), rec])) : kept;
+    const base = { version: SAVE_VERSION as typeof SAVE_VERSION, playerName: d.playerName, cleared };
     if (d.version === 1) return { ...base, difficulty: {}, campaigns: {} };
     const diff = (typeof d.difficulty === "object" && d.difficulty ? d.difficulty : {}) as Record<string, unknown>;
     const difficulty = Object.fromEntries(Object.entries(diff).filter((e): e is [string, Difficulty] => DIFFICULTIES.includes(e[1] as Difficulty) && !drop.includes(e[0])));

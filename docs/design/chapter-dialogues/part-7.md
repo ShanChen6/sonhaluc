@@ -146,7 +146,20 @@
 * **Hồ Nguyên Trừng:** Tôi chỉ đúc súng, tướng quân. Súng quay về đâu là việc của người cầm.
 * *(Ghi chú: Hồ Nguyên Trừng là con trưởng Lê Quý Ly; năm 1399 ông làm Tư đồ, đứng về phía cha. Cuộc chia tay là **hư cấu**.)*
 
-## p7-ch08-pre — Thành đá
+## p7-ch08-pre — Động An Tôn
+* **Bối cảnh:** Động An Tôn, Thanh Hóa, tháng giêng năm 1397. Thành đất đã đắp, chân thành còn thiếu đá.
+* **Trần Khát Chân:** Thượng thư Đỗ Tỉnh cần đá xanh trong núi. Ba mỏ, mỗi mỏ có thú giữ hang.
+* **Phạm Ngưu Tất:** Mỏ tây bắc có hổ, mỏ đông bắc có gấu, mỏ nam có lợn rừng với báo.
+* **Trần Khát Chân:** Quân đi trước, dân phu theo sau. Đừng ai đi lẻ.
+* *(Ghi chú: Việc Đỗ Tỉnh xem đất, xây thành ở động An Tôn có trong Toàn thư năm 1397; Trần Khát Chân hộ dân phu lấy đá là hư cấu của game.)*
+
+## p7-ch08-post — Thành xong trong ba tháng
+* **Bối cảnh:** Chân thành Tây Đô, những khối đá xanh xếp thành hàng.
+* **Dân phu:** Đá đủ rồi. Tháng ba là xong.
+* **Trần Khát Chân:** Thành đá vững thật. Chỉ không biết người dời đô về đây muốn giữ ai.
+* *(Ghi chú: Toàn thư chép tháng 3 năm 1397 công việc hoàn tất. Câu nói của Trần Khát Chân là hư cấu, dẫn sang chương sau.)*
+
+## p7-ch09-pre — Thành đá
 * **Bối cảnh:** Năm 1397, thành đá ở An Tôn, Thanh Hóa vừa xây xong.
 * **Lương Nguyên Bưu:** Quý Ly sắp dời đô về đây. Tôn thất họ Trần ở Thanh Hóa đều bị để mắt.
 * *(Ghi chú: Toàn thư năm 1397 chép Quý Ly sai Đỗ Tỉnh xây thành ở An Tôn, Thanh Hóa, có ý dời đô.)*
@@ -154,33 +167,33 @@
 * *(Ghi chú: Trần Nguyên Hãn là dòng dõi Trần Quang Khải (Chiêu Minh Vương). Cuộc đưa cậu bé đi là **hư cấu**; mối nối với Khát Chân là **hư cấu**.)*
 * **Trần Nguyên Hãn:** Cháu đi được. Cháu không khóc đâu.
 
-## p7-ch08-ra-rung — Bìa rừng
+## p7-ch09-ra-rung — Bìa rừng
 * **Bối cảnh:** Cả đoàn ra tới bìa rừng, thành đá khuất sau lưng.
 * **Trần Khát Chân:** Từ đây có người đưa cháu về quê ngoại. Nhớ lấy: tên cháu là của ông cha, đừng để ai bắt cháu đổi.
 
-## p7-ch08-post — Về kinh
+## p7-ch09-post — Về kinh
 * **Bối cảnh:** Đoàn người tách làm hai ở ngã ba đường.
 * **Phạm Tổ Thu:** Tướng quân cứu một đứa trẻ, nhưng triều đình thì ai cứu?
 * **Trần Khát Chân:** Chưa biết. Nhưng ta không ngồi yên.
 
-## p7-ch09-pre — Lời thề ngầm
+## p7-ch10-pre — Lời thề ngầm
 * **Bối cảnh:** Mùa hạ năm 1399, Thuận Tông đã bị ép đi tu rồi bị giết; Quý Ly nắm hết quyền.
 * **Trần Khát Chân:** Thái bảo Trần Hãng và các quan đã thuận. Cần ba người đưa thư tới ba phủ trong đêm nay.
 * *(Ghi chú: Toàn thư năm 1399 chép Trần Hãng, Trần Khát Chân và nhiều người mưu giết Quý Ly. Cuộc đưa thư là **hư cấu**.)*
 * **Hà Đức Lân:** Tôi đi phủ tây. Người gác ở đó quen mặt tôi.
 * *(Ghi chú: Toàn thư chép Hà Đức Lân từng bị giáng làm Hộ bộ thượng thư vì nói kín rằng phép khai ruộng chỉ để cướp ruộng của dân.)*
 
-## p7-ch09-danh-sach — Danh sách
+## p7-ch10-danh-sach — Danh sách
 * **Bối cảnh:** Trên bàn một viên quan phe Quý Ly có tờ giấy ghi nhiều tên.
 * **Lương Nguyên Bưu:** Tên chúng ta đều ở đây. Họ đã biết nhiều hơn ta tưởng.
 * *(Ghi chú: Danh Sách Thanh Trừng là **hư cấu**.)*
 
-## p7-ch09-post — Đốn Sơn
+## p7-ch10-post — Đốn Sơn
 * **Bối cảnh:** Thư đã tới đủ ba phủ.
 * **Trần Khát Chân:** Quý Ly sắp hội thề ở Đốn Sơn, sẽ ngồi trên lầu nhà ta. Đó là lúc.
 * **Phạm Ngưu Tất:** Tôi sẽ đứng gần nhất.
 
-## p7-ch10-pre — Lầu nhà Khát Chân
+## p7-ch11-pre — Lầu nhà Khát Chân
 * **Bối cảnh:** Năm 1399, Quý Ly ngồi trên lầu nhà Trần Khát Chân xem hội thề, như lệ thiên tử ngự (Toàn thư).
 * **Phạm Tổ Thu:** Tướng quân, chỉ cần một cái gật đầu.
 * *(Ghi chú: Toàn thư chép Phạm Tổ Thu và thích khách Phạm Ngưu Tất cầm gươm định xông lên, Khát Chân trừng mắt ngăn lại.)*
@@ -188,17 +201,17 @@
 * **Phạm Ngưu Tất:** Chết uổng cả lũ thôi.
 * *(Ghi chú: câu Ngưu Tất nói khi vứt gươm, theo Toàn thư.)*
 
-## p7-ch10-truy — Việc đã lộ
+## p7-ch11-truy — Việc đã lộ
 * **Bối cảnh:** Quân cấm vệ vây kín Đốn Sơn.
 * **Trần Khát Chân:** Ta ngăn tay các ngươi, thì tội là của ta. Đưa thằng bé xuống bến. Đi!
 * *(Ghi chú: Trần Nguyên Hãn có mặt ở Đốn Sơn và trận mở đường là **hư cấu**.)*
 
-## p7-ch10-ben — Bến sông
+## p7-ch11-ben — Bến sông
 * **Bối cảnh:** Chiếc thuyền nhỏ chở Nguyên Hãn rời bến.
 * **Trần Nguyên Hãn:** Ông ơi!
 * **Trần Khát Chân:** Đi đi. Nhớ lấy những gì cháu thấy hôm nay.
 
-## p7-ch10-post — Đốn Sơn
+## p7-ch11-post — Đốn Sơn
 * **Bối cảnh:** Trần Khát Chân bị bắt.
 * **Trần Khát Chân:** Ba đời nhà ta làm tướng nhà Trần. Đến ta là hết, nhưng chưa phải hết người.
 * *(Ghi chú: Toàn thư chép Trần Hãng, Trần Khát Chân, Phạm Khả Vĩnh, Hà Đức Lân, Lương Nguyên Bưu, Phạm Ông Thiện, Phạm Ngưu Tất cùng các liêu thuộc hơn 370 người bị giết; tịch thu gia sản, con gái bắt làm nô tỳ, con trai từ 1 tuổi trở lên bị chôn sống hoặc dìm nước. Toàn thư cũng chép người đời truyền rằng khi sắp bị hành hình Khát Chân lên núi Đốn Sơn gào thét ba tiếng: đây là **truyền thuyết**, game không dựng. Ngô Sĩ Liên viết sau khi Trần Hãng, Trần Khát Chân chết, 7, 8 năm không ai còn làm được việc ấy nữa. Trần Nguyên Hãn về sau theo Lê Lợi: Phần 8.)*

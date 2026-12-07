@@ -51,7 +51,8 @@
         "p1-ch07",
         "p1-ch08",
         "p1-ch09",
-        "p1-ch10"
+        "p1-ch10",
+        "p1-ch11"
       ]
     },
     {
@@ -87,7 +88,6 @@
         "mov": 0
       },
       "chapters": [
-        "p1-ch02",
         "p1-ch03",
         "p1-ch04",
         "p1-ch05",
@@ -95,7 +95,8 @@
         "p1-ch07",
         "p1-ch08",
         "p1-ch09",
-        "p1-ch10"
+        "p1-ch10",
+        "p1-ch11"
       ],
       "skills": [
         "giu-thanh-co-thu"
@@ -138,7 +139,6 @@
         "mov": 0
       },
       "chapters": [
-        "p1-ch02",
         "p1-ch03",
         "p1-ch04",
         "p1-ch05",
@@ -146,7 +146,8 @@
         "p1-ch07",
         "p1-ch08",
         "p1-ch09",
-        "p1-ch10"
+        "p1-ch10",
+        "p1-ch11"
       ],
       "skills": [
         "quan-hoan-chau"
@@ -196,8 +197,8 @@
         "text": "Gây thêm 2 sát thương lên thuyền nhẹ và thuyền vận tải."
       },
       "chapters": [
-        "p1-ch07",
-        "p1-ch08"
+        "p1-ch08",
+        "p1-ch09"
       ]
     },
     {
@@ -234,7 +235,6 @@
         "mov": 0
       },
       "chapters": [
-        "p1-ch02",
         "p1-ch03",
         "p1-ch04",
         "p1-ch05",
@@ -242,7 +242,8 @@
         "p1-ch07",
         "p1-ch08",
         "p1-ch09",
-        "p1-ch10"
+        "p1-ch10",
+        "p1-ch11"
       ]
     },
     {
@@ -386,7 +387,8 @@
         "mov": 0
       },
       "chapters": [
-        "p1-ch01"
+        "p1-ch01",
+        "p1-ch02"
       ]
     },
     {
@@ -422,7 +424,6 @@
         "mov": 0
       },
       "chapters": [
-        "p1-ch02",
         "p1-ch03",
         "p1-ch04",
         "p1-ch05",
@@ -430,7 +431,8 @@
         "p1-ch07",
         "p1-ch08",
         "p1-ch09",
-        "p1-ch10"
+        "p1-ch10",
+        "p1-ch11"
       ]
     },
     {
@@ -474,13 +476,13 @@
         "mov": 0
       },
       "chapters": [
-        "p1-ch04",
         "p1-ch05",
         "p1-ch06",
         "p1-ch07",
         "p1-ch08",
         "p1-ch09",
-        "p1-ch10"
+        "p1-ch10",
+        "p1-ch11"
       ]
     },
     {
@@ -521,11 +523,11 @@
         "mov": 0
       },
       "chapters": [
-        "p1-ch06",
         "p1-ch07",
         "p1-ch08",
         "p1-ch09",
-        "p1-ch10"
+        "p1-ch10",
+        "p1-ch11"
       ]
     },
     {
@@ -552,6 +554,29 @@
         "spd": 7,
         "lck": 6,
         "mov": 5
+      }
+    },
+    {
+      "id": "dan-theo-duong-lam",
+      "name": "Người Đường Lâm đi theo",
+      "label": "Dân",
+      "part": 1,
+      "isHistorical": false,
+      "archetypes": [
+        "support"
+      ],
+      "moveType": "foot",
+      "weaponId": "quat-lenh",
+      "transient": true,
+      "stats": {
+        "hp": 16,
+        "atk": 2,
+        "def": 2,
+        "res": 1,
+        "dex": 3,
+        "spd": 4,
+        "lck": 3,
+        "mov": 4
       }
     }
   ]

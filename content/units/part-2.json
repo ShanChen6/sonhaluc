@@ -31,7 +31,8 @@
         "p2-ch07",
         "p2-ch08",
         "p2-ch09",
-        "p2-ch10"
+        "p2-ch10",
+        "p2-ch11"
       ],
       "stats": {
         "hp": 22,
@@ -85,7 +86,8 @@
         "p2-ch08",
         "p2-ch09",
         "p2-ch10",
-        "p2-ch11"
+        "p2-ch11",
+        "p2-ch12"
       ],
       "stats": {
         "hp": 24,
@@ -129,14 +131,14 @@
       },
       "level": 2,
       "chapters": [
-        "p2-ch03",
         "p2-ch04",
         "p2-ch05",
         "p2-ch06",
         "p2-ch07",
         "p2-ch08",
         "p2-ch09",
-        "p2-ch10"
+        "p2-ch10",
+        "p2-ch11"
       ],
       "stats": {
         "hp": 21,
@@ -181,8 +183,8 @@
       },
       "level": 6,
       "chapters": [
-        "p2-ch03",
-        "p2-ch04"
+        "p2-ch04",
+        "p2-ch05"
       ],
       "stats": {
         "hp": 24,
@@ -227,14 +229,14 @@
       },
       "level": 5,
       "chapters": [
-        "p2-ch04",
         "p2-ch05",
         "p2-ch06",
         "p2-ch07",
         "p2-ch08",
         "p2-ch09",
         "p2-ch10",
-        "p2-ch11"
+        "p2-ch11",
+        "p2-ch12"
       ],
       "stats": {
         "hp": 26,
@@ -280,9 +282,9 @@
       },
       "level": 3,
       "chapters": [
-        "p2-ch08",
         "p2-ch09",
-        "p2-ch10"
+        "p2-ch10",
+        "p2-ch11"
       ],
       "stats": {
         "hp": 24,
@@ -326,8 +328,8 @@
       },
       "level": 6,
       "chapters": [
-        "p2-ch10",
-        "p2-ch11"
+        "p2-ch11",
+        "p2-ch12"
       ],
       "stats": {
         "hp": 27,
@@ -381,7 +383,8 @@
         "p3-ch07",
         "p3-ch09",
         "p3-ch10",
-        "p3-ch11"
+        "p3-ch11",
+        "p3-ch12"
       ],
       "stats": {
         "hp": 29,
@@ -583,7 +586,8 @@
       "weaponId": "gay-tre",
       "chapters": [
         "p2-ch01",
-        "p2-ch02"
+        "p2-ch02",
+        "p2-ch03"
       ],
       "stats": {
         "hp": 15,
@@ -840,7 +844,8 @@
         "p2-ch08",
         "p2-ch09",
         "p2-ch10",
-        "p2-ch11"
+        "p2-ch11",
+        "p2-ch12"
       ]
     },
     {
@@ -877,13 +882,13 @@
         "mov": 0
       },
       "chapters": [
-        "p2-ch05",
         "p2-ch06",
         "p2-ch07",
         "p2-ch08",
         "p2-ch09",
         "p2-ch10",
-        "p2-ch11"
+        "p2-ch11",
+        "p2-ch12"
       ]
     },
     {
@@ -919,13 +924,13 @@
         "mov": 0
       },
       "chapters": [
-        "p2-ch05",
         "p2-ch06",
         "p2-ch07",
         "p2-ch08",
         "p2-ch09",
         "p2-ch10",
-        "p2-ch11"
+        "p2-ch11",
+        "p2-ch12"
       ]
     },
     {
@@ -986,7 +991,8 @@
         "p3-ch08",
         "p3-ch09",
         "p3-ch10",
-        "p3-ch11"
+        "p3-ch11",
+        "p3-ch12"
       ],
       "stats": {
         "hp": 30,
@@ -1061,7 +1067,7 @@
         "p3-ch07",
         "p3-ch09",
         "p3-ch10",
-        "p3-ch11"
+        "p3-ch12"
       ]
     },
     {
@@ -1151,7 +1157,8 @@
         "p3-ch08",
         "p3-ch09",
         "p3-ch10",
-        "p3-ch11"
+        "p3-ch11",
+        "p3-ch12"
       ]
     },
     {
@@ -1191,7 +1198,8 @@
         "p3-ch08",
         "p3-ch09",
         "p3-ch10",
-        "p3-ch11"
+        "p3-ch11",
+        "p3-ch12"
       ]
     },
     {
@@ -1228,7 +1236,7 @@
         "mov": 0
       },
       "chapters": [
-        "p3-ch11"
+        "p3-ch12"
       ]
     },
     {
@@ -1252,6 +1260,30 @@
         "spd": 6,
         "lck": 3,
         "mov": 6
+      }
+    },
+    {
+      "id": "dan-phu-dao-kenh",
+      "name": "Dân phu đào kênh",
+      "label": "Phu",
+      "part": 3,
+      "isHistorical": false,
+      "archetypes": [
+        "support"
+      ],
+      "moveType": "foot",
+      "weaponId": "quat-lenh",
+      "level": 5,
+      "transient": true,
+      "stats": {
+        "hp": 20,
+        "atk": 3,
+        "def": 4,
+        "res": 1,
+        "dex": 4,
+        "spd": 5,
+        "lck": 3,
+        "mov": 5
       }
     }
   ]

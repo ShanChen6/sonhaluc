@@ -4,7 +4,7 @@ Schema TypeScript cho dữ liệu nội dung (file JSON trong `content/`) và tr
 
 ## Quy ước chung
 
-- `id`: chuỗi `kebab-case` không dấu, duy nhất trong loại của nó. Ví dụ: `ngo-quyen`, `p1-ch06`, `spear`.
+- `id`: chuỗi `kebab-case` không dấu, duy nhất trong loại của nó. Ví dụ: `ngo-quyen`, `p1-ch07`, `spear`.
 - Tham chiếu chéo dùng `id`, được kiểm tra khi build.
 - Số phần trăm lưu dạng số nguyên `0–100`.
 
@@ -141,7 +141,7 @@ Bám đúng 6 trường đặc tả trong GDD mục 3.2:
 
 ```ts
 interface ChapterDef {
-  id: string;                          // "p1-ch06"
+  id: string;                          // "p1-ch07"
   part: number;
   stage: 1 | 2 | 3;                    // giai đoạn
   number: number;                      // 1–12
@@ -205,9 +205,9 @@ Mười chương còn lại của Phần I cần thêm các trường sau. Tất
 
 ### Bổ sung khi tách Phần III
 
-- Chương 6–12 cũ của Phần II nay ở `content/chapters/part-3/` (`p3-ch01`…`p3-ch07`). `parseSave` đổi id `p2-ch06`…`p2-ch12` đã thắng sang id mới.
-- `UnitDef.chapters` nay là danh sách id chương (`"p2-ch03"`, `"p3-ch01"`…), để một nhân vật như Lê Hoàn vào đội ở cả hai phần. Không có `chapters` thì chỉ vào đội trong phần `part` của mình.
-- `dialogues.pre`/`post` của chương nhận một id hoặc một danh sách id, chiếu lần lượt (ví dụ trước Phần 2 Chương 11: `p2-ch11-yen` rồi `p2-ch11-pre`).
+- Chương 6–12 cũ của Phần II nay ở `content/chapters/part-3/` (`p3-ch01`…`p3-ch07`). `parseSave` đổi id `p2-ch07`…`p2-ch13` đã thắng sang id mới.
+- `UnitDef.chapters` nay là danh sách id chương (`"p2-ch04"`, `"p3-ch01"`…), để một nhân vật như Lê Hoàn vào đội ở cả hai phần. Không có `chapters` thì chỉ vào đội trong phần `part` của mình.
+- `dialogues.pre`/`post` của chương nhận một id hoặc một danh sách id, chiếu lần lượt (ví dụ trước Phần 2 Chương 11: `p2-ch12-yen` rồi `p2-ch12-pre`).
 - Bỏ `isAvatar`, `ClassDef.avatar`, `Progress.heirlooms`, `Progress.avatarClass`, kỹ năng `ghi-vao-su-sach` (lệnh `mark`). Tên người chơi chỉ dùng để đánh dấu bản lưu.
 
 ### Bổ sung chiến dịch độc lập

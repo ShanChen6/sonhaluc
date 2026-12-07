@@ -3,17 +3,18 @@
   "part": 2,
   "stage": 1,
   "number": 3,
-  "title": "Vượt Biển Sang Bố Hải Khẩu",
-  "context": "Lớn lên, Bộ Lĩnh cùng con trưởng là Liễn sang nương nhờ sứ quân Trần Minh Công (Trần Lãm) ở Bố Hải Khẩu. Minh Công thấy ông khí độ khác thường, giao cho cầm quân. Toán giặc biển chặn đường trong trận là hư cấu.",
-  "seed": 2203,
+  "title": "Thoát Vòng Vây Người Chú",
+  "context": "Người chú của Bộ Lĩnh giận cháu cầm đầu bọn trẻ, đem người đuổi đánh. Toàn thư chép cậu chạy tới cầu Đàm Gia thì cầu gãy, người chú định đâm thì thấy hai con rồng vàng che, sợ mà lui. Chuyện rồng vàng là truyền thuyết; game chỉ giữ chuyện cầu gãy.",
+  "seed": 2202,
   "map": {
     "legend": {
-      "d": "dike",
-      "B": "ferry",
+      "b": "bridge",
+      "c": "cave",
+      "C": "cave-sealed",
+      "x": "cliff",
       "f": "forest",
-      "F": "fort",
       "h": "hill",
-      "P": "palace",
+      "M": "mountain",
       ".": "plain",
       "l": "reeds",
       "r": "river",
@@ -23,213 +24,230 @@
       "v": "village"
     },
     "rows": [
-      "........wrrrrrrrrrrrrrrw........",
-      ".vv.....wrrrrrrrrrrrrrrw........",
-      ".v......wrrrrrrrrrrrrrrw..F..F..",
-      "........wrrrrrrrrrrrrrrw...PP...",
-      "..======ddddBddddddBdddd===PP...",
-      "..=.....wrrrrrrrrrrrrrrw..F..F..",
-      "..=.....wrrrrrrrrrrrrrrw........",
-      "..=.fff.wrrrrrrrrrrrrrrw........",
-      "..=.fff.wrrrrrrrrrrrrrrw.ffff.vv",
-      "..=.fff.wrrrrlllrrrrrrrw.ffff...",
-      "..=.....wrrrrlllrrrrrrrw.ffff...",
-      "hh=.....wrrrrlllrrrrrrrw........",
-      "hh=.....wrrrrrrrrrrrrrrw.....hhh",
-      "..=.....wrrrrrrrrrlllrrw.....hhh",
-      "..=.....wrrrrrrrrrlllrrw.....hhh",
-      "..v.....wrssrrrrrrrrrrrw........",
-      "...vv...wrssrrrrrrrrrrrwssss....",
-      "sssssssswrrrrrrrrrrrrrrwssss....",
-      "sssssssswrrrrrrrrrrrrrrwssss....",
-      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
-      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
-      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr"
+      "M......MM.........rr............",
+      "Mc.lll.MM.........rr........vvv.",
+      "M..lll====........rr.........v..",
+      ".......MM=ffff....rr............",
+      "xxCxxxxxx=ffff....rr..lll.......",
+      "xxCxxxxxx=ffff...srr..lll.......",
+      "xxCxxxxxx=ffff...srr..lll.......",
+      "xxCxxxxxx=.......srr............",
+      ".........=........rr............",
+      ".........=........rr............",
+      "..ffff...=........rr............",
+      "..ffff...=========bb============",
+      "..ffff............rr............",
+      "..................rr............",
+      "..........v.......rrs...........",
+      "....hhh...........rrs.....ffff..",
+      "....hhh...........rrs.....ffff..",
+      ".........llll.....rr......ffff..",
+      ".........llll.....rr..lll.......",
+      "ssss.....llll.....ww..lll.......",
+      "ssss..............ww............",
+      "ssss..............rr............"
     ]
   },
   "areas": {
-    "trai": {
-      "rect": [
-        26,
-        2,
-        29,
-        5
+    "bridge": {
+      "tiles": [
+        [
+          18,
+          11
+        ],
+        [
+          19,
+          11
+        ]
       ]
     },
-    "xom-chai": {
+    "hang": {
+      "tiles": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "hang-tay": {
+      "rect": [
+        0,
+        0,
+        8,
+        3
+      ]
+    },
+    "chua-hoang": {
+      "tiles": [
+        [
+          10,
+          14
+        ]
+      ]
+    },
+    "loi-sau": {
       "rect": [
         2,
-        15,
         4,
-        16
+        2,
+        7
       ]
     }
   },
-  "turnLimit": 14,
-  "startingSupply": 50,
+  "turnLimit": 12,
+  "startingSupply": 35,
   "startingMorale": 55,
   "player": [
     {
       "id": "dinh-bo-linh",
       "unitId": "dinh-bo-linh",
       "at": [
-        3,
-        4
-      ]
-    },
-    {
-      "id": "dinh-lien",
-      "unitId": "dinh-lien",
-      "at": [
-        3,
-        5
-      ]
+        24,
+        11
+      ],
+      "weaponId": "gay-tre"
     },
     {
       "id": "nguyen-bac",
       "unitId": "nguyen-bac",
       "at": [
-        3,
-        3
+        25,
+        11
       ]
     },
     {
       "id": "dinh-dien",
       "unitId": "dinh-dien",
       "at": [
-        2,
-        4
-      ]
-    },
-    {
-      "id": "dan-1",
-      "unitId": "dan-binh",
-      "at": [
-        1,
-        5
-      ]
-    },
-    {
-      "id": "dan-2",
-      "unitId": "dan-binh",
-      "at": [
-        1,
-        3
-      ],
-      "weaponId": "cung-go"
-    },
-    {
-      "id": "tran-lam",
-      "unitId": "tran-lam",
-      "at": [
-        27,
-        3
-      ]
-    }
-  ],
-  "enemies": [
-    {
-      "id": "thuyen-1",
-      "unitId": "thuyen-giac",
-      "at": [
-        10,
-        2
-      ],
-      "behavior": "charge"
-    },
-    {
-      "id": "thuyen-2",
-      "unitId": "thuyen-giac",
-      "at": [
-        16,
-        6
-      ],
-      "behavior": "charge"
-    },
-    {
-      "id": "thuyen-3",
-      "unitId": "thuyen-giac",
-      "at": [
-        13,
-        7
-      ],
-      "behavior": "in-range"
-    },
-    {
-      "id": "trum-giac",
-      "unitId": "trum-giac",
-      "at": [
-        17,
-        17
-      ],
-      "behavior": "hold",
-      "isBoss": true
-    },
-    {
-      "id": "giac-1",
-      "unitId": "giac-bien",
-      "at": [
         24,
-        2
-      ],
-      "behavior": "charge"
+        10
+      ]
     },
     {
-      "id": "giac-2",
-      "unitId": "giac-bien",
+      "id": "tre-1",
+      "unitId": "tre-chan-trau",
       "at": [
-        24,
-        7
+        23,
+        10
       ],
-      "behavior": "charge"
+      "tag": "tre"
     },
     {
-      "id": "giac-3",
-      "unitId": "giac-bien",
+      "id": "tre-2",
+      "unitId": "tre-chan-trau",
+      "at": [
+        23,
+        12
+      ],
+      "tag": "tre"
+    },
+    {
+      "id": "tre-3",
+      "unitId": "tre-chan-trau",
       "at": [
         25,
         12
       ],
+      "tag": "tre"
+    }
+  ],
+  "enemies": [
+    {
+      "id": "nguoi-chu",
+      "unitId": "nguoi-chu-sach-bong",
+      "at": [
+        30,
+        3
+      ],
+      "behavior": "hold",
+      "isBoss": true,
+      "onZeroHp": "retreat"
+    },
+    {
+      "id": "bong-1",
+      "unitId": "trai-trang-sach-bong",
+      "at": [
+        28,
+        9
+      ],
       "behavior": "charge"
     },
     {
-      "id": "thuyen-6",
-      "unitId": "thuyen-giac",
+      "id": "bong-2",
+      "unitId": "trai-trang-sach-bong",
       "at": [
-        20,
-        10
+        29,
+        12
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "bong-3",
+      "unitId": "trai-trang-sach-bong",
+      "at": [
+        28,
+        14
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "bong-cung",
+      "unitId": "cung-sach-bong",
+      "at": [
+        30,
+        7
       ],
       "behavior": "in-range"
     },
     {
-      "id": "giac-4",
-      "unitId": "giac-bien",
+      "id": "chan-1",
+      "unitId": "trai-trang-sach-bong",
       "at": [
-        6,
-        12
+        5,
+        1
       ],
-      "behavior": "charge"
+      "behavior": "guard-area",
+      "guardArea": "hang-tay"
+    },
+    {
+      "id": "chan-2",
+      "unitId": "cung-sach-bong",
+      "at": [
+        4,
+        3
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "chan-3",
+      "unitId": "trai-trang-sach-bong",
+      "at": [
+        7,
+        3
+      ],
+      "behavior": "guard-area",
+      "guardArea": "hang-tay"
     }
   ],
   "reinforcements": [
     {
-      "turn": 4,
+      "turn": 2,
       "units": [
         {
-          "id": "thuyen-4",
-          "unitId": "thuyen-giac",
+          "id": "bong-4",
+          "unitId": "trai-trang-sach-bong",
           "at": [
-            15,
-            0
+            31,
+            9
           ],
           "behavior": "charge"
         },
         {
-          "id": "thuyen-5",
-          "unitId": "thuyen-giac",
+          "id": "bong-5",
+          "unitId": "trai-trang-sach-bong",
           "at": [
-            12,
-            20
+            31,
+            14
           ],
           "behavior": "charge"
         }
@@ -238,93 +256,122 @@
   ],
   "events": [
     {
-      "id": "lam-ra",
+      "id": "chu-xuat",
       "trigger": {
-        "turn": 3
+        "turn": 3,
+        "phase": "enemy"
       },
       "effects": [
         {
-          "type": "scene",
-          "id": "p2-ch03-t3"
+          "type": "notice",
+          "text": "Người chú cầm giáo đích thân đuổi theo."
         },
         {
-          "type": "notice",
-          "text": "Trần Minh Công mở trại, cho người ra đón."
+          "type": "set-behavior",
+          "units": [
+            "nguoi-chu"
+          ],
+          "behavior": "charge"
         }
       ]
     },
     {
-      "id": "do-ngang",
+      "id": "cau-gay",
       "trigger": {
-        "reached": "xom-chai"
+        "turn": 4
       },
       "effects": [
         {
           "type": "scene",
-          "id": "p2-ch03-do-ngang"
+          "id": "p2-ch03-t4"
         },
         {
-          "type": "spawn",
-          "faction": "player",
-          "units": [
-            {
-              "id": "do-ngang",
-              "unitId": "do-ngang-bo-hai",
-              "at": [
-                8,
-                16
-              ]
-            }
-          ]
+          "type": "set-tiles",
+          "area": "bridge",
+          "terrain": "shallow-water"
+        },
+        {
+          "type": "notice",
+          "text": "Cầu tre ở Đàm Gia gãy. Muốn qua sông phải lội chỗ nước nông phía nam."
+        }
+      ]
+    },
+    {
+      "id": "chua-hoang",
+      "trigger": {
+        "reached": "chua-hoang"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "loi-sau",
+          "terrain": "cave"
+        },
+        {
+          "type": "scene",
+          "id": "p2-ch03-chua-hoang"
         }
       ]
     }
   ],
   "items": [
     {
-      "id": "ruong-hiem",
-      "tag": "ruong",
-      "name": "Rương của giặc biển",
+      "id": "guom",
+      "tag": "guom",
+      "name": "Thanh Gươm Gia Truyền (hư cấu)",
       "at": [
-        31,
-        13
+        2,
+        20
+      ]
+    },
+    {
+      "id": "luong",
+      "tag": "luong",
+      "name": "Gói lương giấu trong lau",
+      "at": [
+        4,
+        2
       ],
-      "loot": {
-        "weapon": "giao-ky"
-      }
+      "supply": 6
     }
   ],
   "objectives": {
     "primary": {
       "id": "main",
-      "text": "Đưa Đinh Liễn tới trại Trần Minh Công bên kia sông",
+      "text": "Đưa Đinh Bộ Lĩnh tới hang phía tây bắc",
       "condition": {
         "type": "reach-tile",
-        "unitId": "dinh-lien",
-        "area": "trai"
+        "unitId": "dinh-bo-linh",
+        "area": "hang"
       }
     },
     "secondary": [
       {
-        "id": "trum",
-        "text": "Đánh chìm thuyền trùm giặc biển",
+        "id": "guom",
+        "text": "Nhặt Thanh Gươm Gia Truyền ở bãi phía tây nam",
         "condition": {
-          "type": "defeat-unit",
-          "unitId": "trum-giac"
+          "type": "collect",
+          "itemTag": "guom",
+          "count": 1
         },
         "reward": {
-          "materials": 2
+          "weapons": [
+            "kiem-sat"
+          ]
         }
       }
     ],
     "character": [
       {
-        "id": "minh-cong",
-        "text": "Đinh Bộ Lĩnh và Trần Minh Công đứng kề nhau",
+        "id": "dien",
+        "text": "Đinh Điền hạ ít nhất 2 trai tráng",
         "condition": {
-          "type": "adjacent",
-          "a": "dinh-bo-linh",
-          "b": "tran-lam"
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "dinh-dien"
+          ],
+          "value": 2
         },
         "reward": {
           "materials": 1
@@ -333,41 +380,41 @@
     ],
     "mastery": [
       {
-        "id": "ven-toan",
-        "text": "Không đơn vị nào gục, xong trong 9 lượt",
+        "id": "tre",
+        "text": "Không trẻ chăn trâu nào gục, xong trong 8 lượt",
         "condition": {
           "type": "all",
           "of": [
             {
-              "type": "no-unit-lost"
+              "type": "counter-at-most",
+              "counter": "down:tre",
+              "value": 0
             },
             {
               "type": "turns-at-most",
-              "value": 9
+              "value": 8
             }
           ]
         },
         "reward": {
-          "items": {
-            "binh-phu": 1
-          }
+          "weapons": [
+            "cung-go"
+          ]
         }
       }
     ]
   },
   "hints": [
-    "Lối qua sông chính là con đê; thuyền giặc đánh vào người đi trên đê.",
-    "Xóm chài phía tây nam có đò ngang: đò chở được một người, đi xa hơn nhưng chậm lại khi có người.",
-    "Trần Minh Công là khách: ông không theo đội sang chương sau Ch.4."
+    "Lượt 4 cầu tre Đàm Gia gãy: qua sông trước đó, hoặc lội chỗ cạn ở phía nam.",
+    "Người chú ra đuổi từ lượt 3. Đánh ông về 0 HP thì ông bỏ về, không cần thắng ông.",
+    "Người nhà sách Bông chặn sẵn trước cửa hang. Ông sư ở ngôi chùa hoang phía nam biết lối khác vào hang."
   ],
   "rewards": {
     "materials": 1
   },
   "deployment": {
     "forced": [
-      "dinh-bo-linh",
-      "dinh-lien",
-      "tran-lam"
+      "dinh-bo-linh"
     ]
   },
   "dialogues": {
@@ -376,14 +423,14 @@
   },
   "finds": [
     {
-      "id": "xom-chai",
+      "id": "chua-hoang",
       "at": [
-        3,
-        16
+        10,
+        14
       ],
-      "name": "Xóm chài",
+      "name": "Chùa hoang",
       "loot": {
-        "item": "luong-kho"
+        "item": "thuoc-tri-thuong"
       }
     }
   ]

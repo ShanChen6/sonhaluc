@@ -227,7 +227,7 @@ describe("kỹ năng riêng Phần I", () => {
   });
 
   it("Đối thoại: chỉ cặp chương khai báo, phải đứng kề; mục tiêu và quân cùng thẻ theo về phe ta", () => {
-    const setup: BattleSetup = { ...open, talks: [{ by: "nq", target: "chief", tag: "ban", scene: "p1-ch04-tu-truong" }] };
+    const setup: BattleSetup = { ...open, talks: [{ by: "nq", target: "chief", tag: "ban", scene: "p1-ch05-tu-truong" }] };
     const units: Units = [
       mkUnit("nq", "player", [0, 0]),
       mkUnit("other", "player", [4, 0]),
@@ -239,7 +239,7 @@ describe("kỹ năng riêng Phần I", () => {
     assert.throws(() => applyCommand(setup, s0, { type: "act", unitId: "other", to: [4, 0], action: { kind: "skill", skill: "talk", targetId: "chief" } }), /không có gì để nói/);
     assert.throws(() => applyCommand(setup, s0, { type: "act", unitId: "nq", to: [0, 1], action: { kind: "skill", skill: "talk", targetId: "chief" } }), /đứng kề/);
     const r = applyCommand(setup, s0, { type: "act", unitId: "nq", to: [0, 0], action: { kind: "skill", skill: "talk", targetId: "chief" } });
-    assert.ok(r.events.some((e) => e.type === "scene" && e.id === "p1-ch04-tu-truong"));
+    assert.ok(r.events.some((e) => e.type === "scene" && e.id === "p1-ch05-tu-truong"));
     assert.equal(unitById(r.state, "chief").faction, "player");
     assert.equal(unitById(r.state, "guard").faction, "player");
     assert.equal(unitById(r.state, "foe").faction, "enemy");

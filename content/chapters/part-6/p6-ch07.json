@@ -3,367 +3,546 @@
   "part": 6,
   "stage": 2,
   "number": 7,
-  "title": "Khí Phách Trần Bình Trọng (1285)",
-  "context": "Năm 1285 Bảo Nghĩa Vương Trần Bình Trọng đánh nhau với giặc ở bãi Đà Mạc, bị bắt; giặc hỏi có muốn làm vương đất Bắc không, ông thét: \"Ta thà làm ma nước Nam chứ không thèm làm vương đất Bắc\", rồi bị giết (Toàn thư). Trận giữ bãi 8 lượt, lũy tre và việc câu giờ cho hai vua là cách game dựng trận.",
-  "seed": 6107,
+  "title": "Thoát Vòng Vây Vạn Kiếp (1285)",
+  "context": "Cuối năm 1284 quân Nguyên của Thoát Hoan phá các ải, quân ta lui về Vạn Kiếp; Yết Kiêu giữ thuyền ở Bãi Tân chờ Hưng Đạo Vương. Đầu năm 1285 thế giặc bức bách, hai vua ngầm đi thuyền nhỏ đến Tam Trĩ, sai người đưa thuyền ngự ra Ngọc Sơn để đánh lừa giặc (Toàn thư). Trận trong sương, cá mập ở cửa sông và thuyền chỉ huy là chi tiết của game; GDD ghi \"50 vạn quân\" theo lời phao của giặc.",
+  "seed": 6106,
   "map": {
     "legend": {
-      "R": "river",
-      "w": "shallow-water",
-      "s": "swamp",
       ".": "plain",
-      "#": "rampart",
       "h": "hill",
       "f": "forest",
-      "v": "village",
-      "K": "fort"
+      "r": "reeds",
+      "R": "river"
     },
     "rows": [
-      "RRRRRRRRRRRRRRRRRRRRRR",
-      "RRRRRRRRRRRRRRRRRRRRRR",
-      "wwwwwwwwwwwwwwwwwwwwww",
-      "ss..s..ss...ss..s..sss",
-      "..##....##....##....s.",
-      "s....h.......h.......s",
-      "..s....f..v.....f..s..",
-      "ss..#####...#####...ss",
-      "...s......K.......s...",
-      "ff.....s.....s.....fff"
+      "ff..h...f.....ff..rRRR",
+      "f.....r.....rrRRRRRRRR",
+      "..rr......rRRRRR.f.hhh",
+      "RRRRRRRRRRRRRR..f...h.",
+      "RRRRRRRRRRRRRR.h..f...",
+      "RRRRRRRRRRRRRR..f..h..",
+      "RRRRRRRRRRRRRRR..h..f.",
+      "..rr....f...RRRRRR..ff",
+      "f......h..rr...RRRRRRR",
+      "ff..h.......f..rrRRRRR"
     ]
   },
-  "areas": {},
-  "turnLimit": 8,
-  "startingSupply": 50,
-  "startingMorale": 60,
+  "areas": {
+    "tam-tri": {
+      "rect": [
+        19,
+        8,
+        21,
+        9
+      ]
+    },
+    "ngoc-son": {
+      "rect": [
+        19,
+        0,
+        21,
+        1
+      ]
+    },
+    "luong-sau": {
+      "tiles": [
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          9,
+          6
+        ]
+      ]
+    },
+    "cua-song": {
+      "tiles": [
+        [
+          15,
+          7
+        ],
+        [
+          16,
+          7
+        ],
+        [
+          17,
+          7
+        ],
+        [
+          18,
+          7
+        ],
+        [
+          19,
+          7
+        ],
+        [
+          20,
+          7
+        ],
+        [
+          15,
+          8
+        ],
+        [
+          16,
+          8
+        ],
+        [
+          17,
+          8
+        ],
+        [
+          18,
+          8
+        ],
+        [
+          19,
+          8
+        ],
+        [
+          20,
+          8
+        ],
+        [
+          15,
+          9
+        ],
+        [
+          16,
+          9
+        ],
+        [
+          17,
+          9
+        ],
+        [
+          18,
+          9
+        ],
+        [
+          19,
+          9
+        ],
+        [
+          20,
+          9
+        ]
+      ]
+    }
+  },
+  "turnLimit": 12,
+  "startingSupply": 60,
+  "startingMorale": 55,
   "player": [
     {
-      "id": "tran-binh-trong",
-      "unitId": "tran-binh-trong",
+      "id": "thuyen-hai-vua",
+      "unitId": "thuyen-hai-vua",
       "at": [
-        10,
-        8
-      ]
-    },
-    {
-      "id": "cq-1",
-      "unitId": "cam-quan-tran",
-      "at": [
-        9,
-        6
-      ]
-    },
-    {
-      "id": "cq-2",
-      "unitId": "cam-quan-tran",
-      "at": [
-        11,
-        6
-      ]
-    },
-    {
-      "id": "cq-3",
-      "unitId": "cam-quan-tran",
-      "at": [
-        5,
+        1,
         5
       ]
     },
     {
-      "id": "cq-4",
-      "unitId": "cam-quan-tran",
+      "id": "thuyen-ngu",
+      "unitId": "thuyen-ngu-gia",
       "at": [
-        13,
-        5
+        1,
+        3
       ]
     },
     {
-      "id": "cung-1",
-      "unitId": "cung-thu-tran",
-      "at": [
-        8,
-        4
-      ]
-    },
-    {
-      "id": "cung-2",
-      "unitId": "cung-thu-tran",
-      "at": [
-        14,
-        4
-      ]
-    },
-    {
-      "id": "dan-1",
-      "unitId": "dan-binh-tran",
+      "id": "yet-kieu",
+      "unitId": "yet-kieu",
       "at": [
         3,
         4
       ]
     },
     {
-      "id": "dan-2",
-      "unitId": "dan-binh-tran",
+      "id": "tran-hung-dao",
+      "unitId": "tran-hung-dao",
       "at": [
-        16,
+        2,
+        8
+      ]
+    },
+    {
+      "id": "da-tuong",
+      "unitId": "da-tuong",
+      "at": [
+        3,
+        1
+      ]
+    },
+    {
+      "id": "thuy-1",
+      "unitId": "thuy-quan-tran",
+      "at": [
+        2,
+        6
+      ]
+    },
+    {
+      "id": "thuy-2",
+      "unitId": "thuy-quan-tran",
+      "at": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "tien-1",
+      "unitId": "thuyen-cung-tran",
+      "at": [
+        0,
         4
+      ]
+    },
+    {
+      "id": "cq-1",
+      "unitId": "cam-quan-tran",
+      "at": [
+        1,
+        7
       ]
     }
   ],
   "enemies": [
     {
+      "id": "ch-1",
+      "unitId": "thuyen-chi-huy-nguyen",
+      "at": [
+        12,
+        4
+      ],
+      "behavior": "hold",
+      "tag": "chi-huy"
+    },
+    {
+      "id": "ch-2",
+      "unitId": "thuyen-chi-huy-nguyen",
+      "at": [
+        15,
+        1
+      ],
+      "behavior": "hold",
+      "tag": "chi-huy"
+    },
+    {
+      "id": "ch-3",
+      "unitId": "thuyen-chi-huy-nguyen",
+      "at": [
+        14,
+        7
+      ],
+      "behavior": "hold",
+      "tag": "chi-huy"
+    },
+    {
       "id": "tn-1",
       "unitId": "thuyen-nguyen",
       "at": [
-        5,
-        1
+        9,
+        3
       ],
-      "behavior": "charge",
-      "tag": "nguyen"
+      "behavior": "charge"
     },
     {
       "id": "tn-2",
       "unitId": "thuyen-nguyen",
       "at": [
-        11,
-        1
+        10,
+        6
       ],
-      "behavior": "charge",
-      "tag": "nguyen"
+      "behavior": "charge"
     },
     {
       "id": "tn-3",
       "unitId": "thuyen-nguyen",
       "at": [
-        17,
+        13,
+        2
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "tn-4",
+      "unitId": "thuyen-nguyen",
+      "at": [
+        16,
+        8
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "lt-1",
+      "unitId": "lau-thuyen-nguyen",
+      "at": [
+        18,
         1
       ],
-      "behavior": "charge",
-      "tag": "nguyen"
+      "behavior": "hold"
     },
     {
-      "id": "ln-1",
-      "unitId": "linh-nguyen",
+      "id": "lt-2",
+      "unitId": "lau-thuyen-nguyen",
       "at": [
-        2,
-        2
+        18,
+        8
       ],
-      "behavior": "charge",
-      "tag": "nguyen"
-    },
-    {
-      "id": "ln-2",
-      "unitId": "linh-nguyen",
-      "at": [
-        9,
-        2
-      ],
-      "behavior": "charge",
-      "tag": "nguyen"
-    },
-    {
-      "id": "ln-3",
-      "unitId": "linh-nguyen",
-      "at": [
-        19,
-        2
-      ],
-      "behavior": "charge",
-      "tag": "nguyen"
-    },
-    {
-      "id": "cn-1",
-      "unitId": "cung-nguyen",
-      "at": [
-        12,
-        2
-      ],
-      "behavior": "in-range",
-      "tag": "nguyen"
+      "behavior": "hold"
     },
     {
       "id": "kb-1",
       "unitId": "ky-nguyen",
       "at": [
-        21,
-        5
+        9,
+        0
       ],
-      "behavior": "charge",
-      "tag": "nguyen"
+      "behavior": "charge"
+    },
+    {
+      "id": "kb-2",
+      "unitId": "ky-nguyen",
+      "at": [
+        8,
+        9
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "cn-1",
+      "unitId": "cung-nguyen",
+      "at": [
+        16,
+        4
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "cn-2",
+      "unitId": "cung-nguyen",
+      "at": [
+        11,
+        8
+      ],
+      "behavior": "in-range"
     }
   ],
   "reinforcements": [
     {
-      "turn": 2,
+      "turn": 4,
       "units": [
         {
-          "id": "ln-4",
-          "unitId": "linh-nguyen",
+          "id": "tn-5",
+          "unitId": "thuyen-nguyen",
           "at": [
             0,
-            2
+            3
           ],
-          "behavior": "charge",
-          "tag": "nguyen"
+          "behavior": "charge"
         },
         {
-          "id": "ln-5",
-          "unitId": "linh-nguyen",
+          "id": "tn-6",
+          "unitId": "thuyen-nguyen",
           "at": [
-            21,
-            2
+            0,
+            6
           ],
-          "behavior": "charge",
-          "tag": "nguyen"
-        },
-        {
-          "id": "cn-2",
-          "unitId": "cung-nguyen",
-          "at": [
-            6,
-            2
-          ],
-          "behavior": "in-range",
-          "tag": "nguyen"
+          "behavior": "charge"
         }
       ]
     },
     {
-      "turn": 4,
+      "turn": 7,
       "units": [
-        {
-          "id": "kb-2",
-          "unitId": "ky-nguyen",
-          "at": [
-            21,
-            8
-          ],
-          "behavior": "charge",
-          "tag": "nguyen"
-        },
         {
           "id": "kb-3",
           "unitId": "ky-nguyen",
           "at": [
             0,
-            8
+            0
           ],
-          "behavior": "charge",
-          "tag": "nguyen"
-        },
-        {
-          "id": "pho-1",
-          "unitId": "pho-tuong-nguyen",
-          "at": [
-            10,
-            2
-          ],
-          "behavior": "charge",
-          "tag": "nguyen"
-        },
-        {
-          "id": "ln-6",
-          "unitId": "linh-nguyen",
-          "at": [
-            15,
-            2
-          ],
-          "behavior": "charge",
-          "tag": "nguyen"
-        }
-      ]
-    },
-    {
-      "turn": 6,
-      "units": [
-        {
-          "id": "ln-7",
-          "unitId": "linh-nguyen",
-          "at": [
-            3,
-            2
-          ],
-          "behavior": "charge",
-          "tag": "nguyen"
-        },
-        {
-          "id": "ln-8",
-          "unitId": "linh-nguyen",
-          "at": [
-            18,
-            2
-          ],
-          "behavior": "charge",
-          "tag": "nguyen"
-        },
-        {
-          "id": "cn-3",
-          "unitId": "cung-nguyen",
-          "at": [
-            13,
-            2
-          ],
-          "behavior": "in-range",
-          "tag": "nguyen"
+          "behavior": "charge"
         },
         {
           "id": "kb-4",
           "unitId": "ky-nguyen",
           "at": [
-            21,
-            6
+            0,
+            9
           ],
-          "behavior": "charge",
-          "tag": "nguyen"
+          "behavior": "charge"
+        },
+        {
+          "id": "tn-7",
+          "unitId": "thuyen-nguyen",
+          "at": [
+            21,
+            1
+          ],
+          "behavior": "charge"
         }
       ]
     }
   ],
   "events": [
     {
-      "id": "muoi",
+      "id": "nghi-binh",
       "trigger": {
-        "counter": "down:nguyen",
-        "atLeast": 10
+        "reached": "ngoc-son",
+        "unitId": "thuyen-ngu"
       },
       "effects": [
         {
           "type": "notice",
-          "text": "Đã hạ mười toán giặc. Bãi Đà Mạc vẫn chưa vỡ."
+          "text": "Thuyền ngự đã ra tới Ngọc Sơn. Giặc tưởng hai vua đi đường ấy."
+        },
+        {
+          "type": "counter",
+          "name": "nghi-binh",
+          "add": 1
         }
       ]
     },
     {
-      "id": "cuoi",
+      "id": "thoat",
       "trigger": {
-        "turn": 8,
-        "phase": "player"
+        "reached": "tam-tri",
+        "unitId": "thuyen-hai-vua"
       },
       "effects": [
         {
           "type": "scene",
-          "id": "p6-ch07-cuoi"
+          "id": "p6-ch07-tam-tri"
+        }
+      ]
+    },
+    {
+      "id": "truy",
+      "trigger": {
+        "turn": 4,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Thuyền Nguyên từ Vạn Kiếp đuổi theo sau lưng."
         }
       ]
     }
   ],
+  "vision": 3,
   "items": [],
   "objectives": {
     "primary": {
       "id": "main",
-      "text": "Giữ bãi Đà Mạc hết lượt 8",
+      "text": "Đưa thuyền nhỏ của hai vua tới Tam Trĩ (góc đông nam)",
       "condition": {
-        "type": "turn-reached",
-        "value": 9
+        "type": "reach-tile",
+        "unitId": "thuyen-hai-vua",
+        "area": "tam-tri"
       }
     },
     "secondary": [
       {
-        "id": "muoi",
-        "text": "Hạ ít nhất 10 đơn vị địch",
+        "id": "chi-huy",
+        "text": "Đánh chìm 3 thuyền chỉ huy của giặc",
         "condition": {
           "type": "counter-at-least",
-          "counter": "down:nguyen",
-          "value": 10
+          "counter": "down:chi-huy",
+          "value": 3
         },
         "reward": {
           "materials": 2
@@ -372,15 +551,12 @@
     ],
     "character": [
       {
-        "id": "trong",
-        "text": "Trần Bình Trọng hạ ít nhất 3 địch",
+        "id": "nghi-binh",
+        "text": "Thuyền ngự đi nghi binh ra tới Ngọc Sơn (góc đông bắc)",
         "condition": {
-          "type": "feat-at-least",
-          "feat": "kill",
-          "units": [
-            "tran-binh-trong"
-          ],
-          "value": 3
+          "type": "counter-at-least",
+          "counter": "nghi-binh",
+          "value": 1
         },
         "reward": {
           "materials": 1
@@ -389,33 +565,74 @@
     ],
     "mastery": [
       {
-        "id": "ven-toan",
-        "text": "Không đơn vị nào gục",
+        "id": "kieu",
+        "text": "Yết Kiêu đánh chìm ít nhất 2 thuyền, không ai gục",
         "condition": {
-          "type": "no-unit-lost"
+          "type": "all",
+          "of": [
+            {
+              "type": "feat-at-least",
+              "feat": "kill",
+              "units": [
+                "yet-kieu"
+              ],
+              "value": 2
+            },
+            {
+              "type": "no-unit-lost"
+            }
+          ]
         },
         "reward": {
           "items": {
-            "binh-phu": 1
+            "an-trien": 1
           }
         }
       }
     ]
   },
   "hints": [
-    "Giặc đổ bộ từ sông phía bắc rồi tràn qua bãi lầy; hai hàng lũy tre giúp quân ta giữ chỗ.",
-    "Trần Bình Trọng gục trước lượt 8 là thua. Chương này kết đúng như sử chép."
+    "Sương mù: chỉ thấy địch trong 3 ô. Thuyền nhỏ của hai vua đi nhánh sông phía nam ra Tam Trĩ; thuyền ngự đi nhánh phía bắc ra Ngọc Sơn để nghi binh.",
+    "Yết Kiêu đi được cả dưới nước và đánh thuyền rất mạnh. Thuyền hai vua gục là thua.",
+    "Cá mập theo con nước vào lạch sâu và cửa sông Tam Trĩ: chúng gặm được thuyền nhẹ, chỉ đánh ai vào vùng nước của chúng."
   ],
   "rewards": {
     "materials": 2
   },
   "deployment": {
     "forced": [
-      "tran-binh-trong"
+      "thuyen-hai-vua",
+      "thuyen-ngu",
+      "yet-kieu",
+      "tran-hung-dao"
     ]
   },
   "dialogues": {
     "pre": "p6-ch07-pre",
     "post": "p6-ch07-post"
-  }
+  },
+  "wild": [
+    {
+      "id": "map-1",
+      "unitId": "ca-map",
+      "at": [
+        6,
+        4
+      ],
+      "territory": "luong-sau",
+      "onZeroHp": "retreat",
+      "tag": "map"
+    },
+    {
+      "id": "map-2",
+      "unitId": "ca-map",
+      "at": [
+        18,
+        9
+      ],
+      "territory": "cua-song",
+      "onZeroHp": "retreat",
+      "tag": "map"
+    }
+  ]
 }

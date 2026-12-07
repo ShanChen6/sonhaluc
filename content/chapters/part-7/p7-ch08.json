@@ -3,415 +3,1085 @@
   "part": 7,
   "stage": 3,
   "number": 8,
-  "title": "Sóng Ngầm Tây Đô (1397)",
-  "context": "Tháng giêng năm 1397 Lê Quý Ly sai Đỗ Tỉnh xây thành ở động An Tôn, Thanh Hóa (Tây Đô), đến tháng 3 xong; có người can không nên dời đô, Quý Ly không nghe (Toàn thư). Cuộc đưa người ra khỏi Thanh Hóa trong đêm là hư cấu. Trần Nguyên Hãn là cháu Trần Quang Khải, về sau theo Lê Lợi; năm sinh chưa rõ, việc cậu đi cùng Trần Khát Chân là hư cấu.",
+  "title": "Đá Cho Thành Tây Đô (1397)",
+  "context": "Tháng giêng năm 1397, Hồ Quý Ly sai Thượng thư Đỗ Tỉnh xem đất, đo đạc động An Tôn ở Thanh Hóa, đắp thành đào hào, có ý dời kinh đô; tháng 3 công việc xong (Toàn thư). Việc Trần Khát Chân đem quân hộ dân phu lấy đá trong núi, hổ, gấu ở các mỏ đá là hư cấu của game.",
   "seed": 7108,
-  "map": {
-    "legend": {
-      ".": "plain",
-      "h": "hill",
-      "f": "forest",
-      "W": "citadel-wall",
-      "G": "gate",
-      "P": "palace"
-    },
-    "rows": [
-      "fff...f....WWWWWWWWWWW",
-      "ff..f...h..W.........W",
-      "f....f.....W..PPP....W",
-      "..f....f...G..PPP....W",
-      "....f......W.........W",
-      "ff.....h...W.........W",
-      "f...f......WWWWGWWWWWW",
-      "..f....f..............",
-      "f....f......f.....f...",
-      "ff..f....f.....f...ff."
-    ]
-  },
   "areas": {
-    "den-1": {
-      "rect": [
-        8,
-        2,
-        10,
-        4
+    "mo-tay": {
+      "tiles": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          9,
+          7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          9,
+          8
+        ]
       ]
     },
-    "den-2": {
-      "rect": [
-        4,
-        5,
-        6,
-        7
+    "mo-dong": {
+      "tiles": [
+        [
+          22,
+          2
+        ],
+        [
+          23,
+          2
+        ],
+        [
+          24,
+          2
+        ],
+        [
+          25,
+          2
+        ],
+        [
+          26,
+          2
+        ],
+        [
+          27,
+          2
+        ],
+        [
+          28,
+          2
+        ],
+        [
+          29,
+          2
+        ],
+        [
+          30,
+          2
+        ],
+        [
+          31,
+          2
+        ],
+        [
+          22,
+          3
+        ],
+        [
+          23,
+          3
+        ],
+        [
+          24,
+          3
+        ],
+        [
+          25,
+          3
+        ],
+        [
+          26,
+          3
+        ],
+        [
+          27,
+          3
+        ],
+        [
+          28,
+          3
+        ],
+        [
+          29,
+          3
+        ],
+        [
+          30,
+          3
+        ],
+        [
+          31,
+          3
+        ],
+        [
+          22,
+          4
+        ],
+        [
+          23,
+          4
+        ],
+        [
+          24,
+          4
+        ],
+        [
+          25,
+          4
+        ],
+        [
+          26,
+          4
+        ],
+        [
+          27,
+          4
+        ],
+        [
+          28,
+          4
+        ],
+        [
+          29,
+          4
+        ],
+        [
+          30,
+          4
+        ],
+        [
+          31,
+          4
+        ],
+        [
+          22,
+          5
+        ],
+        [
+          23,
+          5
+        ],
+        [
+          24,
+          5
+        ],
+        [
+          25,
+          5
+        ],
+        [
+          26,
+          5
+        ],
+        [
+          27,
+          5
+        ],
+        [
+          28,
+          5
+        ],
+        [
+          29,
+          5
+        ],
+        [
+          30,
+          5
+        ],
+        [
+          31,
+          5
+        ],
+        [
+          22,
+          6
+        ],
+        [
+          23,
+          6
+        ],
+        [
+          24,
+          6
+        ],
+        [
+          25,
+          6
+        ],
+        [
+          26,
+          6
+        ],
+        [
+          27,
+          6
+        ],
+        [
+          28,
+          6
+        ],
+        [
+          29,
+          6
+        ],
+        [
+          30,
+          6
+        ],
+        [
+          31,
+          6
+        ],
+        [
+          22,
+          7
+        ],
+        [
+          23,
+          7
+        ],
+        [
+          24,
+          7
+        ],
+        [
+          25,
+          7
+        ],
+        [
+          26,
+          7
+        ],
+        [
+          27,
+          7
+        ],
+        [
+          28,
+          7
+        ],
+        [
+          29,
+          7
+        ],
+        [
+          30,
+          7
+        ],
+        [
+          31,
+          7
+        ],
+        [
+          22,
+          8
+        ],
+        [
+          23,
+          8
+        ],
+        [
+          24,
+          8
+        ],
+        [
+          25,
+          8
+        ],
+        [
+          26,
+          8
+        ],
+        [
+          27,
+          8
+        ],
+        [
+          28,
+          8
+        ],
+        [
+          29,
+          8
+        ],
+        [
+          30,
+          8
+        ],
+        [
+          31,
+          8
+        ]
       ]
     },
-    "den-3": {
-      "rect": [
-        11,
-        8,
-        13,
-        9
-      ]
-    },
-    "den-4": {
-      "rect": [
-        2,
-        0,
-        4,
-        2
-      ]
-    },
-    "den-5": {
-      "rect": [
-        18,
-        7,
-        20,
-        9
-      ]
-    },
-    "thoat": {
-      "rect": [
-        0,
-        7,
-        1,
-        9
+    "mo-nam": {
+      "tiles": [
+        [
+          8,
+          15
+        ],
+        [
+          9,
+          15
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          12,
+          15
+        ],
+        [
+          13,
+          15
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          16,
+          15
+        ],
+        [
+          17,
+          15
+        ],
+        [
+          18,
+          15
+        ],
+        [
+          19,
+          15
+        ],
+        [
+          20,
+          15
+        ],
+        [
+          21,
+          15
+        ],
+        [
+          22,
+          15
+        ],
+        [
+          23,
+          15
+        ],
+        [
+          24,
+          15
+        ],
+        [
+          8,
+          16
+        ],
+        [
+          9,
+          16
+        ],
+        [
+          10,
+          16
+        ],
+        [
+          11,
+          16
+        ],
+        [
+          12,
+          16
+        ],
+        [
+          13,
+          16
+        ],
+        [
+          14,
+          16
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          17,
+          16
+        ],
+        [
+          18,
+          16
+        ],
+        [
+          19,
+          16
+        ],
+        [
+          20,
+          16
+        ],
+        [
+          21,
+          16
+        ],
+        [
+          22,
+          16
+        ],
+        [
+          23,
+          16
+        ],
+        [
+          24,
+          16
+        ],
+        [
+          8,
+          17
+        ],
+        [
+          9,
+          17
+        ],
+        [
+          10,
+          17
+        ],
+        [
+          11,
+          17
+        ],
+        [
+          12,
+          17
+        ],
+        [
+          13,
+          17
+        ],
+        [
+          14,
+          17
+        ],
+        [
+          15,
+          17
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          18,
+          17
+        ],
+        [
+          19,
+          17
+        ],
+        [
+          20,
+          17
+        ],
+        [
+          21,
+          17
+        ],
+        [
+          22,
+          17
+        ],
+        [
+          23,
+          17
+        ],
+        [
+          24,
+          17
+        ],
+        [
+          8,
+          18
+        ],
+        [
+          9,
+          18
+        ],
+        [
+          10,
+          18
+        ],
+        [
+          11,
+          18
+        ],
+        [
+          12,
+          18
+        ],
+        [
+          13,
+          18
+        ],
+        [
+          14,
+          18
+        ],
+        [
+          15,
+          18
+        ],
+        [
+          16,
+          18
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          19,
+          18
+        ],
+        [
+          20,
+          18
+        ],
+        [
+          21,
+          18
+        ],
+        [
+          22,
+          18
+        ],
+        [
+          23,
+          18
+        ],
+        [
+          24,
+          18
+        ],
+        [
+          8,
+          19
+        ],
+        [
+          9,
+          19
+        ],
+        [
+          10,
+          19
+        ],
+        [
+          11,
+          19
+        ],
+        [
+          12,
+          19
+        ],
+        [
+          13,
+          19
+        ],
+        [
+          14,
+          19
+        ],
+        [
+          15,
+          19
+        ],
+        [
+          16,
+          19
+        ],
+        [
+          17,
+          19
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          19,
+          19
+        ],
+        [
+          20,
+          19
+        ],
+        [
+          21,
+          19
+        ],
+        [
+          22,
+          19
+        ],
+        [
+          23,
+          19
+        ],
+        [
+          24,
+          19
+        ]
       ]
     }
   },
-  "turnLimit": 10,
-  "startingSupply": 45,
-  "startingMorale": 55,
+  "turnLimit": 12,
+  "startingSupply": 60,
+  "startingMorale": 50,
+  "map": {
+    "rows": [
+      "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM",
+      "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM",
+      ".MMMMMMMM...........vv.MMMMMMMMM",
+      ".MM....MM...........vv.MM.....MM",
+      ".MM....MM..............MM.....MM",
+      ".MM....MM..............MM.....MM",
+      ".MMMMMcMM..............MMMcMMMMM",
+      ".MMMMMcMM......=.......MMMcMMMMM",
+      "............RRRgRRRR............",
+      ".......fff..R......R............",
+      "rrrrr..fff..R.PPPP.R.......sssss",
+      "rrrrr=======g.PPPP.g=======sssss",
+      "rrrrr.......R.PPPP.R.......sssss",
+      "rrrrr.......R......R.......sssss",
+      ".........L..RRRgRRRR............",
+      "...............=.....fff........",
+      "........MMMMMMMMcMMMMMMMM.......",
+      "........MMM...........MMM.......",
+      "........MMM...........MMM.......",
+      "........MMMMMMMMMMMMMMMMM.......",
+      "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM",
+      "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM"
+    ],
+    "legend": {
+      "c": "cave",
+      "f": "forest",
+      "g": "gate",
+      "M": "mountain",
+      "P": "palace",
+      ".": "plain",
+      "R": "rampart",
+      "r": "river",
+      "=": "road",
+      "L": "smithy",
+      "s": "swamp",
+      "v": "village"
+    }
+  },
   "player": [
-    {
-      "id": "tran-nguyen-han",
-      "unitId": "tran-nguyen-han-p7",
-      "at": [
-        18,
-        4
-      ]
-    },
     {
       "id": "tran-khat-chan",
       "unitId": "tran-khat-chan",
       "at": [
-        17,
-        4
-      ]
-    },
-    {
-      "id": "luong-nguyen-buu",
-      "unitId": "luong-nguyen-buu",
-      "at": [
-        18,
-        5
+        15,
+        10
       ]
     },
     {
       "id": "pham-to-thu",
       "unitId": "pham-to-thu",
       "at": [
-        19,
-        4
+        14,
+        9
       ]
     },
     {
       "id": "pham-nguu-tat",
       "unitId": "pham-nguu-tat",
       "at": [
-        17,
-        5
-      ]
-    }
-  ],
-  "enemies": [
-    {
-      "id": "tuan-1",
-      "unitId": "linh-tuan-phong",
-      "at": [
-        9,
-        3
-      ],
-      "behavior": "hold",
-      "tag": "tuan"
-    },
-    {
-      "id": "tuan-2",
-      "unitId": "linh-tuan-phong",
-      "at": [
-        5,
-        6
-      ],
-      "behavior": "hold",
-      "tag": "tuan"
-    },
-    {
-      "id": "tuan-3",
-      "unitId": "linh-tuan-phong",
-      "at": [
-        12,
+        16,
         9
-      ],
-      "behavior": "hold",
-      "tag": "tuan"
+      ]
     },
     {
-      "id": "tuan-4",
-      "unitId": "linh-tuan-phong",
+      "id": "luong-nguyen-buu",
+      "unitId": "luong-nguyen-buu",
       "at": [
-        3,
-        1
-      ],
-      "behavior": "hold",
-      "tag": "tuan"
+        17,
+        13
+      ]
     },
     {
-      "id": "tuan-5",
-      "unitId": "linh-tuan-phong",
-      "at": [
-        19,
-        8
-      ],
-      "behavior": "hold",
-      "tag": "tuan"
-    },
-    {
-      "id": "cung-1",
-      "unitId": "cung-tuan-phong",
+      "id": "phu-1",
+      "unitId": "dan-phu-tay-do",
       "at": [
         13,
-        2
-      ],
-      "behavior": "hold"
+        12
+      ]
     },
     {
-      "id": "cung-2",
-      "unitId": "cung-tuan-phong",
+      "id": "phu-2",
+      "unitId": "dan-phu-tay-do",
       "at": [
-        7,
-        8
-      ],
-      "behavior": "hold"
+        18,
+        12
+      ]
+    },
+    {
+      "id": "phu-3",
+      "unitId": "dan-phu-tay-do",
+      "at": [
+        15,
+        13
+      ]
     }
   ],
+  "enemies": [],
   "reinforcements": [],
-  "events": [
+  "events": [],
+  "items": [
     {
-      "id": "bao-den-1",
-      "trigger": {
-        "reached": "den-1"
-      },
-      "effects": [
-        {
-          "type": "notice",
-          "text": "Đuốc tuần soi thấy bóng người: tù và báo động!"
-        },
-        {
-          "type": "set-behavior",
-          "units": [
-            "tuan-1",
-            "tuan-2",
-            "tuan-3",
-            "tuan-4",
-            "tuan-5",
-            "cung-1",
-            "cung-2"
-          ],
-          "behavior": "charge"
-        },
-        {
-          "type": "counter",
-          "name": "bao-dong",
-          "add": 1
-        }
+      "id": "da-1",
+      "tag": "da",
+      "name": "Khối đá xanh",
+      "at": [
+        3,
+        3
       ]
     },
     {
-      "id": "bao-den-2",
-      "trigger": {
-        "reached": "den-2"
-      },
-      "effects": [
-        {
-          "type": "notice",
-          "text": "Đuốc tuần soi thấy bóng người: tù và báo động!"
-        },
-        {
-          "type": "set-behavior",
-          "units": [
-            "tuan-1",
-            "tuan-2",
-            "tuan-3",
-            "tuan-4",
-            "tuan-5",
-            "cung-1",
-            "cung-2"
-          ],
-          "behavior": "charge"
-        },
-        {
-          "type": "counter",
-          "name": "bao-dong",
-          "add": 1
-        }
+      "id": "da-2",
+      "tag": "da",
+      "name": "Khối đá xanh",
+      "at": [
+        6,
+        5
       ]
     },
     {
-      "id": "bao-den-3",
-      "trigger": {
-        "reached": "den-3"
-      },
-      "effects": [
-        {
-          "type": "notice",
-          "text": "Đuốc tuần soi thấy bóng người: tù và báo động!"
-        },
-        {
-          "type": "set-behavior",
-          "units": [
-            "tuan-1",
-            "tuan-2",
-            "tuan-3",
-            "tuan-4",
-            "tuan-5",
-            "cung-1",
-            "cung-2"
-          ],
-          "behavior": "charge"
-        },
-        {
-          "type": "counter",
-          "name": "bao-dong",
-          "add": 1
-        }
+      "id": "da-3",
+      "tag": "da",
+      "name": "Khối đá xanh",
+      "at": [
+        29,
+        3
       ]
     },
     {
-      "id": "bao-den-4",
-      "trigger": {
-        "reached": "den-4"
-      },
-      "effects": [
-        {
-          "type": "notice",
-          "text": "Đuốc tuần soi thấy bóng người: tù và báo động!"
-        },
-        {
-          "type": "set-behavior",
-          "units": [
-            "tuan-1",
-            "tuan-2",
-            "tuan-3",
-            "tuan-4",
-            "tuan-5",
-            "cung-1",
-            "cung-2"
-          ],
-          "behavior": "charge"
-        },
-        {
-          "type": "counter",
-          "name": "bao-dong",
-          "add": 1
-        }
+      "id": "da-4",
+      "tag": "da",
+      "name": "Khối đá xanh",
+      "at": [
+        25,
+        5
       ]
     },
     {
-      "id": "bao-den-5",
-      "trigger": {
-        "reached": "den-5"
-      },
-      "effects": [
-        {
-          "type": "notice",
-          "text": "Đuốc tuần soi thấy bóng người: tù và báo động!"
-        },
-        {
-          "type": "set-behavior",
-          "units": [
-            "tuan-1",
-            "tuan-2",
-            "tuan-3",
-            "tuan-4",
-            "tuan-5",
-            "cung-1",
-            "cung-2"
-          ],
-          "behavior": "charge"
-        },
-        {
-          "type": "counter",
-          "name": "bao-dong",
-          "add": 1
-        }
+      "id": "da-5",
+      "tag": "da",
+      "name": "Khối đá xanh",
+      "at": [
+        11,
+        18
       ]
     },
     {
-      "id": "vien",
-      "trigger": {
-        "counter": "bao-dong",
-        "atLeast": 1
-      },
-      "effects": [
-        {
-          "type": "spawn",
-          "faction": "enemy",
-          "units": [
-            {
-              "id": "ky-1",
-              "unitId": "ky-tuan-phong",
-              "at": [
-                16,
-                7
-              ],
-              "behavior": "charge"
-            },
-            {
-              "id": "ky-2",
-              "unitId": "ky-tuan-phong",
-              "at": [
-                11,
-                3
-              ],
-              "behavior": "charge"
-            }
-          ]
-        }
+      "id": "da-6",
+      "tag": "da",
+      "name": "Khối đá xanh",
+      "at": [
+        21,
+        17
       ]
     },
     {
-      "id": "ra",
-      "trigger": {
-        "reached": "thoat",
-        "unitId": "tran-nguyen-han"
-      },
-      "effects": [
-        {
-          "type": "scene",
-          "id": "p7-ch08-ra-rung"
-        }
-      ]
+      "id": "ruong-hiem",
+      "tag": "ruong",
+      "name": "Hòm đồ bỏ lại trong mỏ",
+      "at": [
+        29,
+        5
+      ],
+      "loot": {
+        "promo": "an-trien"
+      }
     }
   ],
-  "vision": 3,
-  "items": [],
   "objectives": {
     "primary": {
       "id": "main",
-      "text": "Đưa cậu bé Trần Nguyên Hãn ra bìa rừng phía tây nam",
+      "text": "Lấy đủ 5 khối đá ở các mỏ trong núi",
       "condition": {
-        "type": "reach-tile",
-        "unitId": "tran-nguyen-han",
-        "area": "thoat"
+        "type": "collect",
+        "itemTag": "da",
+        "count": 5
       }
     },
     "secondary": [
       {
-        "id": "lang-le",
-        "text": "Không vùng đuốc nào phát hiện",
+        "id": "du",
+        "text": "Lấy cả 6 khối đá",
         "condition": {
-          "type": "counter-at-most",
-          "counter": "bao-dong",
-          "value": 0
+          "type": "collect",
+          "itemTag": "da",
+          "count": 6
         },
         "reward": {
           "materials": 2
@@ -421,12 +1091,11 @@
     "character": [
       {
         "id": "chan",
-        "text": "Trần Khát Chân đứng kề Nguyên Hãn khi hết lượt ít nhất 3 lượt",
+        "text": "Trần Khát Chân đuổi được con gấu ở mỏ đông bắc",
         "condition": {
-          "type": "adjacent-turns",
-          "a": "tran-khat-chan",
-          "b": "tran-nguyen-han",
-          "turns": 3
+          "type": "counter-at-least",
+          "counter": "down-by:tran-khat-chan:gau-1",
+          "value": 1
         },
         "reward": {
           "materials": 1
@@ -435,8 +1104,8 @@
     ],
     "mastery": [
       {
-        "id": "ven-toan",
-        "text": "Không ai gục, xong trong 8 lượt",
+        "id": "phu",
+        "text": "Không dân phu nào gục, xong trong 9 lượt",
         "condition": {
           "type": "all",
           "of": [
@@ -445,7 +1114,7 @@
             },
             {
               "type": "turns-at-most",
-              "value": 8
+              "value": 9
             }
           ]
         },
@@ -458,20 +1127,90 @@
     ]
   },
   "hints": [
-    "Đêm: chỉ thấy địch trong 3 ô. Quanh mỗi lính tuần có vùng đuốc: bước vào là báo động, lính tuần và kỵ tuần đổ ra đuổi.",
-    "Ra khỏi thành qua cổng nam, men theo rừng. Nguyên Hãn gục là thua."
+    "Ba mỏ đá nằm trong núi: tây bắc, đông bắc và phía nam. Mỗi mỏ có thú giữ hang; chúng chỉ vồ ai bước vào lãnh thổ.",
+    "Đứng lên ô có khối đá là lấy được. Dân phu cũng lấy được đá.",
+    "Đường vào mỏ tây bắc và đông bắc đi qua cửa hang hẹp."
   ],
   "rewards": {
     "materials": 2
   },
   "deployment": {
     "forced": [
-      "tran-nguyen-han",
       "tran-khat-chan"
     ]
   },
   "dialogues": {
     "pre": "p7-ch08-pre",
     "post": "p7-ch08-post"
-  }
+  },
+  "wild": [
+    {
+      "id": "ho-1",
+      "unitId": "ho",
+      "at": [
+        4,
+        4
+      ],
+      "territory": "mo-tay",
+      "onZeroHp": "retreat",
+      "tag": "ho"
+    },
+    {
+      "id": "gau-1",
+      "unitId": "gau",
+      "at": [
+        27,
+        4
+      ],
+      "territory": "mo-dong",
+      "onZeroHp": "retreat",
+      "tag": "gau"
+    },
+    {
+      "id": "lon-1",
+      "unitId": "lon-rung",
+      "at": [
+        13,
+        17
+      ],
+      "territory": "mo-nam",
+      "onZeroHp": "retreat",
+      "tag": "lon"
+    },
+    {
+      "id": "bao-1",
+      "unitId": "bao",
+      "at": [
+        19,
+        18
+      ],
+      "territory": "mo-nam",
+      "onZeroHp": "retreat",
+      "tag": "bao"
+    }
+  ],
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        9,
+        14
+      ],
+      "name": "Lò rèn của thợ thành",
+      "loot": {
+        "weapon": "dao-phu"
+      }
+    },
+    {
+      "id": "xom",
+      "at": [
+        20,
+        2
+      ],
+      "name": "Xóm thợ đá",
+      "loot": {
+        "supply": 6
+      }
+    }
+  ]
 }
