@@ -38,6 +38,22 @@
       ]
     },
     {
+      "id": "p4-ch01-kho",
+      "title": "Kho vũ khí cấm quân",
+      "setting": "Kho vũ khí góc tây bắc hoàng thành. Mấy lính cấm quân đang chặn cửa kho.",
+      "lines": [
+        {
+          "speaker": "Lính trực kho",
+          "text": "Bọn Đông Thành Vương sai người tới đòi mở kho, chúng tôi không mở. Tướng quân cần người giữ Thái tử thì chúng tôi theo."
+        },
+        {
+          "speaker": "Lý Công Uẩn",
+          "text": "Cầm giáo theo ta. Giữ được Tam điện là giữ được triều.",
+          "note": "Lính trực kho là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p4-ch01-post",
       "title": "Lên ngôi",
       "setting": "Mùa đông năm 1005, Đông Thành Vương thua chạy vào đất Cử Long. Long Việt lên ngôi.",
@@ -105,6 +121,22 @@
       ]
     },
     {
+      "id": "p4-ch02-muong",
+      "title": "Tường hở bên mương",
+      "setting": "Túp lều sát mương thoát nước sau ngục. Một người phu già đang rửa thùng.",
+      "lines": [
+        {
+          "speaker": "Người phu",
+          "text": "Mùa mưa nước xói chân tường ngục, gạch chỉ còn gác hờ. Tôi gỡ ra cho, các ông đi lối này khỏi qua cổng có lính."
+        },
+        {
+          "speaker": "Đào Cam Mộc",
+          "text": "Lối này vào thẳng hành lang trước buồng giam.",
+          "note": "Người phu và chỗ tường hở là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p4-ch02-post",
       "title": "Danh sách",
       "setting": "Ba người đã ra khỏi thành trong đêm.",
@@ -139,6 +171,22 @@
           "speaker": "Vạn Hạnh",
           "text": "Bài sấm còn dài. Đọc cho trọn thì mới biết trời định thế nào. Theo ta vào rừng.",
           "note": "bốn bia đá trong rừng là **hư cấu** của game; sử chép chữ hiện ở dấu sét trên cây gạo."
+        }
+      ]
+    },
+    {
+      "id": "p4-ch03-chua",
+      "title": "Chùa Cổ Pháp",
+      "setting": "Sân chùa Cổ Pháp lúc sương còn dày. Một chú tiểu chạy ra đón.",
+      "lines": [
+        {
+          "speaker": "Chú tiểu",
+          "text": "Bạch thầy, sáng nay quân trong kinh lùng quanh rừng. Con đi hái củi thấy họ đóng mấy chỗ, con chỉ cho thầy."
+        },
+        {
+          "speaker": "Vạn Hạnh",
+          "text": "Biết chỗ người ta đứng thì đi đường mình cho yên.",
+          "note": "Chú tiểu là hư cấu của game."
         }
       ]
     },
@@ -253,6 +301,22 @@
       ]
     },
     {
+      "id": "p4-ch04-lau-chuong",
+      "title": "Lầu chuông",
+      "setting": "Lầu chuông góc đông nam hoàng thành. Một nhà sư trẻ đứng sẵn bên giá đèn.",
+      "lines": [
+        {
+          "speaker": "Nhà sư",
+          "text": "Thầy Vạn Hạnh dặn: đêm nay đèn lầu chuông phải sáng. Con thắp đèn khắp sân cho các ngài thấy đường."
+        },
+        {
+          "speaker": "Vạn Hạnh",
+          "text": "Sáng đèn thì lính canh thấy rõ ai tới, khỏi hoảng mà đâm chém.",
+          "note": "Nhà sư trẻ và việc thắp đèn là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p4-ch04-post",
       "title": "Lên chính điện",
       "setting": "Trời sáng. Triều thần họp cả trong triều.",
@@ -287,6 +351,22 @@
         {
           "speaker": "Lê Phụng Hiểu",
           "text": "Thuyền đi giữa dòng, quân bộ đi hai bờ. Kẻ nào thò tên ra bờ, tôi chặt tay."
+        }
+      ]
+    },
+    {
+      "id": "p4-ch05-lang-bac",
+      "title": "Làng bờ bắc",
+      "setting": "Làng nhỏ trên bờ bắc khúc sông quanh. Dân làng ra đứng chật bờ nhìn đoàn thuyền ngự.",
+      "lines": [
+        {
+          "speaker": "Trưởng làng",
+          "text": "Nghe tin dời đô về Đại La, làng mừng lắm. Bọn cướp sông chặn thuyền mấy năm nay, nay có quan quân dẹp. Làng góp thóc, cho một trai làng theo thuyền."
+        },
+        {
+          "speaker": "Lý Công Uẩn",
+          "text": "Kinh đô mới cần dân như làng này.",
+          "note": "Làng bờ bắc là hư cấu của game."
         }
       ]
     },
@@ -344,6 +424,22 @@
       ]
     },
     {
+      "id": "p4-ch06-xom-chai",
+      "title": "Dân phu xóm chài",
+      "setting": "Xóm chài ven sông phía đông thành Đại La. Dân đang vá lưới.",
+      "lines": [
+        {
+          "speaker": "Ông lão chài",
+          "text": "Nghe vua về đóng đô ở đây, làng mừng. Trai làng quen đắp bờ giữ nước, xin góp tay dựng thành."
+        },
+        {
+          "speaker": "Lý Nhân Nghĩa",
+          "text": "Đắp thành đất trước mùa lũ thì có người thuộc nước như các anh mới kịp.",
+          "note": "Xóm chài và dân phu là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p4-ch06-lu",
       "title": "Nước lên",
       "setting": "Lượt 7. Nước sông dâng tràn bãi thấp.",
@@ -392,6 +488,22 @@
         {
           "speaker": "Lý Công Uẩn",
           "text": "Bắt đầu sỏ đem về. Dân trong bản thì để yên."
+        }
+      ]
+    },
+    {
+      "id": "p4-ch07-ban-san",
+      "title": "Lối mòn của thợ săn",
+      "setting": "Bản thợ săn trong thung giữa hai dãy núi. Mấy người đàn ông vác nỏ đứng nhìn quân triều.",
+      "lines": [
+        {
+          "speaker": "Thợ săn",
+          "text": "Bọn Cử Long lấp khe dưới kia bằng đá. Trên đỉnh phía bắc có lối mòn chúng tôi đi săn hươu, dẫn thẳng sang trại của chúng."
+        },
+        {
+          "speaker": "Lê Phụng Hiểu",
+          "text": "Đi lối trên, đánh từ lưng xuống.",
+          "note": "Bản thợ săn và lối mòn là hư cấu của game."
         }
       ]
     },
@@ -456,6 +568,22 @@
         {
           "speaker": "Tù trưởng Diễn Châu",
           "text": "Lời ấy, nếu sai, thì cả làng tôi sẽ nhớ."
+        }
+      ]
+    },
+    {
+      "id": "p4-ch08-ben-do",
+      "title": "Cầu tre",
+      "setting": "Bến đò bờ tây. Ông lái đò ngồi vót tre dưới gốc đa.",
+      "lines": [
+        {
+          "speaker": "Ông lái đò",
+          "text": "Nước lên nước xuống thất thường, đò tôi chở không xuể quân. Tre vót sẵn đây, bắc cái cầu là sang lúc nào cũng được."
+        },
+        {
+          "speaker": "Lý Nhân Nghĩa",
+          "text": "Có cầu thì khỏi chờ nước ròng.",
+          "note": "Ông lái đò và cầu tre là hư cấu của game."
         }
       ]
     },
@@ -525,6 +653,22 @@
       ]
     },
     {
+      "id": "p4-ch09-ban-tay",
+      "title": "Bản người Tày",
+      "setting": "Bản người Tày dưới chân núi phía tây nam. Già bản đem rượu ra đón.",
+      "lines": [
+        {
+          "speaker": "Già bản",
+          "text": "Bọn Man kéo qua đây cướp trâu mấy lần. Bản này vẫn nộp thuế cho triều, nay có quan quân lên, bản yên lòng."
+        },
+        {
+          "speaker": "Dực Thánh Vương",
+          "text": "Giữ được lòng các bản thì biên giới mới vững.",
+          "note": "Bản người Tày là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p4-ch09-lua",
       "title": "Cỏ khô",
       "setting": "Mồi lửa bén vào chân đồi.",
@@ -581,6 +725,22 @@
         {
           "speaker": "Lý Phật Mã",
           "text": "…Ngoài lễ đứng hầu tiên đế, mọi việc ủy cho các khanh."
+        }
+      ]
+    },
+    {
+      "id": "p4-ch10-lau-trong",
+      "title": "Lầu trống",
+      "setting": "Lầu trống góc đông bắc hoàng thành. Người giữ trống run run cầm dùi.",
+      "lines": [
+        {
+          "speaker": "Người giữ trống",
+          "text": "Ba vương kéo quân vào, tôi sợ quá chưa dám đánh trống."
+        },
+        {
+          "speaker": "Lý Nhân Nghĩa",
+          "text": "Đánh đi. Cho cả kinh thành biết Thái tử còn đây, cấm quân còn đây.",
+          "note": "Người giữ trống và lầu trống là hư cấu của game."
         }
       ]
     },

@@ -26,6 +26,12 @@
 * **Lý Công Uẩn:** Có kẻ trèo tường vào! Giữ lấy Thái tử!
 * *(Ghi chú: thích khách là chi tiết của game. Sách Dã sử được Ngô Sĩ Liên dẫn trong Toàn thư chép về sau Long Đĩnh sai bọn trộm cướp đêm trèo tường vào cung giết Trung Tông.)*
 
+## p4-ch01-kho — Kho vũ khí cấm quân
+* **Bối cảnh:** Kho vũ khí góc tây bắc hoàng thành. Mấy lính cấm quân đang chặn cửa kho.
+* **Lính trực kho:** Bọn Đông Thành Vương sai người tới đòi mở kho, chúng tôi không mở. Tướng quân cần người giữ Thái tử thì chúng tôi theo.
+* **Lý Công Uẩn:** Cầm giáo theo ta. Giữ được Tam điện là giữ được triều.
+* *(Ghi chú: Lính trực kho là hư cấu của game.)*
+
 ## p4-ch01-post — Lên ngôi
 * **Bối cảnh:** Mùa đông năm 1005, Đông Thành Vương thua chạy vào đất Cử Long. Long Việt lên ngôi.
 * **Lê Long Việt:** Long Đĩnh là em cùng mẹ với ta. Ta không nỡ giết nó.
@@ -50,6 +56,12 @@
 * **Trung thần bị giam:** Người của Ngọa Triều tới sớm thế sao?
 * **Lý Công Uẩn:** Không. Người của Trung Tông.
 
+## p4-ch02-muong — Tường hở bên mương
+* **Bối cảnh:** Túp lều sát mương thoát nước sau ngục. Một người phu già đang rửa thùng.
+* **Người phu:** Mùa mưa nước xói chân tường ngục, gạch chỉ còn gác hờ. Tôi gỡ ra cho, các ông đi lối này khỏi qua cổng có lính.
+* **Đào Cam Mộc:** Lối này vào thẳng hành lang trước buồng giam.
+* *(Ghi chú: Người phu và chỗ tường hở là hư cấu của game.)*
+
 ## p4-ch02-post — Danh sách
 * **Bối cảnh:** Ba người đã ra khỏi thành trong đêm.
 * **Đào Cam Mộc:** Người trong triều nhớ ai cứu họ. Một ngày nào đó, ông sẽ cần những người nhớ ấy.
@@ -64,6 +76,12 @@
 * *(Ghi chú: Toàn thư chép Ngọa Triều tin lời sấm, ngầm tìm người họ Lý giết đi.)*
 * **Vạn Hạnh:** Bài sấm còn dài. Đọc cho trọn thì mới biết trời định thế nào. Theo ta vào rừng.
 * *(Ghi chú: bốn bia đá trong rừng là **hư cấu** của game; sử chép chữ hiện ở dấu sét trên cây gạo.)*
+
+## p4-ch03-chua — Chùa Cổ Pháp
+* **Bối cảnh:** Sân chùa Cổ Pháp lúc sương còn dày. Một chú tiểu chạy ra đón.
+* **Chú tiểu:** Bạch thầy, sáng nay quân trong kinh lùng quanh rừng. Con đi hái củi thấy họ đóng mấy chỗ, con chỉ cho thầy.
+* **Vạn Hạnh:** Biết chỗ người ta đứng thì đi đường mình cho yên.
+* *(Ghi chú: Chú tiểu là hư cấu của game.)*
 
 ## p4-ch03-sam — Hòa đao mộc
 * **Bối cảnh:** Hai bia đã đọc xong.
@@ -104,6 +122,12 @@
 * **Lý Công Uẩn:** Sức ấy đem giữ cửa cho một triều sắp đổ thì phí. Theo ta.
 * **Lê Phụng Hiểu:** Ông cho tôi chỗ đánh xứng sức, tôi theo.
 
+## p4-ch04-lau-chuong — Lầu chuông
+* **Bối cảnh:** Lầu chuông góc đông nam hoàng thành. Một nhà sư trẻ đứng sẵn bên giá đèn.
+* **Nhà sư:** Thầy Vạn Hạnh dặn: đêm nay đèn lầu chuông phải sáng. Con thắp đèn khắp sân cho các ngài thấy đường.
+* **Vạn Hạnh:** Sáng đèn thì lính canh thấy rõ ai tới, khỏi hoảng mà đâm chém.
+* *(Ghi chú: Nhà sư trẻ và việc thắp đèn là hư cấu của game.)*
+
 ## p4-ch04-post — Lên chính điện
 * **Bối cảnh:** Trời sáng. Triều thần họp cả trong triều.
 * **Đào Cam Mộc:** Dân chúng chán ghét tiên đế hà khắc, đều muốn suy tôn Thân vệ. Không nhân lúc này cùng tôn lập, lỡ có biến, liệu chúng ta có giữ được đầu không?
@@ -118,6 +142,12 @@
 * **Đào Cam Mộc:** Bề tôi đều theo. Nhưng đường thủy từ Hoa Lư ra có ghềnh xoáy, lại có cướp sông.
 * *(Ghi chú: ghềnh xoáy và cướp thủy là chi tiết của game.)*
 * **Lê Phụng Hiểu:** Thuyền đi giữa dòng, quân bộ đi hai bờ. Kẻ nào thò tên ra bờ, tôi chặt tay.
+
+## p4-ch05-lang-bac — Làng bờ bắc
+* **Bối cảnh:** Làng nhỏ trên bờ bắc khúc sông quanh. Dân làng ra đứng chật bờ nhìn đoàn thuyền ngự.
+* **Trưởng làng:** Nghe tin dời đô về Đại La, làng mừng lắm. Bọn cướp sông chặn thuyền mấy năm nay, nay có quan quân dẹp. Làng góp thóc, cho một trai làng theo thuyền.
+* **Lý Công Uẩn:** Kinh đô mới cần dân như làng này.
+* *(Ghi chú: Làng bờ bắc là hư cấu của game.)*
 
 ## p4-ch05-rong — Rồng vàng
 * **Bối cảnh:** Thuyền ngự đầu tiên vừa cập bến dưới thành Đại La.
@@ -139,6 +169,12 @@
 * *(Ghi chú: trận nước lên là chi tiết game. Đê đầu tiên sử chép là đê Cơ Xá năm 1108.)*
 * **Lý Công Uẩn:** Vậy đắp thành phía nam trước.
 
+## p4-ch06-xom-chai — Dân phu xóm chài
+* **Bối cảnh:** Xóm chài ven sông phía đông thành Đại La. Dân đang vá lưới.
+* **Ông lão chài:** Nghe vua về đóng đô ở đây, làng mừng. Trai làng quen đắp bờ giữ nước, xin góp tay dựng thành.
+* **Lý Nhân Nghĩa:** Đắp thành đất trước mùa lũ thì có người thuộc nước như các anh mới kịp.
+* *(Ghi chú: Xóm chài và dân phu là hư cấu của game.)*
+
 ## p4-ch06-lu — Nước lên
 * **Bối cảnh:** Lượt 7. Nước sông dâng tràn bãi thấp.
 * **Lý Nhân Nghĩa:** Nước tràn lên rồi! Ai còn ở bãi dưới thì lên chỗ cao!
@@ -157,6 +193,12 @@
 * *(Ghi chú: Toàn thư chép giặc Cử Long hung hăng, trải hai triều Đinh, Lê không đánh nổi, đến nay càng dữ.)*
 * **Lê Phụng Hiểu:** Đá thì đập. Tôi đi đầu.
 * **Lý Công Uẩn:** Bắt đầu sỏ đem về. Dân trong bản thì để yên.
+
+## p4-ch07-ban-san — Lối mòn của thợ săn
+* **Bối cảnh:** Bản thợ săn trong thung giữa hai dãy núi. Mấy người đàn ông vác nỏ đứng nhìn quân triều.
+* **Thợ săn:** Bọn Cử Long lấp khe dưới kia bằng đá. Trên đỉnh phía bắc có lối mòn chúng tôi đi săn hươu, dẫn thẳng sang trại của chúng.
+* **Lê Phụng Hiểu:** Đi lối trên, đánh từ lưng xuống.
+* *(Ghi chú: Bản thợ săn và lối mòn là hư cấu của game.)*
 
 ## p4-ch07-da — Đá vỡ
 * **Bối cảnh:** Tảng đá chắn khe núi đầu tiên vỡ tung.
@@ -181,6 +223,12 @@
 * **Bối cảnh:** Đào Cam Mộc đứng trước một tù trưởng ven sông.
 * **Đào Cam Mộc:** Vua chỉ bắt đầu sỏ. Làng anh không phải đổ máu vì người khác.
 * **Tù trưởng Diễn Châu:** Lời ấy, nếu sai, thì cả làng tôi sẽ nhớ.
+
+## p4-ch08-ben-do — Cầu tre
+* **Bối cảnh:** Bến đò bờ tây. Ông lái đò ngồi vót tre dưới gốc đa.
+* **Ông lái đò:** Nước lên nước xuống thất thường, đò tôi chở không xuể quân. Tre vót sẵn đây, bắc cái cầu là sang lúc nào cũng được.
+* **Lý Nhân Nghĩa:** Có cầu thì khỏi chờ nước ròng.
+* *(Ghi chú: Ông lái đò và cầu tre là hư cấu của game.)*
 
 ## p4-ch08-bao — Gió sấm
 * **Bối cảnh:** Lượt 9. Trời đất tối sầm, gió sấm nổi dữ dội trên sông.
@@ -207,6 +255,12 @@
 * **Lý Công Uẩn:** Hà Án Tuấn mà chạy thì để hắn chạy. Rừng núi ấy không giấu ai được lâu.
 * *(Ghi chú: Toàn thư chép năm 1013 Hà Án Tuấn trốn vào rừng núi; năm 1015 mới bị bắt, đem về kinh chém. Cương mục chép là Hà Trắc Tuấn.)*
 
+## p4-ch09-ban-tay — Bản người Tày
+* **Bối cảnh:** Bản người Tày dưới chân núi phía tây nam. Già bản đem rượu ra đón.
+* **Già bản:** Bọn Man kéo qua đây cướp trâu mấy lần. Bản này vẫn nộp thuế cho triều, nay có quan quân lên, bản yên lòng.
+* **Dực Thánh Vương:** Giữ được lòng các bản thì biên giới mới vững.
+* *(Ghi chú: Bản người Tày là hư cấu của game.)*
+
 ## p4-ch09-lua — Cỏ khô
 * **Bối cảnh:** Mồi lửa bén vào chân đồi.
 * **Lê Phụng Hiểu:** Lửa lên rồi! Đỉnh đồi ùa xuống kìa, giữ chặt đường!
@@ -227,6 +281,12 @@
 * **Lý Phật Mã:** Ta muốn họ tự rút quân để vẹn tình cốt nhục.
 * **Lý Nhân Nghĩa:** Tiên đế phó thác thiên hạ cho điện hạ. Giặc đến cửa cung mà nhẫn nhịn, thì đối với sự phó thác ấy ra sao?
 * **Lý Phật Mã:** …Ngoài lễ đứng hầu tiên đế, mọi việc ủy cho các khanh.
+
+## p4-ch10-lau-trong — Lầu trống
+* **Bối cảnh:** Lầu trống góc đông bắc hoàng thành. Người giữ trống run run cầm dùi.
+* **Người giữ trống:** Ba vương kéo quân vào, tôi sợ quá chưa dám đánh trống.
+* **Lý Nhân Nghĩa:** Đánh đi. Cho cả kinh thành biết Thái tử còn đây, cấm quân còn đây.
+* *(Ghi chú: Người giữ trống và lầu trống là hư cấu của game.)*
 
 ## p4-ch10-quang-phuc — Cửa Quảng Phúc
 * **Bối cảnh:** Vũ Đức Vương ngã ngựa trước cửa Quảng Phúc.

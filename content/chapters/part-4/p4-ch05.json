@@ -8,283 +8,108 @@
   "seed": 4105,
   "map": {
     "legend": {
+      "B": "ferry",
       "f": "forest",
+      "F": "fort",
       "h": "hill",
+      "m": "mudflat",
       ".": "plain",
-      "v": "village",
+      "r": "river",
+      "=": "road",
       "w": "shallow-water",
-      "R": "river",
-      "T": "mudflat",
-      "x": "ferry",
-      "=": "road"
+      "v": "village"
     },
     "rows": [
-      "ff..h...v.....f...hh..",
-      "...f......ff......v...",
-      "ww....www......ww...==",
-      "RRRRRRRTTRRRRRRwRRRRxx",
-      "RRRRRRRRwwRRTTRRRRRRxx",
-      "RRRRTTRRRRRRRRRwRTRRxx",
-      "RRRRRRwRRRTRRRRRRRRRxx",
-      "ww...www.....ww...ww==",
-      "....f.......f....v....",
-      "ff....hh.....ff.....ff"
+      "...fff........fff...............",
+      "...fff........fff..vv...........",
+      "...........==================FFF",
+      "============..........fff....FFF",
+      ".......ff...wwwwwwww..fff.hh.FFF",
+      ".vv....ff...rrrrrrrr..fff....FFF",
+      "............rrwrrrrr............",
+      "wwwwwwwwwwwwrrrrmmrrwwwwwwwwwwBB",
+      "rrrrrrrrrrrrrrrrmmrrrrrrrrrrrrBB",
+      "rrrrrrrrrwrrrrrrrrwrrrrwrrrrrrBB",
+      "rrrrrmmmrrrrrrrrrrrrrrrrrmmrrrBB",
+      "rrrrrmmmrrrrrrrrrrrrrrrrrmmrrrBB",
+      "rrrrwrrrrrrrrrwwwwwwrrrrrrrrwrBB",
+      "rrrrrrrrrrrrrr......rrrrrrrrrrBB",
+      "wwwwwwwwwwww........wwwwwwwwwwBB",
+      ".........hh......h..............",
+      ".......vv....................vvv",
+      "================================",
+      "............fff..............vvv",
+      "..fff.......fff.....ffff.....vvv",
+      "..fff...............ffff..h.....",
+      "..fff..........................."
     ]
   },
   "areas": {
     "ben": {
       "rect": [
-        20,
-        3,
-        21,
-        6
+        30,
+        7,
+        31,
+        14
       ]
     },
     "ghenh": {
       "tiles": [
         [
-          15,
-          3
-        ],
-        [
-          8,
-          4
-        ],
-        [
           9,
-          4
+          9
         ],
         [
-          15,
-          5
+          4,
+          12
         ],
         [
-          6,
+          14,
           6
+        ],
+        [
+          18,
+          9
+        ],
+        [
+          23,
+          9
+        ],
+        [
+          28,
+          12
         ]
       ]
     },
     "bai-sau-1": {
-      "tiles": [
-        [
-          6,
-          2
-        ],
-        [
-          7,
-          2
-        ],
-        [
-          8,
-          2
-        ],
-        [
-          9,
-          2
-        ],
-        [
-          10,
-          2
-        ],
-        [
-          6,
-          3
-        ],
-        [
-          7,
-          3
-        ],
-        [
-          8,
-          3
-        ],
-        [
-          9,
-          3
-        ],
-        [
-          10,
-          3
-        ],
-        [
-          6,
-          4
-        ],
-        [
-          7,
-          4
-        ],
-        [
-          8,
-          4
-        ],
-        [
-          9,
-          4
-        ],
-        [
-          10,
-          4
-        ],
-        [
-          6,
-          5
-        ],
-        [
-          7,
-          5
-        ],
-        [
-          8,
-          5
-        ],
-        [
-          9,
-          5
-        ],
-        [
-          10,
-          5
-        ],
-        [
-          6,
-          6
-        ],
-        [
-          7,
-          6
-        ],
-        [
-          8,
-          6
-        ],
-        [
-          9,
-          6
-        ],
-        [
-          10,
-          6
-        ],
-        [
-          6,
-          7
-        ],
-        [
-          7,
-          7
-        ],
-        [
-          8,
-          7
-        ],
-        [
-          9,
-          7
-        ],
-        [
-          10,
-          7
-        ]
+      "rect": [
+        4,
+        9,
+        8,
+        12
       ]
     },
     "bai-sau-2": {
+      "rect": [
+        15,
+        6,
+        18,
+        9
+      ]
+    },
+    "bai-sau-3": {
+      "rect": [
+        24,
+        9,
+        27,
+        12
+      ]
+    },
+    "lang-bac": {
       "tiles": [
         [
-          15,
-          2
-        ],
-        [
-          16,
-          2
-        ],
-        [
-          17,
-          2
-        ],
-        [
-          18,
-          2
-        ],
-        [
-          15,
-          3
-        ],
-        [
-          16,
-          3
-        ],
-        [
-          17,
-          3
-        ],
-        [
-          18,
-          3
-        ],
-        [
-          15,
-          4
-        ],
-        [
-          16,
-          4
-        ],
-        [
-          17,
-          4
-        ],
-        [
-          18,
-          4
-        ],
-        [
-          15,
-          5
-        ],
-        [
-          16,
-          5
-        ],
-        [
-          17,
-          5
-        ],
-        [
-          18,
-          5
-        ],
-        [
-          15,
-          6
-        ],
-        [
-          16,
-          6
-        ],
-        [
-          17,
-          6
-        ],
-        [
-          18,
-          6
-        ],
-        [
-          15,
-          7
-        ],
-        [
-          16,
-          7
-        ],
-        [
-          17,
-          7
-        ],
-        [
-          18,
-          7
+          20,
+          1
         ]
       ]
     }
@@ -298,7 +123,7 @@
       "unitId": "thuyen-ngu",
       "at": [
         0,
-        3
+        9
       ]
     },
     {
@@ -306,7 +131,7 @@
       "unitId": "thuyen-ngu",
       "at": [
         0,
-        4
+        10
       ]
     },
     {
@@ -314,7 +139,7 @@
       "unitId": "thuyen-ngu",
       "at": [
         0,
-        5
+        11
       ]
     },
     {
@@ -322,7 +147,7 @@
       "unitId": "thuyen-ngu",
       "at": [
         0,
-        6
+        12
       ]
     },
     {
@@ -330,7 +155,7 @@
       "unitId": "thuy-quan-ly",
       "at": [
         1,
-        3
+        9
       ]
     },
     {
@@ -338,7 +163,7 @@
       "unitId": "thuy-quan-ly",
       "at": [
         1,
-        6
+        12
       ]
     },
     {
@@ -346,7 +171,7 @@
       "unitId": "ly-cong-uan-p4",
       "at": [
         1,
-        1
+        4
       ]
     },
     {
@@ -354,7 +179,7 @@
       "unitId": "dao-cam-moc",
       "at": [
         0,
-        1
+        4
       ]
     },
     {
@@ -362,7 +187,7 @@
       "unitId": "cung-dien-tien",
       "at": [
         2,
-        1
+        4
       ]
     },
     {
@@ -370,7 +195,7 @@
       "unitId": "le-phung-hieu",
       "at": [
         2,
-        8
+        16
       ]
     },
     {
@@ -378,7 +203,7 @@
       "unitId": "ly-nhan-nghia",
       "at": [
         1,
-        8
+        16
       ]
     },
     {
@@ -386,7 +211,7 @@
       "unitId": "van-hanh",
       "at": [
         0,
-        8
+        16
       ]
     }
   ],
@@ -395,8 +220,8 @@
       "id": "cuop-1",
       "unitId": "thuyen-cuop",
       "at": [
-        9,
-        3
+        10,
+        12
       ],
       "behavior": "charge"
     },
@@ -404,8 +229,8 @@
       "id": "cuop-2",
       "unitId": "thuyen-cuop",
       "at": [
-        11,
-        6
+        13,
+        8
       ],
       "behavior": "charge"
     },
@@ -413,8 +238,8 @@
       "id": "cuop-3",
       "unitId": "thuyen-cuop",
       "at": [
-        14,
-        4
+        19,
+        6
       ],
       "behavior": "charge"
     },
@@ -422,8 +247,8 @@
       "id": "cuop-4",
       "unitId": "thuyen-cuop",
       "at": [
-        17,
-        3
+        22,
+        12
       ],
       "behavior": "charge"
     },
@@ -431,8 +256,8 @@
       "id": "dau-so",
       "unitId": "dau-so-cuop-thuy",
       "at": [
-        18,
-        5
+        27,
+        9
       ],
       "behavior": "hold",
       "isBoss": true
@@ -442,7 +267,7 @@
       "unitId": "cung-cuop-dai-la",
       "at": [
         9,
-        1
+        5
       ],
       "behavior": "in-range"
     },
@@ -450,8 +275,8 @@
       "id": "bo-2",
       "unitId": "cung-cuop-dai-la",
       "at": [
-        12,
-        8
+        11,
+        15
       ],
       "behavior": "in-range"
     },
@@ -459,8 +284,8 @@
       "id": "bo-3",
       "unitId": "giac-cuop-dai-la",
       "at": [
-        15,
-        1
+        17,
+        2
       ],
       "behavior": "charge"
     },
@@ -468,10 +293,28 @@
       "id": "bo-4",
       "unitId": "giac-cuop-dai-la",
       "at": [
-        16,
-        8
+        19,
+        16
       ],
       "behavior": "charge"
+    },
+    {
+      "id": "bo-7",
+      "unitId": "cung-cuop-dai-la",
+      "at": [
+        24,
+        6
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "bo-8",
+      "unitId": "cung-cuop-dai-la",
+      "at": [
+        27,
+        15
+      ],
+      "behavior": "in-range"
     }
   ],
   "reinforcements": [
@@ -482,8 +325,8 @@
           "id": "cuop-5",
           "unitId": "thuyen-cuop",
           "at": [
-            21,
-            3
+            31,
+            9
           ],
           "behavior": "charge"
         },
@@ -491,8 +334,8 @@
           "id": "cuop-6",
           "unitId": "thuyen-cuop",
           "at": [
-            21,
-            6
+            31,
+            12
           ],
           "behavior": "charge"
         }
@@ -505,8 +348,8 @@
           "id": "bo-5",
           "unitId": "giac-cuop-dai-la",
           "at": [
-            21,
-            8
+            31,
+            17
           ],
           "behavior": "charge"
         },
@@ -514,8 +357,8 @@
           "id": "bo-6",
           "unitId": "giac-cuop-dai-la",
           "at": [
-            21,
-            1
+            28,
+            2
           ],
           "behavior": "charge"
         }
@@ -555,9 +398,66 @@
           "value": 10
         }
       ]
+    },
+    {
+      "id": "lang-bac",
+      "trigger": {
+        "reached": "lang-bac"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p4-ch05-lang-bac"
+        },
+        {
+          "type": "supply",
+          "value": 8
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "dan-dai-la-1",
+              "unitId": "dan-binh",
+              "at": [
+                19,
+                1
+              ],
+              "auto": true,
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương của đầu sỏ",
+      "at": [
+        31,
+        3
+      ],
+      "loot": {
+        "promo": "chien-ma-lenh"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương bờ nam",
+      "at": [
+        3,
+        21
+      ],
+      "loot": {
+        "weapon": "giao-ky"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -628,9 +528,10 @@
     ]
   },
   "hints": [
-    "Ô nước nông giữa sông là ghềnh xoáy: thuyền nào đứng đó đầu lượt mất 4 HP. Bãi cạn giữa sông thuyền không qua được.",
+    "Ô nước nông giữa dòng là ghềnh xoáy: thuyền nào đứng đó đầu lượt mất 4 HP. Bãi bồi giữa sông thuyền không qua được.",
     "Thuyền ngự gục là thua. Quân bộ đi hai bờ dẹp cung thủ cướp.",
-    "Cá sấu nằm ở hai bãi cạn giữa sông: chúng chỉ vồ ai lại gần bãi của chúng, kể cả thuyền cướp."
+    "Cá sấu nằm ở ba bãi bồi giữa sông: chúng chỉ vồ ai lại gần bãi của chúng, kể cả thuyền cướp.",
+    "Làng bờ bắc phía trên khúc quanh bị cướp quấy: dẹp xong thì dân góp lương và người."
   ],
   "rewards": {
     "materials": 2
@@ -653,23 +554,58 @@
       "id": "sau-1",
       "unitId": "ca-sau",
       "at": [
-        7,
-        3
+        6,
+        10
       ],
       "territory": "bai-sau-1",
       "onZeroHp": "retreat",
-      "tag": "sau"
+      "tag": "ca-sau"
     },
     {
       "id": "sau-2",
       "unitId": "ca-sau",
       "at": [
-        17,
-        5
+        16,
+        7
       ],
       "territory": "bai-sau-2",
       "onZeroHp": "retreat",
-      "tag": "sau"
+      "tag": "ca-sau"
+    },
+    {
+      "id": "sau-3",
+      "unitId": "ca-sau",
+      "at": [
+        25,
+        11
+      ],
+      "territory": "bai-sau-3",
+      "onZeroHp": "retreat",
+      "tag": "ca-sau"
+    }
+  ],
+  "finds": [
+    {
+      "id": "lang-bac",
+      "at": [
+        20,
+        1
+      ],
+      "name": "Làng bờ bắc",
+      "loot": {
+        "item": "luong-kho"
+      }
+    },
+    {
+      "id": "lang-nam",
+      "at": [
+        8,
+        16
+      ],
+      "name": "Làng bờ nam",
+      "loot": {
+        "item": "thuoc-nam"
+      }
     }
   ]
 }

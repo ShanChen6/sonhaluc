@@ -8,27 +8,61 @@
   "seed": 4107,
   "map": {
     "legend": {
-      "M": "mountain",
-      ".": "plain",
       "f": "forest",
       "h": "hill",
-      "v": "village",
-      "=": "road"
+      "M": "mountain",
+      ".": "plain",
+      "=": "road",
+      "L": "smithy",
+      "v": "village"
     },
     "rows": [
-      "MMMMMMMMMMMMMMMMMMMMMM",
-      "M...f...MM..f...MM...M",
-      "M.h.....MM......MM.h.M",
-      "M...v...MM..h...MM...M",
-      "=.......==......MM...M",
-      "M...f...MM...f..MM.v.M",
-      "M.......MM.......=....",
-      "M..h....MM..f...MM...M",
-      "M.......MM......MM.h.M",
-      "MMMMMMMMMMMMMMMMMMMMMM"
+      "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM",
+      ".L.......MM..........MM.........",
+      "..fff....MM...vv.....MM.........",
+      "..fff....MM...v..fff.MM.........",
+      "..fff....MM......fff.MM..hh.....",
+      ".........MM......fff.MM.........",
+      ".........MM.ff.......MM....=....",
+      ".....hh..MM.ff.......MM....=....",
+      ".........MM..........MM....=....",
+      ".........MM..........MM....=.ff.",
+      "==========.======....MM....=.ff.",
+      "................=....MM....=.ff.",
+      ".........MM.....=.hh.MM....=....",
+      ".........MM.....=....MM....=....",
+      ".........MM.....======.=====....",
+      "...ffff..MM.fff.................",
+      "...ffff..MM.fff......MM.......h.",
+      "...ffff..MM.fff......MM.fff.....",
+      ".vv......MM.fff......MM.fff.....",
+      ".........MM..........MM.fff.....",
+      ".........MM..........MM.......v.",
+      "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM"
     ]
   },
-  "areas": {},
+  "areas": {
+    "ban-san": {
+      "tiles": [
+        [
+          15,
+          2
+        ]
+      ]
+    },
+    "loi-san": {
+      "tiles": [
+        [
+          21,
+          3
+        ],
+        [
+          22,
+          3
+        ]
+      ]
+    }
+  },
   "turnLimit": 15,
   "startingSupply": 70,
   "startingMorale": 65,
@@ -37,64 +71,64 @@
       "id": "ly-cong-uan",
       "unitId": "ly-cong-uan-p4",
       "at": [
-        1,
-        4
+        2,
+        10
       ]
     },
     {
       "id": "le-phung-hieu",
       "unitId": "le-phung-hieu",
       "at": [
-        2,
-        4
+        3,
+        10
       ]
     },
     {
       "id": "ly-nhan-nghia",
       "unitId": "ly-nhan-nghia",
       "at": [
-        0,
-        4
+        1,
+        10
       ]
     },
     {
       "id": "dao-cam-moc",
       "unitId": "dao-cam-moc",
       "at": [
-        1,
-        3
+        2,
+        9
       ]
     },
     {
       "id": "van-hanh",
       "unitId": "van-hanh",
       "at": [
-        1,
-        5
+        2,
+        11
       ]
     },
     {
       "id": "dt-bo-1",
       "unitId": "quan-dien-tien",
       "at": [
-        2,
-        3
+        3,
+        9
       ]
     },
     {
       "id": "dt-bo-2",
       "unitId": "quan-dien-tien",
       "at": [
-        2,
-        5
+        3,
+        11
       ]
     },
     {
       "id": "dt-ky-1",
       "unitId": "ky-dien-tien",
       "at": [
-        3,
-        4
+        4,
+        10
       ]
     }
   ],
@@ -103,40 +137,40 @@
       "id": "da-1",
       "unitId": "da-chan",
       "at": [
-        8,
-        4
+        9,
+        10
       ]
     },
     {
       "id": "da-2",
       "unitId": "da-chan",
       "at": [
-        9,
-        4
+        10,
+        11
       ]
     },
     {
       "id": "da-3",
       "unitId": "da-chan",
       "at": [
-        16,
-        6
+        21,
+        14
       ]
     },
     {
       "id": "da-4",
       "unitId": "da-chan",
       "at": [
-        17,
-        6
+        22,
+        15
       ]
     },
     {
       "id": "trai-1",
       "unitId": "trai-cu-long",
       "at": [
-        12,
-        2
+        16,
+        4
       ],
       "tag": "trai"
     },
@@ -144,8 +178,8 @@
       "id": "trai-2",
       "unitId": "trai-cu-long",
       "at": [
-        19,
-        5
+        28,
+        4
       ],
       "tag": "trai"
     },
@@ -153,8 +187,8 @@
       "id": "trai-3",
       "unitId": "trai-cu-long",
       "at": [
-        20,
-        8
+        29,
+        18
       ],
       "tag": "trai"
     },
@@ -162,8 +196,8 @@
       "id": "dau-so",
       "unitId": "thu-linh-cu-long",
       "at": [
-        19,
-        2
+        27,
+        9
       ],
       "behavior": "hold",
       "isBoss": true,
@@ -173,8 +207,8 @@
       "id": "cl-1",
       "unitId": "quan-cu-long",
       "at": [
-        6,
-        2
+        7,
+        5
       ],
       "behavior": "charge"
     },
@@ -182,8 +216,8 @@
       "id": "cl-2",
       "unitId": "quan-cu-long",
       "at": [
-        6,
-        6
+        7,
+        15
       ],
       "behavior": "charge"
     },
@@ -191,8 +225,8 @@
       "id": "cl-3",
       "unitId": "quan-cu-long",
       "at": [
-        11,
-        4
+        13,
+        11
       ],
       "behavior": "hold"
     },
@@ -200,8 +234,8 @@
       "id": "cl-4",
       "unitId": "quan-cu-long",
       "at": [
-        13,
-        6
+        18,
+        15
       ],
       "behavior": "charge"
     },
@@ -209,8 +243,8 @@
       "id": "cl-5",
       "unitId": "quan-cu-long",
       "at": [
-        18,
-        4
+        26,
+        10
       ],
       "behavior": "hold"
     },
@@ -218,8 +252,8 @@
       "id": "cl-6",
       "unitId": "quan-cu-long",
       "at": [
-        19,
-        7
+        28,
+        16
       ],
       "behavior": "hold"
     },
@@ -227,8 +261,8 @@
       "id": "clc-1",
       "unitId": "cung-cu-long",
       "at": [
-        12,
-        3
+        15,
+        8
       ],
       "behavior": "in-range"
     },
@@ -236,8 +270,8 @@
       "id": "clc-2",
       "unitId": "cung-cu-long",
       "at": [
-        14,
-        1
+        17,
+        2
       ],
       "behavior": "in-range"
     },
@@ -245,8 +279,26 @@
       "id": "clc-3",
       "unitId": "cung-cu-long",
       "at": [
-        20,
+        26,
+        7
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "cl-7",
+      "unitId": "quan-cu-long",
+      "at": [
+        24,
         3
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "clc-4",
+      "unitId": "cung-cu-long",
+      "at": [
+        30,
+        14
       ],
       "behavior": "in-range"
     }
@@ -282,9 +334,61 @@
           "id": "p4-ch07-da"
         }
       ]
+    },
+    {
+      "id": "ban-san",
+      "trigger": {
+        "reached": "ban-san"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "loi-san",
+          "terrain": "plain"
+        },
+        {
+          "type": "scene",
+          "id": "p4-ch07-ban-san"
+        }
+      ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong trại",
+      "at": [
+        29,
+        2
+      ],
+      "loot": {
+        "promo": "binh-phu"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương thợ săn",
+      "at": [
+        13,
+        18
+      ],
+      "loot": {
+        "weapon": "no-cung"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương bỏ lại",
+      "at": [
+        3,
+        3
+      ],
+      "supply": 6
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -351,7 +455,8 @@
   },
   "hints": [
     "Hai khe núi bị đá chắn: kỵ binh không qua được núi, bộ binh qua núi rất chậm. Lê Phụng Hiểu đánh đá mạnh hơn.",
-    "Đầu sỏ về 0 HP thì bị bắt sống."
+    "Đầu sỏ về 0 HP thì bị bắt sống.",
+    "Bản thợ săn ở thung giữa biết lối mòn vượt núi phía bắc, khỏi phá đá ở khe thứ hai."
   ],
   "rewards": {
     "materials": 2
@@ -364,5 +469,40 @@
   "dialogues": {
     "pre": "p4-ch07-pre",
     "post": "p4-ch07-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        1,
+        1
+      ],
+      "name": "Lò rèn bản ngoài",
+      "loot": {
+        "weapon": "giao-sat"
+      }
+    },
+    {
+      "id": "ban-san",
+      "at": [
+        15,
+        2
+      ],
+      "name": "Bản thợ săn",
+      "loot": {
+        "item": "luong-kho"
+      }
+    },
+    {
+      "id": "xom-nam",
+      "at": [
+        30,
+        20
+      ],
+      "name": "Xóm phía nam",
+      "loot": {
+        "item": "thuoc-nam"
+      }
+    }
+  ]
 }

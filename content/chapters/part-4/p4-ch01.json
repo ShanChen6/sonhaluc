@@ -8,66 +8,89 @@
   "seed": 4101,
   "map": {
     "legend": {
+      "W": "citadel-wall",
+      "f": "forest",
+      "g": "gate",
+      "h": "hill",
       "M": "mountain",
-      "#": "citadel-wall",
       "P": "palace",
       ".": "plain",
-      "G": "gate",
-      "f": "forest",
-      "h": "hill",
-      "=": "road"
+      "R": "rampart",
+      "=": "road",
+      "L": "smithy",
+      "v": "village"
     },
     "rows": [
-      "MMMMMMMMMMMMMMMMMMMMMM",
-      "M###########.f......=M",
-      "M#PP.......G....f...=.",
-      "M#PP...######..h....=.",
-      "M#PP.......G.......==.",
-      "M#PP.......#....f..=..",
-      "M#PP...######..h....=.",
-      "M#PP.......G........=.",
-      "M###########....f...=M",
-      "MMMMMMMMMMMMMMMMMMMMMM"
+      "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM",
+      "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM",
+      "MWWWWWWWWWWWWWWWW...MM........MM",
+      "MW..............W.h.MM.....ff.MM",
+      "MW.LL..v...fff..W...MM.....ff.MM",
+      "MW.........fff..W.............MM",
+      "MW..............g========.......",
+      "MW..............W....vv.=....h..",
+      "MWPPPP..........W.....ff=.RRRRRR",
+      "MWPPPP...WWWWWWWW.vv..ff=.R.....",
+      "MWPPPP===.......W.......=.R.....",
+      "MWPPPP==========g=========g.....",
+      "MWPPPP===.......W.......=.R.....",
+      "MWPPPP...WWWWWWWW.fff...=.R.....",
+      "MWPPPP..........W.fff...=hRRRRRR",
+      "MW..............W.......=....vv.",
+      "MW.........fff..g========.MMM...",
+      "MW.....v...fff..W.........MMM...",
+      "MW..............W..fff....MMM...",
+      "MWWWWWWWWWWWWWWWW..fff....MMM...",
+      "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM",
+      "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM"
     ]
   },
   "areas": {
     "tam-dien": {
       "rect": [
         2,
-        2,
-        3,
-        7
+        8,
+        5,
+        14
       ]
     },
     "then-1": {
       "tiles": [
         [
-          10,
-          2
+          15,
+          6
         ]
       ]
     },
     "then-3": {
       "tiles": [
         [
-          10,
-          7
+          15,
+          16
         ]
       ]
     },
     "cong-1": {
       "tiles": [
         [
-          11,
-          2
+          16,
+          6
         ]
       ]
     },
     "cong-3": {
       "tiles": [
         [
-          11,
-          7
+          16,
+          16
+        ]
+      ]
+    },
+    "kho-cam-quan": {
+      "tiles": [
+        [
+          3,
+          4
         ]
       ]
     }
@@ -80,48 +103,48 @@
       "id": "ly-cong-uan",
       "unitId": "ly-cong-uan-p4",
       "at": [
-        9,
-        4
+        13,
+        11
       ]
     },
     {
       "id": "le-long-viet",
       "unitId": "le-long-viet",
       "at": [
-        2,
-        4
+        3,
+        11
       ]
     },
     {
       "id": "dt-bo-1",
       "unitId": "quan-dien-tien",
       "at": [
-        9,
-        2
+        12,
+        6
       ]
     },
     {
       "id": "dt-bo-2",
       "unitId": "quan-dien-tien",
       "at": [
-        9,
-        7
+        12,
+        15
       ]
     },
     {
       "id": "dt-cung-1",
       "unitId": "cung-dien-tien",
       "at": [
-        7,
-        4
+        10,
+        11
       ]
     },
     {
       "id": "dt-bo-3",
       "unitId": "quan-dien-tien",
       "at": [
-        8,
-        5
+        11,
+        12
       ]
     }
   ],
@@ -130,8 +153,8 @@
       "id": "dong-thanh-vuong",
       "unitId": "dong-thanh-vuong",
       "at": [
-        19,
-        4
+        29,
+        11
       ],
       "behavior": "hold",
       "isBoss": true,
@@ -141,8 +164,8 @@
       "id": "dt-1",
       "unitId": "linh-dong-thanh",
       "at": [
-        14,
-        2
+        20,
+        6
       ],
       "behavior": "charge"
     },
@@ -150,8 +173,8 @@
       "id": "dt-2",
       "unitId": "linh-dong-thanh",
       "at": [
-        15,
-        4
+        21,
+        11
       ],
       "behavior": "charge"
     },
@@ -159,8 +182,8 @@
       "id": "dt-3",
       "unitId": "linh-dong-thanh",
       "at": [
-        14,
-        7
+        20,
+        16
       ],
       "behavior": "charge"
     },
@@ -168,8 +191,8 @@
       "id": "dt-4",
       "unitId": "linh-dong-thanh",
       "at": [
-        17,
-        2
+        23,
+        5
       ],
       "behavior": "charge"
     },
@@ -177,8 +200,8 @@
       "id": "dt-5",
       "unitId": "linh-dong-thanh",
       "at": [
-        17,
-        7
+        23,
+        17
       ],
       "behavior": "charge"
     },
@@ -186,8 +209,8 @@
       "id": "dtc-1",
       "unitId": "cung-dong-thanh",
       "at": [
-        16,
-        5
+        22,
+        12
       ],
       "behavior": "in-range"
     },
@@ -195,10 +218,28 @@
       "id": "dtc-2",
       "unitId": "cung-dong-thanh",
       "at": [
-        18,
-        3
+        25,
+        10
       ],
       "behavior": "in-range"
+    },
+    {
+      "id": "dt-11",
+      "unitId": "linh-dong-thanh",
+      "at": [
+        28,
+        10
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "dt-12",
+      "unitId": "linh-dong-thanh",
+      "at": [
+        28,
+        12
+      ],
+      "behavior": "hold"
     }
   ],
   "reinforcements": [
@@ -209,8 +250,8 @@
           "id": "dt-6",
           "unitId": "linh-dong-thanh",
           "at": [
-            21,
-            2
+            31,
+            6
           ],
           "behavior": "charge"
         },
@@ -218,8 +259,8 @@
           "id": "dt-7",
           "unitId": "linh-dong-thanh",
           "at": [
-            21,
-            4
+            31,
+            11
           ],
           "behavior": "charge"
         },
@@ -227,8 +268,8 @@
           "id": "dt-8",
           "unitId": "linh-dong-thanh",
           "at": [
-            21,
-            6
+            31,
+            16
           ],
           "behavior": "charge"
         }
@@ -241,8 +282,8 @@
           "id": "dt-9",
           "unitId": "linh-dong-thanh",
           "at": [
-            21,
-            3
+            31,
+            7
           ],
           "behavior": "charge"
         },
@@ -250,8 +291,8 @@
           "id": "dtc-3",
           "unitId": "cung-dong-thanh",
           "at": [
-            21,
-            5
+            31,
+            10
           ],
           "behavior": "in-range"
         },
@@ -259,8 +300,8 @@
           "id": "dt-10",
           "unitId": "linh-dong-thanh",
           "at": [
-            21,
-            7
+            31,
+            17
           ],
           "behavior": "charge"
         }
@@ -331,7 +372,7 @@
               "unitId": "thich-khach",
               "at": [
                 6,
-                3
+                4
               ],
               "behavior": "charge"
             },
@@ -340,8 +381,46 @@
               "unitId": "thich-khach",
               "at": [
                 6,
-                6
+                17
               ],
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kho-cam-quan",
+      "trigger": {
+        "reached": "kho-cam-quan"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p4-ch01-kho"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "cq-1",
+              "unitId": "quan-dien-tien",
+              "at": [
+                4,
+                4
+              ],
+              "auto": true,
+              "behavior": "charge"
+            },
+            {
+              "id": "cq-2",
+              "unitId": "quan-dien-tien",
+              "at": [
+                3,
+                5
+              ],
+              "auto": true,
               "behavior": "charge"
             }
           ]
@@ -349,7 +428,32 @@
       ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong trại Đông Thành",
+      "at": [
+        31,
+        13
+      ],
+      "loot": {
+        "promo": "chien-ma-lenh"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương ở phố ngoài thành",
+      "at": [
+        30,
+        15
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -425,7 +529,8 @@
   },
   "hints": [
     "Đứng vào ô ngay sau cổng bắc hoặc cổng nam là cài then cổng ấy; cổng giữa không đóng được.",
-    "Lượt 6 có kẻ lẻn vào điện: chừa người gần Thái tử."
+    "Lượt 6 có kẻ lẻn vào điện: chừa người gần Thái tử.",
+    "Kho vũ khí cấm quân ở góc tây bắc trong thành còn lính trực: tới đó gọi họ ra."
   ],
   "rewards": {
     "materials": 2
@@ -442,5 +547,29 @@
       "p4-ch01-post",
       "p4-ch01-ba-ngay"
     ]
-  }
+  },
+  "finds": [
+    {
+      "id": "kho-cam-quan",
+      "at": [
+        3,
+        4
+      ],
+      "name": "Kho vũ khí cấm quân",
+      "loot": {
+        "weapon": "giao-sat"
+      }
+    },
+    {
+      "id": "xom-bac",
+      "at": [
+        7,
+        4
+      ],
+      "name": "Nhà kho góc bắc",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
 }
