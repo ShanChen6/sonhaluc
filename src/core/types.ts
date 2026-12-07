@@ -3,9 +3,10 @@
 export type StatKey = "hp" | "atk" | "def" | "res" | "dex" | "spd" | "lck" | "mov";
 export type Stats = Record<StatKey, number>;
 
-export type Archetype = "lord" | "vanguard" | "flanker" | "wall" | "tactician" | "support" | "ranged" | "siege";
+export type Archetype = "lord" | "vanguard" | "flanker" | "wall" | "tactician" | "support" | "ranged" | "siege" | "beast";
 
-export type MoveType = "foot" | "cavalry" | "heavy" | "boat-light" | "boat-heavy" | "amphibious";
+/** `aquatic`: thú nước (cá sấu, cá mập, thuồng luồng): chỉ đi dưới nước (cá sấu thêm bãi bùn), không bị phạt bơi. */
+export type MoveType = "foot" | "cavalry" | "heavy" | "boat-light" | "boat-heavy" | "amphibious" | "aquatic";
 
 export type WeaponType =
   | "sword"
@@ -18,7 +19,9 @@ export type WeaponType =
   | "boat-transport"
   | "siege"
   | "firearm"
-  | "staff";
+  | "staff"
+  /** Nanh vuốt của thú hoang: ngoài vòng khắc chế. */
+  | "natural";
 
 /** Nhóm trong vòng khắc chế (content/rules/triangle.json). */
 export type TriangleClass = "sword" | "axe" | "spear" | "boat-light" | "boat-transport" | "boat-war";
@@ -67,10 +70,16 @@ export interface WeaponDef {
   range: [number, number];
   durability: number;
   durabilityCostPerUse: number;
-  effectiveAgainst?: ("fortification" | "boat-heavy" | "cavalry" | "shield")[];
+  effectiveAgainst?: ("fortification" | "boat-heavy" | "cavalry" | "shield" | "beast")[];
 }
 
-export type Faction = "player" | "enemy";
+/** Hai phe chính: có lượt, Sĩ khí, Lương thảo riêng. */
+export type Side = "player" | "enemy";
+/** `wild`: thú hoang, đi trong lượt địch, thù cả hai phe. */
+export type Faction = Side | "wild";
+
+/** Phe chính của một phe đơn vị (thú hoang không có Sĩ khí, Lương thảo hay lượt riêng). */
+export const sideOf = (f: Faction): Side | undefined => (f === "wild" ? undefined : f);
 
 /** `flee`: chạy về `goalArea` rồi rời bản đồ. `raid`: nhắm công trình phe kia (làng, tháp, cọc). */
 export type Behavior = "charge" | "hold" | "guard-area" | "in-range" | "flee" | "raid" | "march";
@@ -126,6 +135,10 @@ export interface UnitState {
   onZeroHp?: "retreat" | "capture" | "surrender";
   /** Đã chịu hàng ở 0 HP (`onZeroHp: "surrender"`): sang phe ta, tính như đã hạ. */
   surrendered?: boolean;
+  /** Thú hoang: vùng lãnh thổ. Chỉ đánh ai đứng trong vùng, không bước ra khỏi vùng. */
+  territory?: [number, number][];
+  /** Thú hoang: Lương thảo phe ta nhận khi đuổi hoặc hạ được nó. */
+  food?: number;
   /** Luôn hiện trong trận đêm (ví dụ bị lộ vị trí khi trời mưa). */
   revealed?: boolean;
   /** Đã rời bàn cờ: trốn thoát, rút lui hoặc bị bắt. */

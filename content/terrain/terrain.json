@@ -10,7 +10,8 @@
         "heavy": 1,
         "boat-light": null,
         "boat-heavy": null,
-        "amphibious": 1
+        "amphibious": 1,
+        "aquatic": null
       },
       "avoid": 0,
       "defBonus": 0,
@@ -25,7 +26,8 @@
         "heavy": 1,
         "boat-light": null,
         "boat-heavy": null,
-        "amphibious": 1
+        "amphibious": 1,
+        "aquatic": null
       },
       "avoid": 0,
       "defBonus": 0,
@@ -40,7 +42,8 @@
         "heavy": 2,
         "boat-light": null,
         "boat-heavy": null,
-        "amphibious": 2
+        "amphibious": 2,
+        "aquatic": null
       },
       "avoid": 20,
       "defBonus": 1,
@@ -57,7 +60,8 @@
         "heavy": 3,
         "boat-light": null,
         "boat-heavy": null,
-        "amphibious": 2
+        "amphibious": 2,
+        "aquatic": null
       },
       "avoid": 15,
       "defBonus": 1,
@@ -75,7 +79,8 @@
         "heavy": null,
         "boat-light": null,
         "boat-heavy": null,
-        "amphibious": null
+        "amphibious": null,
+        "aquatic": null
       },
       "avoid": 30,
       "defBonus": 2,
@@ -93,7 +98,8 @@
         "heavy": 3,
         "boat-light": 2,
         "boat-heavy": null,
-        "amphibious": 1
+        "amphibious": 1,
+        "aquatic": 1
       },
       "avoid": 10,
       "defBonus": 0,
@@ -111,7 +117,8 @@
         "heavy": null,
         "boat-light": 1,
         "boat-heavy": 2,
-        "amphibious": 2
+        "amphibious": 2,
+        "aquatic": 1
       },
       "avoid": 0,
       "defBonus": 0,
@@ -129,7 +136,8 @@
         "heavy": null,
         "boat-light": 1,
         "boat-heavy": 1,
-        "amphibious": 4
+        "amphibious": 4,
+        "aquatic": 1
       },
       "avoid": 0,
       "defBonus": 0,
@@ -146,7 +154,8 @@
         "heavy": 1,
         "boat-light": null,
         "boat-heavy": null,
-        "amphibious": 1
+        "amphibious": 1,
+        "aquatic": null
       },
       "avoid": 10,
       "defBonus": 1,
@@ -194,7 +203,8 @@
         "heavy": 1,
         "boat-light": null,
         "boat-heavy": null,
-        "amphibious": 1
+        "amphibious": 1,
+        "aquatic": null
       },
       "avoid": 5,
       "defBonus": 0,
@@ -239,7 +249,8 @@
         "heavy": 1,
         "boat-light": null,
         "boat-heavy": null,
-        "amphibious": 1
+        "amphibious": 1,
+        "aquatic": null
       },
       "avoid": 20,
       "defBonus": 2,
@@ -257,7 +268,8 @@
         "heavy": null,
         "boat-light": 1,
         "boat-heavy": 1,
-        "amphibious": 4
+        "amphibious": 4,
+        "aquatic": 1
       },
       "avoid": 0,
       "defBonus": 0,
@@ -275,7 +287,8 @@
         "heavy": null,
         "boat-light": 2,
         "boat-heavy": null,
-        "amphibious": 4
+        "amphibious": 4,
+        "aquatic": 1
       },
       "avoid": 10,
       "defBonus": 0,
@@ -292,7 +305,8 @@
         "heavy": 2,
         "boat-light": null,
         "boat-heavy": null,
-        "amphibious": 1
+        "amphibious": 1,
+        "aquatic": 2
       },
       "avoid": 5,
       "defBonus": 0,
@@ -309,7 +323,8 @@
         "heavy": 2,
         "boat-light": null,
         "boat-heavy": null,
-        "amphibious": 2
+        "amphibious": 2,
+        "aquatic": null
       },
       "avoid": 20,
       "defBonus": 3,
@@ -327,7 +342,8 @@
         "heavy": 1,
         "boat-light": null,
         "boat-heavy": null,
-        "amphibious": 1
+        "amphibious": 1,
+        "aquatic": null
       },
       "avoid": 10,
       "defBonus": 2,
@@ -345,7 +361,8 @@
         "heavy": null,
         "boat-light": null,
         "boat-heavy": null,
-        "amphibious": null
+        "amphibious": null,
+        "aquatic": null
       },
       "avoid": 0,
       "defBonus": 0,
@@ -362,7 +379,8 @@
         "heavy": 2,
         "boat-light": null,
         "boat-heavy": null,
-        "amphibious": 1
+        "amphibious": 1,
+        "aquatic": null
       },
       "avoid": 25,
       "defBonus": 2,
@@ -404,7 +422,8 @@
         "heavy": null,
         "boat-light": null,
         "boat-heavy": null,
-        "amphibious": null
+        "amphibious": null,
+        "aquatic": null
       },
       "avoid": 0,
       "defBonus": 0,
@@ -421,7 +440,8 @@
         "heavy": 1,
         "boat-light": 1,
         "boat-heavy": 2,
-        "amphibious": 1
+        "amphibious": 1,
+        "aquatic": 1
       },
       "avoid": 0,
       "defBonus": 0,
@@ -462,7 +482,8 @@
         "heavy": 1,
         "boat-light": null,
         "boat-heavy": null,
-        "amphibious": 1
+        "amphibious": 1,
+        "aquatic": null
       },
       "avoid": 5,
       "defBonus": 0,
@@ -479,7 +500,8 @@
         "heavy": 1,
         "boat-light": null,
         "boat-heavy": null,
-        "amphibious": 1
+        "amphibious": 1,
+        "aquatic": null
       },
       "avoid": 15,
       "defBonus": 2,
@@ -497,7 +519,8 @@
         "heavy": null,
         "boat-light": null,
         "boat-heavy": null,
-        "amphibious": null
+        "amphibious": null,
+        "aquatic": null
       },
       "avoid": 0,
       "defBonus": 0,
@@ -514,7 +537,8 @@
         "heavy": null,
         "boat-light": null,
         "boat-heavy": null,
-        "amphibious": null
+        "amphibious": null,
+        "aquatic": null
       },
       "avoid": 0,
       "defBonus": 0,
@@ -531,7 +555,8 @@
         "heavy": 3,
         "boat-light": 2,
         "boat-heavy": null,
-        "amphibious": 1
+        "amphibious": 1,
+        "aquatic": 1
       },
       "avoid": 15,
       "defBonus": 0,
@@ -549,7 +574,8 @@
         "heavy": 2,
         "boat-light": 1,
         "boat-heavy": null,
-        "amphibious": 1
+        "amphibious": 1,
+        "aquatic": 1
       },
       "avoid": 0,
       "defBonus": 0,

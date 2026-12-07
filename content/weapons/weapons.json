@@ -29,7 +29,8 @@
       "durability": 40,
       "durabilityCostPerUse": 1,
       "effectiveAgainst": [
-        "cavalry"
+        "cavalry",
+        "beast"
       ]
     },
     {
@@ -46,7 +47,8 @@
       "durability": 40,
       "durabilityCostPerUse": 1,
       "effectiveAgainst": [
-        "cavalry"
+        "cavalry",
+        "beast"
       ]
     },
     {
@@ -206,7 +208,8 @@
       "durability": 30,
       "durabilityCostPerUse": 1,
       "effectiveAgainst": [
-        "cavalry"
+        "cavalry",
+        "beast"
       ]
     },
     {
@@ -264,6 +267,118 @@
       ],
       "durability": 15,
       "durabilityCostPerUse": 1
+    },
+    {
+      "id": "nanh-vuot-ho",
+      "name": "Nanh vuốt hổ",
+      "type": "natural",
+      "might": 8,
+      "hit": 85,
+      "crit": 10,
+      "range": [
+        1,
+        1
+      ],
+      "durability": 99,
+      "durabilityCostPerUse": 0
+    },
+    {
+      "id": "nanh-vuot-bao",
+      "name": "Nanh vuốt báo",
+      "type": "natural",
+      "might": 5,
+      "hit": 95,
+      "crit": 10,
+      "range": [
+        1,
+        1
+      ],
+      "durability": 99,
+      "durabilityCostPerUse": 0
+    },
+    {
+      "id": "nanh-lon-rung",
+      "name": "Nanh lợn rừng",
+      "type": "natural",
+      "might": 6,
+      "hit": 80,
+      "crit": 0,
+      "range": [
+        1,
+        1
+      ],
+      "durability": 99,
+      "durabilityCostPerUse": 0
+    },
+    {
+      "id": "vuot-gau",
+      "name": "Vuốt gấu",
+      "type": "natural",
+      "might": 7,
+      "hit": 75,
+      "crit": 0,
+      "range": [
+        1,
+        1
+      ],
+      "durability": 99,
+      "durabilityCostPerUse": 0
+    },
+    {
+      "id": "voi-nga-voi",
+      "name": "Vòi ngà voi",
+      "type": "natural",
+      "might": 9,
+      "hit": 70,
+      "crit": 0,
+      "range": [
+        1,
+        1
+      ],
+      "durability": 99,
+      "durabilityCostPerUse": 0
+    },
+    {
+      "id": "ham-ca-sau",
+      "name": "Hàm cá sấu",
+      "type": "natural",
+      "might": 9,
+      "hit": 75,
+      "crit": 5,
+      "range": [
+        1,
+        1
+      ],
+      "durability": 99,
+      "durabilityCostPerUse": 0
+    },
+    {
+      "id": "ham-ca-map",
+      "name": "Hàm cá mập",
+      "type": "natural",
+      "might": 7,
+      "hit": 80,
+      "crit": 5,
+      "range": [
+        1,
+        1
+      ],
+      "durability": 99,
+      "durabilityCostPerUse": 0
+    },
+    {
+      "id": "than-thuong-luong",
+      "name": "Thân thuồng luồng",
+      "type": "natural",
+      "might": 10,
+      "hit": 80,
+      "crit": 0,
+      "range": [
+        1,
+        1
+      ],
+      "durability": 99,
+      "durabilityCostPerUse": 0
     }
   ]
 }

@@ -149,7 +149,7 @@ function checkChapter(f: string, c: ChapterDef): void {
   const occupied = new Set<string>();
   const events = c.events ?? [];
   const spawned = events.flatMap((e) => e.effects.flatMap((x) => (x.type === "spawn" ? x.units : [])));
-  const all = [...c.player, ...c.enemies, ...c.reinforcements.flatMap((w) => w.units), ...spawned];
+  const all = [...c.player, ...c.enemies, ...(c.wild ?? []), ...c.reinforcements.flatMap((w) => w.units), ...spawned];
   const unitOfId = new Map<string, string>();
   const tileAt = ([x, y]: readonly [number, number]) => legend[rows[y]?.[x] ?? ""] ?? "";
   for (const p of all) {
@@ -174,9 +174,10 @@ function checkChapter(f: string, c: ChapterDef): void {
     if (!unitIds.has(p.unitId)) err(`${p.id}: không có đơn vị ${p.unitId}`);
     if (p.weaponId && !weaponIds.has(p.weaponId)) err(`${p.id}: không có vũ khí ${p.weaponId}`);
     if (p.guardArea && !(p.guardArea in c.areas)) err(`${p.id}: không có vùng ${p.guardArea}`);
+    if (p.territory && !(p.territory in c.areas)) err(`${p.id}: không có vùng ${p.territory}`);
     if (!inBounds(p.at)) err(`${p.id}: vị trí ${p.at.join(",")} ra ngoài bản đồ`);
   }
-  for (const p of [...c.player, ...c.enemies]) {
+  for (const p of [...c.player, ...c.enemies, ...(c.wild ?? [])]) {
     if (p.aboard) continue;
     const k = p.at.join(",");
     if (occupied.has(k)) err(`${p.id}: ô ${k} đã có quân`);

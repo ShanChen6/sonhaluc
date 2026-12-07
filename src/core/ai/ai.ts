@@ -36,14 +36,16 @@ function priorityOf(setup: BattleSetup, me: UnitState, t: UnitState): number {
   return p;
 }
 
-/** Phe đối địch của một đơn vị (NPC tự hành phe ta đánh quân địch). */
-const foeOf = (me: UnitState) => (me.faction === "player" ? "enemy" : "player");
+/** Mọi đơn vị khác phe (phe ta, phe địch và thú hoang đều thù nhau). Thú hoang không đánh công trình. */
+const foesOf = (s: BattleState, me: UnitState): UnitState[] => alive(s).filter((u) => u.faction !== me.faction && !(me.faction === "wild" && u.structure));
+
+const inTiles = (tiles: readonly Pos[], p: Pos): boolean => tiles.some((t) => t[0] === p[0] && t[1] === p[1]);
 
 /** Sát thương kỳ vọng mỗi ô phải nhận ở lượt người chơi tới, từ mọi đơn vị ta đánh tới được ô đó. */
 function threatAt(ctx: CombatContext, s: BattleState, me: UnitState, threats: Map<string, Set<number>>, tile: Pos): number {
   const k = posKey(tile);
   let total = 0;
-  for (const p of alive(s, foeOf(me))) {
+  for (const p of foesOf(s, me)) {
     if (!threats.get(p.id)?.has(k)) continue;
     const st = strikeStats(ctx, { unit: p, pos: p.pos }, { unit: me, pos: tile }, p.durability, true);
     total += (Math.min(me.hp, st.damage) * st.hit) / 100;
@@ -64,7 +66,10 @@ function candidatesFor(setup: BattleSetup, s: BattleState, me: UnitState, threat
 
   const board = boardOf(setup, s);
   const reach = reachable(board, setup.set, s.units, me);
-  const stands: Pos[] = behavior === "hold" || me.structure ? [me.pos] : [...reach.cost.keys()].map(unKey);
+  const all: Pos[] = behavior === "hold" || me.structure ? [me.pos] : [...reach.cost.keys()].map(unKey);
+  // Thú hoang có lãnh thổ: không bước ra ngoài vùng, chỉ nhắm ai đang đứng trong vùng.
+  const territory = me.faction === "wild" ? me.territory : undefined;
+  const stands = territory ? all.filter((p) => inTiles(territory, p) || (p[0] === me.pos[0] && p[1] === me.pos[1])) : all;
 
   // Chạy trốn: không đánh, chỉ đi gần vùng đích nhất (tới nơi thì rời bản đồ).
   // Hành quân (`march`): cũng chỉ đi về vùng đích, không đánh, tới nơi thì đứng đó (ví dụ tướng địch tới nhận hàng).
@@ -79,8 +84,9 @@ function candidatesFor(setup: BattleSetup, s: BattleState, me: UnitState, threat
   }
 
   // Đánh phá: nhắm công trình phe ta (làng, tháp, cụm cọc) nếu còn; hết thì xông vào như `charge`.
-  const structures = alive(s, foeOf(me)).filter((u) => u.structure);
-  const foes = behavior === "raid" && structures.length > 0 ? structures : alive(s, foeOf(me));
+  const structures = foesOf(s, me).filter((u) => u.structure);
+  const everyone = territory ? foesOf(s, me).filter((u) => inTiles(territory, u.pos)) : foesOf(s, me);
+  const foes = behavior === "raid" && structures.length > 0 ? structures : everyone;
   // Đơn vị được Phạm Lệnh Công che không bị nhắm tới (vẫn dùng làm đích khi áp sát).
   const targets = foes.filter((u) => !isShielded(s.units, u));
 
@@ -121,8 +127,8 @@ function candidatesFor(setup: BattleSetup, s: BattleState, me: UnitState, threat
   }
   if (out.length > 0) return out;
 
-  // Không đánh được ai.
-  if (behavior === "hold" || behavior === "in-range") return [{ to: me.pos, score: 0, canKill: false }];
+  // Không đánh được ai. Thú hoang không ai trong lãnh thổ thì đứng yên.
+  if (behavior === "hold" || behavior === "in-range" || (territory && foes.length === 0)) return [{ to: me.pos, score: 0, canKill: false }];
   const dist = distanceField(board, setup.set, me, foes.map((f) => f.pos));
   for (const to of stands) {
     const d = dist.get(posKey(to));
@@ -143,12 +149,13 @@ function rank(me: UnitState, best: Candidate): number {
 
 /** Lệnh kế tiếp cho các đơn vị máy điều khiển của `side`: quân địch ở lượt địch, NPC tự hành phe ta (`auto`) ở cuối lượt ta. */
 function nextAiCommand(setup: BattleSetup, s: BattleState, side: "enemy" | "ally"): Command {
-  const pending = side === "enemy" ? alive(s, "enemy").filter((u) => !u.acted && !u.passive) : alive(s, "player").filter((u) => u.auto && !u.acted && !u.passive && !u.gone);
+  const pending = side === "enemy" ? alive(s).filter((u) => (u.faction === "enemy" || u.faction === "wild") && !u.acted && !u.passive) : alive(s, "player").filter((u) => u.auto && !u.acted && !u.passive && !u.gone);
   if (s.phase !== (side === "enemy" ? "enemy" : "player") || pending.length === 0 || s.outcome !== "ongoing") return { type: "end-turn" };
 
-  // Vùng đe dọa của từng đơn vị phe đối địch, tính một lần theo vị trí hiện tại.
+  // Vùng đe dọa của từng đơn vị có thể là đối thủ, tính một lần theo vị trí hiện tại.
   const threats = new Map<string, Set<number>>();
-  for (const p of alive(s, side === "enemy" ? "player" : "enemy")) {
+  const wild = s.units.some((u) => u.faction === "wild");
+  for (const p of alive(s).filter((u) => !u.passive && (wild ? true : u.faction === (side === "enemy" ? "player" : "enemy")))) {
     const board = boardOf(setup, s);
     const r = reachable(board, setup.set, s.units, p);
     const set = attackTiles(board, r, p.weapon.range);

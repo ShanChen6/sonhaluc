@@ -1,0 +1,201 @@
+{
+  "$comment": "Thú hoang (phe `wild`): dùng chung mọi phần. `food` = Lương thảo phe ta nhận khi đuổi hoặc hạ được. Thuồng luồng là truyền thuyết. Số tạm.",
+  "units": [
+    {
+      "id": "ho",
+      "name": "Hổ",
+      "label": "Hổ",
+      "part": 1,
+      "isHistorical": false,
+      "archetypes": [
+        "beast",
+        "flanker"
+      ],
+      "moveType": "foot",
+      "weaponId": "nanh-vuot-ho",
+      "transient": true,
+      "stats": {
+        "hp": 26,
+        "atk": 8,
+        "def": 3,
+        "res": 0,
+        "dex": 7,
+        "spd": 8,
+        "lck": 2,
+        "mov": 6
+      },
+      "food": 4
+    },
+    {
+      "id": "bao",
+      "name": "Báo",
+      "label": "Báo",
+      "part": 1,
+      "isHistorical": false,
+      "archetypes": [
+        "flanker"
+      ],
+      "moveType": "foot",
+      "weaponId": "nanh-vuot-bao",
+      "transient": true,
+      "stats": {
+        "hp": 18,
+        "atk": 6,
+        "def": 2,
+        "res": 0,
+        "dex": 8,
+        "spd": 10,
+        "lck": 2,
+        "mov": 6
+      },
+      "food": 2
+    },
+    {
+      "id": "lon-rung",
+      "name": "Lợn rừng",
+      "label": "Lợn",
+      "part": 1,
+      "isHistorical": false,
+      "archetypes": [
+        "vanguard"
+      ],
+      "moveType": "foot",
+      "weaponId": "nanh-lon-rung",
+      "transient": true,
+      "stats": {
+        "hp": 20,
+        "atk": 6,
+        "def": 4,
+        "res": 0,
+        "dex": 4,
+        "spd": 5,
+        "lck": 2,
+        "mov": 5
+      },
+      "food": 3
+    },
+    {
+      "id": "gau",
+      "name": "Gấu",
+      "label": "Gấu",
+      "part": 1,
+      "isHistorical": false,
+      "archetypes": [
+        "beast",
+        "wall"
+      ],
+      "moveType": "foot",
+      "weaponId": "vuot-gau",
+      "transient": true,
+      "stats": {
+        "hp": 32,
+        "atk": 7,
+        "def": 5,
+        "res": 0,
+        "dex": 4,
+        "spd": 3,
+        "lck": 2,
+        "mov": 4
+      },
+      "food": 4
+    },
+    {
+      "id": "voi-rung",
+      "name": "Voi rừng",
+      "label": "Voi",
+      "part": 1,
+      "isHistorical": false,
+      "archetypes": [
+        "beast",
+        "wall"
+      ],
+      "moveType": "heavy",
+      "weaponId": "voi-nga-voi",
+      "transient": true,
+      "stats": {
+        "hp": 40,
+        "atk": 9,
+        "def": 6,
+        "res": 0,
+        "dex": 3,
+        "spd": 2,
+        "lck": 2,
+        "mov": 4
+      },
+      "food": 5
+    },
+    {
+      "id": "ca-sau",
+      "name": "Cá sấu",
+      "label": "Sấu",
+      "part": 1,
+      "isHistorical": false,
+      "archetypes": [
+        "beast",
+        "vanguard"
+      ],
+      "moveType": "aquatic",
+      "weaponId": "ham-ca-sau",
+      "transient": true,
+      "stats": {
+        "hp": 28,
+        "atk": 8,
+        "def": 6,
+        "res": 0,
+        "dex": 4,
+        "spd": 3,
+        "lck": 2,
+        "mov": 4
+      },
+      "food": 3
+    },
+    {
+      "id": "ca-map",
+      "name": "Cá mập",
+      "label": "Mập",
+      "part": 1,
+      "isHistorical": false,
+      "archetypes": [
+        "flanker"
+      ],
+      "moveType": "aquatic",
+      "weaponId": "ham-ca-map",
+      "transient": true,
+      "stats": {
+        "hp": 22,
+        "atk": 7,
+        "def": 3,
+        "res": 0,
+        "dex": 6,
+        "spd": 7,
+        "lck": 2,
+        "mov": 6
+      },
+      "food": 2
+    },
+    {
+      "id": "thuong-luong",
+      "name": "Thuồng luồng (truyền thuyết)",
+      "label": "Luồng",
+      "part": 1,
+      "isHistorical": false,
+      "archetypes": [
+        "beast",
+        "wall"
+      ],
+      "moveType": "aquatic",
+      "weaponId": "than-thuong-luong",
+      "transient": true,
+      "stats": {
+        "hp": 36,
+        "atk": 9,
+        "def": 5,
+        "res": 0,
+        "dex": 5,
+        "spd": 4,
+        "lck": 2,
+        "mov": 5
+      }
+    }
+  ]
+}

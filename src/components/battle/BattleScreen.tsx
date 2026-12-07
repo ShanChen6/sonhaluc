@@ -149,7 +149,7 @@ function describe(e: BattleEvent, s: BattleState): string | null {
     case "notice":
       return e.text;
     case "switch":
-      return `${e.unitIds.map(name).join(", ")} ${e.faction === "player" ? "về phe ta" : "theo phe địch"}`;
+      return `${e.unitIds.map(name).join(", ")} ${e.faction === "player" ? "về phe ta" : e.faction === "wild" ? "thành thú hoang" : "theo phe địch"}`;
     case "supply":
       return e.starved ? `Hết Lương thảo: toàn quân suy yếu` : `Lương thảo −${e.cost} (còn ${e.remaining})`;
     case "heal":
@@ -246,7 +246,7 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
   const grid = useMemo(() => boardOf(setup, state), [setup, state]);
   // Trận đêm: quân địch ngoài tầm nhìn bị ẩn khỏi bàn cờ và không chọn được.
   const seen = useMemo(() => visibleEnemies(setup, state), [setup, state]);
-  const shown = useCallback((u: UnitState) => u.faction !== "enemy" || !seen || seen.has(u.id), [seen]);
+  const shown = useCallback((u: UnitState) => u.faction === "player" || !seen || seen.has(u.id), [seen]);
   const unitAt = useCallback((p: Pos) => alive(state).find((u) => u.pos[0] === p[0] && u.pos[1] === p[1] && shown(u)), [state, shown]);
 
   const run = useCallback(
@@ -288,7 +288,7 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
 
   const targetsFrom = useCallback(
     (u: UnitState, from: Pos) =>
-      alive(state, u.faction === "player" ? "enemy" : "player").filter((e) => shown(e) && inRange(from, e.pos, u.weapon.range) && !isShielded(state.units, e) && !hiddenFrom(setup, state, from, e)),
+      alive(state).filter((e) => e.faction !== u.faction && shown(e) && inRange(from, e.pos, u.weapon.range) && !isShielded(state.units, e) && !hiddenFrom(setup, state, from, e)),
     [setup, state, shown],
   );
   /** Đồng đội chủ chốt đứng kề `from` để trao đổi đồ (NPC không có túi). */
@@ -299,7 +299,7 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
 
   const inspectUnit = inspect ? unitAt(inspect) : undefined;
   const enemyReach = useMemo(() => {
-    if (!inspectUnit || inspectUnit.faction !== "enemy" || selected) return undefined;
+    if (!inspectUnit || inspectUnit.faction === "player" || selected) return undefined;
     const r = reachable(grid, setup.set, state.units, inspectUnit);
     const at = attackTiles(grid, r, inspectUnit.weapon.range);
     return { move: new Set(r.cost.keys()), attack: at };
@@ -308,9 +308,11 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
   const danger = useMemo(() => {
     if (!showDanger) return undefined;
     const out = new Set<number>();
-    for (const e of alive(state, "enemy").filter(shown)) {
+    for (const e of alive(state).filter((x) => x.faction !== "player" && shown(x))) {
       const r = reachable(grid, setup.set, state.units, e);
-      for (const k of attackTiles(grid, r, e.weapon.range)) out.add(k);
+      // Thú hoang chỉ đánh ai đứng trong lãnh thổ của nó.
+      const home = e.territory ? new Set(e.territory.map(posKey)) : undefined;
+      for (const k of attackTiles(grid, r, e.weapon.range)) if (!home || home.has(k)) out.add(k);
     }
     return out;
   }, [showDanger, grid, setup.set, state, shown]);
@@ -399,7 +401,7 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
         if (p[0] === me.pos[0] && p[1] === me.pos[1]) return setMode({ k: "menu", id: me.id, to: p });
         const r = reachable(grid, setup.set, state.units, me);
         if (r.cost.has(posKey(p))) return setMode({ k: "menu", id: me.id, to: p });
-        if (who && who.faction === "enemy") {
+        if (who && who.faction !== "player") {
           // Chạm thẳng vào địch: chọn ô đứng gần nhất đánh tới được, hiện dự báo; chạm lần nữa là đánh.
           const stands = [...r.cost.entries()].filter(([k]) => inRange(unKey(k), who.pos, me.weapon.range)).sort((a, b) => a[1] - b[1] || a[0] - b[0]);
           const best = stands[0];
@@ -909,7 +911,7 @@ function UnitCard({ u, cargo }: { u: UnitState; cargo?: string[] }) {
   return (
     <div className="rounded border border-dam/30 p-2 text-sm" data-testid="unit-card">
       <p className="font-semibold">
-        {u.name} <span className="font-normal text-dam">({u.faction === "player" ? "ta" : "địch"})</span>
+        {u.name} <span className="font-normal text-dam">({u.faction === "player" ? "ta" : u.faction === "wild" ? "thú hoang" : "địch"})</span>
         {u.moveType === "cavalry" && <span data-testid="role" className="font-normal"> · Kỵ binh</span>}
         {u.shield && <span data-testid="role" className="font-normal"> · Khiên binh</span>}
         {u.swimming && <span data-testid="swimming" className="font-normal"> · Đang bơi (đi chậm, không đánh trả)</span>}

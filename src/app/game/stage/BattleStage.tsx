@@ -77,6 +77,8 @@ const INK = 0x1f1a14;
 const PLAYER = 0x2b4a6f;
 const MOVE = 0x2f6fd6;
 const ENEMY = 0x9b2d20;
+/** Thú hoang: nâu vàng đất, khác hẳn đỏ của địch. */
+const WILD = 0x7a5a1e;
 /** NPC tự hành phe ta (viện binh đồng minh). */
 const ALLY = 0x3f7a4a;
 const GOLD = 0xc9a227;
@@ -371,8 +373,8 @@ export default function BattleStage({ view, onTile, onHover, onLayout }: Props) 
           c.position.set(pos[0] * size + size / 2, pos[1] * size + size / 2);
           const g = new PIXI.Graphics();
           const r = size * 0.38;
-          const color = u.faction === "player" ? (u.auto ? ALLY : PLAYER) : ENEMY;
-          const alpha = u.acted && !u.passive && u.faction === v.phase ? 0.45 : 1;
+          const color = u.faction === "player" ? (u.auto ? ALLY : PLAYER) : u.faction === "wild" ? WILD : ENEMY;
+          const alpha = u.acted && !u.passive && (u.faction === v.phase || (u.faction === "wild" && v.phase === "enemy")) ? 0.45 : 1;
           // Công trình vẽ ô vuông, đơn vị vẽ hình tròn.
           if (u.structure) g.rect(-r, -r, r * 2, r * 2).fill({ color, alpha }).stroke({ width: 2, color: INK, alpha: 0.6 });
           else if (u.moveType === "boat-light" || u.moveType === "boat-heavy") {
@@ -406,7 +408,7 @@ export default function BattleStage({ view, onTile, onHover, onLayout }: Props) 
           // Thanh máu.
           const w = size * 0.7;
           g.rect(-w / 2, r + 1, w, 4).fill({ color: 0x000000, alpha: 0.2 });
-          g.rect(-w / 2, r + 1, (w * u.hp) / u.stats.hp, 4).fill(u.faction === "player" ? 0x4f8a5b : 0xc0582b);
+          g.rect(-w / 2, r + 1, (w * u.hp) / u.stats.hp, 4).fill(u.faction === "player" ? 0x4f8a5b : u.faction === "wild" ? 0xb08a2e : 0xc0582b);
           c.addChild(g);
           const label: Text = new PIXI.Text({
             text: u.label ?? shortName(u.name),

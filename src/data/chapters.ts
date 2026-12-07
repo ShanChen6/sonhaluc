@@ -5,7 +5,7 @@ import { gridFromRows, type Pos } from "../core/grid/grid";
 import type { Objectives } from "../core/objectives/objectives";
 import { createBattle, type BattleSetup, type BattleState } from "../core/turn/battle";
 import type { Effect, ScriptEvent } from "../core/turn/script";
-import type { UnitState } from "../core/types";
+import type { Faction, UnitState } from "../core/types";
 import enemiesP1 from "../../content/units/enemies-part-1.json";
 import unitsP1 from "../../content/units/part-1.json";
 import enemiesP2 from "../../content/units/enemies-part-2.json";
@@ -25,6 +25,7 @@ import unitsP9 from "../../content/units/part-9.json";
 import enemiesP10 from "../../content/units/enemies-part-10.json";
 import unitsP10 from "../../content/units/part-10.json";
 import unitsTraining from "../../content/units/thao-luyen.json";
+import unitsWild from "../../content/units/wild.json";
 import ch01 from "../../content/chapters/part-1/p1-ch01.json";
 import ch02 from "../../content/chapters/part-1/p1-ch02.json";
 import ch03 from "../../content/chapters/part-1/p1-ch03.json";
@@ -174,7 +175,7 @@ import { item, LOOT_DEFS, RULESET, weapon } from "./rules";
 import { chapterSchema, classFileSchema, libraryFileSchema, storyFileSchema, supportFileSchema, unitFileSchema, type ChapterDef, type LibraryPage, type StoryScene, type SupportPairDef, type UnitDef } from "./schema";
 
 // Parse bằng Zod khi nạp: JSON nhập vào không mang kiểu tuple, và lỗi nội dung lộ ra ngay.
-export const UNIT_DEFS: UnitDef[] = [unitsP1, enemiesP1, unitsP2, enemiesP2, unitsP4, enemiesP4, unitsP5, enemiesP5, unitsP6, enemiesP6, unitsP7, enemiesP7, unitsP8, enemiesP8, unitsP9, enemiesP9, unitsP10, enemiesP10, unitsTraining].flatMap((f) => unitFileSchema.parse(f).units);
+export const UNIT_DEFS: UnitDef[] = [unitsP1, enemiesP1, unitsP2, enemiesP2, unitsP4, enemiesP4, unitsP5, enemiesP5, unitsP6, enemiesP6, unitsP7, enemiesP7, unitsP8, enemiesP8, unitsP9, enemiesP9, unitsP10, enemiesP10, unitsTraining, unitsWild].flatMap((f) => unitFileSchema.parse(f).units);
 /** Mọi chương đã có, theo thứ tự chơi (hết phần này sang phần sau). */
 export const CHAPTERS: ChapterDef[] = [ch01, ch02, ch03, ch04, ch05, ch06, ch07, ch08, ch09, ch10, p2ch01, p2ch02, p2ch03, p2ch04, p2ch05, p2ch06, p2ch07, p2ch08, p2ch09, p2ch10, p2ch11, p3ch01, p3ch02, p3ch03, p3ch04, p3ch05, p3ch06, p3ch07, p3ch08, p3ch09, p3ch10, p3ch11, p4ch01, p4ch02, p4ch03, p4ch04, p4ch05, p4ch06, p4ch07, p4ch08, p4ch09, p4ch10, p5ch01, p5ch02, p5ch03, p5ch04, p5ch05, p5ch06, p5ch07, p5ch08, p5ch09, p5ch10, p6ch01, p6ch02, p6ch03, p6ch04, p6ch05, p6ch06, p6ch07, p6ch08, p6ch09, p6ch10, p6ch11, p6ch12, p6ch13, p6ch14, p6ch15, p7ch01, p7ch02, p7ch03, p7ch04, p7ch05, p7ch06, p7ch07, p7ch08, p7ch09, p7ch10, p8ch01, p8ch02, p8ch03, p8ch04, p8ch05, p8ch06, p8ch07, p8ch08, p8ch09, p8ch10, p8ch11, p8ch12, p9ch01, p9ch02, p9ch03, p9ch04, p9ch05, p9ch06, p9ch07, p9ch08, p9ch09, p9ch10, p10ch01, p10ch02, p10ch03, p10ch04, p10ch05, p10ch06, p10ch07, p10ch08, p10ch09, p10ch10, p10ch11, p10ch12].map((c) => chapterSchema.parse(c));
 
@@ -284,7 +285,7 @@ type Placement = ChapterDef["player"][number];
 /** Mọi ô đặt quân của chương: phe ta, phe địch, viện binh và đơn vị do sự kiện đưa vào. */
 function allPlacements(def: ChapterDef): Placement[] {
   const spawned = (def.events ?? []).flatMap((e) => e.effects.flatMap((x) => (x.type === "spawn" ? x.units : [])));
-  return [...def.player, ...def.enemies, ...def.reinforcements.flatMap((w) => w.units), ...spawned];
+  return [...def.player, ...def.enemies, ...(def.wild ?? []), ...def.reinforcements.flatMap((w) => w.units), ...spawned];
 }
 
 /** id UnitDef của một id đặt quân trong chương (kể cả đơn vị đổi phe hay do sự kiện đưa vào). */
@@ -292,7 +293,7 @@ export function placementUnitId(def: ChapterDef, id: string): string | undefined
   return allPlacements(def).find((p) => p.id === id)?.unitId;
 }
 
-function instantiate(p: Placement, faction: "player" | "enemy", areas: Record<string, Pos[]>, practice?: boolean): UnitState {
+function instantiate(p: Placement, faction: Faction, areas: Record<string, Pos[]>, practice?: boolean): UnitState {
   const def = UNIT_DEFS.find((d) => d.id === p.unitId);
   if (!def) throw new Error(`Không có đơn vị ${p.unitId}`);
   const w = weapon(p.weaponId ?? def.weaponId);
@@ -313,6 +314,8 @@ function instantiate(p: Placement, faction: "player" | "enemy", areas: Record<st
     isBoss: p.isBoss,
     behavior: p.behavior,
     guardArea: p.guardArea ? areas[p.guardArea] : undefined,
+    ...(p.territory ? { territory: areas[p.territory] } : {}),
+    ...(def.food ? { food: def.food } : {}),
     skills: def.skills,
     level: p.level ?? def.level ?? 1,
     exp: 0,
@@ -477,7 +480,11 @@ export function loadChapter(id: string, opts: LoadOptions = {}): LoadedChapter {
     return { ...u, stats, hp: stats.hp };
   });
   setup.supports = linksFor(SUPPORTS[def.part] ?? [], progress, players.map((u) => u.id));
-  const units = [...players, ...def.enemies.map((p) => instantiate(p, "enemy", areas, def.practice)).map((u, i) => (def.training ? scaleToLevel(u, unitDef(def.enemies[i]!.unitId)) : u))];
+  const units = [
+    ...players,
+    ...def.enemies.map((p) => instantiate(p, "enemy", areas, def.practice)).map((u, i) => (def.training ? scaleToLevel(u, unitDef(def.enemies[i]!.unitId)) : u)),
+    ...(def.wild ?? []).map((p) => instantiate(p, "wild", areas)),
+  ];
   return {
     def,
     setup,

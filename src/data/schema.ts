@@ -6,10 +6,12 @@ import type { Condition } from "../core/objectives/objectives";
 const pos = z.tuple([z.number().int().nonnegative(), z.number().int().nonnegative()]);
 const statsShape = { hp: z.number(), atk: z.number(), def: z.number(), res: z.number(), dex: z.number(), spd: z.number(), lck: z.number(), mov: z.number() };
 const stats = z.object(statsShape).strict();
-const moveType = z.enum(["foot", "cavalry", "heavy", "boat-light", "boat-heavy", "amphibious"]);
-const archetype = z.enum(["lord", "vanguard", "flanker", "wall", "tactician", "support", "ranged", "siege"]);
+const moveType = z.enum(["foot", "cavalry", "heavy", "boat-light", "boat-heavy", "amphibious", "aquatic"]);
+const archetype = z.enum(["lord", "vanguard", "flanker", "wall", "tactician", "support", "ranged", "siege", "beast"]);
 const behavior = z.enum(["charge", "hold", "guard-area", "in-range", "flee", "raid", "march"]);
 const faction = z.enum(["player", "enemy"]);
+/** Phe khi sinh đơn vị: thêm thú hoang. */
+const spawnFaction = z.enum(["player", "enemy", "wild"]);
 
 export const unitDefSchema = z
   .object({
@@ -32,6 +34,8 @@ export const unitDefSchema = z
     passive: z.boolean().optional(),
     /** Khiên binh (đỡ cung nỏ, bị rìu khắc). */
     shield: z.boolean().optional(),
+    /** Thú hoang: Lương thảo phe ta nhận khi đuổi hoặc hạ được. */
+    food: z.number().int().positive().optional(),
     /** Không ghi vào đội hình (dân thường, cận thần). */
     transient: z.boolean().optional(),
     /** Cùng một nhân vật lịch sử ở phần khác (id UnitDef gốc), để tính Di sản nhân vật. */
@@ -89,6 +93,8 @@ const placement = z
     at: pos,
     behavior: behavior.optional(),
     guardArea: z.string().optional(),
+    /** Thú hoang: tên vùng lãnh thổ (chỉ đánh ai trong vùng, không ra khỏi vùng). */
+    territory: z.string().optional(),
     isBoss: z.boolean().optional(),
     level: z.number().int().min(1).max(20).optional(),
     moveType: moveType.optional(),
@@ -114,7 +120,7 @@ const trigger = z.union([
 const effect = z.union([
   z.object({ type: z.literal("scene"), id: z.string() }).strict(),
   z.object({ type: z.literal("notice"), text: z.string().min(1) }).strict(),
-  z.object({ type: z.literal("spawn"), faction, units: z.array(placement).min(1), exact: z.boolean().optional() }).strict(),
+  z.object({ type: z.literal("spawn"), faction: spawnFaction, units: z.array(placement).min(1), exact: z.boolean().optional() }).strict(),
   z.object({ type: z.literal("set-tiles"), area: z.string(), terrain: z.string() }).strict(),
   z.object({ type: z.literal("set-faction"), units: z.array(z.string()).min(1), faction }).strict(),
   z.object({ type: z.literal("set-behavior"), units: z.array(z.string()).min(1), behavior, goalArea: z.string().optional() }).strict(),
@@ -168,7 +174,9 @@ export const chapterSchema = z
     startingSupply: z.number().int().nonnegative(),
     startingMorale: z.number().int().min(0).max(100),
     player: z.array(placement).min(1),
-    enemies: z.array(placement).min(1),
+    enemies: z.array(placement),
+    /** Thú hoang đặt sẵn trên bản đồ. */
+    wild: z.array(placement).optional(),
     reinforcements: z.array(z.object({ turn: z.number().int().positive(), units: z.array(placement) }).strict()),
     /** Sự kiện kịch bản (cổng đóng, đổi phe, đợt truy binh, cảnh hội thoại giữa trận…). */
     events: z.array(scriptEvent).optional(),
@@ -199,7 +207,7 @@ export const chapterSchema = z
 
 export type UnitDef = z.infer<typeof unitDefSchema>;
 
-const weaponType = z.enum(["sword", "spear", "axe", "bow", "crossbow", "boat-light", "boat-war", "boat-transport", "siege", "firearm", "staff"]);
+const weaponType = z.enum(["sword", "spear", "axe", "bow", "crossbow", "boat-light", "boat-war", "boat-transport", "siege", "firearm", "staff", "natural"]);
 
 export const classFileSchema = z
   .object({

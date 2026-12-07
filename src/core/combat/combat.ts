@@ -4,14 +4,15 @@
 
 import { manhattan, swimmingIn, terrainAt, type Pos } from "../grid/grid";
 import type { Rng } from "../rng";
-import type { Faction, Grid, RuleSet, SupportBonus, TriangleClass, UnitState } from "../types";
+import { sideOf } from "../types";
+import type { Side as Camp, Grid, RuleSet, SupportBonus, TriangleClass, UnitState } from "../types";
 
 export interface CombatContext {
   grid: Grid;
   set: RuleSet;
-  morale: Record<Faction, number>;
+  morale: Record<Camp, number>;
   /** Mức phạt ATK/DEF do hết Lương thảo (0–3). */
-  supplyPenalty: Record<Faction, number>;
+  supplyPenalty: Record<Camp, number>;
   /** Giảm sát thương do kỹ năng/hào quang (ví dụ Hiệu lệnh Bạch Đằng). */
   reduction?: (attacker: UnitState, defender: UnitState, defenderPos: Pos) => number;
   /** Hiệu ứng Support của đơn vị khi đứng ở `pos` (Hit, Avoid, Crit, giảm sát thương nhận). */
@@ -102,8 +103,10 @@ export function strikeStats(ctx: CombatContext, me: Side, foe: Side, durability 
   const might = broken ? Math.floor(w.might * r.brokenWeapon.mightMult) : w.might;
   const baseHitW = broken ? Math.floor(w.hit * r.brokenWeapon.hitMult) : w.hit;
 
-  const myPenalty = ctx.supplyPenalty[me.unit.faction];
-  const foePenalty = ctx.supplyPenalty[foe.unit.faction];
+  const mySide = sideOf(me.unit.faction);
+  const foeSide = sideOf(foe.unit.faction);
+  const myPenalty = mySide ? ctx.supplyPenalty[mySide] : 0;
+  const foePenalty = foeSide ? ctx.supplyPenalty[foeSide] : 0;
   const atk = me.unit.stats.atk - myPenalty;
   const def = Math.max(0, foe.unit.stats.def - foePenalty);
   const terrainBonus = myTile.tags.includes("high-ground") && (w.type === "bow" || w.type === "crossbow") ? 1 : 0;
@@ -114,11 +117,12 @@ export function strikeStats(ctx: CombatContext, me: Side, foe: Side, durability 
   const swimDef = foeSwim ? (r.naval?.swimDef ?? 0) : 0;
   const baseDmg = Math.max(0, atk + might + terrainBonus + skill + tri * r.triangle.damage - Math.max(0, def + foeTile.defBonus - swimDef));
   const effective = w.effectiveAgainst?.some((e) =>
-    e === "fortification" ? foeTile.tags.includes("fortification") : e === "cavalry" ? foe.unit.moveType === "cavalry" : e === "shield" ? !!foe.unit.shield : foe.unit.moveType === "boat-heavy",
+    e === "fortification" ? foeTile.tags.includes("fortification") : e === "cavalry" ? foe.unit.moveType === "cavalry" : e === "beast" ? foe.unit.archetypes.includes("beast") : e === "shield" ? !!foe.unit.shield : foe.unit.moveType === "boat-heavy",
   ) ?? false;
   const shielded = !!foe.unit.shield && (w.type === "bow" || w.type === "crossbow" || w.type === "firearm");
   const special = effective ? r.effectiveMult : 1;
-  const myMorale = ctx.morale[me.unit.faction];
+  // Thú hoang không có Sĩ khí: tính như mức giữa.
+  const myMorale = mySide ? ctx.morale[mySide] : set.rules.morale.start;
   const mySup = ctx.support?.(me.unit, me.pos);
   const foeSup = ctx.support?.(foe.unit, foe.pos);
   const reduced = (ctx.reduction?.(me.unit, foe.unit, foe.pos) ?? 0) + (foeSup?.reduce ?? 0);

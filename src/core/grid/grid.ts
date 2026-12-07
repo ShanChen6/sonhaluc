@@ -32,7 +32,10 @@ export const isBoatType = (m: MoveType): boolean => m === "boat-light" || m === 
 export const isWaterTile = (t: TerrainDef): boolean => t.tags.includes("water") && t.id !== "ferry";
 
 /** Người (không phải thuyền) đang đứng dưới nước ở ô `t`. */
-export const swimmingIn = (u: UnitState, t: TerrainDef): boolean => !isBoatType(u.moveType) && !u.structure && !u.aboard && isWaterTile(t);
+/** Đứng dưới nước mà không phải thuyền (người bơi hoặc thú nước). */
+export const inWater = (u: UnitState, t: TerrainDef): boolean => !isBoatType(u.moveType) && !u.structure && !u.aboard && isWaterTile(t);
+/** Người đang bơi: chịu phạt né, đỡ và không phản đòn. Thú nước (`aquatic`) ở trong nhà của nó, không bị phạt. */
+export const swimmingIn = (u: UnitState, t: TerrainDef): boolean => u.moveType !== "aquatic" && inWater(u, t);
 
 /**
  * Chi phí bước từ (x, y) sang ô kề `to` có tính dòng chảy: trên ô nước, xuôi dòng bớt `step`, ngược dòng thêm `step`

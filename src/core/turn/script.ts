@@ -3,11 +3,11 @@
 
 import type { Pos } from "../grid/grid";
 import type { Condition } from "../objectives/objectives";
-import type { Behavior, Faction, UnitState } from "../types";
+import type { Behavior, Faction, Side, UnitState } from "../types";
 
 export type Trigger =
   /** Đầu lượt `turn` của phe `phase` (mặc định phe ta); `every` thì lặp lại mỗi `every` lượt. */
-  | { turn: number; phase?: Faction; every?: number }
+  | { turn: number; phase?: Side; every?: number }
   /** Đơn vị gục, rút lui, bị bắt hoặc trốn thoát. */
   | { defeated: string }
   /** Một đơn vị ta (hoặc đúng `unitId`, phe nào cũng được) bước vào vùng. */
@@ -25,7 +25,7 @@ export type Effect =
   | { type: "set-faction"; units: string[]; faction: Faction }
   | { type: "set-behavior"; units: string[]; behavior: Behavior; goalArea?: Pos[] }
   | { type: "supply"; value: number }
-  | { type: "morale"; faction: Faction; value: number }
+  | { type: "morale"; faction: Side; value: number }
   | { type: "counter"; name: string; add: number }
   | { type: "remove-items"; ids: string[] }
   /** Đổi tầm nhìn trận đêm (null = thấy hết). */

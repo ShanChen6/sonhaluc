@@ -2,7 +2,8 @@
 // Hàm thuần: nhận đơn vị, vị trí và trạng thái cần thiết, trả số cộng/giảm. `battle.ts` ghép chúng vào CombatContext.
 
 import { manhattan, terrainAt, type Pos } from "../grid/grid";
-import type { Faction, Grid, RuleSet, UnitState } from "../types";
+import { sideOf } from "../types";
+import type { Faction, Side, Grid, RuleSet, UnitState } from "../types";
 
 export const SKILL = {
   // Phần I
@@ -177,8 +178,8 @@ export interface SkillView {
   grid: Grid;
   set: RuleSet;
   units: readonly UnitState[];
-  morale: Record<Faction, number>;
-  supplyPenalty: Record<Faction, number>;
+  morale: Record<Side, number>;
+  supplyPenalty: Record<Side, number>;
 }
 
 const tagsAt = (v: SkillView, p: Pos) => terrainAt(v.grid, v.set, p[0], p[1]);
@@ -188,7 +189,8 @@ const khiTietActive = (u: UnitState): boolean => has(u, SKILL.khiTiet) && u.hp *
 
 /** Lê Hoàn mạnh lên khi phe mình chưa ở thế cao (Sĩ khí dưới mức `high`) hoặc đang thiếu lương. */
 function thapDaoActive(v: SkillView, u: UnitState): boolean {
-  return v.morale[u.faction] < v.set.rules.morale.high || v.supplyPenalty[u.faction] > 0;
+  const side = sideOf(u.faction);
+  return !!side && (v.morale[side] < v.set.rules.morale.high || v.supplyPenalty[side] > 0);
 }
 
 /** Phạm Cự Lạng: đứng kề chủ tướng (lord hoặc đơn vị được bảo vệ) hoặc đứng ở cổng, ô hẹp. */
