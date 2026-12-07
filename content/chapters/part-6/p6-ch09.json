@@ -8,29 +8,50 @@
   "seed": 6108,
   "map": {
     "legend": {
-      ".": "plain",
-      "h": "hill",
       "f": "forest",
-      "r": "reeds",
-      "w": "shallow-water",
-      "R": "river",
+      "h": "hill",
+      ".": "plain",
+      "l": "reeds",
+      "r": "river",
       "=": "road",
+      "w": "shallow-water",
       "v": "village"
     },
     "rows": [
-      "ff..h....f.....h...fff",
-      "..rrr.......rrr.......",
-      "rrrwwwwwwwwwwwwwwwwwrr",
-      "RRRRRRRRRRRRRRRRRRRRRR",
-      "RRRRRRRRRRRRRRRRRRRRRR",
-      "rrwwwwwwwwwwwwwwwwwwrr",
-      "..rrr...rrr.....rrr...",
-      "....=========.........",
-      ".f..=...v...=....h..f.",
-      "ff..=.......=.......ff"
+      ".....fff...............fff......",
+      ".....fff............vv.fff......",
+      "================================",
+      "................hh..............",
+      "..........lllll............lll..",
+      "lllllll...lllll....llll....lll..",
+      "lllllll...lllll....llll....lll..",
+      "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww",
+      "..llllll=..lllll......llll......",
+      "..llllll=..lllll......llll....h.",
+      "..llllll=.........hh..llll......",
+      "........=.......................",
+      "================================",
+      "....v.....vv..fff...........ffff",
+      "fff...........fff...........ffff",
+      "fff...........fff...........ffff"
     ]
   },
-  "areas": {},
+  "areas": {
+    "ben-ham-tu": {
+      "tiles": [
+        [
+          4,
+          19
+        ]
+      ]
+    }
+  },
   "turnLimit": 12,
   "startingSupply": 60,
   "startingMorale": 60,
@@ -40,39 +61,39 @@
       "unitId": "tran-nhat-duat",
       "at": [
         3,
-        6
+        15
       ]
     },
     {
       "id": "tran-quoc-toan",
       "unitId": "tran-quoc-toan",
       "at": [
-        9,
-        6
+        12,
+        14
       ]
     },
     {
       "id": "tran-hung-dao",
       "unitId": "tran-hung-dao",
       "at": [
-        6,
-        8
+        8,
+        17
       ]
     },
     {
       "id": "tran-quang-khai",
       "unitId": "tran-quang-khai",
       "at": [
-        7,
-        7
+        9,
+        16
       ]
     },
     {
       "id": "pham-ngu-lao",
       "unitId": "pham-ngu-lao",
       "at": [
-        10,
-        7
+        14,
+        15
       ]
     },
     {
@@ -80,7 +101,7 @@
       "unitId": "quan-tong-chieu-van",
       "at": [
         2,
-        6
+        15
       ],
       "tag": "tong"
     },
@@ -89,7 +110,7 @@
       "unitId": "quan-tong-chieu-van",
       "at": [
         4,
-        6
+        15
       ],
       "tag": "tong"
     },
@@ -97,8 +118,8 @@
       "id": "tong-3",
       "unitId": "quan-tong-chieu-van",
       "at": [
-        3,
-        1
+        4,
+        5
       ],
       "tag": "tong"
     },
@@ -107,7 +128,7 @@
       "unitId": "thuy-quan-tran",
       "at": [
         0,
-        4
+        11
       ]
     },
     {
@@ -115,7 +136,7 @@
       "unitId": "thuy-quan-tran",
       "at": [
         0,
-        3
+        9
       ]
     }
   ],
@@ -124,8 +145,8 @@
       "id": "pho-1",
       "unitId": "pho-tuong-nguyen",
       "at": [
-        17,
-        5
+        24,
+        13
       ],
       "behavior": "charge",
       "tag": "pho"
@@ -134,8 +155,8 @@
       "id": "pho-2",
       "unitId": "pho-tuong-nguyen",
       "at": [
-        17,
-        2
+        24,
+        7
       ],
       "behavior": "charge",
       "tag": "pho"
@@ -144,8 +165,8 @@
       "id": "lt-1",
       "unitId": "lau-thuyen-nguyen",
       "at": [
-        19,
-        3
+        27,
+        9
       ],
       "behavior": "hold"
     },
@@ -153,8 +174,8 @@
       "id": "lt-2",
       "unitId": "lau-thuyen-nguyen",
       "at": [
-        19,
-        4
+        27,
+        11
       ],
       "behavior": "hold"
     },
@@ -162,8 +183,8 @@
       "id": "tn-1",
       "unitId": "thuyen-nguyen",
       "at": [
-        15,
-        3
+        21,
+        9
       ],
       "behavior": "charge"
     },
@@ -171,8 +192,8 @@
       "id": "tn-2",
       "unitId": "thuyen-nguyen",
       "at": [
-        15,
-        4
+        21,
+        11
       ],
       "behavior": "charge"
     },
@@ -180,8 +201,8 @@
       "id": "ln-1",
       "unitId": "linh-nguyen",
       "at": [
-        16,
-        6
+        23,
+        14
       ],
       "behavior": "charge"
     },
@@ -189,8 +210,8 @@
       "id": "ln-2",
       "unitId": "linh-nguyen",
       "at": [
-        18,
-        6
+        26,
+        15
       ],
       "behavior": "charge"
     },
@@ -198,8 +219,8 @@
       "id": "ln-3",
       "unitId": "linh-nguyen",
       "at": [
-        16,
-        1
+        23,
+        5
       ],
       "behavior": "charge"
     },
@@ -207,8 +228,8 @@
       "id": "cn-1",
       "unitId": "cung-nguyen",
       "at": [
-        20,
-        7
+        28,
+        16
       ],
       "behavior": "in-range"
     },
@@ -216,10 +237,28 @@
       "id": "cn-2",
       "unitId": "cung-nguyen",
       "at": [
-        20,
-        0
+        28,
+        3
       ],
       "behavior": "in-range"
+    },
+    {
+      "id": "tn-5",
+      "unitId": "thuyen-nguyen",
+      "at": [
+        17,
+        10
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "ln-6",
+      "unitId": "linh-nguyen",
+      "at": [
+        18,
+        14
+      ],
+      "behavior": "charge"
     }
   ],
   "reinforcements": [
@@ -230,8 +269,8 @@
           "id": "tn-3",
           "unitId": "thuyen-nguyen",
           "at": [
-            21,
-            3
+            31,
+            9
           ],
           "behavior": "charge"
         },
@@ -239,8 +278,8 @@
           "id": "tn-4",
           "unitId": "thuyen-nguyen",
           "at": [
-            21,
-            4
+            31,
+            11
           ],
           "behavior": "charge"
         },
@@ -248,8 +287,8 @@
           "id": "ln-4",
           "unitId": "linh-nguyen",
           "at": [
-            21,
-            8
+            31,
+            15
           ],
           "behavior": "charge"
         }
@@ -262,8 +301,8 @@
           "id": "ky-1",
           "unitId": "ky-nguyen",
           "at": [
-            21,
-            9
+            31,
+            18
           ],
           "behavior": "charge"
         },
@@ -271,8 +310,8 @@
           "id": "ln-5",
           "unitId": "linh-nguyen",
           "at": [
-            21,
-            1
+            31,
+            4
           ],
           "behavior": "charge"
         },
@@ -280,8 +319,8 @@
           "id": "cn-3",
           "unitId": "cung-nguyen",
           "at": [
-            21,
-            6
+            31,
+            14
           ],
           "behavior": "in-range"
         }
@@ -319,9 +358,62 @@
           "text": "Hai phó tướng Nguyên đã ngã. Cánh quân phía nam tan vỡ."
         }
       ]
+    },
+    {
+      "id": "ben-ham-tu",
+      "trigger": {
+        "reached": "ben-ham-tu"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p6-ch09-ben"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "thuyen-ben",
+              "unitId": "thuy-quan-tran",
+              "at": [
+                4,
+                13
+              ],
+              "auto": true,
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong lau",
+      "at": [
+        25,
+        16
+      ],
+      "loot": {
+        "promo": "chien-ma-lenh"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương bờ bắc",
+      "at": [
+        21,
+        1
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -396,7 +488,8 @@
   },
   "hints": [
     "Lau sậy hai bên sông che quân ta. Lượt 2 quân Nguyên thấy người Tống trong hàng ngũ ta: Sĩ khí của chúng sụt.",
-    "Quân người Tống đứng kề Trần Nhật Duật đánh mạnh hơn."
+    "Quân người Tống đứng kề Trần Nhật Duật đánh mạnh hơn.",
+    "Bến Hàm Tử phía tây nam còn một chiến thuyền chưa ra trận."
   ],
   "rewards": {
     "materials": 2
@@ -412,5 +505,29 @@
   "dialogues": {
     "pre": "p6-ch09-pre",
     "post": "p6-ch09-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "ben-ham-tu",
+      "at": [
+        4,
+        19
+      ],
+      "name": "Bến Hàm Tử",
+      "loot": {
+        "item": "luong-kho"
+      }
+    },
+    {
+      "id": "lang-nam",
+      "at": [
+        11,
+        19
+      ],
+      "name": "Làng bờ nam",
+      "loot": {
+        "materials": 1
+      }
+    }
+  ]
 }

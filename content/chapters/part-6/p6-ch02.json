@@ -8,54 +8,104 @@
   "seed": 6102,
   "map": {
     "legend": {
-      ".": "plain",
-      "h": "hill",
-      "f": "forest",
-      "v": "village",
-      "R": "river",
       "b": "bridge",
-      "w": "shallow-water"
+      "B": "ferry",
+      "f": "forest",
+      "h": "hill",
+      ".": "plain",
+      "r": "river",
+      "=": "road",
+      "w": "shallow-water",
+      "v": "village"
     },
     "rows": [
-      "..h....f.....h....f...",
-      "......f......h........",
-      ".f.....v..f......f....",
-      "....h........f....h...",
-      "RRRRRRRRRRbRRRRRRRRRRR",
-      "RRRRRRRRRRbRRRRRRRRRRR",
-      "..f....h.....f....wwww",
-      ".....f......f....wwRRR",
-      "f.......v......f.wwRRR",
-      "ff....h.....h...wwRRRR"
+      "................................",
+      "...fff...hh...............fff...",
+      "...fff............fff.....fff...",
+      "..................fff.....fff...",
+      "..=============...fff...........",
+      "..............=.......hh.....vv.",
+      ".......vv.....=.................",
+      "..............=.................",
+      "rrrrrrrrrrrrrrbrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrbrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrbrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrbrrrrrrrrrrrrrrrrr",
+      "..............=.....h...........",
+      ".fff.v.....hh.=.................",
+      ".fff..........=........wwwwwwwww",
+      ".fff..........=========wwwwwrrrr",
+      "........fff............wwBBwrrrr",
+      "........fff......fff...wrBBrrrrr",
+      "........fff......fff...wrrrrrrrr",
+      "....fff..........fff...wrrrrrrrr",
+      "....fff................wrrrrrrrr",
+      "....fff................wrrrrrrrr"
     ]
   },
   "areas": {
     "bo-nam": {
       "rect": [
         0,
-        6,
-        21,
-        9
+        12,
+        31,
+        21
       ]
     },
     "cau": {
       "tiles": [
         [
-          10,
-          4
+          14,
+          8
         ],
         [
-          10,
-          5
+          14,
+          9
+        ],
+        [
+          14,
+          10
+        ],
+        [
+          14,
+          11
         ]
       ]
     },
     "ben": {
       "rect": [
-        16,
-        6,
-        19,
-        9
+        23,
+        14,
+        27,
+        17
+      ]
+    },
+    "leu-lai-do": {
+      "tiles": [
+        [
+          5,
+          13
+        ]
+      ]
+    },
+    "loi-loi": {
+      "tiles": [
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          5,
+          11
+        ]
       ]
     }
   },
@@ -67,32 +117,32 @@
       "id": "tran-thai-tong",
       "unitId": "tran-thai-tong",
       "at": [
-        7,
-        2
+        12,
+        3
       ]
     },
     {
       "id": "le-phu-tran",
       "unitId": "le-phu-tran",
       "at": [
-        8,
-        2
+        13,
+        3
       ]
     },
     {
       "id": "tran-hung-dao",
       "unitId": "tran-hung-dao",
       "at": [
-        7,
-        3
+        12,
+        4
       ]
     },
     {
       "id": "cv-1",
       "unitId": "cam-quan-tran",
       "at": [
-        6,
-        3
+        11,
+        4
       ],
       "tag": "can-ve"
     },
@@ -100,8 +150,8 @@
       "id": "cv-2",
       "unitId": "cam-quan-tran",
       "at": [
-        9,
-        3
+        13,
+        4
       ],
       "tag": "can-ve"
     },
@@ -109,7 +159,7 @@
       "id": "cung-1",
       "unitId": "cung-thu-tran",
       "at": [
-        8,
+        11,
         3
       ]
     },
@@ -117,16 +167,16 @@
       "id": "ky-1",
       "unitId": "ky-binh-tran",
       "at": [
-        5,
-        2
+        10,
+        4
       ]
     },
     {
       "id": "cq-1",
       "unitId": "cam-quan-tran",
       "at": [
-        11,
-        7
+        14,
+        13
       ]
     }
   ],
@@ -135,7 +185,7 @@
       "id": "kb-1",
       "unitId": "ky-binh-mong",
       "at": [
-        2,
+        3,
         0
       ],
       "behavior": "charge"
@@ -144,7 +194,7 @@
       "id": "kb-2",
       "unitId": "ky-binh-mong",
       "at": [
-        14,
+        22,
         0
       ],
       "behavior": "charge"
@@ -154,7 +204,7 @@
       "unitId": "ky-xa-mong",
       "at": [
         0,
-        1
+        2
       ],
       "behavior": "in-range"
     },
@@ -162,8 +212,8 @@
       "id": "xa-2",
       "unitId": "ky-xa-mong",
       "at": [
-        21,
-        1
+        31,
+        2
       ],
       "behavior": "in-range"
     }
@@ -176,7 +226,7 @@
           "id": "kb-3",
           "unitId": "ky-binh-mong",
           "at": [
-            4,
+            6,
             0
           ],
           "behavior": "charge"
@@ -185,7 +235,7 @@
           "id": "xa-3",
           "unitId": "ky-xa-mong",
           "at": [
-            17,
+            26,
             0
           ],
           "behavior": "in-range"
@@ -208,7 +258,7 @@
           "id": "kb-5",
           "unitId": "ky-binh-mong",
           "at": [
-            21,
+            31,
             0
           ],
           "behavior": "charge"
@@ -217,7 +267,7 @@
           "id": "bb-1",
           "unitId": "bo-binh-mong",
           "at": [
-            10,
+            14,
             0
           ],
           "behavior": "charge"
@@ -231,7 +281,7 @@
           "id": "kb-6",
           "unitId": "ky-binh-mong",
           "at": [
-            8,
+            11,
             0
           ],
           "behavior": "charge"
@@ -240,7 +290,7 @@
           "id": "xa-4",
           "unitId": "ky-xa-mong",
           "at": [
-            12,
+            18,
             0
           ],
           "behavior": "in-range"
@@ -249,7 +299,7 @@
           "id": "bb-2",
           "unitId": "bo-binh-mong",
           "at": [
-            3,
+            4,
             0
           ],
           "behavior": "charge"
@@ -327,9 +377,51 @@
           "id": "p6-ch02-ben"
         }
       ]
+    },
+    {
+      "id": "leu-lai-do",
+      "trigger": {
+        "reached": "leu-lai-do"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p6-ch02-lai-do"
+        },
+        {
+          "type": "set-tiles",
+          "area": "loi-loi",
+          "terrain": "shallow-water"
+        }
+      ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương bỏ lại trong làng",
+      "at": [
+        30,
+        5
+      ],
+      "loot": {
+        "promo": "chien-ma-lenh"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trong rừng",
+      "at": [
+        9,
+        18
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -395,7 +487,8 @@
   },
   "hints": [
     "Vua qua cầu sang bờ nam thì hết lượt ấy cầu bị đốt: quân nào còn ở bờ bắc phải lội rất chậm qua chỗ cầu gãy.",
-    "Bến thuyền ở góc đông nam. Vua gục là thua."
+    "Bến thuyền sông Lô ở phía đông nam. Vua gục là thua.",
+    "Ông lái đò bờ nam phía tây biết chỗ cạn lội qua sông: người đi bộ còn kẹt bờ bắc thì nhờ ông."
   ],
   "rewards": {
     "materials": 2
@@ -410,5 +503,29 @@
   "dialogues": {
     "pre": "p6-ch02-pre",
     "post": "p6-ch02-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "leu-lai-do",
+      "at": [
+        5,
+        13
+      ],
+      "name": "Lều ông lái đò",
+      "loot": {
+        "item": "luong-kho"
+      }
+    },
+    {
+      "id": "lang-bac",
+      "at": [
+        7,
+        6
+      ],
+      "name": "Làng bờ bắc",
+      "loot": {
+        "materials": 1
+      }
+    }
+  ]
 }

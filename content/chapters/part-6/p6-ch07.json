@@ -8,215 +8,110 @@
   "seed": 6106,
   "map": {
     "legend": {
-      ".": "plain",
-      "h": "hill",
       "f": "forest",
-      "r": "reeds",
-      "R": "river"
+      "h": "hill",
+      ".": "plain",
+      "l": "reeds",
+      "r": "river",
+      "w": "shallow-water",
+      "s": "swamp",
+      "v": "village"
     },
     "rows": [
-      "ff..h...f.....ff..rRRR",
-      "f.....r.....rrRRRRRRRR",
-      "..rr......rRRRRR.f.hhh",
-      "RRRRRRRRRRRRRR..f...h.",
-      "RRRRRRRRRRRRRR.h..f...",
-      "RRRRRRRRRRRRRR..f..h..",
-      "RRRRRRRRRRRRRRR..h..f.",
-      "..rr....f...RRRRRR..ff",
-      "f......h..rr...RRRRRRR",
-      "ff..h.......f..rrRRRRR"
+      "................fff.........rrrr",
+      ".fff............fff.....rrrrrrrr",
+      ".fff......hh............rrrrrrrr",
+      ".fff....................rrrrrrrr",
+      ".......v.....rrrrrrrrrrrrrr.....",
+      ".............rrrrrrrrrrrrrr.....",
+      ".....lllll...rrrrrrrrrrrrrr.....",
+      ".....lllll...rrr..ffff.....fff..",
+      "rrrrrrrrrrrrrrrr..ffff.....fff..",
+      "rrrrrrrrrrrrrrrrsssss......fff..",
+      "rrrrrrrrrrrrrrrrsssss....hh.....",
+      "rrrrrrrrrrrrrr..sssss...........",
+      "rrrrrrrrrrrrrr.........vv....v..",
+      "rrrrrrrrrrrrrrrr..........lll...",
+      ".....lllll...rrr.........lrrr...",
+      ".....lllll...wwwlll......lrrr...",
+      ".............rrrlll......lrrr...",
+      "..fff........rrrrrrrrrrrrl......",
+      "..fff........rrrrrrrrrrrr...rrrr",
+      "..fff...fff..rrrrrrrrrrrrrrrrrrr",
+      ".....h..fff...........rrrrrrrrrr",
+      "........fff...........rrrrrrrrrr"
     ]
   },
   "areas": {
     "tam-tri": {
       "rect": [
-        19,
-        8,
-        21,
-        9
+        29,
+        18,
+        31,
+        21
       ]
     },
     "ngoc-son": {
       "rect": [
-        19,
+        29,
         0,
-        21,
-        1
+        31,
+        3
       ]
     },
     "luong-sau": {
-      "tiles": [
-        [
-          4,
-          3
-        ],
-        [
-          5,
-          3
-        ],
-        [
-          6,
-          3
-        ],
-        [
-          7,
-          3
-        ],
-        [
-          8,
-          3
-        ],
-        [
-          9,
-          3
-        ],
-        [
-          4,
-          4
-        ],
-        [
-          5,
-          4
-        ],
-        [
-          6,
-          4
-        ],
-        [
-          7,
-          4
-        ],
-        [
-          8,
-          4
-        ],
-        [
-          9,
-          4
-        ],
-        [
-          4,
-          5
-        ],
-        [
-          5,
-          5
-        ],
-        [
-          6,
-          5
-        ],
-        [
-          7,
-          5
-        ],
-        [
-          8,
-          5
-        ],
-        [
-          9,
-          5
-        ],
-        [
-          4,
-          6
-        ],
-        [
-          5,
-          6
-        ],
-        [
-          6,
-          6
-        ],
-        [
-          7,
-          6
-        ],
-        [
-          8,
-          6
-        ],
-        [
-          9,
-          6
-        ]
+      "rect": [
+        2,
+        8,
+        9,
+        13
       ]
     },
     "cua-song": {
+      "rect": [
+        22,
+        17,
+        30,
+        21
+      ]
+    },
+    "xom-chai": {
       "tiles": [
         [
-          15,
-          7
+          24,
+          12
+        ]
+      ]
+    },
+    "lach": {
+      "tiles": [
+        [
+          25,
+          14
         ],
         [
-          16,
-          7
+          25,
+          15
         ],
         [
-          17,
-          7
+          25,
+          16
         ],
         [
-          18,
-          7
+          25,
+          17
         ],
         [
-          19,
-          7
+          26,
+          13
         ],
         [
-          20,
-          7
+          27,
+          13
         ],
         [
-          15,
-          8
-        ],
-        [
-          16,
-          8
-        ],
-        [
-          17,
-          8
-        ],
-        [
-          18,
-          8
-        ],
-        [
-          19,
-          8
-        ],
-        [
-          20,
-          8
-        ],
-        [
-          15,
-          9
-        ],
-        [
-          16,
-          9
-        ],
-        [
-          17,
-          9
-        ],
-        [
-          18,
-          9
-        ],
-        [
-          19,
-          9
-        ],
-        [
-          20,
-          9
+          28,
+          13
         ]
       ]
     }
@@ -230,7 +125,7 @@
       "unitId": "thuyen-hai-vua",
       "at": [
         1,
-        5
+        11
       ]
     },
     {
@@ -238,7 +133,7 @@
       "unitId": "thuyen-ngu-gia",
       "at": [
         1,
-        3
+        9
       ]
     },
     {
@@ -246,7 +141,7 @@
       "unitId": "yet-kieu",
       "at": [
         3,
-        4
+        10
       ]
     },
     {
@@ -254,7 +149,7 @@
       "unitId": "tran-hung-dao",
       "at": [
         2,
-        8
+        15
       ]
     },
     {
@@ -262,7 +157,7 @@
       "unitId": "da-tuong",
       "at": [
         3,
-        1
+        6
       ]
     },
     {
@@ -270,7 +165,7 @@
       "unitId": "thuy-quan-tran",
       "at": [
         2,
-        6
+        12
       ]
     },
     {
@@ -278,7 +173,7 @@
       "unitId": "thuy-quan-tran",
       "at": [
         2,
-        3
+        8
       ]
     },
     {
@@ -286,7 +181,7 @@
       "unitId": "thuyen-cung-tran",
       "at": [
         0,
-        4
+        10
       ]
     },
     {
@@ -294,7 +189,7 @@
       "unitId": "cam-quan-tran",
       "at": [
         1,
-        7
+        15
       ]
     }
   ],
@@ -303,8 +198,8 @@
       "id": "ch-1",
       "unitId": "thuyen-chi-huy-nguyen",
       "at": [
-        12,
-        4
+        14,
+        6
       ],
       "behavior": "hold",
       "tag": "chi-huy"
@@ -313,8 +208,8 @@
       "id": "ch-2",
       "unitId": "thuyen-chi-huy-nguyen",
       "at": [
-        15,
-        1
+        20,
+        5
       ],
       "behavior": "hold",
       "tag": "chi-huy"
@@ -323,8 +218,8 @@
       "id": "ch-3",
       "unitId": "thuyen-chi-huy-nguyen",
       "at": [
-        14,
-        7
+        19,
+        17
       ],
       "behavior": "hold",
       "tag": "chi-huy"
@@ -333,8 +228,8 @@
       "id": "tn-1",
       "unitId": "thuyen-nguyen",
       "at": [
-        9,
-        3
+        10,
+        9
       ],
       "behavior": "charge"
     },
@@ -342,8 +237,8 @@
       "id": "tn-2",
       "unitId": "thuyen-nguyen",
       "at": [
-        10,
-        6
+        11,
+        12
       ],
       "behavior": "charge"
     },
@@ -351,8 +246,8 @@
       "id": "tn-3",
       "unitId": "thuyen-nguyen",
       "at": [
-        13,
-        2
+        17,
+        4
       ],
       "behavior": "charge"
     },
@@ -360,8 +255,8 @@
       "id": "tn-4",
       "unitId": "thuyen-nguyen",
       "at": [
-        16,
-        8
+        15,
+        16
       ],
       "behavior": "charge"
     },
@@ -369,8 +264,8 @@
       "id": "lt-1",
       "unitId": "lau-thuyen-nguyen",
       "at": [
-        18,
-        1
+        26,
+        2
       ],
       "behavior": "hold"
     },
@@ -378,8 +273,8 @@
       "id": "lt-2",
       "unitId": "lau-thuyen-nguyen",
       "at": [
-        18,
-        8
+        24,
+        19
       ],
       "behavior": "hold"
     },
@@ -387,8 +282,8 @@
       "id": "kb-1",
       "unitId": "ky-nguyen",
       "at": [
-        9,
-        0
+        8,
+        3
       ],
       "behavior": "charge"
     },
@@ -396,8 +291,8 @@
       "id": "kb-2",
       "unitId": "ky-nguyen",
       "at": [
-        8,
-        9
+        9,
+        17
       ],
       "behavior": "charge"
     },
@@ -405,8 +300,8 @@
       "id": "cn-1",
       "unitId": "cung-nguyen",
       "at": [
-        16,
-        4
+        19,
+        7
       ],
       "behavior": "in-range"
     },
@@ -414,8 +309,8 @@
       "id": "cn-2",
       "unitId": "cung-nguyen",
       "at": [
-        11,
-        8
+        17,
+        14
       ],
       "behavior": "in-range"
     }
@@ -429,7 +324,7 @@
           "unitId": "thuyen-nguyen",
           "at": [
             0,
-            3
+            8
           ],
           "behavior": "charge"
         },
@@ -438,7 +333,7 @@
           "unitId": "thuyen-nguyen",
           "at": [
             0,
-            6
+            13
           ],
           "behavior": "charge"
         }
@@ -452,7 +347,7 @@
           "unitId": "ky-nguyen",
           "at": [
             0,
-            0
+            5
           ],
           "behavior": "charge"
         },
@@ -461,7 +356,7 @@
           "unitId": "ky-nguyen",
           "at": [
             0,
-            9
+            16
           ],
           "behavior": "charge"
         },
@@ -469,8 +364,8 @@
           "id": "tn-7",
           "unitId": "thuyen-nguyen",
           "at": [
-            21,
-            1
+            31,
+            2
           ],
           "behavior": "charge"
         }
@@ -521,10 +416,52 @@
           "text": "Thuyền Nguyên từ Vạn Kiếp đuổi theo sau lưng."
         }
       ]
+    },
+    {
+      "id": "xom-chai",
+      "trigger": {
+        "reached": "xom-chai"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p6-ch07-xom-chai"
+        },
+        {
+          "type": "set-tiles",
+          "area": "lach",
+          "terrain": "river"
+        }
+      ]
     }
   ],
   "vision": 3,
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Xác thuyền buôn",
+      "at": [
+        20,
+        10
+      ],
+      "loot": {
+        "promo": "thien-menh-an"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trong rừng",
+      "at": [
+        28,
+        8
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -593,8 +530,9 @@
   },
   "hints": [
     "Sương mù: chỉ thấy địch trong 3 ô. Thuyền nhỏ của hai vua đi nhánh sông phía nam ra Tam Trĩ; thuyền ngự đi nhánh phía bắc ra Ngọc Sơn để nghi binh.",
-    "Yết Kiêu đi được cả dưới nước và đánh thuyền rất mạnh. Thuyền hai vua gục là thua.",
-    "Cá mập theo con nước vào lạch sâu và cửa sông Tam Trĩ: chúng gặm được thuyền nhẹ, chỉ đánh ai vào vùng nước của chúng."
+    "Yết Kiêu đi được cả dưới nước và đánh thuyền rất mạnh. Thuyền hai vua gục là thua. Thuyền hai vua đi nhánh sông phía nam, thuyền ngự đi nhánh phía bắc.",
+    "Cá mập theo con nước vào lạch sâu phía tây và cửa sông Tam Trĩ: chúng gặm được thuyền nhẹ, chỉ đánh ai vào vùng nước của chúng.",
+    "Xóm chài giữa hai nhánh sông biết lạch tắt qua bãi lau ra cửa Tam Trĩ."
   ],
   "rewards": {
     "materials": 2
@@ -617,7 +555,7 @@
       "unitId": "ca-map",
       "at": [
         6,
-        4
+        10
       ],
       "territory": "luong-sau",
       "onZeroHp": "retreat",
@@ -627,12 +565,36 @@
       "id": "map-2",
       "unitId": "ca-map",
       "at": [
-        18,
-        9
+        25,
+        19
       ],
       "territory": "cua-song",
       "onZeroHp": "retreat",
       "tag": "map"
+    }
+  ],
+  "finds": [
+    {
+      "id": "xom-chai",
+      "at": [
+        24,
+        12
+      ],
+      "name": "Xóm chài giữa hai nhánh",
+      "loot": {
+        "item": "luong-kho"
+      }
+    },
+    {
+      "id": "lang-bac",
+      "at": [
+        7,
+        4
+      ],
+      "name": "Làng bờ bắc",
+      "loot": {
+        "materials": 1
+      }
     }
   ]
 }

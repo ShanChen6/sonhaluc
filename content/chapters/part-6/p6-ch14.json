@@ -8,87 +8,100 @@
   "seed": 6113,
   "map": {
     "legend": {
-      ".": "plain",
-      "h": "hill",
       "f": "forest",
-      "r": "reeds",
-      "R": "river"
+      "h": "hill",
+      ".": "plain",
+      "l": "reeds",
+      "r": "river",
+      "v": "village"
     },
     "rows": [
-      "ff..h...ff....h....ff.",
-      "..rrRRRRRRRRRRRRRRRRRR",
-      "..rRRRRRRRRRRRRRRRRRRR",
-      "..rr...f...h....f.rr..",
-      "RRRRRRRRRRRRRRRRRRRRRR",
-      "RRRRRRRRRRRRRRRRRRRRRR",
-      "..rr....h....f...rr...",
-      "..rRRRRRRRRRRRRRRRRRRR",
-      "..rrRRRRRRRRRRRRRRRRRR",
-      "ff....f....h.....ff..."
+      "fff......fff........fff......fff",
+      "fff......fff..hh.vv.fff......fff",
+      "..lll.....................lll...",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrll............................",
+      "rrrr....ff.............hh.......",
+      "rrrr....ff......................",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrll..............ff............",
+      "rrrr........hh....ff............",
+      "rrrr............................",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "..lll......................lll..",
+      ".....fff...vv..hh.....fff.......",
+      ".....fff..............fff......."
     ]
   },
   "areas": {
     "coc-1": {
       "tiles": [
         [
-          9,
-          1
+          12,
+          3
         ]
       ]
     },
     "coc-2": {
       "tiles": [
         [
-          13,
-          2
+          16,
+          5
         ]
       ]
     },
     "coc-3": {
       "tiles": [
         [
-          8,
-          4
+          11,
+          10
         ]
       ]
     },
     "coc-4": {
       "tiles": [
         [
-          12,
-          4
+          15,
+          12
         ]
       ]
     },
     "coc-5": {
       "tiles": [
         [
-          10,
-          5
+          13,
+          9
         ]
       ]
     },
     "coc-6": {
       "tiles": [
         [
-          14,
-          5
+          17,
+          11
         ]
       ]
     },
     "coc-7": {
       "tiles": [
         [
-          9,
-          7
+          12,
+          17
         ]
       ]
     },
     "coc-8": {
       "tiles": [
         [
-          13,
-          8
+          16,
+          16
         ]
       ]
     },
@@ -96,23 +109,23 @@
       "tiles": [
         [
           3,
-          1
+          2
         ]
       ]
     },
     "lua-2": {
       "tiles": [
         [
-          18,
-          3
+          27,
+          2
         ]
       ]
     },
     "lua-3": {
       "tiles": [
         [
-          2,
-          6
+          3,
+          13
         ]
       ]
     },
@@ -120,16 +133,24 @@
       "tiles": [
         [
           3,
-          8
+          19
         ]
       ]
     },
     "bai-coc": {
       "rect": [
-        7,
-        1,
-        15,
-        8
+        10,
+        3,
+        18,
+        18
+      ]
+    },
+    "lang-coc": {
+      "tiles": [
+        [
+          18,
+          1
+        ]
       ]
     }
   },
@@ -141,16 +162,16 @@
       "id": "tran-hung-dao",
       "unitId": "tran-hung-dao",
       "at": [
-        0,
-        2
+        1,
+        1
       ]
     },
     {
       "id": "yet-kieu",
       "unitId": "yet-kieu",
       "at": [
-        1,
-        5
+        2,
+        10
       ]
     },
     {
@@ -158,63 +179,63 @@
       "unitId": "tran-khanh-du",
       "at": [
         3,
-        4
+        11
       ]
     },
     {
       "id": "da-tuong",
       "unitId": "da-tuong",
       "at": [
-        1,
-        3
+        5,
+        7
       ]
     },
     {
       "id": "nguyen-khoai",
       "unitId": "nguyen-khoai",
       "at": [
-        1,
-        6
+        5,
+        14
       ]
     },
     {
       "id": "pham-ngu-lao",
       "unitId": "pham-ngu-lao",
       "at": [
-        0,
-        3
+        6,
+        7
       ]
     },
     {
       "id": "thuy-1",
       "unitId": "thuy-quan-tran",
       "at": [
-        3,
-        5
+        2,
+        4
       ]
     },
     {
       "id": "thuy-2",
       "unitId": "thuy-quan-tran",
       "at": [
-        5,
-        2
+        2,
+        9
       ]
     },
     {
       "id": "thuy-3",
       "unitId": "thuy-quan-tran",
       "at": [
-        5,
-        7
+        2,
+        17
       ]
     },
     {
       "id": "dan-1",
       "unitId": "dan-binh-tran",
       "at": [
-        0,
-        6
+        2,
+        20
       ]
     }
   ],
@@ -223,7 +244,7 @@
       "id": "ln-0",
       "unitId": "linh-nguyen",
       "at": [
-        20,
+        30,
         0
       ],
       "behavior": "hold"
@@ -237,8 +258,8 @@
           "id": "tham-1",
           "unitId": "tuan-thuyen-nguyen",
           "at": [
-            21,
-            1
+            31,
+            4
           ],
           "behavior": "flee",
           "goalArea": "bai-coc",
@@ -248,8 +269,8 @@
           "id": "tham-2",
           "unitId": "tuan-thuyen-nguyen",
           "at": [
-            21,
-            8
+            31,
+            17
           ],
           "behavior": "flee",
           "goalArea": "bai-coc",
@@ -264,8 +285,8 @@
           "id": "tham-3",
           "unitId": "tuan-thuyen-nguyen",
           "at": [
-            21,
-            4
+            31,
+            10
           ],
           "behavior": "flee",
           "goalArea": "bai-coc",
@@ -275,8 +296,8 @@
           "id": "tham-4",
           "unitId": "tuan-thuyen-nguyen",
           "at": [
-            21,
-            5
+            31,
+            11
           ],
           "behavior": "flee",
           "goalArea": "bai-coc",
@@ -286,8 +307,8 @@
           "id": "kn-1",
           "unitId": "ky-nguyen",
           "at": [
-            21,
-            3
+            31,
+            7
           ],
           "behavior": "charge"
         },
@@ -295,8 +316,8 @@
           "id": "kn-2",
           "unitId": "ky-nguyen",
           "at": [
-            21,
-            6
+            31,
+            14
           ],
           "behavior": "charge"
         }
@@ -309,8 +330,8 @@
           "id": "tham-5",
           "unitId": "tuan-thuyen-nguyen",
           "at": [
-            21,
-            2
+            31,
+            3
           ],
           "behavior": "flee",
           "goalArea": "bai-coc",
@@ -320,8 +341,8 @@
           "id": "tn-1",
           "unitId": "thuyen-nguyen",
           "at": [
-            21,
-            7
+            31,
+            12
           ],
           "behavior": "charge"
         },
@@ -329,8 +350,8 @@
           "id": "ln-1",
           "unitId": "linh-nguyen",
           "at": [
-            21,
-            9
+            31,
+            20
           ],
           "behavior": "charge"
         }
@@ -607,6 +628,22 @@
           "id": "p6-ch14-coc"
         }
       ]
+    },
+    {
+      "id": "lang-coc",
+      "trigger": {
+        "reached": "lang-coc"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p6-ch14-lang-coc"
+        },
+        {
+          "type": "supply",
+          "value": 10
+        }
+      ]
     }
   ],
   "items": [
@@ -615,8 +652,8 @@
       "tag": "nen",
       "name": "Chỗ cắm cọc",
       "at": [
-        9,
-        1
+        12,
+        3
       ]
     },
     {
@@ -624,8 +661,8 @@
       "tag": "nen",
       "name": "Chỗ cắm cọc",
       "at": [
-        13,
-        2
+        16,
+        5
       ]
     },
     {
@@ -633,8 +670,8 @@
       "tag": "nen",
       "name": "Chỗ cắm cọc",
       "at": [
-        8,
-        4
+        11,
+        10
       ]
     },
     {
@@ -642,8 +679,8 @@
       "tag": "nen",
       "name": "Chỗ cắm cọc",
       "at": [
-        12,
-        4
+        15,
+        12
       ]
     },
     {
@@ -651,8 +688,8 @@
       "tag": "nen",
       "name": "Chỗ cắm cọc",
       "at": [
-        10,
-        5
+        13,
+        9
       ]
     },
     {
@@ -660,8 +697,8 @@
       "tag": "nen",
       "name": "Chỗ cắm cọc",
       "at": [
-        14,
-        5
+        17,
+        11
       ]
     },
     {
@@ -669,8 +706,8 @@
       "tag": "nen",
       "name": "Chỗ cắm cọc",
       "at": [
-        9,
-        7
+        12,
+        17
       ]
     },
     {
@@ -678,8 +715,8 @@
       "tag": "nen",
       "name": "Chỗ cắm cọc",
       "at": [
-        13,
-        8
+        16,
+        16
       ]
     },
     {
@@ -688,7 +725,7 @@
       "name": "Bãi lau giấu thuyền lửa",
       "at": [
         3,
-        1
+        2
       ]
     },
     {
@@ -696,8 +733,8 @@
       "tag": "nen",
       "name": "Bãi lau giấu thuyền lửa",
       "at": [
-        18,
-        3
+        27,
+        2
       ]
     },
     {
@@ -705,8 +742,8 @@
       "tag": "nen",
       "name": "Bãi lau giấu thuyền lửa",
       "at": [
-        2,
-        6
+        3,
+        13
       ]
     },
     {
@@ -715,8 +752,32 @@
       "name": "Bãi lau giấu thuyền lửa",
       "at": [
         3,
-        8
+        19
       ]
+    },
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trên đảo giữa",
+      "at": [
+        28,
+        8
+      ],
+      "loot": {
+        "promo": "chien-ma-lenh"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương bờ nam",
+      "at": [
+        30,
+        21
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
     }
   ],
   "objectives": {
@@ -952,8 +1013,9 @@
     ]
   },
   "hints": [
-    "Đứng vào một chỗ cắm cọc (giữa sông) là cắm xong hàng ấy; chỉ thuyền và Yết Kiêu tới được. Đứng vào bãi lau đánh dấu là giấu xong một đội thuyền lửa.",
-    "Từ lượt 3 thuyền do thám của giặc tìm vào bãi cọc. Đánh chìm chúng trước khi chúng lọt vào."
+    "Đứng vào một chỗ cắm cọc (giữa ba nhánh sông) là cắm xong hàng ấy; chỉ thuyền và Yết Kiêu tới được. Đứng vào bãi lau đánh dấu là giấu xong một đội thuyền lửa.",
+    "Từ lượt 3 thuyền do thám của giặc tìm vào bãi cọc. Đánh chìm chúng trước khi chúng lọt vào.",
+    "Làng đẵn gỗ lim bờ bắc góp thêm lương cho quân cắm cọc."
   ],
   "rewards": {
     "materials": 2
@@ -968,5 +1030,29 @@
   "dialogues": {
     "pre": "p6-ch14-pre",
     "post": "p6-ch14-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "lang-coc",
+      "at": [
+        18,
+        1
+      ],
+      "name": "Làng đẵn gỗ lim",
+      "loot": {
+        "item": "luong-kho"
+      }
+    },
+    {
+      "id": "lang-nam",
+      "at": [
+        12,
+        20
+      ],
+      "name": "Làng bờ nam",
+      "loot": {
+        "materials": 1
+      }
+    }
+  ]
 }

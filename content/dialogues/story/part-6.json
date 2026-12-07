@@ -19,6 +19,22 @@
       ]
     },
     {
+      "id": "p6-ch01-lang-ai",
+      "title": "Làng chân ải",
+      "setting": "Làng nhỏ dưới chân ải. Trai làng đã mài giáo từ đêm qua.",
+      "lines": [
+        {
+          "speaker": "Trưởng làng",
+          "text": "Nghe tin giặc phương bắc kéo tới, làng không chạy. Xin cho trai làng ra giữ khe cùng quan quân."
+        },
+        {
+          "speaker": "Trần Hưng Đạo",
+          "text": "Giữ khe cho chắc, đừng đuổi theo ngựa ra ngoài trống.",
+          "note": "Làng chân ải là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p6-ch01-tien-phong",
       "title": "Cờ tiên phong",
       "setting": "Một lá cờ lớn hiện trên đỉnh dốc bên kia biên giới.",
@@ -73,6 +89,22 @@
       ]
     },
     {
+      "id": "p6-ch02-lai-do",
+      "title": "Chỗ cạn của ông lái đò",
+      "setting": "Lều lá ven sông bờ nam. Ông lái đò già chống sào đứng nhìn khói cầu cháy.",
+      "lines": [
+        {
+          "speaker": "Ông lái đò",
+          "text": "Cầu cháy rồi thì quân còn bên kia lội chỗ này. Cạn tới ngực, ngựa giặc không qua nổi."
+        },
+        {
+          "speaker": "Lê Phụ Trần",
+          "text": "Đánh dấu chỗ cạn, gọi anh em bờ bắc sang.",
+          "note": "Ông lái đò và chỗ cạn là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p6-ch02-ben",
       "title": "Ván thuyền che tên",
       "setting": "Ở bến sông, tên giặc vẫn bay tới.",
@@ -117,6 +149,22 @@
       ]
     },
     {
+      "id": "p6-ch03-lau-bac",
+      "title": "Đóng cửa bắc",
+      "setting": "Lầu canh trên cửa bắc kinh thành. Hai người lính già còn ở lại giữ then.",
+      "lines": [
+        {
+          "speaker": "Lính già",
+          "text": "Dân đi hết rồi, chúng tôi ở lại đóng cửa cho chắc. Cửa đóng thì ngựa giặc phải vòng sang hai bên, chậm được một lúc."
+        },
+        {
+          "speaker": "Trần Thủ Độ",
+          "text": "Chậm một lúc là thêm một kho lương ra khỏi thành.",
+          "note": "Hai người lính già là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p6-ch03-giac",
       "title": "Ngựa ở cửa bắc",
       "setting": "Bụi ngựa bốc lên ngoài cửa bắc.",
@@ -151,6 +199,22 @@
           "speaker": "Trần Hưng Đạo",
           "text": "Giặc ở kinh đã nhiều ngày, lương cạn, người mỏi. Thuyền vua đánh mặt sông, quân bộ đánh mặt nam.",
           "note": "Toàn thư chép vua và Thái tử ngự lâu thuyền tiến đến Đông Bộ Đầu, đánh tan giặc. Cánh bộ của Quốc Tuấn và trận đêm là **chi tiết của game**."
+        }
+      ]
+    },
+    {
+      "id": "p6-ch04-lang-nam",
+      "title": "Dân làng chỉ chỗ",
+      "setting": "Làng phía tây doanh trại giặc, đèn tắt hết. Một bà cụ hé cửa.",
+      "lines": [
+        {
+          "speaker": "Bà cụ",
+          "text": "Giặc đói, đêm nào cũng đi cướp gà. Ngựa chúng buộc ở bãi đông, lều tướng ở giữa. Tôi nhìn mãi nên thuộc."
+        },
+        {
+          "speaker": "Trần Hưng Đạo",
+          "text": "Biết chỗ thì đêm tối cũng như ban ngày.",
+          "note": "Bà cụ là hư cấu của game."
         }
       ]
     },
@@ -287,6 +351,22 @@
       ]
     },
     {
+      "id": "p6-ch06-quan-nuoc",
+      "title": "Quán nước bên đường",
+      "setting": "Quán nước bên đường xuống bến Bình Than. Bà chủ quán rót chè mời lính.",
+      "lines": [
+        {
+          "speaker": "Bà chủ quán",
+          "text": "Các vương các hầu về họp, cả làng mừng. Nghe nói lần này đánh giặc thì trên dưới một lòng."
+        },
+        {
+          "speaker": "Trần Hưng Đạo",
+          "text": "Dân mong một lòng, trong triều càng phải một lòng.",
+          "note": "Quán nước là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p6-ch06-quoc-toan",
       "title": "Cờ sáu chữ",
       "setting": "Một đội người ngựa kéo tới, giương lá cờ lớn.",
@@ -379,6 +459,22 @@
       ]
     },
     {
+      "id": "p6-ch07-xom-chai",
+      "title": "Lạch tắt qua bãi lau",
+      "setting": "Xóm chài trên doi đất giữa hai nhánh sông. Sương phủ kín mặt nước.",
+      "lines": [
+        {
+          "speaker": "Người chài",
+          "text": "Bãi lau phía đông có cái lạch, nước lên thì thuyền nhỏ lọt qua, ra thẳng cửa Tam Trĩ. Tôi chặt lau mở lối cho."
+        },
+        {
+          "speaker": "Yết Kiêu",
+          "text": "Lạch nhỏ thì thuyền lớn của giặc không theo được.",
+          "note": "Xóm chài và lạch tắt là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p6-ch07-tam-tri",
       "title": "Tam Trĩ",
       "setting": "Thuyền nhỏ của hai vua ra khỏi sương ở cửa sông phía nam.",
@@ -410,6 +506,22 @@
           "speaker": "Trần Bình Trọng",
           "text": "Xa giá còn trên sông. Giặc qua bãi này lúc nào là đuổi kịp lúc ấy. Ta giữ ở đây.",
           "note": "Toàn thư chép Trần Bình Trọng đánh nhau với giặc ở bãi Đà Mạc rồi bị bắt. Việc giữ bãi để câu giờ cho hai vua là cách **game dựng trận**."
+        }
+      ]
+    },
+    {
+      "id": "p6-ch08-lang-tre",
+      "title": "Làng tre Đà Mạc",
+      "setting": "Làng tre sau bãi Đà Mạc. Dân làng vác những bó tre vót nhọn ra đầu làng.",
+      "lines": [
+        {
+          "speaker": "Trưởng làng",
+          "text": "Tre làng chặt sẵn cả rồi. Quan cho dựng thêm một hàng trước đồn, giặc qua được hai hàng thì còn hàng thứ ba."
+        },
+        {
+          "speaker": "Trần Bình Trọng",
+          "text": "Dựng đi. Giữ được thêm khắc nào, quân vua đi xa thêm khắc ấy.",
+          "note": "Làng tre và hàng lũy thứ ba là hư cấu của game."
         }
       ]
     },
@@ -462,6 +574,22 @@
       ]
     },
     {
+      "id": "p6-ch09-ben",
+      "title": "Bến Hàm Tử",
+      "setting": "Bến nhỏ phía tây bãi Hàm Tử. Một chiến thuyền nằm khuất dưới tán lau.",
+      "lines": [
+        {
+          "speaker": "Đội trưởng thuyền",
+          "text": "Thuyền này chờ lệnh từ sáng. Quan cho đánh thì anh em chèo ra ngay."
+        },
+        {
+          "speaker": "Trần Nhật Duật",
+          "text": "Ra đi, nhưng nấp sau lau cho tới khi giặc vào gần.",
+          "note": "Chiến thuyền ở bến là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p6-ch09-quan-that",
       "title": "\"Quân Thát của Chiêu Văn\"",
       "setting": "Quân Nguyên thấy người mặc áo Tống trong hàng ngũ ta.",
@@ -502,6 +630,22 @@
           "speaker": "Phạm Ngũ Lão",
           "text": "Thì cắt đường trước. Lính truyền tin không qua được, ba trại thành ba trại lẻ.",
           "note": "Toàn thư chép Quang Khải, Quốc Toản, Trần Thông, Nguyễn Khả Lạp, Nguyễn Truyền đem dân binh các lộ đánh bại giặc ở Chương Dương. Phạm Ngũ Lão có mặt là **suy diễn**; ba trại và lính truyền tin là **chi tiết của game**."
+        }
+      ]
+    },
+    {
+      "id": "p6-ch10-lang-giua",
+      "title": "Chặt cây chắn đường",
+      "setting": "Làng Chương Dương sau rặng tre. Trai làng cầm rìu đứng chờ.",
+      "lines": [
+        {
+          "speaker": "Trai làng",
+          "text": "Giặc chạy tin dọc đường bờ sông. Làng chặt cây đổ ngang đường, ngựa nó vướng là mình đuổi kịp."
+        },
+        {
+          "speaker": "Phạm Ngũ Lão",
+          "text": "Chặn được tin thì mỗi trại phải tự lo thân.",
+          "note": "Việc chặt cây chắn đường là hư cấu của game."
         }
       ]
     },
@@ -560,6 +704,22 @@
       ]
     },
     {
+      "id": "p6-ch11-xom-bien",
+      "title": "Lấp khe phía nam",
+      "setting": "Xóm chài ven biển phía đông nam. Dân đang kéo lưới vào bờ.",
+      "lines": [
+        {
+          "speaker": "Người chài",
+          "text": "Khe nam là lối ra biển dễ nhất. Đào cái bờ kia ra thì nước tràn vào, ngựa giặc qua không nổi."
+        },
+        {
+          "speaker": "Trần Quang Khải",
+          "text": "Bịt được một khe, chỉ còn phải giữ hai.",
+          "note": "Việc lấp khe là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p6-ch11-chem",
       "title": "Toa Đô ngã",
       "setting": "Toa Đô ngã ở bãi Tây Kết.",
@@ -596,6 +756,22 @@
         {
           "speaker": "Trần Khánh Dư",
           "text": "Chiến thuyền qua rồi, thuyền lương ắt theo sau. Thuyền chở nặng thì chạy chậm."
+        }
+      ]
+    },
+    {
+      "id": "p6-ch12-lang-noi",
+      "title": "Làng chài nổi",
+      "setting": "Mấy chục chiếc thuyền buộc vào nhau giữa vịnh, thành một làng chài nổi.",
+      "lines": [
+        {
+          "speaker": "Ông trùm làng",
+          "text": "Thuyền lương giặc đi qua đây mấy bận, cướp cả cá khô của làng. Làng có một thuyền cung, xin theo quan."
+        },
+        {
+          "speaker": "Trần Khánh Dư",
+          "text": "Người Vân Đồn thuộc từng con lạch. Theo ta.",
+          "note": "Làng chài nổi là hư cấu của game."
         }
       ]
     },
@@ -639,6 +815,22 @@
       ]
     },
     {
+      "id": "p6-ch13-lau-an",
+      "title": "Chỗ nấp trên cồn",
+      "setting": "Cồn lau giữa sông Trúc Động. Một người chài nằm rạp trong lau.",
+      "lines": [
+        {
+          "speaker": "Người chài",
+          "text": "Tôi nằm đây từ chập tối, đếm đèn thuyền giặc. Bốn thuyền lớn, ba thuyền tuần đi lại giữa dòng."
+        },
+        {
+          "speaker": "Yết Kiêu",
+          "text": "Thuộc chỗ đèn thì lặn qua chỗ tối.",
+          "note": "Người chài trên cồn là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p6-ch13-so-do",
       "title": "Sơ đồ đường thủy",
       "setting": "Trong khoang thuyền tuần, một tấm bản đồ vẽ các nhánh sông.",
@@ -678,6 +870,22 @@
         {
           "speaker": "Nguyễn Khoái",
           "text": "Còn thuyền lửa giấu trong lau hai bên bờ."
+        }
+      ]
+    },
+    {
+      "id": "p6-ch14-lang-coc",
+      "title": "Làng đẵn gỗ lim",
+      "setting": "Làng ven rừng bờ bắc. Những cây gỗ lim vót nhọn xếp thành đống.",
+      "lines": [
+        {
+          "speaker": "Trưởng làng",
+          "text": "Làng đẵn gỗ cả tháng nay, cọc đủ rồi. Còn ít gạo, góp nốt cho anh em cắm cọc ăn no mà làm đêm."
+        },
+        {
+          "speaker": "Trần Hưng Đạo",
+          "text": "Cọc của làng, sức của quân. Bạch Đằng lại thành mồ giặc.",
+          "note": "Làng đẵn gỗ là hư cấu của game."
         }
       ]
     },
@@ -728,6 +936,22 @@
           "speaker": "Trần Hưng Đạo",
           "text": "Triều xuống! Thuyền giặc vướng cọc rồi. Đánh!",
           "note": "Toàn thư chép nước triều xuống, thuyền giặc vướng cọc hết."
+        }
+      ]
+    },
+    {
+      "id": "p6-ch15-yen-giang",
+      "title": "Thuyền lửa làng bờ bắc",
+      "setting": "Làng nhỏ bờ bắc. Trong lạch lau sau làng, hai chiếc thuyền chất đầy củi tẩm dầu.",
+      "lines": [
+        {
+          "speaker": "Người làng",
+          "text": "Thuyền lửa giấu ở đây từ đêm cắm cọc. Chờ lệnh quan là đẩy ra dòng."
+        },
+        {
+          "speaker": "Trần Hưng Đạo",
+          "text": "Đợi nước rút, thuyền giặc mắc cọc thì thả lửa.",
+          "note": "Làng bờ bắc và việc giấu thuyền lửa ở làng là hư cấu của game."
         }
       ]
     },
@@ -788,6 +1012,22 @@
           "speaker": "Trần Khắc Chung",
           "text": "Họ biết rồi. Công chúa đi giữa, ta và Đặng Văn đi hai bên.",
           "note": "cuộc đuổi đánh ở bờ biển là **hư cấu**; Toàn thư chỉ chép Khắc Chung dùng thuyền nhẹ cướp lấy công chúa đem về."
+        }
+      ]
+    },
+    {
+      "id": "p6-ch16-xom-chai",
+      "title": "Xóm chài ven biển",
+      "setting": "Xóm chài ven biển, nơi thuyền buôn Đại Việt hay ghé. Một người lái buôn nhận ra Trần Khắc Chung.",
+      "lines": [
+        {
+          "speaker": "Lái buôn",
+          "text": "Hai lính Chiêm gác bãi là bạn rượu của tôi. Tôi mời họ vào xóm, bãi biển sẽ trống một lúc."
+        },
+        {
+          "speaker": "Trần Khắc Chung",
+          "text": "Một lúc là đủ.",
+          "note": "Người lái buôn là hư cấu của game."
         }
       ]
     },

@@ -8,42 +8,84 @@
   "seed": 6110,
   "map": {
     "legend": {
-      ".": "plain",
-      "h": "hill",
+      "b": "bridge",
       "f": "forest",
-      "v": "village",
-      "R": "river",
+      "F": "fort",
+      "h": "hill",
+      ".": "plain",
+      "r": "river",
+      "=": "road",
       "w": "shallow-water",
       "s": "swamp",
-      "=": "bridge"
+      "v": "village"
     },
     "rows": [
-      "ff..h.....RR....www..R",
-      "f....f....RR.........R",
-      "..h.......RR..s.www..R",
-      "..........==....www..R",
-      ".....v....RR.........R",
-      "..f.......RR..s......R",
-      "..........==....www..R",
-      ".h........RR....www..R",
-      "f....f....RR.........R",
-      "ff..h.....RR....www..R"
+      "fff.........rr..........ww..wrrr",
+      "fff....fff..rr.fff......ww..wrrr",
+      "fff....fff..rr.fff......ww..wrrr",
+      "............rr..............wrrr",
+      "............rr........h.....wrrr",
+      ".....=======bb........h.ww..wrrr",
+      ".....=......rr..........wwffwrrr",
+      "...hh=......rr..........wwffwrrr",
+      ".....=......rr...FFFFF..wwffwrrr",
+      ".....=......rr...F...F..ww..wrrr",
+      "============rr===F...F......wrrr",
+      ".....=......rr...F...F..s...wrrr",
+      ".vv..=......rr...F...F..ww..wrrr",
+      ".....=..hh..rr...FFFFF..ww..wrrr",
+      ".....=......rr..........wwffwrrr",
+      ".....=......rr..h.......wwffwrrr",
+      ".....=======bb..........ww..wrrr",
+      "............rr..............wrrr",
+      ".fff........rr.....fff......wrrr",
+      ".fff....fff.rr.....fff..ww..wrrr",
+      ".fff....fff.rr...v......wwvvwrrr",
+      "........fff.rr..........ww..wrrr"
     ]
   },
   "areas": {
     "bien": {
       "rect": [
-        19,
+        28,
         0,
-        20,
-        9
+        28,
+        21
       ]
     },
     "khoi": {
       "tiles": [
         [
-          21,
+          31,
           0
+        ]
+      ]
+    },
+    "xom-bien": {
+      "tiles": [
+        [
+          26,
+          20
+        ]
+      ]
+    },
+    "khe-nam": {
+      "tiles": [
+        [
+          24,
+          17
+        ],
+        [
+          25,
+          17
+        ],
+        [
+          24,
+          18
+        ],
+        [
+          25,
+          18
         ]
       ]
     }
@@ -56,72 +98,72 @@
       "id": "tran-hung-dao",
       "unitId": "tran-hung-dao",
       "at": [
-        2,
-        4
+        3,
+        10
       ]
     },
     {
       "id": "da-tuong",
       "unitId": "da-tuong",
       "at": [
-        3,
-        5
+        4,
+        11
       ]
     },
     {
       "id": "tran-quoc-toan",
       "unitId": "tran-quoc-toan",
       "at": [
-        1,
-        2
+        2,
+        8
       ]
     },
     {
       "id": "nguyen-khoai",
       "unitId": "nguyen-khoai",
       "at": [
-        3,
-        3
+        4,
+        9
       ]
     },
     {
       "id": "tran-quang-khai",
       "unitId": "tran-quang-khai",
       "at": [
-        1,
-        6
+        2,
+        12
       ]
     },
     {
       "id": "tran-nhat-duat",
       "unitId": "tran-nhat-duat",
       "at": [
-        0,
-        4
+        1,
+        10
       ]
     },
     {
       "id": "pham-ngu-lao",
       "unitId": "pham-ngu-lao",
       "at": [
-        3,
-        7
+        4,
+        13
       ]
     },
     {
       "id": "cq-1",
       "unitId": "cam-quan-tran",
       "at": [
-        2,
-        8
+        3,
+        12
       ]
     },
     {
       "id": "cung-1",
       "unitId": "cung-thu-tran",
       "at": [
-        0,
-        5
+        1,
+        11
       ]
     }
   ],
@@ -130,8 +172,8 @@
       "id": "toa-do",
       "unitId": "toa-do",
       "at": [
-        14,
-        4
+        19,
+        10
       ],
       "behavior": "hold",
       "isBoss": true,
@@ -141,8 +183,8 @@
       "id": "o-ma-nhi",
       "unitId": "o-ma-nhi",
       "at": [
-        21,
-        6
+        30,
+        8
       ],
       "behavior": "hold",
       "onZeroHp": "retreat",
@@ -152,8 +194,8 @@
       "id": "ln-1",
       "unitId": "linh-nguyen",
       "at": [
-        9,
-        3
+        15,
+        5
       ],
       "behavior": "hold"
     },
@@ -161,8 +203,8 @@
       "id": "ln-2",
       "unitId": "linh-nguyen",
       "at": [
-        9,
-        6
+        15,
+        16
       ],
       "behavior": "hold"
     },
@@ -170,8 +212,8 @@
       "id": "ln-3",
       "unitId": "linh-nguyen",
       "at": [
-        13,
-        2
+        18,
+        6
       ],
       "behavior": "charge"
     },
@@ -179,8 +221,8 @@
       "id": "ln-4",
       "unitId": "linh-nguyen",
       "at": [
-        13,
-        7
+        18,
+        14
       ],
       "behavior": "charge"
     },
@@ -188,8 +230,8 @@
       "id": "cn-1",
       "unitId": "cung-nguyen",
       "at": [
-        12,
-        4
+        17,
+        10
       ],
       "behavior": "in-range"
     },
@@ -197,8 +239,8 @@
       "id": "cn-2",
       "unitId": "cung-nguyen",
       "at": [
-        12,
-        5
+        20,
+        12
       ],
       "behavior": "in-range"
     },
@@ -206,8 +248,8 @@
       "id": "kn-1",
       "unitId": "ky-nguyen",
       "at": [
-        15,
-        1
+        21,
+        4
       ],
       "behavior": "charge"
     },
@@ -215,8 +257,8 @@
       "id": "kn-2",
       "unitId": "ky-nguyen",
       "at": [
-        15,
-        8
+        21,
+        17
       ],
       "behavior": "charge"
     },
@@ -224,10 +266,28 @@
       "id": "pho-1",
       "unitId": "pho-tuong-nguyen",
       "at": [
-        14,
-        5
+        19,
+        11
       ],
       "behavior": "hold"
+    },
+    {
+      "id": "ln-5",
+      "unitId": "linh-nguyen",
+      "at": [
+        10,
+        5
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "ln-6",
+      "unitId": "linh-nguyen",
+      "at": [
+        10,
+        16
+      ],
+      "behavior": "in-range"
     }
   ],
   "reinforcements": [
@@ -238,7 +298,7 @@
           "id": "kn-3",
           "unitId": "ky-nguyen",
           "at": [
-            15,
+            22,
             0
           ],
           "behavior": "charge"
@@ -247,8 +307,8 @@
           "id": "kn-4",
           "unitId": "ky-nguyen",
           "at": [
-            15,
-            9
+            22,
+            21
           ],
           "behavior": "charge"
         }
@@ -329,9 +389,51 @@
           "id": "p6-ch11-chem"
         }
       ]
+    },
+    {
+      "id": "xom-bien",
+      "trigger": {
+        "reached": "xom-bien"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p6-ch11-xom-bien"
+        },
+        {
+          "type": "set-tiles",
+          "area": "khe-nam",
+          "terrain": "shallow-water"
+        }
+      ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong doanh Toa Đô",
+      "at": [
+        20,
+        9
+      ],
+      "loot": {
+        "promo": "thien-menh-an"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trong rừng",
+      "at": [
+        0,
+        0
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -386,7 +488,8 @@
   },
   "hints": [
     "Lượt 4 Toa Đô bỏ doanh chạy ra bãi biển qua ba khe giữa dải nước phía đông; chặn các khe ấy. Toa Đô chạm bờ biển là không bắt được nữa.",
-    "Ô Mã Nhi cũng chạy ra biển: sử chép ông thoát được. Dã Tượng húc kỵ binh lùi 1 ô."
+    "Ô Mã Nhi cũng chạy ra biển: sử chép ông thoát được. Dã Tượng húc kỵ binh lùi 1 ô.",
+    "Dân xóm ven biển phía đông nam có thể khơi nước lấp khe phía nam."
   ],
   "rewards": {
     "materials": 2
@@ -401,5 +504,29 @@
   "dialogues": {
     "pre": "p6-ch11-pre",
     "post": "p6-ch11-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "xom-bien",
+      "at": [
+        26,
+        20
+      ],
+      "name": "Xóm ven biển",
+      "loot": {
+        "item": "luong-kho"
+      }
+    },
+    {
+      "id": "lang-tay",
+      "at": [
+        1,
+        12
+      ],
+      "name": "Làng Tây Kết",
+      "loot": {
+        "materials": 1
+      }
+    }
+  ]
 }

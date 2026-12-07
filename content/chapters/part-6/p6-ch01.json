@@ -8,24 +8,38 @@
   "seed": 6101,
   "map": {
     "legend": {
-      ".": "plain",
+      "x": "cliff",
+      "f": "forest",
       "h": "hill",
       "M": "mountain",
-      "f": "forest",
+      ".": "plain",
       "=": "road",
+      "L": "smithy",
       "v": "village"
     },
     "rows": [
-      "..h.....hh......h.....",
-      "...........h..........",
-      "h.....h........h.....h",
-      "MMMM..MMMMMM..MMMMM..M",
-      "MMM...fMMMMf...fMMf..M",
-      "ff..fff..ff..fff..ff..",
-      "..f.....f.....f.....f.",
-      "....=========......f..",
-      ".f..=..v...=...v..=...",
-      "ff..=......=......=.ff"
+      "fff...................fff.......",
+      "fff........fff........fff.......",
+      "fff........fff.............hh...",
+      ".....hh.........................",
+      "................hh..............",
+      "................................",
+      "................................",
+      "xxxxM..MMMxxxMM..MMMxxxMMM..MMxx",
+      "xxxxM..MMMxxxMM..MMMxxxMMM..MMxx",
+      "xxxxM..MMMxxxMM..MMMxxxMMM..MMxx",
+      "..fff=.........=..fff.....=.fff.",
+      "..fff=..fff..ff=..fff..fff=.fff.",
+      "..fff=..fff..ff=..fff..fff=.fff.",
+      ".....=..fff....=.......fff=.....",
+      ".....=.........=..........=.....",
+      ".....=.........=..........=.....",
+      ".==============================.",
+      "................................",
+      ".......hh...............h.......",
+      "..L......vv.........vv.......v..",
+      "................................",
+      "................................"
     ]
   },
   "areas": {
@@ -33,8 +47,16 @@
       "rect": [
         0,
         0,
-        21,
-        2
+        31,
+        6
+      ]
+    },
+    "lang-ai": {
+      "tiles": [
+        [
+          29,
+          19
+        ]
       ]
     }
   },
@@ -46,64 +68,64 @@
       "id": "tran-hung-dao",
       "unitId": "tran-hung-dao",
       "at": [
-        11,
-        7
+        15,
+        13
       ]
     },
     {
       "id": "cq-1",
       "unitId": "cam-quan-tran",
       "at": [
-        4,
-        6
+        5,
+        10
       ]
     },
     {
       "id": "cq-2",
       "unitId": "cam-quan-tran",
       "at": [
-        13,
-        6
+        16,
+        10
       ]
     },
     {
       "id": "cq-3",
       "unitId": "cam-quan-tran",
       "at": [
-        19,
-        6
+        26,
+        10
       ]
     },
     {
       "id": "cung-1",
       "unitId": "cung-thu-tran",
       "at": [
-        10,
-        6
+        14,
+        11
       ]
     },
     {
       "id": "cung-2",
       "unitId": "cung-thu-tran",
       "at": [
-        16,
-        7
+        25,
+        11
       ]
     },
     {
       "id": "ky-1",
       "unitId": "ky-binh-tran",
       "at": [
-        7,
-        8
+        10,
+        15
       ]
     },
     {
       "id": "chot-1",
       "unitId": "chot-gac-bien",
       "at": [
-        4,
-        4
+        5,
+        8
       ],
       "tag": "chot"
     },
@@ -111,8 +133,8 @@
       "id": "chot-2",
       "unitId": "chot-gac-bien",
       "at": [
-        13,
-        4
+        15,
+        8
       ],
       "tag": "chot"
     },
@@ -120,8 +142,8 @@
       "id": "chot-3",
       "unitId": "chot-gac-bien",
       "at": [
-        20,
-        4
+        26,
+        8
       ],
       "tag": "chot"
     }
@@ -131,8 +153,8 @@
       "id": "xa-1",
       "unitId": "ky-xa-mong",
       "at": [
-        4,
-        1
+        5,
+        3
       ],
       "behavior": "in-range"
     },
@@ -140,8 +162,8 @@
       "id": "xa-2",
       "unitId": "ky-xa-mong",
       "at": [
-        12,
-        1
+        15,
+        3
       ],
       "behavior": "in-range"
     },
@@ -149,8 +171,8 @@
       "id": "xa-3",
       "unitId": "ky-xa-mong",
       "at": [
-        19,
-        1
+        26,
+        3
       ],
       "behavior": "in-range"
     },
@@ -158,8 +180,8 @@
       "id": "kb-1",
       "unitId": "ky-binh-mong",
       "at": [
-        5,
-        0
+        6,
+        1
       ],
       "behavior": "charge"
     },
@@ -167,8 +189,8 @@
       "id": "kb-2",
       "unitId": "ky-binh-mong",
       "at": [
-        13,
-        0
+        16,
+        1
       ],
       "behavior": "charge"
     },
@@ -176,8 +198,8 @@
       "id": "kb-3",
       "unitId": "ky-binh-mong",
       "at": [
-        20,
-        0
+        27,
+        1
       ],
       "behavior": "charge"
     }
@@ -190,7 +212,7 @@
           "id": "xa-4",
           "unitId": "ky-xa-mong",
           "at": [
-            3,
+            4,
             0
           ],
           "behavior": "in-range"
@@ -199,7 +221,7 @@
           "id": "kb-4",
           "unitId": "ky-binh-mong",
           "at": [
-            12,
+            15,
             0
           ],
           "behavior": "charge"
@@ -208,7 +230,7 @@
           "id": "bb-1",
           "unitId": "bo-binh-mong",
           "at": [
-            19,
+            27,
             0
           ],
           "behavior": "charge"
@@ -217,8 +239,8 @@
           "id": "bb-2",
           "unitId": "bo-binh-mong",
           "at": [
-            6,
-            1
+            7,
+            0
           ],
           "behavior": "charge"
         }
@@ -231,7 +253,7 @@
           "id": "tien-phong",
           "unitId": "tuong-tien-phong-mong",
           "at": [
-            12,
+            16,
             0
           ],
           "behavior": "charge"
@@ -240,7 +262,7 @@
           "id": "xa-5",
           "unitId": "ky-xa-mong",
           "at": [
-            4,
+            5,
             0
           ],
           "behavior": "in-range"
@@ -249,7 +271,7 @@
           "id": "xa-6",
           "unitId": "ky-xa-mong",
           "at": [
-            20,
+            26,
             0
           ],
           "behavior": "in-range"
@@ -258,8 +280,8 @@
           "id": "kb-5",
           "unitId": "ky-binh-mong",
           "at": [
-            13,
-            1
+            17,
+            0
           ],
           "behavior": "charge"
         }
@@ -305,9 +327,72 @@
           "text": "Một chốt gác biên giới đã mất."
         }
       ]
+    },
+    {
+      "id": "lang-ai",
+      "trigger": {
+        "reached": "lang-ai"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p6-ch01-lang-ai"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "dan-ai-1",
+              "unitId": "dan-binh-tran",
+              "at": [
+                28,
+                19
+              ],
+              "auto": true,
+              "behavior": "charge"
+            },
+            {
+              "id": "dan-ai-2",
+              "unitId": "dan-binh-tran",
+              "at": [
+                30,
+                19
+              ],
+              "auto": true,
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trên đồi",
+      "at": [
+        28,
+        2
+      ],
+      "loot": {
+        "promo": "binh-phu"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trong rừng",
+      "at": [
+        0,
+        0
+      ],
+      "loot": {
+        "weapon": "no-cung"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -365,7 +450,8 @@
   },
   "hints": [
     "Kỵ xạ Mông Cổ bắn từ xa 2 ô. Rừng làm ngựa đi rất chậm: đứng trong rừng thì kỵ binh khó áp sát.",
-    "Ba chốt gác ở ba khe núi. Lượt 3 và lượt 5 có thêm quân; lượt 5 tướng tiên phong Mông Cổ tới."
+    "Ba chốt gác ở ba khe núi. Lượt 3 và lượt 5 có thêm quân; lượt 5 tướng tiên phong Mông Cổ tới.",
+    "Làng chân ải góc đông nam có dân binh sẵn sàng ra giữ khe."
   ],
   "rewards": {
     "materials": 2
@@ -378,5 +464,29 @@
   "dialogues": {
     "pre": "p6-ch01-pre",
     "post": "p6-ch01-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        2,
+        19
+      ],
+      "name": "Lò rèn trại biên",
+      "loot": {
+        "weapon": "giao-ky"
+      }
+    },
+    {
+      "id": "lang-ai",
+      "at": [
+        29,
+        19
+      ],
+      "name": "Làng chân ải",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
 }

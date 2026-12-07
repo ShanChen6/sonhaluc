@@ -8,35 +8,62 @@
   "seed": 6103,
   "map": {
     "legend": {
-      ".": "plain",
-      "h": "hill",
-      "f": "forest",
       "W": "citadel-wall",
-      "G": "gate",
+      "f": "forest",
+      "g": "gate",
+      "P": "palace",
+      ".": "plain",
       "=": "road",
-      "v": "village",
-      "P": "palace"
+      "v": "village"
     },
     "rows": [
-      "ff....h.......h....fff",
-      "f.....................",
-      "..WWWWWWWWGWWWWWWWWW..",
-      "..W.v...=.=.=...v..W..",
-      "..W.=====.=.=====..W..",
-      "..W.v..=.PPP.=..v..W..",
-      "..W....=.PPP.=.....W..",
-      "..W.v..=======..v..W..",
-      "..WWWWWWWWGWWWWWWWWW..",
-      "f...f....===....f...ff"
+      "fff..........................fff",
+      "fff..........................fff",
+      "...WWWWWWWWWWWWWgWWWWWWWWWWWWfff",
+      "...Wvv...vv.....=v...vv...vvW...",
+      "...Wvv...vv.....=....vv...vvW...",
+      "...W..====================..W...",
+      "...W..=.........=........=..W...",
+      "...W..=.....WWWWgWWW.....=..W...",
+      "...W..=.vv..WPPPPPPW..vv.=..W...",
+      "...W..=.vv..WPPPPPPW..vv.=..W...",
+      "...g========gPPPPPPg========g...",
+      "...W..=.....WPPPPPPW.....=..W...",
+      "...Wvv=.....WPPPPPPW.....=vvW...",
+      "...Wvv=..vv.WWWggWWW.vv..=vvW...",
+      "...W..=..vv....==....vv..=..W...",
+      "...W..=........==........=..W...",
+      "...W..====================..W...",
+      "...Wvv..fff....==...fff...vvW...",
+      "...Wvv..fff....==...fff...vvW...",
+      "...WWWWWWWWWWWW==WWWWWWWWWWWW...",
+      "fffff......................fffff",
+      "fffff......................fffff"
     ]
   },
   "areas": {
     "thoat": {
       "rect": [
-        8,
-        9,
         13,
-        9
+        20,
+        18,
+        21
+      ]
+    },
+    "lau-bac": {
+      "tiles": [
+        [
+          17,
+          3
+        ]
+      ]
+    },
+    "cong-bac": {
+      "tiles": [
+        [
+          16,
+          2
+        ]
       ]
     }
   },
@@ -48,32 +75,32 @@
       "id": "tran-hung-dao",
       "unitId": "tran-hung-dao",
       "at": [
-        10,
-        7
+        15,
+        14
       ]
     },
     {
       "id": "tran-thu-do",
       "unitId": "tran-thu-do",
       "at": [
-        11,
-        6
+        16,
+        14
       ]
     },
     {
       "id": "cq-1",
       "unitId": "cam-quan-tran",
       "at": [
-        9,
-        7
+        14,
+        14
       ]
     },
     {
       "id": "cq-2",
       "unitId": "cam-quan-tran",
       "at": [
-        12,
-        7
+        17,
+        14
       ]
     },
     {
@@ -81,31 +108,31 @@
       "unitId": "ky-binh-tran",
       "at": [
         8,
-        4
+        10
       ]
     },
     {
       "id": "ky-2",
       "unitId": "ky-binh-tran",
       "at": [
-        13,
-        4
+        23,
+        10
       ]
     },
     {
       "id": "cung-1",
       "unitId": "cung-thu-tran",
       "at": [
-        10,
-        5
+        15,
+        15
       ]
     },
     {
       "id": "dan-1",
       "unitId": "dan-binh-tran",
       "at": [
-        12,
-        6
+        16,
+        15
       ]
     }
   ],
@@ -114,7 +141,7 @@
       "id": "kb-1",
       "unitId": "ky-binh-mong",
       "at": [
-        6,
+        10,
         0
       ],
       "behavior": "charge"
@@ -123,7 +150,7 @@
       "id": "kb-2",
       "unitId": "ky-binh-mong",
       "at": [
-        15,
+        22,
         0
       ],
       "behavior": "charge"
@@ -138,7 +165,7 @@
           "unitId": "ky-binh-mong",
           "at": [
             0,
-            1
+            5
           ],
           "behavior": "charge"
         },
@@ -146,8 +173,8 @@
           "id": "kb-4",
           "unitId": "ky-binh-mong",
           "at": [
-            21,
-            1
+            31,
+            5
           ],
           "behavior": "charge"
         },
@@ -155,7 +182,7 @@
           "id": "xa-1",
           "unitId": "ky-xa-mong",
           "at": [
-            10,
+            15,
             0
           ],
           "behavior": "in-range"
@@ -170,7 +197,7 @@
           "unitId": "bo-binh-mong",
           "at": [
             0,
-            4
+            10
           ],
           "behavior": "charge"
         },
@@ -178,8 +205,8 @@
           "id": "bb-2",
           "unitId": "bo-binh-mong",
           "at": [
-            21,
-            4
+            31,
+            10
           ],
           "behavior": "charge"
         },
@@ -187,7 +214,7 @@
           "id": "xa-2",
           "unitId": "ky-xa-mong",
           "at": [
-            11,
+            17,
             0
           ],
           "behavior": "in-range"
@@ -196,7 +223,7 @@
           "id": "kb-5",
           "unitId": "ky-binh-mong",
           "at": [
-            3,
+            4,
             0
           ],
           "behavior": "charge"
@@ -210,7 +237,7 @@
           "id": "tien-phong",
           "unitId": "tuong-tien-phong-mong",
           "at": [
-            10,
+            16,
             0
           ],
           "behavior": "charge"
@@ -220,7 +247,7 @@
           "unitId": "bo-binh-mong",
           "at": [
             0,
-            6
+            14
           ],
           "behavior": "charge"
         },
@@ -228,8 +255,8 @@
           "id": "bb-4",
           "unitId": "bo-binh-mong",
           "at": [
-            21,
-            6
+            31,
+            14
           ],
           "behavior": "charge"
         }
@@ -283,6 +310,23 @@
           "id": "p6-ch03-giac"
         }
       ]
+    },
+    {
+      "id": "lau-bac",
+      "trigger": {
+        "reached": "lau-bac"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p6-ch03-lau-bac"
+        },
+        {
+          "type": "set-tiles",
+          "area": "cong-bac",
+          "terrain": "gate-closed"
+        }
+      ]
     }
   ],
   "items": [
@@ -291,8 +335,8 @@
       "tag": "luong",
       "name": "Kho lương",
       "at": [
-        4,
-        3
+        5,
+        4
       ]
     },
     {
@@ -300,8 +344,8 @@
       "tag": "luong",
       "name": "Kho lương",
       "at": [
-        16,
-        3
+        27,
+        4
       ]
     },
     {
@@ -309,8 +353,8 @@
       "tag": "luong",
       "name": "Kho lương",
       "at": [
-        4,
-        5
+        9,
+        9
       ]
     },
     {
@@ -318,8 +362,8 @@
       "tag": "luong",
       "name": "Kho lương",
       "at": [
-        16,
-        7
+        23,
+        9
       ]
     },
     {
@@ -327,9 +371,21 @@
       "tag": "luong",
       "name": "Kho lương",
       "at": [
-        4,
-        7
+        10,
+        14
       ]
+    },
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong cung",
+      "at": [
+        14,
+        9
+      ],
+      "loot": {
+        "promo": "an-trien"
+      }
     }
   ],
   "objectives": {
@@ -410,8 +466,9 @@
     ]
   },
   "hints": [
-    "Đứng vào ô kho là chuyển xong kho ấy. Năm kho ở năm phường quanh cung.",
-    "Quân Mông Cổ vào từ cửa bắc và hai bên. Chuyển xong thì đưa Trần Hưng Đạo ra hàng ô đường ngoài cửa nam."
+    "Đứng vào ô kho là chuyển xong kho ấy. Năm kho ở các phường quanh hoàng thành.",
+    "Quân Mông Cổ vào từ cửa bắc và hai cửa bên. Chuyển xong thì đưa Trần Hưng Đạo ra ngoài cửa nam.",
+    "Lên lầu cửa bắc thì đóng được cổng, giặc phải vòng qua cửa bên."
   ],
   "rewards": {
     "materials": 2
@@ -424,5 +481,29 @@
   "dialogues": {
     "pre": "p6-ch03-pre",
     "post": "p6-ch03-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "lau-bac",
+      "at": [
+        17,
+        3
+      ],
+      "name": "Lầu cửa bắc",
+      "loot": {
+        "item": "luong-kho"
+      }
+    },
+    {
+      "id": "phuong-dong",
+      "at": [
+        26,
+        17
+      ],
+      "name": "Phường góc đông nam",
+      "loot": {
+        "item": "thuoc-nam"
+      }
+    }
+  ]
 }

@@ -20,6 +20,12 @@
 * **Trần Hưng Đạo:** Ba khe núi, ba chốt gác. Kỵ binh của họ giỏi bắn trên lưng ngựa, nhưng rừng thì không chạy ngựa được.
 * *(Ghi chú: trận giữ chốt là **chi tiết của game**; Toàn thư không chép trận đánh nào của Quốc Tuấn ở biên giới năm 1257.)*
 
+## p6-ch01-lang-ai — Làng chân ải
+* **Bối cảnh:** Làng nhỏ dưới chân ải. Trai làng đã mài giáo từ đêm qua.
+* **Trưởng làng:** Nghe tin giặc phương bắc kéo tới, làng không chạy. Xin cho trai làng ra giữ khe cùng quan quân.
+* **Trần Hưng Đạo:** Giữ khe cho chắc, đừng đuổi theo ngựa ra ngoài trống.
+* *(Ghi chú: Làng chân ải là hư cấu của game.)*
+
 ## p6-ch01-tien-phong — Cờ tiên phong
 * **Bối cảnh:** Một lá cờ lớn hiện trên đỉnh dốc bên kia biên giới.
 * **Trần Hưng Đạo:** Tướng tiên phong của họ tới rồi. Giữ chặt rừng, đừng ra đất trống.
@@ -40,6 +46,12 @@
 * **Bối cảnh:** Vua đã sang bờ nam.
 * **Lê Phụ Trần:** Đốt cầu! Ai còn ở bờ bắc thì lội qua chỗ cầu gãy.
 
+## p6-ch02-lai-do — Chỗ cạn của ông lái đò
+* **Bối cảnh:** Lều lá ven sông bờ nam. Ông lái đò già chống sào đứng nhìn khói cầu cháy.
+* **Ông lái đò:** Cầu cháy rồi thì quân còn bên kia lội chỗ này. Cạn tới ngực, ngựa giặc không qua nổi.
+* **Lê Phụ Trần:** Đánh dấu chỗ cạn, gọi anh em bờ bắc sang.
+* *(Ghi chú: Ông lái đò và chỗ cạn là hư cấu của game.)*
+
 ## p6-ch02-ben — Ván thuyền che tên
 * **Bối cảnh:** Ở bến sông, tên giặc vẫn bay tới.
 * **Lê Phụ Trần:** Bệ hạ xuống khoang. Thần lấy ván thuyền che.
@@ -57,6 +69,12 @@
 * **Trần Hưng Đạo:** Năm kho ở năm phường. Ta chuyển hết trước khi kỵ binh của họ tới cửa bắc.
 * *(Ghi chú: Toàn thư chép quân Mông Cổ vào kinh thành; việc chuyển năm kho lương là **chi tiết của game**.)*
 
+## p6-ch03-lau-bac — Đóng cửa bắc
+* **Bối cảnh:** Lầu canh trên cửa bắc kinh thành. Hai người lính già còn ở lại giữ then.
+* **Lính già:** Dân đi hết rồi, chúng tôi ở lại đóng cửa cho chắc. Cửa đóng thì ngựa giặc phải vòng sang hai bên, chậm được một lúc.
+* **Trần Thủ Độ:** Chậm một lúc là thêm một kho lương ra khỏi thành.
+* *(Ghi chú: Hai người lính già là hư cấu của game.)*
+
 ## p6-ch03-giac — Ngựa ở cửa bắc
 * **Bối cảnh:** Bụi ngựa bốc lên ngoài cửa bắc.
 * **Trần Hưng Đạo:** Họ tới nhanh hơn ta tưởng. Kho nào xong thì rút ngay về cửa nam.
@@ -70,6 +88,12 @@
 * **Bối cảnh:** Ngày 24 tháng 12 năm Đinh Tỵ, đêm, lâu thuyền của vua và Thái tử áp tới Đông Bộ Đầu.
 * **Trần Hưng Đạo:** Giặc ở kinh đã nhiều ngày, lương cạn, người mỏi. Thuyền vua đánh mặt sông, quân bộ đánh mặt nam.
 * *(Ghi chú: Toàn thư chép vua và Thái tử ngự lâu thuyền tiến đến Đông Bộ Đầu, đánh tan giặc. Cánh bộ của Quốc Tuấn và trận đêm là **chi tiết của game**.)*
+
+## p6-ch04-lang-nam — Dân làng chỉ chỗ
+* **Bối cảnh:** Làng phía tây doanh trại giặc, đèn tắt hết. Một bà cụ hé cửa.
+* **Bà cụ:** Giặc đói, đêm nào cũng đi cướp gà. Ngựa chúng buộc ở bãi đông, lều tướng ở giữa. Tôi nhìn mãi nên thuộc.
+* **Trần Hưng Đạo:** Biết chỗ thì đêm tối cũng như ban ngày.
+* *(Ghi chú: Bà cụ là hư cấu của game.)*
 
 ## p6-ch04-thang — Doanh trại vỡ
 * **Bối cảnh:** Chủ tướng doanh trại ngã, quân Mông Cổ bỏ chạy về phía tây bắc.
@@ -119,6 +143,12 @@
 * **Vương hầu:** Kỵ binh tôi chưa thua ai trong bãi này.
 * **Trần Hưng Đạo:** Thì đem kỵ binh ấy sang phía ta. Năm sau chúng sẽ có đối thủ thật.
 
+## p6-ch06-quan-nuoc — Quán nước bên đường
+* **Bối cảnh:** Quán nước bên đường xuống bến Bình Than. Bà chủ quán rót chè mời lính.
+* **Bà chủ quán:** Các vương các hầu về họp, cả làng mừng. Nghe nói lần này đánh giặc thì trên dưới một lòng.
+* **Trần Hưng Đạo:** Dân mong một lòng, trong triều càng phải một lòng.
+* *(Ghi chú: Quán nước là hư cấu của game.)*
+
 ## p6-ch06-quoc-toan — Cờ sáu chữ
 * **Bối cảnh:** Một đội người ngựa kéo tới, giương lá cờ lớn.
 * **Trần Quốc Toản:** Cháu nhỏ, không được dự bàn. Nhưng ra bãi thì không ai cấm. Cờ của cháu: "Phá cường địch, báo hoàng ân".
@@ -152,6 +182,12 @@
 * *(Ghi chú: Toàn thư năm 1284 chép chuyện ở Bãi Tân và câu "chim hồng hộc". Đầu năm 1285 hai vua ngầm đi thuyền nhỏ đến Tam Trĩ, sai đưa thuyền ngự ra Ngọc Sơn đánh lừa giặc.)*
 * **Trần Hưng Đạo:** Thuyền nhỏ chở hai vua đi nhánh nam. Thuyền ngự giương cờ đi nhánh bắc cho giặc đuổi.
 
+## p6-ch07-xom-chai — Lạch tắt qua bãi lau
+* **Bối cảnh:** Xóm chài trên doi đất giữa hai nhánh sông. Sương phủ kín mặt nước.
+* **Người chài:** Bãi lau phía đông có cái lạch, nước lên thì thuyền nhỏ lọt qua, ra thẳng cửa Tam Trĩ. Tôi chặt lau mở lối cho.
+* **Yết Kiêu:** Lạch nhỏ thì thuyền lớn của giặc không theo được.
+* *(Ghi chú: Xóm chài và lạch tắt là hư cấu của game.)*
+
 ## p6-ch07-tam-tri — Tam Trĩ
 * **Bối cảnh:** Thuyền nhỏ của hai vua ra khỏi sương ở cửa sông phía nam.
 * **Trần Hưng Đạo:** Qua rồi. Giặc còn đang đuổi lá cờ ở phía bắc.
@@ -165,6 +201,12 @@
 * **Bối cảnh:** Năm 1285, quân Nguyên đuổi gấp; Bảo Nghĩa Vương Trần Bình Trọng giữ bãi Đà Mạc.
 * **Trần Bình Trọng:** Xa giá còn trên sông. Giặc qua bãi này lúc nào là đuổi kịp lúc ấy. Ta giữ ở đây.
 * *(Ghi chú: Toàn thư chép Trần Bình Trọng đánh nhau với giặc ở bãi Đà Mạc rồi bị bắt. Việc giữ bãi để câu giờ cho hai vua là cách **game dựng trận**.)*
+
+## p6-ch08-lang-tre — Làng tre Đà Mạc
+* **Bối cảnh:** Làng tre sau bãi Đà Mạc. Dân làng vác những bó tre vót nhọn ra đầu làng.
+* **Trưởng làng:** Tre làng chặt sẵn cả rồi. Quan cho dựng thêm một hàng trước đồn, giặc qua được hai hàng thì còn hàng thứ ba.
+* **Trần Bình Trọng:** Dựng đi. Giữ được thêm khắc nào, quân vua đi xa thêm khắc ấy.
+* *(Ghi chú: Làng tre và hàng lũy thứ ba là hư cấu của game.)*
 
 ## p6-ch08-cuoi — Lượt cuối
 * **Bối cảnh:** Lũy tre đã gãy nhiều chỗ, giặc tràn lên từ bãi lầy.
@@ -184,6 +226,12 @@
 * **Trần Hưng Đạo:** Đánh từ trong lau. Để giặc thấy cờ, mà không thấy người.
 * *(Ghi chú: Toàn thư không chép Quốc Toản, Quang Khải, Phạm Ngũ Lão ở Hàm Tử; họ có mặt là **suy diễn**.)*
 
+## p6-ch09-ben — Bến Hàm Tử
+* **Bối cảnh:** Bến nhỏ phía tây bãi Hàm Tử. Một chiến thuyền nằm khuất dưới tán lau.
+* **Đội trưởng thuyền:** Thuyền này chờ lệnh từ sáng. Quan cho đánh thì anh em chèo ra ngay.
+* **Trần Nhật Duật:** Ra đi, nhưng nấp sau lau cho tới khi giặc vào gần.
+* *(Ghi chú: Chiến thuyền ở bến là hư cấu của game.)*
+
 ## p6-ch09-quan-that — "Quân Thát của Chiêu Văn"
 * **Bối cảnh:** Quân Nguyên thấy người mặc áo Tống trong hàng ngũ ta.
 * **Trần Nhật Duật:** Họ tưởng người Tống sang giúp ta. Cứ để họ tưởng.
@@ -200,6 +248,12 @@
 * **Trần Quang Khải:** Ba doanh trại nối nhau bằng con đường dọc sông. Đánh một trại thì hai trại kia sang cứu.
 * **Phạm Ngũ Lão:** Thì cắt đường trước. Lính truyền tin không qua được, ba trại thành ba trại lẻ.
 * *(Ghi chú: Toàn thư chép Quang Khải, Quốc Toản, Trần Thông, Nguyễn Khả Lạp, Nguyễn Truyền đem dân binh các lộ đánh bại giặc ở Chương Dương. Phạm Ngũ Lão có mặt là **suy diễn**; ba trại và lính truyền tin là **chi tiết của game**.)*
+
+## p6-ch10-lang-giua — Chặt cây chắn đường
+* **Bối cảnh:** Làng Chương Dương sau rặng tre. Trai làng cầm rìu đứng chờ.
+* **Trai làng:** Giặc chạy tin dọc đường bờ sông. Làng chặt cây đổ ngang đường, ngựa nó vướng là mình đuổi kịp.
+* **Phạm Ngũ Lão:** Chặn được tin thì mỗi trại phải tự lo thân.
+* *(Ghi chú: Việc chặt cây chắn đường là hư cấu của game.)*
 
 ## p6-ch10-xong — Trại cuối
 * **Bối cảnh:** Doanh trại cuối cùng bốc cháy.
@@ -221,6 +275,12 @@
 * **Bối cảnh:** Doanh trại Toa Đô náo loạn.
 * **Trần Hưng Đạo:** Ông ta chạy ra biển. Chặn ba khe! Còn Ô Mã Nhi thì giữ thuyền ở cửa sông, không kịp đâu.
 
+## p6-ch11-xom-bien — Lấp khe phía nam
+* **Bối cảnh:** Xóm chài ven biển phía đông nam. Dân đang kéo lưới vào bờ.
+* **Người chài:** Khe nam là lối ra biển dễ nhất. Đào cái bờ kia ra thì nước tràn vào, ngựa giặc qua không nổi.
+* **Trần Quang Khải:** Bịt được một khe, chỉ còn phải giữ hai.
+* *(Ghi chú: Việc lấp khe là hư cấu của game.)*
+
 ## p6-ch11-chem — Toa Đô ngã
 * **Bối cảnh:** Toa Đô ngã ở bãi Tây Kết.
 * **Nguyễn Khoái:** Nguyên soái Toa Đô đã chết. Ô Mã Nhi một thuyền vượt biển chạy rồi.
@@ -237,6 +297,12 @@
 * *(Ghi chú: Toàn thư năm 1287 chép lời này.)*
 * **Trần Khánh Dư:** Chiến thuyền qua rồi, thuyền lương ắt theo sau. Thuyền chở nặng thì chạy chậm.
 
+## p6-ch12-lang-noi — Làng chài nổi
+* **Bối cảnh:** Mấy chục chiếc thuyền buộc vào nhau giữa vịnh, thành một làng chài nổi.
+* **Ông trùm làng:** Thuyền lương giặc đi qua đây mấy bận, cướp cả cá khô của làng. Làng có một thuyền cung, xin theo quan.
+* **Trần Khánh Dư:** Người Vân Đồn thuộc từng con lạch. Theo ta.
+* *(Ghi chú: Làng chài nổi là hư cấu của game.)*
+
 ## p6-ch12-nam — Năm chiếc
 * **Bối cảnh:** Khói đen bốc lên từ đoàn thuyền lương.
 * **Trần Khánh Dư:** Năm chiếc rồi. Đừng để chiếc nào lọt vào cảng.
@@ -251,6 +317,12 @@
 * **Yết Kiêu:** Đèn đuốc quanh thuyền sáng tới ba sải. Tôi đi trong lau, dưới nước.
 * **Trần Khánh Dư:** Ta giữ ngoài cửa sông. Ngươi xong thì ra, đừng ham.
 * *(Ghi chú: chuyện Yết Kiêu lặn đục thuyền là **truyền thuyết**; trận đêm ở Trúc Động là **hư cấu**.)*
+
+## p6-ch13-lau-an — Chỗ nấp trên cồn
+* **Bối cảnh:** Cồn lau giữa sông Trúc Động. Một người chài nằm rạp trong lau.
+* **Người chài:** Tôi nằm đây từ chập tối, đếm đèn thuyền giặc. Bốn thuyền lớn, ba thuyền tuần đi lại giữa dòng.
+* **Yết Kiêu:** Thuộc chỗ đèn thì lặn qua chỗ tối.
+* *(Ghi chú: Người chài trên cồn là hư cấu của game.)*
 
 ## p6-ch13-so-do — Sơ đồ đường thủy
 * **Bối cảnh:** Trong khoang thuyền tuần, một tấm bản đồ vẽ các nhánh sông.
@@ -267,6 +339,12 @@
 * **Trần Hưng Đạo:** Ô Mã Nhi phải theo đường này ra biển. Cắm cọc lúc triều xuống, phủ cỏ lên trên. Triều lên, cọc ngập, họ không thấy.
 * *(Ghi chú: Toàn thư năm 1288 chép Hưng Đạo Vương đóng cọc ở sông Bạch Đằng, phủ cỏ lên trên. Thuyền lửa và cách bố trí là **chi tiết của game**.)*
 * **Nguyễn Khoái:** Còn thuyền lửa giấu trong lau hai bên bờ.
+
+## p6-ch14-lang-coc — Làng đẵn gỗ lim
+* **Bối cảnh:** Làng ven rừng bờ bắc. Những cây gỗ lim vót nhọn xếp thành đống.
+* **Trưởng làng:** Làng đẵn gỗ cả tháng nay, cọc đủ rồi. Còn ít gạo, góp nốt cho anh em cắm cọc ăn no mà làm đêm.
+* **Trần Hưng Đạo:** Cọc của làng, sức của quân. Bạch Đằng lại thành mồ giặc.
+* *(Ghi chú: Làng đẵn gỗ là hư cấu của game.)*
 
 ## p6-ch14-coc — Tám hàng cọc
 * **Bối cảnh:** Hàng cọc cuối cùng đã cắm xong.
@@ -286,6 +364,12 @@
 * **Bối cảnh:** Nước sông rút nhanh, cọc nhô lên khỏi mặt nước.
 * **Trần Hưng Đạo:** Triều xuống! Thuyền giặc vướng cọc rồi. Đánh!
 * *(Ghi chú: Toàn thư chép nước triều xuống, thuyền giặc vướng cọc hết.)*
+
+## p6-ch15-yen-giang — Thuyền lửa làng bờ bắc
+* **Bối cảnh:** Làng nhỏ bờ bắc. Trong lạch lau sau làng, hai chiếc thuyền chất đầy củi tẩm dầu.
+* **Người làng:** Thuyền lửa giấu ở đây từ đêm cắm cọc. Chờ lệnh quan là đẩy ra dòng.
+* **Trần Hưng Đạo:** Đợi nước rút, thuyền giặc mắc cọc thì thả lửa.
+* *(Ghi chú: Làng bờ bắc và việc giấu thuyền lửa ở làng là hư cấu của game.)*
 
 ## p6-ch15-bat — Bắt Ô Mã Nhi
 * **Bối cảnh:** Soái thuyền của Ô Mã Nhi nghiêng trên bãi cọc.
@@ -309,6 +393,12 @@
 * **Bối cảnh:** Vệ binh Chiêm thấy thuyền lạ ở mép nước.
 * **Trần Khắc Chung:** Họ biết rồi. Công chúa đi giữa, ta và Đặng Văn đi hai bên.
 * *(Ghi chú: cuộc đuổi đánh ở bờ biển là **hư cấu**; Toàn thư chỉ chép Khắc Chung dùng thuyền nhẹ cướp lấy công chúa đem về.)*
+
+## p6-ch16-xom-chai — Xóm chài ven biển
+* **Bối cảnh:** Xóm chài ven biển, nơi thuyền buôn Đại Việt hay ghé. Một người lái buôn nhận ra Trần Khắc Chung.
+* **Lái buôn:** Hai lính Chiêm gác bãi là bạn rượu của tôi. Tôi mời họ vào xóm, bãi biển sẽ trống một lúc.
+* **Trần Khắc Chung:** Một lúc là đủ.
+* *(Ghi chú: Người lái buôn là hư cấu của game.)*
 
 ## p6-ch16-ra-khoi — Ra khơi
 * **Bối cảnh:** Thuyền nhẹ rời bờ.

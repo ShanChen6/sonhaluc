@@ -8,51 +8,101 @@
   "seed": 6109,
   "map": {
     "legend": {
-      "R": "river",
-      "w": "shallow-water",
-      ".": "plain",
-      "K": "fort",
-      "=": "road",
       "f": "forest",
+      "F": "fort",
+      "g": "gate",
       "h": "hill",
+      ".": "plain",
+      "R": "rampart",
+      "r": "river",
+      "=": "road",
+      "w": "shallow-water",
       "v": "village"
     },
     "rows": [
-      "RRRRRRRRRRRRRRRRRRRRRR",
-      "RRRRRRRRRRRRRRRRRRRRRR",
-      "wwwwwwwwwwwwwwwwwwwwww",
-      "...K......K.......K...",
-      "======================",
-      "..f...h.....f....h....",
-      ".....f...v.....f......",
-      "..h.......h.......f...",
-      "f.....v.......h.......",
-      "ff........f.........ff"
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww",
+      "...RRRRRR.hh.RRRRRR..hh.RRRRRR..",
+      "...R.F..R....R..F.R.....R..F.R..",
+      "===g....g====g....g=====g....g==",
+      "...R....R....R....R.....R....R..",
+      "...RRRRRR....RRRRRR.fff.RRRRRR..",
+      ".....=....fff...=...fff....=....",
+      ".....=....fff...=..........=....",
+      ".....=....fff...=..........=....",
+      ".fff.=..........=..........=fff.",
+      ".fff.=..........=.hh.......=fff.",
+      ".fff.=..........=..........=fff.",
+      ".....=.......fff=..........=....",
+      ".....=....vv.fff=....vv....=....",
+      ".....=.......fff=..........=....",
+      ".....=fff.......=.......fff=....",
+      ".....=fff.......=.......fff=....",
+      ".v...=fff.......=.......fff=....",
+      ".....=..........=..........=...."
     ]
   },
   "areas": {
     "trai-a": {
       "rect": [
-        1,
-        3,
+        4,
         5,
-        4
+        7,
+        7
       ]
     },
     "trai-b": {
       "rect": [
-        8,
-        3,
-        12,
-        4
+        14,
+        5,
+        17,
+        7
       ]
     },
     "trai-c": {
       "rect": [
-        16,
-        3,
-        20,
-        4
+        25,
+        5,
+        28,
+        7
+      ]
+    },
+    "lang-giua": {
+      "tiles": [
+        [
+          21,
+          16
+        ]
+      ]
+    },
+    "chan-duong": {
+      "tiles": [
+        [
+          10,
+          6
+        ],
+        [
+          11,
+          6
+        ],
+        [
+          21,
+          6
+        ],
+        [
+          22,
+          6
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          21,
+          5
+        ]
       ]
     }
   },
@@ -64,72 +114,72 @@
       "id": "tran-quang-khai",
       "unitId": "tran-quang-khai",
       "at": [
-        2,
-        8
+        5,
+        19
       ]
     },
     {
       "id": "tran-quoc-toan",
       "unitId": "tran-quoc-toan",
       "at": [
-        3,
-        9
+        6,
+        20
       ]
     },
     {
       "id": "pham-ngu-lao",
       "unitId": "pham-ngu-lao",
       "at": [
-        9,
-        9
+        16,
+        19
       ]
     },
     {
       "id": "dan-1",
       "unitId": "dan-binh-tran",
       "at": [
-        1,
-        7
+        4,
+        18
       ]
     },
     {
       "id": "dan-2",
       "unitId": "dan-binh-tran",
       "at": [
-        4,
-        7
+        6,
+        18
       ]
     },
     {
       "id": "dan-3",
       "unitId": "dan-binh-tran",
       "at": [
-        8,
-        8
+        15,
+        18
       ]
     },
     {
       "id": "cq-1",
       "unitId": "cam-quan-tran",
       "at": [
-        2,
-        7
+        4,
+        20
       ]
     },
     {
       "id": "cung-1",
       "unitId": "cung-thu-tran",
       "at": [
-        5,
-        9
+        17,
+        20
       ]
     },
     {
       "id": "ky-1",
       "unitId": "ky-binh-tran",
       "at": [
-        0,
-        9
+        27,
+        19
       ]
     }
   ],
@@ -138,8 +188,8 @@
       "id": "trai-1",
       "unitId": "trai-nguyen",
       "at": [
-        3,
-        3
+        5,
+        5
       ],
       "tag": "trai"
     },
@@ -147,8 +197,8 @@
       "id": "trai-2",
       "unitId": "trai-nguyen",
       "at": [
-        10,
-        3
+        16,
+        5
       ],
       "tag": "trai"
     },
@@ -156,8 +206,8 @@
       "id": "trai-3",
       "unitId": "trai-nguyen",
       "at": [
-        18,
-        3
+        27,
+        5
       ],
       "tag": "trai"
     },
@@ -165,8 +215,8 @@
       "id": "a-1",
       "unitId": "linh-nguyen",
       "at": [
-        2,
-        4
+        4,
+        6
       ],
       "behavior": "hold"
     },
@@ -174,8 +224,8 @@
       "id": "a-2",
       "unitId": "cung-nguyen",
       "at": [
-        4,
-        4
+        6,
+        7
       ],
       "behavior": "in-range"
     },
@@ -183,8 +233,8 @@
       "id": "b-1",
       "unitId": "linh-nguyen",
       "at": [
-        9,
-        4
+        15,
+        6
       ],
       "behavior": "hold"
     },
@@ -192,8 +242,8 @@
       "id": "b-2",
       "unitId": "linh-nguyen",
       "at": [
-        11,
-        4
+        17,
+        6
       ],
       "behavior": "hold"
     },
@@ -201,8 +251,8 @@
       "id": "b-3",
       "unitId": "cung-nguyen",
       "at": [
-        10,
-        2
+        16,
+        7
       ],
       "behavior": "in-range"
     },
@@ -210,8 +260,8 @@
       "id": "c-1",
       "unitId": "linh-nguyen",
       "at": [
-        17,
-        4
+        26,
+        6
       ],
       "behavior": "hold"
     },
@@ -219,8 +269,8 @@
       "id": "c-2",
       "unitId": "linh-nguyen",
       "at": [
-        19,
-        4
+        28,
+        6
       ],
       "behavior": "hold"
     },
@@ -228,8 +278,8 @@
       "id": "c-3",
       "unitId": "pho-tuong-nguyen",
       "at": [
-        18,
-        2
+        27,
+        7
       ],
       "behavior": "hold"
     },
@@ -237,8 +287,8 @@
       "id": "tin-1",
       "unitId": "linh-tin-nguyen",
       "at": [
-        5,
-        4
+        9,
+        6
       ],
       "behavior": "hold",
       "goalArea": "trai-c",
@@ -248,8 +298,8 @@
       "id": "tin-2",
       "unitId": "linh-tin-nguyen",
       "at": [
-        12,
-        4
+        19,
+        6
       ],
       "behavior": "hold",
       "goalArea": "trai-a",
@@ -259,8 +309,8 @@
       "id": "tin-3",
       "unitId": "linh-tin-nguyen",
       "at": [
-        15,
-        4
+        23,
+        6
       ],
       "behavior": "hold",
       "goalArea": "trai-a",
@@ -270,7 +320,7 @@
       "id": "tn-1",
       "unitId": "thuyen-nguyen",
       "at": [
-        6,
+        10,
         1
       ],
       "behavior": "charge"
@@ -279,7 +329,7 @@
       "id": "tn-2",
       "unitId": "thuyen-nguyen",
       "at": [
-        14,
+        22,
         1
       ],
       "behavior": "charge"
@@ -336,8 +386,8 @@
               "id": "vb-1",
               "unitId": "linh-nguyen",
               "at": [
-                21,
-                3
+                31,
+                6
               ],
               "behavior": "charge"
             },
@@ -345,8 +395,8 @@
               "id": "vb-2",
               "unitId": "ky-nguyen",
               "at": [
-                21,
-                5
+                31,
+                8
               ],
               "behavior": "charge"
             }
@@ -374,7 +424,7 @@
               "unitId": "linh-nguyen",
               "at": [
                 0,
-                3
+                6
               ],
               "behavior": "charge"
             },
@@ -383,7 +433,7 @@
               "unitId": "cung-nguyen",
               "at": [
                 0,
-                2
+                4
               ],
               "behavior": "in-range"
             },
@@ -391,8 +441,8 @@
               "id": "vb-5",
               "unitId": "ky-nguyen",
               "at": [
-                21,
-                6
+                31,
+                10
               ],
               "behavior": "charge"
             }
@@ -419,8 +469,8 @@
               "id": "vb-6",
               "unitId": "pho-tuong-nguyen",
               "at": [
-                21,
-                4
+                31,
+                5
               ],
               "behavior": "charge"
             },
@@ -429,7 +479,7 @@
               "unitId": "ky-nguyen",
               "at": [
                 0,
-                5
+                8
               ],
               "behavior": "charge"
             }
@@ -449,9 +499,51 @@
           "id": "p6-ch10-xong"
         }
       ]
+    },
+    {
+      "id": "lang-giua",
+      "trigger": {
+        "reached": "lang-giua"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p6-ch10-lang-giua"
+        },
+        {
+          "type": "set-tiles",
+          "area": "chan-duong",
+          "terrain": "forest"
+        }
+      ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong trại giữa",
+      "at": [
+        14,
+        7
+      ],
+      "loot": {
+        "promo": "thien-menh-an"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trong rừng",
+      "at": [
+        29,
+        14
+      ],
+      "loot": {
+        "weapon": "giao-ky"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -519,7 +611,8 @@
   },
   "hints": [
     "Ba doanh trại nối nhau bằng con đường dọc sông. Lính truyền tin chạy sang trại khác: mỗi người tới nơi là quân các trại kéo tới tiếp ứng.",
-    "Phạm Ngũ Lão đánh thẳng hàng thì địch đứng sau cũng mất máu."
+    "Phạm Ngũ Lão đánh thẳng hàng thì địch đứng sau cũng mất máu.",
+    "Dân làng Chương Dương có thể chặt cây chắn đường giữa các trại, lính truyền tin chạy chậm hẳn."
   ],
   "rewards": {
     "materials": 2
@@ -533,5 +626,29 @@
   "dialogues": {
     "pre": "p6-ch10-pre",
     "post": "p6-ch10-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "lang-giua",
+      "at": [
+        21,
+        16
+      ],
+      "name": "Làng Chương Dương",
+      "loot": {
+        "item": "luong-kho"
+      }
+    },
+    {
+      "id": "xom-tay",
+      "at": [
+        1,
+        20
+      ],
+      "name": "Xóm phía tây",
+      "loot": {
+        "item": "thuoc-nam"
+      }
+    }
+  ]
 }

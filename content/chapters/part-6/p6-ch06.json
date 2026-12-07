@@ -8,38 +8,60 @@
   "seed": 6105,
   "map": {
     "legend": {
-      ".": "plain",
-      "h": "hill",
+      "B": "ferry",
       "f": "forest",
-      "v": "village",
-      "R": "river",
+      "F": "fort",
+      "h": "hill",
+      ".": "plain",
+      "r": "river",
+      "=": "road",
       "w": "shallow-water",
-      "=": "road"
+      "v": "village"
     },
     "rows": [
-      "RRRRRRRRRRRRRRRRRRRRRR",
-      "wwwwRRRRRRRRRRRRRRwwww",
-      "....wwwwwwwwwwwwww....",
-      "..f.......h.......f...",
-      ".....=========........",
-      "..h..=...v...=....h...",
-      "f....=.......=.......f",
-      "...v.=.......=..v.....",
-      "ff...=========......ff",
-      "fff........f.......fff"
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "wwwwwwwwwwBBBBBBBBBBBBwwwwwwwwww",
+      "......wwwwBBBBBBBBBBBBwwww......",
+      "........=..............=........",
+      "ff......=...FFFFFFFF...=.....fff",
+      "ff...hh.=...F......F...=..hh.fff",
+      "ff......=...FFFFFFFF...=.....fff",
+      "........=..............=........",
+      "........=..............=........",
+      "..============================..",
+      "...............=............vv..",
+      "...vv..........=................",
+      "....fff........=...hh....fff....",
+      "....fff........=.........fff....",
+      "....fff....ff..=.........fff....",
+      "...........ff..=................",
+      "fff............=.v..............",
+      "fff............================.",
+      "fff...........................v."
     ]
   },
   "areas": {
     "ben-tam": {
       "rect": [
+        10,
         4,
-        2,
-        17,
-        2
+        21,
+        5
+      ]
+    },
+    "quan-nuoc": {
+      "tiles": [
+        [
+          17,
+          19
+        ]
       ]
     }
   },
-  "turnLimit": 12,
+  "turnLimit": 14,
   "startingSupply": 60,
   "startingMorale": 60,
   "player": [
@@ -47,32 +69,32 @@
       "id": "tran-hung-dao",
       "unitId": "tran-hung-dao",
       "at": [
-        1,
-        7
+        2,
+        12
       ]
     },
     {
       "id": "cq-1",
       "unitId": "cam-quan-tran",
       "at": [
-        2,
-        6
+        3,
+        11
       ]
     },
     {
       "id": "cq-2",
       "unitId": "cam-quan-tran",
       "at": [
-        2,
-        8
+        3,
+        13
       ]
     },
     {
       "id": "ky-1",
       "unitId": "ky-binh-tran",
       "at": [
-        0,
-        6
+        1,
+        11
       ]
     },
     {
@@ -80,15 +102,15 @@
       "unitId": "cung-thu-tran",
       "at": [
         1,
-        8
+        13
       ]
     },
     {
       "id": "dan-1",
       "unitId": "dan-binh-tran",
       "at": [
-        3,
-        7
+        4,
+        12
       ]
     }
   ],
@@ -97,8 +119,8 @@
       "id": "vh-1",
       "unitId": "vuong-hau-tran",
       "at": [
-        7,
-        3
+        10,
+        7
       ],
       "behavior": "hold",
       "tag": "vh1"
@@ -107,8 +129,8 @@
       "id": "vh1-a",
       "unitId": "cam-quan-tran",
       "at": [
-        6,
-        3
+        9,
+        7
       ],
       "behavior": "hold",
       "tag": "vh1"
@@ -117,8 +139,8 @@
       "id": "vh1-b",
       "unitId": "cung-thu-tran",
       "at": [
-        7,
-        2
+        10,
+        6
       ],
       "behavior": "in-range",
       "tag": "vh1"
@@ -127,8 +149,8 @@
       "id": "vh-2",
       "unitId": "vuong-hau-tran",
       "at": [
-        9,
-        7
+        13,
+        13
       ],
       "behavior": "hold",
       "tag": "vh2"
@@ -137,8 +159,8 @@
       "id": "vh2-a",
       "unitId": "cam-quan-tran",
       "at": [
-        8,
-        7
+        12,
+        13
       ],
       "behavior": "hold",
       "tag": "vh2"
@@ -147,8 +169,8 @@
       "id": "vh2-b",
       "unitId": "dan-binh-tran",
       "at": [
-        9,
-        8
+        13,
+        14
       ],
       "behavior": "hold",
       "tag": "vh2"
@@ -157,8 +179,8 @@
       "id": "vh-3",
       "unitId": "vuong-hau-tran",
       "at": [
-        13,
-        4
+        20,
+        8
       ],
       "behavior": "hold",
       "tag": "vh3"
@@ -167,8 +189,8 @@
       "id": "vh3-a",
       "unitId": "cam-quan-tran",
       "at": [
-        12,
-        4
+        21,
+        8
       ],
       "behavior": "hold",
       "tag": "vh3"
@@ -177,8 +199,8 @@
       "id": "vh3-b",
       "unitId": "ky-binh-tran",
       "at": [
-        13,
-        5
+        20,
+        9
       ],
       "behavior": "charge",
       "tag": "vh3"
@@ -187,8 +209,8 @@
       "id": "tran-quang-khai",
       "unitId": "tran-quang-khai",
       "at": [
-        18,
-        6
+        27,
+        11
       ],
       "behavior": "hold",
       "isBoss": true,
@@ -198,8 +220,8 @@
       "id": "qk-a",
       "unitId": "ky-binh-tran",
       "at": [
-        18,
-        5
+        27,
+        10
       ],
       "behavior": "hold",
       "tag": "qk"
@@ -208,8 +230,8 @@
       "id": "qk-b",
       "unitId": "cam-quan-tran",
       "at": [
-        17,
-        6
+        26,
+        11
       ],
       "behavior": "hold",
       "tag": "qk"
@@ -218,8 +240,8 @@
       "id": "qk-c",
       "unitId": "cung-thu-tran",
       "at": [
-        19,
-        6
+        28,
+        11
       ],
       "behavior": "in-range",
       "tag": "qk"
@@ -228,8 +250,8 @@
       "id": "pham-ngu-lao",
       "unitId": "pham-ngu-lao",
       "at": [
-        5,
-        9
+        16,
+        20
       ],
       "behavior": "hold",
       "tag": "ngu-lao"
@@ -257,7 +279,7 @@
               "unitId": "tran-quoc-toan",
               "at": [
                 0,
-                4
+                10
               ]
             },
             {
@@ -265,15 +287,15 @@
               "unitId": "ky-binh-tran",
               "at": [
                 0,
-                3
+                11
               ]
             },
             {
               "id": "gia-no-2",
               "unitId": "dan-binh-tran",
               "at": [
-                1,
-                3
+                0,
+                12
               ]
             }
           ]
@@ -290,6 +312,27 @@
         {
           "type": "notice",
           "text": "Hai vương giải hòa. (Toàn thư chép chuyện tắm cho nhau mà không ghi năm.)"
+        }
+      ]
+    },
+    {
+      "id": "quan-nuoc",
+      "trigger": {
+        "reached": "quan-nuoc"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p6-ch06-quan-nuoc"
+        },
+        {
+          "type": "supply",
+          "value": 6
+        },
+        {
+          "type": "morale",
+          "faction": "player",
+          "value": 5
         }
       ]
     }
@@ -331,7 +374,32 @@
       "scene": "p6-ch06-giai-hoa"
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương quà của các vương hầu",
+      "at": [
+        16,
+        8
+      ],
+      "loot": {
+        "promo": "binh-phu"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trong rừng",
+      "at": [
+        30,
+        8
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -443,7 +511,7 @@
     "mastery": [
       {
         "id": "nhanh",
-        "text": "Xong trong 8 lượt, không ai rời sân",
+        "text": "Xong trong 10 lượt, không ai rời sân",
         "condition": {
           "type": "all",
           "of": [
@@ -452,7 +520,7 @@
             },
             {
               "type": "turns-at-most",
-              "value": 8
+              "value": 10
             }
           ]
         },
@@ -466,7 +534,8 @@
   },
   "hints": [
     "Trận tập: không mất Độ bền, ai về 0 HP thì rời sân. Đứng kề một vương hầu và chọn Đối thoại để thuyết ông: cả đội của ông sang phe ta.",
-    "Trần Quang Khải giữ đầu bãi phía đông. Lượt 3 Trần Quốc Toản dựng cờ kéo tới. Người đan sọt ở mép nam bãi không tránh đường."
+    "Trần Quang Khải giữ đầu bãi phía đông. Lượt 3 Trần Quốc Toản dựng cờ kéo tới từ phía tây. Người đan sọt ngồi bên đường phía nam không tránh đường.",
+    "Quán nước phía nam có bà chủ quán hay chuyện: ghé quán thì quân ta phấn chấn."
   ],
   "rewards": {
     "materials": 2
@@ -479,5 +548,29 @@
   "dialogues": {
     "pre": "p6-ch06-pre",
     "post": "p6-ch06-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "quan-nuoc",
+      "at": [
+        17,
+        19
+      ],
+      "name": "Quán nước bên đường",
+      "loot": {
+        "item": "ruou-khao-quan"
+      }
+    },
+    {
+      "id": "lang-tay",
+      "at": [
+        3,
+        14
+      ],
+      "name": "Làng Bình Than",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
 }

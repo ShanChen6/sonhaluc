@@ -8,25 +8,45 @@
   "seed": 6114,
   "map": {
     "legend": {
-      ".": "plain",
       "f": "forest",
       "h": "hill",
-      "v": "village",
-      "R": "river",
+      ".": "plain",
+      "l": "reeds",
+      "r": "river",
+      "=": "road",
       "S": "stake-field",
-      "T": "tidal-flat"
+      "T": "tidal-flat",
+      "v": "village"
     },
     "rows": [
-      "ff..h....f.....h...ff.",
-      "f...v.......f.......f.",
-      "TTTTTTTTTTTTTTTTTTTTTT",
-      "RRRRRRRRRSSSSSSRRRRRRR",
-      "RRRRRRRRRSSSSSSRRRRRRR",
-      "RRRRRRRRRSSSSSSRRRRRRR",
-      "RRRRRRRRRSSSSSSRRRRRRR",
-      "TTTTTTTTTTTTTTTTTTTTTT",
-      "..f...h.....f.....v...",
-      "ff....v....f.....h..ff"
+      "........................................",
+      "..ffff.....hhlllll..ffff...........ffff.",
+      "..ffff.......lllll..ffff...........ffff.",
+      "..ffff.......lrrrl..ffff......vv...ffff.",
+      "......vv.....lrrrl......................",
+      "=============lrrrl======================",
+      "........fff..lrrrl.........fff..........",
+      "........fff..lrrrl......hh.fff..hh......",
+      ".............lrrrl....................v.",
+      "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+      "rrrrrrrrrrrrrrrrrrrrrrSSSSSSrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrSSSSSSrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrSSSSSSrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrSSSSSSrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrSSSSSSrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrSSSSSSrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrSSSSSSrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrSSSSSSrrrrrrrrrrrr",
+      "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+      "..............................lrrrl.....",
+      "...ffff.hh.........fff........lrrrl.hh..",
+      "...ffff............fff........lrrrl.....",
+      "==============================lrrrl=====",
+      "..............................lrrrl.....",
+      "..........ffff..hh....vv.fff..lrrrl.fff.",
+      ".....vv...ffff...........fff..lllll.fff.",
+      "..........ffff...........fff..lllll.fff.",
+      "........................................"
     ],
     "current": "E",
     "environment": {
@@ -62,10 +82,18 @@
   "areas": {
     "bien": {
       "rect": [
-        21,
-        3,
-        21,
-        6
+        39,
+        10,
+        39,
+        17
+      ]
+    },
+    "yen-giang": {
+      "tiles": [
+        [
+          31,
+          3
+        ]
       ]
     }
   },
@@ -77,40 +105,40 @@
       "id": "tran-hung-dao",
       "unitId": "tran-hung-dao",
       "at": [
-        18,
-        8
+        30,
+        20
       ]
     },
     {
       "id": "yet-kieu",
       "unitId": "yet-kieu",
       "at": [
-        16,
-        4
+        28,
+        13
       ]
     },
     {
       "id": "da-tuong",
       "unitId": "da-tuong",
       "at": [
-        15,
-        1
+        26,
+        6
       ]
     },
     {
       "id": "nguyen-khoai",
       "unitId": "nguyen-khoai",
       "at": [
-        17,
-        8
+        28,
+        20
       ]
     },
     {
       "id": "pham-ngu-lao",
       "unitId": "pham-ngu-lao",
       "at": [
-        16,
-        1
+        27,
+        7
       ]
     },
     {
@@ -118,47 +146,47 @@
       "unitId": "thuy-quan-tran",
       "at": [
         15,
-        3
+        5
       ]
     },
     {
       "id": "thuy-2",
       "unitId": "thuy-quan-tran",
       "at": [
-        15,
-        6
+        32,
+        22
       ]
     },
     {
       "id": "tien-1",
       "unitId": "thuyen-cung-tran",
       "at": [
-        18,
-        4
+        15,
+        7
       ]
     },
     {
       "id": "tien-2",
       "unitId": "thuyen-cung-tran",
       "at": [
-        18,
-        5
+        32,
+        24
       ]
     },
     {
       "id": "cung-1",
       "unitId": "cung-thu-tran",
       "at": [
-        14,
-        8
+        24,
+        20
       ]
     },
     {
       "id": "cung-2",
       "unitId": "cung-thu-tran",
       "at": [
-        14,
-        0
+        24,
+        6
       ]
     }
   ],
@@ -167,8 +195,8 @@
       "id": "o-ma-nhi",
       "unitId": "o-ma-nhi",
       "at": [
-        2,
-        4
+        4,
+        13
       ],
       "behavior": "charge",
       "isBoss": true,
@@ -178,8 +206,8 @@
       "id": "pham-tiep",
       "unitId": "pham-tiep",
       "at": [
-        2,
-        5
+        4,
+        14
       ],
       "behavior": "charge",
       "onZeroHp": "capture"
@@ -188,8 +216,8 @@
       "id": "lt-1",
       "unitId": "lau-thuyen-nguyen",
       "at": [
-        4,
-        3
+        7,
+        11
       ],
       "behavior": "charge"
     },
@@ -197,8 +225,8 @@
       "id": "thuy-lt-1-1",
       "unitId": "linh-nguyen",
       "at": [
-        4,
-        3
+        7,
+        11
       ],
       "behavior": "charge",
       "aboard": "lt-1"
@@ -207,8 +235,8 @@
       "id": "lt-2",
       "unitId": "lau-thuyen-nguyen",
       "at": [
-        4,
-        6
+        7,
+        16
       ],
       "behavior": "charge"
     },
@@ -216,8 +244,8 @@
       "id": "thuy-lt-2-1",
       "unitId": "linh-nguyen",
       "at": [
-        4,
-        6
+        7,
+        16
       ],
       "behavior": "charge",
       "aboard": "lt-2"
@@ -226,8 +254,8 @@
       "id": "lt-3",
       "unitId": "lau-thuyen-nguyen",
       "at": [
-        1,
-        3
+        2,
+        11
       ],
       "behavior": "charge"
     },
@@ -235,8 +263,8 @@
       "id": "thuy-lt-3-1",
       "unitId": "linh-nguyen",
       "at": [
-        1,
-        3
+        2,
+        11
       ],
       "behavior": "charge",
       "aboard": "lt-3"
@@ -245,8 +273,8 @@
       "id": "lt-4",
       "unitId": "lau-thuyen-nguyen",
       "at": [
-        1,
-        6
+        2,
+        16
       ],
       "behavior": "charge"
     },
@@ -254,8 +282,8 @@
       "id": "thuy-lt-4-1",
       "unitId": "linh-nguyen",
       "at": [
-        1,
-        6
+        2,
+        16
       ],
       "behavior": "charge",
       "aboard": "lt-4"
@@ -264,8 +292,8 @@
       "id": "tn-1",
       "unitId": "thuyen-nguyen",
       "at": [
-        5,
-        4
+        9,
+        13
       ],
       "behavior": "charge"
     },
@@ -273,8 +301,8 @@
       "id": "tn-2",
       "unitId": "thuyen-nguyen",
       "at": [
-        5,
-        5
+        9,
+        14
       ],
       "behavior": "charge"
     },
@@ -282,8 +310,8 @@
       "id": "tn-3",
       "unitId": "thuyen-nguyen",
       "at": [
-        3,
-        4
+        6,
+        13
       ],
       "behavior": "charge"
     },
@@ -291,8 +319,8 @@
       "id": "ln-1",
       "unitId": "linh-nguyen",
       "at": [
-        3,
-        0
+        5,
+        6
       ],
       "behavior": "charge"
     },
@@ -300,8 +328,8 @@
       "id": "ln-2",
       "unitId": "linh-nguyen",
       "at": [
-        3,
-        9
+        5,
+        21
       ],
       "behavior": "charge"
     },
@@ -309,8 +337,44 @@
       "id": "kn-1",
       "unitId": "ky-nguyen",
       "at": [
-        1,
-        1
+        2,
+        4
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "tn-4",
+      "unitId": "thuyen-nguyen",
+      "at": [
+        11,
+        12
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "tn-5",
+      "unitId": "thuyen-nguyen",
+      "at": [
+        11,
+        15
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "ln-3",
+      "unitId": "linh-nguyen",
+      "at": [
+        8,
+        4
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "kn-2",
+      "unitId": "ky-nguyen",
+      "at": [
+        2,
+        22
       ],
       "behavior": "charge"
     }
@@ -324,7 +388,7 @@
           "unitId": "lau-thuyen-nguyen",
           "at": [
             0,
-            4
+            12
           ],
           "behavior": "charge"
         },
@@ -333,7 +397,7 @@
           "unitId": "linh-nguyen",
           "at": [
             0,
-            4
+            12
           ],
           "behavior": "charge",
           "aboard": "lt-5"
@@ -343,7 +407,7 @@
           "unitId": "lau-thuyen-nguyen",
           "at": [
             0,
-            5
+            15
           ],
           "behavior": "charge"
         },
@@ -352,7 +416,7 @@
           "unitId": "linh-nguyen",
           "at": [
             0,
-            5
+            15
           ],
           "behavior": "charge",
           "aboard": "lt-6"
@@ -403,6 +467,44 @@
           "id": "p6-ch15-bat"
         }
       ]
+    },
+    {
+      "id": "yen-giang",
+      "trigger": {
+        "reached": "yen-giang"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p6-ch15-yen-giang"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "lua-1",
+              "unitId": "thuyen-cung-tran",
+              "at": [
+                16,
+                8
+              ],
+              "auto": true,
+              "behavior": "charge"
+            },
+            {
+              "id": "lua-2",
+              "unitId": "thuyen-cung-tran",
+              "at": [
+                14,
+                8
+              ],
+              "auto": true,
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
     }
   ],
   "fire": {
@@ -422,7 +524,42 @@
       "e"
     ]
   },
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong làng bờ bắc",
+      "at": [
+        30,
+        3
+      ],
+      "loot": {
+        "promo": "thien-menh-an"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trong rừng",
+      "at": [
+        37,
+        25
+      ],
+      "loot": {
+        "weapon": "dai-dao"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương bỏ lại",
+      "at": [
+        3,
+        1
+      ],
+      "supply": 8
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -499,7 +636,8 @@
   "hints": [
     "Lượt 1–4 triều lên, cọc ngập. Lượt 5–8 triều rút: cọc lộ ra, thuyền lớn đứng trên bãi cọc mất máu và mắc lại; bãi bồi hai bên thành bãi lầy.",
     "Ô Mã Nhi và Phàn Tiếp về 0 HP thì bị bắt sống. Thuyền cung ta dùng Hỏa công.",
-    "Thuyền lớn của địch chở lính: áp sát thuyền ta là chúng nhảy sang đánh (áp mạn). Thuyền ta chở quân cũng áp mạn được, hạ thuyền thường thì cướp được thuyền."
+    "Thuyền lớn của địch chở lính: áp sát thuyền ta là chúng nhảy sang đánh (áp mạn). Thuyền ta chở quân cũng áp mạn được, hạ thuyền thường thì cướp được thuyền.",
+    "Làng bờ bắc giấu hai thuyền lửa trong lạch lau: tới làng thì thuyền ra trận."
   ],
   "rewards": {
     "materials": 3
@@ -513,5 +651,40 @@
   "dialogues": {
     "pre": "p6-ch15-pre",
     "post": "p6-ch15-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "yen-giang",
+      "at": [
+        31,
+        3
+      ],
+      "name": "Làng bờ bắc",
+      "loot": {
+        "item": "luong-kho"
+      }
+    },
+    {
+      "id": "lang-nam",
+      "at": [
+        22,
+        24
+      ],
+      "name": "Làng bờ nam",
+      "loot": {
+        "item": "thuoc-nam"
+      }
+    },
+    {
+      "id": "xom-cua",
+      "at": [
+        38,
+        8
+      ],
+      "name": "Xóm cửa biển",
+      "loot": {
+        "materials": 1
+      }
+    }
+  ]
 }

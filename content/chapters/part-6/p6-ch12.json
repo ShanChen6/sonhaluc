@@ -8,21 +8,34 @@
   "seed": 6111,
   "map": {
     "legend": {
-      "R": "river",
       "M": "mountain",
-      "r": "reeds"
+      "l": "reeds",
+      "r": "river",
+      "w": "shallow-water"
     },
     "rows": [
-      "RRRRRRRRRRRRRRRRRRRRRR",
-      "RRRMMrRRRRRRRMMMrRRRRR",
-      "RRrMMRRRRRRRRrMMRRRRRR",
-      "RRRRRRRRRMMrRRRRRRRRRR",
-      "RRRRRRRRrMMRRRRRRRRRRR",
-      "RRRRRRRRRRRRRRRRRMMRRR",
-      "RRRRRMMrRRRRRRRRrMMRRR",
-      "RRRRrMMRRRRRRRRRRRRRRR",
-      "RRRRRRRRRRRMMMrRRRRRRR",
-      "RRRRRRRRRRRRRRRRRRRRRR"
+      "wrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "wrrrrrrrrrrrrlMMMrrrrrrrrrrrrrrr",
+      "wrlMMrrrrrrrrrMMMlrrrrrrlMMrrrrr",
+      "wrrMMlrrrrrrrrlrrrrrrrrrrMMlrrrr",
+      "wrrlwrrrrrrrrrrrrrrrrrrrrlrrrrrr",
+      "wrrrrrrrlMMrrrrrrrrrrrrrrrrrrrrr",
+      "wrrrrrrrrMMrrrrlMMlrlMMrrrrrrrrr",
+      "wrrrrrrrrMMlrrrrlrrrrMMrrrrrrrrr",
+      "wrrrrrrrrlrrrrrrrrrrrMMlrrrrrrrr",
+      "wrrrrrrrrrrrrrrrrrrrrlrrrrrrrrrr",
+      "wrrrrrrrrrrlMMrrrrrwwrrrrrrrrrrr",
+      "wrrrrrrrrrrrMMlrrrrwwrrrrrrrrrrr",
+      "wrrrrrrrrrrrlrrrrrrrrrrrrlMMrrrr",
+      "wrrrrlMMrrrrrrrrrrrrrrrrrrMMrrrr",
+      "wrrrrrMMrrrrrrrrrrrrrrrrrrMMlrrr",
+      "wrrrrrMMlrrrrrrrlMMMrrrrrrlrrrrr",
+      "wrrrrrlrrrrrrrrrrMMMlrrrrrrrrrrr",
+      "wrrrrrrrrrrrrrrrrlrrrrrrrrrrlMMr",
+      "wlMMrrrrrrrrrrrrrrrrrrlMMrrrrMMl",
+      "wrMMlrrrrlMMrrrrrrrrrrrMMlrrrlrr",
+      "wrlrrrrrrrMMlrrrrrrrrrrlrrrrwrrr",
+      "wrrrrrrrrrlrrrrrrrrrrrrrrrrrrrrr"
     ]
   },
   "areas": {
@@ -31,7 +44,27 @@
         0,
         0,
         0,
-        9
+        21
+      ]
+    },
+    "lang-noi": {
+      "tiles": [
+        [
+          19,
+          10
+        ],
+        [
+          20,
+          10
+        ],
+        [
+          19,
+          11
+        ],
+        [
+          20,
+          11
+        ]
       ]
     }
   },
@@ -43,56 +76,56 @@
       "id": "tran-khanh-du",
       "unitId": "tran-khanh-du",
       "at": [
-        8,
-        4
+        15,
+        10
       ]
     },
     {
       "id": "thuy-1",
       "unitId": "thuy-quan-tran",
       "at": [
-        2,
-        2
+        8,
+        3
       ]
     },
     {
       "id": "thuy-2",
       "unitId": "thuy-quan-tran",
       "at": [
-        4,
-        7
+        8,
+        17
       ]
     },
     {
       "id": "thuy-3",
       "unitId": "thuy-quan-tran",
       "at": [
-        13,
-        2
+        20,
+        3
       ]
     },
     {
       "id": "tien-1",
       "unitId": "thuyen-cung-tran",
       "at": [
-        7,
-        6
+        12,
+        8
       ]
     },
     {
       "id": "tien-2",
       "unitId": "thuyen-cung-tran",
       "at": [
-        11,
-        3
+        16,
+        12
       ]
     },
     {
       "id": "tien-3",
       "unitId": "thuyen-cung-tran",
       "at": [
-        14,
-        8
+        22,
+        15
       ]
     }
   ],
@@ -101,8 +134,8 @@
       "id": "luong-1",
       "unitId": "thuyen-luong-nguyen",
       "at": [
-        19,
-        1
+        29,
+        3
       ],
       "behavior": "flee",
       "goalArea": "cang",
@@ -112,8 +145,8 @@
       "id": "luong-2",
       "unitId": "thuyen-luong-nguyen",
       "at": [
-        20,
-        3
+        30,
+        6
       ],
       "behavior": "flee",
       "goalArea": "cang",
@@ -123,8 +156,8 @@
       "id": "luong-3",
       "unitId": "thuyen-luong-nguyen",
       "at": [
-        21,
-        4
+        31,
+        9
       ],
       "behavior": "flee",
       "goalArea": "cang",
@@ -134,8 +167,8 @@
       "id": "luong-4",
       "unitId": "thuyen-luong-nguyen",
       "at": [
-        19,
-        6
+        29,
+        12
       ],
       "behavior": "flee",
       "goalArea": "cang",
@@ -145,8 +178,8 @@
       "id": "luong-5",
       "unitId": "thuyen-luong-nguyen",
       "at": [
-        20,
-        7
+        30,
+        15
       ],
       "behavior": "flee",
       "goalArea": "cang",
@@ -156,8 +189,8 @@
       "id": "luong-6",
       "unitId": "thuyen-luong-nguyen",
       "at": [
-        21,
-        8
+        31,
+        19
       ],
       "behavior": "flee",
       "goalArea": "cang",
@@ -167,8 +200,8 @@
       "id": "luong-7",
       "unitId": "thuyen-luong-nguyen",
       "at": [
-        21,
-        2
+        31,
+        1
       ],
       "behavior": "flee",
       "goalArea": "cang",
@@ -178,8 +211,8 @@
       "id": "truong-van-ho",
       "unitId": "truong-van-ho",
       "at": [
-        21,
-        5
+        31,
+        11
       ],
       "behavior": "flee",
       "goalArea": "cang",
@@ -190,8 +223,8 @@
       "id": "ho-1",
       "unitId": "tuan-thuyen-nguyen",
       "at": [
-        18,
-        2
+        27,
+        5
       ],
       "behavior": "charge"
     },
@@ -199,8 +232,8 @@
       "id": "ho-2",
       "unitId": "tuan-thuyen-nguyen",
       "at": [
-        18,
-        7
+        27,
+        16
       ],
       "behavior": "charge"
     },
@@ -208,8 +241,8 @@
       "id": "ho-3",
       "unitId": "thuyen-nguyen",
       "at": [
-        17,
-        4
+        25,
+        10
       ],
       "behavior": "charge"
     },
@@ -217,7 +250,7 @@
       "id": "ho-4",
       "unitId": "thuyen-nguyen",
       "at": [
-        20,
+        30,
         0
       ],
       "behavior": "charge"
@@ -231,7 +264,7 @@
           "id": "ho-5",
           "unitId": "tuan-thuyen-nguyen",
           "at": [
-            21,
+            31,
             0
           ],
           "behavior": "charge"
@@ -240,8 +273,8 @@
           "id": "ho-6",
           "unitId": "tuan-thuyen-nguyen",
           "at": [
-            21,
-            9
+            31,
+            21
           ],
           "behavior": "charge"
         }
@@ -274,6 +307,34 @@
           "id": "p6-ch12-nam"
         }
       ]
+    },
+    {
+      "id": "lang-noi",
+      "trigger": {
+        "reached": "lang-noi"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p6-ch12-lang-noi"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "thuyen-noi",
+              "unitId": "thuyen-cung-tran",
+              "at": [
+                20,
+                12
+              ],
+              "auto": true,
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
     }
   ],
   "fire": {
@@ -297,7 +358,32 @@
       "w"
     ]
   },
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Xác thuyền buôn",
+      "at": [
+        4,
+        4
+      ],
+      "loot": {
+        "promo": "chien-ma-lenh"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Xác thuyền buôn",
+      "at": [
+        28,
+        20
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -366,7 +452,8 @@
   },
   "hints": [
     "Thuyền lương chạy về cảng phía tây; thuyền hộ tống lao vào đánh quân ta. Bỏ qua thuyền chiến, đánh thuyền lương trước.",
-    "Trần Khánh Dư đánh từ ô lau sậy cạnh đảo thì địch không phản đòn. Thuyền cung ta dùng Hỏa công theo gió (gió phần nhiều thổi về tây)."
+    "Trần Khánh Dư đánh từ ô lau sậy cạnh đảo thì địch không phản đòn. Thuyền cung ta dùng Hỏa công theo gió (gió phần nhiều thổi về tây).",
+    "Giữa vịnh có làng chài nổi: ghé đó thì có thêm một thuyền cung theo đánh."
   ],
   "rewards": {
     "materials": 2

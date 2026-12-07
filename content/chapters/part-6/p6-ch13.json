@@ -8,62 +8,83 @@
   "seed": 6112,
   "map": {
     "legend": {
-      "R": "river",
-      "r": "reeds",
-      "f": "forest"
+      "f": "forest",
+      "m": "mudflat",
+      "l": "reeds",
+      "r": "river"
     },
     "rows": [
-      "ffrrrrRRRRRRRRRRRRrrff",
-      "frrRRRRRRRRRRRRRRRRrrf",
-      "rrRRRRRRRRRRRRRRRRRRrr",
-      "rRRRRRRRRRRRRRRRRRRRRr",
-      "RRRRRRRRRRRRRRRRRRRRRR",
-      "RRRRRRRRRRRRRRRRRRRRRR",
-      "rRRRRRRRRRRRRRRRRRRRRr",
-      "rrRRRRRRRRRRRRRRRRRRrr",
-      "frrRRRRRRRRRRRRRRRRrrf",
-      "ffrrrrRRRRRRRRRRRRrrff"
+      "ffffffffffffffffffffffffffffffff",
+      "llllllllllllllllllllllllllllllll",
+      "llllllllllllllllllllllllllllllll",
+      "llrrrrrrrrrrrrrrrrrrrrrrrrrrrrll",
+      "llrrrrrrrrrrrrrrrrrrrrrrrrrrrrll",
+      "llrrrrrrrrrrrrrrrrrrrrrrrrrrrrll",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrllllrrrrrrrrrrrrrr",
+      "rrrrrrllrrrrrrlmmlrrrrrrllrrrrrr",
+      "rrrrrrllrrrrrrlmmlrrrrrrllrrrrrr",
+      "rrrrrrrrrrrrrrllllrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "lllrrrrrrrrrrrrrrrrrrrrrrrrrrrll",
+      "lllrrrrrrrrrrrrrrrrrrrrrrrrrrrll",
+      "lllrrrrrrrrrrrrrrrrrrrrrrrrrrrll",
+      "llllllllllllllllllllllllllllllll",
+      "llllllllllllllllllllllllllllllll",
+      "ffffffffffffffffffffffffffffffff"
     ]
   },
   "areas": {
     "den-1": {
       "rect": [
-        6,
-        1,
-        8,
-        3
+        5,
+        3,
+        9,
+        7
       ]
     },
     "den-2": {
       "rect": [
-        13,
-        1,
-        15,
-        3
+        21,
+        3,
+        25,
+        7
       ]
     },
     "den-3": {
       "rect": [
-        6,
-        6,
-        8,
-        8
+        5,
+        14,
+        9,
+        18
       ]
     },
     "den-4": {
       "rect": [
-        13,
-        6,
-        15,
-        8
+        21,
+        14,
+        25,
+        18
       ]
     },
     "den-tuan": {
       "rect": [
-        9,
-        4,
         12,
-        5
+        6,
+        19,
+        8
+      ]
+    },
+    "lau-an": {
+      "tiles": [
+        [
+          15,
+          10
+        ]
       ]
     }
   },
@@ -75,32 +96,32 @@
       "id": "yet-kieu",
       "unitId": "yet-kieu",
       "at": [
-        0,
-        4
+        1,
+        10
       ]
     },
     {
       "id": "tran-khanh-du",
       "unitId": "tran-khanh-du",
       "at": [
-        0,
-        5
+        1,
+        11
       ]
     },
     {
       "id": "thuy-1",
       "unitId": "thuy-quan-tran",
       "at": [
-        1,
-        3
+        2,
+        8
       ]
     },
     {
       "id": "thuy-2",
       "unitId": "thuy-quan-tran",
       "at": [
-        1,
-        6
+        2,
+        13
       ]
     }
   ],
@@ -110,7 +131,7 @@
       "unitId": "lau-thuyen-nguyen",
       "at": [
         7,
-        2
+        5
       ],
       "behavior": "hold",
       "tag": "lau"
@@ -119,8 +140,8 @@
       "id": "lau-2",
       "unitId": "lau-thuyen-nguyen",
       "at": [
-        14,
-        2
+        23,
+        5
       ],
       "behavior": "hold",
       "tag": "lau"
@@ -130,7 +151,7 @@
       "unitId": "lau-thuyen-nguyen",
       "at": [
         7,
-        7
+        16
       ],
       "behavior": "hold",
       "tag": "lau"
@@ -139,8 +160,8 @@
       "id": "lau-4",
       "unitId": "lau-thuyen-nguyen",
       "at": [
-        14,
-        7
+        23,
+        16
       ],
       "behavior": "hold",
       "tag": "lau"
@@ -149,8 +170,8 @@
       "id": "tuan-1",
       "unitId": "tuan-thuyen-nguyen",
       "at": [
-        10,
-        4
+        14,
+        7
       ],
       "behavior": "hold",
       "tag": "tuan"
@@ -159,8 +180,8 @@
       "id": "tuan-2",
       "unitId": "tuan-thuyen-nguyen",
       "at": [
-        11,
-        5
+        18,
+        7
       ],
       "behavior": "hold",
       "tag": "tuan"
@@ -169,8 +190,8 @@
       "id": "tuan-3",
       "unitId": "tuan-thuyen-nguyen",
       "at": [
-        18,
-        4
+        28,
+        11
       ],
       "behavior": "hold",
       "tag": "tuan"
@@ -323,8 +344,8 @@
               "id": "vb-1",
               "unitId": "thuyen-nguyen",
               "at": [
-                21,
-                4
+                31,
+                9
               ],
               "behavior": "charge"
             },
@@ -332,8 +353,8 @@
               "id": "vb-2",
               "unitId": "thuyen-nguyen",
               "at": [
-                21,
-                5
+                31,
+                12
               ],
               "behavior": "charge"
             }
@@ -353,6 +374,30 @@
           "id": "p6-ch13-so-do"
         }
       ]
+    },
+    {
+      "id": "lau-an",
+      "trigger": {
+        "reached": "lau-an"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p6-ch13-lau-an"
+        },
+        {
+          "type": "reveal",
+          "units": [
+            "lau-1",
+            "lau-2",
+            "lau-3",
+            "lau-4",
+            "tuan-1",
+            "tuan-2",
+            "tuan-3"
+          ]
+        }
+      ]
     }
   ],
   "vision": 3,
@@ -362,9 +407,21 @@
       "tag": "so-do",
       "name": "Sơ Đồ Hành Quân Đường Thủy (hư cấu)",
       "at": [
-        19,
-        4
+        30,
+        10
       ]
+    },
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương giấu trong lau",
+      "at": [
+        16,
+        10
+      ],
+      "loot": {
+        "promo": "an-trien"
+      }
     }
   ],
   "objectives": {
@@ -434,8 +491,9 @@
     ]
   },
   "hints": [
-    "Đêm: chỉ thấy địch trong 3 ô. Quanh mỗi chiến thuyền lớn và giữa sông có đèn đuốc: bước vào vùng sáng là báo động.",
-    "Yết Kiêu đi được trong lau sậy và dưới nước, đánh thuyền rất mạnh. Đánh từ ô ngay kề thuyền lớn cũng là bước vào vùng sáng; tính trước nước đi."
+    "Đêm: chỉ thấy địch trong 3 ô. Quanh mỗi chiến thuyền lớn và dải giữa sông phía bắc cồn có đèn đuốc: bước vào vùng sáng là báo động.",
+    "Yết Kiêu đi được trong lau sậy và dưới nước, đánh thuyền rất mạnh. Đánh từ ô ngay kề thuyền lớn cũng là bước vào vùng sáng; tính trước nước đi.",
+    "Trên cồn lau giữa sông có chỗ nấp của dân chài: từ đó nhìn thấy hết thuyền giặc."
   ],
   "rewards": {
     "materials": 2
