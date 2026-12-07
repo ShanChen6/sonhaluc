@@ -51,3 +51,4 @@
 - Lưu Cơ: Toàn thư chép năm 971 làm Đô hộ phủ sĩ sư. Trịnh Tú: công thần khai quốc nhà Đinh theo truyền thống. Vai mưu sĩ, trinh sát trong trận là suy diễn.
 - Ch.9: "xây tường" làm như cắm cọc ở Phần 1 (đứng ở chỗ xây đủ lượt thì dựng công trình).
 - Ch.11: Lê Hoàn không có mặt; Toàn thư chép Nguyễn Bặc bắt Đỗ Thích.
+- **Bản đồ lớn (08/12/2026):** Ch.1–7, 9–11 là 32×22, Ch.8 (dẹp sứ quân) là 40×28. Mỗi chương có một lối khám phá mở bằng sự kiện `reached` kèm cảnh ngắn (hư cấu, ghi rõ trong lời thoại): Ch.1 bãi tắm trâu, Ch.2 lối sau hang chùa hoang, Ch.3 đò ngang xóm chài, Ch.4 cổng sau trại Đằng Châu, Ch.5 đường tắt của tiều phu, Ch.6 cổng bắc đền thờ Ngô Vương (+Sĩ khí), Ch.7 cổng sau am tu, Ch.8 xóm dân cho 2 dân binh tự đánh, Ch.9 mỏ đá trong núi, Ch.10 xóm chài bắc cầu ván sang bãi giấu hòm thuế, Ch.11 chìa khóa vườn ngự. Ch.9 thung lũng Hoa Lư bọc vách đá (`cliff`), năm khe là năm chỗ xây tường. Các mốc "xong trong N lượt" chưa chỉnh theo bản đồ mới.
