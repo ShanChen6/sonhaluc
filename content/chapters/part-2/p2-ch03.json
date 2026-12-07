@@ -8,38 +8,60 @@
   "seed": 2203,
   "map": {
     "legend": {
-      ".": "plain",
-      "=": "road",
       "d": "dike",
-      "w": "shallow-water",
-      "R": "river",
-      "s": "swamp",
-      "F": "fort",
-      "v": "village",
+      "B": "ferry",
       "f": "forest",
+      "F": "fort",
       "h": "hill",
-      "x": "ferry"
+      "P": "palace",
+      ".": "plain",
+      "l": "reeds",
+      "r": "river",
+      "=": "road",
+      "w": "shallow-water",
+      "s": "swamp",
+      "v": "village"
     },
     "rows": [
-      "f.v..swwwwwws..f..",
-      ".vv..wRRRRRRw...h.",
-      "..=..wRRRRRRw.FFF.",
-      "..=ddddddddddd=FF.",
-      "..=..wRRRRRRw..F..",
-      "..=..wRRRRRRw.....",
-      ".s=..xRRRRRRx..f..",
-      "..=..wRRRRRRw.h...",
-      "sss..wRRRRRRw..ss.",
-      "..s..swwwwwws....."
+      "........wrrrrrrrrrrrrrrw........",
+      ".vv.....wrrrrrrrrrrrrrrw........",
+      ".v......wrrrrrrrrrrrrrrw..F..F..",
+      "........wrrrrrrrrrrrrrrw...PP...",
+      "..======ddddBddddddBdddd===PP...",
+      "..=.....wrrrrrrrrrrrrrrw..F..F..",
+      "..=.....wrrrrrrrrrrrrrrw........",
+      "..=.fff.wrrrrrrrrrrrrrrw........",
+      "..=.fff.wrrrrrrrrrrrrrrw.ffff.vv",
+      "..=.fff.wrrrrlllrrrrrrrw.ffff...",
+      "..=.....wrrrrlllrrrrrrrw.ffff...",
+      "hh=.....wrrrrlllrrrrrrrw........",
+      "hh=.....wrrrrrrrrrrrrrrw.....hhh",
+      "..=.....wrrrrrrrrrlllrrw.....hhh",
+      "..=.....wrrrrrrrrrlllrrw.....hhh",
+      "..v.....wrssrrrrrrrrrrrw........",
+      "...vv...wrssrrrrrrrrrrrwssss....",
+      "sssssssswrrrrrrrrrrrrrrwssss....",
+      "sssssssswrrrrrrrrrrrrrrwssss....",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr"
     ]
   },
   "areas": {
     "trai": {
       "rect": [
-        14,
-        1,
-        16,
-        4
+        26,
+        2,
+        29,
+        5
+      ]
+    },
+    "xom-chai": {
+      "rect": [
+        2,
+        15,
+        4,
+        16
       ]
     }
   },
@@ -51,32 +73,32 @@
       "id": "dinh-bo-linh",
       "unitId": "dinh-bo-linh",
       "at": [
-        2,
-        3
+        3,
+        4
       ]
     },
     {
       "id": "dinh-lien",
       "unitId": "dinh-lien",
       "at": [
-        2,
-        4
+        3,
+        5
       ]
     },
     {
       "id": "nguyen-bac",
       "unitId": "nguyen-bac",
       "at": [
-        2,
-        2
+        3,
+        3
       ]
     },
     {
       "id": "dinh-dien",
       "unitId": "dinh-dien",
       "at": [
-        1,
-        3
+        2,
+        4
       ]
     },
     {
@@ -91,8 +113,8 @@
       "id": "dan-2",
       "unitId": "dan-binh",
       "at": [
-        0,
-        5
+        1,
+        3
       ],
       "weaponId": "cung-go"
     },
@@ -100,8 +122,8 @@
       "id": "tran-lam",
       "unitId": "tran-lam",
       "at": [
-        15,
-        2
+        27,
+        3
       ]
     }
   ],
@@ -110,8 +132,8 @@
       "id": "thuyen-1",
       "unitId": "thuyen-giac",
       "at": [
-        7,
-        1
+        10,
+        2
       ],
       "behavior": "charge"
     },
@@ -119,8 +141,8 @@
       "id": "thuyen-2",
       "unitId": "thuyen-giac",
       "at": [
-        10,
-        5
+        16,
+        6
       ],
       "behavior": "charge"
     },
@@ -128,7 +150,7 @@
       "id": "thuyen-3",
       "unitId": "thuyen-giac",
       "at": [
-        8,
+        13,
         7
       ],
       "behavior": "in-range"
@@ -137,8 +159,8 @@
       "id": "trum-giac",
       "unitId": "trum-giac",
       "at": [
-        9,
-        8
+        17,
+        17
       ],
       "behavior": "hold",
       "isBoss": true
@@ -147,7 +169,7 @@
       "id": "giac-1",
       "unitId": "giac-bien",
       "at": [
-        13,
+        24,
         2
       ],
       "behavior": "charge"
@@ -156,8 +178,8 @@
       "id": "giac-2",
       "unitId": "giac-bien",
       "at": [
-        14,
-        6
+        24,
+        7
       ],
       "behavior": "charge"
     },
@@ -165,8 +187,26 @@
       "id": "giac-3",
       "unitId": "giac-bien",
       "at": [
-        16,
-        6
+        25,
+        12
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "thuyen-6",
+      "unitId": "thuyen-giac",
+      "at": [
+        20,
+        10
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "giac-4",
+      "unitId": "giac-bien",
+      "at": [
+        6,
+        12
       ],
       "behavior": "charge"
     }
@@ -179,7 +219,7 @@
           "id": "thuyen-4",
           "unitId": "thuyen-giac",
           "at": [
-            11,
+            15,
             0
           ],
           "behavior": "charge"
@@ -188,8 +228,8 @@
           "id": "thuyen-5",
           "unitId": "thuyen-giac",
           "at": [
-            6,
-            9
+            12,
+            20
           ],
           "behavior": "charge"
         }
@@ -212,9 +252,48 @@
           "text": "Trần Minh Công mở trại, cho người ra đón."
         }
       ]
+    },
+    {
+      "id": "do-ngang",
+      "trigger": {
+        "reached": "xom-chai"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p2-ch03-do-ngang"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "do-ngang",
+              "unitId": "do-ngang-bo-hai",
+              "at": [
+                8,
+                16
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-hiem",
+      "tag": "ruong",
+      "name": "Rương của giặc biển",
+      "at": [
+        31,
+        13
+      ],
+      "loot": {
+        "weapon": "giao-ky"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -277,9 +356,9 @@
     ]
   },
   "hints": [
-    "Lối qua sông là con đê giữa bản đồ; thuyền giặc đánh vào người đi trên đê.",
-    "Trần Minh Công là khách: ông không theo đội sang chương sau Ch.4.",
-    "Người nhận EXP phụ nhận phần EXP của khách."
+    "Lối qua sông chính là con đê; thuyền giặc đánh vào người đi trên đê.",
+    "Xóm chài phía tây nam có đò ngang: đò chở được một người, đi xa hơn nhưng chậm lại khi có người.",
+    "Trần Minh Công là khách: ông không theo đội sang chương sau Ch.4."
   ],
   "rewards": {
     "materials": 1
@@ -294,5 +373,18 @@
   "dialogues": {
     "pre": "p2-ch03-pre",
     "post": "p2-ch03-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "xom-chai",
+      "at": [
+        3,
+        16
+      ],
+      "name": "Xóm chài",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
 }

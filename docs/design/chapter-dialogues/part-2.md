@@ -24,6 +24,12 @@
 * **Nguyễn Bặc:** Đánh bằng gậy tre thôi đấy. Ai bị gõ trúng thì ra ngoài bãi ngồi.
 * **Đinh Bộ Lĩnh:** Thế thì ai ngồi trước, người đó phải chăn trâu hộ cả bọn ba ngày.
 
+## p2-ch01-loi-trau — Bãi tắm trâu
+* **Bối cảnh:** Bãi tắm trâu ven sông phía nam thôn. Mấy con trâu đang đầm mình.
+* **Đinh Điền:** Trâu nhà mình ngày nào cũng lội sang bờ bên kia ăn cỏ. Chỗ này nước chỉ tới ngực.
+* **Đinh Bộ Lĩnh:** Thế thì một toán lội qua đây, đánh vào sườn chúng, khỏi phải chen nhau trên cầu.
+* *(Ghi chú: Bãi tắm trâu và lối lội là hư cấu của game.)*
+
 ## p2-ch01-post — Người cầm cờ
 * **Bối cảnh:** Trẻ làng bên chịu thua, kéo sang đứng sau lá cờ lau.
 * **Đầu trò làng bên:** Bọn tao phục rồi. Từ nay mày cầm cờ.
@@ -46,6 +52,12 @@
 * *(Ghi chú: Toàn thư chép người chú toan đâm thì thấy hai con rồng vàng hộ vệ nên sợ mà lui. Đây là **truyền thuyết**; game không vẽ rồng, chỉ giữ lời kể.)*
 * **Đinh Bộ Lĩnh:** Gom người lại. Chỗ nước nông phía nam lội qua được.
 
+## p2-ch02-chua-hoang — Lối sau hang
+* **Bối cảnh:** Ngôi chùa hoang giữa đồng. Một ông sư già đang quét lá.
+* **Sư già:** Mấy đứa nhỏ chạy đi đâu mà vội thế? Muốn vào hang tây bắc thì đừng đi đường cái, người nhà sách Bông đứng chặn cả rồi. Sau vách đá có khe nứt, thầy dẫn đường cho.
+* **Nguyễn Bặc:** Anh Lĩnh, đi lối này người chú không đuổi kịp đâu.
+* *(Ghi chú: Ông sư và khe nứt là hư cấu của game.)*
+
 ## p2-ch02-post — Người trưởng sách
 * **Bối cảnh:** Trong hang núi. Người chú đã thôi đuổi; phụ lão các sách kéo tới.
 * **Nguyễn Bặc:** Bà con kể với nhau chuyện con rồng dưới cầu. Mai kia không chừng thành chuyện người ta kể cả trăm năm.
@@ -66,6 +78,12 @@
 * **Bối cảnh:** Lượt 3. Trần Minh Công đứng trên cổng trại nhìn sang.
 * **Trần Lãm:** Người kia dẫn quân qua đê mà hàng không loạn. Mở trại, cho người ra đón!
 
+## p2-ch03-do-ngang — Đò ngang xóm chài
+* **Bối cảnh:** Xóm chài bên cửa sông. Một ông lái đò đang tát nước trong khoang.
+* **Lái đò:** Trên đê giặc biển rình suốt ngày. Các ông cần sang bên kia thì để tôi chèo, men theo bãi lau mà đi.
+* **Đinh Bộ Lĩnh:** Liễn, con đi đò với ông ấy. Cha dẫn người đi đê, kéo giặc về phía cha.
+* *(Ghi chú: Xóm chài và lái đò là hư cấu của game.)*
+
 ## p2-ch03-post — Con nuôi Minh Công
 * **Bối cảnh:** Trong trại Bố Hải Khẩu.
 * **Trần Lãm:** Ta già mà không có con nối. Ông dáng mạo khác người, lại có khí lượng. Ta nhận ông làm con, giao cho coi quân.
@@ -79,6 +97,12 @@
 * *(Ghi chú: Toàn thư kê Phạm Phòng Át (Phạm Bạch Hổ) giữ Đằng Châu trong mười hai sứ quân, sau về hàng Đinh Bộ Lĩnh.)*
 * **Đinh Liễn:** Y ngồi trong trại không ra. Đánh vào trại thì chết nhiều người.
 * **Đinh Bộ Lĩnh:** Kho lương của y ở ngoài trại. Đốt kho thì y phải ra. Ra rồi thì đánh cho y biết sức, đừng giết.
+
+## p2-ch04-cong-sau — Cổng sau trại Đằng Châu
+* **Bối cảnh:** Làng Đằng, sát trại của Phạm Bạch Hổ. Mấy bà mẹ có con trong trại ra đón.
+* **Bà cụ làng Đằng:** Con tôi đứng gác cổng sau. Tôi nhắn nó mở cổng rồi, chỉ xin các ông đừng giết người làng tôi.
+* **Đinh Bộ Lĩnh:** Bà yên tâm. Ta đến để ông Phạm về cùng một nhà, không phải để đốt làng.
+* *(Ghi chú: Làng Đằng, bà cụ và cổng sau là hư cấu của game.)*
 
 ## p2-ch04-kho — Kho lương cháy
 * **Bối cảnh:** Khói bốc từ kho lương Đằng Châu. Cửa trại mở, Phạm Bạch Hổ đích thân cầm quân.

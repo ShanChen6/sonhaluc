@@ -35,6 +35,22 @@
       ]
     },
     {
+      "id": "p2-ch01-loi-trau",
+      "title": "Bãi tắm trâu",
+      "setting": "Bãi tắm trâu ven sông phía nam thôn. Mấy con trâu đang đầm mình.",
+      "lines": [
+        {
+          "speaker": "Đinh Điền",
+          "text": "Trâu nhà mình ngày nào cũng lội sang bờ bên kia ăn cỏ. Chỗ này nước chỉ tới ngực."
+        },
+        {
+          "speaker": "Đinh Bộ Lĩnh",
+          "text": "Thế thì một toán lội qua đây, đánh vào sườn chúng, khỏi phải chen nhau trên cầu.",
+          "note": "Bãi tắm trâu và lối lội là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p2-ch01-post",
       "title": "Người cầm cờ",
       "setting": "Trẻ làng bên chịu thua, kéo sang đứng sau lá cờ lau.",
@@ -99,6 +115,22 @@
       ]
     },
     {
+      "id": "p2-ch02-chua-hoang",
+      "title": "Lối sau hang",
+      "setting": "Ngôi chùa hoang giữa đồng. Một ông sư già đang quét lá.",
+      "lines": [
+        {
+          "speaker": "Sư già",
+          "text": "Mấy đứa nhỏ chạy đi đâu mà vội thế? Muốn vào hang tây bắc thì đừng đi đường cái, người nhà sách Bông đứng chặn cả rồi. Sau vách đá có khe nứt, thầy dẫn đường cho."
+        },
+        {
+          "speaker": "Nguyễn Bặc",
+          "text": "Anh Lĩnh, đi lối này người chú không đuổi kịp đâu.",
+          "note": "Ông sư và khe nứt là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p2-ch02-post",
       "title": "Người trưởng sách",
       "setting": "Trong hang núi. Người chú đã thôi đuổi; phụ lão các sách kéo tới.",
@@ -158,6 +190,22 @@
       ]
     },
     {
+      "id": "p2-ch03-do-ngang",
+      "title": "Đò ngang xóm chài",
+      "setting": "Xóm chài bên cửa sông. Một ông lái đò đang tát nước trong khoang.",
+      "lines": [
+        {
+          "speaker": "Lái đò",
+          "text": "Trên đê giặc biển rình suốt ngày. Các ông cần sang bên kia thì để tôi chèo, men theo bãi lau mà đi."
+        },
+        {
+          "speaker": "Đinh Bộ Lĩnh",
+          "text": "Liễn, con đi đò với ông ấy. Cha dẫn người đi đê, kéo giặc về phía cha.",
+          "note": "Xóm chài và lái đò là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p2-ch03-post",
       "title": "Con nuôi Minh Công",
       "setting": "Trong trại Bố Hải Khẩu.",
@@ -194,6 +242,22 @@
         {
           "speaker": "Đinh Bộ Lĩnh",
           "text": "Kho lương của y ở ngoài trại. Đốt kho thì y phải ra. Ra rồi thì đánh cho y biết sức, đừng giết."
+        }
+      ]
+    },
+    {
+      "id": "p2-ch04-cong-sau",
+      "title": "Cổng sau trại Đằng Châu",
+      "setting": "Làng Đằng, sát trại của Phạm Bạch Hổ. Mấy bà mẹ có con trong trại ra đón.",
+      "lines": [
+        {
+          "speaker": "Bà cụ làng Đằng",
+          "text": "Con tôi đứng gác cổng sau. Tôi nhắn nó mở cổng rồi, chỉ xin các ông đừng giết người làng tôi."
+        },
+        {
+          "speaker": "Đinh Bộ Lĩnh",
+          "text": "Bà yên tâm. Ta đến để ông Phạm về cùng một nhà, không phải để đốt làng.",
+          "note": "Làng Đằng, bà cụ và cổng sau là hư cấu của game."
         }
       ]
     },

@@ -8,31 +8,60 @@
   "seed": 2201,
   "map": {
     "legend": {
-      ".": "plain",
-      "=": "road",
-      "r": "reeds",
-      "s": "swamp",
-      "R": "river",
-      "w": "shallow-water",
-      "B": "bridge",
-      "v": "village",
+      "b": "bridge",
       "f": "forest",
-      "h": "hill"
+      "h": "hill",
+      ".": "plain",
+      "l": "reeds",
+      "r": "river",
+      "=": "road",
+      "w": "shallow-water",
+      "s": "swamp",
+      "v": "village"
     },
     "rows": [
-      "vv.rr..RR...r..v",
-      "v...r..RR..rr..v",
-      "..f....RR.....f.",
-      ".rr...sRRs..r...",
-      "....==.BB.==....",
-      ".r....sRRs...rr.",
-      "..rr...RR..f....",
-      "f......RR...r..h",
-      "..r....ww.....r.",
-      ".....s.RR.s....."
+      "vv.............rr.............vv",
+      "v.llll.........rr..............v",
+      ".....l.........rr...lll.........",
+      "....hh.........rr...............",
+      "....hh........srr...............",
+      ".........llll.srr...............",
+      "......fff.....srr.ll............",
+      "......fff......rr.ll........hh..",
+      "............ll.rr.ll........hh..",
+      "............ll.rr...............",
+      "....===========bb===========....",
+      "...............rr...............",
+      "...............rr...............",
+      "........lll....rrs........lll...",
+      ".lll...........rrs..............",
+      "...l...........rrs..............",
+      "...l...........rr..llll.........",
+      "...............rr.....l.........",
+      "...............rr.....l.fff.....",
+      "..........lll..rr.......fff.....",
+      ".vv...........wrr............vv.",
+      ".v............wrr.............v."
     ]
   },
-  "areas": {},
+  "areas": {
+    "ben-trau": {
+      "rect": [
+        12,
+        18,
+        13,
+        19
+      ]
+    },
+    "loi-tat": {
+      "rect": [
+        15,
+        18,
+        16,
+        18
+      ]
+    }
+  },
   "turnLimit": 7,
   "startingSupply": 30,
   "startingMorale": 55,
@@ -41,8 +70,8 @@
       "id": "dinh-bo-linh",
       "unitId": "dinh-bo-linh",
       "at": [
-        3,
-        4
+        4,
+        10
       ],
       "weaponId": "gay-tre"
     },
@@ -50,8 +79,8 @@
       "id": "nguyen-bac",
       "unitId": "nguyen-bac",
       "at": [
-        2,
-        4
+        3,
+        10
       ],
       "weaponId": "gay-tre"
     },
@@ -59,8 +88,8 @@
       "id": "dinh-dien",
       "unitId": "dinh-dien",
       "at": [
-        3,
-        3
+        4,
+        9
       ],
       "weaponId": "gay-tre"
     },
@@ -68,16 +97,16 @@
       "id": "tre-1",
       "unitId": "tre-chan-trau",
       "at": [
-        2,
-        5
+        3,
+        11
       ]
     },
     {
       "id": "tre-2",
       "unitId": "tre-chan-trau",
       "at": [
-        4,
-        5
+        5,
+        11
       ]
     }
   ],
@@ -86,8 +115,8 @@
       "id": "dau-tro",
       "unitId": "dau-tro-lang-ben",
       "at": [
-        14,
-        4
+        28,
+        10
       ],
       "behavior": "hold",
       "isBoss": true
@@ -96,8 +125,8 @@
       "id": "tre-b1",
       "unitId": "tre-lang-ben",
       "at": [
-        12,
-        3
+        22,
+        9
       ],
       "behavior": "charge"
     },
@@ -105,8 +134,8 @@
       "id": "tre-b2",
       "unitId": "tre-lang-ben",
       "at": [
-        13,
-        5
+        23,
+        11
       ],
       "behavior": "charge"
     },
@@ -114,8 +143,8 @@
       "id": "tre-b3",
       "unitId": "tre-lang-ben",
       "at": [
-        11,
-        6
+        21,
+        13
       ],
       "behavior": "charge"
     },
@@ -123,15 +152,51 @@
       "id": "tre-b4",
       "unitId": "tre-lang-ben",
       "at": [
-        12,
-        2
+        24,
+        7
       ],
       "behavior": "in-range",
       "weaponId": "cung-go"
+    },
+    {
+      "id": "tre-b5",
+      "unitId": "tre-lang-ben",
+      "at": [
+        26,
+        12
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "tre-b6",
+      "unitId": "tre-lang-ben",
+      "at": [
+        27,
+        8
+      ],
+      "behavior": "in-range"
     }
   ],
   "reinforcements": [],
-  "events": [],
+  "events": [
+    {
+      "id": "loi-trau",
+      "trigger": {
+        "reached": "ben-trau"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "loi-tat",
+          "terrain": "shallow-water"
+        },
+        {
+          "type": "scene",
+          "id": "p2-ch01-loi-trau"
+        }
+      ]
+    }
+  ],
   "practice": true,
   "items": [],
   "objectives": {
@@ -187,8 +252,8 @@
   },
   "hints": [
     "Trận giả: không mất Độ bền vũ khí, ai về 0 HP thì rời sân chứ không gục.",
-    "Cầu tre giữa sông là lối qua duy nhất cho cả bọn: giữ đầu cầu thì địch phải dồn hàng một.",
-    "Trẻ làng bên cầm gậy như ta; đầu trò đứng yên chờ ở bờ đông."
+    "Cầu tre giữa sông là lối qua chính: giữ đầu cầu thì địch phải dồn hàng một.",
+    "Trâu trong thôn vẫn lội qua sông ở bãi tắm phía nam; trẻ chăn trâu biết chỗ ấy."
   ],
   "rewards": {
     "materials": 1
@@ -201,5 +266,18 @@
   "dialogues": {
     "pre": "p2-ch01-pre",
     "post": "p2-ch01-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "nha-me",
+      "at": [
+        1,
+        20
+      ],
+      "name": "Nhà mẹ Bộ Lĩnh",
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ]
 }

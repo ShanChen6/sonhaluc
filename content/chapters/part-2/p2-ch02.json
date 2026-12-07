@@ -8,49 +8,64 @@
   "seed": 2202,
   "map": {
     "legend": {
-      ".": "plain",
-      "=": "road",
-      "r": "reeds",
-      "s": "swamp",
-      "R": "river",
-      "w": "shallow-water",
-      "B": "bridge",
-      "v": "village",
+      "b": "bridge",
+      "c": "cave",
+      "C": "cave-sealed",
+      "x": "cliff",
       "f": "forest",
       "h": "hill",
-      "c": "cave"
+      "M": "mountain",
+      ".": "plain",
+      "l": "reeds",
+      "r": "river",
+      "=": "road",
+      "w": "shallow-water",
+      "s": "swamp",
+      "v": "village"
     },
     "rows": [
-      "cv.rr..RR...r..v",
-      "v...r..RR..rr..v",
-      "..f....RR.....f.",
-      ".rr...sRRs..r...",
-      "....==.BB.==....",
-      ".r....sRRs...rr.",
-      "..rr...RR..f....",
-      "f......RR...r..h",
-      "..r....ww.....r.",
-      ".....s.RR.s....."
+      "M......MM.........rr............",
+      "Mc.lll.MM.........rr........vvv.",
+      "M..lll====........rr.........v..",
+      ".......MM=ffff....rr............",
+      "xxCxxxxxx=ffff....rr..lll.......",
+      "xxCxxxxxx=ffff...srr..lll.......",
+      "xxCxxxxxx=ffff...srr..lll.......",
+      "xxCxxxxxx=.......srr............",
+      ".........=........rr............",
+      ".........=........rr............",
+      "..ffff...=........rr............",
+      "..ffff...=========bb============",
+      "..ffff............rr............",
+      "..................rr............",
+      "..........v.......rrs...........",
+      "....hhh...........rrs.....ffff..",
+      "....hhh...........rrs.....ffff..",
+      ".........llll.....rr......ffff..",
+      ".........llll.....rr..lll.......",
+      "ssss.....llll.....ww..lll.......",
+      "ssss..............ww............",
+      "ssss..............rr............"
     ]
   },
   "areas": {
     "bridge": {
       "tiles": [
         [
-          7,
-          4
+          18,
+          11
         ],
         [
-          8,
-          4
+          19,
+          11
         ]
       ]
     },
     "hang": {
       "tiles": [
         [
-          0,
-          0
+          1,
+          1
         ]
       ]
     },
@@ -58,8 +73,24 @@
       "rect": [
         0,
         0,
-        6,
+        8,
         3
+      ]
+    },
+    "chua-hoang": {
+      "tiles": [
+        [
+          10,
+          14
+        ]
+      ]
+    },
+    "loi-sau": {
+      "rect": [
+        2,
+        4,
+        2,
+        7
       ]
     }
   },
@@ -71,8 +102,8 @@
       "id": "dinh-bo-linh",
       "unitId": "dinh-bo-linh",
       "at": [
-        11,
-        4
+        24,
+        11
       ],
       "weaponId": "gay-tre"
     },
@@ -80,24 +111,24 @@
       "id": "nguyen-bac",
       "unitId": "nguyen-bac",
       "at": [
-        12,
-        4
+        25,
+        11
       ]
     },
     {
       "id": "dinh-dien",
       "unitId": "dinh-dien",
       "at": [
-        11,
-        3
+        24,
+        10
       ]
     },
     {
       "id": "tre-1",
       "unitId": "tre-chan-trau",
       "at": [
-        10,
-        3
+        23,
+        10
       ],
       "tag": "tre"
     },
@@ -105,8 +136,8 @@
       "id": "tre-2",
       "unitId": "tre-chan-trau",
       "at": [
-        10,
-        5
+        23,
+        12
       ],
       "tag": "tre"
     },
@@ -114,8 +145,8 @@
       "id": "tre-3",
       "unitId": "tre-chan-trau",
       "at": [
-        12,
-        5
+        25,
+        12
       ],
       "tag": "tre"
     }
@@ -125,8 +156,8 @@
       "id": "nguoi-chu",
       "unitId": "nguoi-chu-sach-bong",
       "at": [
-        15,
-        1
+        30,
+        3
       ],
       "behavior": "hold",
       "isBoss": true,
@@ -136,8 +167,8 @@
       "id": "bong-1",
       "unitId": "trai-trang-sach-bong",
       "at": [
-        14,
-        3
+        28,
+        9
       ],
       "behavior": "charge"
     },
@@ -145,8 +176,8 @@
       "id": "bong-2",
       "unitId": "trai-trang-sach-bong",
       "at": [
-        15,
-        5
+        29,
+        12
       ],
       "behavior": "charge"
     },
@@ -154,8 +185,8 @@
       "id": "bong-3",
       "unitId": "trai-trang-sach-bong",
       "at": [
-        14,
-        6
+        28,
+        14
       ],
       "behavior": "charge"
     },
@@ -163,8 +194,8 @@
       "id": "bong-cung",
       "unitId": "cung-sach-bong",
       "at": [
-        15,
-        2
+        30,
+        7
       ],
       "behavior": "in-range"
     },
@@ -173,7 +204,7 @@
       "unitId": "trai-trang-sach-bong",
       "at": [
         5,
-        2
+        1
       ],
       "behavior": "guard-area",
       "guardArea": "hang-tay"
@@ -182,10 +213,20 @@
       "id": "chan-2",
       "unitId": "cung-sach-bong",
       "at": [
-        2,
-        2
+        4,
+        3
       ],
       "behavior": "in-range"
+    },
+    {
+      "id": "chan-3",
+      "unitId": "trai-trang-sach-bong",
+      "at": [
+        7,
+        3
+      ],
+      "behavior": "guard-area",
+      "guardArea": "hang-tay"
     }
   ],
   "reinforcements": [
@@ -196,8 +237,8 @@
           "id": "bong-4",
           "unitId": "trai-trang-sach-bong",
           "at": [
-            15,
-            4
+            31,
+            9
           ],
           "behavior": "charge"
         },
@@ -205,8 +246,8 @@
           "id": "bong-5",
           "unitId": "trai-trang-sach-bong",
           "at": [
-            15,
-            7
+            31,
+            14
           ],
           "behavior": "charge"
         }
@@ -254,6 +295,23 @@
           "text": "Cầu tre ở Đàm Gia gãy. Muốn qua sông phải lội chỗ nước nông phía nam."
         }
       ]
+    },
+    {
+      "id": "chua-hoang",
+      "trigger": {
+        "reached": "chua-hoang"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "loi-sau",
+          "terrain": "cave"
+        },
+        {
+          "type": "scene",
+          "id": "p2-ch02-chua-hoang"
+        }
+      ]
     }
   ],
   "items": [
@@ -262,8 +320,8 @@
       "tag": "guom",
       "name": "Thanh Gươm Gia Truyền (hư cấu)",
       "at": [
-        4,
-        8
+        2,
+        20
       ]
     },
     {
@@ -272,7 +330,7 @@
       "name": "Gói lương giấu trong lau",
       "at": [
         4,
-        1
+        2
       ],
       "supply": 6
     }
@@ -347,9 +405,9 @@
     ]
   },
   "hints": [
-    "Lượt 4 cầu tre gãy: qua sông trước đó, hoặc lội chỗ cạn ở phía nam.",
+    "Lượt 4 cầu tre Đàm Gia gãy: qua sông trước đó, hoặc lội chỗ cạn ở phía nam.",
     "Người chú ra đuổi từ lượt 3. Đánh ông về 0 HP thì ông bỏ về, không cần thắng ông.",
-    "Hai người nhà sách Bông chặn sẵn gần hang."
+    "Người nhà sách Bông chặn sẵn trước cửa hang. Ông sư ở ngôi chùa hoang phía nam biết lối khác vào hang."
   ],
   "rewards": {
     "materials": 1
@@ -362,5 +420,18 @@
   "dialogues": {
     "pre": "p2-ch02-pre",
     "post": "p2-ch02-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "chua-hoang",
+      "at": [
+        10,
+        14
+      ],
+      "name": "Chùa hoang",
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ]
 }

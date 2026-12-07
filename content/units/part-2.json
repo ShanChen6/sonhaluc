@@ -1230,6 +1230,29 @@
       "chapters": [
         "p3-ch11"
       ]
+    },
+    {
+      "id": "do-ngang-bo-hai",
+      "name": "Đò ngang Bố Hải",
+      "label": "Đò",
+      "part": 2,
+      "isHistorical": false,
+      "transient": true,
+      "archetypes": [
+        "support"
+      ],
+      "moveType": "boat-light",
+      "weaponId": "thuyen-nhe",
+      "stats": {
+        "hp": 18,
+        "atk": 3,
+        "def": 3,
+        "res": 1,
+        "dex": 4,
+        "spd": 6,
+        "lck": 3,
+        "mov": 6
+      }
     }
   ]
 }
