@@ -8,48 +8,79 @@
   "seed": 10110,
   "map": {
     "legend": {
-      ".": "plain",
+      "c": "cave",
       "f": "forest",
+      "F": "fort",
+      "g": "gate",
       "h": "hill",
-      "#": "rampart",
-      "K": "fort",
-      "G": "gate",
-      "=": "road"
+      ".": "plain",
+      "R": "rampart",
+      "=": "road",
+      "L": "smithy",
+      "v": "village"
     },
     "rows": [
-      "f...f....hhhh....f...f",
-      ".....###########....f.",
-      ".....#KKKKKKKKK#......",
-      "..h..#KKKKKKKKK#...h..",
-      ".....####GG#####......",
-      "......................",
-      "..f......f......f.....",
-      "......................",
-      ".h.....f.....f.....h..",
-      "......................",
-      "..f.....=====.....f...",
-      "f......=======......ff"
+      "ffff.............hhhhhh.............ffff",
+      "ffff.............hhhhhh.............ffff",
+      "ffff........RRRRRRRRRRRRRRRRR.......ffff",
+      "............RFFFFFFFFFFFFFFFR...........",
+      ".........v..RFFFFFFFFFFFFFFFR.v.........",
+      "...hh.......RFFFFFFFFFFFFFFFR......hh...",
+      "............RFFFFFFFFFFFFFFFR...........",
+      "............RRRRRRRggRRRRRRRR...........",
+      "...................==...................",
+      ".....ff............==............ff.....",
+      ".....ff............==............ff.....",
+      ".....ff............==............ff.....",
+      "...................==...................",
+      ".c.................==...................",
+      ".........ff........==........ff.......L.",
+      ".........ff........==........ff.........",
+      "...................==...................",
+      "..............h....==....h..............",
+      "..fff..............==..............fff..",
+      "..fff..............==..............fff..",
+      "..fff..............==..............fff..",
+      "...................==...................",
+      "......vv...........==...........vv......",
+      ".............fff...==...fff.............",
+      "........h....fff...==...fff....h........",
+      "fff..........fff...==...fff..........fff",
+      "fff................==................fff",
+      "fff................==................fff"
     ]
   },
   "areas": {
     "truoc-don": {
       "rect": [
-        4,
-        5,
-        16,
-        7
+        10,
+        8,
+        30,
+        12
       ]
     },
     "don": {
       "rect": [
-        6,
-        2,
-        14,
-        3
+        13,
+        3,
+        27,
+        6
+      ]
+    },
+    "xom-rom": {
+      "tiles": [
+        [
+          6,
+          22
+        ],
+        [
+          7,
+          22
+        ]
       ]
     }
   },
-  "turnLimit": 12,
+  "turnLimit": 14,
   "startingSupply": 60,
   "startingMorale": 65,
   "player": [
@@ -57,8 +88,8 @@
       "id": "nguyen-hue",
       "unitId": "nguyen-hue",
       "at": [
-        10,
-        10
+        19,
+        19
       ],
       "moveType": "heavy"
     },
@@ -66,104 +97,104 @@
       "id": "phan-van-lan",
       "unitId": "phan-van-lan",
       "at": [
-        8,
-        9
+        17,
+        18
       ]
     },
     {
       "id": "ngo-van-so",
       "unitId": "ngo-van-so",
       "at": [
-        11,
-        11
+        20,
+        20
       ]
     },
     {
       "id": "ham-ho-hau",
       "unitId": "ham-ho-hau",
       "at": [
-        12,
-        11
+        21,
+        20
       ]
     },
     {
       "id": "van-1",
       "unitId": "doi-khieng-van",
       "at": [
-        8,
-        8
+        17,
+        16
       ]
     },
     {
       "id": "van-2",
       "unitId": "doi-khieng-van",
       "at": [
-        9,
-        8
+        18,
+        16
       ]
     },
     {
       "id": "van-3",
       "unitId": "doi-khieng-van",
       "at": [
-        11,
-        8
+        21,
+        16
       ]
     },
     {
       "id": "van-4",
       "unitId": "doi-khieng-van",
       "at": [
-        12,
-        8
+        22,
+        16
       ]
     },
     {
       "id": "bb-1",
       "unitId": "bo-binh-tay-son",
       "at": [
-        9,
-        9
+        18,
+        18
       ]
     },
     {
       "id": "bb-2",
       "unitId": "bo-binh-tay-son",
       "at": [
-        12,
-        9
+        21,
+        18
       ]
     },
     {
       "id": "bb-3",
       "unitId": "bo-binh-tay-son",
       "at": [
-        10,
-        9
+        20,
+        18
       ]
     },
     {
       "id": "voi-1",
       "unitId": "voi-tay-son",
       "at": [
-        13,
-        10
+        22,
+        19
       ]
     },
     {
       "id": "hh-1",
       "unitId": "hoa-ho-tay-son",
       "at": [
-        7,
-        10
+        16,
+        19
       ]
     },
     {
       "id": "hh-2",
       "unitId": "hoa-ho-tay-son",
       "at": [
-        14,
-        10
+        23,
+        19
       ]
     }
   ],
@@ -172,8 +203,8 @@
       "id": "hua-the-hanh",
       "unitId": "hua-the-hanh",
       "at": [
-        10,
-        2
+        20,
+        4
       ],
       "behavior": "hold",
       "isBoss": true,
@@ -183,8 +214,8 @@
       "id": "nh-1",
       "unitId": "linh-thanh",
       "at": [
-        9,
-        3
+        19,
+        5
       ],
       "behavior": "hold",
       "tag": "thanh"
@@ -193,8 +224,8 @@
       "id": "nh-2",
       "unitId": "linh-thanh",
       "at": [
-        10,
-        3
+        21,
+        5
       ],
       "behavior": "hold",
       "tag": "thanh"
@@ -203,8 +234,8 @@
       "id": "nh-3",
       "unitId": "linh-thanh",
       "at": [
-        8,
-        2
+        17,
+        4
       ],
       "behavior": "hold",
       "tag": "thanh"
@@ -213,8 +244,8 @@
       "id": "nh-4",
       "unitId": "linh-thanh",
       "at": [
-        12,
-        2
+        23,
+        4
       ],
       "behavior": "hold",
       "tag": "thanh"
@@ -223,8 +254,8 @@
       "id": "nh-5",
       "unitId": "sung-thanh",
       "at": [
-        7,
-        3
+        15,
+        5
       ],
       "behavior": "hold",
       "tag": "thanh"
@@ -233,8 +264,8 @@
       "id": "nh-6",
       "unitId": "sung-thanh",
       "at": [
-        13,
-        3
+        25,
+        5
       ],
       "behavior": "hold",
       "tag": "thanh"
@@ -243,8 +274,8 @@
       "id": "phao-1",
       "unitId": "phao-thanh",
       "at": [
-        6,
-        4
+        14,
+        7
       ],
       "tag": "thanh"
     },
@@ -252,8 +283,8 @@
       "id": "phao-2",
       "unitId": "phao-thanh",
       "at": [
-        8,
-        4
+        17,
+        7
       ],
       "tag": "thanh"
     },
@@ -261,8 +292,8 @@
       "id": "phao-3",
       "unitId": "phao-thanh",
       "at": [
-        12,
-        4
+        23,
+        7
       ],
       "tag": "thanh"
     },
@@ -270,8 +301,8 @@
       "id": "phao-4",
       "unitId": "phao-thanh",
       "at": [
-        14,
-        4
+        26,
+        7
       ],
       "tag": "thanh"
     },
@@ -279,8 +310,8 @@
       "id": "ng-1",
       "unitId": "linh-thanh",
       "at": [
-        6,
-        6
+        15,
+        10
       ],
       "behavior": "charge",
       "tag": "thanh"
@@ -289,8 +320,8 @@
       "id": "ng-2",
       "unitId": "linh-thanh",
       "at": [
-        14,
-        6
+        25,
+        10
       ],
       "behavior": "charge",
       "tag": "thanh"
@@ -299,8 +330,8 @@
       "id": "ng-3",
       "unitId": "ky-thanh",
       "at": [
-        3,
-        5
+        9,
+        9
       ],
       "behavior": "charge",
       "tag": "thanh"
@@ -309,8 +340,8 @@
       "id": "ng-4",
       "unitId": "ky-thanh",
       "at": [
-        18,
-        5
+        31,
+        9
       ],
       "behavior": "charge",
       "tag": "thanh"
@@ -325,7 +356,7 @@
           "unitId": "ky-thanh",
           "at": [
             0,
-            1
+            4
           ],
           "behavior": "charge",
           "tag": "thanh"
@@ -334,8 +365,8 @@
           "id": "vien-2",
           "unitId": "ky-thanh",
           "at": [
-            21,
-            1
+            39,
+            4
           ],
           "behavior": "charge",
           "tag": "thanh"
@@ -383,9 +414,88 @@
           "text": "Trời trở gió nam: khói lửa quật lại vào đồn Thanh."
         }
       ]
+    },
+    {
+      "id": "xom-rom",
+      "trigger": {
+        "reached": "xom-rom"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p10-ch10-xom-rom"
+        },
+        {
+          "type": "supply",
+          "value": 6
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "xr-1",
+              "unitId": "doi-khieng-van",
+              "at": [
+                6,
+                21
+              ],
+              "auto": true,
+              "behavior": "charge"
+            },
+            {
+              "id": "xr-2",
+              "unitId": "doi-khieng-van",
+              "at": [
+                7,
+                21
+              ],
+              "auto": true,
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong đồn Ngọc Hồi",
+      "at": [
+        27,
+        3
+      ],
+      "loot": {
+        "promo": "thien-menh-an"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trong hang",
+      "at": [
+        1,
+        13
+      ],
+      "loot": {
+        "weapon": "hoa-sung"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương xóm đông",
+      "at": [
+        33,
+        22
+      ],
+      "loot": {
+        "item": "ruou-khao-quan"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -398,10 +508,10 @@
     "secondary": [
       {
         "id": "nhanh",
-        "text": "Hạ Hứa Thế Hanh trước lượt 9",
+        "text": "Hạ Hứa Thế Hanh trước lượt 11",
         "condition": {
           "type": "turns-at-most",
-          "value": 8
+          "value": 10
         },
         "reward": {
           "materials": 3
@@ -428,7 +538,7 @@
     "mastery": [
       {
         "id": "ven-toan",
-        "text": "Không ai gục, xong trong 10 lượt",
+        "text": "Không ai gục, xong trong 12 lượt",
         "condition": {
           "type": "all",
           "of": [
@@ -437,7 +547,7 @@
             },
             {
               "type": "turns-at-most",
-              "value": 10
+              "value": 12
             }
           ]
         },
@@ -451,7 +561,8 @@
   },
   "hints": [
     "Đội khiêng ván rơm: ai đứng kề họ nhận ít sát thương hơn. Pháo đài trên lũy không đi được nhưng bắn xa.",
-    "Lượt 2 quân Thanh phun khói lửa xuống trước đồn; lượt 3 gió đổi, khói quật vào đồn. Nguyễn Huệ cưỡi voi. Nguyễn Huệ gục là thua."
+    "Lượt 2 quân Thanh phun khói lửa xuống trước đồn; lượt 3 gió đổi, khói quật vào đồn. Nguyễn Huệ cưỡi voi. Nguyễn Huệ gục là thua.",
+    "Xóm phía tây nam đang bó rơm ướt làm ván: tới đó được thêm lương và hai đội khiêng ván."
   ],
   "rewards": {
     "materials": 4
@@ -466,5 +577,29 @@
   "dialogues": {
     "pre": "p10-ch10-pre",
     "post": "p10-ch10-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        38,
+        14
+      ],
+      "name": "Lò rèn phía đông",
+      "loot": {
+        "weapon": "dai-dao"
+      }
+    },
+    {
+      "id": "lang-t",
+      "at": [
+        9,
+        4
+      ],
+      "name": "Xóm bên đồn",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
 }

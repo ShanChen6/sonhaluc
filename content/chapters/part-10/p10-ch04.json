@@ -8,33 +8,58 @@
   "seed": 10104,
   "map": {
     "legend": {
-      ".": "plain",
       "f": "forest",
       "h": "hill",
-      "R": "river",
-      "r": "reeds"
+      ".": "plain",
+      "l": "reeds",
+      "r": "river",
+      "L": "smithy",
+      "v": "village"
     },
     "rows": [
-      "ff..hR....f.....R.f..h",
-      "f...rR..f...h..rR...ff",
-      "..f.rR.......f.rR.f...",
-      ".h..rR..f......rR...f.",
-      "rrrrrRrr..rrrrrrRrr..r",
-      "RRRRRRRRRRRRRRRRRRRRRR",
-      "RRRRRRRRRhhhhRRRRRRRRR",
-      "RRRRRRRRRRRRRRRRRRRRRR",
-      "rrr..rrrrr...rrrr..rrr",
-      "..f...h....f.....f....",
-      "f...f....ff....h....ff"
+      "fff....r...............r....ffff",
+      "fff...lrl......vv.....lrl...ffff",
+      "......lrl...ff.....L..lrl.......",
+      "......lrl...ff........lrl.......",
+      "....h.lrl.........h...lrl....v..",
+      "......lrl.............lrl.......",
+      "......lrl.............lrl.......",
+      "......lrl.............lrl.......",
+      "ll.llllrllll.llll.llll.rlll.llll",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrhhhhhhrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "l.lll.lll.lll.lll.lll.lll.lll.ll",
+      "................................",
+      ".....................h..........",
+      "...fff....h...............fff...",
+      "...fff........fff.........fff...",
+      "..............fff...............",
+      "ff..................v.........ff",
+      "ff............................ff"
     ]
   },
   "areas": {
     "tay": {
       "rect": [
         0,
-        5,
+        9,
         0,
-        7
+        13
+      ]
+    },
+    "lang-rach": {
+      "tiles": [
+        [
+          15,
+          1
+        ],
+        [
+          16,
+          1
+        ]
       ]
     }
   },
@@ -46,112 +71,112 @@
       "id": "nguyen-hue",
       "unitId": "nguyen-hue",
       "at": [
-        8,
-        3
+        10,
+        6
       ]
     },
     {
       "id": "bb-1",
       "unitId": "bo-binh-tay-son",
       "at": [
-        9,
-        3
+        11,
+        6
       ]
     },
     {
       "id": "bb-2",
       "unitId": "bo-binh-tay-son",
       "at": [
-        7,
-        2
+        9,
+        5
       ]
     },
     {
       "id": "thuy-1",
       "unitId": "thuy-binh-tay-son",
       "at": [
-        5,
-        2
+        7,
+        4
       ]
     },
     {
       "id": "thuy-2",
       "unitId": "thuy-binh-tay-son",
       "at": [
-        5,
-        3
+        7,
+        6
       ]
     },
     {
       "id": "thuy-3",
       "unitId": "thuy-binh-tay-son",
       "at": [
-        16,
-        2
+        23,
+        4
       ]
     },
     {
       "id": "thuy-4",
       "unitId": "thuy-binh-tay-son",
       "at": [
-        16,
-        3
+        23,
+        6
       ]
     },
     {
       "id": "thuy-5",
       "unitId": "thuy-binh-tay-son",
       "at": [
-        2,
-        8
+        3,
+        13
       ]
     },
     {
       "id": "thuy-6",
       "unitId": "thuy-binh-tay-son",
       "at": [
-        7,
-        8
+        9,
+        13
       ]
     },
     {
       "id": "thuy-7",
       "unitId": "thuy-binh-tay-son",
       "at": [
-        14,
-        8
+        20,
+        13
       ]
     },
     {
       "id": "phao-1",
       "unitId": "phao-tay-son",
       "at": [
-        10,
-        6
+        15,
+        11
       ]
     },
     {
       "id": "phao-2",
       "unitId": "phao-tay-son",
       "at": [
-        11,
-        6
+        16,
+        11
       ]
     },
     {
       "id": "sung-1",
       "unitId": "sung-tay-son",
       "at": [
-        11,
-        4
+        14,
+        7
       ]
     },
     {
       "id": "sung-2",
       "unitId": "sung-tay-son",
       "at": [
-        13,
-        4
+        18,
+        7
       ]
     }
   ],
@@ -160,8 +185,8 @@
       "id": "chieu-tang",
       "unitId": "chieu-tang",
       "at": [
-        19,
-        6
+        28,
+        11
       ],
       "isBoss": true,
       "behavior": "march",
@@ -172,8 +197,8 @@
       "id": "chieu-suong",
       "unitId": "chieu-suong",
       "at": [
-        20,
-        5
+        29,
+        10
       ],
       "isBoss": true,
       "behavior": "march",
@@ -184,8 +209,8 @@
       "id": "lau-1",
       "unitId": "lau-thuyen-xiem",
       "at": [
-        18,
-        7
+        27,
+        12
       ],
       "behavior": "march",
       "goalArea": "tay",
@@ -195,8 +220,8 @@
       "id": "lau-2",
       "unitId": "lau-thuyen-xiem",
       "at": [
-        21,
-        6
+        30,
+        11
       ],
       "behavior": "march",
       "goalArea": "tay",
@@ -206,8 +231,8 @@
       "id": "tx-1",
       "unitId": "thuyen-xiem",
       "at": [
-        17,
-        5
+        26,
+        10
       ],
       "behavior": "march",
       "goalArea": "tay",
@@ -217,8 +242,8 @@
       "id": "tx-2",
       "unitId": "thuyen-xiem",
       "at": [
-        19,
-        7
+        28,
+        12
       ],
       "behavior": "march",
       "goalArea": "tay",
@@ -228,8 +253,8 @@
       "id": "tx-3",
       "unitId": "thuyen-xiem",
       "at": [
-        21,
-        5
+        30,
+        10
       ],
       "behavior": "march",
       "goalArea": "tay",
@@ -239,8 +264,8 @@
       "id": "tx-4",
       "unitId": "thuyen-xiem",
       "at": [
-        20,
-        7
+        29,
+        12
       ],
       "behavior": "march",
       "goalArea": "tay",
@@ -250,8 +275,8 @@
       "id": "tx-5",
       "unitId": "thuyen-xiem",
       "at": [
-        16,
-        6
+        25,
+        11
       ],
       "behavior": "march",
       "goalArea": "tay",
@@ -261,8 +286,8 @@
       "id": "bx-1",
       "unitId": "linh-xiem",
       "at": [
-        19,
-        9
+        28,
+        16
       ],
       "behavior": "march",
       "goalArea": "tay",
@@ -272,8 +297,8 @@
       "id": "bx-2",
       "unitId": "linh-xiem",
       "at": [
-        20,
-        9
+        29,
+        16
       ],
       "behavior": "march",
       "goalArea": "tay",
@@ -288,8 +313,8 @@
           "id": "tx-6",
           "unitId": "thuyen-xiem",
           "at": [
-            21,
-            7
+            31,
+            12
           ],
           "behavior": "charge",
           "tag": "xiem"
@@ -298,8 +323,8 @@
           "id": "tx-7",
           "unitId": "thuyen-xiem",
           "at": [
-            21,
-            5
+            31,
+            10
           ],
           "behavior": "charge",
           "tag": "xiem"
@@ -337,9 +362,84 @@
           "behavior": "charge"
         }
       ]
+    },
+    {
+      "id": "lang-rach",
+      "trigger": {
+        "reached": "lang-rach"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p10-ch04-lang-rach"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "lr-1",
+              "unitId": "thuy-binh-tay-son",
+              "at": [
+                7,
+                1
+              ],
+              "auto": true,
+              "behavior": "charge"
+            },
+            {
+              "id": "lr-2",
+              "unitId": "thuy-binh-tay-son",
+              "at": [
+                23,
+                1
+              ],
+              "auto": true,
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương làng ven rạch",
+      "at": [
+        16,
+        1
+      ],
+      "loot": {
+        "promo": "thien-menh-an"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương bên rạch",
+      "at": [
+        10,
+        1
+      ],
+      "loot": {
+        "weapon": "hoa-sung"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương trên đồi",
+      "at": [
+        18,
+        4
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -424,7 +524,8 @@
   },
   "hints": [
     "Thuyền ta nấp trong hai rạch và trong lau sậy. Hạm đội Xiêm từ phía đông xuôi sang tây: hai lượt đầu chúng cứ đi, lượt 3 phục binh nổi dậy.",
-    "Thuyền lớn Xiêm không vào được lau sậy. Pháo trên cù lao bắn thuyền đi ngang. Nguyễn Huệ gục là thua."
+    "Thuyền lớn Xiêm không vào được lau sậy. Pháo trên cù lao bắn thuyền đi ngang. Nguyễn Huệ gục là thua.",
+    "Làng giữa hai rạch phía bắc còn hai thuyền nhỏ: tới đó là có thêm thuyền phục trong rạch."
   ],
   "rewards": {
     "materials": 3
@@ -437,5 +538,29 @@
   "dialogues": {
     "pre": "p10-ch04-pre",
     "post": "p10-ch04-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        19,
+        2
+      ],
+      "name": "Lò rèn ven sông",
+      "loot": {
+        "weapon": "giao-sat"
+      }
+    },
+    {
+      "id": "lang-r",
+      "at": [
+        15,
+        1
+      ],
+      "name": "Làng ven rạch",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
 }

@@ -8,31 +8,43 @@
   "seed": 10106,
   "map": {
     "legend": {
-      ".": "plain",
+      "B": "ferry",
       "f": "forest",
+      "F": "fort",
+      "g": "gate",
       "h": "hill",
-      "K": "fort",
       "P": "palace",
-      "G": "gate",
+      ".": "plain",
+      "R": "rampart",
+      "r": "river",
       "=": "road",
       "w": "shallow-water",
-      "v": "village",
-      "R": "river",
-      "F": "ferry"
+      "L": "smithy",
+      "v": "village"
     },
     "rows": [
-      ".f...KKPPPPKK.......RR",
-      "....fKPPPPPPK..=====FR",
-      "..f..KKKGKKKK.=.....RR",
-      ".h.......=....=..v..RR",
-      "...f.....=...=......RR",
-      "..wwww...=..=...f...RR",
-      ".wwwwww..====.....v.FR",
-      "..wwww....=.........RR",
-      ".f.......=...f......RR",
-      "...h....=.....f...v.RR",
-      "f.....==....f.......FR",
-      "ff...f....h.....f...RR"
+      "fff.RFFPPPPPFFRh............rrrr",
+      "fff.RFFPPPPPFFR..........vv.rrrr",
+      "....RFFPPPPPFFR.....========Brrr",
+      "....RFFFFFFFFFR.....=.......rrrr",
+      "....RRRRRgRRRRR..ff.=.......rrrr",
+      ".........=.......ff.=...ff..rrrr",
+      ".........=..........=...ff..rrrr",
+      ".........======.....=.......rrrr",
+      "...wwww.......=.....=....vv.rrrr",
+      "..w.ww.w......=.....=.......rrrr",
+      ".www.wwww.....==============Brrr",
+      ".w.wwwwww...........=.......rrrr",
+      "..www.ww....h.......=.......rrrr",
+      "...wwww..........L..=.......rrrr",
+      "..............vv....=..ff...rrrr",
+      "..........ff........=..ff...rrrr",
+      ".fff......ff........=.......rrrr",
+      ".fff................=.......rrrr",
+      "......h........ff...=.......rrrr",
+      "...............ff...========Brrr",
+      "fff.....................v...rrrr",
+      "fff......................h..rrrr"
     ]
   },
   "areas": {
@@ -40,24 +52,24 @@
       "rect": [
         7,
         0,
-        10,
-        1
+        11,
+        2
       ]
     },
     "tay-long": {
       "rect": [
-        17,
+        24,
         0,
-        20,
-        2
+        27,
+        3
       ]
     },
     "thuy-ai": {
       "rect": [
-        16,
-        5,
-        20,
-        7
+        23,
+        7,
+        27,
+        11
       ]
     },
     "tay": {
@@ -65,35 +77,47 @@
         0,
         0,
         0,
-        4
+        6
       ]
     },
     "gac-pc-3": {
       "rect": [
-        6,
-        3,
-        11,
-        5
+        5,
+        5,
+        14,
+        8
       ]
     },
     "gac-tl-1": {
       "rect": [
-        15,
+        21,
         0,
-        20,
-        3
+        27,
+        4
       ]
     },
     "gac-tl-2": {
       "rect": [
-        13,
-        2,
-        18,
-        4
+        17,
+        1,
+        22,
+        6
+      ]
+    },
+    "pho-phuong": {
+      "tiles": [
+        [
+          14,
+          14
+        ],
+        [
+          15,
+          14
+        ]
       ]
     }
   },
-  "turnLimit": 12,
+  "turnLimit": 14,
   "startingSupply": 55,
   "startingMorale": 60,
   "player": [
@@ -101,88 +125,88 @@
       "id": "nguyen-hue",
       "unitId": "nguyen-hue",
       "at": [
-        18,
-        10
+        26,
+        19
       ]
     },
     {
       "id": "nguyen-huu-chinh",
       "unitId": "nguyen-huu-chinh",
       "at": [
-        17,
-        9
+        25,
+        18
       ]
     },
     {
       "id": "bb-1",
       "unitId": "bo-binh-tay-son",
       "at": [
-        19,
-        10
+        27,
+        19
       ]
     },
     {
       "id": "bb-2",
       "unitId": "bo-binh-tay-son",
       "at": [
-        18,
-        11
+        26,
+        20
       ]
     },
     {
       "id": "bb-3",
       "unitId": "bo-binh-tay-son",
       "at": [
-        19,
-        9
+        27,
+        18
       ]
     },
     {
       "id": "hh-1",
       "unitId": "hoa-ho-tay-son",
       "at": [
-        17,
-        10
+        25,
+        19
       ]
     },
     {
       "id": "hh-2",
       "unitId": "hoa-ho-tay-son",
       "at": [
-        18,
-        9
+        26,
+        18
       ]
     },
     {
       "id": "sung-1",
       "unitId": "sung-tay-son",
       "at": [
-        16,
-        10
+        24,
+        19
       ]
     },
     {
       "id": "ky-1",
       "unitId": "ky-binh-tay-son",
       "at": [
-        19,
-        11
+        27,
+        20
       ]
     },
     {
       "id": "thuy-1",
       "unitId": "thuy-binh-tay-son",
       "at": [
-        21,
-        9
+        29,
+        18
       ]
     },
     {
       "id": "thuy-2",
       "unitId": "thuy-binh-tay-son",
       "at": [
-        21,
-        11
+        29,
+        20
       ]
     }
   ],
@@ -191,8 +215,8 @@
       "id": "ta-1",
       "unitId": "thuy-binh-trinh",
       "at": [
-        18,
-        6
+        25,
+        9
       ],
       "behavior": "hold",
       "tag": "trinh"
@@ -201,8 +225,8 @@
       "id": "ta-2",
       "unitId": "thuy-binh-trinh",
       "at": [
-        19,
-        5
+        26,
+        7
       ],
       "behavior": "hold",
       "tag": "trinh"
@@ -211,8 +235,8 @@
       "id": "ta-3",
       "unitId": "thuy-binh-trinh",
       "at": [
-        17,
-        7
+        26,
+        11
       ],
       "behavior": "hold",
       "tag": "trinh"
@@ -221,8 +245,8 @@
       "id": "ta-4",
       "unitId": "thuyen-trinh",
       "at": [
-        21,
-        6
+        29,
+        9
       ],
       "behavior": "hold",
       "tag": "trinh"
@@ -231,8 +255,8 @@
       "id": "hoang-phung-co",
       "unitId": "hoang-phung-co",
       "at": [
-        7,
-        5
+        4,
+        10
       ],
       "behavior": "hold",
       "onZeroHp": "retreat",
@@ -242,8 +266,8 @@
       "id": "vx-1",
       "unitId": "linh-trinh",
       "at": [
-        6,
-        4
+        3,
+        9
       ],
       "behavior": "hold",
       "tag": "trinh"
@@ -252,8 +276,8 @@
       "id": "vx-2",
       "unitId": "linh-trinh",
       "at": [
-        8,
-        6
+        6,
+        9
       ],
       "behavior": "hold",
       "tag": "trinh"
@@ -262,8 +286,8 @@
       "id": "vx-3",
       "unitId": "linh-trinh",
       "at": [
-        7,
-        7
+        5,
+        12
       ],
       "behavior": "hold",
       "tag": "trinh"
@@ -272,8 +296,8 @@
       "id": "vx-4",
       "unitId": "linh-trinh",
       "at": [
-        8,
-        4
+        2,
+        11
       ],
       "behavior": "hold",
       "tag": "trinh"
@@ -282,7 +306,7 @@
       "id": "trinh-khai",
       "unitId": "trinh-khai",
       "at": [
-        8,
+        9,
         1
       ],
       "behavior": "hold",
@@ -294,7 +318,7 @@
       "id": "pc-1",
       "unitId": "cam-binh-trinh",
       "at": [
-        7,
+        8,
         1
       ],
       "behavior": "hold",
@@ -304,7 +328,7 @@
       "id": "pc-2",
       "unitId": "cam-binh-trinh",
       "at": [
-        9,
+        10,
         1
       ],
       "behavior": "hold",
@@ -314,8 +338,8 @@
       "id": "pc-3",
       "unitId": "cam-binh-trinh",
       "at": [
-        8,
-        3
+        9,
+        6
       ],
       "behavior": "guard-area",
       "guardArea": "gac-pc-3",
@@ -335,7 +359,7 @@
       "id": "pc-5",
       "unitId": "sung-trinh",
       "at": [
-        12,
+        13,
         0
       ],
       "behavior": "hold",
@@ -345,8 +369,8 @@
       "id": "pc-6",
       "unitId": "sung-trinh",
       "at": [
-        12,
-        2
+        13,
+        3
       ],
       "behavior": "hold",
       "tag": "phu"
@@ -355,8 +379,8 @@
       "id": "tl-1",
       "unitId": "linh-trinh",
       "at": [
-        17,
-        1
+        24,
+        2
       ],
       "behavior": "guard-area",
       "guardArea": "gac-tl-1",
@@ -366,7 +390,7 @@
       "id": "tl-2",
       "unitId": "voi-trinh",
       "at": [
-        15,
+        19,
         3
       ],
       "behavior": "guard-area",
@@ -383,7 +407,7 @@
           "unitId": "ky-trinh",
           "at": [
             0,
-            6
+            9
           ],
           "behavior": "charge",
           "tag": "trinh"
@@ -393,7 +417,7 @@
           "unitId": "ky-trinh",
           "at": [
             0,
-            9
+            14
           ],
           "behavior": "charge",
           "tag": "trinh"
@@ -455,9 +479,84 @@
           "behavior": "charge"
         }
       ]
+    },
+    {
+      "id": "pho-phuong",
+      "trigger": {
+        "reached": "pho-phuong"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p10-ch06-pho-phuong"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "pp-1",
+              "unitId": "nghia-quan-tay-son",
+              "at": [
+                14,
+                15
+              ],
+              "auto": true,
+              "behavior": "charge"
+            },
+            {
+              "id": "pp-2",
+              "unitId": "nghia-quan-tay-son",
+              "at": [
+                15,
+                15
+              ],
+              "auto": true,
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong phủ chúa",
+      "at": [
+        11,
+        0
+      ],
+      "loot": {
+        "promo": "chien-ma-lenh"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương bên hồ",
+      "at": [
+        1,
+        16
+      ],
+      "loot": {
+        "weapon": "hoa-sung"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương bến Tây Long",
+      "at": [
+        26,
+        1
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -481,10 +580,10 @@
       },
       {
         "id": "nhanh",
-        "text": "Vào phủ chúa trong 10 lượt",
+        "text": "Vào phủ chúa trong 12 lượt",
         "condition": {
           "type": "turns-at-most",
-          "value": 10
+          "value": 12
         },
         "reward": {
           "materials": 2
@@ -512,7 +611,7 @@
     "mastery": [
       {
         "id": "ven-toan",
-        "text": "Không ai gục, xong trong 10 lượt",
+        "text": "Không ai gục, xong trong 12 lượt",
         "condition": {
           "type": "all",
           "of": [
@@ -521,7 +620,7 @@
             },
             {
               "type": "turns-at-most",
-              "value": 10
+              "value": 12
             }
           ]
         },
@@ -535,7 +634,8 @@
   },
   "hints": [
     "Quân ta lên bộ ở bến Nam Dư (đông nam). Thủy binh Trịnh ở Thúy Ái và quân hồ Vạn Xuân chưa phòng bị: tới Thúy Ái thì chúng mới xông ra.",
-    "Tới bến Tây Long thì Trịnh Khải bỏ chạy về phía tây. Hỏa hổ đánh gần, rất mạnh. Nguyễn Huệ gục là thua."
+    "Tới bến Tây Long thì Trịnh Khải bỏ chạy về phía tây. Hỏa hổ đánh gần, rất mạnh. Nguyễn Huệ gục là thua.",
+    "Phố phường giữa kinh thành có trai tráng chán chúa Trịnh: tới đó họ ra đánh cùng."
   ],
   "rewards": {
     "materials": 3
@@ -549,5 +649,29 @@
   "dialogues": {
     "pre": "p10-ch06-pre",
     "post": "p10-ch06-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        17,
+        13
+      ],
+      "name": "Phường rèn",
+      "loot": {
+        "weapon": "kiem-sat"
+      }
+    },
+    {
+      "id": "lang-nd",
+      "at": [
+        24,
+        20
+      ],
+      "name": "Xóm bến Nam Dư",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
 }

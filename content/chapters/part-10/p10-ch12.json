@@ -8,64 +8,94 @@
   "seed": 10112,
   "map": {
     "legend": {
-      ".": "plain",
-      "f": "forest",
-      "h": "hill",
-      "C": "citadel-wall",
-      "G": "gate",
-      "=": "road",
-      "s": "swamp",
+      "b": "bridge",
+      "W": "citadel-wall",
       "d": "dike",
-      "v": "village",
-      "R": "river",
-      "B": "bridge"
+      "f": "forest",
+      "g": "gate",
+      "h": "hill",
+      "P": "palace",
+      ".": "plain",
+      "r": "river",
+      "=": "road",
+      "L": "smithy",
+      "s": "swamp",
+      "v": "village"
     },
     "rows": [
-      "CCCCCCCCGCCCC......RRf",
-      "f....f..=....======RRf",
-      "..f.....=...=......BBf",
-      ".....h..=..=..d....RRf",
-      "..sss...=.=...d....RRf",
-      ".sssss...=....d....RRf",
-      ".ssss....=....d..f.RRf",
-      "..ss...f.=....d....RRf",
-      ".f......=.....d....RRf",
-      "....h...=.....d.f..RRf",
-      "f.......=.....d....RRf",
-      "ff.v....=.....d....RRf"
+      "vvvvvvvvvPPPPPPPPPvvvvvvvvv......rrrffff",
+      "vvvvvvvvvPPPPPPPPPvvvvvvvvv......rrrffff",
+      "WWWWWWWWWWWWWgWWWWWWWWWWWWW......rrr....",
+      ".............====================rrr....",
+      "ff...........=...................bbb....",
+      "ff........h..=..........d........rrr....",
+      ".............=....ff....d......v.rrr....",
+      ".............=....ff....d........rrr....",
+      ".............=..........d...ff...rrr....",
+      "...ssssss....=..........d...ff...rrr....",
+      "..ssssssss...=.......h..d........rrrff..",
+      "..ssssssss...=..........d........rrrff..",
+      ".ssssssssss..=..........d........rrrff..",
+      "..ssssssss...=..........d......h.rrr....",
+      "..ssssssss...===========d........rrr....",
+      "...ssssss....=..........d........rrr....",
+      ".............=..........d........rrr....",
+      ".............=..........d...fff..rrr....",
+      ".............=..ff......d...fff..rrr....",
+      "......h......=..ff......d........rrr....",
+      "..fff........=..........d........rrr.fff",
+      "..fff........=..........d........rrr.fff",
+      ".............=....L.....d..vv....rrr.fff",
+      ".............=..........d........rrr.fff",
+      "........ff...=......fff.d..h.....rrr....",
+      "...v....ff...=......fff.d........rrr....",
+      "ff...........=..........d........rrr....",
+      "ff...........=..........d........rrr...."
     ]
   },
   "areas": {
     "thang-long": {
       "rect": [
-        8,
-        0,
-        8,
-        0
+        13,
+        2,
+        13,
+        2
       ]
     },
     "cau": {
       "rect": [
-        19,
-        2,
-        20,
-        2
+        33,
+        4,
+        35,
+        4
       ]
     },
     "bac": {
       "rect": [
-        21,
+        37,
         0,
-        21,
-        11
+        39,
+        27
       ]
     },
     "dam-muc": {
       "rect": [
         1,
-        4,
-        5,
-        7
+        8,
+        10,
+        16
+      ]
+    },
+    "lang-de": {
+      "tiles": [
+        [
+          27,
+          22
+        ],
+        [
+          28,
+          22
+        ]
       ]
     }
   },
@@ -77,8 +107,8 @@
       "id": "nguyen-hue",
       "unitId": "nguyen-hue",
       "at": [
-        8,
-        11
+        13,
+        26
       ],
       "moveType": "heavy"
     },
@@ -86,40 +116,40 @@
       "id": "ngo-van-so",
       "unitId": "ngo-van-so",
       "at": [
-        7,
-        11
+        12,
+        26
       ]
     },
     {
       "id": "phan-van-lan",
       "unitId": "phan-van-lan",
       "at": [
-        9,
-        11
+        14,
+        25
       ]
     },
     {
       "id": "do-doc-long",
       "unitId": "do-doc-long",
       "at": [
-        0,
-        1
+        1,
+        6
       ]
     },
     {
       "id": "do-doc-bao",
       "unitId": "do-doc-bao",
       "at": [
-        3,
-        10
+        4,
+        24
       ]
     },
     {
       "id": "voi-1",
       "unitId": "voi-tay-son",
       "at": [
-        2,
-        10
+        3,
+        23
       ],
       "auto": true
     },
@@ -127,8 +157,8 @@
       "id": "voi-2",
       "unitId": "voi-tay-son",
       "at": [
-        4,
-        11
+        5,
+        25
       ],
       "auto": true
     },
@@ -136,32 +166,32 @@
       "id": "nb-1",
       "unitId": "bo-binh-tay-son",
       "at": [
-        14,
-        11
+        26,
+        25
       ]
     },
     {
       "id": "nb-2",
       "unitId": "bo-binh-tay-son",
       "at": [
-        14,
-        10
+        26,
+        24
       ]
     },
     {
       "id": "hh-1",
       "unitId": "hoa-ho-tay-son",
       "at": [
-        10,
-        11
+        14,
+        26
       ]
     },
     {
       "id": "sung-1",
       "unitId": "sung-tay-son",
       "at": [
-        6,
-        11
+        11,
+        26
       ]
     }
   ],
@@ -170,8 +200,8 @@
       "id": "ton-si-nghi",
       "unitId": "ton-si-nghi",
       "at": [
-        17,
-        1
+        29,
+        3
       ],
       "behavior": "flee",
       "goalArea": "bac",
@@ -182,8 +212,8 @@
       "id": "tl-1",
       "unitId": "linh-thanh",
       "at": [
-        7,
-        1
+        12,
+        3
       ],
       "behavior": "hold",
       "tag": "thanh"
@@ -192,8 +222,8 @@
       "id": "tl-2",
       "unitId": "sung-thanh",
       "at": [
-        9,
-        1
+        14,
+        3
       ],
       "behavior": "hold",
       "tag": "thanh"
@@ -202,8 +232,8 @@
       "id": "tl-3",
       "unitId": "linh-thanh",
       "at": [
-        8,
-        2
+        13,
+        4
       ],
       "behavior": "hold",
       "tag": "thanh"
@@ -212,8 +242,8 @@
       "id": "ky-1",
       "unitId": "ky-thanh",
       "at": [
-        12,
-        3
+        19,
+        5
       ],
       "behavior": "charge",
       "tag": "thanh"
@@ -222,8 +252,8 @@
       "id": "ky-2",
       "unitId": "ky-thanh",
       "at": [
-        4,
-        3
+        6,
+        5
       ],
       "behavior": "charge",
       "tag": "thanh"
@@ -232,8 +262,8 @@
       "id": "lb-1",
       "unitId": "linh-thanh",
       "at": [
-        16,
-        4
+        27,
+        7
       ],
       "behavior": "charge",
       "tag": "thanh"
@@ -243,7 +273,7 @@
       "unitId": "linh-thanh",
       "at": [
         6,
-        7
+        13
       ],
       "behavior": "flee",
       "goalArea": "bac",
@@ -253,8 +283,8 @@
       "id": "ch-2",
       "unitId": "linh-thanh",
       "at": [
-        8,
-        6
+        9,
+        11
       ],
       "behavior": "flee",
       "goalArea": "bac",
@@ -264,8 +294,8 @@
       "id": "ch-3",
       "unitId": "linh-thanh",
       "at": [
-        11,
-        7
+        15,
+        12
       ],
       "behavior": "flee",
       "goalArea": "bac",
@@ -275,8 +305,8 @@
       "id": "ch-4",
       "unitId": "linh-thanh",
       "at": [
-        7,
-        8
+        8,
+        15
       ],
       "behavior": "flee",
       "goalArea": "bac",
@@ -286,8 +316,8 @@
       "id": "ch-5",
       "unitId": "linh-thanh",
       "at": [
-        12,
-        8
+        18,
+        15
       ],
       "behavior": "flee",
       "goalArea": "bac",
@@ -297,8 +327,8 @@
       "id": "ch-6",
       "unitId": "linh-thanh",
       "at": [
-        10,
-        5
+        14,
+        9
       ],
       "behavior": "flee",
       "goalArea": "bac",
@@ -355,9 +385,67 @@
           "faction": "enemy"
         }
       ]
+    },
+    {
+      "id": "lang-de",
+      "trigger": {
+        "reached": "lang-de"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p10-ch12-lang-de"
+        },
+        {
+          "type": "supply",
+          "value": 8
+        },
+        {
+          "type": "morale",
+          "faction": "player",
+          "value": 5
+        }
+      ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương làng sau đê",
+      "at": [
+        28,
+        22
+      ],
+      "loot": {
+        "promo": "thien-menh-an"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trong rừng",
+      "at": [
+        0,
+        4
+      ],
+      "loot": {
+        "weapon": "dai-dao"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương bến cầu phao",
+      "at": [
+        31,
+        6
+      ],
+      "loot": {
+        "item": "ruou-khao-quan"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -425,7 +513,8 @@
   },
   "hints": [
     "Vào cổng thành Thăng Long (mép bắc) trước giữa trưa: 10 lượt. Quân Thanh đang chạy về cầu phao phía đông bắc.",
-    "Tôn Sĩ Nghị chạy qua cầu thì cầu đứt. Đô đốc Bảo dẫn voi tới đầm Mực thì quân Thanh trong đầm bị dồn. Nguyễn Huệ hoặc Đô đốc Long gục là thua."
+    "Tôn Sĩ Nghị chạy qua cầu thì cầu đứt. Đô đốc Bảo dẫn voi tới đầm Mực thì quân Thanh trong đầm bị dồn. Nguyễn Huệ hoặc Đô đốc Long gục là thua.",
+    "Làng sau đê phía đông nam ra đón quân: tới đó được thêm lương và Sĩ khí."
   ],
   "rewards": {
     "materials": 5
@@ -441,5 +530,29 @@
   "dialogues": {
     "pre": "p10-ch12-pre",
     "post": "p10-ch12-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        18,
+        22
+      ],
+      "name": "Lò rèn ven đường",
+      "loot": {
+        "weapon": "giao-ky"
+      }
+    },
+    {
+      "id": "lang-n",
+      "at": [
+        3,
+        25
+      ],
+      "name": "Làng phía tây nam",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
 }

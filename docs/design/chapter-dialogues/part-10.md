@@ -26,6 +26,12 @@
 * **Nguyễn Huệ:** Đánh đồn thì phải đi qua làng. Đã đi qua thì không để làng cháy.
 * *(Ghi chú: **hư cấu**.)*
 
+## p10-ch01-cho-trau — Chợ trầu
+* **Bối cảnh:** Chợ trầu nhỏ phía nam ấp Tây Sơn. Mấy người buôn trầu bày hàng dưới gốc đa, giáo gậy giấu trong sọt.
+* **Người buôn trầu:** Anh Hai buôn trầu với chúng tôi bao năm. Nay anh Hai dựng cờ, anh em chợ này góp gạo và theo luôn.
+* **Nguyễn Nhạc:** Có anh em cũ thì việc lớn mới thành.
+* *(Ghi chú: Chợ trầu và người buôn trầu là hư cấu của game; việc Nguyễn Nhạc buôn trầu là chuyện được truyền lại.)*
+
 ## p10-ch01-post — Mở kho
 * **Bối cảnh:** Kho thóc của đồn phủ mở toang, dân làng xếp hàng.
 * **Nguyễn Nhạc:** Chia cho người nghèo. Lấy của nhà giàu thì trả cho người nghèo.
@@ -50,6 +56,12 @@
 * **Nguyễn Khắc Tuyên:** Giặc ở trong thành? Mở cửa đông, ra bờ biển!
 * *(Ghi chú: Tuyên bỏ thành chạy theo ĐNTL; ông chạy cửa nào thì sử không chép.)*
 
+## p10-ch02-lang-tay — Làng phía tây
+* **Bối cảnh:** Làng nhỏ phía tây bắc thành Quy Nhơn. Dân làng thức khuya, bó đuốc sẵn.
+* **Dân làng:** Lính tuần đi đâu, đứng đâu, làng này nhìn thấy hết từ chập tối. Chúng tôi cầm đuốc đi trước dẫn đường.
+* **Nguyễn Lữ:** Che đuốc lại, chỉ soi đường cho ta, đừng để lính thành thấy.
+* *(Ghi chú: Làng phía tây và dân làng là hư cấu của game.)*
+
 ## p10-ch02-post — Phủ Quy Nhơn
 * **Bối cảnh:** Sáng ra, cờ đỏ cắm trên phủ đường.
 * **Nguyễn Nhạc:** Có thành rồi. Từ nay không phải ngủ trên núi nữa.
@@ -65,6 +77,12 @@
 * **Bối cảnh:** Hai thuyền ở bến dưới thành nhổ neo, xuôi ra cửa biển.
 * **Nguyễn Huệ:** Thuyền chạy ra biển! Thủy binh chặn lại!
 * *(Ghi chú: Nguyễn Phúc Ánh thoát ra đảo năm ấy theo ĐNTL; hai thuyền trong trận là **hư cấu**.)*
+
+## p10-ch03-xom-bien — Xóm biển
+* **Bối cảnh:** Xóm chài nhỏ phía đông bắc, sát cửa biển. Một chiếc thuyền đánh cá lớn kéo lên bãi.
+* **Dân chài:** Thuyền chúa Nguyễn muốn ra biển thì phải qua trước mũi xóm này. Chúng tôi đẩy thuyền ra chắn cho quân Tây Sơn.
+* **Nguyễn Huệ:** Chắn được cửa biển là giặc không còn đường chạy.
+* *(Ghi chú: Xóm biển và chiếc thuyền là hư cấu của game.)*
 
 ## p10-ch03-post — Gia Định
 * **Bối cảnh:** Thành Gia Định vào tay quân Tây Sơn.
@@ -82,6 +100,12 @@
 * **Bối cảnh:** Hạm đội Xiêm vào giữa khúc sông, trống lệnh nổi lên từ hai bờ.
 * **Nguyễn Huệ:** Ra! Thuyền ra khỏi lau, chặn đầu chặn đuôi!
 * *(Ghi chú: ĐNTL chép "phục binh"; hiệu trống là cách kể của game.)*
+
+## p10-ch04-lang-rach — Làng ven rạch
+* **Bối cảnh:** Làng nhỏ giữa hai rạch phía bắc sông Tiền. Dân làng kéo hai chiếc xuồng giấu dưới lá dừa nước.
+* **Dân làng:** Thuyền Xiêm cướp lúa cả vùng này. Hai chiếc xuồng của làng xin nấp trong rạch, chờ hiệu lệnh mà đánh.
+* **Nguyễn Huệ:** Nấp kỹ vào. Chờ thuyền giặc đi qua hết rồi mới ra.
+* *(Ghi chú: Làng ven rạch và hai chiếc xuồng là hư cấu của game.)*
 
 ## p10-ch04-post — Đường núi Chân Lạp
 * **Bối cảnh:** Mặt sông đầy xác thuyền cháy.
@@ -106,6 +130,12 @@
 * **Nguyễn Hữu Chỉnh:** Phạm Ngô Cầu hàng rồi. Ông ta chẳng đợi Hoàng Đình Thể.
 * *(Ghi chú: ĐNTL chép Cầu kéo cờ trắng ra hàng; Hoàng Đình Thể đánh mà không được tiếp đạn, tử trận.)*
 
+## p10-ch05-lang-pha — Làng ven phá
+* **Bối cảnh:** Làng chài ven phá phía đông nam Phú Xuân. Dân làng gánh gạo, cá khô ra bờ.
+* **Dân làng:** Quân Trịnh đóng ở đây mười năm, thu thuế nặng lắm. Quân Tây Sơn tới thì làng góp gạo.
+* **Nguyễn Huệ:** Ăn no rồi đánh. Đánh xong thì bỏ thuế nặng cho làng.
+* *(Ghi chú: Làng ven phá là hư cấu của game.)*
+
 ## p10-ch05-post — Đường ra Bắc
 * **Bối cảnh:** Phú Xuân đã lấy được, các tướng bàn chuyện tiếp.
 * **Nguyễn Hữu Chỉnh:** Thuận Hóa đã mất thì Bắc Hà trống. Đi một mạch tới Thăng Long cũng được.
@@ -129,6 +159,12 @@
 * **Nguyễn Hữu Chỉnh:** Hỏa hổ! Phun lửa vào hàng tiền bộ!
 * *(Ghi chú: HLNTC chép quân Tây Sơn dùng hỏa hổ phun lửa, quân Trịnh vỡ, chúa trốn trong hòm da sau bành voi chạy về phía tây.)*
 
+## p10-ch06-pho-phuong — Phố phường
+* **Bối cảnh:** Một dãy phố giữa kinh thành. Thợ thủ công đóng cửa hàng, cầm đòn gánh, dao phay đứng chờ.
+* **Thợ phố:** Kiêu binh phá phố này mấy năm nay, cướp cả hàng của chúng tôi. Quân Tây Sơn phù Lê thì phố này theo.
+* **Nguyễn Hữu Chỉnh:** Đi sau quân ta, chặn kiêu binh chạy vào phố.
+* *(Ghi chú: Dãy phố và thợ phố là hư cấu của game.)*
+
 ## p10-ch06-post — Thăng Long
 * **Bối cảnh:** Ngày 26 tháng 6 năm 1786, Nguyễn Huệ vào phủ chúa.
 * **Nguyễn Huệ:** Truyền lệnh: không ai được cướp của dân.
@@ -149,6 +185,12 @@
 * **Nguyễn Văn Tuyết:** Tôi chạy trạm vào Nam. Xin các ông giữ đường cho tôi qua.
 * *(Ghi chú: HLNTC chép Sở giấu tin thua; giữa trưa qua Phú Xuyên người ta mới biết là rút quân. Sở sai Tuyết chạy trạm vào Nam.)*
 
+## p10-ch07-kho-luong — Kho lương
+* **Bối cảnh:** Kho lương nhỏ của quân Tây Sơn ven sông phía đông. Một kỵ binh còn ở lại canh.
+* **Kỵ binh:** Tôi được lệnh giữ kho đến khi có người tới lấy. Gạo còn đủ cho quân đi đường, tôi xin theo về Tam Điệp.
+* **Ngô Văn Sở:** Chở hết gạo đi, đừng để lại cho giặc một hạt.
+* *(Ghi chú: Kho lương và kỵ binh canh kho là hư cấu của game.)*
+
 ## p10-ch07-post — Tam Điệp
 * **Bối cảnh:** Quân đóng dọc núi Tam Điệp ra tới bờ biển.
 * **Ngô Thì Nhậm:** Từ Thanh Hóa trở vào, không ai biết việc ở Bắc nữa. Giờ chỉ còn chờ.
@@ -168,6 +210,12 @@
 * **Bối cảnh:** Ngày 29 tháng chạp, ở doanh trấn Nghệ An.
 * **Hám Hổ Hầu:** Ba suất đinh lấy một. Bệ hạ cho tôi đi kén lính các làng.
 * *(Ghi chú: HLNTC chép vua hỏi kế Nguyễn Thiếp ("không quá mười ngày, giặc Thanh sẽ bị dẹp tan"), sai Hám Hổ Hầu kén lính, được hơn 1 vạn, rồi cưỡi voi ra dụ quân sĩ.)*
+
+## p10-ch08-lang-ven-song — Làng ven sông
+* **Bối cảnh:** Làng nhỏ bờ nam con sông trên đường ra Bắc. Dân làng nấu cơm nắm, gói bánh cho quân đi đường.
+* **Dân làng:** Nghe vua Quang Trung ra Bắc đánh giặc Thanh, cả làng thức nấu cơm. Quân đi gấp thì mang theo mà ăn dọc đường.
+* **Nguyễn Huệ:** Đa tạ bà con. Ra Giêng đánh xong, quân về sẽ trả ơn.
+* *(Ghi chú: Làng ven sông là hư cấu của game.)*
 
 ## p10-ch08-post — Gươm sau lưng
 * **Bối cảnh:** Ở núi Tam Điệp, Ngô Văn Sở và Phan Văn Lân mang gươm sau lưng ra đón.
@@ -197,6 +245,12 @@
 * **Ngô Văn Sở:** Quân dạ ran nghe như vài vạn người.
 * *(Ghi chú: HLNTC chép vây kín làng, bắc loa, quân luân phiên dạ ran; quân trong đồn sợ hãi xin hàng.)*
 
+## p10-ch09-lang-tet — Làng ăn Tết
+* **Bối cảnh:** Làng nhỏ bờ nam sông Gián. Đêm mùng ba Tết, đèn lồng còn treo trước cửa từng nhà.
+* **Bô lão:** Quân Thanh đóng ở Hà Hồi, cả làng ăn Tết mà không dám đốt pháo. Quân nhà vua cần đèn thì cứ lấy.
+* **Ngô Văn Sở:** Che đèn mà đi, đến sát đồn rồi mới thắp lên cho giặc biết bị vây.
+* *(Ghi chú: Làng ăn Tết là hư cấu của game.)*
+
 ## p10-ch09-post — Lương thực trong đồn
 * **Bối cảnh:** Sáng mồng 4, kho đồn Hà Hồi mở ra.
 * **Nguyễn Huệ:** Lương thực, khí giới đều lấy hết. Ngọc Hồi ở ngay trước mặt.
@@ -219,6 +273,12 @@
 * **Nguyễn Huệ:** Trời giúp ta rồi! Ván lên trước!
 * *(Ghi chú: HLNTC chép quân Thanh lại tự hại mình.)*
 
+## p10-ch10-xom-rom — Xóm bó rơm
+* **Bối cảnh:** Xóm nhỏ phía tây nam đồn Ngọc Hồi. Dân xóm nhúng rơm vào nước, bó quanh những tấm ván gỗ.
+* **Dân xóm:** Rơm ướt quấn ván thì tên đạn khó xuyên. Xóm còn mấy tấm, xin khiêng theo quân.
+* **Phan Văn Lân:** Đi kề ván mà tiến. Tiền quân không lùi.
+* *(Ghi chú: Xóm bó rơm là hư cấu của game; đội khiêng ván rơm thì sách có chép.)*
+
 ## p10-ch10-post — Quăng ván
 * **Bối cảnh:** Đồn Ngọc Hồi vỡ, quân Thanh giày xéo nhau mà chạy.
 * **Phan Văn Lân:** Năm trước tôi lội sông Như Nguyệt mà thua. Hôm nay tôi đứng sau ván mà thắng.
@@ -233,6 +293,12 @@
 * **Bối cảnh:** Quân Tây Sơn tràn qua cổng trại Khương Thượng.
 * **Đô đốc Long:** Tìm Sầm Nghi Đống!
 * *(Ghi chú: HLNTC.)*
+
+## p10-ch11-lang-bac — Làng phía tây bắc
+* **Bối cảnh:** Làng nhỏ phía tây bắc trại Khương Thượng. Mấy trai làng trốn trong vườn chuối, tay cầm đòn tre.
+* **Trai làng:** Quân Thanh bắt chúng tôi gánh phu cho trại, đêm qua chúng tôi trốn được. Quân Tây Sơn đánh trại thì chúng tôi theo.
+* **Đô đốc Long:** Theo sau voi mà vào. Sáng nay trại ấy phải vỡ.
+* *(Ghi chú: Làng phía tây bắc và trai làng là hư cấu của game.)*
 
 ## p10-ch11-post — Gò Đống Đa
 * **Bối cảnh:** Trại Khương Thượng tan, người ta tìm thấy xác thái thú Điền Châu.
@@ -254,6 +320,12 @@
 * **Bối cảnh:** Tôn Sĩ Nghị qua cầu phao chạy lên phía bắc; quân lính tranh nhau qua sông.
 * **Phan Văn Lân:** Cầu đứt rồi! Quân Thanh rơi xuống sông cả!
 * *(Ghi chú: HLNTC chép Nghị ngựa không kịp đóng yên, người không kịp mặc giáp, chạy trước qua cầu phao; cầu đứt, xác người làm tắc sông Nhị.)*
+
+## p10-ch12-lang-de — Làng sau đê
+* **Bối cảnh:** Làng nhỏ sau đê phía đông nam Thăng Long. Dân làng đứng đầy mặt đê, mang bánh chưng còn sót từ Tết.
+* **Bô lão:** Giặc Thanh ở kinh thành mấy tháng, Tết này cả làng ăn không yên. Quân nhà vua về thì làng ra đón.
+* **Ngô Văn Sở:** Bà con giữ lấy bánh mà ăn Tết lại. Trưa nay vua vào thành.
+* *(Ghi chú: Làng sau đê là hư cấu của game.)*
 
 ## p10-ch12-post — Chiến bào sạm khói
 * **Bối cảnh:** Giữa trưa mồng 5 tháng giêng năm Kỷ Dậu (1789), vua Quang Trung vào thành Thăng Long.

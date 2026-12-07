@@ -8,308 +8,126 @@
   "seed": 10108,
   "map": {
     "legend": {
-      ".": "plain",
+      "B": "ferry",
       "f": "forest",
       "h": "hill",
       "M": "mountain",
+      ".": "plain",
+      "r": "river",
       "=": "road",
-      "v": "village",
-      "R": "river",
-      "F": "ferry"
+      "v": "village"
     },
     "rows": [
-      "MMMM....MMMMMMM....MMM",
-      "M....f..=.MM...f.....M",
-      "..f.....=.....h...f...",
-      ".h...f..=..v......h...",
-      "RRRRRRRRFRRRRRRRRFRRRR",
-      "..f.....=....f....f...",
-      ".v...h..=..f.....v....",
-      "...f....=.....h.......",
-      "f.....f.=..f.....f..f.",
-      "..h.....=....v....h...",
-      "f...f...=......f....ff",
-      "ff......=......f....ff"
+      "MMMMMM...................MMMMMMM",
+      "Mhhhhhhhhh.....=...h............",
+      "Mhhfffffhh.ff..=................",
+      "Mhhfffffhh.ff..=.....ff....ff...",
+      "Mhhfffffhh.....=.....ff....ff...",
+      "Mhhhhhhhhh..v..=................",
+      "Mhhhhhhhhh.....=................",
+      "rrrrrrrrrrrrrrrBrrrrrrrrrBrrrrrr",
+      "...............=................",
+      "........v......=................",
+      "...ff.......h..=.ffffff.....h...",
+      "...ff..........=.ffffff.........",
+      "..v............=.ffffff.....v...",
+      ".........ff....=.ffffff.........",
+      ".........ff....=.ffffff.........",
+      "...............=................",
+      ".......h.......=........ff......",
+      "...............=.....v..ff......",
+      "....fff........=................",
+      "....fff....ff..=....h.......fff.",
+      "...........ff..=............fff.",
+      "...............=................"
     ]
   },
   "areas": {
     "tam-diep": {
       "rect": [
-        4,
+        6,
         0,
-        18,
+        24,
         1
       ]
     },
     "lang-1": {
       "rect": [
-        1,
-        6,
-        1,
-        6
+        2,
+        12,
+        2,
+        12
       ]
     },
     "lang-2": {
       "rect": [
-        17,
-        6,
-        17,
-        6
+        28,
+        12,
+        28,
+        12
       ]
     },
     "lang-3": {
       "rect": [
-        13,
-        9,
-        13,
-        9
+        21,
+        17,
+        21,
+        17
       ]
     },
     "thoat": {
       "rect": [
-        21,
+        31,
         1,
-        21,
-        3
+        31,
+        5
       ]
     },
     "gac-cuop-1": {
       "rect": [
-        6,
+        9,
         2,
-        10,
-        3
+        14,
+        5
       ]
     },
     "gac-cuop-2": {
       "rect": [
-        15,
-        2,
         19,
-        3
+        2,
+        25,
+        5
       ]
     },
     "gac-cuop-3": {
       "rect": [
-        9,
-        1,
         13,
-        2
+        0,
+        18,
+        3
       ]
     },
     "deo-ho": {
-      "tiles": [
-        [
-          1,
-          0
-        ],
-        [
-          2,
-          0
-        ],
-        [
-          3,
-          0
-        ],
-        [
-          4,
-          0
-        ],
-        [
-          5,
-          0
-        ],
-        [
-          6,
-          0
-        ],
-        [
-          7,
-          0
-        ],
-        [
-          1,
-          1
-        ],
-        [
-          2,
-          1
-        ],
-        [
-          3,
-          1
-        ],
-        [
-          4,
-          1
-        ],
-        [
-          5,
-          1
-        ],
-        [
-          6,
-          1
-        ],
-        [
-          7,
-          1
-        ],
-        [
-          1,
-          2
-        ],
-        [
-          2,
-          2
-        ],
-        [
-          3,
-          2
-        ],
-        [
-          4,
-          2
-        ],
-        [
-          5,
-          2
-        ],
-        [
-          6,
-          2
-        ],
-        [
-          7,
-          2
-        ],
-        [
-          1,
-          3
-        ],
-        [
-          2,
-          3
-        ],
-        [
-          3,
-          3
-        ],
-        [
-          4,
-          3
-        ],
-        [
-          5,
-          3
-        ],
-        [
-          6,
-          3
-        ],
-        [
-          7,
-          3
-        ]
+      "rect": [
+        1,
+        1,
+        9,
+        6
       ]
     },
     "rung-lon": {
+      "rect": [
+        17,
+        10,
+        22,
+        14
+      ]
+    },
+    "lang-ven-song": {
       "tiles": [
         [
-          10,
-          5
-        ],
-        [
-          11,
-          5
-        ],
-        [
-          12,
-          5
-        ],
-        [
-          13,
-          5
-        ],
-        [
-          14,
-          5
-        ],
-        [
-          15,
-          5
-        ],
-        [
-          10,
-          6
-        ],
-        [
-          11,
-          6
-        ],
-        [
-          12,
-          6
-        ],
-        [
-          13,
-          6
-        ],
-        [
-          14,
-          6
-        ],
-        [
-          15,
-          6
-        ],
-        [
-          10,
-          7
-        ],
-        [
-          11,
-          7
-        ],
-        [
-          12,
-          7
-        ],
-        [
-          13,
-          7
-        ],
-        [
-          14,
-          7
-        ],
-        [
-          15,
-          7
-        ],
-        [
-          10,
-          8
-        ],
-        [
-          11,
-          8
-        ],
-        [
-          12,
-          8
-        ],
-        [
-          13,
-          8
-        ],
-        [
-          14,
-          8
-        ],
-        [
-          15,
-          8
+          8,
+          9
         ]
       ]
     }
@@ -322,63 +140,63 @@
       "id": "nguyen-hue",
       "unitId": "nguyen-hue",
       "at": [
-        8,
-        11
+        15,
+        21
       ]
     },
     {
       "id": "ham-ho-hau",
       "unitId": "ham-ho-hau",
       "at": [
-        7,
-        11
+        14,
+        21
       ]
     },
     {
       "id": "nguyen-van-tuyet",
       "unitId": "nguyen-van-tuyet",
       "at": [
-        9,
-        11
+        16,
+        21
       ]
     },
     {
       "id": "bb-1",
       "unitId": "bo-binh-tay-son",
       "at": [
-        9,
-        10
+        16,
+        20
       ]
     },
     {
       "id": "bb-2",
       "unitId": "bo-binh-tay-son",
       "at": [
-        7,
-        10
+        14,
+        20
       ]
     },
     {
       "id": "voi-1",
       "unitId": "voi-tay-son",
       "at": [
-        10,
-        11
+        17,
+        21
       ]
     },
     {
       "id": "ky-1",
       "unitId": "ky-binh-tay-son",
       "at": [
-        6,
-        11
+        13,
+        21
       ]
     },
     {
       "id": "ngo-van-so",
       "unitId": "ngo-van-so",
       "at": [
-        5,
+        10,
         0
       ]
     },
@@ -386,7 +204,7 @@
       "id": "phan-van-lan",
       "unitId": "phan-van-lan",
       "at": [
-        16,
+        22,
         0
       ]
     },
@@ -394,7 +212,7 @@
       "id": "ngo-thi-nham",
       "unitId": "ngo-thi-nham",
       "at": [
-        6,
+        11,
         1
       ]
     }
@@ -404,8 +222,8 @@
       "id": "dt-1",
       "unitId": "do-tham-thanh",
       "at": [
-        3,
-        7
+        5,
+        13
       ],
       "behavior": "flee",
       "goalArea": "thoat",
@@ -415,8 +233,8 @@
       "id": "dt-2",
       "unitId": "do-tham-thanh",
       "at": [
-        12,
-        7
+        16,
+        14
       ],
       "behavior": "flee",
       "goalArea": "thoat",
@@ -426,8 +244,8 @@
       "id": "dt-3",
       "unitId": "do-tham-thanh",
       "at": [
-        19,
-        8
+        26,
+        15
       ],
       "behavior": "flee",
       "goalArea": "thoat",
@@ -437,8 +255,8 @@
       "id": "cuop-1",
       "unitId": "cuop-song",
       "at": [
-        8,
-        3
+        12,
+        4
       ],
       "behavior": "guard-area",
       "guardArea": "gac-cuop-1",
@@ -448,7 +266,7 @@
       "id": "cuop-2",
       "unitId": "cuop-song",
       "at": [
-        17,
+        23,
         3
       ],
       "behavior": "guard-area",
@@ -459,7 +277,7 @@
       "id": "cuop-3",
       "unitId": "cuop-song",
       "at": [
-        11,
+        16,
         1
       ],
       "behavior": "guard-area",
@@ -496,16 +314,16 @@
               "id": "tb-10",
               "unitId": "bo-binh-tay-son",
               "at": [
-                1,
-                7
+                2,
+                13
               ]
             },
             {
               "id": "tb-11",
               "unitId": "bo-binh-tay-son",
               "at": [
-                2,
-                6
+                3,
+                12
               ]
             }
           ]
@@ -535,16 +353,16 @@
               "id": "tb-20",
               "unitId": "bo-binh-tay-son",
               "at": [
-                17,
-                7
+                28,
+                13
               ]
             },
             {
               "id": "tb-21",
               "unitId": "bo-binh-tay-son",
               "at": [
-                16,
-                6
+                27,
+                12
               ]
             }
           ]
@@ -574,16 +392,16 @@
               "id": "tb-30",
               "unitId": "bo-binh-tay-son",
               "at": [
-                13,
-                10
+                21,
+                18
               ]
             },
             {
               "id": "tb-31",
               "unitId": "bo-binh-tay-son",
               "at": [
-                12,
-                9
+                20,
+                17
               ]
             }
           ]
@@ -598,9 +416,67 @@
           "text": "Hám Hổ Hầu kén thêm tinh binh Nghệ An (ba suất đinh lấy một)."
         }
       ]
+    },
+    {
+      "id": "lang-ven-song",
+      "trigger": {
+        "reached": "lang-ven-song"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p10-ch08-lang-ven-song"
+        },
+        {
+          "type": "supply",
+          "value": 8
+        },
+        {
+          "type": "morale",
+          "faction": "player",
+          "value": 5
+        }
+      ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong đèo",
+      "at": [
+        2,
+        1
+      ],
+      "loot": {
+        "promo": "chien-ma-lenh"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trong rừng lớn",
+      "at": [
+        22,
+        14
+      ],
+      "loot": {
+        "weapon": "dai-dao"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương bên rừng",
+      "at": [
+        30,
+        20
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -674,9 +550,10 @@
     ]
   },
   "hints": [
-    "Đi từ Nghệ An (mép nam) ra Tam Điệp (mép bắc) trong 7 lượt, cả Nguyễn Huệ lẫn Hám Hổ Hầu. Nguyễn Huệ +2 Di chuyển, ai đứng kề ông lúc đầu lượt +1.",
+    "Đi từ Nghệ An (mép nam) ra Tam Điệp (mép bắc) trong 7 lượt, cả Nguyễn Huệ lẫn Hám Hổ Hầu. Nguyễn Huệ +2 Di chuyển, ai đứng kề ông lúc đầu lượt +1. Qua sông bằng hai bến đò.",
     "Tới ba làng thì kén thêm lính. Do thám chạy về góc đông bắc. Nguyễn Huệ gục là thua.",
-    "Hổ rình ở đèo tây bắc, lợn rừng ở rừng giữa: thú chỉ vồ ai bước vào lãnh thổ, nên đi vòng cũng được."
+    "Hổ rình ở đèo tây bắc, lợn rừng ở rừng giữa: thú chỉ vồ ai bước vào lãnh thổ, nên đi vòng cũng được.",
+    "Làng ven sông phía tây góp gạo cho đại quân: tới đó được thêm lương và Sĩ khí."
   ],
   "rewards": {
     "materials": 3
@@ -699,8 +576,8 @@
       "id": "ho-1",
       "unitId": "ho",
       "at": [
-        2,
-        1
+        4,
+        3
       ],
       "territory": "deo-ho",
       "onZeroHp": "retreat",
@@ -710,12 +587,36 @@
       "id": "lon-1",
       "unitId": "lon-rung",
       "at": [
-        13,
-        5
+        19,
+        12
       ],
       "territory": "rung-lon",
       "onZeroHp": "retreat",
       "tag": "lon"
+    }
+  ],
+  "finds": [
+    {
+      "id": "lang-vs",
+      "at": [
+        8,
+        9
+      ],
+      "name": "Làng ven sông",
+      "loot": {
+        "item": "luong-kho"
+      }
+    },
+    {
+      "id": "lang-b",
+      "at": [
+        12,
+        5
+      ],
+      "name": "Làng bờ bắc",
+      "loot": {
+        "weapon": "giao-sat"
+      }
     }
   ]
 }

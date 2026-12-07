@@ -35,6 +35,22 @@
       ]
     },
     {
+      "id": "p10-ch01-cho-trau",
+      "title": "Chợ trầu",
+      "setting": "Chợ trầu nhỏ phía nam ấp Tây Sơn. Mấy người buôn trầu bày hàng dưới gốc đa, giáo gậy giấu trong sọt.",
+      "lines": [
+        {
+          "speaker": "Người buôn trầu",
+          "text": "Anh Hai buôn trầu với chúng tôi bao năm. Nay anh Hai dựng cờ, anh em chợ này góp gạo và theo luôn."
+        },
+        {
+          "speaker": "Nguyễn Nhạc",
+          "text": "Có anh em cũ thì việc lớn mới thành.",
+          "note": "Chợ trầu và người buôn trầu là hư cấu của game; việc Nguyễn Nhạc buôn trầu là chuyện được truyền lại."
+        }
+      ]
+    },
+    {
       "id": "p10-ch01-post",
       "title": "Mở kho",
       "setting": "Kho thóc của đồn phủ mở toang, dân làng xếp hàng.",
@@ -99,6 +115,22 @@
       ]
     },
     {
+      "id": "p10-ch02-lang-tay",
+      "title": "Làng phía tây",
+      "setting": "Làng nhỏ phía tây bắc thành Quy Nhơn. Dân làng thức khuya, bó đuốc sẵn.",
+      "lines": [
+        {
+          "speaker": "Dân làng",
+          "text": "Lính tuần đi đâu, đứng đâu, làng này nhìn thấy hết từ chập tối. Chúng tôi cầm đuốc đi trước dẫn đường."
+        },
+        {
+          "speaker": "Nguyễn Lữ",
+          "text": "Che đuốc lại, chỉ soi đường cho ta, đừng để lính thành thấy.",
+          "note": "Làng phía tây và dân làng là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p10-ch02-post",
       "title": "Phủ Quy Nhơn",
       "setting": "Sáng ra, cờ đỏ cắm trên phủ đường.",
@@ -138,6 +170,22 @@
           "speaker": "Nguyễn Huệ",
           "text": "Thuyền chạy ra biển! Thủy binh chặn lại!",
           "note": "Nguyễn Phúc Ánh thoát ra đảo năm ấy theo ĐNTL; hai thuyền trong trận là **hư cấu**."
+        }
+      ]
+    },
+    {
+      "id": "p10-ch03-xom-bien",
+      "title": "Xóm biển",
+      "setting": "Xóm chài nhỏ phía đông bắc, sát cửa biển. Một chiếc thuyền đánh cá lớn kéo lên bãi.",
+      "lines": [
+        {
+          "speaker": "Dân chài",
+          "text": "Thuyền chúa Nguyễn muốn ra biển thì phải qua trước mũi xóm này. Chúng tôi đẩy thuyền ra chắn cho quân Tây Sơn."
+        },
+        {
+          "speaker": "Nguyễn Huệ",
+          "text": "Chắn được cửa biển là giặc không còn đường chạy.",
+          "note": "Xóm biển và chiếc thuyền là hư cấu của game."
         }
       ]
     },
@@ -182,6 +230,22 @@
           "speaker": "Nguyễn Huệ",
           "text": "Ra! Thuyền ra khỏi lau, chặn đầu chặn đuôi!",
           "note": "ĐNTL chép \"phục binh\"; hiệu trống là cách kể của game."
+        }
+      ]
+    },
+    {
+      "id": "p10-ch04-lang-rach",
+      "title": "Làng ven rạch",
+      "setting": "Làng nhỏ giữa hai rạch phía bắc sông Tiền. Dân làng kéo hai chiếc xuồng giấu dưới lá dừa nước.",
+      "lines": [
+        {
+          "speaker": "Dân làng",
+          "text": "Thuyền Xiêm cướp lúa cả vùng này. Hai chiếc xuồng của làng xin nấp trong rạch, chờ hiệu lệnh mà đánh."
+        },
+        {
+          "speaker": "Nguyễn Huệ",
+          "text": "Nấp kỹ vào. Chờ thuyền giặc đi qua hết rồi mới ra.",
+          "note": "Làng ven rạch và hai chiếc xuồng là hư cấu của game."
         }
       ]
     },
@@ -246,6 +310,22 @@
       ]
     },
     {
+      "id": "p10-ch05-lang-pha",
+      "title": "Làng ven phá",
+      "setting": "Làng chài ven phá phía đông nam Phú Xuân. Dân làng gánh gạo, cá khô ra bờ.",
+      "lines": [
+        {
+          "speaker": "Dân làng",
+          "text": "Quân Trịnh đóng ở đây mười năm, thu thuế nặng lắm. Quân Tây Sơn tới thì làng góp gạo."
+        },
+        {
+          "speaker": "Nguyễn Huệ",
+          "text": "Ăn no rồi đánh. Đánh xong thì bỏ thuế nặng cho làng.",
+          "note": "Làng ven phá là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p10-ch05-post",
       "title": "Đường ra Bắc",
       "setting": "Phú Xuân đã lấy được, các tướng bàn chuyện tiếp.",
@@ -306,6 +386,22 @@
       ]
     },
     {
+      "id": "p10-ch06-pho-phuong",
+      "title": "Phố phường",
+      "setting": "Một dãy phố giữa kinh thành. Thợ thủ công đóng cửa hàng, cầm đòn gánh, dao phay đứng chờ.",
+      "lines": [
+        {
+          "speaker": "Thợ phố",
+          "text": "Kiêu binh phá phố này mấy năm nay, cướp cả hàng của chúng tôi. Quân Tây Sơn phù Lê thì phố này theo."
+        },
+        {
+          "speaker": "Nguyễn Hữu Chỉnh",
+          "text": "Đi sau quân ta, chặn kiêu binh chạy vào phố.",
+          "note": "Dãy phố và thợ phố là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p10-ch06-post",
       "title": "Thăng Long",
       "setting": "Ngày 26 tháng 6 năm 1786, Nguyễn Huệ vào phủ chúa.",
@@ -359,6 +455,22 @@
       ]
     },
     {
+      "id": "p10-ch07-kho-luong",
+      "title": "Kho lương",
+      "setting": "Kho lương nhỏ của quân Tây Sơn ven sông phía đông. Một kỵ binh còn ở lại canh.",
+      "lines": [
+        {
+          "speaker": "Kỵ binh",
+          "text": "Tôi được lệnh giữ kho đến khi có người tới lấy. Gạo còn đủ cho quân đi đường, tôi xin theo về Tam Điệp."
+        },
+        {
+          "speaker": "Ngô Văn Sở",
+          "text": "Chở hết gạo đi, đừng để lại cho giặc một hạt.",
+          "note": "Kho lương và kỵ binh canh kho là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p10-ch07-post",
       "title": "Tam Điệp",
       "setting": "Quân đóng dọc núi Tam Điệp ra tới bờ biển.",
@@ -408,6 +520,22 @@
           "speaker": "Hám Hổ Hầu",
           "text": "Ba suất đinh lấy một. Bệ hạ cho tôi đi kén lính các làng.",
           "note": "HLNTC chép vua hỏi kế Nguyễn Thiếp (\"không quá mười ngày, giặc Thanh sẽ bị dẹp tan\"), sai Hám Hổ Hầu kén lính, được hơn 1 vạn, rồi cưỡi voi ra dụ quân sĩ."
+        }
+      ]
+    },
+    {
+      "id": "p10-ch08-lang-ven-song",
+      "title": "Làng ven sông",
+      "setting": "Làng nhỏ bờ nam con sông trên đường ra Bắc. Dân làng nấu cơm nắm, gói bánh cho quân đi đường.",
+      "lines": [
+        {
+          "speaker": "Dân làng",
+          "text": "Nghe vua Quang Trung ra Bắc đánh giặc Thanh, cả làng thức nấu cơm. Quân đi gấp thì mang theo mà ăn dọc đường."
+        },
+        {
+          "speaker": "Nguyễn Huệ",
+          "text": "Đa tạ bà con. Ra Giêng đánh xong, quân về sẽ trả ơn.",
+          "note": "Làng ven sông là hư cấu của game."
         }
       ]
     },
@@ -481,6 +609,22 @@
       ]
     },
     {
+      "id": "p10-ch09-lang-tet",
+      "title": "Làng ăn Tết",
+      "setting": "Làng nhỏ bờ nam sông Gián. Đêm mùng ba Tết, đèn lồng còn treo trước cửa từng nhà.",
+      "lines": [
+        {
+          "speaker": "Bô lão",
+          "text": "Quân Thanh đóng ở Hà Hồi, cả làng ăn Tết mà không dám đốt pháo. Quân nhà vua cần đèn thì cứ lấy."
+        },
+        {
+          "speaker": "Ngô Văn Sở",
+          "text": "Che đèn mà đi, đến sát đồn rồi mới thắp lên cho giặc biết bị vây.",
+          "note": "Làng ăn Tết là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p10-ch09-post",
       "title": "Lương thực trong đồn",
       "setting": "Sáng mồng 4, kho đồn Hà Hồi mở ra.",
@@ -537,6 +681,22 @@
       ]
     },
     {
+      "id": "p10-ch10-xom-rom",
+      "title": "Xóm bó rơm",
+      "setting": "Xóm nhỏ phía tây nam đồn Ngọc Hồi. Dân xóm nhúng rơm vào nước, bó quanh những tấm ván gỗ.",
+      "lines": [
+        {
+          "speaker": "Dân xóm",
+          "text": "Rơm ướt quấn ván thì tên đạn khó xuyên. Xóm còn mấy tấm, xin khiêng theo quân."
+        },
+        {
+          "speaker": "Phan Văn Lân",
+          "text": "Đi kề ván mà tiến. Tiền quân không lùi.",
+          "note": "Xóm bó rơm là hư cấu của game; đội khiêng ván rơm thì sách có chép."
+        }
+      ]
+    },
+    {
       "id": "p10-ch10-post",
       "title": "Quăng ván",
       "setting": "Đồn Ngọc Hồi vỡ, quân Thanh giày xéo nhau mà chạy.",
@@ -569,6 +729,22 @@
           "speaker": "Đô đốc Long",
           "text": "Tìm Sầm Nghi Đống!",
           "note": "HLNTC."
+        }
+      ]
+    },
+    {
+      "id": "p10-ch11-lang-bac",
+      "title": "Làng phía tây bắc",
+      "setting": "Làng nhỏ phía tây bắc trại Khương Thượng. Mấy trai làng trốn trong vườn chuối, tay cầm đòn tre.",
+      "lines": [
+        {
+          "speaker": "Trai làng",
+          "text": "Quân Thanh bắt chúng tôi gánh phu cho trại, đêm qua chúng tôi trốn được. Quân Tây Sơn đánh trại thì chúng tôi theo."
+        },
+        {
+          "speaker": "Đô đốc Long",
+          "text": "Theo sau voi mà vào. Sáng nay trại ấy phải vỡ.",
+          "note": "Làng phía tây bắc và trai làng là hư cấu của game."
         }
       ]
     },
@@ -621,6 +797,22 @@
           "speaker": "Phan Văn Lân",
           "text": "Cầu đứt rồi! Quân Thanh rơi xuống sông cả!",
           "note": "HLNTC chép Nghị ngựa không kịp đóng yên, người không kịp mặc giáp, chạy trước qua cầu phao; cầu đứt, xác người làm tắc sông Nhị."
+        }
+      ]
+    },
+    {
+      "id": "p10-ch12-lang-de",
+      "title": "Làng sau đê",
+      "setting": "Làng nhỏ sau đê phía đông nam Thăng Long. Dân làng đứng đầy mặt đê, mang bánh chưng còn sót từ Tết.",
+      "lines": [
+        {
+          "speaker": "Bô lão",
+          "text": "Giặc Thanh ở kinh thành mấy tháng, Tết này cả làng ăn không yên. Quân nhà vua về thì làng ra đón."
+        },
+        {
+          "speaker": "Ngô Văn Sở",
+          "text": "Bà con giữ lấy bánh mà ăn Tết lại. Trưa nay vua vào thành.",
+          "note": "Làng sau đê là hư cấu của game."
         }
       ]
     },

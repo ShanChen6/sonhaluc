@@ -8,93 +8,116 @@
   "seed": 10107,
   "map": {
     "legend": {
-      ".": "plain",
       "f": "forest",
+      "F": "fort",
       "h": "hill",
-      "K": "fort",
+      "M": "mountain",
+      ".": "plain",
+      "r": "river",
       "=": "road",
-      "v": "village",
-      "R": "river",
-      "M": "mountain"
+      "w": "shallow-water",
+      "v": "village"
     },
     "rows": [
-      "..f...KKKK....f...RR..",
-      ".....=KKKK=......f.RR.",
-      "..f..=....=..v.....RR.",
-      ".h...=.....=........RR",
-      "...f.=..f...=...f...RR",
-      ".v...=......=.......RR",
-      "....f=....v..=..h...RR",
-      "..h..=.........=....RR",
-      ".f...=..f.......=..fRR",
-      "...f.=....h......=..RR",
-      "MM.MM=MMM...MMMMMM=.RR",
-      "M...M=M.....M....M.=RR"
+      "..........FFFFF.............rrrr",
+      "..ff......FFFFF...ff........rrrr",
+      "..ff......FFFFF...ff........rrrr",
+      "............=...............rrrr",
+      ".......h....=...........ff..rrrr",
+      "..vv........=...........ff..rrrr",
+      "............=....v..........rrrr",
+      "....ff......=........h......rrrr",
+      "....ff..=============.......rrrr",
+      "........=...........=.vv....rrrr",
+      "...v....=......ff...=.....v.rrrr",
+      "........=......ff...=.......rrrr",
+      "........=...........=======.rrrr",
+      ".ff.....=.................=.rrrr",
+      ".ff.....=.v...........ff..=.rrrr",
+      ".ff.....=.......h.....ff..=.rrrr",
+      "........=...ff............=.rrrr",
+      ".....h..=...ff............=.rrrr",
+      "........=.........ff......===wrr",
+      "MMMMMMM...MMM.MMMMMMMMMMM.....MM",
+      "MMMMM.......M..MMMMMMMMMM.....MM",
+      "MMMMM.......M..MMMMMMMMMM.....MM"
     ]
   },
   "areas": {
     "tam-diep": {
       "rect": [
-        0,
-        10,
-        11,
-        11
+        5,
+        20,
+        14,
+        21
       ]
     },
     "tram": {
       "rect": [
-        18,
-        11,
-        19,
-        11
+        28,
+        20,
+        29,
+        21
       ]
     },
     "gac-hb-1": {
       "rect": [
         0,
         3,
-        3,
-        7
+        5,
+        9
       ]
     },
     "gac-hb-2": {
       "rect": [
-        8,
+        14,
         4,
-        12,
-        8
+        20,
+        9
       ]
     },
     "gac-hb-3": {
       "rect": [
-        11,
+        20,
         1,
-        15,
-        4
+        26,
+        6
       ]
     },
     "gac-hb-4": {
       "rect": [
         8,
-        8,
         12,
-        11
+        14,
+        17
       ]
     },
     "gac-hb-5": {
       "rect": [
         0,
-        8,
-        4,
-        11
+        10,
+        5,
+        16
       ]
     },
     "gac-hb-6": {
       "rect": [
-        14,
-        6,
-        19,
-        10
+        20,
+        12,
+        27,
+        17
+      ]
+    },
+    "kho-luong": {
+      "tiles": [
+        [
+          22,
+          9
+        ],
+        [
+          23,
+          9
+        ]
       ]
     }
   },
@@ -106,7 +129,7 @@
       "id": "ngo-van-so",
       "unitId": "ngo-van-so",
       "at": [
-        7,
+        12,
         1
       ]
     },
@@ -114,7 +137,7 @@
       "id": "ngo-thi-nham",
       "unitId": "ngo-thi-nham",
       "at": [
-        8,
+        13,
         1
       ]
     },
@@ -122,7 +145,7 @@
       "id": "phan-van-lan",
       "unitId": "phan-van-lan",
       "at": [
-        6,
+        11,
         1
       ]
     },
@@ -130,7 +153,7 @@
       "id": "nguyen-van-tuyet",
       "unitId": "nguyen-van-tuyet",
       "at": [
-        9,
+        14,
         1
       ]
     },
@@ -138,7 +161,7 @@
       "id": "bb-1",
       "unitId": "bo-binh-tay-son",
       "at": [
-        5,
+        10,
         2
       ]
     },
@@ -146,7 +169,7 @@
       "id": "bb-2",
       "unitId": "bo-binh-tay-son",
       "at": [
-        7,
+        12,
         2
       ]
     },
@@ -154,7 +177,7 @@
       "id": "bb-3",
       "unitId": "bo-binh-tay-son",
       "at": [
-        8,
+        13,
         2
       ]
     },
@@ -162,7 +185,7 @@
       "id": "sung-1",
       "unitId": "sung-tay-son",
       "at": [
-        6,
+        11,
         0
       ]
     },
@@ -170,7 +193,7 @@
       "id": "sung-2",
       "unitId": "sung-tay-son",
       "at": [
-        9,
+        14,
         0
       ]
     },
@@ -178,7 +201,7 @@
       "id": "ky-1",
       "unitId": "ky-binh-tay-son",
       "at": [
-        11,
+        15,
         2
       ]
     },
@@ -186,7 +209,7 @@
       "id": "thuy-1",
       "unitId": "thuy-binh-tay-son",
       "at": [
-        19,
+        29,
         1
       ]
     },
@@ -194,8 +217,8 @@
       "id": "thuy-2",
       "unitId": "thuy-binh-tay-son",
       "at": [
-        20,
-        2
+        30,
+        3
       ]
     }
   ],
@@ -204,8 +227,8 @@
       "id": "hb-1",
       "unitId": "huong-binh-le",
       "at": [
-        1,
-        5
+        3,
+        6
       ],
       "behavior": "guard-area",
       "guardArea": "gac-hb-1",
@@ -215,8 +238,8 @@
       "id": "hb-2",
       "unitId": "huong-binh-le",
       "at": [
-        10,
-        6
+        17,
+        7
       ],
       "behavior": "guard-area",
       "guardArea": "gac-hb-2",
@@ -226,8 +249,8 @@
       "id": "hb-3",
       "unitId": "huong-binh-le",
       "at": [
-        13,
-        2
+        23,
+        3
       ],
       "behavior": "guard-area",
       "guardArea": "gac-hb-3",
@@ -238,7 +261,7 @@
       "unitId": "huong-binh-le",
       "at": [
         10,
-        10
+        15
       ],
       "behavior": "guard-area",
       "guardArea": "gac-hb-4",
@@ -248,8 +271,8 @@
       "id": "hb-5",
       "unitId": "huong-binh-le",
       "at": [
-        2,
-        10
+        3,
+        12
       ],
       "behavior": "guard-area",
       "guardArea": "gac-hb-5",
@@ -259,8 +282,8 @@
       "id": "hb-6",
       "unitId": "huong-binh-le",
       "at": [
-        16,
-        8
+        24,
+        15
       ],
       "behavior": "guard-area",
       "guardArea": "gac-hb-6",
@@ -285,7 +308,7 @@
           "id": "tq-2",
           "unitId": "ky-thanh",
           "at": [
-            3,
+            5,
             0
           ],
           "behavior": "charge",
@@ -295,7 +318,7 @@
           "id": "tq-3",
           "unitId": "ky-thanh",
           "at": [
-            14,
+            20,
             0
           ],
           "behavior": "charge",
@@ -310,7 +333,7 @@
           "id": "tq-4",
           "unitId": "linh-thanh",
           "at": [
-            12,
+            16,
             0
           ],
           "behavior": "charge",
@@ -320,7 +343,7 @@
           "id": "tq-5",
           "unitId": "ky-thanh",
           "at": [
-            16,
+            24,
             0
           ],
           "behavior": "charge",
@@ -352,9 +375,78 @@
           "id": "p10-ch07-tin"
         }
       ]
+    },
+    {
+      "id": "kho-luong",
+      "trigger": {
+        "reached": "kho-luong"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p10-ch07-kho-luong"
+        },
+        {
+          "type": "supply",
+          "value": 8
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "kl-1",
+              "unitId": "ky-binh-tay-son",
+              "at": [
+                22,
+                10
+              ],
+              "auto": true,
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong hang",
+      "at": [
+        14,
+        21
+      ],
+      "loot": {
+        "promo": "thien-menh-an"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương ở kho lương",
+      "at": [
+        23,
+        9
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương trong rừng",
+      "at": [
+        2,
+        1
+      ],
+      "loot": {
+        "weapon": "giao-ky"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -435,7 +527,8 @@
   },
   "hints": [
     "Từ Thăng Long (phía bắc) lui về núi Tam Điệp (mép nam). Hương binh nhà Lê giữ các làng dọc đường, kỵ binh Thanh đuổi từ lượt 2.",
-    "Nguyễn Văn Tuyết phải tới trạm ở góc đông nam để chạy giấy về Phú Xuân. Ngô Thì Nhậm gục là thua."
+    "Nguyễn Văn Tuyết phải tới trạm ở góc đông nam để chạy giấy về Phú Xuân. Ngô Thì Nhậm gục là thua.",
+    "Kho lương phía đông còn một kỵ binh canh: tới đó lấy được lương và có thêm kỵ binh đi cùng."
   ],
   "rewards": {
     "materials": 3
@@ -451,5 +544,29 @@
   "dialogues": {
     "pre": "p10-ch07-pre",
     "post": "p10-ch07-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "lang-a",
+      "at": [
+        17,
+        6
+      ],
+      "name": "Làng ven đường",
+      "loot": {
+        "item": "luong-kho"
+      }
+    },
+    {
+      "id": "lang-b",
+      "at": [
+        10,
+        14
+      ],
+      "name": "Làng giữa đường",
+      "loot": {
+        "weapon": "kiem-sat"
+      }
+    }
+  ]
 }

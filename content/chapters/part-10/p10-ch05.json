@@ -8,32 +8,45 @@
   "seed": 10105,
   "map": {
     "legend": {
-      ".": "plain",
+      "W": "citadel-wall",
+      "B": "ferry",
       "f": "forest",
+      "F": "fort",
+      "g": "gate",
       "h": "hill",
-      "C": "citadel-wall",
-      "P": "palace",
-      "K": "fort",
-      "G": "gate",
-      "=": "road",
       "m": "mudflat",
-      "R": "river",
-      "F": "ferry",
-      "v": "village",
-      "w": "shallow-water"
+      "P": "palace",
+      ".": "plain",
+      "R": "rampart",
+      "r": "river",
+      "=": "road",
+      "w": "shallow-water",
+      "L": "smithy",
+      "v": "village"
     },
     "rows": [
-      "CCCCCC..f....h....f.ww",
-      "CPPKKC.....f.......www",
-      "CPPKKC..f.....v....www",
-      "CKKKKG==......f.....ww",
-      "CCCCCCmmmmm.......f.ww",
-      "RRRRRRRRRRRRFRRRRRRRRw",
-      "......mmmm.......f..ww",
-      ".f..h......f..v.....ww",
-      "...f....f.......f..www",
-      ".h....f.....h.......ww",
-      "f...f.....f.....f...ww"
+      "WWWWWWWWW.ff...........h.....www",
+      "WPPPFFFFW.ff.RRRRR..ff.......www",
+      "WPPPFFFFW....RFFFR..ff.......www",
+      "WPPPFFFFW....RRgRR...........www",
+      "WFFFFFFFg=========...........www",
+      "WFFFFFFFW................ff..www",
+      "WFFFFFFFW.............v..ff..www",
+      "WWWWWWWWW....................www",
+      ".........mmmmmmm.............www",
+      "rrrrrrrrrrrrrrrrrrBrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrBrrrrrrrrrrrrr",
+      ".........mmmmm...............www",
+      ".............................www",
+      ".......h.....v...........ff..www",
+      "...ff...........h........ff..www",
+      "...ff.....ff.................www",
+      "..........ff.................www",
+      "...................fff.......www",
+      "...................fff.......www",
+      "fff.....L...............vv.h.www",
+      "fff..........................www",
+      "fff..........................www"
     ]
   },
   "areas": {
@@ -41,52 +54,64 @@
       "rect": [
         1,
         1,
-        4,
-        3
+        7,
+        6
       ]
     },
     "bai": {
       "rect": [
-        6,
-        4,
-        10,
-        4
+        9,
+        8,
+        15,
+        8
       ]
     },
     "gac-dt-1": {
       "rect": [
-        7,
+        11,
         0,
-        12,
-        3
+        19,
+        5
       ]
     },
     "gac-dt-2": {
       "rect": [
-        8,
+        12,
         0,
-        13,
-        3
+        20,
+        6
       ]
     },
     "gac-nam-2": {
       "rect": [
-        5,
-        6,
+        7,
         11,
-        9
+        14,
+        16
       ]
     },
     "gac-nam-3": {
       "rect": [
-        3,
-        6,
+        2,
+        11,
         9,
-        10
+        17
+      ]
+    },
+    "lang-pha": {
+      "tiles": [
+        [
+          24,
+          19
+        ],
+        [
+          25,
+          19
+        ]
       ]
     }
   },
-  "turnLimit": 12,
+  "turnLimit": 14,
   "startingSupply": 55,
   "startingMorale": 60,
   "player": [
@@ -94,16 +119,16 @@
       "id": "nguyen-hue",
       "unitId": "nguyen-hue",
       "at": [
-        17,
-        8
+        24,
+        15
       ]
     },
     {
       "id": "nguyen-lu",
       "unitId": "nguyen-lu",
       "at": [
-        19,
-        5
+        25,
+        10
       ],
       "moveType": "boat-light",
       "weaponId": "thuyen-chi-huy"
@@ -112,80 +137,80 @@
       "id": "nguyen-huu-chinh",
       "unitId": "nguyen-huu-chinh",
       "at": [
-        16,
-        2
+        24,
+        4
       ]
     },
     {
       "id": "vo-van-nham",
       "unitId": "vo-van-nham",
       "at": [
-        17,
-        1
+        25,
+        3
       ]
     },
     {
       "id": "thuy-1",
       "unitId": "thuy-binh-tay-son",
       "at": [
-        18,
-        5
+        26,
+        9
       ]
     },
     {
       "id": "thuy-2",
       "unitId": "thuy-binh-tay-son",
       "at": [
-        20,
-        5
+        27,
+        10
       ]
     },
     {
       "id": "thuy-3",
       "unitId": "thuy-binh-tay-son",
       "at": [
-        21,
-        6
+        28,
+        9
       ]
     },
     {
       "id": "bb-1",
       "unitId": "bo-binh-tay-son",
       "at": [
-        18,
-        2
+        25,
+        4
       ]
     },
     {
       "id": "bb-2",
       "unitId": "bo-binh-tay-son",
       "at": [
-        15,
-        1
+        23,
+        3
       ]
     },
     {
       "id": "bb-3",
       "unitId": "bo-binh-tay-son",
       "at": [
-        18,
-        7
+        25,
+        16
       ]
     },
     {
       "id": "sung-1",
       "unitId": "sung-tay-son",
       "at": [
-        16,
-        9
+        23,
+        16
       ]
     },
     {
       "id": "hh-1",
       "unitId": "hoa-ho-tay-son",
       "at": [
-        15,
-        7
+        23,
+        14
       ]
     }
   ],
@@ -194,8 +219,8 @@
       "id": "hoang-dinh-the",
       "unitId": "hoang-dinh-the",
       "at": [
-        10,
-        1
+        15,
+        2
       ],
       "behavior": "hold",
       "isBoss": true,
@@ -205,7 +230,7 @@
       "id": "dt-1",
       "unitId": "linh-trinh",
       "at": [
-        9,
+        14,
         2
       ],
       "behavior": "guard-area",
@@ -216,7 +241,7 @@
       "id": "dt-2",
       "unitId": "linh-trinh",
       "at": [
-        11,
+        16,
         2
       ],
       "behavior": "guard-area",
@@ -227,8 +252,8 @@
       "id": "dt-3",
       "unitId": "sung-trinh",
       "at": [
-        10,
-        3
+        15,
+        4
       ],
       "behavior": "hold",
       "tag": "trinh"
@@ -237,8 +262,8 @@
       "id": "pham-ngo-cau",
       "unitId": "pham-ngo-cau",
       "at": [
-        1,
-        1
+        2,
+        2
       ],
       "behavior": "hold",
       "tag": "cau"
@@ -247,8 +272,8 @@
       "id": "tc-1",
       "unitId": "linh-trinh",
       "at": [
-        3,
-        1
+        5,
+        2
       ],
       "behavior": "hold",
       "tag": "cau"
@@ -257,8 +282,8 @@
       "id": "tc-2",
       "unitId": "linh-trinh",
       "at": [
-        4,
-        2
+        6,
+        4
       ],
       "behavior": "hold",
       "tag": "cau"
@@ -267,8 +292,8 @@
       "id": "tc-3",
       "unitId": "linh-trinh",
       "at": [
-        3,
-        3
+        5,
+        5
       ],
       "behavior": "hold",
       "tag": "cau"
@@ -277,8 +302,8 @@
       "id": "tc-4",
       "unitId": "sung-trinh",
       "at": [
-        4,
-        1
+        7,
+        2
       ],
       "behavior": "hold",
       "tag": "cau"
@@ -287,8 +312,8 @@
       "id": "voi-1",
       "unitId": "voi-trinh",
       "at": [
-        7,
-        3
+        10,
+        6
       ],
       "behavior": "hold",
       "tag": "trinh"
@@ -297,8 +322,8 @@
       "id": "tt-1",
       "unitId": "thuyen-trinh",
       "at": [
-        8,
-        5
+        10,
+        9
       ],
       "behavior": "charge",
       "tag": "trinh"
@@ -307,8 +332,8 @@
       "id": "tt-2",
       "unitId": "thuyen-trinh",
       "at": [
-        10,
-        5
+        14,
+        10
       ],
       "behavior": "charge",
       "tag": "trinh"
@@ -317,8 +342,8 @@
       "id": "tt-3",
       "unitId": "thuyen-trinh",
       "at": [
-        14,
-        5
+        20,
+        9
       ],
       "behavior": "charge",
       "tag": "trinh"
@@ -327,8 +352,8 @@
       "id": "nam-1",
       "unitId": "ky-trinh",
       "at": [
-        12,
-        7
+        16,
+        12
       ],
       "behavior": "charge",
       "tag": "trinh"
@@ -337,8 +362,8 @@
       "id": "nam-2",
       "unitId": "linh-trinh",
       "at": [
-        8,
-        7
+        11,
+        13
       ],
       "behavior": "guard-area",
       "guardArea": "gac-nam-2",
@@ -349,7 +374,7 @@
       "unitId": "linh-trinh",
       "at": [
         6,
-        8
+        15
       ],
       "behavior": "guard-area",
       "guardArea": "gac-nam-3",
@@ -365,7 +390,7 @@
           "unitId": "linh-trinh",
           "at": [
             0,
-            7
+            12
           ],
           "behavior": "charge",
           "tag": "trinh"
@@ -375,7 +400,7 @@
           "unitId": "ky-trinh",
           "at": [
             0,
-            9
+            16
           ],
           "behavior": "charge",
           "tag": "trinh"
@@ -429,9 +454,67 @@
           "add": 1
         }
       ]
+    },
+    {
+      "id": "lang-pha",
+      "trigger": {
+        "reached": "lang-pha"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p10-ch05-lang-pha"
+        },
+        {
+          "type": "supply",
+          "value": 8
+        },
+        {
+          "type": "morale",
+          "faction": "player",
+          "value": 5
+        }
+      ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong đồn bắc",
+      "at": [
+        14,
+        2
+      ],
+      "loot": {
+        "promo": "an-trien"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương làng ven phá",
+      "at": [
+        25,
+        19
+      ],
+      "loot": {
+        "weapon": "giao-ky"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương trong thành",
+      "at": [
+        1,
+        1
+      ],
+      "loot": {
+        "item": "ruou-khao-quan"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -453,10 +536,10 @@
     "secondary": [
       {
         "id": "nhanh",
-        "text": "Hạ thành Phú Xuân trong 8 lượt",
+        "text": "Hạ thành Phú Xuân trong 10 lượt",
         "condition": {
           "type": "turns-at-most",
-          "value": 8
+          "value": 10
         },
         "reward": {
           "materials": 2
@@ -498,7 +581,7 @@
     "mastery": [
       {
         "id": "ven-toan",
-        "text": "Không ai gục, xong trong 10 lượt",
+        "text": "Không ai gục, xong trong 12 lượt",
         "condition": {
           "type": "all",
           "of": [
@@ -507,7 +590,7 @@
             },
             {
               "type": "turns-at-most",
-              "value": 10
+              "value": 12
             }
           ]
         },
@@ -521,7 +604,8 @@
   },
   "hints": [
     "Thành Phú Xuân ở phía tây, cổng mở ra đường. Hoàng Đình Thể giữ đồn phía bắc: hạ ông thì Phạm Ngô Cầu ra hàng.",
-    "Lượt 3 nước lên, bãi bồi trước thành thành nước nông, thuyền áp sát được. Nguyễn Huệ gục là thua."
+    "Lượt 3 nước lên, bãi bồi trước thành thành nước nông, thuyền áp sát được. Nguyễn Huệ gục là thua.",
+    "Làng ven phá phía đông nam góp gạo cho quân Tây Sơn: tới đó được thêm lương và Sĩ khí."
   ],
   "rewards": {
     "materials": 3
@@ -537,5 +621,29 @@
   "dialogues": {
     "pre": "p10-ch05-pre",
     "post": "p10-ch05-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        8,
+        19
+      ],
+      "name": "Lò rèn bờ nam",
+      "loot": {
+        "weapon": "dao-phu"
+      }
+    },
+    {
+      "id": "lang-b",
+      "at": [
+        22,
+        6
+      ],
+      "name": "Làng bờ bắc",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
 }

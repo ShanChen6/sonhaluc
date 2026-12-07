@@ -8,77 +8,102 @@
   "seed": 10102,
   "map": {
     "legend": {
-      ".": "plain",
+      "W": "citadel-wall",
       "f": "forest",
+      "F": "fort",
+      "g": "gate",
+      "G": "gate-closed",
       "h": "hill",
+      "P": "palace",
+      ".": "plain",
       "=": "road",
-      "C": "citadel-wall",
-      "g": "gate-closed",
-      "G": "gate",
-      "K": "fort",
-      "P": "palace"
+      "L": "smithy",
+      "v": "village"
     },
     "rows": [
-      "ff...h......CCCCCCCCCC",
-      "f..f....f...C..K...K.C",
-      "...f..h.....C........C",
-      ".h....f.....C...PPP..C",
-      "..f.....f...C...PPP..C",
-      "....=====..=g.......=G",
-      ".f......f...C........C",
-      "..h..f......C..K...K.C",
-      "f.....f..h..C........C",
-      "..f......f..C........C",
-      "ff...h......CCCCCCCCCC"
+      "fff.............................",
+      "fff....h..ff....................",
+      "..........ff....................",
+      "................WWWWWWWWWWWWWWWW",
+      "..vv.ff.........W..............W",
+      ".....ff.........W..F........F..W",
+      "............f...W..............W",
+      "............f...W..............W",
+      "..h.............W.....PPPP.....W",
+      "................W.....PPPP.....W",
+      "================G==============g",
+      "................W..............W",
+      "................W..............W",
+      "........h.......W...vv.....v...W",
+      "...ff...........W..............W",
+      "...ff........h..W..............W",
+      ".........ff.....W..F........F..W",
+      ".........ff.....W..............W",
+      "................WWWWWWWWWWWWWWWW",
+      "ffff.........fff................",
+      "ffff..L......fff................",
+      "ffff.........fff................"
     ]
   },
   "areas": {
     "chot": {
       "rect": [
-        13,
-        4,
-        13,
-        6
+        17,
+        9,
+        17,
+        11
       ]
     },
     "cong": {
       "rect": [
-        12,
-        5,
-        12,
-        5
+        16,
+        10,
+        16,
+        10
       ]
     },
     "phu": {
       "rect": [
-        16,
-        3,
-        18,
-        4
+        22,
+        8,
+        25,
+        10
       ]
     },
     "dong": {
       "rect": [
-        21,
-        5,
-        21,
-        5
+        31,
+        10,
+        31,
+        10
       ]
     },
     "gac-tuan-1": {
       "rect": [
-        7,
-        1,
-        11,
-        4
+        9,
+        5,
+        15,
+        9
       ]
     },
     "gac-tuan-2": {
       "rect": [
-        7,
-        6,
+        9,
         11,
-        9
+        15,
+        15
+      ]
+    },
+    "lang-tay": {
+      "tiles": [
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ]
       ]
     }
   },
@@ -90,64 +115,64 @@
       "id": "nguyen-hue",
       "unitId": "nguyen-hue",
       "at": [
-        5,
-        5
+        4,
+        10
       ]
     },
     {
       "id": "nguyen-lu",
       "unitId": "nguyen-lu",
       "at": [
-        5,
-        4
+        4,
+        9
       ]
     },
     {
       "id": "nguyen-nhac",
       "unitId": "nguyen-nhac",
       "at": [
-        18,
-        7
+        24,
+        15
       ]
     },
     {
       "id": "nq-1",
       "unitId": "nghia-quan-tay-son",
       "at": [
-        4,
-        6
+        3,
+        11
       ]
     },
     {
       "id": "nq-2",
       "unitId": "nghia-quan-tay-son",
       "at": [
-        6,
-        6
+        5,
+        11
       ]
     },
     {
       "id": "nq-3",
       "unitId": "nghia-quan-tay-son",
       "at": [
-        3,
-        4
+        2,
+        9
       ]
     },
     {
       "id": "nq-4",
       "unitId": "nghia-quan-tay-son",
       "at": [
-        6,
-        4
+        5,
+        9
       ]
     },
     {
       "id": "bb-1",
       "unitId": "bo-binh-tay-son",
       "at": [
-        3,
-        6
+        2,
+        11
       ]
     }
   ],
@@ -156,8 +181,8 @@
       "id": "nguyen-khac-tuyen",
       "unitId": "nguyen-khac-tuyen",
       "at": [
-        17,
-        3
+        24,
+        9
       ],
       "behavior": "hold",
       "isBoss": true,
@@ -167,8 +192,8 @@
       "id": "ve-1",
       "unitId": "linh-phu-nguyen",
       "at": [
-        16,
-        4
+        23,
+        8
       ],
       "behavior": "hold",
       "tag": "phu"
@@ -177,8 +202,8 @@
       "id": "ve-2",
       "unitId": "linh-phu-nguyen",
       "at": [
-        18,
-        4
+        25,
+        8
       ],
       "behavior": "hold",
       "tag": "phu"
@@ -187,8 +212,8 @@
       "id": "gac-1",
       "unitId": "linh-phu-nguyen",
       "at": [
-        15,
-        3
+        20,
+        8
       ],
       "behavior": "hold",
       "tag": "phu"
@@ -197,8 +222,8 @@
       "id": "gac-2",
       "unitId": "linh-phu-nguyen",
       "at": [
-        15,
-        7
+        20,
+        12
       ],
       "behavior": "hold",
       "tag": "phu"
@@ -207,8 +232,8 @@
       "id": "gac-3",
       "unitId": "linh-phu-nguyen",
       "at": [
-        16,
-        5
+        22,
+        11
       ],
       "behavior": "hold",
       "tag": "phu"
@@ -217,8 +242,8 @@
       "id": "cung-1",
       "unitId": "cung-phu-nguyen",
       "at": [
-        15,
-        1
+        19,
+        5
       ],
       "behavior": "hold",
       "tag": "phu"
@@ -227,8 +252,8 @@
       "id": "cung-2",
       "unitId": "cung-phu-nguyen",
       "at": [
-        19,
-        1
+        28,
+        5
       ],
       "behavior": "hold",
       "tag": "phu"
@@ -237,8 +262,8 @@
       "id": "tuan-1",
       "unitId": "linh-phu-nguyen",
       "at": [
-        9,
-        2
+        12,
+        7
       ],
       "behavior": "guard-area",
       "guardArea": "gac-tuan-1",
@@ -248,8 +273,8 @@
       "id": "tuan-2",
       "unitId": "linh-phu-nguyen",
       "at": [
-        9,
-        8
+        12,
+        13
       ],
       "behavior": "guard-area",
       "guardArea": "gac-tuan-2",
@@ -307,10 +332,63 @@
           "goalArea": "dong"
         }
       ]
+    },
+    {
+      "id": "lang-tay",
+      "trigger": {
+        "reached": "lang-tay"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p10-ch02-lang-tay"
+        },
+        {
+          "type": "set-vision",
+          "value": 6
+        }
+      ]
     }
   ],
   "vision": 4,
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong phủ",
+      "at": [
+        25,
+        10
+      ],
+      "loot": {
+        "promo": "chien-ma-lenh"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương làng phía tây",
+      "at": [
+        3,
+        4
+      ],
+      "loot": {
+        "weapon": "giao-ky"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương trong rừng",
+      "at": [
+        0,
+        21
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -377,7 +455,8 @@
   },
   "hints": [
     "Nguyễn Nhạc ở trong thành (truyền thuyết kế cũi tù). Đưa ông tới cửa tây (cột ngay trong cổng) mà không đi sát lính gác: tới nơi thì cổng mở.",
-    "Cổng mở thì Nguyễn Khắc Tuyên bỏ chạy ra cổng đông. Nguyễn Huệ hoặc Nguyễn Nhạc gục là thua."
+    "Cổng mở thì Nguyễn Khắc Tuyên bỏ chạy ra cổng đông. Nguyễn Huệ hoặc Nguyễn Nhạc gục là thua.",
+    "Làng phía tây bắc có người đốt đuốc dẫn đường: tới đó thì nhìn xa hơn trong đêm."
   ],
   "rewards": {
     "materials": 2
@@ -392,5 +471,29 @@
   "dialogues": {
     "pre": "p10-ch02-pre",
     "post": "p10-ch02-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        6,
+        20
+      ],
+      "name": "Lò rèn ngoài thành",
+      "loot": {
+        "weapon": "kiem-sat"
+      }
+    },
+    {
+      "id": "nha-t",
+      "at": [
+        27,
+        13
+      ],
+      "name": "Nhà trong thành",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
 }
