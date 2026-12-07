@@ -9,47 +9,85 @@
   "map": {
     "legend": {
       "f": "forest",
+      "F": "fort",
       "h": "hill",
       ".": "plain",
+      "r": "river",
       "=": "road",
-      "R": "river",
-      "k": "fort"
+      "L": "smithy",
+      "v": "village"
     },
     "rows": [
-      "ff...hh....==....hh.ff",
-      "f.....f....==.....f..f",
-      "..===========.........",
-      "RRRRRRRRRRRRRRRRRRRRRR",
-      "RRRRRRRRRRRRRRRRRRRRRR",
-      "......................",
-      "...k......k......k....",
-      "..f.......=.......f...",
-      "f...h.....=.....h....f",
-      "ff........=.........ff"
+      "ffff....=...fff........=...ffff.",
+      "ffff....=...fff..hh....=...ffff.",
+      "........=..............=........",
+      "================================",
+      "........=..............=........",
+      "........=..............=........",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "................................",
+      ".....F....................F.....",
+      "...............F................",
+      "...==========================...",
+      "...............=................",
+      "......hh.......=........hh......",
+      ".fff......fff..=...fff......fff.",
+      ".fff......fff..=...fff......fff.",
+      ".fff......fff..=...fff......fff.",
+      "...............=................",
+      ".....v.........vv........L......",
+      "...............=................"
     ]
   },
   "areas": {
     "cau-1": {
       "tiles": [
         [
-          6,
-          3
+          8,
+          6
         ],
         [
-          6,
-          4
+          8,
+          7
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          9
         ]
       ]
     },
     "cau-2": {
       "tiles": [
         [
-          14,
-          3
+          23,
+          6
         ],
         [
-          14,
-          4
+          23,
+          7
+        ],
+        [
+          23,
+          8
+        ],
+        [
+          23,
+          9
+        ]
+      ]
+    },
+    "lang-sau": {
+      "tiles": [
+        [
+          16,
+          20
         ]
       ]
     }
@@ -62,16 +100,16 @@
       "id": "ly-thuong-kiet",
       "unitId": "ly-thuong-kiet",
       "at": [
-        10,
-        8
+        15,
+        14
       ]
     },
     {
       "id": "tong-dan",
       "unitId": "tong-dan",
       "at": [
-        9,
-        7
+        14,
+        13
       ]
     },
     {
@@ -79,63 +117,63 @@
       "unitId": "ly-ke-nguyen",
       "at": [
         0,
-        4
+        8
       ]
     },
     {
       "id": "thuy-1",
       "unitId": "thuy-quan-p5",
       "at": [
-        21,
-        3
+        31,
+        7
       ]
     },
     {
       "id": "cq-1",
       "unitId": "cam-quan-ly",
       "at": [
-        3,
-        7
+        6,
+        12
       ]
     },
     {
       "id": "cq-2",
       "unitId": "cam-quan-ly",
       "at": [
-        17,
-        7
+        25,
+        12
       ]
     },
     {
       "id": "cung-1",
       "unitId": "cung-thu-ly",
       "at": [
-        11,
-        7
+        16,
+        13
       ]
     },
     {
       "id": "cung-2",
       "unitId": "cung-thu-ly",
       "at": [
-        5,
-        8
+        7,
+        12
       ]
     },
     {
       "id": "ky-1",
       "unitId": "ky-binh-ly",
       "at": [
-        12,
-        8
+        17,
+        14
       ]
     },
     {
       "id": "luy-1",
       "unitId": "chien-luy",
       "at": [
-        3,
-        6
+        5,
+        11
       ],
       "tag": "luy"
     },
@@ -143,8 +181,8 @@
       "id": "luy-2",
       "unitId": "chien-luy",
       "at": [
-        10,
-        6
+        15,
+        12
       ],
       "tag": "luy"
     },
@@ -152,8 +190,8 @@
       "id": "luy-3",
       "unitId": "chien-luy",
       "at": [
-        17,
-        6
+        26,
+        11
       ],
       "tag": "luy"
     }
@@ -163,8 +201,8 @@
       "id": "bb-1",
       "unitId": "cung-tong-p5",
       "at": [
-        4,
-        1
+        5,
+        2
       ],
       "behavior": "in-range"
     },
@@ -172,8 +210,8 @@
       "id": "bb-2",
       "unitId": "cung-tong-p5",
       "at": [
-        16,
-        1
+        26,
+        2
       ],
       "behavior": "in-range"
     },
@@ -181,8 +219,8 @@
       "id": "bb-3",
       "unitId": "linh-tong",
       "at": [
-        8,
-        1
+        11,
+        4
       ],
       "behavior": "hold"
     },
@@ -190,10 +228,19 @@
       "id": "bb-4",
       "unitId": "linh-tong",
       "at": [
-        13,
-        1
+        20,
+        4
       ],
       "behavior": "hold"
+    },
+    {
+      "id": "bb-5",
+      "unitId": "cung-tong-p5",
+      "at": [
+        15,
+        4
+      ],
+      "behavior": "in-range"
     }
   ],
   "reinforcements": [
@@ -205,7 +252,7 @@
           "unitId": "thuyen-tong",
           "at": [
             0,
-            3
+            6
           ],
           "behavior": "charge"
         },
@@ -213,8 +260,8 @@
           "id": "be-2",
           "unitId": "thuyen-tong",
           "at": [
-            21,
-            4
+            31,
+            9
           ],
           "behavior": "charge"
         },
@@ -222,8 +269,8 @@
           "id": "be-3",
           "unitId": "thuyen-tong",
           "at": [
-            10,
-            3
+            15,
+            7
           ],
           "behavior": "charge"
         }
@@ -255,16 +302,16 @@
               "id": "neo-1",
               "unitId": "day-neo",
               "at": [
-                7,
-                5
+                8,
+                10
               ]
             },
             {
               "id": "mieu-ly",
               "unitId": "mieu-ly",
               "at": [
-                6,
-                2
+                8,
+                4
               ],
               "behavior": "charge",
               "onZeroHp": "retreat"
@@ -273,8 +320,8 @@
               "id": "c1-0",
               "unitId": "linh-tong",
               "at": [
-                5,
-                2
+                7,
+                4
               ],
               "behavior": "charge"
             },
@@ -282,8 +329,8 @@
               "id": "c1-1",
               "unitId": "linh-tong",
               "at": [
-                7,
-                2
+                9,
+                4
               ],
               "behavior": "charge"
             },
@@ -291,8 +338,8 @@
               "id": "c1-2",
               "unitId": "linh-tong",
               "at": [
-                6,
-                1
+                8,
+                3
               ],
               "behavior": "charge"
             },
@@ -300,8 +347,8 @@
               "id": "c1-3",
               "unitId": "linh-tong",
               "at": [
-                4,
-                1
+                7,
+                3
               ],
               "behavior": "charge"
             }
@@ -333,16 +380,16 @@
               "id": "neo-2",
               "unitId": "day-neo",
               "at": [
-                15,
-                5
+                23,
+                10
               ]
             },
             {
               "id": "vuong-tien",
               "unitId": "vuong-tien",
               "at": [
-                14,
-                2
+                23,
+                4
               ],
               "behavior": "charge",
               "onZeroHp": "retreat"
@@ -351,8 +398,8 @@
               "id": "c2-0",
               "unitId": "linh-tong",
               "at": [
-                13,
-                2
+                22,
+                4
               ],
               "behavior": "charge"
             },
@@ -360,8 +407,8 @@
               "id": "c2-1",
               "unitId": "linh-tong",
               "at": [
-                15,
-                2
+                24,
+                4
               ],
               "behavior": "charge"
             },
@@ -369,8 +416,8 @@
               "id": "c2-2",
               "unitId": "linh-tong",
               "at": [
-                14,
-                1
+                23,
+                3
               ],
               "behavior": "charge"
             }
@@ -461,9 +508,55 @@
           "add": 1
         }
       ]
+    },
+    {
+      "id": "lang-sau",
+      "trigger": {
+        "reached": "lang-sau"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p5-ch09-lang-sau"
+        },
+        {
+          "type": "supply",
+          "value": 10
+        },
+        {
+          "type": "morale",
+          "faction": "player",
+          "value": 5
+        }
+      ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong rừng",
+      "at": [
+        30,
+        18
+      ],
+      "loot": {
+        "promo": "chien-ma-lenh"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương bỏ lại",
+      "at": [
+        1,
+        18
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -538,7 +631,8 @@
   },
   "hints": [
     "Lượt 3 quân Tống bắc cầu phao ở bến tây, lượt 7 ở bến đông. Hạ \"dây néo\" ở đầu cầu bờ nam thì cầu trôi, lính trên cầu rơi xuống sông.",
-    "Mất một chiến lũy là thua. Lượt 10 quân Tống vượt sông bằng bè."
+    "Mất một chiến lũy là thua. Lượt 10 quân Tống vượt sông bằng bè.",
+    "Làng hậu tuyến phía nam góp lương, cổ vũ quân giữ lũy."
   ],
   "rewards": {
     "materials": 2
@@ -552,5 +646,29 @@
   "dialogues": {
     "pre": "p5-ch09-pre",
     "post": "p5-ch09-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        25,
+        20
+      ],
+      "name": "Lò rèn hậu tuyến",
+      "loot": {
+        "weapon": "giao-ky"
+      }
+    },
+    {
+      "id": "lang-sau",
+      "at": [
+        16,
+        20
+      ],
+      "name": "Làng hậu tuyến",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
 }

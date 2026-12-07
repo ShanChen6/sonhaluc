@@ -37,6 +37,22 @@
       ]
     },
     {
+      "id": "p5-ch01-lang-chai",
+      "title": "Làng chài bờ nam",
+      "setting": "Làng chài bờ nam vụng biển. Mấy chiếc thuyền nan úp trên cát.",
+      "lines": [
+        {
+          "speaker": "Người chài",
+          "text": "Quân Chiêm bắt làng nộp cá nộp thuyền. Nay quân Đại Việt tới, anh em xin chèo một thuyền theo chặn cửa vụng."
+        },
+        {
+          "speaker": "Lý Thường Kiệt",
+          "text": "Người thuộc nước chặn cửa thì vua Chiêm khó thoát.",
+          "note": "Làng chài và thuyền chài là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p5-ch01-bat",
       "title": "Bắt sống",
       "setting": "Thuyền Chế Củ bị vây giữa cửa sông.",
@@ -90,6 +106,22 @@
         {
           "speaker": "Hoàng Kim Mãn",
           "text": "Đi đêm, không đuốc. Ai thấy chúng ta thì người ấy không được kêu."
+        }
+      ]
+    },
+    {
+      "id": "p5-ch02-quan-muoi",
+      "title": "Lái muối",
+      "setting": "Quán lá bên đường biên. Một lái muối người Việt ngồi đếm tiền.",
+      "lines": [
+        {
+          "speaker": "Lái muối",
+          "text": "Lính tuần Tống ngày nào cũng ghé quán tôi uống rượu chịu. Đêm nay tôi mời họ uống thả cửa, đường ngoài trại sẽ vắng."
+        },
+        {
+          "speaker": "Thân Cảnh Phúc",
+          "text": "Người buôn bán hai bên biên giới, tai mắt còn tinh hơn trinh sát.",
+          "note": "Lái muối là hư cấu của game."
         }
       ]
     },
@@ -197,6 +229,22 @@
       ]
     },
     {
+      "id": "p5-ch04-lang-bien",
+      "title": "Làng biên giới",
+      "setting": "Làng nhỏ bên đường vào châu Liêm. Trai làng cầm nỏ đứng chờ.",
+      "lines": [
+        {
+          "speaker": "Trai làng",
+          "text": "Quan Tống bắt dân biên giới đi phu đắp thành, đóng thuyền. Nay quân Đại Việt sang, làng xin theo đánh."
+        },
+        {
+          "speaker": "Tông Đản",
+          "text": "Người khe động thuộc đường rừng, đi trước dò lối cho quân.",
+          "note": "Làng biên giới là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p5-ch04-thanh",
       "title": "Sở trị châu Khâm",
       "setting": "Quân ta vào sở trị châu Khâm.",
@@ -244,6 +292,22 @@
         {
           "speaker": "Hoàng Kim Mãn",
           "text": "Lưu Kỷ và tôi giữ đầu dốc. Bao đất cứ đưa lên."
+        }
+      ]
+    },
+    {
+      "id": "p5-ch05-dan-ung",
+      "title": "Dân chạy loạn",
+      "setting": "Mấy túp lều tạm phía nam thành Ung. Dân ngoài thành chạy loạn trú ở đây.",
+      "lines": [
+        {
+          "speaker": "Người dân",
+          "text": "Tô Giám đuổi dân ngoài thành, không cho vào. Tôi là phu gác cổng nam ngày trước, then cổng tôi biết cách tháo."
+        },
+        {
+          "speaker": "Hoàng Kim Mãn",
+          "text": "Mở được cổng nam thì khỏi trèo tường.",
+          "note": "Người phu gác cổng là hư cấu của game."
         }
       ]
     },
@@ -331,6 +395,22 @@
       ]
     },
     {
+      "id": "p5-ch06-lang-tay",
+      "title": "Làng Như Nguyệt",
+      "setting": "Làng ven sông phía tây phòng tuyến. Dân gánh thóc ra đường.",
+      "lines": [
+        {
+          "speaker": "Bô lão",
+          "text": "Giặc Tống tới thì làng này mất trước tiên. Quân dựng lũy giữ sông, làng góp thóc nuôi quân."
+        },
+        {
+          "speaker": "Lý Thường Kiệt",
+          "text": "Lương của dân, quân phải giữ cho bằng được.",
+          "note": "Làng và việc góp lương là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p5-ch06-giac",
       "title": "Bóng cờ bờ bắc",
       "setting": "Lượt 6. Kỵ binh Tống hiện ở bờ bắc.",
@@ -389,6 +469,22 @@
       ]
     },
     {
+      "id": "p5-ch07-dong-khe",
+      "title": "Động Khe",
+      "setting": "Cửa động khuất sau vách đá phía đông. Mấy người khe động mặt bôi nhọ nồi.",
+      "lines": [
+        {
+          "speaker": "Người du kích",
+          "text": "Anh em nấp trong động từ hôm Tống qua ải. Nghe tiếng tù và của Thân phò mã là ra ngay."
+        },
+        {
+          "speaker": "Thân Cảnh Phúc",
+          "text": "Đánh xong thì tan vào rừng, để chúng đuổi bóng.",
+          "note": "Động Khe và nhóm du kích là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p5-ch07-xe",
       "title": "Xe lương đầu tiên",
       "setting": "Chiếc xe lương đầu tiên đổ xuống bên đường.",
@@ -428,6 +524,22 @@
         {
           "speaker": "Lý Kế Nguyên",
           "text": "Thuyền họ to, đi chậm. Gió đông thì ta cho tên lửa đi trước."
+        }
+      ]
+    },
+    {
+      "id": "p5-ch08-lang-chai",
+      "title": "Thuyền cung làng chài",
+      "setting": "Làng chài bờ nam sông. Một chiếc thuyền nhỏ chất đầy bó đuốc tẩm dầu.",
+      "lines": [
+        {
+          "speaker": "Lão chài",
+          "text": "Thuyền Tống đậu kín sông, làng không ra đánh cá được nửa tháng. Mấy anh em có thuyền với cung, xin theo quan đốt chúng."
+        },
+        {
+          "speaker": "Lý Thường Kiệt",
+          "text": "Theo gió mà bắn, đừng ra trước đầu lửa.",
+          "note": "Làng chài và thuyền cung là hư cấu của game."
         }
       ]
     },
@@ -473,6 +585,22 @@
         {
           "speaker": "Lý Thường Kiệt",
           "text": "Cầu phao. Cầu nào cũng có dây néo ở đầu bờ này."
+        }
+      ]
+    },
+    {
+      "id": "p5-ch09-lang-sau",
+      "title": "Làng hậu tuyến",
+      "setting": "Làng phía sau phòng tuyến. Các bà các chị gánh cơm nắm ra lũy.",
+      "lines": [
+        {
+          "speaker": "Bà cụ",
+          "text": "Con cháu giữ sông thì làng nấu cơm. Ăn no mà đánh."
+        },
+        {
+          "speaker": "Tông Đản",
+          "text": "Ăn bữa cơm làng nấu, lính già cũng thấy trẻ lại.",
+          "note": "Làng hậu tuyến là hư cấu của game."
         }
       ]
     },
@@ -562,6 +690,22 @@
       ]
     },
     {
+      "id": "p5-ch10-xom-nam",
+      "title": "Cầu ván dưới bãi lau",
+      "setting": "Xóm nhỏ bờ nam, phía tây đền. Dân xóm rón rén kéo mấy tấm ván ra khỏi bãi lau.",
+      "lines": [
+        {
+          "speaker": "Người xóm",
+          "text": "Ván này dân giấu từ hôm giặc tới, sợ chúng lấy làm cầu. Nay quan quân cần thì bắc lên."
+        },
+        {
+          "speaker": "Lý Thường Kiệt",
+          "text": "Hai mũi qua sông thì trại giặc phải chia quân mà giữ.",
+          "note": "Xóm bờ nam và cầu ván là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p5-ch10-trai",
       "title": "Lửa ở bờ bắc",
       "setting": "Ba trại tiền đồn của Tống bốc cháy.",
@@ -621,6 +765,22 @@
         {
           "speaker": "Quan quân Tống bàn hòa",
           "text": "Lời ấy ta sẽ đem lên chủ tướng."
+        }
+      ]
+    },
+    {
+      "id": "p5-ch11-nguoi-dan",
+      "title": "Người dẫn đường",
+      "setting": "Căn nhà sàn trong xóm phía tây bắc. Một ông già người Tày ngồi hút thuốc lào.",
+      "lines": [
+        {
+          "speaker": "Ông già",
+          "text": "Lính Tống chặn đường cái. Đi theo lối rừng phía bắc, qua khe đá kia là tới sát trại. Tôi dọn mấy cây đổ cho."
+        },
+        {
+          "speaker": "Lý Thường Kiệt",
+          "text": "Sứ giả đi đường kín, gặp ai cũng thong thả mà nói.",
+          "note": "Người dẫn đường là hư cấu của game."
         }
       ]
     },

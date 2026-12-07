@@ -11,95 +11,115 @@
       "f": "forest",
       "h": "hill",
       ".": "plain",
-      "v": "village",
+      "r": "river",
       "=": "road",
-      "R": "river",
-      "w": "shallow-water"
+      "w": "shallow-water",
+      "v": "village"
     },
     "rows": [
-      "ff...h......v...h...ff",
-      "f.......f.......f....f",
-      "......=========.......",
-      "RRRRRRwRRRRRRRwRRRRRRR",
-      "RRRRRRwRRRRRRRwRRRRRRR",
-      "......................",
-      "..f...............f...",
-      "....v....=====....v...",
-      "f..h.....=...=....h..f",
-      "ff.......=...=......ff"
+      "fff........vvffff..........ffff.",
+      "fff..hh......ffff...h......ffff.",
+      "................................",
+      "================================",
+      ".........=............=.v.......",
+      ".........=............=.........",
+      "rrrrrrrrrwrrrrrrrrrrrrwrrrrrrrrr",
+      "rrrrrrrrrwrrrrrrrrrrrrwrrrrrrrrr",
+      "rrrrrrrrrwrrrrrrrrrrrrwrrrrrrrrr",
+      "rrrrrrrrrwrrrrrrrrrrrrwrrrrrrrrr",
+      ".........=............=.........",
+      ".........=....ffff....=.........",
+      "...fff...=....ffff....=...fff...",
+      "...fff...=............=...fff...",
+      "...fff...=............=...fff...",
+      ".........=............=.........",
+      "..vv.....=............=......vv.",
+      "....hh...==============.........",
+      "...............=.........hh.....",
+      "ffff...........=............ffff",
+      "ffff...........=............ffff",
+      "ffff...........=............ffff"
     ]
   },
   "areas": {
     "coc-1": {
       "tiles": [
         [
-          6,
-          4
+          9,
+          9
         ]
       ]
     },
     "coc-2": {
       "tiles": [
         [
-          14,
-          4
+          22,
+          9
         ]
       ]
     },
     "luy-1": {
       "tiles": [
         [
-          5,
-          5
+          8,
+          10
         ]
       ]
     },
     "luy-2": {
       "tiles": [
         [
-          15,
-          5
+          23,
+          10
         ]
       ]
     },
     "chong-1": {
       "tiles": [
         [
-          7,
-          6
+          10,
+          12
         ]
       ]
     },
     "chong-2": {
       "tiles": [
         [
-          13,
-          6
+          21,
+          12
         ]
       ]
     },
     "dai-1": {
       "tiles": [
         [
-          8,
-          8
+          12,
+          15
         ]
       ]
     },
     "dai-2": {
       "tiles": [
         [
-          14,
-          8
+          19,
+          15
         ]
       ]
     },
     "bo-nam": {
       "rect": [
         0,
-        5,
-        21,
-        9
+        10,
+        31,
+        21
+      ]
+    },
+    "lang-tay": {
+      "tiles": [
+        [
+          3,
+          16
+        ]
       ]
     }
   },
@@ -111,16 +131,16 @@
       "id": "ly-thuong-kiet",
       "unitId": "ly-thuong-kiet",
       "at": [
-        10,
-        8
+        15,
+        16
       ]
     },
     {
       "id": "tong-dan",
       "unitId": "tong-dan",
       "at": [
-        11,
-        8
+        16,
+        16
       ]
     },
     {
@@ -128,47 +148,47 @@
       "unitId": "ly-ke-nguyen",
       "at": [
         0,
-        3
+        8
       ]
     },
     {
       "id": "thuy-1",
       "unitId": "thuy-quan-p5",
       "at": [
-        21,
-        4
+        31,
+        8
       ]
     },
     {
       "id": "cq-1",
       "unitId": "cam-quan-ly",
       "at": [
-        9,
-        7
+        14,
+        15
       ]
     },
     {
       "id": "cq-2",
       "unitId": "cam-quan-ly",
       "at": [
-        12,
-        7
+        17,
+        15
       ]
     },
     {
       "id": "cung-1",
       "unitId": "cung-thu-ly",
       "at": [
-        10,
-        9
+        15,
+        18
       ]
     },
     {
       "id": "ky-1",
       "unitId": "ky-binh-ly",
       "at": [
-        11,
-        9
+        16,
+        18
       ]
     }
   ],
@@ -177,8 +197,8 @@
       "id": "do-1",
       "unitId": "cung-tong-p5",
       "at": [
-        7,
-        1
+        9,
+        2
       ],
       "behavior": "in-range"
     },
@@ -186,8 +206,17 @@
       "id": "do-2",
       "unitId": "cung-tong-p5",
       "at": [
-        14,
-        1
+        22,
+        2
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "do-8",
+      "unitId": "cung-tong-p5",
+      "at": [
+        15,
+        4
       ],
       "behavior": "in-range"
     }
@@ -209,7 +238,7 @@
           "id": "do-4",
           "unitId": "ky-tong-p5",
           "at": [
-            21,
+            31,
             0
           ],
           "behavior": "charge"
@@ -218,8 +247,8 @@
           "id": "tt-1",
           "unitId": "thuyen-tong",
           "at": [
-            21,
-            3
+            31,
+            6
           ],
           "behavior": "charge"
         }
@@ -232,8 +261,8 @@
           "id": "do-5",
           "unitId": "linh-tong",
           "at": [
-            6,
-            2
+            8,
+            1
           ],
           "behavior": "charge"
         },
@@ -241,8 +270,8 @@
           "id": "do-6",
           "unitId": "linh-tong",
           "at": [
-            14,
-            2
+            23,
+            1
           ],
           "behavior": "charge"
         },
@@ -250,8 +279,8 @@
           "id": "do-7",
           "unitId": "no-tong",
           "at": [
-            10,
-            1
+            15,
+            2
           ],
           "behavior": "in-range"
         },
@@ -260,7 +289,7 @@
           "unitId": "thuyen-tong",
           "at": [
             0,
-            4
+            6
           ],
           "behavior": "charge"
         }
@@ -530,25 +559,41 @@
           "id": "p5-ch06-xong"
         }
       ]
+    },
+    {
+      "id": "lang-tay",
+      "trigger": {
+        "reached": "lang-tay"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p5-ch06-lang-tay"
+        },
+        {
+          "type": "supply",
+          "value": 15
+        }
+      ]
     }
   ],
   "items": [
     {
       "id": "coc-1",
       "tag": "nen",
-      "name": "Nền bãi cọc ngầm ở bến tây",
+      "name": "Nền bãi cọc ngầm ở bến lội tây",
       "at": [
-        6,
-        4
+        9,
+        9
       ]
     },
     {
       "id": "coc-2",
       "tag": "nen",
-      "name": "Nền bãi cọc ngầm ở bến đông",
+      "name": "Nền bãi cọc ngầm ở bến lội đông",
       "at": [
-        14,
-        4
+        22,
+        9
       ]
     },
     {
@@ -556,8 +601,8 @@
       "tag": "nen",
       "name": "Nền lũy tre bờ tây",
       "at": [
-        5,
-        5
+        8,
+        10
       ]
     },
     {
@@ -565,8 +610,8 @@
       "tag": "nen",
       "name": "Nền lũy tre bờ đông",
       "at": [
-        15,
-        5
+        23,
+        10
       ]
     },
     {
@@ -574,8 +619,8 @@
       "tag": "nen",
       "name": "Nền bãi hố chông phía tây",
       "at": [
-        7,
-        6
+        10,
+        12
       ]
     },
     {
@@ -583,8 +628,8 @@
       "tag": "nen",
       "name": "Nền bãi hố chông phía đông",
       "at": [
-        13,
-        6
+        21,
+        12
       ]
     },
     {
@@ -592,8 +637,8 @@
       "tag": "nen",
       "name": "Nền chiến lũy phía tây",
       "at": [
-        8,
-        8
+        12,
+        15
       ]
     },
     {
@@ -601,9 +646,33 @@
       "tag": "nen",
       "name": "Nền chiến lũy phía đông",
       "at": [
-        14,
-        8
+        19,
+        15
       ]
+    },
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong rừng",
+      "at": [
+        30,
+        20
+      ],
+      "loot": {
+        "promo": "binh-phu"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương ven sông",
+      "at": [
+        31,
+        10
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
     }
   ],
   "objectives": {
@@ -699,8 +768,9 @@
     ]
   },
   "hints": [
-    "Đứng vào một nền là dựng xong chỗ ấy. Bãi cọc ngầm nằm giữa hai chỗ lội qua sông: chỉ thuyền tới được, cắm xong thì bộ binh Tống không lội qua nữa.",
-    "Lượt 6 và 8 quân Tống thăm dò ở bờ bắc và trên sông."
+    "Đứng vào một nền là dựng xong chỗ ấy. Bãi cọc ngầm nằm ở hai bến lội qua sông: chỉ thuyền tới được, cắm xong thì bộ binh Tống không lội qua nữa.",
+    "Lượt 6 và 8 quân Tống thăm dò ở bờ bắc và trên sông.",
+    "Làng Như Nguyệt phía tây nam góp lương cho quân dựng phòng tuyến."
   ],
   "rewards": {
     "materials": 2
@@ -714,5 +784,29 @@
   "dialogues": {
     "pre": "p5-ch06-pre",
     "post": "p5-ch06-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "lang-tay",
+      "at": [
+        3,
+        16
+      ],
+      "name": "Làng Như Nguyệt",
+      "loot": {
+        "item": "luong-kho"
+      }
+    },
+    {
+      "id": "lang-dong",
+      "at": [
+        30,
+        16
+      ],
+      "name": "Xóm phía đông",
+      "loot": {
+        "materials": 1
+      }
+    }
+  ]
 }

@@ -25,6 +25,12 @@
 * **Chế Củ:** Ra được biển thì không ai đuổi kịp ta.
 * **Lý Thường Kiệt:** Thủy quân! Chặn khe núi ở cửa biển, đừng để một chiếc nào lọt qua.
 
+## p5-ch01-lang-chai — Làng chài bờ nam
+* **Bối cảnh:** Làng chài bờ nam vụng biển. Mấy chiếc thuyền nan úp trên cát.
+* **Người chài:** Quân Chiêm bắt làng nộp cá nộp thuyền. Nay quân Đại Việt tới, anh em xin chèo một thuyền theo chặn cửa vụng.
+* **Lý Thường Kiệt:** Người thuộc nước chặn cửa thì vua Chiêm khó thoát.
+* *(Ghi chú: Làng chài và thuyền chài là hư cấu của game.)*
+
 ## p5-ch01-bat — Bắt sống
 * **Bối cảnh:** Thuyền Chế Củ bị vây giữa cửa sông.
 * **Lý Thường Kiệt:** Vua Chiêm, xin xuống thuyền. Thiên tử Đại Việt chờ ông ở trại.
@@ -45,6 +51,12 @@
 * *(Ghi chú: Thân Cảnh Phúc là phò mã, châu mục Lạng Châu (Đại Việt sử lược, sách Tống); Toàn thư không chép tên ông. Đêm do thám là **hư cấu**.)*
 * **Lưu Kỷ:** Đường qua trại này, người Quảng Nguyên chúng tôi thuộc từng bụi cây.
 * **Hoàng Kim Mãn:** Đi đêm, không đuốc. Ai thấy chúng ta thì người ấy không được kêu.
+
+## p5-ch02-quan-muoi — Lái muối
+* **Bối cảnh:** Quán lá bên đường biên. Một lái muối người Việt ngồi đếm tiền.
+* **Lái muối:** Lính tuần Tống ngày nào cũng ghé quán tôi uống rượu chịu. Đêm nay tôi mời họ uống thả cửa, đường ngoài trại sẽ vắng.
+* **Thân Cảnh Phúc:** Người buôn bán hai bên biên giới, tai mắt còn tinh hơn trinh sát.
+* *(Ghi chú: Lái muối là hư cấu của game.)*
 
 ## p5-ch02-ban-do — Bản đồ
 * **Bối cảnh:** Thân Cảnh Phúc mở cuộn giấy trong phòng sổ sách.
@@ -83,6 +95,12 @@
 * **Lý Thường Kiệt:** Thì lấy cả hai trong cùng một ngày.
 * **Lý Kế Nguyên:** Thuyền đã sẵn. Gió thuận thì sáng mai tới cửa Khâm.
 
+## p5-ch04-lang-bien — Làng biên giới
+* **Bối cảnh:** Làng nhỏ bên đường vào châu Liêm. Trai làng cầm nỏ đứng chờ.
+* **Trai làng:** Quan Tống bắt dân biên giới đi phu đắp thành, đóng thuyền. Nay quân Đại Việt sang, làng xin theo đánh.
+* **Tông Đản:** Người khe động thuộc đường rừng, đi trước dò lối cho quân.
+* *(Ghi chú: Làng biên giới là hư cấu của game.)*
+
 ## p5-ch04-thanh — Sở trị châu Khâm
 * **Bối cảnh:** Quân ta vào sở trị châu Khâm.
 * **Lý Thường Kiệt:** Giữ kho, không đốt nhà dân. Cờ báo cho cánh quân phía nam: đánh ngay!
@@ -100,6 +118,12 @@
 * **Lý Thường Kiệt:** Không bắc được thang thì chồng đất cho cao bằng tường.
 * *(Ghi chú: Toàn thư chép quân ta đánh hơn 40 ngày, chồng bao đất trèo lên thành.)*
 * **Hoàng Kim Mãn:** Lưu Kỷ và tôi giữ đầu dốc. Bao đất cứ đưa lên.
+
+## p5-ch05-dan-ung — Dân chạy loạn
+* **Bối cảnh:** Mấy túp lều tạm phía nam thành Ung. Dân ngoài thành chạy loạn trú ở đây.
+* **Người dân:** Tô Giám đuổi dân ngoài thành, không cho vào. Tôi là phu gác cổng nam ngày trước, then cổng tôi biết cách tháo.
+* **Hoàng Kim Mãn:** Mở được cổng nam thì khỏi trèo tường.
+* *(Ghi chú: Người phu gác cổng là hư cấu của game.)*
 
 ## p5-ch05-con-lon — Viện binh Quảng Tây
 * **Bối cảnh:** Lượt 3. Bụi bốc lên ở phía tây bắc.
@@ -131,6 +155,12 @@
 * **Tông Đản:** Còn dân quanh đây?
 * **Lý Thường Kiệt:** Đưa người già trẻ nhỏ về phía nam trước. Chỉ người khỏe ở lại.
 
+## p5-ch06-lang-tay — Làng Như Nguyệt
+* **Bối cảnh:** Làng ven sông phía tây phòng tuyến. Dân gánh thóc ra đường.
+* **Bô lão:** Giặc Tống tới thì làng này mất trước tiên. Quân dựng lũy giữ sông, làng góp thóc nuôi quân.
+* **Lý Thường Kiệt:** Lương của dân, quân phải giữ cho bằng được.
+* *(Ghi chú: Làng và việc góp lương là hư cấu của game.)*
+
 ## p5-ch06-giac — Bóng cờ bờ bắc
 * **Bối cảnh:** Lượt 6. Kỵ binh Tống hiện ở bờ bắc.
 * **Tông Đản:** Chúng tới sớm hơn ta tính.
@@ -152,6 +182,12 @@
 * *(Ghi chú: sách Tống và Đại Việt sử lược chép Thân Cảnh Phúc đánh chặn ở các ải rồi lui vào rừng đánh du kích; Toàn thư không chép tên ông. Đoàn xe lương là chi tiết của game.)*
 * **Thân Cảnh Phúc:** Bắn từ trong rừng, bắn xong thì đi. Đừng ai đứng lại đánh tay đôi.
 
+## p5-ch07-dong-khe — Động Khe
+* **Bối cảnh:** Cửa động khuất sau vách đá phía đông. Mấy người khe động mặt bôi nhọ nồi.
+* **Người du kích:** Anh em nấp trong động từ hôm Tống qua ải. Nghe tiếng tù và của Thân phò mã là ra ngay.
+* **Thân Cảnh Phúc:** Đánh xong thì tan vào rừng, để chúng đuổi bóng.
+* *(Ghi chú: Động Khe và nhóm du kích là hư cấu của game.)*
+
 ## p5-ch07-xe — Xe lương đầu tiên
 * **Bối cảnh:** Chiếc xe lương đầu tiên đổ xuống bên đường.
 * **Thân Cảnh Phúc:** Mười vạn quân, mỗi người mỗi ngày một bát cơm. Đốt một xe là đói một trại.
@@ -168,6 +204,12 @@
 * **Lý Thường Kiệt:** Vậy thì để họ nằm lại ở cửa biển.
 * **Lý Kế Nguyên:** Thuyền họ to, đi chậm. Gió đông thì ta cho tên lửa đi trước.
 
+## p5-ch08-lang-chai — Thuyền cung làng chài
+* **Bối cảnh:** Làng chài bờ nam sông. Một chiếc thuyền nhỏ chất đầy bó đuốc tẩm dầu.
+* **Lão chài:** Thuyền Tống đậu kín sông, làng không ra đánh cá được nửa tháng. Mấy anh em có thuyền với cung, xin theo quan đốt chúng.
+* **Lý Thường Kiệt:** Theo gió mà bắn, đừng ra trước đầu lửa.
+* *(Ghi chú: Làng chài và thuyền cung là hư cấu của game.)*
+
 ## p5-ch08-lui — Soái hạm quay đầu
 * **Bối cảnh:** Soái hạm Tống bốc cháy, quay đầu ra biển.
 * **Lý Kế Nguyên:** Đừng đuổi xa. Chúng không vào được sông là đủ.
@@ -182,6 +224,12 @@
 * **Lý Thường Kiệt:** Ba chiến lũy là ba cái chốt. Mất một cái thì cả phòng tuyến hở.
 * **Tông Đản:** Bọn chúng đang đẽo gỗ, bện thừng.
 * **Lý Thường Kiệt:** Cầu phao. Cầu nào cũng có dây néo ở đầu bờ này.
+
+## p5-ch09-lang-sau — Làng hậu tuyến
+* **Bối cảnh:** Làng phía sau phòng tuyến. Các bà các chị gánh cơm nắm ra lũy.
+* **Bà cụ:** Con cháu giữ sông thì làng nấu cơm. Ăn no mà đánh.
+* **Tông Đản:** Ăn bữa cơm làng nấu, lính già cũng thấy trẻ lại.
+* *(Ghi chú: Làng hậu tuyến là hư cấu của game.)*
 
 ## p5-ch09-cau — Cầu phao thứ nhất
 * **Bối cảnh:** Lượt 3. Vương Tiến cho bắc cầu phao ở bến tây; quân Miêu Lý tràn qua.
@@ -215,6 +263,12 @@
 * **Tông Đản:** Anh em, nghe chưa? Sông núi này đã có chủ!
 * *(Ghi chú: sách đời sau có thuyết cho rằng chính Lý Thường Kiệt cho người vào đền đọc thơ để khích lệ quân sĩ; đó cũng là suy đoán, không có trong Toàn thư.)*
 
+## p5-ch10-xom-nam — Cầu ván dưới bãi lau
+* **Bối cảnh:** Xóm nhỏ bờ nam, phía tây đền. Dân xóm rón rén kéo mấy tấm ván ra khỏi bãi lau.
+* **Người xóm:** Ván này dân giấu từ hôm giặc tới, sợ chúng lấy làm cầu. Nay quan quân cần thì bắc lên.
+* **Lý Thường Kiệt:** Hai mũi qua sông thì trại giặc phải chia quân mà giữ.
+* *(Ghi chú: Xóm bờ nam và cầu ván là hư cấu của game.)*
+
 ## p5-ch10-trai — Lửa ở bờ bắc
 * **Bối cảnh:** Ba trại tiền đồn của Tống bốc cháy.
 * **Lý Thường Kiệt:** Đủ rồi. Thu quân về bờ nam trước khi trời sáng.
@@ -237,6 +291,12 @@
 * **Bối cảnh:** Sứ giả đứng trước một viên quan Tống.
 * **Sứ giả nhà Lý:** Quân các ông ở bờ bắc đã mấy tháng. Người về được nhà còn bao nhiêu, ông tính chưa?
 * **Quan quân Tống bàn hòa:** Lời ấy ta sẽ đem lên chủ tướng.
+
+## p5-ch11-nguoi-dan — Người dẫn đường
+* **Bối cảnh:** Căn nhà sàn trong xóm phía tây bắc. Một ông già người Tày ngồi hút thuốc lào.
+* **Ông già:** Lính Tống chặn đường cái. Đi theo lối rừng phía bắc, qua khe đá kia là tới sát trại. Tôi dọn mấy cây đổ cho.
+* **Lý Thường Kiệt:** Sứ giả đi đường kín, gặp ai cũng thong thả mà nói.
+* *(Ghi chú: Người dẫn đường là hư cấu của game.)*
 
 ## p5-ch11-post — Lui quân
 * **Bối cảnh:** Quách Quỳ nhận lời, lui quân về bắc.

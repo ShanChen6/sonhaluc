@@ -8,61 +8,93 @@
   "seed": 5104,
   "map": {
     "legend": {
+      "b": "bridge",
+      "W": "citadel-wall",
       "f": "forest",
+      "G": "gate-closed",
       "h": "hill",
+      "P": "palace",
       ".": "plain",
       "=": "road",
-      "#": "citadel-wall",
-      "D": "gate-closed",
-      "P": "palace"
+      "w": "shallow-water",
+      "L": "smithy",
+      "v": "village"
     },
     "rows": [
-      "ff..hh......f.ffff..ff",
-      "f.......f....#########",
-      "..h..........#.......#",
-      "....f........#..=....#",
-      "=============D==PPP..#",
-      "......f......#..PPP..#",
-      "..h..........#..=....#",
-      "......f......#.......#",
-      "f.......h....#########",
-      "ff....hh.....ff..ff..f"
+      "ffff......fff...................",
+      "ffff......fff................hh.",
+      "ffff............................",
+      ".........L......w.WWWWWWGWWWWWWW",
+      "......ff........w.W.....=......W",
+      "......ff.....h..w.W.ff..=......W",
+      "................w.W.ff..=......W",
+      "...hh...........w.W.....=......W",
+      "................w.W.....=PPPP..W",
+      "................w.W.....=PPPP..W",
+      "================b.G======PPPP..W",
+      "................w.W.....=PPPP..W",
+      "................w.W.....=PPPP..W",
+      ".........hh.....w.W.....=......W",
+      "................w.W.ff..=......W",
+      ".....fff........w.W.ff..=......W",
+      ".....fff........w.W.....=......W",
+      "................w.W.....=......W",
+      "..vv............w.WWWWWWGWWWWWWW",
+      "............fff.....fff.....fff.",
+      "............fff.....fff...vvfff.",
+      "............fff.....fff.....fff."
     ]
   },
   "areas": {
     "bao-1": {
       "tiles": [
         [
-          12,
-          2
+          17,
+          6
         ]
       ]
     },
     "bao-2": {
       "tiles": [
         [
-          12,
-          5
+          17,
+          10
         ]
       ]
     },
     "bao-3": {
       "tiles": [
         [
-          12,
-          7
+          17,
+          14
         ]
       ]
     },
     "doc": {
       "tiles": [
         [
-          13,
-          5
+          18,
+          9
         ],
         [
-          13,
-          6
+          18,
+          11
+        ]
+      ]
+    },
+    "dan-ung": {
+      "tiles": [
+        [
+          26,
+          20
+        ]
+      ]
+    },
+    "cong-nam": {
+      "tiles": [
+        [
+          24,
+          18
         ]
       ]
     }
@@ -75,32 +107,32 @@
       "id": "ly-thuong-kiet",
       "unitId": "ly-thuong-kiet",
       "at": [
-        2,
-        4
+        3,
+        10
       ]
     },
     {
       "id": "tong-dan",
       "unitId": "tong-dan",
       "at": [
-        3,
-        3
+        4,
+        9
       ]
     },
     {
       "id": "than-canh-phuc",
       "unitId": "than-canh-phuc",
       "at": [
-        1,
-        5
+        2,
+        11
       ]
     },
     {
       "id": "hoang-kim-man",
       "unitId": "hoang-kim-man",
       "at": [
-        3,
-        5
+        4,
+        11
       ]
     },
     {
@@ -108,31 +140,31 @@
       "unitId": "luu-ky",
       "at": [
         3,
-        6
+        12
       ]
     },
     {
       "id": "cq-1",
       "unitId": "cam-quan-ly",
       "at": [
-        2,
-        3
+        4,
+        10
       ]
     },
     {
       "id": "cung-1",
       "unitId": "cung-thu-ly",
       "at": [
-        1,
-        4
+        2,
+        10
       ]
     },
     {
       "id": "ky-1",
       "unitId": "ky-binh-ly",
       "at": [
-        0,
-        5
+        1,
+        11
       ]
     }
   ],
@@ -141,8 +173,8 @@
       "id": "to-giam",
       "unitId": "to-giam",
       "at": [
-        17,
-        4
+        26,
+        10
       ],
       "behavior": "hold",
       "isBoss": true
@@ -151,8 +183,8 @@
       "id": "u-1",
       "unitId": "linh-tong",
       "at": [
-        15,
-        3
+        20,
+        8
       ],
       "behavior": "hold"
     },
@@ -160,8 +192,8 @@
       "id": "u-2",
       "unitId": "linh-tong",
       "at": [
-        15,
-        6
+        20,
+        12
       ],
       "behavior": "hold"
     },
@@ -169,8 +201,8 @@
       "id": "u-3",
       "unitId": "linh-tong",
       "at": [
-        19,
-        2
+        23,
+        6
       ],
       "behavior": "hold"
     },
@@ -178,8 +210,8 @@
       "id": "u-4",
       "unitId": "linh-tong",
       "at": [
-        19,
-        7
+        23,
+        15
       ],
       "behavior": "hold"
     },
@@ -187,8 +219,8 @@
       "id": "uc-1",
       "unitId": "no-tong",
       "at": [
-        14,
-        2
+        19,
+        6
       ],
       "behavior": "in-range"
     },
@@ -196,8 +228,8 @@
       "id": "uc-2",
       "unitId": "no-tong",
       "at": [
-        14,
-        5
+        19,
+        10
       ],
       "behavior": "in-range"
     },
@@ -205,8 +237,8 @@
       "id": "uc-3",
       "unitId": "no-tong",
       "at": [
-        14,
-        7
+        19,
+        14
       ],
       "behavior": "in-range"
     },
@@ -214,8 +246,8 @@
       "id": "uc-4",
       "unitId": "cung-tong-p5",
       "at": [
-        16,
-        2
+        22,
+        10
       ],
       "behavior": "in-range"
     },
@@ -223,8 +255,8 @@
       "id": "ngoai-1",
       "unitId": "linh-tong",
       "at": [
-        9,
-        2
+        12,
+        6
       ],
       "behavior": "charge"
     },
@@ -232,8 +264,8 @@
       "id": "ngoai-2",
       "unitId": "linh-tong",
       "at": [
-        9,
-        7
+        12,
+        14
       ],
       "behavior": "charge"
     },
@@ -241,8 +273,35 @@
       "id": "ngoai-3",
       "unitId": "cung-tong-p5",
       "at": [
-        10,
-        5
+        14,
+        10
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "u-5",
+      "unitId": "linh-tong",
+      "at": [
+        24,
+        16
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "uc-5",
+      "unitId": "no-tong",
+      "at": [
+        28,
+        6
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "ngoai-4",
+      "unitId": "linh-tong",
+      "at": [
+        25,
+        20
       ],
       "behavior": "in-range"
     }
@@ -256,7 +315,7 @@
           "unitId": "truong-thu-tiet",
           "at": [
             0,
-            0
+            1
           ],
           "behavior": "charge"
         },
@@ -274,7 +333,7 @@
           "unitId": "ky-tong-p5",
           "at": [
             0,
-            9
+            20
           ],
           "behavior": "charge"
         },
@@ -384,9 +443,61 @@
           "id": "p5-ch05-to-giam"
         }
       ]
+    },
+    {
+      "id": "dan-ung",
+      "trigger": {
+        "reached": "dan-ung"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p5-ch05-dan-ung"
+        },
+        {
+          "type": "set-tiles",
+          "area": "cong-nam",
+          "terrain": "gate"
+        }
+      ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Kho trong thành Ung",
+      "at": [
+        30,
+        17
+      ],
+      "loot": {
+        "promo": "chien-ma-lenh"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trong rừng",
+      "at": [
+        0,
+        0
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương ở xóm tây",
+      "at": [
+        3,
+        18
+      ],
+      "supply": 6
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -448,8 +559,9 @@
     ]
   },
   "hints": [
-    "Cổng thành đóng chặt. Đứng vào ba ô dưới chân tường tây (bắc, giữa, nam) là chồng bao đất; đủ 3 đống thì hai ô tường giữa thành dốc đất cho bộ binh trèo lên (kỵ binh không lên được).",
-    "Lượt 3 Trương Thủ Tiết từ phía tây bắc đánh vào sau lưng ta."
+    "Cổng thành đóng chặt, có hào nước bao quanh. Đứng vào ba ô bên hào dưới chân tường tây (bắc, giữa, nam) là chồng bao đất; đủ 3 đống thì hai ô tường giữa thành dốc đất cho bộ binh trèo lên (kỵ binh không lên được).",
+    "Lượt 3 Trương Thủ Tiết từ phía tây bắc đánh vào sau lưng ta.",
+    "Xóm dân chạy loạn phía nam thành biết then cổng nam."
   ],
   "rewards": {
     "materials": 2
@@ -464,5 +576,29 @@
   "dialogues": {
     "pre": "p5-ch05-pre",
     "post": "p5-ch05-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        9,
+        3
+      ],
+      "name": "Lò rèn ngoài thành",
+      "loot": {
+        "weapon": "giao-ky"
+      }
+    },
+    {
+      "id": "dan-ung",
+      "at": [
+        26,
+        20
+      ],
+      "name": "Xóm dân chạy loạn",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
 }

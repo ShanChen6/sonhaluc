@@ -10,26 +10,50 @@
     "legend": {
       "f": "forest",
       "h": "hill",
+      "m": "mudflat",
       ".": "plain",
-      "v": "village",
+      "l": "reeds",
+      "r": "river",
+      "=": "road",
       "w": "shallow-water",
-      "R": "river",
-      "s": "swamp"
+      "s": "swamp",
+      "v": "village"
     },
     "rows": [
-      "ffhh..ff...v....ff..hh",
-      "..wwwwwRRRRRRRwwwww...",
-      "wwRRRRRRRRRRRRRRRRRwww",
-      "RRRRRRRRRssRRRRRRRRRRR",
-      "RRRRRRRRRRRRRRRRssRRRR",
-      "RRRRRRssRRRRRRRRRRRRRR",
-      "RRRRRRRRRRRRRRRRRRRRRR",
-      "wwRRRRRRRRRRRssRRRRwww",
-      "..wwwwwRRRRRRRwwwwww..",
-      "ff..v...ff..hh...v..ff"
+      "..fff....hh...fff.........fff...",
+      "================================",
+      "............vv..................",
+      "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrssrrrrrrrrrrrrrrrrrssrrrrrr",
+      "rrrrrssrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrllllllllrrrrrrrrrrrrrr",
+      "rrrrrrrrrrlmmmmmmlrrrrrrrrrrrrrr",
+      "rrrrrrrrrrllllllllrrrrrrrrrssrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrssrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrssrrrrrrrrrr",
+      "rrrrrrrrssrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww",
+      "..v..........................vv.",
+      "================================",
+      ".....fff..........fff..hh......."
     ]
   },
-  "areas": {},
+  "areas": {
+    "lang-chai": {
+      "tiles": [
+        [
+          2,
+          19
+        ]
+      ]
+    }
+  },
   "turnLimit": 14,
   "startingSupply": 60,
   "startingMorale": 65,
@@ -38,8 +62,8 @@
       "id": "ly-ke-nguyen",
       "unitId": "ly-ke-nguyen",
       "at": [
-        2,
-        4
+        3,
+        10
       ]
     },
     {
@@ -47,47 +71,47 @@
       "unitId": "ly-thuong-kiet",
       "at": [
         1,
-        9
+        20
       ]
     },
     {
       "id": "thuy-1",
       "unitId": "thuy-quan-p5",
       "at": [
-        2,
-        3
+        3,
+        7
       ]
     },
     {
       "id": "thuy-2",
       "unitId": "thuy-quan-p5",
       "at": [
-        2,
-        6
+        3,
+        13
       ]
     },
     {
       "id": "tien-1",
       "unitId": "thuyen-cung-ly",
       "at": [
-        1,
-        4
+        2,
+        9
       ]
     },
     {
       "id": "tien-2",
       "unitId": "thuyen-cung-ly",
       "at": [
-        1,
-        5
+        2,
+        11
       ]
     },
     {
       "id": "thuy-3",
       "unitId": "thuy-quan-p5",
       "at": [
-        3,
-        5
+        4,
+        12
       ]
     },
     {
@@ -95,7 +119,7 @@
       "unitId": "cung-thu-ly",
       "at": [
         0,
-        8
+        19
       ]
     }
   ],
@@ -104,8 +128,8 @@
       "id": "hoa-man",
       "unitId": "hoa-man",
       "at": [
-        20,
-        4
+        29,
+        10
       ],
       "behavior": "hold",
       "isBoss": true,
@@ -115,8 +139,8 @@
       "id": "duong-tung-tien",
       "unitId": "duong-tung-tien",
       "at": [
-        16,
-        6
+        23,
+        12
       ],
       "behavior": "charge"
     },
@@ -124,8 +148,8 @@
       "id": "lt-1",
       "unitId": "lau-thuyen-tong-p5",
       "at": [
-        18,
-        3
+        27,
+        7
       ],
       "behavior": "hold"
     },
@@ -133,8 +157,8 @@
       "id": "lt-2",
       "unitId": "lau-thuyen-tong-p5",
       "at": [
-        18,
-        5
+        27,
+        14
       ],
       "behavior": "hold"
     },
@@ -142,8 +166,8 @@
       "id": "tt-1",
       "unitId": "thuyen-tong",
       "at": [
-        13,
-        3
+        20,
+        7
       ],
       "behavior": "charge"
     },
@@ -151,8 +175,8 @@
       "id": "tt-2",
       "unitId": "thuyen-tong",
       "at": [
-        13,
-        4
+        19,
+        9
       ],
       "behavior": "charge"
     },
@@ -160,8 +184,8 @@
       "id": "tt-3",
       "unitId": "thuyen-tong",
       "at": [
-        14,
-        5
+        20,
+        12
       ],
       "behavior": "charge"
     },
@@ -169,8 +193,8 @@
       "id": "tt-4",
       "unitId": "thuyen-tong",
       "at": [
-        12,
-        6
+        18,
+        15
       ],
       "behavior": "charge"
     },
@@ -178,8 +202,8 @@
       "id": "bo-1",
       "unitId": "cung-tong-p5",
       "at": [
-        15,
-        0
+        22,
+        1
       ],
       "behavior": "in-range"
     },
@@ -187,8 +211,26 @@
       "id": "bo-2",
       "unitId": "cung-tong-p5",
       "at": [
-        16,
-        9
+        24,
+        20
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "tt-7",
+      "unitId": "thuyen-tong",
+      "at": [
+        15,
+        6
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "bo-3",
+      "unitId": "cung-tong-p5",
+      "at": [
+        8,
+        1
       ],
       "behavior": "in-range"
     }
@@ -201,8 +243,8 @@
           "id": "tt-5",
           "unitId": "thuyen-tong",
           "at": [
-            21,
-            2
+            31,
+            5
           ],
           "behavior": "charge"
         },
@@ -210,8 +252,8 @@
           "id": "tt-6",
           "unitId": "thuyen-tong",
           "at": [
-            21,
-            6
+            31,
+            16
           ],
           "behavior": "charge"
         }
@@ -262,6 +304,34 @@
           "text": "Thuyền chỉ huy của Dương Tùng Tiên lùi ra xa."
         }
       ]
+    },
+    {
+      "id": "lang-chai",
+      "trigger": {
+        "reached": "lang-chai"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p5-ch08-lang-chai"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "thuyen-chai",
+              "unitId": "thuyen-cung-ly",
+              "at": [
+                2,
+                17
+              ],
+              "auto": true,
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
     }
   ],
   "fire": {
@@ -283,7 +353,32 @@
       "n"
     ]
   },
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trên cồn",
+      "at": [
+        13,
+        10
+      ],
+      "loot": {
+        "promo": "thien-menh-an"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương bờ bắc",
+      "at": [
+        29,
+        0
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -348,7 +443,8 @@
   },
   "hints": [
     "Thuyền cung ta dùng \"Hỏa công\": lửa lan sang thuyền địch đứng xuôi gió. Hướng gió từng lượt hiện ở bảng trận.",
-    "Lý Kế Nguyên đánh thuyền mà thuyền còn nổi thì đẩy nó lùi 1 ô; đẩy vào bãi lầy thì thuyền đi chậm hẳn."
+    "Lý Kế Nguyên đánh thuyền mà thuyền còn nổi thì đẩy nó lùi 1 ô; đẩy vào bãi lầy thì thuyền đi chậm hẳn. Giữa sông có cồn lau dài chia hai dòng.",
+    "Làng chài bờ nam có thuyền cung muốn theo đánh."
   ],
   "rewards": {
     "materials": 2
@@ -362,5 +458,29 @@
   "dialogues": {
     "pre": "p5-ch08-pre",
     "post": "p5-ch08-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "lang-chai",
+      "at": [
+        2,
+        19
+      ],
+      "name": "Làng chài bờ nam",
+      "loot": {
+        "item": "luong-kho"
+      }
+    },
+    {
+      "id": "xom-bac",
+      "at": [
+        12,
+        2
+      ],
+      "name": "Xóm bờ bắc",
+      "loot": {
+        "materials": 1
+      }
+    }
+  ]
 }

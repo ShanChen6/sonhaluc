@@ -8,49 +8,70 @@
   "seed": 5103,
   "map": {
     "legend": {
-      "R": "river",
-      "w": "shallow-water",
-      ".": "plain",
+      "W": "citadel-wall",
       "f": "forest",
+      "F": "fort",
+      "g": "gate",
       "h": "hill",
-      "v": "village",
+      ".": "plain",
+      "r": "river",
       "=": "road",
-      "#": "citadel-wall",
-      "G": "gate",
-      "K": "fort"
+      "w": "shallow-water",
+      "L": "smithy",
+      "v": "village"
     },
     "rows": [
-      "RRRRRRRRRRRRRRRRRRRRRR",
-      "RRRRRRRRRRRRRRwwwRRRRR",
-      "RRRRRRRRRRRRww...wRRRR",
-      "wwRRRRRRRRww..#G#.wwRR",
-      "..wwwwwwww...v#K#...ww",
-      ".....f.........=....f.",
-      "..h.....f..=====..h...",
-      ".=====....==.....#G#..",
-      "....v.=====..f...#K#..",
-      "ff....h.......h..ffff."
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww",
+      "wwwwwww.......fff...........wwww",
+      "........L.....fff...WWWgWWW.....",
+      ".vv..............hh.W.....W..fff",
+      "...fff..............W..F..W..fff",
+      "...fff....==========g.....W..fff",
+      "...fff....=.........W.....W.....",
+      "..........=.........WWW=WWW.....",
+      "........hh=..fff....==========..",
+      ".hh.......=..fff..........=.....",
+      "..........=..fff.......WWWgWWWhh",
+      "..........=............W.....W..",
+      "=======================g.....W..",
+      ".......................W..F..W..",
+      ".................ffff..W.....W..",
+      ".....fff....vv...ffff..WWWWWWW..",
+      ".....fff.........ffff.........v.",
+      ".....fff........................"
     ]
   },
   "areas": {
     "kham": {
       "tiles": [
         [
-          15,
-          4
+          23,
+          8
         ]
       ]
     },
     "liem": {
       "tiles": [
         [
-          18,
-          8
+          26,
+          17
+        ]
+      ]
+    },
+    "lang-bien": {
+      "tiles": [
+        [
+          13,
+          19
         ]
       ]
     }
   },
-  "turnLimit": 10,
+  "turnLimit": 14,
   "startingSupply": 70,
   "startingMorale": 65,
   "player": [
@@ -58,39 +79,39 @@
       "id": "ly-thuong-kiet",
       "unitId": "ly-thuong-kiet",
       "at": [
-        0,
-        4
+        2,
+        6
       ]
     },
     {
       "id": "ly-ke-nguyen",
       "unitId": "ly-ke-nguyen",
       "at": [
-        3,
-        1
+        2,
+        2
       ]
     },
     {
       "id": "thuy-1",
       "unitId": "thuy-quan-p5",
       "at": [
-        1,
-        1
+        0,
+        2
       ]
     },
     {
       "id": "tien-1",
       "unitId": "thuyen-cung-ly",
       "at": [
-        2,
-        2
+        3,
+        1
       ]
     },
     {
       "id": "thuy-2",
       "unitId": "thuy-quan-p5",
       "at": [
-        4,
+        2,
         0
       ]
     },
@@ -98,16 +119,16 @@
       "id": "tong-dan",
       "unitId": "tong-dan",
       "at": [
-        1,
-        7
+        2,
+        16
       ]
     },
     {
       "id": "hoang-kim-man",
       "unitId": "hoang-kim-man",
       "at": [
-        2,
-        8
+        1,
+        17
       ]
     },
     {
@@ -115,15 +136,15 @@
       "unitId": "luu-ky",
       "at": [
         1,
-        8
+        15
       ]
     },
     {
       "id": "cq-1",
       "unitId": "cam-quan-ly",
       "at": [
-        2,
-        6
+        3,
+        16
       ]
     },
     {
@@ -131,15 +152,15 @@
       "unitId": "cung-thu-ly",
       "at": [
         0,
-        6
+        16
       ]
     },
     {
       "id": "ky-1",
       "unitId": "ky-binh-ly",
       "at": [
-        0,
-        7
+        3,
+        17
       ]
     }
   ],
@@ -148,8 +169,8 @@
       "id": "thu-kham",
       "unitId": "thu-tuong-tong",
       "at": [
-        15,
-        4
+        23,
+        8
       ],
       "behavior": "hold",
       "isBoss": true
@@ -158,8 +179,8 @@
       "id": "k-1",
       "unitId": "linh-tong",
       "at": [
-        15,
-        2
+        22,
+        7
       ],
       "behavior": "hold"
     },
@@ -167,8 +188,8 @@
       "id": "k-2",
       "unitId": "cung-tong-p5",
       "at": [
-        13,
-        3
+        24,
+        9
       ],
       "behavior": "in-range"
     },
@@ -176,8 +197,8 @@
       "id": "k-3",
       "unitId": "linh-tong",
       "at": [
-        12,
-        4
+        19,
+        8
       ],
       "behavior": "charge"
     },
@@ -185,7 +206,7 @@
       "id": "k-4",
       "unitId": "thuyen-tong",
       "at": [
-        10,
+        15,
         2
       ],
       "behavior": "charge"
@@ -194,7 +215,7 @@
       "id": "k-5",
       "unitId": "thuyen-tong",
       "at": [
-        8,
+        11,
         1
       ],
       "behavior": "charge"
@@ -203,8 +224,8 @@
       "id": "thu-liem",
       "unitId": "thu-tuong-tong",
       "at": [
-        18,
-        8
+        26,
+        17
       ],
       "behavior": "hold"
     },
@@ -212,8 +233,8 @@
       "id": "l-1",
       "unitId": "linh-tong",
       "at": [
-        18,
-        6
+        25,
+        15
       ],
       "behavior": "hold"
     },
@@ -221,8 +242,8 @@
       "id": "l-2",
       "unitId": "cung-tong-p5",
       "at": [
-        16,
-        7
+        27,
+        18
       ],
       "behavior": "in-range"
     },
@@ -230,8 +251,8 @@
       "id": "l-3",
       "unitId": "linh-tong",
       "at": [
-        14,
-        7
+        21,
+        15
       ],
       "behavior": "charge"
     },
@@ -239,8 +260,8 @@
       "id": "l-4",
       "unitId": "linh-tong",
       "at": [
-        10,
-        8
+        14,
+        17
       ],
       "behavior": "charge"
     },
@@ -248,8 +269,8 @@
       "id": "kho-1",
       "unitId": "kho-luong-tong",
       "at": [
-        13,
-        5
+        17,
+        10
       ],
       "tag": "kho"
     },
@@ -257,8 +278,8 @@
       "id": "kho-2",
       "unitId": "kho-luong-tong",
       "at": [
-        8,
-        6
+        9,
+        14
       ],
       "tag": "kho"
     },
@@ -266,10 +287,28 @@
       "id": "kho-3",
       "unitId": "kho-luong-tong",
       "at": [
-        20,
-        5
+        30,
+        10
       ],
       "tag": "kho"
+    },
+    {
+      "id": "l-5",
+      "unitId": "linh-tong",
+      "at": [
+        25,
+        12
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "k-6",
+      "unitId": "thuyen-tong",
+      "at": [
+        24,
+        3
+      ],
+      "behavior": "charge"
     }
   ],
   "reinforcements": [],
@@ -358,8 +397,8 @@
               "id": "vl-1",
               "unitId": "linh-tong",
               "at": [
-                21,
-                7
+                31,
+                16
               ],
               "behavior": "charge"
             },
@@ -367,8 +406,8 @@
               "id": "vl-2",
               "unitId": "no-tong",
               "at": [
-                21,
-                8
+                31,
+                17
               ],
               "behavior": "in-range"
             },
@@ -376,8 +415,8 @@
               "id": "vl-3",
               "unitId": "linh-tong",
               "at": [
-                21,
-                9
+                31,
+                18
               ],
               "behavior": "charge"
             }
@@ -435,8 +474,8 @@
               "id": "vk-1",
               "unitId": "linh-tong",
               "at": [
-                16,
-                2
+                29,
+                6
               ],
               "behavior": "charge"
             },
@@ -444,8 +483,8 @@
               "id": "vk-2",
               "unitId": "no-tong",
               "at": [
-                14,
-                2
+                30,
+                6
               ],
               "behavior": "in-range"
             },
@@ -453,7 +492,7 @@
               "id": "vk-3",
               "unitId": "thuyen-tong",
               "at": [
-                19,
+                28,
                 2
               ],
               "behavior": "charge"
@@ -474,13 +513,86 @@
           "id": "p5-ch04-thanh"
         }
       ]
+    },
+    {
+      "id": "lang-bien",
+      "trigger": {
+        "reached": "lang-bien"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p5-ch04-lang-bien"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "dan-bien-1",
+              "unitId": "dan-binh-khe-dong",
+              "at": [
+                12,
+                19
+              ],
+              "auto": true,
+              "behavior": "charge"
+            },
+            {
+              "id": "dan-bien-2",
+              "unitId": "dan-binh-khe-dong",
+              "at": [
+                13,
+                20
+              ],
+              "auto": true,
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong sở trị Khâm",
+      "at": [
+        25,
+        7
+      ],
+      "loot": {
+        "promo": "an-trien"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trong sở trị Liêm",
+      "at": [
+        28,
+        15
+      ],
+      "loot": {
+        "weapon": "no-cung"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương trong rừng",
+      "at": [
+        30,
+        8
+      ],
+      "supply": 6
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
-      "text": "Chiếm cả sở trị châu Khâm và châu Liêm trong 10 lượt",
+      "text": "Chiếm cả sở trị châu Khâm và châu Liêm trong 14 lượt",
       "condition": {
         "type": "all",
         "of": [
@@ -554,8 +666,9 @@
     ]
   },
   "hints": [
-    "Cánh thủy (phía bắc) đánh châu Khâm, cánh bộ (phía nam) đánh châu Liêm. Đứng vào ô đồn giữa thành là chiếm sở trị.",
-    "Chiếm một thành mà hết lượt chưa chiếm thành kia thì tin báo tới, thành kia có quân cứu viện. Chiếm cả hai trong cùng một lượt thì không thành nào kịp báo."
+    "Cánh thủy (phía bắc) đánh châu Khâm ven biển, cánh bộ (phía nam) đánh châu Liêm. Đứng vào ô đồn giữa thành là chiếm sở trị.",
+    "Chiếm một thành mà hết lượt chưa chiếm thành kia thì tin báo tới, thành kia có quân cứu viện. Chiếm cả hai trong cùng một lượt thì không thành nào kịp báo.",
+    "Làng biên giới trên đường nam có trai tráng khe động sẵn lòng theo cánh bộ."
   ],
   "rewards": {
     "materials": 2
@@ -570,5 +683,29 @@
   "dialogues": {
     "pre": "p5-ch04-pre",
     "post": "p5-ch04-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        8,
+        6
+      ],
+      "name": "Lò rèn bến biển",
+      "loot": {
+        "weapon": "giao-sat"
+      }
+    },
+    {
+      "id": "lang-bien",
+      "at": [
+        13,
+        19
+      ],
+      "name": "Làng biên giới",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
 }

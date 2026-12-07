@@ -8,26 +8,39 @@
   "seed": 5109,
   "map": {
     "legend": {
+      "B": "ferry",
       "f": "forest",
-      ".": "plain",
-      "=": "road",
-      "k": "fort",
-      "R": "river",
-      "x": "ferry",
+      "F": "fort",
+      "h": "hill",
       "P": "palace",
-      "h": "hill"
+      ".": "plain",
+      "r": "river",
+      "=": "road",
+      "v": "village"
     },
     "rows": [
-      "ff.....ff.........ff.f",
-      "f..k......f....k.....f",
-      "....=====..======.....",
-      "..f.....k.........f...",
-      "RRRRRRRRRRxxRRRRRRRRRR",
-      "RRRRRRRRRRxxRRRRRRRRRR",
-      "...f..............f...",
-      "..P.....=========.....",
-      "f.....f.......h.....ff",
-      "ff..h.........h.....ff"
+      "fff.......fff.......fff......fff",
+      "fff.......fff.......fff......fff",
+      "........h.fff...=...............",
+      ".....F..........=.hh......F.....",
+      "................=...............",
+      "................=...............",
+      "================================",
+      "................=...............",
+      "rrrrrrrrrrrrrrrBBrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrBBrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrBBrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrBBrrrrrrrrrrrrrrr",
+      "...............=...........fff..",
+      "......fff......=...........fff..",
+      "......fff......=................",
+      "...............=................",
+      "...============================.",
+      "...=............................",
+      "..P=..................fff.......",
+      "........vvfff.......h.fff.hh....",
+      "fff.......fff.........fff.....v.",
+      "fff.......fff..................."
     ]
   },
   "areas": {
@@ -35,7 +48,35 @@
       "tiles": [
         [
           2,
-          7
+          18
+        ]
+      ]
+    },
+    "xom-nam": {
+      "tiles": [
+        [
+          9,
+          19
+        ]
+      ]
+    },
+    "cau-ven": {
+      "tiles": [
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          5,
+          11
         ]
       ]
     }
@@ -48,64 +89,64 @@
       "id": "ly-thuong-kiet",
       "unitId": "ly-thuong-kiet",
       "at": [
-        15,
-        8
+        25,
+        16
       ]
     },
     {
       "id": "tong-dan",
       "unitId": "tong-dan",
       "at": [
-        16,
-        8
+        26,
+        16
       ]
     },
     {
       "id": "ly-ke-nguyen",
       "unitId": "ly-ke-nguyen",
       "at": [
-        21,
-        5
+        31,
+        10
       ]
     },
     {
       "id": "thuy-1",
       "unitId": "thuy-quan-p5",
       "at": [
-        20,
-        4
+        31,
+        8
       ]
     },
     {
       "id": "cq-1",
       "unitId": "cam-quan-ly",
       "at": [
-        14,
-        9
+        24,
+        17
       ]
     },
     {
       "id": "cq-2",
       "unitId": "cam-quan-ly",
       "at": [
-        17,
-        9
+        27,
+        17
       ]
     },
     {
       "id": "cung-1",
       "unitId": "cung-thu-ly",
       "at": [
-        15,
-        9
+        25,
+        17
       ]
     },
     {
       "id": "ky-1",
       "unitId": "ky-binh-ly",
       "at": [
-        18,
-        8
+        28,
+        16
       ]
     }
   ],
@@ -114,8 +155,8 @@
       "id": "trieu-tiet",
       "unitId": "trieu-tiet",
       "at": [
-        11,
-        1
+        16,
+        3
       ],
       "behavior": "hold",
       "isBoss": true,
@@ -125,8 +166,8 @@
       "id": "trai-1",
       "unitId": "trai-tong",
       "at": [
-        3,
-        1
+        5,
+        3
       ],
       "tag": "trai"
     },
@@ -134,8 +175,8 @@
       "id": "trai-2",
       "unitId": "trai-tong",
       "at": [
-        15,
-        1
+        26,
+        3
       ],
       "tag": "trai"
     },
@@ -143,8 +184,8 @@
       "id": "trai-3",
       "unitId": "trai-tong",
       "at": [
-        8,
-        3
+        16,
+        5
       ],
       "tag": "trai"
     },
@@ -152,8 +193,8 @@
       "id": "pho-1",
       "unitId": "pho-tuong-tong",
       "at": [
-        6,
-        6
+        19,
+        14
       ],
       "behavior": "hold"
     },
@@ -161,8 +202,8 @@
       "id": "pho-2",
       "unitId": "pho-tuong-tong",
       "at": [
-        11,
-        6
+        21,
+        13
       ],
       "behavior": "hold"
     },
@@ -170,8 +211,8 @@
       "id": "pho-3",
       "unitId": "pho-tuong-tong",
       "at": [
-        13,
-        7
+        22,
+        15
       ],
       "behavior": "charge"
     },
@@ -179,8 +220,8 @@
       "id": "n-1",
       "unitId": "linh-tong",
       "at": [
-        5,
-        2
+        6,
+        4
       ],
       "behavior": "hold"
     },
@@ -188,8 +229,8 @@
       "id": "n-2",
       "unitId": "linh-tong",
       "at": [
-        9,
-        2
+        14,
+        4
       ],
       "behavior": "hold"
     },
@@ -197,8 +238,8 @@
       "id": "n-3",
       "unitId": "linh-tong",
       "at": [
-        13,
-        2
+        18,
+        4
       ],
       "behavior": "hold"
     },
@@ -206,8 +247,8 @@
       "id": "n-4",
       "unitId": "linh-tong",
       "at": [
-        17,
-        2
+        25,
+        4
       ],
       "behavior": "hold"
     },
@@ -215,8 +256,8 @@
       "id": "nc-1",
       "unitId": "no-tong",
       "at": [
-        7,
-        1
+        4,
+        2
       ],
       "behavior": "in-range"
     },
@@ -224,8 +265,8 @@
       "id": "nc-2",
       "unitId": "no-tong",
       "at": [
-        14,
-        3
+        27,
+        2
       ],
       "behavior": "in-range"
     },
@@ -233,8 +274,8 @@
       "id": "nk-1",
       "unitId": "ky-tong-p5",
       "at": [
-        19,
-        1
+        23,
+        5
       ],
       "behavior": "charge"
     },
@@ -242,8 +283,8 @@
       "id": "s-1",
       "unitId": "linh-tong",
       "at": [
-        7,
-        6
+        15,
+        13
       ],
       "behavior": "hold"
     },
@@ -251,8 +292,8 @@
       "id": "s-2",
       "unitId": "linh-tong",
       "at": [
-        10,
-        7
+        12,
+        15
       ],
       "behavior": "charge"
     }
@@ -265,8 +306,8 @@
           "id": "tb-1",
           "unitId": "thuyen-tong",
           "at": [
-            21,
-            4
+            31,
+            9
           ],
           "behavior": "charge"
         },
@@ -275,7 +316,7 @@
           "unitId": "thuyen-tong",
           "at": [
             0,
-            5
+            10
           ],
           "behavior": "charge"
         }
@@ -387,10 +428,52 @@
           "id": "p5-ch10-trai"
         }
       ]
+    },
+    {
+      "id": "xom-nam",
+      "trigger": {
+        "reached": "xom-nam"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p5-ch10-xom-nam"
+        },
+        {
+          "type": "set-tiles",
+          "area": "cau-ven",
+          "terrain": "bridge"
+        }
+      ]
     }
   ],
   "vision": 3,
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong trại Tống",
+      "at": [
+        27,
+        4
+      ],
+      "loot": {
+        "promo": "thien-menh-an"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương bên đền",
+      "at": [
+        1,
+        19
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -468,7 +551,8 @@
   },
   "hints": [
     "Đêm: chỉ thấy địch trong 3 ô. Lý Thường Kiệt tới đền (góc tây nam) thì bài thơ vang lên: Sĩ khí ta tăng, Sĩ khí Tống giảm, trăng lên soi rõ hơn.",
-    "Bến đò giữa sông lội qua được. Triệu Tiết về 0 HP thì rút chạy."
+    "Bến đò giữa sông lội qua được. Triệu Tiết về 0 HP thì rút chạy.",
+    "Xóm bờ nam phía tây có cầu ván giấu dưới bãi lau, bắc được qua sông."
   ],
   "rewards": {
     "materials": 2
@@ -481,5 +565,29 @@
   "dialogues": {
     "pre": "p5-ch10-pre",
     "post": "p5-ch10-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "xom-nam",
+      "at": [
+        9,
+        19
+      ],
+      "name": "Xóm bờ nam",
+      "loot": {
+        "item": "luong-kho"
+      }
+    },
+    {
+      "id": "xom-dong",
+      "at": [
+        30,
+        20
+      ],
+      "name": "Xóm góc đông nam",
+      "loot": {
+        "materials": 1
+      }
+    }
+  ]
 }

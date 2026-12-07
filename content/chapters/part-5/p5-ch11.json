@@ -8,38 +8,68 @@
   "seed": 5110,
   "map": {
     "legend": {
+      "x": "cliff",
       "f": "forest",
+      "F": "fort",
+      "g": "gate",
       "h": "hill",
+      "P": "palace",
       ".": "plain",
       "=": "road",
-      "k": "fort",
-      "P": "palace",
       "v": "village"
     },
     "rows": [
-      "ff....h......f..kkkkff",
-      "f...f.....h.....kPPk.f",
-      "......===........kkk..",
-      "..f..=...=...f........",
-      "=====.....=====.......",
-      "..h........f...=..h...",
-      ".....f.........=......",
-      "..v.....h......=..f...",
-      "f...........====.....f",
-      "ff..h.....f.........ff"
+      ".....................x..........",
+      ".....................x..FFFFFFF.",
+      ".....ffffffffffffffffx..FFPPPFF.",
+      ".....................x..FFPPPFF.",
+      ".....ffffffffff......x..FFPPPFF.",
+      "....x................x..F.....F.",
+      "....x........hh......x..FFFgFFF.",
+      "....x......................=....",
+      "......................======....",
+      "..v.x...=========.....=.........",
+      "....x...=.......=.....=.hh......",
+      "....x...=.......=.....=.........",
+      "....xxxxxxxxxxxxxxxxx.=..fff....",
+      "........=.......=======..fff....",
+      "........=.fff............fff....",
+      "..vv....=.fff...................",
+      "........=.fff...................",
+      "=========.........fff.......fff.",
+      "..................fff.......fff.",
+      ".fff..hh..........fff.......fff.",
+      ".fff...........vv...............",
+      ".fff............................"
     ]
   },
   "areas": {
     "truoc-trai": {
       "rect": [
-        17,
-        2,
-        19,
-        2
+        26,
+        7,
+        28,
+        7
+      ]
+    },
+    "nguoi-dan": {
+      "tiles": [
+        [
+          2,
+          9
+        ]
+      ]
+    },
+    "loi-rung": {
+      "tiles": [
+        [
+          21,
+          3
+        ]
       ]
     }
   },
-  "turnLimit": 10,
+  "turnLimit": 12,
   "startingSupply": 60,
   "startingMorale": 60,
   "player": [
@@ -48,7 +78,7 @@
       "unitId": "su-gia-ly",
       "at": [
         1,
-        8
+        17
       ]
     },
     {
@@ -56,7 +86,7 @@
       "unitId": "ly-thuong-kiet",
       "at": [
         2,
-        8
+        17
       ]
     },
     {
@@ -64,7 +94,7 @@
       "unitId": "cam-quan-ly",
       "at": [
         1,
-        7
+        16
       ]
     },
     {
@@ -72,7 +102,7 @@
       "unitId": "cam-quan-ly",
       "at": [
         3,
-        8
+        17
       ]
     },
     {
@@ -80,7 +110,7 @@
       "unitId": "cung-thu-ly",
       "at": [
         2,
-        9
+        18
       ]
     },
     {
@@ -88,7 +118,7 @@
       "unitId": "ky-binh-ly",
       "at": [
         0,
-        7
+        16
       ]
     }
   ],
@@ -97,8 +127,8 @@
       "id": "quach-quy",
       "unitId": "quach-quy",
       "at": [
-        17,
-        1
+        27,
+        3
       ],
       "behavior": "hold",
       "isBoss": true,
@@ -108,8 +138,8 @@
       "id": "ve-1",
       "unitId": "canh-tong",
       "at": [
-        16,
-        1
+        26,
+        5
       ],
       "behavior": "hold"
     },
@@ -117,8 +147,8 @@
       "id": "ve-2",
       "unitId": "canh-tong",
       "at": [
-        19,
-        1
+        28,
+        5
       ],
       "behavior": "hold"
     },
@@ -126,8 +156,8 @@
       "id": "si-1",
       "unitId": "si-quan-tong",
       "at": [
-        6,
-        3
+        9,
+        13
       ],
       "behavior": "hold",
       "tag": "si-1"
@@ -136,8 +166,8 @@
       "id": "si-1-b",
       "unitId": "linh-tong",
       "at": [
-        7,
-        3
+        9,
+        14
       ],
       "behavior": "hold",
       "tag": "si-1"
@@ -146,8 +176,8 @@
       "id": "si-2",
       "unitId": "si-quan-tong",
       "at": [
-        11,
-        5
+        15,
+        10
       ],
       "behavior": "hold",
       "tag": "si-2"
@@ -156,8 +186,8 @@
       "id": "si-2-b",
       "unitId": "linh-tong",
       "at": [
-        12,
-        5
+        15,
+        11
       ],
       "behavior": "hold",
       "tag": "si-2"
@@ -166,8 +196,8 @@
       "id": "si-3",
       "unitId": "si-quan-tong",
       "at": [
-        15,
-        3
+        22,
+        11
       ],
       "behavior": "hold",
       "tag": "si-3"
@@ -176,8 +206,8 @@
       "id": "si-3-b",
       "unitId": "no-tong",
       "at": [
-        14,
-        3
+        23,
+        11
       ],
       "behavior": "hold",
       "tag": "si-3"
@@ -186,8 +216,8 @@
       "id": "tuan-1",
       "unitId": "ky-tong-p5",
       "at": [
-        10,
-        0
+        12,
+        7
       ],
       "behavior": "charge"
     },
@@ -195,8 +225,8 @@
       "id": "tuan-2",
       "unitId": "ky-tong-p5",
       "at": [
-        20,
-        6
+        28,
+        11
       ],
       "behavior": "charge"
     },
@@ -204,8 +234,8 @@
       "id": "tuan-3",
       "unitId": "linh-tong",
       "at": [
-        9,
-        8
+        5,
+        15
       ],
       "behavior": "charge"
     }
@@ -218,8 +248,8 @@
           "id": "tuan-4",
           "unitId": "ky-tong-p5",
           "at": [
-            21,
-            3
+            31,
+            9
           ],
           "behavior": "charge"
         },
@@ -227,8 +257,8 @@
           "id": "tuan-5",
           "unitId": "linh-tong",
           "at": [
-            13,
-            0
+            18,
+            21
           ],
           "behavior": "charge"
         }
@@ -402,6 +432,23 @@
           "text": "Quách Quỳ bị đánh bỏ chạy. Không còn ai để bàn hòa."
         }
       ]
+    },
+    {
+      "id": "nguoi-dan",
+      "trigger": {
+        "reached": "nguoi-dan"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p5-ch11-nguoi-dan"
+        },
+        {
+          "type": "set-tiles",
+          "area": "loi-rung",
+          "terrain": "forest"
+        }
+      ]
     }
   ],
   "talks": [
@@ -424,7 +471,32 @@
       "scene": "p5-ch11-ly-le"
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong rừng bắc",
+      "at": [
+        6,
+        2
+      ],
+      "loot": {
+        "promo": "an-trien"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương bên đường",
+      "at": [
+        30,
+        19
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -455,10 +527,10 @@
     "secondary": [
       {
         "id": "tam-luot",
-        "text": "Xong trong 8 lượt",
+        "text": "Xong trong 10 lượt",
         "condition": {
           "type": "turns-at-most",
-          "value": 8
+          "value": 10
         },
         "reward": {
           "materials": 2
@@ -507,7 +579,8 @@
   },
   "hints": [
     "Sứ giả đứng kề một viên quan Tống thì dùng Đối thoại: viên quan thu quân về trại. Đủ 3 người rồi mới đưa sứ giả tới ba ô trước trại Quách Quỳ.",
-    "Đánh Quách Quỳ về 0 HP là hỏng việc bàn hòa. Sứ giả gục là thua."
+    "Đánh Quách Quỳ về 0 HP là hỏng việc bàn hòa. Sứ giả gục là thua.",
+    "Người dẫn đường ở xóm phía tây bắc biết lối rừng tới sát trại Quách Quỳ, tránh lính tuần trên đường cái."
   ],
   "rewards": {
     "materials": 2
@@ -521,5 +594,29 @@
   "dialogues": {
     "pre": "p5-ch11-pre",
     "post": "p5-ch11-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "nguoi-dan",
+      "at": [
+        2,
+        9
+      ],
+      "name": "Nhà người dẫn đường",
+      "loot": {
+        "item": "luong-kho"
+      }
+    },
+    {
+      "id": "xom-nam",
+      "at": [
+        16,
+        20
+      ],
+      "name": "Xóm phía nam",
+      "loot": {
+        "materials": 1
+      }
+    }
+  ]
 }

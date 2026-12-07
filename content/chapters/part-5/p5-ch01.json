@@ -8,51 +8,74 @@
   "seed": 5101,
   "map": {
     "legend": {
+      "x": "cliff",
+      "B": "ferry",
       "f": "forest",
       "h": "hill",
+      "M": "mountain",
       ".": "plain",
-      "v": "village",
+      "r": "river",
       "=": "road",
       "w": "shallow-water",
-      "R": "river",
-      "M": "mountain"
+      "L": "smithy",
+      "v": "village"
     },
     "rows": [
-      "ff..h...v...hhffMMMMMM",
-      "f......f.....h.fMMMRRR",
-      "..v....=....ww..MMRRRR",
-      "......=...wwwwwwMMRRRR",
-      "=====.=..wwRRRRRRRRRRR",
-      "......=..wwRRRRRRRRRRR",
-      "..f...=...wwwwwwMMRRRR",
-      "....h.=.....ww..MMRRRR",
-      "f.......v...h..fMMMRRR",
-      "ff...h......hhffMMMMMM"
+      "fff....................xxrrrrrrr",
+      "fff........hh......fff.xxrrrrrrr",
+      "fff..............v.fff.xxrrrrrrr",
+      "...vv.=======..........xxrrrrrrr",
+      "......=................MMrrrrrrr",
+      "......=......wwwwwwwwwwMMrrrrrrr",
+      ".L..hh=..ff..wrrrrrrrrrxxrrrrrrr",
+      "......=..ff..wrrrrrrrrrxxrrrrrrr",
+      "......=......wrrrrrrrrrxxrrrrrrr",
+      "......=......wrrwwwwrrrxxrrrrrrr",
+      "=============wrrwBBwrrrrrrrrrrrr",
+      "......=......wrrwBBwrrrrrrrrrrrr",
+      "......=......wrrwwwwrrrxxrrrrrrr",
+      "......=.ff...wrrrrrrrrrxxrrrrrrr",
+      "..fff.=.ff...wrrrrrrrrrxxrrrrrrr",
+      "..fff.=...h..wrrrrrrrrrxxrrrrrrr",
+      "..fff.=......wwwwwwwwwwMMrrrrrrr",
+      "......=................MMrrrrrrr",
+      "......=======..........xxrrrrrrr",
+      "ff............fff.v.hh.xxrrrrrrr",
+      "ff.......vv...fff......xxrrrrrrr",
+      "ff............fff......xxrrrrrrr"
     ]
   },
   "areas": {
     "bien": {
       "rect": [
-        20,
-        2,
-        21,
-        7
+        29,
+        0,
+        31,
+        21
       ]
     },
     "cua": {
       "rect": [
-        16,
-        4,
-        17,
-        5
+        23,
+        10,
+        24,
+        11
       ]
     },
     "ben": {
       "rect": [
-        9,
-        3,
-        12,
-        6
+        14,
+        7,
+        21,
+        14
+      ]
+    },
+    "lang-chai": {
+      "tiles": [
+        [
+          18,
+          19
+        ]
       ]
     }
   },
@@ -65,7 +88,7 @@
       "unitId": "ly-thuong-kiet",
       "at": [
         3,
-        4
+        10
       ]
     },
     {
@@ -73,7 +96,7 @@
       "unitId": "ly-thanh-tong",
       "at": [
         0,
-        4
+        10
       ]
     },
     {
@@ -81,7 +104,7 @@
       "unitId": "cam-quan-ly",
       "at": [
         3,
-        3
+        9
       ]
     },
     {
@@ -89,7 +112,7 @@
       "unitId": "cam-quan-ly",
       "at": [
         3,
-        5
+        11
       ]
     },
     {
@@ -97,7 +120,7 @@
       "unitId": "cung-thu-ly",
       "at": [
         2,
-        4
+        10
       ]
     },
     {
@@ -105,31 +128,31 @@
       "unitId": "ky-binh-ly",
       "at": [
         2,
-        3
+        9
       ]
     },
     {
       "id": "thuy-1",
       "unitId": "thuy-quan-p5",
       "at": [
-        19,
-        3
+        27,
+        7
       ]
     },
     {
       "id": "thuy-2",
       "unitId": "thuy-quan-p5",
       "at": [
-        19,
-        6
+        27,
+        14
       ]
     },
     {
       "id": "tien-1",
       "unitId": "thuyen-cung-ly",
       "at": [
-        20,
-        4
+        28,
+        10
       ]
     }
   ],
@@ -138,8 +161,8 @@
       "id": "che-cu",
       "unitId": "che-cu",
       "at": [
-        11,
-        4
+        17,
+        10
       ],
       "behavior": "hold",
       "isBoss": true,
@@ -150,8 +173,8 @@
       "id": "tc-1",
       "unitId": "thuyen-chiem-p5",
       "at": [
-        12,
-        5
+        18,
+        11
       ],
       "behavior": "hold"
     },
@@ -159,8 +182,8 @@
       "id": "tc-2",
       "unitId": "thuyen-chiem-p5",
       "at": [
-        14,
-        4
+        20,
+        8
       ],
       "behavior": "charge"
     },
@@ -168,8 +191,8 @@
       "id": "tc-3",
       "unitId": "thuyen-chiem-p5",
       "at": [
-        13,
-        6
+        20,
+        13
       ],
       "behavior": "charge"
     },
@@ -177,8 +200,8 @@
       "id": "lc-1",
       "unitId": "linh-chiem",
       "at": [
-        7,
-        2
+        10,
+        5
       ],
       "behavior": "charge"
     },
@@ -186,8 +209,8 @@
       "id": "lc-2",
       "unitId": "linh-chiem",
       "at": [
-        7,
-        6
+        10,
+        15
       ],
       "behavior": "charge"
     },
@@ -195,8 +218,8 @@
       "id": "lc-3",
       "unitId": "linh-chiem",
       "at": [
-        8,
-        4
+        11,
+        10
       ],
       "behavior": "hold"
     },
@@ -204,8 +227,8 @@
       "id": "lc-4",
       "unitId": "linh-chiem",
       "at": [
-        10,
-        1
+        14,
+        2
       ],
       "behavior": "charge"
     },
@@ -213,8 +236,8 @@
       "id": "lc-5",
       "unitId": "linh-chiem",
       "at": [
-        10,
-        8
+        14,
+        19
       ],
       "behavior": "charge"
     },
@@ -222,8 +245,8 @@
       "id": "cc-1",
       "unitId": "cung-chiem-p5",
       "at": [
-        9,
-        2
+        12,
+        7
       ],
       "behavior": "in-range"
     },
@@ -231,8 +254,8 @@
       "id": "cc-2",
       "unitId": "cung-chiem-p5",
       "at": [
-        9,
-        7
+        12,
+        13
       ],
       "behavior": "in-range"
     },
@@ -240,8 +263,8 @@
       "id": "thap-1",
       "unitId": "thap-canh-chiem",
       "at": [
-        13,
-        1
+        22,
+        4
       ],
       "tag": "thap"
     },
@@ -249,8 +272,8 @@
       "id": "thap-2",
       "unitId": "thap-canh-chiem",
       "at": [
-        13,
-        8
+        22,
+        17
       ],
       "tag": "thap"
     },
@@ -258,10 +281,28 @@
       "id": "thap-3",
       "unitId": "thap-canh-chiem",
       "at": [
+        12,
+        10
+      ],
+      "tag": "thap"
+    },
+    {
+      "id": "tc-4",
+      "unitId": "thuyen-chiem-p5",
+      "at": [
+        22,
+        10
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "lc-8",
+      "unitId": "linh-chiem",
+      "at": [
         8,
         3
       ],
-      "tag": "thap"
+      "behavior": "in-range"
     }
   ],
   "reinforcements": [
@@ -272,7 +313,7 @@
           "id": "lc-6",
           "unitId": "linh-chiem",
           "at": [
-            11,
+            16,
             0
           ],
           "behavior": "charge"
@@ -281,8 +322,8 @@
           "id": "lc-7",
           "unitId": "linh-chiem",
           "at": [
-            11,
-            9
+            16,
+            21
           ],
           "behavior": "charge"
         }
@@ -382,9 +423,72 @@
           "id": "p5-ch01-bat"
         }
       ]
+    },
+    {
+      "id": "lang-chai",
+      "trigger": {
+        "reached": "lang-chai"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p5-ch01-lang-chai"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "thuyen-chai-1",
+              "unitId": "thuy-quan-p5",
+              "at": [
+                18,
+                16
+              ],
+              "auto": true,
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong kho bến",
+      "at": [
+        16,
+        9
+      ],
+      "loot": {
+        "promo": "chien-ma-lenh"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trên đồi",
+      "at": [
+        12,
+        1
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương ở xóm nam",
+      "at": [
+        10,
+        20
+      ],
+      "supply": 6
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -450,8 +554,9 @@
     ]
   },
   "hints": [
-    "Chế Củ ở bến giữa cửa sông. Lượt 3, hoặc khi quân ta áp sát bến, ông sẽ chạy ra biển qua khe hai ô giữa hai mỏm núi phía đông.",
-    "Đưa thuyền ta chặn khe cửa biển. Chế Củ về 0 HP thì bị bắt sống. Lý Thánh Tông gục là thua."
+    "Chế Củ ở bến giữa vụng. Lượt 3, hoặc khi quân ta áp sát bến, ông sẽ chạy ra biển qua khe hai ô giữa hai dãy núi phía đông.",
+    "Đưa thuyền ta chặn khe cửa biển. Chế Củ về 0 HP thì bị bắt sống. Lý Thánh Tông gục là thua.",
+    "Làng chài bờ nam vụng không ưa quân Chiêm: tới đó có thuyền chài theo đánh."
   ],
   "rewards": {
     "materials": 2
@@ -465,5 +570,29 @@
   "dialogues": {
     "pre": "p5-ch01-pre",
     "post": "p5-ch01-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        1,
+        6
+      ],
+      "name": "Lò rèn ven đường",
+      "loot": {
+        "weapon": "giao-sat"
+      }
+    },
+    {
+      "id": "lang-chai",
+      "at": [
+        18,
+        19
+      ],
+      "name": "Làng chài bờ nam",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
 }

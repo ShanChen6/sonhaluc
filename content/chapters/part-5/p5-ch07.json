@@ -8,31 +8,54 @@
   "seed": 5106,
   "map": {
     "legend": {
-      "M": "mountain",
+      "c": "cave",
+      "x": "cliff",
       "f": "forest",
-      ".": "plain",
       "h": "hill",
-      "=": "road"
+      "M": "mountain",
+      ".": "plain",
+      "=": "road",
+      "v": "village"
     },
     "rows": [
-      "MM=MMMMMMMMMMMMMMMMMMM",
-      "Mf=ff..f.MMMff.f.fMMMM",
-      "M.=======.f..h...f.MMM",
-      "MMMMMMMM=MMMMMMMMMM.MM",
-      "Mff..f..=========..fMM",
-      "MMMMMMMMMMMMMMMM=MMMMM",
-      "Mf..ff.==========.f.fM",
-      "MMMMMMM=MMMMMMMMMMMMMM",
-      "Mff.f..=.f..ff...f.ffM",
-      "MMMMMMM=MMMMMMMMMMMMMM"
+      "M=MMMMMMMMMMMMMMMMMMMMMMMMMMMMMM",
+      ".=.ffff........hh........M.....M",
+      ".=.ffff..................M..v..M",
+      ".====================....M.....M",
+      "....fff...ffff......=....M.....M",
+      "....fff...ffff......=.ff.MMMMMMM",
+      "MMMMMMMMMMMMMMMMM...=.ff.MMMMMMM",
+      "MMMMMMMMMMMMMMMMM...=.ff.MMMMMMM",
+      "MMMM......fff.......=.ff.MMMMMMM",
+      "MMMM......fff.......=...hMMMMMMM",
+      "MMMM....=============....MMMMMMM",
+      "MMMM.hh.=.......fff......MMMMMMM",
+      "MMMM....=.......fff......MMMMMMM",
+      "MMMM.ff.=....MMMMMM.MMMMMx.....M",
+      "MMMM.ff.=....MMMMMM......x.ff..M",
+      "MMMM.ff.=.......fff.MMMMMx.ff..M",
+      "MMMM....=.......fffMMMMMMc.....M",
+      "MMMM....=======....MMMMMMx...c.M",
+      "MMMM......fff.=....MMMMMMx.....M",
+      "MMMMMMMMM.fff.=..h.MMMMMMMMMMMMM",
+      "MMMMMMMMMMMM..=..MMMMMMMMMMMMMMM",
+      "MMMMMMMMMMMM..=..MMMMMMMMMMMMMMM"
     ]
   },
   "areas": {
     "ra": {
       "tiles": [
         [
-          7,
-          9
+          14,
+          21
+        ]
+      ]
+    },
+    "dong-khe": {
+      "tiles": [
+        [
+          29,
+          17
         ]
       ]
     }
@@ -45,8 +68,8 @@
       "id": "than-canh-phuc",
       "unitId": "than-canh-phuc",
       "at": [
-        10,
-        2
+        12,
+        5
       ]
     },
     {
@@ -61,32 +84,32 @@
       "id": "dan-2",
       "unitId": "dan-binh-khe-dong",
       "at": [
-        12,
-        6
+        22,
+        7
       ]
     },
     {
       "id": "dan-3",
       "unitId": "dan-binh-khe-dong",
       "at": [
-        10,
-        8
+        6,
+        14
       ]
     },
     {
       "id": "cung-1",
       "unitId": "cung-thu-ly",
       "at": [
-        14,
-        4
+        17,
+        12
       ]
     },
     {
       "id": "ky-1",
       "unitId": "ky-binh-ly",
       "at": [
-        4,
-        1
+        16,
+        18
       ]
     }
   ],
@@ -95,7 +118,7 @@
       "id": "xe-1",
       "unitId": "xe-luong-tong",
       "at": [
-        2,
+        0,
         1
       ],
       "behavior": "flee",
@@ -106,8 +129,8 @@
       "id": "ap-1",
       "unitId": "ap-tai-tong",
       "at": [
-        3,
-        1
+        0,
+        3
       ],
       "behavior": "charge"
     },
@@ -115,7 +138,7 @@
       "id": "xe-2",
       "unitId": "xe-luong-tong",
       "at": [
-        2,
+        1,
         0
       ],
       "behavior": "flee",
@@ -126,8 +149,8 @@
       "id": "ap-2",
       "unitId": "ap-tai-tong",
       "at": [
-        1,
-        1
+        0,
+        2
       ],
       "behavior": "charge"
     }
@@ -140,8 +163,8 @@
           "id": "xe-3",
           "unitId": "xe-luong-tong",
           "at": [
-            2,
-            0
+            0,
+            1
           ],
           "behavior": "flee",
           "goalArea": "ra",
@@ -151,8 +174,8 @@
           "id": "ap-3",
           "unitId": "ap-tai-tong",
           "at": [
-            3,
-            1
+            0,
+            3
           ],
           "behavior": "charge"
         },
@@ -160,8 +183,8 @@
           "id": "xe-4",
           "unitId": "xe-luong-tong",
           "at": [
-            2,
-            1
+            1,
+            0
           ],
           "behavior": "flee",
           "goalArea": "ra",
@@ -171,8 +194,8 @@
           "id": "ap-4",
           "unitId": "ap-tai-tong",
           "at": [
-            1,
-            1
+            0,
+            2
           ],
           "behavior": "charge"
         }
@@ -185,8 +208,8 @@
           "id": "xe-5",
           "unitId": "xe-luong-tong",
           "at": [
-            2,
-            0
+            0,
+            1
           ],
           "behavior": "flee",
           "goalArea": "ra",
@@ -196,8 +219,8 @@
           "id": "ap-5",
           "unitId": "ap-tai-tong",
           "at": [
-            3,
-            1
+            0,
+            3
           ],
           "behavior": "charge"
         },
@@ -205,8 +228,8 @@
           "id": "xe-6",
           "unitId": "xe-luong-tong",
           "at": [
-            2,
-            1
+            1,
+            0
           ],
           "behavior": "flee",
           "goalArea": "ra",
@@ -216,8 +239,8 @@
           "id": "ap-6",
           "unitId": "ap-tai-tong",
           "at": [
-            1,
-            1
+            0,
+            2
           ],
           "behavior": "charge"
         }
@@ -230,8 +253,8 @@
           "id": "xe-7",
           "unitId": "xe-luong-tong",
           "at": [
-            2,
-            0
+            0,
+            1
           ],
           "behavior": "flee",
           "goalArea": "ra",
@@ -241,8 +264,8 @@
           "id": "ap-7",
           "unitId": "ap-tai-tong",
           "at": [
-            3,
-            1
+            0,
+            3
           ],
           "behavior": "charge"
         },
@@ -250,8 +273,8 @@
           "id": "xe-8",
           "unitId": "xe-luong-tong",
           "at": [
-            2,
-            1
+            1,
+            0
           ],
           "behavior": "flee",
           "goalArea": "ra",
@@ -261,8 +284,8 @@
           "id": "ap-8",
           "unitId": "ap-tai-tong",
           "at": [
-            1,
-            1
+            0,
+            2
           ],
           "behavior": "charge"
         }
@@ -275,8 +298,8 @@
           "id": "xe-9",
           "unitId": "xe-luong-tong",
           "at": [
-            2,
-            0
+            0,
+            1
           ],
           "behavior": "flee",
           "goalArea": "ra",
@@ -286,8 +309,8 @@
           "id": "ap-9",
           "unitId": "ap-tai-tong",
           "at": [
-            3,
-            1
+            0,
+            3
           ],
           "behavior": "charge"
         },
@@ -295,8 +318,8 @@
           "id": "xe-10",
           "unitId": "xe-luong-tong",
           "at": [
-            2,
-            1
+            1,
+            0
           ],
           "behavior": "flee",
           "goalArea": "ra",
@@ -306,8 +329,8 @@
           "id": "ap-10",
           "unitId": "ap-tai-tong",
           "at": [
-            1,
-            1
+            0,
+            2
           ],
           "behavior": "charge"
         }
@@ -320,8 +343,8 @@
           "id": "tk-1",
           "unitId": "ky-tong-p5",
           "at": [
-            2,
-            0
+            1,
+            4
           ],
           "behavior": "charge"
         },
@@ -329,8 +352,8 @@
           "id": "tk-2",
           "unitId": "ky-tong-p5",
           "at": [
-            2,
-            1
+            0,
+            4
           ],
           "behavior": "charge"
         }
@@ -363,10 +386,73 @@
           "id": "p5-ch07-xe"
         }
       ]
+    },
+    {
+      "id": "dong-khe",
+      "trigger": {
+        "reached": "dong-khe"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p5-ch07-dong-khe"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "dan-4",
+              "unitId": "dan-binh-khe-dong",
+              "at": [
+                28,
+                17
+              ],
+              "auto": true,
+              "behavior": "charge"
+            },
+            {
+              "id": "dan-5",
+              "unitId": "dan-binh-khe-dong",
+              "at": [
+                29,
+                16
+              ],
+              "auto": true,
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
     }
   ],
   "vision": 4,
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong động",
+      "at": [
+        30,
+        18
+      ],
+      "loot": {
+        "promo": "an-trien"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương bản trên núi",
+      "at": [
+        30,
+        1
+      ],
+      "loot": {
+        "weapon": "no-cung"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -433,8 +519,9 @@
     ]
   },
   "hints": [
-    "Xe lương Tống đi theo đường từ cửa ải phía bắc uốn qua ba khe núi xuống lối ra phía nam. Xe nặng không vượt núi được; tới lối ra là thoát. Kỵ binh cũng chỉ qua núi ở các khe đường.",
-    "Thân Cảnh Phúc bắn từ ô rừng thì địch không phản đòn được. Đêm: chỉ thấy địch trong 4 ô."
+    "Xe lương Tống đi theo đường từ cửa ải phía tây bắc, uốn qua ba khúc thung lũng xuống lối ra phía nam. Xe nặng không vượt núi được; tới lối ra là thoát. Kỵ binh cũng chỉ đi trong thung.",
+    "Thân Cảnh Phúc bắn từ ô rừng thì địch không phản đòn được. Đêm: chỉ thấy địch trong 4 ô.",
+    "Động Khe phía đông có anh em du kích đang nấp: tới đó họ ra đánh cùng."
   ],
   "rewards": {
     "materials": 2
@@ -447,5 +534,29 @@
   "dialogues": {
     "pre": "p5-ch07-pre",
     "post": "p5-ch07-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "ban-nui",
+      "at": [
+        28,
+        2
+      ],
+      "name": "Bản trên núi",
+      "loot": {
+        "item": "luong-kho"
+      }
+    },
+    {
+      "id": "dong-ngoai",
+      "at": [
+        25,
+        16
+      ],
+      "name": "Cửa động",
+      "loot": {
+        "item": "thuoc-nam"
+      }
+    }
+  ]
 }

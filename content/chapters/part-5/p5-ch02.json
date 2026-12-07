@@ -8,98 +8,119 @@
   "seed": 5102,
   "map": {
     "legend": {
+      "W": "citadel-wall",
       "f": "forest",
+      "F": "fort",
+      "g": "gate",
+      "G": "gate-closed",
       "h": "hill",
       ".": "plain",
       "=": "road",
-      "#": "citadel-wall",
-      "G": "gate",
-      "D": "gate-closed",
-      "k": "fort"
+      "v": "village"
     },
     "rows": [
-      "ffff..hh....##########",
-      "f..f........#....#...#",
-      "..f....f....#.k..#...#",
-      ".....=====..##D####D##",
-      "====.=...=..G........#",
-      "...f.=...=..#........#",
-      "..f..=====..##D###...#",
-      ".f..........#....#.k.#",
-      "ff....h.....#...k#...#",
-      "fff..hh.....##########"
+      "ffffffffffffffffffffffffffffffff",
+      ".............hh.................",
+      "..fff...........................",
+      "..fff..======v..................",
+      "..fff..=.......WWWWWWWWWWWWWWWW.",
+      "..fff..=.......W...W....WFFFFFW.",
+      ".......=..fff..W...W....WFFFFFW.",
+      ".......=..fff..W...W....WFFFFFW.",
+      ".h.....=.......WWGWWWGW.WFFFFFW.",
+      ".......=.......W........WWGWWWW.",
+      "===============g..............W.",
+      ".......=.......g..............W.",
+      ".h.....=.......W..............W.",
+      ".......=..fff..W........FFFFFFW.",
+      "..fff..=..fff..Wffff....FFFFFFW.",
+      "..fff..=..fff..Wffff....FFFFFFW.",
+      "..fff..=.......Wffff....FFFFFFW.",
+      "..fff..=.......WWWWWWWWWWWWWWWW.",
+      "..fff..=====v=..................",
+      ".............v......fffff...fff.",
+      "....................fffff...fff.",
+      "ffffffffffffffffffffffffffffffff"
     ]
   },
   "areas": {
     "thoat": {
       "rect": [
         0,
-        3,
+        8,
         1,
-        6
+        13
       ]
     },
     "khoa-1": {
       "tiles": [
         [
-          14,
-          4
+          17,
+          9
         ]
       ]
     },
     "khoa-2": {
       "tiles": [
         [
-          14,
-          5
+          21,
+          9
         ]
       ]
     },
     "cua-1": {
       "tiles": [
         [
-          14,
-          3
+          17,
+          8
         ]
       ]
     },
     "cua-2": {
       "tiles": [
         [
-          14,
-          6
+          21,
+          8
         ]
       ]
     },
     "canh-cong": {
       "rect": [
-        10,
-        3,
-        13,
-        6
+        12,
+        8,
+        17,
+        13
       ]
     },
     "canh-trong": {
       "rect": [
-        15,
-        4,
-        20,
-        6
+        22,
+        10,
+        29,
+        16
       ]
     },
     "khoa-3": {
       "tiles": [
         [
-          19,
-          4
+          26,
+          10
         ]
       ]
     },
     "cua-3": {
       "tiles": [
         [
-          19,
-          3
+          26,
+          9
+        ]
+      ]
+    },
+    "quan-muoi": {
+      "tiles": [
+        [
+          12,
+          18
         ]
       ]
     }
@@ -112,56 +133,56 @@
       "id": "than-canh-phuc",
       "unitId": "than-canh-phuc",
       "at": [
-        2,
-        4
+        3,
+        10
       ]
     },
     {
       "id": "ly-thuong-kiet",
       "unitId": "ly-thuong-kiet",
       "at": [
-        1,
-        5
+        2,
+        11
       ]
     },
     {
       "id": "hoang-kim-man",
       "unitId": "hoang-kim-man",
       "at": [
-        3,
-        5
+        4,
+        11
       ]
     },
     {
       "id": "luu-ky",
       "unitId": "luu-ky",
       "at": [
-        3,
-        3
+        4,
+        9
       ]
     },
     {
       "id": "dan-1",
       "unitId": "dan-binh-khe-dong",
       "at": [
-        1,
-        3
+        2,
+        9
       ]
     },
     {
       "id": "ts-1",
       "unitId": "trinh-sat-dai-viet",
       "at": [
-        13,
-        1
+        17,
+        6
       ]
     },
     {
       "id": "ts-2",
       "unitId": "trinh-sat-dai-viet",
       "at": [
-        15,
-        8
+        21,
+        6
       ]
     }
   ],
@@ -170,8 +191,8 @@
       "id": "ng-1",
       "unitId": "canh-tong",
       "at": [
-        11,
-        3
+        16,
+        9
       ],
       "behavior": "hold",
       "tag": "canh-cong"
@@ -180,8 +201,8 @@
       "id": "ng-2",
       "unitId": "canh-tong",
       "at": [
-        11,
-        6
+        16,
+        12
       ],
       "behavior": "hold",
       "tag": "canh-cong"
@@ -190,8 +211,8 @@
       "id": "ng-3",
       "unitId": "canh-tong",
       "at": [
-        16,
-        5
+        24,
+        11
       ],
       "behavior": "hold",
       "tag": "canh-trong"
@@ -200,8 +221,8 @@
       "id": "ng-4",
       "unitId": "no-tong",
       "at": [
-        18,
-        4
+        27,
+        12
       ],
       "behavior": "hold",
       "tag": "canh-trong"
@@ -210,8 +231,8 @@
       "id": "ng-5",
       "unitId": "canh-tong",
       "at": [
-        20,
-        6
+        28,
+        15
       ],
       "behavior": "hold",
       "tag": "canh-trong"
@@ -220,8 +241,8 @@
       "id": "tuan-1",
       "unitId": "linh-tong",
       "at": [
-        8,
-        1
+        9,
+        4
       ],
       "behavior": "hold"
     },
@@ -229,8 +250,17 @@
       "id": "tuan-2",
       "unitId": "linh-tong",
       "at": [
-        8,
-        8
+        9,
+        17
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "ng-6",
+      "unitId": "no-tong",
+      "at": [
+        23,
+        15
       ],
       "behavior": "hold"
     }
@@ -279,7 +309,8 @@
           "units": [
             "ng-3",
             "ng-4",
-            "ng-5"
+            "ng-5",
+            "ng-6"
           ],
           "behavior": "charge"
         },
@@ -306,7 +337,7 @@
               "unitId": "ky-tong-p5",
               "at": [
                 9,
-                9
+                21
               ],
               "behavior": "charge"
             },
@@ -386,6 +417,26 @@
           "id": "p5-ch02-ban-do"
         }
       ]
+    },
+    {
+      "id": "quan-muoi",
+      "trigger": {
+        "reached": "quan-muoi"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p5-ch02-quan-muoi"
+        },
+        {
+          "type": "remove",
+          "units": [
+            "tuan-1",
+            "tuan-2"
+          ],
+          "text": "Lái muối đem rượu dụ hai toán lính tuần về quán. Đường ngoài trại vắng hẳn."
+        }
+      ]
     }
   ],
   "vision": 3,
@@ -395,9 +446,21 @@
       "tag": "ban-do",
       "name": "Bản Đồ Kho Lương (hư cấu)",
       "at": [
-        19,
-        2
+        28,
+        5
       ]
+    },
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong kho trại",
+      "at": [
+        29,
+        16
+      ],
+      "loot": {
+        "promo": "binh-phu"
+      }
     }
   ],
   "objectives": {
@@ -481,7 +544,8 @@
   },
   "hints": [
     "Đêm: chỉ thấy địch trong 3 ô. Bước vào vùng quanh cổng trại hoặc sân trong là lính canh báo động, kỵ binh kéo tới.",
-    "Đứng vào ô ngay trong cửa buồng là mở khóa. Bản đồ nằm trong phòng sổ sách góc đông bắc."
+    "Đứng vào ô ngay dưới cửa buồng là mở khóa. Bản đồ nằm trong phòng sổ sách góc đông bắc trại; cửa phòng mở từ sân trong.",
+    "Lái muối ở quán phía tây nam quen lính tuần: ghé quán thì họ dụ lính tuần đi uống rượu."
   ],
   "rewards": {
     "materials": 2
@@ -497,5 +561,29 @@
   "dialogues": {
     "pre": "p5-ch02-pre",
     "post": "p5-ch02-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "quan-muoi",
+      "at": [
+        12,
+        18
+      ],
+      "name": "Quán lái muối",
+      "loot": {
+        "item": "ruou-khao-quan"
+      }
+    },
+    {
+      "id": "xom-bac",
+      "at": [
+        13,
+        3
+      ],
+      "name": "Xóm ngoài trại",
+      "loot": {
+        "item": "thuoc-nam"
+      }
+    }
+  ]
 }
