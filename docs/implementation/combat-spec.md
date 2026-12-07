@@ -243,3 +243,16 @@ Shan đồng ý cỡ bản đồ theo loại chương. Phần 1: Ch.1 20×14, Ch
 ## Ghi chú triển khai: mẫu bản đồ khám phá Ch.1 (07/12/2026)
 
 Shan chốt cỡ 32×22 (chương thường) và 40×28 (trận lớn), thay cho cỡ ở mục trên. Ch.1 vẽ tay 32×22: túi đồi tây bắc chỉ vào qua cửa động (rương lúa); suối chia đôi bản đồ, ba chỗ qua (đầu nguồn cạn, cầu tre, chỗ cạn nam); trang hào trưởng có tường bao, cổng nam khóa (`gate-closed`). Hai cách vào: nhặt "Chìa khóa cổng trang" ở lều quản trang (sự kiện `collected:chia-khoa` → `set-tiles` cổng thành `gate` + cảnh `p1-ch01-chia-khoa`), hoặc tới xóm Mía nghe ông lão kể (sự kiện `reached: xom-mia` → mở hang ở tường đông + cảnh `p1-ch01-loi-mon`). Không cần cơ chế mới: dùng `items`, `events`, `areas` sẵn có.
+
+## Thủy chiến (Shan chốt 07/12/2026)
+
+Số trong `constants.json` → `naval` (số tạm).
+
+- **Người dưới nước** (không phải thuyền, không ngồi trên thuyền, đứng ở ô có thẻ `water` trừ bến đò): bên đánh vào được `+swimAvoid` Hit (khó né) và mục tiêu mất `swimDef` Thủ; người dưới nước **không đánh trả**.
+- **Bơi chậm:** `amphibious` đi sông sâu và bãi cọc 4 điểm/ô, nước nông 2 điểm/ô (bộ binh thường vẫn 3 điểm ở nước nông, không vào sông sâu).
+- **Dòng chảy:** `map.current` là hướng xuôi dòng (`N/S/E/W`). Trên ô nước, bước xuôi dòng bớt `currentStep` điểm (tối thiểu 1), ngược dòng thêm `currentStep`. Chương có thủy triều: lúc nước lên dòng chảy đảo chiều (triều đẩy vào). Đang đặt ở p1-ch07, p1-ch08, p3-ch04, p3-ch07, p6-ch14 (đều xuôi về phía đông).
+- **Áp mạn** (`action: grapple`): thuyền đang chở quân đứng kề thuyền địch; người trên thuyền có vũ khí đánh gần, Công cao nhất nhảy sang đánh (giao tranh thường, thuyền địch phản đòn). Hạ được thuyền thường (không phải chủ tướng, không chở ai) thì **cướp thuyền**: thuyền sang phe ta với nửa HP, tính như đã hạ (`down:<tag>`, đếm `seized`).
+- **Đục thuyền** (`action: sabotage`): người đứng dưới nước kề thuyền địch gây `sabotageDamage` sát thương cố định, không bị đánh trả. Đếm `sabotage:<id>`.
+- **Thuyền chìm:** người trên thuyền rơi xuống nước ngay chỗ thuyền (hoặc ô kề). Ai không đứng được dưới nước thì tạm bơi như lội nước (`swimming` giữ cách đi cũ) tới khi bước lên ô không phải nước.
+- **Hình ảnh:** thuyền vẽ thân nhọn mũi, quay theo bước đi cuối (`facing`); lâu thuyền to và có lầu, thuyền vận tải có hòm, hỏa thuyền có lửa. Ô nước có mũi tên trắng chỉ hướng dòng chảy lúc này. Đồng hồ con nước ở cột bên.
+- AI địch chưa dùng áp mạn và đục thuyền.

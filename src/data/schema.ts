@@ -145,6 +145,8 @@ export const chapterSchema = z
       .object({
         legend: z.record(z.string().length(1), z.string()),
         rows: z.array(z.string().min(1)).min(1),
+        /** Hướng xuôi dòng của sông (thủy chiến). */
+        current: z.enum(["N", "S", "E", "W"]).optional(),
         environment: z
           .object({
             kind: z.literal("tide"),

@@ -318,6 +318,18 @@ export default function BattleStage({ view, onTile, onHover, onLayout }: Props) 
               const yy = y * size + size * 0.55;
               tiles.moveTo(x * size + size * 0.2, yy).bezierCurveTo(x * size + size * 0.4, yy - size * 0.12, x * size + size * 0.6, yy + size * 0.12, x * size + size * 0.8, yy).stroke({ width: 1.2, color: INK, alpha: 0.35 });
             }
+            if (v.grid.current && (x + y) % 2 === 0 && (id === "river" || id === "shallow-water" || id === "stake-hidden" || id === "stake-revealed")) {
+              // Dòng chảy: mũi tên nhỏ chỉ hướng xuôi dòng lúc này.
+              const [dx, dy] = { N: [0, -1], S: [0, 1], E: [1, 0], W: [-1, 0] }[v.grid.current] as [number, number];
+              const cx = x * size + size / 2;
+              const cy = y * size + size * 0.28;
+              const a = size * 0.12;
+              tiles
+                .moveTo(cx - dx * a - dy * a, cy - dy * a - dx * a)
+                .lineTo(cx + dx * a, cy + dy * a)
+                .lineTo(cx - dx * a + dy * a, cy - dy * a + dx * a)
+                .stroke({ width: 1.5, color: 0xffffff, alpha: 0.45 });
+            }
           }
         }
         for (let i = 0; i <= v.grid.width; i++) tiles.moveTo(i * size, 0).lineTo(i * size, v.grid.height * size);
@@ -363,7 +375,30 @@ export default function BattleStage({ view, onTile, onHover, onLayout }: Props) 
           const alpha = u.acted && !u.passive && u.faction === v.phase ? 0.45 : 1;
           // Công trình vẽ ô vuông, đơn vị vẽ hình tròn.
           if (u.structure) g.rect(-r, -r, r * 2, r * 2).fill({ color, alpha }).stroke({ width: 2, color: INK, alpha: 0.6 });
-          else g.circle(0, 0, r).fill({ color, alpha });
+          else if (u.moveType === "boat-light" || u.moveType === "boat-heavy") {
+            // Thuyền: thân nhọn mũi, quay theo hướng vừa đi; lâu thuyền to và có lầu, thuyền vận tải chở hòm, hỏa thuyền có lửa.
+            const hull = new PIXI.Graphics();
+            const big = u.moveType === "boat-heavy";
+            const L = size * (big ? 0.48 : 0.42);
+            const W = size * (big ? 0.27 : 0.18);
+            hull
+              .moveTo(L, 0)
+              .lineTo(L * 0.45, -W)
+              .lineTo(-L * 0.85, -W)
+              .lineTo(-L, -W * 0.5)
+              .lineTo(-L, W * 0.5)
+              .lineTo(-L * 0.85, W)
+              .lineTo(L * 0.45, W)
+              .closePath()
+              .fill({ color, alpha })
+              .stroke({ width: 2, color: INK, alpha: 0.6 });
+            const wid = u.weapon.id;
+            if (wid.startsWith("lau-thuyen")) hull.rect(-L * 0.55, -W * 0.6, L * 0.6, W * 1.2).stroke({ width: 2, color: GOLD });
+            else if (wid === "thuyen-van-tai") hull.rect(-L * 0.6, -W * 0.45, L * 0.3, W * 0.9).rect(-L * 0.2, -W * 0.45, L * 0.3, W * 0.9).stroke({ width: 1.5, color: GOLD });
+            else if (wid === "thuyen-hoa-cong") hull.circle(-L * 0.55, 0, W * 0.5).fill({ color: 0xe8862a });
+            hull.rotation = { E: 0, S: Math.PI / 2, W: Math.PI, N: -Math.PI / 2 }[u.facing ?? (u.faction === "player" ? "E" : "W")];
+            c.addChild(hull);
+          } else g.circle(0, 0, r).fill({ color, alpha });
           if (u.isProtected || u.isBoss) g.circle(0, 0, r + 3).stroke({ width: 3, color: GOLD });
           if (u.stuck) g.moveTo(-r, -r).lineTo(r, r).moveTo(r, -r).lineTo(-r, r).stroke({ width: 2, color: INK, alpha: 0.7 });
           if (u.id === v.selectedId) g.circle(0, 0, r + 6).stroke({ width: 2, color: INK });

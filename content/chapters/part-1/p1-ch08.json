@@ -52,6 +52,7 @@
       "fffff.......hhhhh.sssssss.hhhhh.ffffmmmm",
       "fffff.......hhhhh.sssssss.......ffffmmmm"
     ],
+    "current": "E",
     "environment": {
       "kind": "tide",
       "pattern": [

@@ -1,5 +1,5 @@
 {
-  "$comment": "Địa hình cơ bản. moveCost null = không đi được. Số tạm. stake-hidden/stake-revealed/mudflat là địa hình theo con nước (environment.overrides trong file chương). rampart/gate/gate-closed/cave/cave-sealed/ferry/dike/palace/cliff/citadel-wall thêm ở M4 (thành, cổng, động núi, bến đò, đê). `visit` (07/12/2026): ô ghé được, mỗi ô một lần mỗi trận, `chance`% có đồ rút theo `weight` trong `loot` (ngẫu nhiên theo từng lần vào trận). smithy = lò rèn.",
+  "$comment": "Địa hình cơ bản. moveCost null = không đi được. Số tạm. stake-hidden/stake-revealed/mudflat là địa hình theo con nước (environment.overrides trong file chương). rampart/gate/gate-closed/cave/cave-sealed/ferry/dike/palace/cliff/citadel-wall thêm ở M4 (thành, cổng, động núi, bến đò, đê). `visit` (07/12/2026): ô ghé được, mỗi ô một lần mỗi trận, `chance`% có đồ rút theo `weight` trong `loot` (ngẫu nhiên theo từng lần vào trận). smithy = lò rèn. Lội nước (07/12/2026): người lội nước đi sông sâu 4, nước nông 2 (người bơi chậm).",
   "terrain": [
     {
       "id": "plain",
@@ -111,7 +111,7 @@
         "heavy": null,
         "boat-light": 1,
         "boat-heavy": 2,
-        "amphibious": 1
+        "amphibious": 2
       },
       "avoid": 0,
       "defBonus": 0,
@@ -129,7 +129,7 @@
         "heavy": null,
         "boat-light": 1,
         "boat-heavy": 1,
-        "amphibious": 2
+        "amphibious": 4
       },
       "avoid": 0,
       "defBonus": 0,
@@ -257,7 +257,7 @@
         "heavy": null,
         "boat-light": 1,
         "boat-heavy": 1,
-        "amphibious": 2
+        "amphibious": 4
       },
       "avoid": 0,
       "defBonus": 0,
@@ -275,7 +275,7 @@
         "heavy": null,
         "boat-light": 2,
         "boat-heavy": null,
-        "amphibious": 2
+        "amphibious": 4
       },
       "avoid": 10,
       "defBonus": 0,

@@ -46,12 +46,21 @@ test("thuyền chở người đi chậm hơn; thả người xuống bờ kề 
   assert.throws(() => applyCommand(setup, s2, { type: "act", unitId: "thuyen", to: [2, 1], action: { kind: "drop", passengerId: "bo", at: [3, 1] } }));
 });
 
-test("thuyền chìm: người trên thuyền bơi vào bờ gần nhất, không có bờ thì gục", () => {
+test("thuyền chìm: người trên thuyền rơi xuống nước, bơi chậm, lên bờ thì đi lại như cũ", () => {
   let s = applyCommand(setup, start(), { type: "act", unitId: "bo", to: [1, 0], action: { kind: "board", boatId: "thuyen" } }).state;
   s = { ...s, units: s.units.map((u) => (u.id === "thuyen" ? { ...u, hp: 0 } : u)) };
   const r = applyCommand(setup, s, { type: "act", unitId: "bo2", to: [0, 2], action: { kind: "wait" } });
   const me = r.state.units.find((u) => u.id === "bo")!;
   assert.equal(me.aboard, undefined);
-  assert.ok(me.hp > 0 && me.pos[0] <= 1);
+  assert.deepEqual(me.pos, [2, 0]);
+  assert.equal(me.swimming, "foot");
+  assert.equal(me.moveType, "amphibious");
   assert.ok(r.events.some((e) => e.type === "overboard"));
+  // Sang lượt sau bơi vào bờ (sông sâu 4 điểm/ô nên chỉ nhích được ít) rồi đi lại bằng chân.
+  let t = applyCommand(setup, r.state, { type: "end-turn" }).state;
+  while (t.phase !== "player") t = applyCommand(setup, t, { type: "end-turn" }).state;
+  t = applyCommand(setup, t, { type: "act", unitId: "bo", to: [1, 0], action: { kind: "wait" } }).state;
+  const back = t.units.find((u) => u.id === "bo")!;
+  assert.equal(back.moveType, "foot");
+  assert.equal(back.swimming, undefined);
 });

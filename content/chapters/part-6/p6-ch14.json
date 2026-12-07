@@ -28,6 +28,7 @@
       "..f...h.....f.....v...",
       "ff....v....f.....h..ff"
     ],
+    "current": "E",
     "environment": {
       "kind": "tide",
       "pattern": [

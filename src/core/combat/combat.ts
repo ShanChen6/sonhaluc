@@ -2,7 +2,7 @@
 // 1. dự báo cả hai bên, 2. bên đánh ra đòn, 3. bên bị đánh phản đòn nếu còn sống và trong tầm,
 // 4. Follow-up của bên nhanh hơn ≥ followUpSpdGap, 5. trừ Độ bền cho mỗi đòn đã ra tay (kể cả trượt).
 
-import { manhattan, terrainAt, type Pos } from "../grid/grid";
+import { manhattan, swimmingIn, terrainAt, type Pos } from "../grid/grid";
 import type { Rng } from "../rng";
 import type { Faction, Grid, RuleSet, SupportBonus, TriangleClass, UnitState } from "../types";
 
@@ -109,7 +109,10 @@ export function strikeStats(ctx: CombatContext, me: Side, foe: Side, durability 
   const terrainBonus = myTile.tags.includes("high-ground") && (w.type === "bow" || w.type === "crossbow") ? 1 : 0;
 
   const skill = ctx.bonus?.(me.unit, me.pos, foe.unit, initiating) ?? 0;
-  const baseDmg = Math.max(0, atk + might + terrainBonus + skill + tri * r.triangle.damage - (def + foeTile.defBonus));
+  // Người đứng dưới nước (không phải thuyền): khó né, khó đỡ.
+  const foeSwim = swimmingIn(foe.unit, foeTile);
+  const swimDef = foeSwim ? (r.naval?.swimDef ?? 0) : 0;
+  const baseDmg = Math.max(0, atk + might + terrainBonus + skill + tri * r.triangle.damage - Math.max(0, def + foeTile.defBonus - swimDef));
   const effective = w.effectiveAgainst?.some((e) =>
     e === "fortification" ? foeTile.tags.includes("fortification") : e === "cavalry" ? foe.unit.moveType === "cavalry" : e === "shield" ? !!foe.unit.shield : foe.unit.moveType === "boat-heavy",
   ) ?? false;
@@ -127,7 +130,7 @@ export function strikeStats(ctx: CombatContext, me: Side, foe: Side, durability 
     (w.type === "bow" || w.type === "crossbow") && dist === 1 && r.rangedPenalty.narrowTerrainTags.some((t) => myTile.tags.includes(t));
 
   const lowMorale = moraleTier(set, myMorale) === "low";
-  const avoid = foe.unit.stats.spd * r.hit.avoidSpdMult + foe.unit.stats.lck + foeTile.avoid + (foeSup?.avoid ?? 0);
+  const avoid = foe.unit.stats.spd * r.hit.avoidSpdMult + foe.unit.stats.lck + foeTile.avoid + (foeSup?.avoid ?? 0) - (foeSwim ? (r.naval?.swimAvoid ?? 0) : 0);
   const hitRaw =
     baseHitW +
     me.unit.stats.dex * r.hit.dexMult +
@@ -161,7 +164,9 @@ export function forecast(ctx: CombatContext, attacker: UnitState, from: Pos, def
   const dTile = terrainAt(ctx.grid, ctx.set, defender.pos[0], defender.pos[1]);
   const isRanged = defender.weapon.type === "bow" || defender.weapon.type === "crossbow";
   const cornered = isRanged && manhattan(from, defender.pos) === 1 && ctx.set.rules.rangedPenalty.narrowTerrainTags.some((t) => dTile.tags.includes(t));
-  if (cornered || defender.passive || ctx.noCounter?.(attacker, from, defender)) return { attacker: atk, defender: { ...def, canStrike: false, strikes: 0 } };
+  // Người dưới nước chỉ lo giữ mình, không đánh trả.
+  const swimming = swimmingIn(defender, dTile);
+  if (cornered || swimming || defender.passive || ctx.noCounter?.(attacker, from, defender)) return { attacker: atk, defender: { ...def, canStrike: false, strikes: 0 } };
   return { attacker: atk, defender: def };
 }
 

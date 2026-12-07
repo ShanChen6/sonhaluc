@@ -22,6 +22,8 @@ import {
   visionOf,
   boatsFor,
   dropTiles,
+  grappleTargets,
+  sabotageTargets,
   passengersOf,
   visitAt,
   windAt,
@@ -187,7 +189,13 @@ function describe(e: BattleEvent, s: BattleState): string | null {
     case "drop":
       return `${name(e.boatId)} thả ${name(e.unitId)} lên bờ`;
     case "overboard":
-      return e.at ? `Thuyền chìm: ${name(e.unitId)} bơi vào bờ` : `Thuyền chìm: ${name(e.unitId)} gục`;
+      return e.at ? `Thuyền chìm: ${name(e.unitId)} rơi xuống nước` : `Thuyền chìm: ${name(e.unitId)} gục`;
+    case "grapple":
+      return `${name(e.boatId)} áp mạn ${name(e.targetId)}: ${name(e.unitId)} nhảy sang đánh`;
+    case "seized":
+      return `${name(e.by)} cướp được ${name(e.unitId)}: thuyền sang phe ta`;
+    case "sabotage":
+      return `${name(e.unitId)} đục ${name(e.targetId)}: thuyền mất ${e.damage} HP`;
     case "visit": {
       const l = e.loot;
       const what = !l ? "không có gì" : l.supply ? `Lương thảo +${l.supply}` : l.money ? `${l.money} quan` : l.materials ? `${l.materials} vật liệu rèn` : l.promo ? (PROMOTION_ITEMS[l.promo as PromotionItem] ?? l.promo) : (e.name ?? "một món đồ");
@@ -514,6 +522,22 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
           });
         for (const pas of passengersOf(state, selected))
           if (dropTiles(setup, state, selected, to, pas).length) out.push({ key: `drop-${pas.id}`, label: `Thả ${pas.name} lên bờ`, act: () => setMode({ k: "drop", id: selected.id, to, passengerId: pas.id }) });
+        for (const t of grappleTargets(setup, state, selected, to))
+          out.push({
+            key: `grapple-${t.id}`,
+            label: `Áp mạn: ${t.name}`,
+            act: () => {
+              if (tryRun({ type: "act", unitId: selected.id, to, action: { kind: "grapple", targetId: t.id } })) setMode({ k: "idle" });
+            },
+          });
+        for (const t of sabotageTargets(setup, state, selected, to))
+          out.push({
+            key: `sabotage-${t.id}`,
+            label: `Đục thuyền: ${t.name}`,
+            act: () => {
+              if (tryRun({ type: "act", unitId: selected.id, to, action: { kind: "sabotage", targetId: t.id } })) setMode({ k: "idle" });
+            },
+          });
         if (bag.some((b) => b.kind === "item")) out.push({ key: "items", label: "Dùng đồ", act: () => setMode({ k: "items", id: selected.id, to }) });
         if (bag.some((b) => b.kind === "weapon")) out.push({ key: "equip", label: "Trang bị", act: () => setMode({ k: "equip", id: selected.id, to }) });
         const mates = partnersFrom(selected, to);
@@ -888,6 +912,7 @@ function UnitCard({ u, cargo }: { u: UnitState; cargo?: string[] }) {
         {u.name} <span className="font-normal text-dam">({u.faction === "player" ? "ta" : "địch"})</span>
         {u.moveType === "cavalry" && <span data-testid="role" className="font-normal"> · Kỵ binh</span>}
         {u.shield && <span data-testid="role" className="font-normal"> · Khiên binh</span>}
+        {u.swimming && <span data-testid="swimming" className="font-normal"> · Đang bơi (đi chậm, không đánh trả)</span>}
         {(u.isProtected || u.isBoss) && <span className="ml-1 text-son">★</span>}
         {u.stuck && <span className="ml-1 text-son">(mắc cọc)</span>}
         {u.structure && <span className="ml-1 text-dam">(công trình)</span>}

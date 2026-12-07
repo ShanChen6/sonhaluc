@@ -6,6 +6,7 @@ Ngày theo giờ Việt Nam (UTC+7).
 
 | Ngày | Quyết định | Chi tiết |
 | :--- | :--- | :--- |
+| 07/12/2026 | **Người dưới nước và thủy chiến**: người lội nước bơi chậm (sông sâu 4, nông 2 điểm/ô); ai đứng dưới nước bị trừ né/thủ, không đánh trả. Thêm dòng chảy (xuôi rẻ, ngược đắt, triều lên đảo chiều), áp mạn cướp thuyền, đục thuyền, thuyền chìm thì người rơi xuống nước. Thuyền vẽ theo loại, mũi quay theo hướng đi | [combat-spec.md](combat-spec.md) mục Thủy chiến |
 | 07/12/2026 | **Giữ vòng khắc chế 3 (Kiếm > Rìu > Giáo), thêm lớp vai trò**: giáo khắc kỵ binh, Khiên binh giảm 50% sát thương cung, nỏ, hỏa khí nhưng bị rìu khắc (×1.5). Không mở vòng 5 vì quá ít nhân vật dùng rìu, cung | [combat-spec.md](combat-spec.md) mục Vòng khắc chế |
 | 07/12/2026 | **Tạm bỏ thua do quá giới hạn lượt**; làm lại cùng phần cân bằng. Số `turnLimit` vẫn giữ trong file chương, nhiệm vụ tinh thông "xong trong N lượt" vẫn tính | `TURN_LIMIT_ENFORCED` trong `src/data/chapters.ts` |
 | 07/12/2026 | **Bản đồ lớn có khám phá**: chương thường 32×22, trận lớn 40×28; mỗi chương vẽ tay với vùng khám phá (rương, làng, lò rèn, cổng khóa cần chìa, lối bí mật) và đoạn truyện giữa trận. Mẫu: Phần 1 Ch.1 | [combat-spec.md](combat-spec.md) |

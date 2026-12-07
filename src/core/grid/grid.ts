@@ -1,4 +1,4 @@
-import type { Grid, MoveType, RuleSet, TerrainDef } from "../types";
+import type { Dir, Grid, MoveType, RuleSet, TerrainDef, UnitState } from "../types";
 
 export type Pos = [number, number];
 
@@ -21,6 +21,32 @@ export function terrainAt(grid: Grid, set: RuleSet, x: number, y: number): Terra
 export function moveCost(terrain: TerrainDef, moveType: MoveType): number | null {
   const c = terrain.moveCost[moveType];
   return c === undefined ? null : c;
+}
+
+export const DIR_STEP: Record<Dir, Pos> = { N: [0, -1], S: [0, 1], E: [1, 0], W: [-1, 0] };
+export const OPPOSITE: Record<Dir, Dir> = { N: "S", S: "N", E: "W", W: "E" };
+
+export const isBoatType = (m: MoveType): boolean => m === "boat-light" || m === "boat-heavy";
+
+/** Ô nước (sông, nước nông, bãi cọc…); bến đò không tính. */
+export const isWaterTile = (t: TerrainDef): boolean => t.tags.includes("water") && t.id !== "ferry";
+
+/** Người (không phải thuyền) đang đứng dưới nước ở ô `t`. */
+export const swimmingIn = (u: UnitState, t: TerrainDef): boolean => !isBoatType(u.moveType) && !u.structure && !u.aboard && isWaterTile(t);
+
+/**
+ * Chi phí bước từ (x, y) sang ô kề `to` có tính dòng chảy: trên ô nước, xuôi dòng bớt `step`, ngược dòng thêm `step`
+ * (tối thiểu 1). null = không đi được.
+ */
+export function stepCost(grid: Grid, set: RuleSet, x: number, y: number, nx: number, ny: number, moveType: MoveType): number | null {
+  const t = terrainAt(grid, set, nx, ny);
+  const c = moveCost(t, moveType);
+  if (c === null || !grid.current || !isWaterTile(t)) return c;
+  const [dx, dy] = DIR_STEP[grid.current];
+  const k = set.rules.naval?.currentStep ?? 1;
+  if (nx - x === dx && ny - y === dy) return Math.max(1, c - k);
+  if (nx - x === -dx && ny - y === -dy) return c + k;
+  return c;
 }
 
 export const manhattan = (a: Pos, b: Pos): number => Math.abs(a[0] - b[0]) + Math.abs(a[1] - b[1]);

@@ -1,5 +1,5 @@
 import type { Grid, RuleSet, UnitState } from "../types";
-import { inBounds, key, manhattan, moveCost, neighbors, posKey, terrainAt, unKey, type Pos } from "./grid";
+import { inBounds, key, manhattan, moveCost, neighbors, posKey, stepCost, terrainAt, unKey, type Pos } from "./grid";
 
 export interface Reach {
   /** Chi phí tới từng ô đứng được (đã trừ ô có đơn vị khác). */
@@ -40,7 +40,7 @@ export function reachable(grid: Grid, set: RuleSet, units: readonly UnitState[],
     if (c > (best.get(k) ?? Infinity)) continue;
     const [x, y] = unKey(k);
     for (const [nx, ny] of neighbors(grid, x, y)) {
-      const step = moveCost(terrainAt(grid, set, nx, ny), mover.moveType);
+      const step = stepCost(grid, set, x, y, nx, ny, mover.moveType);
       if (step === null) continue;
       const nk = key(nx, ny);
       const other = occ.get(nk);

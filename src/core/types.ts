@@ -134,6 +134,10 @@ export interface UnitState {
   shield?: boolean;
   /** Đang ngồi trên thuyền có id này: không đứng trên bàn cờ, vị trí đi theo thuyền. */
   aboard?: string;
+  /** Rơi xuống nước khi thuyền chìm: tạm bơi như lội nước, giữ lại cách đi cũ để trả lại khi lên bờ. */
+  swimming?: MoveType;
+  /** Hướng mũi thuyền (theo bước đi cuối). */
+  facing?: Dir;
   /** Nhãn nhóm cho bộ đếm nhiệm vụ: gục thì tăng "down:<tag>", trốn thoát thì "escaped:<tag>". */
   tag?: string;
   /** Đích của hành vi `flee`. */
@@ -145,7 +149,11 @@ export interface Grid {
   height: number;
   /** id địa hình theo hàng: tiles[y * width + x]. */
   tiles: string[];
+  /** Hướng dòng chảy lúc này trên ô nước (xuôi dòng đi rẻ hơn, ngược dòng đắt hơn). */
+  current?: Dir;
 }
+
+export type Dir = "N" | "S" | "E" | "W";
 
 export interface Rules {
   hit: { min: number; max: number; dexMult: number; avoidSpdMult: number };
@@ -174,6 +182,8 @@ export interface Rules {
   /** Khiên binh đỡ đòn đánh xa: giảm `rangedReduction`% sát thương của cung, nỏ, hỏa khí. */
   shield?: { rangedReduction: number };
   /** Chở quân trên thuyền: số chỗ theo kiểu di chuyển của thuyền, mỗi người trên thuyền làm thuyền đi ít đi `movPenalty` ô (tối thiểu 1). */
+  /** Thủy chiến: người dưới nước bị trừ né/thủ, không đánh trả; đục thuyền gây sát thương cố định. */
+  naval?: { swimAvoid: number; swimDef: number; sabotageDamage: number; currentStep: number };
   boarding?: { capacity: Partial<Record<MoveType, number>>; movPenalty: number };
   progress: {
     expPerLevel: number;

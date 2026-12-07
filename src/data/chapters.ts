@@ -439,6 +439,7 @@ export function loadChapter(id: string, opts: LoadOptions = {}): LoadedChapter {
     ...(TURN_LIMIT_ENFORCED ? { turnLimit: def.turnLimit } : {}),
     areas,
     environment: def.map.environment as TideRule | undefined,
+    ...(def.map.current ? { current: def.map.current } : {}),
     reinforcements: def.reinforcements.map((w) => ({ turn: w.turn, units: w.units.map((p) => instantiate(p, "enemy", areas, def.practice)) })),
     items: def.items.map((it) => ({ ...it, at: [it.at[0], it.at[1]] as Pos })),
     ...(def.finds?.length ? { finds: def.finds.map((f) => ({ ...f, at: [f.at[0], f.at[1]] as Pos })) } : {}),

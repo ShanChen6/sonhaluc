@@ -87,6 +87,13 @@
     "$comment": "Khiên binh (Shan 07/12/2026): giảm % sát thương cung, nỏ, hỏa khí. Số tạm.",
     "rangedReduction": 50
   },
+  "naval": {
+    "$comment": "Thủy chiến (Shan 07/12/2026). Số tạm. swimAvoid/swimDef: trừ cho người (không phải thuyền) đứng dưới nước. currentStep: xuôi dòng bớt, ngược dòng thêm bấy nhiêu điểm di chuyển mỗi ô nước (tối thiểu 1).",
+    "swimAvoid": 20,
+    "swimDef": 2,
+    "sabotageDamage": 6,
+    "currentStep": 1
+  },
   "boarding": {
     "$comment": "Chở quân trên thuyền (Shan 07/12/2026). Số chỗ theo kiểu thuyền; mỗi người trên thuyền làm thuyền đi ít đi movPenalty ô, tối thiểu 1. Số tạm.",
     "capacity": {
