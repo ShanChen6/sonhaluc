@@ -8,33 +8,58 @@
   "seed": 9108,
   "map": {
     "legend": {
-      ".": "plain",
       "f": "forest",
+      "F": "fort",
       "h": "hill",
-      "#": "rampart",
-      "v": "village",
-      "K": "fort"
+      ".": "plain",
+      "R": "rampart",
+      "L": "smithy",
+      "v": "village"
     },
     "rows": [
-      "hhh....f.......f...hhh",
-      "hh..f.......f.......hh",
-      "h.......f.......f....h",
-      "..f...........f.......",
-      "######################",
-      "......f.........f.....",
-      "...v.......KK......v..",
-      "...........KK.........",
-      ".f......f.......f...f.",
-      "ff..................ff"
+      "hhh............ff............hhh",
+      "hhh....ff....................hhh",
+      "h......ff..............ff......h",
+      ".......................ff.......",
+      "................................",
+      "....ff............ff........v...",
+      "....ff..........................",
+      "................................",
+      "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+      "................................",
+      "................................",
+      "........ff............ff........",
+      "........ff.....FF.....ff........",
+      "...............FF...............",
+      "................................",
+      "................................",
+      "................................",
+      ".....vv..................vv.....",
+      "............ff..................",
+      "fff.........ff...............fff",
+      "fff...............L..........fff",
+      "fff..........................fff"
     ]
   },
   "areas": {
     "truong": {
       "rect": [
-        11,
-        6,
+        15,
         12,
-        7
+        16,
+        13
+      ]
+    },
+    "lang-y": {
+      "tiles": [
+        [
+          5,
+          17
+        ],
+        [
+          6,
+          17
+        ]
       ]
     }
   },
@@ -46,80 +71,80 @@
       "id": "dao-duy-tu",
       "unitId": "dao-duy-tu",
       "at": [
-        11,
-        6
+        15,
+        12
       ]
     },
     {
       "id": "nguyen-huu-dat",
       "unitId": "nguyen-huu-dat",
       "at": [
-        8,
-        4
+        12,
+        9
       ]
     },
     {
       "id": "nguyen-huu-tien",
       "unitId": "nguyen-huu-tien",
       "at": [
-        13,
-        5
+        18,
+        10
       ]
     },
     {
       "id": "phao-1",
       "unitId": "phao-thu-dang-trong",
       "at": [
-        5,
-        4
+        8,
+        9
       ]
     },
     {
       "id": "phao-2",
       "unitId": "phao-thu-dang-trong",
       "at": [
-        16,
-        4
+        23,
+        9
       ]
     },
     {
       "id": "hm-1",
       "unitId": "hoa-mai-dang-trong",
       "at": [
-        10,
-        4
+        14,
+        9
       ]
     },
     {
       "id": "hm-2",
       "unitId": "hoa-mai-dang-trong",
       "at": [
-        13,
-        4
+        17,
+        9
       ]
     },
     {
       "id": "bb-1",
       "unitId": "bo-binh-dang-trong",
       "at": [
-        3,
-        5
+        5,
+        9
       ]
     },
     {
       "id": "bb-2",
       "unitId": "bo-binh-dang-trong",
       "at": [
-        18,
-        5
+        26,
+        9
       ]
     },
     {
       "id": "voi-1",
       "unitId": "voi-dang-trong",
       "at": [
-        12,
-        8
+        16,
+        15
       ]
     }
   ],
@@ -128,8 +153,8 @@
       "id": "tien-phong",
       "unitId": "tuong-trinh",
       "at": [
-        11,
-        1
+        16,
+        2
       ],
       "behavior": "charge",
       "tag": "trinh"
@@ -138,8 +163,8 @@
       "id": "tc-1",
       "unitId": "linh-trinh",
       "at": [
-        6,
-        1
+        9,
+        2
       ],
       "behavior": "charge",
       "tag": "trinh"
@@ -148,8 +173,8 @@
       "id": "tc-2",
       "unitId": "linh-trinh",
       "at": [
-        16,
-        1
+        22,
+        2
       ],
       "behavior": "charge",
       "tag": "trinh"
@@ -158,8 +183,8 @@
       "id": "tc-3",
       "unitId": "sung-trinh",
       "at": [
-        9,
-        0
+        13,
+        1
       ],
       "behavior": "in-range",
       "tag": "trinh"
@@ -168,8 +193,8 @@
       "id": "tc-4",
       "unitId": "no-trinh",
       "at": [
-        13,
-        0
+        19,
+        1
       ],
       "behavior": "in-range",
       "tag": "trinh"
@@ -183,7 +208,7 @@
           "id": "tc-5",
           "unitId": "linh-trinh",
           "at": [
-            3,
+            4,
             0
           ],
           "behavior": "charge",
@@ -193,7 +218,7 @@
           "id": "tc-6",
           "unitId": "linh-trinh",
           "at": [
-            18,
+            27,
             0
           ],
           "behavior": "charge",
@@ -203,7 +228,7 @@
           "id": "tc-7",
           "unitId": "voi-trinh",
           "at": [
-            11,
+            16,
             0
           ],
           "behavior": "charge",
@@ -219,7 +244,7 @@
           "unitId": "ky-trinh",
           "at": [
             0,
-            2
+            4
           ],
           "behavior": "charge",
           "tag": "trinh"
@@ -228,8 +253,8 @@
           "id": "tc-9",
           "unitId": "ky-trinh",
           "at": [
-            21,
-            2
+            31,
+            4
           ],
           "behavior": "charge",
           "tag": "trinh"
@@ -238,7 +263,7 @@
           "id": "tc-10",
           "unitId": "sung-trinh",
           "at": [
-            11,
+            15,
             0
           ],
           "behavior": "in-range",
@@ -253,7 +278,7 @@
           "id": "tc-11",
           "unitId": "linh-trinh",
           "at": [
-            7,
+            10,
             0
           ],
           "behavior": "charge",
@@ -263,7 +288,7 @@
           "id": "tc-12",
           "unitId": "linh-trinh",
           "at": [
-            15,
+            21,
             0
           ],
           "behavior": "charge",
@@ -298,9 +323,67 @@
           "id": "p9-ch09-binh-thu"
         }
       ]
+    },
+    {
+      "id": "lang-y",
+      "trigger": {
+        "reached": "lang-y"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p9-ch09-lang-y"
+        },
+        {
+          "type": "supply",
+          "value": 8
+        },
+        {
+          "type": "morale",
+          "faction": "player",
+          "value": 5
+        }
+      ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương làng thầy thuốc",
+      "at": [
+        6,
+        17
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trong rừng",
+      "at": [
+        31,
+        21
+      ],
+      "loot": {
+        "promo": "an-trien"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương ngoài lũy",
+      "at": [
+        28,
+        5
+      ],
+      "loot": {
+        "weapon": "no-cung"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -357,7 +440,8 @@
   },
   "hints": [
     "Đào Duy Từ đang bệnh: để ông ở trong đồn giữa, chỉ huy từ xa (hỏa khí, pháo trong 2 ô quanh ông bắn mạnh hơn).",
-    "Quân Trịnh đánh ba đợt vào lũy. Tướng tiên phong đi đầu: để Nguyễn Hữu Dật ra đòn kết liễu. Đào Duy Từ gục là thua."
+    "Quân Trịnh đánh ba đợt vào lũy. Tướng tiên phong đi đầu: để Nguyễn Hữu Dật ra đòn kết liễu. Đào Duy Từ gục là thua.",
+    "Làng phía tây nam có thầy thuốc: tới đó được thêm lương và Sĩ khí."
   ],
   "rewards": {
     "materials": 3
@@ -372,5 +456,29 @@
   "dialogues": {
     "pre": "p9-ch09-pre",
     "post": "p9-ch09-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        18,
+        20
+      ],
+      "name": "Lò rèn sau lũy",
+      "loot": {
+        "weapon": "kiem-sat"
+      }
+    },
+    {
+      "id": "lang-d",
+      "at": [
+        25,
+        17
+      ],
+      "name": "Làng phía đông",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
 }

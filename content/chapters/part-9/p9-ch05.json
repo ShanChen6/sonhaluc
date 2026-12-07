@@ -8,73 +8,95 @@
   "seed": 9104,
   "map": {
     "legend": {
-      ".": "plain",
+      "c": "cave",
       "f": "forest",
       "h": "hill",
       "M": "mountain",
+      ".": "plain",
+      "L": "smithy",
       "s": "swamp",
       "v": "village"
     },
     "rows": [
-      "hhMM.....f......f..MMM",
-      "hMM..f.......f.....hMM",
-      "M.....................",
-      "..f....f......f....f..",
-      "......................",
-      "....f......ss....f....",
-      "..........ssss........",
-      "..f...f..........f..f.",
-      "........f....f........",
-      "ff..v.............v.ff"
+      "MMMM...........ff...........MMMM",
+      "MMMM...ff......ff......ff...MMMM",
+      "MMMM...ff..............ff...MMMM",
+      "hh............................hh",
+      "hh............................hh",
+      "..............ff................",
+      "...ff.....................ff....",
+      "...ff.....................ff....",
+      "................................",
+      "................................",
+      "................................",
+      "................................",
+      "..............ssss..............",
+      "...........ff.ssss.ff...........",
+      "...........ff......ff...........",
+      ".......ss.......................",
+      "................................",
+      "............................c...",
+      "................................",
+      "fff..vv..................vv..fff",
+      "fff............L.............fff",
+      "fff..........................fff"
     ]
   },
   "areas": {
     "s1": {
       "tiles": [
         [
-          2,
-          4
+          3,
+          10
         ]
       ]
     },
     "s2": {
       "tiles": [
         [
-          6,
-          4
+          9,
+          10
         ]
       ]
     },
     "s3": {
       "tiles": [
         [
-          10,
-          4
+          15,
+          10
         ]
       ]
     },
     "s4": {
       "tiles": [
         [
-          14,
-          4
+          21,
+          10
         ]
       ]
     },
     "s5": {
       "tiles": [
         [
-          18,
-          4
+          27,
+          10
         ]
       ]
     },
     "luy": {
       "rect": [
         0,
-        4,
-        21,
-        4
+        10,
+        31,
+        10
+      ]
+    },
+    "mo-da": {
+      "tiles": [
+        [
+          28,
+          17
+        ]
       ]
     }
   },
@@ -86,72 +108,72 @@
       "id": "dao-duy-tu",
       "unitId": "dao-duy-tu",
       "at": [
-        10,
-        8
+        15,
+        18
       ]
     },
     {
       "id": "nguyen-huu-dat",
       "unitId": "nguyen-huu-dat",
       "at": [
-        11,
-        8
+        16,
+        18
       ]
     },
     {
       "id": "mac-canh-huong",
       "unitId": "mac-canh-huong",
       "at": [
-        9,
-        7
+        14,
+        17
       ]
     },
     {
       "id": "phu-1",
       "unitId": "dan-phu-dap-luy",
       "at": [
-        4,
-        8
+        6,
+        17
       ]
     },
     {
       "id": "phu-2",
       "unitId": "dan-phu-dap-luy",
       "at": [
-        10,
-        9
+        15,
+        19
       ]
     },
     {
       "id": "phu-3",
       "unitId": "dan-phu-dap-luy",
       "at": [
-        17,
-        8
+        25,
+        17
       ]
     },
     {
       "id": "bb-1",
       "unitId": "bo-binh-dang-trong",
       "at": [
-        6,
-        7
+        9,
+        16
       ]
     },
     {
       "id": "bb-2",
       "unitId": "bo-binh-dang-trong",
       "at": [
-        14,
-        7
+        21,
+        16
       ]
     },
     {
       "id": "hm-1",
       "unitId": "hoa-mai-dang-trong",
       "at": [
-        12,
-        8
+        17,
+        17
       ]
     }
   ],
@@ -160,8 +182,8 @@
       "id": "tham-1",
       "unitId": "do-tham-trinh",
       "at": [
-        3,
-        0
+        5,
+        3
       ],
       "behavior": "charge",
       "tag": "trinh"
@@ -170,8 +192,8 @@
       "id": "tham-2",
       "unitId": "do-tham-trinh",
       "at": [
-        17,
-        0
+        26,
+        3
       ],
       "behavior": "charge",
       "tag": "trinh"
@@ -180,8 +202,8 @@
       "id": "tham-3",
       "unitId": "do-tham-trinh",
       "at": [
-        10,
-        0
+        15,
+        2
       ],
       "behavior": "charge",
       "tag": "trinh"
@@ -195,7 +217,7 @@
           "id": "tham-4",
           "unitId": "do-tham-trinh",
           "at": [
-            5,
+            9,
             0
           ],
           "behavior": "charge",
@@ -205,7 +227,7 @@
           "id": "tham-5",
           "unitId": "linh-trinh",
           "at": [
-            15,
+            21,
             0
           ],
           "behavior": "charge",
@@ -220,8 +242,8 @@
           "id": "tham-6",
           "unitId": "ky-trinh",
           "at": [
-            4,
-            2
+            5,
+            4
           ],
           "behavior": "charge",
           "tag": "trinh"
@@ -230,8 +252,8 @@
           "id": "tham-7",
           "unitId": "ky-trinh",
           "at": [
-            18,
-            2
+            26,
+            4
           ],
           "behavior": "charge",
           "tag": "trinh"
@@ -240,8 +262,8 @@
           "id": "tham-8",
           "unitId": "linh-trinh",
           "at": [
-            10,
-            0
+            15,
+            3
           ],
           "behavior": "charge",
           "tag": "trinh"
@@ -359,9 +381,67 @@
           "text": "Đắp xong đoạn lũy thứ 5."
         }
       ]
+    },
+    {
+      "id": "mo-da",
+      "trigger": {
+        "reached": "mo-da"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p9-ch05-mo-da"
+        },
+        {
+          "type": "supply",
+          "value": 8
+        },
+        {
+          "type": "morale",
+          "faction": "player",
+          "value": 5
+        }
+      ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong hang đá",
+      "at": [
+        28,
+        17
+      ],
+      "loot": {
+        "promo": "an-trien"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trong rừng",
+      "at": [
+        0,
+        21
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương dưới chân núi",
+      "at": [
+        3,
+        3
+      ],
+      "loot": {
+        "weapon": "cung-go"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -429,7 +509,8 @@
   },
   "hints": [
     "Năm mốc lũy nằm trên hàng giữa bàn cờ. Ai trong quân ta tới mốc thì đoạn lũy ấy đắp xong, thành ô lũy.",
-    "Do thám Trịnh từ phía bắc xuống quấy phá, lượt 5 có kỵ binh. Đào Duy Từ gục là thua."
+    "Do thám Trịnh từ phía bắc xuống quấy phá, lượt 5 có kỵ binh. Đào Duy Từ gục là thua.",
+    "Hang đá phía đông nam là chỗ dân phu lấy đá: tới đó được thêm lương và Sĩ khí."
   ],
   "rewards": {
     "materials": 2
@@ -444,5 +525,29 @@
   "dialogues": {
     "pre": "p9-ch05-pre",
     "post": "p9-ch05-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        15,
+        20
+      ],
+      "name": "Lò rèn dân phu",
+      "loot": {
+        "weapon": "giao-sat"
+      }
+    },
+    {
+      "id": "lang-p",
+      "at": [
+        26,
+        19
+      ],
+      "name": "Làng dân phu",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
 }

@@ -8,90 +8,115 @@
   "seed": 9101,
   "map": {
     "legend": {
-      ".": "plain",
+      "c": "cave",
+      "B": "ferry",
       "f": "forest",
       "h": "hill",
-      "R": "river",
-      "F": "ferry",
+      ".": "plain",
+      "r": "river",
+      "L": "smithy",
       "v": "village"
     },
     "rows": [
-      "ff...h....f.....h..fff",
-      "f..f....v.....f.....ff",
-      "..f..........f...f....",
-      "....f....f.........f..",
-      "RRRRRRRFRRRRFRRRRFRRRR",
-      "....f......f.....f....",
-      "..f....vv.....f.......",
-      ".f.........f......f...",
-      "...f..f.........f..f..",
-      "ff........f.....f...ff",
-      "fff..f.......f.....fff"
+      "..f.......f...............f.....",
+      "...........f.v.....v..f.........",
+      "............f...........ff..vv..",
+      ".........f......................",
+      "...hh.................f.........",
+      ".....................f....ff....",
+      ".............f.....f.......f....",
+      "..............f.f...............",
+      ".............f.....f............",
+      "rrrrrrrBrrrrrrrrBrrrrrrrrBrrrrrr",
+      "rrrrrrrBrrrrrrrrBrrrrrrrrBrrrrrr",
+      ".......................f........",
+      "...f......f..f.....f..f.........",
+      "......f....................f....",
+      "......vvv............ff......f..",
+      ".......v.............f.f........",
+      "..f...............f.............",
+      ".L..................f.hf....f...",
+      "...f.f.....................f....",
+      ".........fh.f...f.............c.",
+      "...........f..f..............f..",
+      "............f...........f......."
     ]
   },
   "areas": {
     "nam": {
       "rect": [
         0,
-        10,
         21,
-        10
+        31,
+        21
       ]
     },
     "lang": {
       "rect": [
         6,
-        6,
+        14,
         8,
-        7
+        15
       ]
     },
     "ben-tay": {
       "rect": [
         6,
-        3,
         8,
-        5
+        8,
+        11
       ]
     },
     "ben-dong": {
       "rect": [
-        16,
-        3,
-        18,
-        5
+        24,
+        8,
+        26,
+        11
       ]
     },
     "gac-tuan-1": {
       "rect": [
         5,
-        2,
+        6,
         9,
-        5
+        10
       ]
     },
     "gac-tuan-2": {
       "rect": [
         5,
-        4,
         9,
-        6
+        9,
+        13
       ]
     },
     "gac-tuan-3": {
       "rect": [
-        15,
-        2,
-        19,
-        5
+        23,
+        6,
+        27,
+        10
       ]
     },
     "gac-tuan-4": {
       "rect": [
-        15,
-        4,
-        19,
-        6
+        23,
+        9,
+        27,
+        13
+      ]
+    },
+    "chua-co": {
+      "tiles": [
+        [
+          28,
+          2
+        ],
+        [
+          29,
+          2
+        ]
       ]
     }
   },
@@ -103,7 +128,7 @@
       "id": "dao-duy-tu",
       "unitId": "dao-duy-tu",
       "at": [
-        10,
+        16,
         0
       ]
     },
@@ -111,7 +136,7 @@
       "id": "dan-1",
       "unitId": "dan-binh-ven-song",
       "at": [
-        9,
+        15,
         1
       ]
     },
@@ -119,7 +144,7 @@
       "id": "dan-2",
       "unitId": "dan-binh-ven-song",
       "at": [
-        11,
+        17,
         1
       ]
     },
@@ -127,8 +152,8 @@
       "id": "dan-3",
       "unitId": "dan-binh-ven-song",
       "at": [
-        12,
-        0
+        16,
+        1
       ]
     }
   ],
@@ -138,7 +163,7 @@
       "unitId": "tuan-trinh",
       "at": [
         7,
-        3
+        8
       ],
       "behavior": "guard-area",
       "guardArea": "gac-tuan-1",
@@ -149,7 +174,7 @@
       "unitId": "tuan-trinh",
       "at": [
         7,
-        5
+        11
       ],
       "behavior": "guard-area",
       "guardArea": "gac-tuan-2",
@@ -159,8 +184,8 @@
       "id": "tuan-3",
       "unitId": "tuan-trinh",
       "at": [
-        17,
-        3
+        25,
+        8
       ],
       "behavior": "guard-area",
       "guardArea": "gac-tuan-3",
@@ -170,8 +195,8 @@
       "id": "tuan-4",
       "unitId": "tuan-trinh",
       "at": [
-        17,
-        5
+        25,
+        11
       ],
       "behavior": "guard-area",
       "guardArea": "gac-tuan-4",
@@ -182,7 +207,7 @@
       "unitId": "cuop-song",
       "at": [
         5,
-        7
+        15
       ],
       "behavior": "charge",
       "tag": "cuop"
@@ -192,7 +217,7 @@
       "unitId": "cuop-song",
       "at": [
         9,
-        8
+        16
       ],
       "behavior": "charge",
       "tag": "cuop"
@@ -202,7 +227,7 @@
       "unitId": "cuop-song",
       "at": [
         6,
-        8
+        16
       ],
       "behavior": "charge",
       "tag": "cuop"
@@ -222,10 +247,59 @@
           "id": "p9-ch01-cuop"
         }
       ]
+    },
+    {
+      "id": "chua-co",
+      "trigger": {
+        "reached": "chua-co"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p9-ch01-chua-co"
+        },
+        {
+          "type": "reveal",
+          "units": [
+            "tuan-1",
+            "tuan-2",
+            "tuan-3",
+            "tuan-4",
+            "cuop-1",
+            "cuop-2",
+            "cuop-3"
+          ]
+        }
+      ]
     }
   ],
   "vision": 3,
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong chùa cổ",
+      "at": [
+        29,
+        2
+      ],
+      "loot": {
+        "promo": "binh-phu"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trong hang",
+      "at": [
+        30,
+        19
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -289,8 +363,9 @@
     ]
   },
   "hints": [
-    "Đêm: chỉ thấy địch trong 3 ô. Hai bến đò có lính tuần: bước vào vùng canh là chúng đuổi theo. Bến giữa sông không ai canh nhưng phải đi vòng.",
-    "Toán cướp đang phá làng ven sông bờ nam. Đào Duy Từ gục là thua."
+    "Đêm: chỉ thấy địch trong 3 ô. Bến đò phía tây và phía đông có lính tuần: bước vào vùng canh là chúng đuổi theo. Bến giữa sông không ai canh.",
+    "Toán cướp đang phá làng ven sông bờ nam. Đào Duy Từ gục là thua.",
+    "Chùa cổ phía đông bắc có sư thức đêm: tới đó thì biết hết chỗ lính tuần và bọn cướp."
   ],
   "rewards": {
     "materials": 2
@@ -303,5 +378,29 @@
   "dialogues": {
     "pre": "p9-ch01-pre",
     "post": "p9-ch01-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        1,
+        17
+      ],
+      "name": "Lò rèn bờ nam",
+      "loot": {
+        "weapon": "giao-sat"
+      }
+    },
+    {
+      "id": "lang-vs",
+      "at": [
+        7,
+        15
+      ],
+      "name": "Làng ven sông",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
 }

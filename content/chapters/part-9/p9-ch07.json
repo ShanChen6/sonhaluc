@@ -8,67 +8,93 @@
   "seed": 9106,
   "map": {
     "legend": {
-      ".": "plain",
+      "B": "ferry",
       "f": "forest",
       "h": "hill",
       "M": "mountain",
-      "R": "river",
+      ".": "plain",
+      "R": "rampart",
+      "r": "river",
       "w": "shallow-water",
-      "#": "rampart",
+      "L": "smithy",
       "v": "village"
     },
     "rows": [
-      "RRRRwww.....f....h.MMM",
-      "RRRRww....f.....h..hMM",
-      "RRRww.......f.......hM",
-      "RRRw..................",
-      "RRw###################",
-      "RRw.....f.......f.....",
-      "RR..v......f.......v..",
-      "RR.....f.......f......",
-      "Rw...f......v.....f...",
-      "Rw.......f.......f..ff"
+      "rrrww.......................hMMM",
+      "rrrww............h..ff......hMMM",
+      "rrrww.....ff........ff.......MMM",
+      "rrrww.....ff....................",
+      "rrrww.....................ff....",
+      "rrrww..........ff.........ff....",
+      "rrrww...........................",
+      "rrrww...........................",
+      "rrrRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+      "rrrw............................",
+      "rrrw............................",
+      "rrrw............................",
+      "rrrwB...ff.................ff...",
+      "rrrw....ff........ff.......ff...",
+      "rrrw..v...........ff............",
+      "rrrw...................vv.......",
+      "rrrw............................",
+      "rrrw.........ff.................",
+      "rrrw.........ff.................",
+      "rrrw.......vL................fff",
+      "rrrw.........................fff",
+      "rrrw.........................fff"
     ]
   },
   "areas": {
     "dai-1": {
       "tiles": [
         [
-          5,
-          4
+          7,
+          8
         ]
       ]
     },
     "dai-2": {
       "tiles": [
         [
-          10,
-          4
+          14,
+          8
         ]
       ]
     },
     "dai-3": {
       "tiles": [
         [
-          15,
-          4
+          21,
+          8
         ]
       ]
     },
     "dai-4": {
       "tiles": [
         [
-          20,
-          4
+          28,
+          8
         ]
       ]
     },
     "cua-bien": {
       "rect": [
         0,
-        5,
-        1,
-        9
+        9,
+        2,
+        21
+      ]
+    },
+    "xuong-phao": {
+      "tiles": [
+        [
+          11,
+          19
+        ],
+        [
+          12,
+          19
+        ]
       ]
     }
   },
@@ -80,72 +106,72 @@
       "id": "dao-duy-tu",
       "unitId": "dao-duy-tu",
       "at": [
-        10,
-        7
+        14,
+        12
       ]
     },
     {
       "id": "nguyen-huu-dat",
       "unitId": "nguyen-huu-dat",
       "at": [
-        11,
-        7
+        15,
+        12
       ]
     },
     {
       "id": "nguyen-huu-tien",
       "unitId": "nguyen-huu-tien",
       "at": [
-        12,
-        6
+        16,
+        11
       ]
     },
     {
       "id": "phao-1",
       "unitId": "phao-thu-dang-trong",
       "at": [
-        5,
-        8
+        7,
+        14
       ]
     },
     {
       "id": "phao-2",
       "unitId": "phao-thu-dang-trong",
       "at": [
-        9,
-        8
+        13,
+        14
       ]
     },
     {
       "id": "phao-3",
       "unitId": "phao-thu-dang-trong",
       "at": [
-        14,
-        8
+        20,
+        14
       ]
     },
     {
       "id": "phao-4",
       "unitId": "phao-thu-dang-trong",
       "at": [
-        19,
-        8
+        27,
+        15
       ]
     },
     {
       "id": "hm-1",
       "unitId": "hoa-mai-dang-trong",
       "at": [
-        7,
-        6
+        10,
+        11
       ]
     },
     {
       "id": "bb-1",
       "unitId": "bo-binh-dang-trong",
       "at": [
-        13,
-        5
+        18,
+        10
       ]
     },
     {
@@ -153,7 +179,7 @@
       "unitId": "thuy-binh-dang-trong",
       "at": [
         1,
-        7
+        13
       ]
     }
   ],
@@ -162,8 +188,8 @@
       "id": "tham-1",
       "unitId": "do-tham-trinh",
       "at": [
-        11,
-        0
+        15,
+        1
       ],
       "behavior": "charge",
       "tag": "trinh"
@@ -172,8 +198,8 @@
       "id": "tham-2",
       "unitId": "do-tham-trinh",
       "at": [
-        4,
-        1
+        7,
+        2
       ],
       "behavior": "charge",
       "tag": "trinh"
@@ -217,7 +243,7 @@
           "id": "tt-4",
           "unitId": "linh-trinh",
           "at": [
-            8,
+            10,
             0
           ],
           "behavior": "charge",
@@ -227,7 +253,7 @@
           "id": "tt-5",
           "unitId": "linh-trinh",
           "at": [
-            14,
+            20,
             0
           ],
           "behavior": "charge",
@@ -237,8 +263,8 @@
           "id": "tt-6",
           "unitId": "no-trinh",
           "at": [
-            11,
-            1
+            15,
+            0
           ],
           "behavior": "in-range",
           "tag": "trinh"
@@ -252,8 +278,8 @@
           "id": "tt-7",
           "unitId": "thuyen-trinh",
           "at": [
-            0,
-            1
+            1,
+            0
           ],
           "behavior": "charge",
           "tag": "trinh"
@@ -262,8 +288,8 @@
           "id": "tt-8",
           "unitId": "ky-trinh",
           "at": [
-            18,
-            1
+            27,
+            0
           ],
           "behavior": "charge",
           "tag": "trinh"
@@ -272,7 +298,7 @@
           "id": "tt-9",
           "unitId": "linh-trinh",
           "at": [
-            6,
+            8,
             0
           ],
           "behavior": "charge",
@@ -312,6 +338,34 @@
           "terrain": "stake-hidden"
         }
       ]
+    },
+    {
+      "id": "xuong-phao",
+      "trigger": {
+        "reached": "xuong-phao"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p9-ch07-xuong-phao"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "xp-1",
+              "unitId": "phao-thu-dang-trong",
+              "at": [
+                12,
+                18
+              ],
+              "auto": true,
+              "behavior": "in-range"
+            }
+          ]
+        }
+      ]
     }
   ],
   "items": [
@@ -320,9 +374,45 @@
       "tag": "xich",
       "name": "Cuộn xích sắt",
       "at": [
-        3,
-        6
+        4,
+        12
       ]
+    },
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương ở xưởng pháo",
+      "at": [
+        11,
+        19
+      ],
+      "loot": {
+        "weapon": "hoa-sung"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương làng sau lũy",
+      "at": [
+        24,
+        15
+      ],
+      "loot": {
+        "promo": "thien-menh-an"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương trong rừng",
+      "at": [
+        29,
+        19
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
     }
   ],
   "objectives": {
@@ -415,7 +505,8 @@
   },
   "hints": [
     "Bốn pháo đài là bốn ô lũy có đánh dấu trên hàng lũy. Mỗi pháo thủ phải đứng đúng pháo đài của mình khi hết lượt 8.",
-    "Lượt 4 quân Trịnh thử lũy bằng thuyền ở cửa biển phía tây và bộ binh phía bắc. Lấy cuộn xích ở bến thì cửa biển thành bãi cọc chặn thuyền."
+    "Lượt 4 quân Trịnh thử lũy bằng thuyền ở cửa biển phía tây và bộ binh phía bắc. Lấy cuộn xích ở bến thì cửa biển thành bãi cọc chặn thuyền.",
+    "Xưởng đúc pháo phía nam còn một khẩu pháo và người bắn: tới đó là có thêm pháo thủ."
   ],
   "rewards": {
     "materials": 3
@@ -430,5 +521,29 @@
   "dialogues": {
     "pre": "p9-ch07-pre",
     "post": "p9-ch07-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        12,
+        19
+      ],
+      "name": "Lò đúc pháo",
+      "loot": {
+        "weapon": "kiem-sat"
+      }
+    },
+    {
+      "id": "lang-s",
+      "at": [
+        6,
+        14
+      ],
+      "name": "Làng gần bến",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
 }

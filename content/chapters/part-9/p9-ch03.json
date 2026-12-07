@@ -8,27 +8,54 @@
   "seed": 9102,
   "map": {
     "legend": {
-      ".": "plain",
       "f": "forest",
+      "F": "fort",
       "h": "hill",
+      ".": "plain",
+      "=": "road",
       "w": "shallow-water",
+      "L": "smithy",
       "v": "village"
     },
     "rows": [
-      "......................",
-      "..hh....f......hh.....",
-      "..h......f.....h......",
-      "......................",
-      "....f..........f......",
-      ".........ww...........",
-      ".........ww...........",
-      "....f..........f......",
-      "......................",
-      "......................",
-      ".........vv..........."
+      "................................",
+      "................................",
+      "....hh....................hh....",
+      "....h......................h....",
+      "................................",
+      "................................",
+      ".........ff..........ff.........",
+      ".........ff..........ff.........",
+      "................................",
+      "...............ww...............",
+      "ff.............ww.............ff",
+      "ff.............ww.............ff",
+      "ff............................ff",
+      "................................",
+      ".....ff..................ff.....",
+      ".....ff..................ff.....",
+      "................................",
+      "................................",
+      "..============================..",
+      "..............vvvv..............",
+      "..............vvvv.............F",
+      "L.............vvvv.............F"
     ]
   },
-  "areas": {},
+  "areas": {
+    "lau": {
+      "tiles": [
+        [
+          31,
+          20
+        ],
+        [
+          31,
+          21
+        ]
+      ]
+    }
+  },
   "turnLimit": 10,
   "startingSupply": 50,
   "startingMorale": 60,
@@ -37,64 +64,64 @@
       "id": "dao-duy-tu",
       "unitId": "dao-duy-tu",
       "at": [
-        10,
-        10
+        15,
+        19
       ]
     },
     {
       "id": "nguyen-huu-dat",
       "unitId": "nguyen-huu-dat",
       "at": [
-        11,
-        10
+        16,
+        19
       ]
     },
     {
       "id": "bb-1",
       "unitId": "bo-binh-dang-trong",
       "at": [
-        9,
-        9
+        14,
+        18
       ]
     },
     {
       "id": "bb-2",
       "unitId": "bo-binh-dang-trong",
       "at": [
-        12,
-        9
+        17,
+        18
       ]
     },
     {
       "id": "bb-3",
       "unitId": "bo-binh-dang-trong",
       "at": [
-        10,
-        9
+        15,
+        18
       ]
     },
     {
       "id": "hm-1",
       "unitId": "hoa-mai-dang-trong",
       "at": [
-        8,
-        10
+        13,
+        19
       ]
     },
     {
       "id": "hm-2",
       "unitId": "hoa-mai-dang-trong",
       "at": [
-        13,
-        10
+        18,
+        19
       ]
     },
     {
       "id": "voi-1",
       "unitId": "voi-dang-trong",
       "at": [
-        11,
-        9
+        16,
+        18
       ]
     }
   ],
@@ -103,8 +130,8 @@
       "id": "tran-bat-quai",
       "unitId": "tuong-dien-tap",
       "at": [
-        3,
-        2
+        5,
+        4
       ],
       "behavior": "hold",
       "tag": "bat-quai"
@@ -113,8 +140,8 @@
       "id": "bat-quai-1",
       "unitId": "quan-dien-tap",
       "at": [
-        2,
-        1
+        4,
+        3
       ],
       "behavior": "hold",
       "tag": "bat-quai"
@@ -123,8 +150,8 @@
       "id": "bat-quai-2",
       "unitId": "quan-dien-tap",
       "at": [
-        4,
-        1
+        6,
+        3
       ],
       "behavior": "hold",
       "tag": "bat-quai"
@@ -133,8 +160,8 @@
       "id": "bat-quai-3",
       "unitId": "quan-dien-tap",
       "at": [
-        2,
-        3
+        4,
+        5
       ],
       "behavior": "hold",
       "tag": "bat-quai"
@@ -143,8 +170,8 @@
       "id": "bat-quai-4",
       "unitId": "quan-dien-tap",
       "at": [
-        4,
-        3
+        6,
+        5
       ],
       "behavior": "hold",
       "tag": "bat-quai"
@@ -153,8 +180,8 @@
       "id": "tran-xa-luan",
       "unitId": "tuong-dien-tap",
       "at": [
-        10,
-        3
+        15,
+        4
       ],
       "behavior": "hold",
       "tag": "xa-luan"
@@ -163,8 +190,8 @@
       "id": "xa-luan-1",
       "unitId": "quan-dien-tap",
       "at": [
-        9,
-        2
+        14,
+        3
       ],
       "behavior": "charge",
       "tag": "xa-luan"
@@ -173,8 +200,8 @@
       "id": "xa-luan-2",
       "unitId": "quan-dien-tap",
       "at": [
-        11,
-        2
+        16,
+        3
       ],
       "behavior": "charge",
       "tag": "xa-luan"
@@ -183,8 +210,8 @@
       "id": "xa-luan-3",
       "unitId": "quan-dien-tap",
       "at": [
-        10,
-        4
+        15,
+        5
       ],
       "behavior": "charge",
       "tag": "xa-luan"
@@ -193,8 +220,8 @@
       "id": "tran-thuy-hoa",
       "unitId": "tuong-dien-tap",
       "at": [
-        17,
-        2
+        26,
+        4
       ],
       "behavior": "hold",
       "tag": "thuy-hoa"
@@ -203,8 +230,8 @@
       "id": "thuy-hoa-1",
       "unitId": "quan-dien-tap",
       "at": [
-        16,
-        1
+        25,
+        3
       ],
       "behavior": "in-range",
       "tag": "thuy-hoa"
@@ -213,8 +240,8 @@
       "id": "thuy-hoa-2",
       "unitId": "quan-dien-tap",
       "at": [
-        18,
-        1
+        27,
+        3
       ],
       "behavior": "hold",
       "tag": "thuy-hoa"
@@ -223,8 +250,8 @@
       "id": "thuy-hoa-3",
       "unitId": "quan-dien-tap",
       "at": [
-        16,
-        3
+        25,
+        5
       ],
       "behavior": "hold",
       "tag": "thuy-hoa"
@@ -233,8 +260,8 @@
       "id": "thuy-hoa-4",
       "unitId": "quan-dien-tap",
       "at": [
-        18,
-        3
+        27,
+        5
       ],
       "behavior": "in-range",
       "tag": "thuy-hoa"
@@ -253,10 +280,56 @@
           "text": "Trận Xa luân đã phá. Còn hai trận hai bên."
         }
       ]
+    },
+    {
+      "id": "lau",
+      "trigger": {
+        "reached": "lau"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p9-ch03-lau"
+        },
+        {
+          "type": "supply",
+          "value": 6
+        },
+        {
+          "type": "morale",
+          "faction": "player",
+          "value": 5
+        }
+      ]
     }
   ],
   "practice": true,
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương ở lầu xem tập",
+      "at": [
+        31,
+        21
+      ],
+      "loot": {
+        "promo": "binh-phu"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương góc sân",
+      "at": [
+        0,
+        0
+      ],
+      "loot": {
+        "weapon": "kiem-sat"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -332,7 +405,8 @@
   },
   "hints": [
     "Diễn tập: đơn vị về 0 HP chỉ bị đánh ra khỏi sân, vũ khí không mòn.",
-    "Trận Bát quái (tây) đứng yên giữ thế; trận Xa luân (giữa) xoay vòng xông ra; trận Thủy hỏa (đông) có quân bắn từ xa."
+    "Trận Bát quái (tây) đứng yên giữ thế; trận Xa luân (giữa) xoay vòng xông ra; trận Thủy hỏa (đông) có quân bắn từ xa.",
+    "Lầu xem tập ở góc đông nam có quan lại đứng xem: tới đó được thưởng lương và Sĩ khí."
   ],
   "rewards": {
     "materials": 2
@@ -346,5 +420,29 @@
   "dialogues": {
     "pre": "p9-ch03-pre",
     "post": "p9-ch03-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        0,
+        21
+      ],
+      "name": "Lò rèn sân tập",
+      "loot": {
+        "weapon": "giao-sat"
+      }
+    },
+    {
+      "id": "lang-q",
+      "at": [
+        14,
+        21
+      ],
+      "name": "Trại quân",
+      "loot": {
+        "item": "thuoc-nam"
+      }
+    }
+  ]
 }

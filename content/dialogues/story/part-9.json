@@ -31,6 +31,22 @@
       ]
     },
     {
+      "id": "p9-ch01-chua-co",
+      "title": "Chùa cổ",
+      "setting": "Ngôi chùa cổ bờ bắc, mái rêu phủ. Vị sư già còn thức tụng kinh.",
+      "lines": [
+        {
+          "speaker": "Sư già",
+          "text": "Người đi đêm qua sông thì phải tránh hai bến có lính tuần. Bọn cướp đang phá làng bờ nam, bần tăng thấy lửa từ chập tối."
+        },
+        {
+          "speaker": "Đào Duy Từ",
+          "text": "Đa tạ thầy. Biết giặc ở đâu thì người đi đêm mới khỏi lạc.",
+          "note": "Chùa cổ và vị sư là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p9-ch01-post",
       "title": "Người chăn trâu",
       "setting": "Ở xã Tùng Châu, Hoài Nhân, một người lạ xin chăn trâu cho phú ông.",
@@ -97,6 +113,22 @@
       ]
     },
     {
+      "id": "p9-ch03-lau",
+      "title": "Lầu xem tập",
+      "setting": "Lầu gỗ góc sân tập. Mấy viên quan đứng xem quân diễn trận, sai lính khiêng rượu thịt ra.",
+      "lines": [
+        {
+          "speaker": "Viên quan",
+          "text": "Chúa dặn hễ quân tập hăng thì thưởng. Ăn uống cho no rồi phá trận tiếp."
+        },
+        {
+          "speaker": "Nguyễn Hữu Dật",
+          "text": "Có thưởng thì quân càng hăng, thầy ạ.",
+          "note": "Lầu xem tập và viên quan là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p9-ch03-post",
       "title": "Lộc Khê hầu",
       "setting": "Ba trận trên sa bàn đều đã phá.",
@@ -142,6 +174,22 @@
       ]
     },
     {
+      "id": "p9-ch04-nha-quen",
+      "title": "Nhà người quen",
+      "setting": "Ngôi nhà nhỏ phía bắc con đường ra bến. Chủ nhà là người buôn gỗ, quen Văn Khuông từ trước.",
+      "lines": [
+        {
+          "speaker": "Chủ nhà",
+          "text": "Ông đi gấp thế này là có chuyện. Thuyền nhà tôi neo ngoài sông, tôi sai người chèo ra cản thuyền bên ấy cho ông."
+        },
+        {
+          "speaker": "Văn Khuông",
+          "text": "Ơn này tôi nhớ. Đi thôi, kẻo họ mở mâm ra rồi.",
+          "note": "Người buôn gỗ và chiếc thuyền là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p9-ch04-post",
       "title": "Tử Phòng ngày nay",
       "setting": "Văn Khuông về tới Thuận Hóa.",
@@ -167,6 +215,22 @@
           "speaker": "Mạc Cảnh Huống",
           "text": "Lũy dựng đến đâu, tôi đứng giữ đến đó.",
           "note": "Mạc Cảnh Huống có mặt là **suy diễn**."
+        }
+      ]
+    },
+    {
+      "id": "p9-ch05-mo-da",
+      "title": "Hang đá",
+      "setting": "Hang đá phía đông nam, dân phu đục đá xếp thành đống để đắp lũy.",
+      "lines": [
+        {
+          "speaker": "Dân phu",
+          "text": "Đá ở đây cứng, đắp lũy chắc lắm. Anh em đục cả đêm, chỉ xin thêm cơm."
+        },
+        {
+          "speaker": "Đào Duy Từ",
+          "text": "Phát thêm gạo cho dân phu. Lũy chắc là nhờ những bàn tay này.",
+          "note": "Hang đá và dân phu ở đây là hư cấu của game."
         }
       ]
     },
@@ -198,6 +262,22 @@
         {
           "speaker": "Nguyễn Đình Hùng",
           "text": "Tôi đánh thẳng vào đồn. Các ông cứ theo sau."
+        }
+      ]
+    },
+    {
+      "id": "p9-ch06-lang-dong",
+      "title": "Làng phía đông",
+      "setting": "Làng nhỏ phía đông đồn Nam Bố Chính. Trai làng chèo đò trên sông Gianh, tay cầm sào.",
+      "lines": [
+        {
+          "speaker": "Trai làng",
+          "text": "Quân trong đồn bắt làng nộp thóc. Quân chúa Nguyễn tới thì chúng tôi theo, đánh vào sườn đồn."
+        },
+        {
+          "speaker": "Nguyễn Đình Hùng",
+          "text": "Theo sau quân ta, đừng vượt lên trước.",
+          "note": "Làng phía đông là hư cấu của game."
         }
       ]
     },
@@ -243,6 +323,22 @@
       ]
     },
     {
+      "id": "p9-ch07-xuong-phao",
+      "title": "Xưởng đúc pháo",
+      "setting": "Xưởng đúc pháo sau lũy, lò còn đỏ lửa. Một khẩu pháo mới đúc nằm trên giá gỗ.",
+      "lines": [
+        {
+          "speaker": "Thợ đúc",
+          "text": "Khẩu này vừa nguội, chưa kịp đưa lên lũy. Tôi bắn được, xin kéo nó ra đánh cùng."
+        },
+        {
+          "speaker": "Nguyễn Hữu Tiến",
+          "text": "Kéo lên! Thêm một khẩu là thêm một lần giặc phải lùi.",
+          "note": "Xưởng đúc pháo và thợ đúc là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p9-ch07-post",
       "title": "Lũy Thầy",
       "setting": "Lũy dài hơn 3.000 trượng, cách vài trượng một pháo đài.",
@@ -279,6 +375,22 @@
           "speaker": "Đào Duy Từ",
           "text": "Chúng chờ nội ứng. Không ai ra cả. Cứ để chúng chờ cho chán.",
           "note": "ĐNTL chép Trịnh Tráng hẹn hoàng tử Anh làm nội ứng; bắn súng làm hiệu không thấy ai, bèn lui xa lũy; hơn một tuần quân Trịnh chán nản."
+        }
+      ]
+    },
+    {
+      "id": "p9-ch08-lang-chai",
+      "title": "Làng chài sau lũy",
+      "setting": "Làng chài nhỏ phía đông nam, sau lũy Nhật Lệ. Dân chài vác chèo, cầm lao ra đầu làng.",
+      "lines": [
+        {
+          "speaker": "Dân chài",
+          "text": "Quân Trịnh vào được lũy thì làng này cũng cháy. Chúng tôi lên lũy đứng cùng quan quân."
+        },
+        {
+          "speaker": "Nguyễn Hữu Tiến",
+          "text": "Đứng sau hỏa mai, đừng ra trước mũi pháo.",
+          "note": "Làng chài sau lũy là hư cấu của game."
         }
       ]
     },
@@ -334,6 +446,22 @@
       ]
     },
     {
+      "id": "p9-ch09-lang-y",
+      "title": "Làng thầy thuốc",
+      "setting": "Làng nhỏ phía tây nam sau lũy. Một thầy thuốc già phơi thuốc trước sân.",
+      "lines": [
+        {
+          "speaker": "Thầy thuốc",
+          "text": "Nghe nói quan Lộc Khê Hầu đang bệnh. Thuốc này để ông uống, còn gạo làng góp cho quân giữ lũy."
+        },
+        {
+          "speaker": "Nguyễn Hữu Dật",
+          "text": "Đa tạ thầy. Thầy tôi còn ngồi trong trướng thì lũy này còn đứng.",
+          "note": "Thầy thuốc và làng là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p9-ch09-post",
       "title": "Lộc Khê hầu mất",
       "setting": "Tháng 10 năm 1634, chúa Sãi tới thăm.",
@@ -370,6 +498,22 @@
         {
           "speaker": "Nguyễn Hữu Tiến",
           "text": "Voi đi trước. Người theo sau."
+        }
+      ]
+    },
+    {
+      "id": "p9-ch10-xom-dong",
+      "title": "Xóm phía đông",
+      "setting": "Xóm nhỏ phía đông doanh Trịnh. Một người chăn trâu thức dậy từ canh tư.",
+      "lines": [
+        {
+          "speaker": "Người chăn trâu",
+          "text": "Tối qua tôi lùa trâu qua doanh giặc, thấy chỗ nào đốt lửa, chỗ nào buộc ngựa. Tôi chỉ cho quan quân."
+        },
+        {
+          "speaker": "Nguyễn Hữu Tiến",
+          "text": "Biết chỗ giặc nằm thì đàn voi xông vào không trượt.",
+          "note": "Xóm phía đông và người chăn trâu là hư cấu của game."
         }
       ]
     },

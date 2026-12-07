@@ -8,43 +8,70 @@
   "seed": 9109,
   "map": {
     "legend": {
-      ".": "plain",
+      "c": "cave",
       "f": "forest",
+      "F": "fort",
+      "g": "gate",
       "h": "hill",
       "M": "mountain",
-      "#": "rampart",
-      "K": "fort",
-      "G": "gate",
-      "s": "swamp"
+      ".": "plain",
+      "R": "rampart",
+      "L": "smithy",
+      "s": "swamp",
+      "v": "village"
     },
     "rows": [
-      "MMhh.....f.......f..hh",
-      "Mhh..f........f......h",
-      "######..........f.....",
-      "#KKKK#....f...........",
-      "#KKKK#.......f.....f..",
-      "###G##....ss..........",
-      "..........sss....f....",
-      "..f.....f.........f...",
-      "......f........f......",
-      "ff....f......f.....fff"
+      "MMMhh...............c........hhh",
+      "MMMhh.....ff.................hhh",
+      "..........ff....................",
+      "RRRRRRRR.................ff.....",
+      "RFFFFFFR.................ff.....",
+      "RFFFFFFR........................",
+      "RFFFFFFR....f...................",
+      "RFFFFFFR....f...................",
+      "RRRRgRRR....................ff..",
+      ".................f..........ff..",
+      "..............sssf..............",
+      "..............ssss..............",
+      "...ff.........sss...............",
+      "...ff.................ff........",
+      "..........ff..........ff........",
+      "..........ff....................",
+      "............................vv..",
+      "................................",
+      ".....vL.........................",
+      "fff..........................fff",
+      "fff..........................fff",
+      "fff..........................fff"
     ]
   },
   "areas": {
     "luy": {
       "rect": [
         1,
-        3,
         4,
-        4
+        6,
+        7
       ]
     },
     "nam": {
       "rect": [
         0,
-        9,
         21,
-        9
+        31,
+        21
+      ]
+    },
+    "xom-dong": {
+      "tiles": [
+        [
+          28,
+          16
+        ],
+        [
+          29,
+          16
+        ]
       ]
     }
   },
@@ -56,88 +83,88 @@
       "id": "truong-phuc-phan",
       "unitId": "truong-phuc-phan",
       "at": [
-        2,
-        3
+        3,
+        5
       ]
     },
     {
       "id": "ph-1",
       "unitId": "bo-binh-dang-trong",
       "at": [
-        3,
-        4
+        5,
+        6
       ]
     },
     {
       "id": "ph-2",
       "unitId": "hoa-mai-dang-trong",
       "at": [
-        1,
-        4
+        2,
+        6
       ]
     },
     {
       "id": "nguyen-phuc-tan",
       "unitId": "nguyen-phuc-tan",
       "at": [
-        11,
-        9
+        16,
+        20
       ]
     },
     {
       "id": "nguyen-huu-tien",
       "unitId": "nguyen-huu-tien",
       "at": [
-        13,
-        8
+        18,
+        19
       ]
     },
     {
       "id": "nguyen-huu-dat",
       "unitId": "nguyen-huu-dat",
       "at": [
-        10,
-        9
+        15,
+        20
       ]
     },
     {
       "id": "voi-1",
       "unitId": "voi-dang-trong",
       "at": [
-        12,
-        8
+        17,
+        19
       ]
     },
     {
       "id": "voi-2",
       "unitId": "voi-dang-trong",
       "at": [
-        14,
-        9
+        19,
+        20
       ]
     },
     {
       "id": "voi-3",
       "unitId": "voi-dang-trong",
       "at": [
-        9,
-        8
+        14,
+        19
       ]
     },
     {
       "id": "voi-4",
       "unitId": "voi-dang-trong",
       "at": [
-        15,
-        8
+        20,
+        19
       ]
     },
     {
       "id": "bb-1",
       "unitId": "bo-binh-dang-trong",
       "at": [
-        8,
-        9
+        13,
+        20
       ]
     }
   ],
@@ -146,8 +173,8 @@
       "id": "trinh-dao",
       "unitId": "trinh-dao",
       "at": [
-        14,
-        2
+        21,
+        3
       ],
       "behavior": "hold",
       "isBoss": true,
@@ -158,8 +185,8 @@
       "id": "tuong-gia",
       "unitId": "tuong-gia",
       "at": [
-        9,
-        3
+        11,
+        5
       ],
       "behavior": "charge",
       "onZeroHp": "capture",
@@ -169,8 +196,8 @@
       "id": "tuong-ly",
       "unitId": "tuong-ly",
       "at": [
-        12,
-        4
+        18,
+        6
       ],
       "behavior": "hold",
       "onZeroHp": "capture",
@@ -180,8 +207,8 @@
       "id": "td-1",
       "unitId": "linh-trinh",
       "at": [
-        7,
-        3
+        9,
+        4
       ],
       "behavior": "charge",
       "tag": "trinh"
@@ -190,8 +217,8 @@
       "id": "td-2",
       "unitId": "linh-trinh",
       "at": [
-        7,
-        5
+        9,
+        7
       ],
       "behavior": "charge",
       "tag": "trinh"
@@ -200,8 +227,8 @@
       "id": "td-3",
       "unitId": "sung-trinh",
       "at": [
-        9,
-        1
+        13,
+        3
       ],
       "behavior": "in-range",
       "tag": "trinh"
@@ -210,8 +237,8 @@
       "id": "td-4",
       "unitId": "no-trinh",
       "at": [
-        11,
-        2
+        17,
+        3
       ],
       "behavior": "hold",
       "tag": "trinh"
@@ -220,8 +247,8 @@
       "id": "td-5",
       "unitId": "linh-trinh",
       "at": [
-        13,
-        5
+        20,
+        7
       ],
       "behavior": "hold",
       "tag": "trinh"
@@ -230,8 +257,8 @@
       "id": "td-6",
       "unitId": "ky-trinh",
       "at": [
-        16,
-        3
+        24,
+        5
       ],
       "behavior": "hold",
       "tag": "trinh"
@@ -240,8 +267,8 @@
       "id": "td-7",
       "unitId": "linh-trinh",
       "at": [
-        15,
-        4
+        22,
+        6
       ],
       "behavior": "hold",
       "tag": "trinh"
@@ -278,10 +305,74 @@
           "value": -20
         }
       ]
+    },
+    {
+      "id": "xom-dong",
+      "trigger": {
+        "reached": "xom-dong"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p9-ch10-xom-dong"
+        },
+        {
+          "type": "reveal",
+          "units": [
+            "trinh-dao",
+            "tuong-gia",
+            "tuong-ly",
+            "td-1",
+            "td-2",
+            "td-3",
+            "td-4",
+            "td-5",
+            "td-6",
+            "td-7"
+          ]
+        }
+      ]
     }
   ],
   "vision": 4,
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong hang",
+      "at": [
+        20,
+        0
+      ],
+      "loot": {
+        "promo": "thien-menh-an"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương xóm đông",
+      "at": [
+        29,
+        16
+      ],
+      "loot": {
+        "weapon": "dai-dao"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương trong lũy",
+      "at": [
+        1,
+        4
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -367,7 +458,8 @@
   },
   "hints": [
     "Đêm, đầu canh năm: chỉ thấy địch trong 4 ô. Trương Phúc Phấn giữ lũy phía tây bắc; đội voi của Nguyễn Hữu Tiến xông vào doanh Trịnh từ phía nam.",
-    "Tướng Gia, Lý gục là bị bắt sống. Trịnh Đào gục thì bỏ chạy. Nguyễn Phúc Tần gục là thua."
+    "Tướng Gia, Lý gục là bị bắt sống. Trịnh Đào gục thì bỏ chạy. Nguyễn Phúc Tần gục là thua.",
+    "Xóm phía đông có người chăn trâu thuộc chỗ quân Trịnh đóng: tới đó thì thấy hết doanh Trịnh trong đêm."
   ],
   "rewards": {
     "materials": 3
@@ -383,5 +475,29 @@
   "dialogues": {
     "pre": "p9-ch10-pre",
     "post": "p9-ch10-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        6,
+        18
+      ],
+      "name": "Lò rèn phía tây",
+      "loot": {
+        "weapon": "giao-ky"
+      }
+    },
+    {
+      "id": "xom-t",
+      "at": [
+        5,
+        18
+      ],
+      "name": "Xóm phía tây",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
 }
