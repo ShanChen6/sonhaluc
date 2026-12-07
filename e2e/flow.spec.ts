@@ -118,7 +118,7 @@ test("chiến dịch độc lập: chưa thắng chương nào vẫn nhảy th�
   await skipToBattle(page);
   await expect(page.getByTestId("objectives")).toContainText("đầu trò làng bên");
   const tap = await tapper(page);
-  await tap(3, 4);
+  await tap(4, 10);
   await expect(page.getByTestId("unit-card")).toContainText("Đinh Bộ Lĩnh");
 });
 

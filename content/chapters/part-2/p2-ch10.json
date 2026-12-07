@@ -8,59 +8,94 @@
   "seed": 2210,
   "map": {
     "legend": {
-      ".": "plain",
-      "=": "road",
+      "B": "ferry",
+      "f": "forest",
       "F": "fort",
       "h": "hill",
-      "f": "forest",
-      "v": "village",
-      "x": "ferry",
-      "R": "river",
+      ".": "plain",
+      "l": "reeds",
+      "r": "river",
+      "=": "road",
       "w": "shallow-water",
-      "r": "reeds"
+      "L": "smithy",
+      "v": "village"
     },
     "rows": [
-      "..h..f.......h....f...",
-      ".FFF.....=========....",
-      ".FFF..h..=...v....=.h.",
-      "..=......=.....f..=...",
-      "..=====..=...h....=..v",
-      "......=====.......=...",
-      "r..x.....r....x.....r.",
-      "wwwwwwwwwwwwwwwwwwwwww"
+      "ffffffffffffffffffffffffffffffff",
+      ".........hh.........h.....fffh..",
+      "..FFFF.........vv.........fff.h.",
+      "..FFFF.......=.v.v........fff...",
+      "..FFF====================.......",
+      "..FFF=..................=.......",
+      ".....=.fff..............=.vv....",
+      ".....=.fff....ff........=..v....",
+      "...hh=.fff....ff.....hh......fff",
+      ".....=.......................fff",
+      ".....=.......................fff",
+      ".....===vv=================.....",
+      ".fff.....v......=.vv............",
+      ".fff............=..v..ffff..hh..",
+      ".fff..v.....h.........ffff......",
+      "................L...............",
+      "rrrrrBrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "..............fffffff...hh......",
+      "..lll.........ffff.ff...hh......",
+      "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww",
+      "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww"
     ]
   },
   "areas": {
     "o-1": {
       "rect": [
-        11,
+        14,
         1,
-        15,
-        3
+        18,
+        4
       ]
     },
     "o-2": {
       "rect": [
-        19,
-        3,
-        21,
-        5
+        25,
+        5,
+        28,
+        8
       ]
     },
     "o-3": {
       "rect": [
-        8,
-        4,
+        7,
         10,
-        6
+        10,
+        13
       ]
     },
     "o-4": {
       "rect": [
-        15,
+        17,
+        11,
+        20,
+        14
+      ]
+    },
+    "xom-chai": {
+      "rect": [
         5,
-        18,
-        6
+        13,
+        6,
+        14
+      ]
+    },
+    "cau-van": {
+      "tiles": [
+        [
+          7,
+          16
+        ],
+        [
+          7,
+          17
+        ]
       ]
     }
   },
@@ -72,32 +107,32 @@
       "id": "dinh-bo-linh",
       "unitId": "dinh-bo-linh",
       "at": [
-        2,
-        2
+        3,
+        3
       ]
     },
     {
       "id": "le-hoan",
       "unitId": "le-hoan",
       "at": [
-        3,
-        2
+        4,
+        3
       ]
     },
     {
       "id": "nguyen-bac",
       "unitId": "nguyen-bac",
       "at": [
-        1,
-        3
+        3,
+        4
       ]
     },
     {
       "id": "dinh-dien",
       "unitId": "dinh-dien",
       "at": [
-        3,
-        3
+        4,
+        4
       ]
     },
     {
@@ -105,23 +140,23 @@
       "unitId": "dinh-lien",
       "at": [
         2,
-        4
+        3
       ]
     },
     {
       "id": "pham-hap",
       "unitId": "pham-hap",
       "at": [
-        1,
-        2
+        5,
+        3
       ]
     },
     {
       "id": "pham-phong-at",
       "unitId": "pham-phong-at",
       "at": [
-        4,
-        3
+        5,
+        5
       ]
     },
     {
@@ -129,7 +164,7 @@
       "unitId": "luu-co",
       "at": [
         2,
-        1
+        4
       ]
     }
   ],
@@ -138,8 +173,8 @@
       "id": "lang-giac-1",
       "unitId": "giac-cuop-hoa-lu",
       "at": [
-        6,
-        4
+        8,
+        5
       ],
       "behavior": "charge"
     },
@@ -147,8 +182,8 @@
       "id": "lang-giac-2",
       "unitId": "giac-cuop-hoa-lu",
       "at": [
-        12,
-        5
+        20,
+        10
       ],
       "behavior": "hold"
     },
@@ -156,8 +191,8 @@
       "id": "lang-giac-3",
       "unitId": "giac-cuop-hoa-lu",
       "at": [
-        18,
-        1
+        23,
+        3
       ],
       "behavior": "hold"
     }
@@ -182,8 +217,8 @@
               "id": "dau-so-1",
               "unitId": "dau-so",
               "at": [
-                13,
-                2
+                16,
+                3
               ],
               "behavior": "charge",
               "tag": "dau-so"
@@ -192,8 +227,8 @@
               "id": "tay-chan-1-0",
               "unitId": "giac-cuop-hoa-lu",
               "at": [
-                12,
-                2
+                15,
+                4
               ],
               "behavior": "charge"
             },
@@ -201,8 +236,8 @@
               "id": "tay-chan-1-1",
               "unitId": "giac-cuop-hoa-lu",
               "at": [
-                14,
-                1
+                17,
+                2
               ],
               "behavior": "charge"
             }
@@ -228,8 +263,8 @@
               "id": "dau-so-2",
               "unitId": "dau-so",
               "at": [
-                21,
-                4
+                27,
+                7
               ],
               "behavior": "charge",
               "tag": "dau-so"
@@ -238,8 +273,8 @@
               "id": "tay-chan-2-0",
               "unitId": "giac-cuop-hoa-lu",
               "at": [
-                20,
-                3
+                26,
+                5
               ],
               "behavior": "charge"
             },
@@ -247,8 +282,8 @@
               "id": "tay-chan-2-1",
               "unitId": "giac-cuop-hoa-lu",
               "at": [
-                20,
-                5
+                28,
+                8
               ],
               "behavior": "charge"
             }
@@ -275,7 +310,7 @@
               "unitId": "dau-so",
               "at": [
                 9,
-                5
+                12
               ],
               "behavior": "charge",
               "tag": "dau-so"
@@ -285,7 +320,7 @@
               "unitId": "giac-cuop-hoa-lu",
               "at": [
                 8,
-                5
+                10
               ],
               "behavior": "charge"
             },
@@ -294,7 +329,7 @@
               "unitId": "giac-cuop-hoa-lu",
               "at": [
                 10,
-                4
+                13
               ],
               "behavior": "charge"
             }
@@ -320,8 +355,8 @@
               "id": "dau-so-4",
               "unitId": "dau-so",
               "at": [
-                17,
-                6
+                19,
+                13
               ],
               "behavior": "charge",
               "tag": "dau-so"
@@ -330,8 +365,8 @@
               "id": "tay-chan-4-0",
               "unitId": "giac-cuop-hoa-lu",
               "at": [
-                16,
-                5
+                18,
+                11
               ],
               "behavior": "charge"
             },
@@ -339,8 +374,8 @@
               "id": "tay-chan-4-1",
               "unitId": "giac-cuop-hoa-lu",
               "at": [
-                18,
-                5
+                20,
+                14
               ],
               "behavior": "charge"
             }
@@ -360,6 +395,23 @@
           "id": "p2-ch10-yen"
         }
       ]
+    },
+    {
+      "id": "cau-van",
+      "trigger": {
+        "reached": "xom-chai"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "cau-van",
+          "terrain": "bridge"
+        },
+        {
+          "type": "scene",
+          "id": "p2-ch10-cau-van"
+        }
+      ]
     }
   ],
   "vision": 3,
@@ -369,7 +421,7 @@
       "tag": "hom-thue",
       "name": "Hòm thuế bị giấu",
       "at": [
-        5,
+        1,
         0
       ],
       "loot": {
@@ -381,7 +433,7 @@
       "tag": "hom-thue",
       "name": "Hòm thuế bị giấu",
       "at": [
-        13,
+        29,
         4
       ],
       "loot": {
@@ -393,8 +445,8 @@
       "tag": "hom-thue",
       "name": "Hòm thuế bị giấu",
       "at": [
-        21,
-        0
+        11,
+        7
       ],
       "loot": {
         "money": 300
@@ -405,11 +457,23 @@
       "tag": "hom-thue",
       "name": "Hòm thuế bị giấu",
       "at": [
-        19,
-        6
+        27,
+        19
       ],
       "loot": {
         "money": 500
+      }
+    },
+    {
+      "id": "ruong-hiem",
+      "tag": "ruong",
+      "name": "Rương của quan thu thuế",
+      "at": [
+        22,
+        19
+      ],
+      "loot": {
+        "promo": "binh-phu"
       }
     }
   ],
@@ -497,7 +561,8 @@
   },
   "hints": [
     "Đầu sỏ lẫn trong dân: chỉ lộ mặt khi quân ta bước vào vùng làng của chúng.",
-    "Tầm nhìn 3 ô: đi theo nhóm để không bị vây khi đầu sỏ lộ mặt."
+    "Tầm nhìn 3 ô: đi theo nhóm để không bị vây khi đầu sỏ lộ mặt.",
+    "Một hòm thuế bị đem giấu bên kia sông: xóm chài phía tây biết lối sang."
   ],
   "rewards": {
     "materials": 2
@@ -511,5 +576,29 @@
   "dialogues": {
     "pre": "p2-ch10-pre",
     "post": "p2-ch10-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        16,
+        15
+      ],
+      "name": "Lò rèn ven sông",
+      "loot": {
+        "weapon": "giao-sat"
+      }
+    },
+    {
+      "id": "xom-chai",
+      "at": [
+        6,
+        14
+      ],
+      "name": "Xóm chài",
+      "loot": {
+        "materials": 1
+      }
+    }
+  ]
 }

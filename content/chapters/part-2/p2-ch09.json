@@ -8,70 +8,99 @@
   "seed": 2209,
   "map": {
     "legend": {
-      ".": "plain",
-      "=": "road",
-      "h": "hill",
+      "b": "bridge",
+      "C": "cave-sealed",
+      "x": "cliff",
       "f": "forest",
       "M": "mountain",
-      "C": "cliff",
-      "c": "cave",
-      "G": "gate",
+      "P": "palace",
+      ".": "plain",
+      "r": "river",
+      "=": "road",
+      "L": "smithy",
       "s": "swamp",
-      "L": "rampart"
+      "v": "village"
     },
     "rows": [
-      "MMCCMM....MMCCCMMM",
-      "M....M..h.M.....CM",
-      "C.....=====.....CC",
-      "C..f..=...=..s..LG",
-      "M.....=...=.....LM",
-      "MM....=.h.====..LM",
-      "C.....=.......=..C",
-      "C..s..=..f....=..C",
-      "M.....=====...=..M",
-      "M.h...........=.MM",
-      "MMCCMMMM..MMCCMMMM"
+      "xxxxxxxxx.xxxxxxxxxxxx.xxxxxxxxx",
+      "xxxxxxxxx.xxxxxxxxxxxx.xxxxxxxxx",
+      "xx.......=..............xxxx..xx",
+      "xx...MMM.=..............x..x..xx",
+      "xx...MMM.=..vv....MM....x..x..xx",
+      "xx...MMM.=...L....MM....x..x..xx",
+      "xx.......=........MM....xCxx..xx",
+      "..============................xx",
+      "xx.......======...............xx",
+      "xx............PPPP..MM........xx",
+      "xx..MM........PPPP==MM========..",
+      "xx..MM........PPPP............xx",
+      "xx..MM..........=.............xx",
+      "xx..............=.............xx",
+      "xxrrrrrrbrrrrrrrbrrrrrrrrrrbrrxx",
+      "xx..............=.......MMM...xx",
+      "xx....vv..MM....=..ffff.MMM...xx",
+      "xx....v...MM....=..ffff.MMM...xx",
+      "xx.sss....MM....=..ffff.......xx",
+      "xx.sss..........=.............xx",
+      "xxxxxxxxxxxxxxx.xxxxxxxxxxxxxxxx",
+      "xxxxxxxxxxxxxxx.xxxxxxxxxxxxxxxx"
     ]
   },
   "areas": {
     "xay-a": {
       "rect": [
-        6,
-        0,
-        7,
-        1
+        8,
+        1,
+        10,
+        2
       ]
     },
     "xay-b": {
       "rect": [
-        8,
-        0,
-        9,
-        1
+        21,
+        1,
+        23,
+        2
       ]
     },
     "xay-c": {
       "rect": [
-        8,
-        9,
-        9,
-        10
+        14,
+        19,
+        16,
+        20
       ]
     },
     "xay-d": {
       "rect": [
-        14,
-        2,
-        15,
-        4
+        29,
+        9,
+        30,
+        11
       ]
     },
     "xay-e": {
       "rect": [
         1,
-        3,
+        6,
         2,
-        5
+        8
+      ]
+    },
+    "tho-da": {
+      "rect": [
+        6,
+        16,
+        7,
+        16
+      ]
+    },
+    "mo-da": {
+      "tiles": [
+        [
+          25,
+          6
+        ]
       ]
     }
   },
@@ -83,64 +112,64 @@
       "id": "dinh-bo-linh",
       "unitId": "dinh-bo-linh",
       "at": [
-        8,
-        5
+        15,
+        8
       ]
     },
     {
       "id": "le-hoan",
       "unitId": "le-hoan",
       "at": [
-        7,
-        4
+        14,
+        7
       ]
     },
     {
       "id": "nguyen-bac",
       "unitId": "nguyen-bac",
       "at": [
-        9,
-        4
+        16,
+        7
       ]
     },
     {
       "id": "dinh-dien",
       "unitId": "dinh-dien",
       "at": [
-        7,
-        6
+        13,
+        8
       ]
     },
     {
       "id": "dinh-lien",
       "unitId": "dinh-lien",
       "at": [
-        9,
-        6
+        17,
+        8
       ]
     },
     {
       "id": "pham-phong-at",
       "unitId": "pham-phong-at",
       "at": [
-        10,
-        5
+        15,
+        12
       ]
     },
     {
       "id": "luu-co",
       "unitId": "luu-co",
       "at": [
-        6,
-        5
+        14,
+        12
       ]
     },
     {
       "id": "trinh-tu",
       "unitId": "trinh-tu",
       "at": [
-        8,
-        3
+        16,
+        6
       ]
     }
   ],
@@ -149,8 +178,8 @@
       "id": "cuop-1",
       "unitId": "giac-cuop-hoa-lu",
       "at": [
-        17,
-        3
+        31,
+        10
       ],
       "behavior": "raid",
       "tag": "cuop"
@@ -164,8 +193,8 @@
           "id": "cuop-2",
           "unitId": "giac-cuop-hoa-lu",
           "at": [
-            9,
-            10
+            15,
+            21
           ],
           "behavior": "raid",
           "tag": "cuop"
@@ -174,7 +203,7 @@
           "id": "cuop-3",
           "unitId": "giac-cuop-hoa-lu",
           "at": [
-            7,
+            9,
             0
           ],
           "behavior": "raid",
@@ -189,8 +218,8 @@
           "id": "cuop-4",
           "unitId": "giac-cuop-hoa-lu",
           "at": [
-            17,
-            3
+            31,
+            10
           ],
           "behavior": "raid",
           "tag": "cuop"
@@ -199,8 +228,8 @@
           "id": "cuop-5",
           "unitId": "giac-cuop-hoa-lu",
           "at": [
-            8,
-            10
+            15,
+            21
           ],
           "behavior": "raid",
           "tag": "cuop"
@@ -209,7 +238,7 @@
           "id": "cuop-6",
           "unitId": "giac-cuop-hoa-lu",
           "at": [
-            9,
+            22,
             0
           ],
           "behavior": "charge",
@@ -224,8 +253,8 @@
           "id": "dau-so-cuop",
           "unitId": "dau-so",
           "at": [
-            17,
-            3
+            0,
+            7
           ],
           "behavior": "charge",
           "tag": "cuop"
@@ -234,7 +263,7 @@
           "id": "cuop-7",
           "unitId": "giac-cuop-hoa-lu",
           "at": [
-            6,
+            9,
             0
           ],
           "behavior": "raid",
@@ -244,8 +273,8 @@
           "id": "cuop-8",
           "unitId": "giac-cuop-hoa-lu",
           "at": [
-            9,
-            10
+            22,
+            0
           ],
           "behavior": "raid",
           "tag": "cuop"
@@ -269,7 +298,7 @@
               "id": "tuong-a",
               "unitId": "tuong-thanh",
               "at": [
-                6,
+                9,
                 1
               ],
               "tag": "tuong"
@@ -302,7 +331,7 @@
               "id": "tuong-b",
               "unitId": "tuong-thanh",
               "at": [
-                9,
+                22,
                 1
               ],
               "tag": "tuong"
@@ -335,8 +364,8 @@
               "id": "tuong-c",
               "unitId": "tuong-thanh",
               "at": [
-                8,
-                9
+                15,
+                20
               ],
               "tag": "tuong"
             }
@@ -368,8 +397,8 @@
               "id": "tuong-d",
               "unitId": "tuong-thanh",
               "at": [
-                15,
-                3
+                30,
+                10
               ],
               "tag": "tuong"
             }
@@ -402,7 +431,7 @@
               "unitId": "tuong-thanh",
               "at": [
                 1,
-                4
+                7
               ],
               "tag": "tuong"
             }
@@ -439,9 +468,39 @@
           "add": 1
         }
       ]
+    },
+    {
+      "id": "mo-da",
+      "trigger": {
+        "reached": "tho-da"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "mo-da",
+          "terrain": "cave"
+        },
+        {
+          "type": "scene",
+          "id": "p2-ch09-mo-da"
+        }
+      ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-hiem",
+      "tag": "ruong",
+      "name": "Hòm đồ trong mỏ đá",
+      "at": [
+        25,
+        4
+      ],
+      "loot": {
+        "promo": "an-trien"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -513,8 +572,9 @@
   "hints": [
     "Mỗi đoạn tường cần quân ta đứng ở chỗ xây 2 lượt, cộng dồn: chia quân ra nhiều chỗ cùng lúc.",
     "Cướp nhắm vào tường đã dựng. Tường là công trình của ta: không đi được, gục là mất.",
-    "Chỗ xây ở các khe núi và cửa đông.",
-    "Thắng chương này mở thăng cấp Thập Đạo Tướng Quân cho Lê Hoàn."
+    "Chỗ xây ở năm khe núi: hai khe phía bắc, khe nam, cửa đông, cửa tây.",
+    "Thắng chương này mở thăng cấp Thập Đạo Tướng Quân cho Lê Hoàn.",
+    "Xóm thợ đá phía tây nam biết trong núi có mỏ đá cũ."
   ],
   "rewards": {
     "materials": 2
@@ -528,5 +588,29 @@
   "dialogues": {
     "pre": "p2-ch09-pre",
     "post": "p2-ch09-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        13,
+        5
+      ],
+      "name": "Lò rèn kinh đô mới",
+      "loot": {
+        "weapon": "kiem-sat"
+      }
+    },
+    {
+      "id": "xom-tho-da",
+      "at": [
+        6,
+        16
+      ],
+      "name": "Xóm thợ đá",
+      "loot": {
+        "materials": 2
+      }
+    }
+  ]
 }

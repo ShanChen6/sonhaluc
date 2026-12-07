@@ -663,6 +663,22 @@
       ]
     },
     {
+      "id": "p2-ch09-mo-da",
+      "title": "Mỏ đá trong núi",
+      "setting": "Xóm thợ đá phía tây nam. Một ông thợ già chỉ lên vách núi phía đông bắc.",
+      "lines": [
+        {
+          "speaker": "Thợ đá",
+          "text": "Sau vách kia có mỏ đá cũ, đời trước lấy đá kê chân cột. Cửa mỏ lấp lâu rồi, chịu khó dọn thì vào được."
+        },
+        {
+          "speaker": "Đinh Bộ Lĩnh",
+          "text": "Thành Hoa Lư dựa núi, đá trong núi càng quý.",
+          "note": "Mỏ đá và thợ đá là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p2-ch09-post",
       "title": "Thập đạo",
       "setting": "Năm đoạn tường đã nối núi.",
@@ -707,6 +723,22 @@
         {
           "speaker": "Lưu Cơ",
           "text": "Bốn ổ giặc đã dẹp. Hòm thuế đem về kho, không thiếu một đồng thì dân mới tin."
+        }
+      ]
+    },
+    {
+      "id": "p2-ch10-cau-van",
+      "title": "Xóm chài bắc cầu ván",
+      "setting": "Xóm chài ven sông. Mấy người đánh cá khiêng ván ra bờ.",
+      "lines": [
+        {
+          "speaker": "Người chài",
+          "text": "Bọn thu thuế làm bậy chở một hòm sang bãi bên kia giấu rồi. Anh em bắc cầu ván cho quân sang lấy về."
+        },
+        {
+          "speaker": "Phạm Hạp",
+          "text": "Của nhà nước phải về kho nhà nước.",
+          "note": "Xóm chài và cầu ván là hư cấu của game."
         }
       ]
     },
@@ -805,6 +837,22 @@
         {
           "speaker": "Nguyễn Bặc",
           "text": "Đỗ Thích! Bắt sống. Ta phải hỏi y trước mặt cả triều."
+        }
+      ]
+    },
+    {
+      "id": "p2-ch11-vuon",
+      "title": "Chìa khóa vườn ngự",
+      "setting": "Trại lính canh góc tây nam. Một lính già run tay đưa chùm chìa khóa.",
+      "lines": [
+        {
+          "speaker": "Lính canh",
+          "text": "Cửa vườn ngự khóa từ chập tối. Trong vườn có hòm đồ của cung, xin các quan giữ giúp, đêm nay loạn quá."
+        },
+        {
+          "speaker": "Đinh Điền",
+          "text": "Mở cửa vườn. Không để chỗ nào trong cung cho kẻ gian nấp.",
+          "note": "Trại lính, vườn ngự và chìa khóa là hư cấu của game."
         }
       ]
     },

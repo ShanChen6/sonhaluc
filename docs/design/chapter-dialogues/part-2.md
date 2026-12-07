@@ -247,6 +247,12 @@
 * *(Ghi chú: toán cướp là **hư cấu**.)*
 * **Đinh Bộ Lĩnh:** Người xây thì cứ xây. Người cầm giáo thì đứng trước người xây.
 
+## p2-ch09-mo-da — Mỏ đá trong núi
+* **Bối cảnh:** Xóm thợ đá phía tây nam. Một ông thợ già chỉ lên vách núi phía đông bắc.
+* **Thợ đá:** Sau vách kia có mỏ đá cũ, đời trước lấy đá kê chân cột. Cửa mỏ lấp lâu rồi, chịu khó dọn thì vào được.
+* **Đinh Bộ Lĩnh:** Thành Hoa Lư dựa núi, đá trong núi càng quý.
+* *(Ghi chú: Mỏ đá và thợ đá là hư cấu của game.)*
+
 ## p2-ch09-post — Thập đạo
 * **Bối cảnh:** Năm đoạn tường đã nối núi.
 * **Đinh Bộ Lĩnh:** Lê Hoàn, sau này quân cả nước chia làm mười đạo. Ta muốn khanh coi cả mười.
@@ -264,6 +270,12 @@
 ## p2-ch10-yen — Làng đã yên
 * **Bối cảnh:** Đầu sỏ cuối cùng bị bắt.
 * **Lưu Cơ:** Bốn ổ giặc đã dẹp. Hòm thuế đem về kho, không thiếu một đồng thì dân mới tin.
+
+## p2-ch10-cau-van — Xóm chài bắc cầu ván
+* **Bối cảnh:** Xóm chài ven sông. Mấy người đánh cá khiêng ván ra bờ.
+* **Người chài:** Bọn thu thuế làm bậy chở một hòm sang bãi bên kia giấu rồi. Anh em bắc cầu ván cho quân sang lấy về.
+* **Phạm Hạp:** Của nhà nước phải về kho nhà nước.
+* *(Ghi chú: Xóm chài và cầu ván là hư cấu của game.)*
 
 ## p2-ch10-post — Lập con nhỏ
 * **Bối cảnh:** Năm 978, trong cung Hoa Lư.
@@ -298,6 +310,12 @@
 * **Phạm Hạp:** Kia! Trong máng nước có người.
 * *(Ghi chú: Toàn thư chép Đỗ Thích núp trong máng nước của cung ba ngày; trời mưa, y khát, thò tay hứng nước uống thì bị cung nữ trông thấy.)*
 * **Nguyễn Bặc:** Đỗ Thích! Bắt sống. Ta phải hỏi y trước mặt cả triều.
+
+## p2-ch11-vuon — Chìa khóa vườn ngự
+* **Bối cảnh:** Trại lính canh góc tây nam. Một lính già run tay đưa chùm chìa khóa.
+* **Lính canh:** Cửa vườn ngự khóa từ chập tối. Trong vườn có hòm đồ của cung, xin các quan giữ giúp, đêm nay loạn quá.
+* **Đinh Điền:** Mở cửa vườn. Không để chỗ nào trong cung cho kẻ gian nấp.
+* *(Ghi chú: Trại lính, vườn ngự và chìa khóa là hư cấu của game.)*
 
 ## p2-ch11-post — Rước Vệ Vương
 * **Bối cảnh:** Đỗ Thích đã bị bắt và xử tội. Nguyễn Bặc, Đinh Điền và Lê Hoàn rước Vệ Vương Đinh Toàn lên ngôi. Dương Thái hậu ngồi sau rèm.
