@@ -8,77 +8,108 @@
   "seed": 7108,
   "map": {
     "legend": {
-      ".": "plain",
-      "h": "hill",
-      "f": "forest",
       "W": "citadel-wall",
-      "G": "gate",
-      "P": "palace"
+      "B": "ferry",
+      "f": "forest",
+      "g": "gate",
+      "h": "hill",
+      "P": "palace",
+      ".": "plain",
+      "=": "road",
+      "v": "village"
     },
     "rows": [
-      "fff...f....WWWWWWWWWWW",
-      "ff..f...h..W.........W",
-      "f....f.....W..PPP....W",
-      "..f....f...G..PPP....W",
-      "....f......W.........W",
-      "ff.....h...W.........W",
-      "f...f......WWWWGWWWWWW",
-      "..f....f..............",
-      "f....f......f.....f...",
-      "ff..f....f.....f...ff."
+      "f.........ff......WWWWWWWWWWWWWW",
+      "..ff.......f...f..W............W",
+      "....ff..h......f..W.v........v.W",
+      "f.....f......ff...W....PPPP....W",
+      "...ff.f..f....f...W....PPPP....W",
+      "..f....f..........W....PPPP....W",
+      ".......f..........g============W",
+      "...f.f............W.....=......W",
+      "...f..f.f.f...f...W.....=......W",
+      ".......hf......ff.W.....=......W",
+      "....f..f..........W.vB..=....v.W",
+      ".f......ff.....ff.W.....=......W",
+      "f.ff.f.f..f.......WWWWWWgWWWWWWW",
+      ".....f...f......................",
+      "...hf...f.f.........f...........",
+      "..f.f..ff.....f....f..f..ff.....",
+      ".....f.f...............f........",
+      "....................f.f...f.f.f.",
+      "....f........h...........f......",
+      "...........f......f.ff..........",
+      "...............ff.....f.f.....f.",
+      "..............f......ff.......ff"
     ]
   },
   "areas": {
     "den-1": {
       "rect": [
-        8,
-        2,
-        10,
-        4
+        13,
+        5,
+        15,
+        7
       ]
     },
     "den-2": {
       "rect": [
-        4,
-        5,
-        6,
-        7
+        8,
+        10,
+        10,
+        12
       ]
     },
     "den-3": {
       "rect": [
-        11,
-        8,
-        13,
-        9
+        15,
+        15,
+        17,
+        17
       ]
     },
     "den-4": {
       "rect": [
-        2,
-        0,
         4,
-        2
+        3,
+        6,
+        5
       ]
     },
     "den-5": {
       "rect": [
-        18,
-        7,
-        20,
-        9
+        25,
+        15,
+        27,
+        17
       ]
     },
     "thoat": {
       "rect": [
         0,
-        7,
-        1,
-        9
+        18,
+        2,
+        21
+      ]
+    },
+    "gieng": {
+      "tiles": [
+        [
+          21,
+          10
+        ]
+      ]
+    },
+    "cong-ngam": {
+      "tiles": [
+        [
+          18,
+          10
+        ]
       ]
     }
   },
-  "turnLimit": 10,
+  "turnLimit": 12,
   "startingSupply": 45,
   "startingMorale": 55,
   "player": [
@@ -86,40 +117,40 @@
       "id": "tran-nguyen-han",
       "unitId": "tran-nguyen-han-p7",
       "at": [
-        18,
-        4
+        25,
+        6
       ]
     },
     {
       "id": "tran-khat-chan",
       "unitId": "tran-khat-chan",
       "at": [
-        17,
-        4
+        24,
+        6
       ]
     },
     {
       "id": "luong-nguyen-buu",
       "unitId": "luong-nguyen-buu",
       "at": [
-        18,
-        5
+        25,
+        7
       ]
     },
     {
       "id": "pham-to-thu",
       "unitId": "pham-to-thu",
       "at": [
-        19,
-        4
+        26,
+        6
       ]
     },
     {
       "id": "pham-nguu-tat",
       "unitId": "pham-nguu-tat",
       "at": [
-        17,
-        5
+        24,
+        7
       ]
     }
   ],
@@ -128,8 +159,8 @@
       "id": "tuan-1",
       "unitId": "linh-tuan-phong",
       "at": [
-        9,
-        3
+        14,
+        6
       ],
       "behavior": "hold",
       "tag": "tuan"
@@ -138,8 +169,8 @@
       "id": "tuan-2",
       "unitId": "linh-tuan-phong",
       "at": [
-        5,
-        6
+        9,
+        11
       ],
       "behavior": "hold",
       "tag": "tuan"
@@ -148,8 +179,8 @@
       "id": "tuan-3",
       "unitId": "linh-tuan-phong",
       "at": [
-        12,
-        9
+        16,
+        16
       ],
       "behavior": "hold",
       "tag": "tuan"
@@ -158,8 +189,8 @@
       "id": "tuan-4",
       "unitId": "linh-tuan-phong",
       "at": [
-        3,
-        1
+        5,
+        4
       ],
       "behavior": "hold",
       "tag": "tuan"
@@ -168,8 +199,8 @@
       "id": "tuan-5",
       "unitId": "linh-tuan-phong",
       "at": [
-        19,
-        8
+        26,
+        16
       ],
       "behavior": "hold",
       "tag": "tuan"
@@ -178,8 +209,8 @@
       "id": "cung-1",
       "unitId": "cung-tuan-phong",
       "at": [
-        13,
-        2
+        21,
+        4
       ],
       "behavior": "hold"
     },
@@ -187,8 +218,8 @@
       "id": "cung-2",
       "unitId": "cung-tuan-phong",
       "at": [
-        7,
-        8
+        8,
+        16
       ],
       "behavior": "hold"
     }
@@ -360,8 +391,8 @@
               "id": "ky-1",
               "unitId": "ky-tuan-phong",
               "at": [
-                16,
-                7
+                24,
+                14
               ],
               "behavior": "charge"
             },
@@ -369,8 +400,8 @@
               "id": "ky-2",
               "unitId": "ky-tuan-phong",
               "at": [
-                11,
-                3
+                17,
+                6
               ],
               "behavior": "charge"
             }
@@ -390,10 +421,64 @@
           "id": "p7-ch09-ra-rung"
         }
       ]
+    },
+    {
+      "id": "gieng",
+      "trigger": {
+        "reached": "gieng"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p7-ch09-cong-ngam"
+        },
+        {
+          "type": "set-tiles",
+          "area": "cong-ngam",
+          "terrain": "plain"
+        }
+      ]
     }
   ],
   "vision": 3,
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong điện",
+      "at": [
+        26,
+        3
+      ],
+      "loot": {
+        "promo": "binh-phu"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương bên giếng",
+      "at": [
+        20,
+        10
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương trên đồi rừng",
+      "at": [
+        13,
+        18
+      ],
+      "loot": {
+        "weapon": "kiem-sat"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -436,7 +521,7 @@
     "mastery": [
       {
         "id": "ven-toan",
-        "text": "Không ai gục, xong trong 8 lượt",
+        "text": "Không ai gục, xong trong 10 lượt",
         "condition": {
           "type": "all",
           "of": [
@@ -445,7 +530,7 @@
             },
             {
               "type": "turns-at-most",
-              "value": 8
+              "value": 10
             }
           ]
         },
@@ -459,7 +544,8 @@
   },
   "hints": [
     "Đêm: chỉ thấy địch trong 3 ô. Quanh mỗi lính tuần có vùng đuốc: bước vào là báo động, lính tuần và kỵ tuần đổ ra đuổi.",
-    "Ra khỏi thành qua cổng nam, men theo rừng. Nguyên Hãn gục là thua."
+    "Ra khỏi thành qua cổng tây hoặc cổng nam, men theo rừng. Nguyên Hãn gục là thua.",
+    "Giếng góc tây nam trong thành thông với một cống ngầm dưới tường."
   ],
   "rewards": {
     "materials": 2
@@ -473,5 +559,29 @@
   "dialogues": {
     "pre": "p7-ch09-pre",
     "post": "p7-ch09-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "nha-thanh",
+      "at": [
+        29,
+        2
+      ],
+      "name": "Nhà trong thành",
+      "loot": {
+        "item": "luong-kho"
+      }
+    },
+    {
+      "id": "doi-tay",
+      "at": [
+        3,
+        14
+      ],
+      "name": "Đồi phía tây",
+      "loot": {
+        "item": "thuoc-nam"
+      }
+    }
+  ]
 }

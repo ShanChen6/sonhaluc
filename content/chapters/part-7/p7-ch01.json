@@ -8,27 +8,51 @@
   "seed": 7101,
   "map": {
     "legend": {
-      ".": "plain",
-      "h": "hill",
       "f": "forest",
-      "v": "village",
+      "F": "fort",
+      "h": "hill",
+      ".": "plain",
       "=": "road",
-      "s": "swamp"
+      "w": "shallow-water",
+      "L": "smithy",
+      "s": "swamp",
+      "v": "village"
     },
     "rows": [
-      "ff....h......h.....fff",
-      "f...v.....f.....v....f",
-      "..........=...........",
-      "====================..",
-      "..f...h.....f....h....",
-      ".....f...hh.....f.....",
-      "..f.......f.....h...f.",
-      "......f.......f.......",
-      "ss...........s.....ss.",
-      "sss..s....ss....s..sss"
+      "fff..........................fff",
+      "fff...v.........v.........v..fff",
+      "......=.........=.........=.....",
+      "......=.....h...=....h....=.....",
+      ".L....=.........=.........=...FF",
+      "......=.........=.........=.....",
+      "================================",
+      "................................",
+      "........hh......................",
+      "..fff............hh.fff.........",
+      "..fff.....fff.......fff.........",
+      "..fff.....fff.......fff....fff..",
+      "..........fff..............fff..",
+      "..............ff........hh.fff..",
+      ".s..s....ss.s.ffs.....s..s..s...",
+      "ss......s...........s.ss........",
+      ".s.s........s..s....s.s.........",
+      "ssssssssssssssssssssssssssssssss",
+      "swsssssssssssssssswsssssssssssss",
+      "sssssssssssswwssswwwssssssssssss",
+      "sssssswsssssswsssssswsssssssssww",
+      "sssssssssssssssssssssssssswswsss"
     ]
   },
-  "areas": {},
+  "areas": {
+    "don-bien": {
+      "tiles": [
+        [
+          30,
+          4
+        ]
+      ]
+    }
+  },
   "turnLimit": 7,
   "startingSupply": 60,
   "startingMorale": 60,
@@ -37,71 +61,71 @@
       "id": "tran-khat-chan",
       "unitId": "tran-khat-chan",
       "at": [
-        10,
-        3
+        16,
+        7
       ]
     },
     {
       "id": "cq-1",
       "unitId": "cam-quan-p7",
       "at": [
-        5,
-        4
+        6,
+        8
       ]
     },
     {
       "id": "cq-2",
       "unitId": "cam-quan-p7",
       "at": [
-        15,
-        4
+        26,
+        8
       ]
     },
     {
       "id": "cung-1",
       "unitId": "cung-thu-p7",
       "at": [
-        9,
-        2
+        14,
+        7
       ]
     },
     {
       "id": "cung-2",
       "unitId": "cung-thu-p7",
       "at": [
-        12,
-        2
+        18,
+        7
       ]
     },
     {
       "id": "ky-1",
       "unitId": "ky-binh-p7",
       "at": [
-        11,
-        3
+        16,
+        8
       ]
     },
     {
       "id": "dan-1",
       "unitId": "dan-binh-p7",
       "at": [
-        4,
-        2
+        6,
+        3
       ]
     },
     {
       "id": "dan-2",
       "unitId": "dan-binh-p7",
       "at": [
-        16,
-        2
+        26,
+        3
       ]
     },
     {
       "id": "lang-1",
       "unitId": "lang-bien-p7",
       "at": [
-        4,
+        6,
         1
       ],
       "tag": "lang"
@@ -110,7 +134,7 @@
       "id": "lang-2",
       "unitId": "lang-bien-p7",
       "at": [
-        16,
+        26,
         1
       ],
       "tag": "lang"
@@ -119,8 +143,8 @@
       "id": "lang-3",
       "unitId": "lang-bien-p7",
       "at": [
-        10,
-        0
+        16,
+        1
       ],
       "tag": "lang"
     }
@@ -130,8 +154,8 @@
       "id": "lc-1",
       "unitId": "linh-chiem-p7",
       "at": [
-        3,
-        8
+        5,
+        17
       ],
       "behavior": "charge"
     },
@@ -139,8 +163,8 @@
       "id": "lc-2",
       "unitId": "linh-chiem-p7",
       "at": [
-        9,
-        9
+        15,
+        18
       ],
       "behavior": "charge"
     },
@@ -148,8 +172,8 @@
       "id": "lc-3",
       "unitId": "linh-chiem-p7",
       "at": [
-        17,
-        8
+        26,
+        17
       ],
       "behavior": "charge"
     },
@@ -157,8 +181,8 @@
       "id": "cc-1",
       "unitId": "cung-chiem-p7",
       "at": [
-        7,
-        8
+        10,
+        18
       ],
       "behavior": "in-range"
     },
@@ -166,8 +190,8 @@
       "id": "cc-2",
       "unitId": "cung-chiem-p7",
       "at": [
-        15,
-        9
+        22,
+        18
       ],
       "behavior": "in-range"
     },
@@ -175,8 +199,8 @@
       "id": "voi-1",
       "unitId": "voi-chiem-p7",
       "at": [
-        11,
-        8
+        16,
+        16
       ],
       "behavior": "charge"
     }
@@ -189,8 +213,8 @@
           "id": "lc-4",
           "unitId": "linh-chiem-p7",
           "at": [
-            1,
-            7
+            0,
+            14
           ],
           "behavior": "raid"
         },
@@ -198,8 +222,8 @@
           "id": "lc-5",
           "unitId": "linh-chiem-p7",
           "at": [
-            20,
-            7
+            31,
+            14
           ],
           "behavior": "raid"
         },
@@ -207,8 +231,8 @@
           "id": "cc-3",
           "unitId": "cung-chiem-p7",
           "at": [
-            12,
-            9
+            16,
+            21
           ],
           "behavior": "in-range"
         }
@@ -221,8 +245,8 @@
           "id": "tuong",
           "unitId": "tuong-chiem-p7",
           "at": [
-            10,
-            9
+            16,
+            20
           ],
           "behavior": "charge"
         },
@@ -230,8 +254,8 @@
           "id": "voi-2",
           "unitId": "voi-chiem-p7",
           "at": [
-            6,
-            9
+            9,
+            21
           ],
           "behavior": "charge"
         },
@@ -239,8 +263,8 @@
           "id": "lc-6",
           "unitId": "linh-chiem-p7",
           "at": [
-            18,
-            9
+            28,
+            21
           ],
           "behavior": "raid"
         },
@@ -248,8 +272,8 @@
           "id": "lc-7",
           "unitId": "linh-chiem-p7",
           "at": [
-            2,
-            9
+            3,
+            21
           ],
           "behavior": "raid"
         }
@@ -295,9 +319,72 @@
           "text": "Một làng đã bị đốt."
         }
       ]
+    },
+    {
+      "id": "don-bien",
+      "trigger": {
+        "reached": "don-bien"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p7-ch01-don-bien"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "don-1",
+              "unitId": "dan-binh-p7",
+              "at": [
+                30,
+                5
+              ],
+              "auto": true,
+              "behavior": "charge"
+            },
+            {
+              "id": "don-2",
+              "unitId": "dan-binh-p7",
+              "at": [
+                31,
+                5
+              ],
+              "auto": true,
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong đồn biên",
+      "at": [
+        31,
+        4
+      ],
+      "loot": {
+        "promo": "binh-phu"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trong rừng",
+      "at": [
+        0,
+        0
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -355,7 +442,8 @@
   },
   "hints": [
     "Quân Chiêm kéo lên từ đầm lầy phía nam. Từ lượt 3 có toán chia đi đốt làng; lượt 5 tướng Chiêm và voi chiến tới.",
-    "Trần Khát Chân đánh xong mà còn đứng thì mọi địch đứng sát mục tiêu cũng mất 2 HP. Đứng dồn địch vào một chỗ rồi hãy đánh."
+    "Trần Khát Chân đánh xong mà còn đứng thì mọi địch đứng sát mục tiêu cũng mất 2 HP. Đứng dồn địch vào một chỗ rồi hãy đánh.",
+    "Đồn biên phía đông còn mấy lính già giữ: tới đó gọi họ ra giữ làng."
   ],
   "rewards": {
     "materials": 2
@@ -368,5 +456,29 @@
   "dialogues": {
     "pre": "p7-ch01-pre",
     "post": "p7-ch01-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        1,
+        4
+      ],
+      "name": "Lò rèn làng biên",
+      "loot": {
+        "weapon": "giao-sat"
+      }
+    },
+    {
+      "id": "don-bien",
+      "at": [
+        30,
+        4
+      ],
+      "name": "Đồn biên",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
 }

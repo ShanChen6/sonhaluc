@@ -8,25 +8,39 @@
   "seed": 7107,
   "map": {
     "legend": {
-      ".": "plain",
-      "h": "hill",
+      "x": "cliff",
       "f": "forest",
+      "F": "fort",
+      "h": "hill",
       "M": "mountain",
-      "K": "fort",
+      ".": "plain",
       "=": "road",
+      "L": "smithy",
       "v": "village"
     },
     "rows": [
-      "ffMMMhhffffMMMffhhMMff",
-      "fMMhKhhfffhhKhhffhMMMf",
-      "ffhhhhffhhhhhhfffhhKhf",
-      "f..f...ff..h.f...fhhhf",
-      "..f..f......f...f..f..",
-      "......f...f......f....",
-      ".f.........h..........",
-      "...f....f......f...f..",
-      "..=================...",
-      "ff.....v.......v....ff"
+      "ffffhhhhhffffMhhhhhMffffhhhhhhhM",
+      "ffffhhhhhffffMhhhhhMffffhhhhhhhM",
+      "MMhhhFhhhhhhhMhhhhhMhhhhhhhFhhhM",
+      "MMhhhhhhhhhhhhhhFhhhhhhhhhhhhfff",
+      "MMhhhhhfffhhhhhhhhhhhhhffhhhhfff",
+      "MMhhhhhfffhhhhhhhhhhhhhffhhhhfff",
+      "................................",
+      "xxxxxhhxxxxxxxxhhhxxxxxxxxhhxxxx",
+      "..........ff....=...ff..........",
+      "..ff......ff....=...ff.......fff",
+      "..ff............=............fff",
+      ".......ff.......=......ff.......",
+      "....h..ff....ff.=..h...ff.......",
+      "ff..............=......ff...h...",
+      "ff..............=...............",
+      "................=.............v.",
+      "................=...............",
+      "================================",
+      "................................",
+      "......vv...L........vv..........",
+      "ffff.........ffff.........ffffff",
+      "ffff.........ffff.........ffffff"
     ]
   },
   "areas": {
@@ -34,24 +48,40 @@
       "rect": [
         0,
         2,
-        8,
-        6
+        10,
+        10
       ]
     },
     "gac-gl-2": {
       "rect": [
-        7,
+        11,
         2,
-        14,
-        6
+        20,
+        10
       ]
     },
     "gac-gl-3": {
       "rect": [
-        15,
-        2,
         21,
-        6
+        2,
+        31,
+        10
+      ]
+    },
+    "lang-tieu": {
+      "tiles": [
+        [
+          30,
+          15
+        ]
+      ]
+    },
+    "loi-tat": {
+      "tiles": [
+        [
+          30,
+          7
+        ]
       ]
     }
   },
@@ -63,80 +93,80 @@
       "id": "tran-khat-chan",
       "unitId": "tran-khat-chan",
       "at": [
-        10,
-        8
+        16,
+        16
       ]
     },
     {
       "id": "ho-nguyen-trung",
       "unitId": "ho-nguyen-trung",
       "at": [
-        9,
-        9
+        15,
+        17
       ]
     },
     {
       "id": "pham-nguu-tat",
       "unitId": "pham-nguu-tat",
       "at": [
-        9,
-        8
+        15,
+        16
       ]
     },
     {
       "id": "pham-to-thu",
       "unitId": "pham-to-thu",
       "at": [
-        11,
-        8
+        17,
+        16
       ]
     },
     {
       "id": "ha-duc-lan",
       "unitId": "ha-duc-lan",
       "at": [
-        12,
-        9
+        17,
+        17
       ]
     },
     {
       "id": "luong-nguyen-buu",
       "unitId": "luong-nguyen-buu",
       "at": [
-        6,
-        8
+        12,
+        16
       ]
     },
     {
       "id": "sung-1",
       "unitId": "hoa-khi-thu-p7",
       "at": [
-        8,
-        9
+        14,
+        17
       ]
     },
     {
       "id": "sung-2",
       "unitId": "hoa-khi-thu-p7",
       "at": [
-        13,
-        8
+        18,
+        17
       ]
     },
     {
       "id": "cq-1",
       "unitId": "cam-quan-p7",
       "at": [
-        7,
-        8
+        13,
+        16
       ]
     },
     {
       "id": "ky-1",
       "unitId": "ky-binh-p7",
       "at": [
-        14,
-        8
+        19,
+        16
       ]
     }
   ],
@@ -145,7 +175,7 @@
       "id": "nguyen-ky",
       "unitId": "nguyen-ky",
       "at": [
-        12,
+        16,
         1
       ],
       "behavior": "hold",
@@ -155,8 +185,8 @@
       "id": "don-1",
       "unitId": "don-lo-vuong",
       "at": [
-        4,
-        1
+        5,
+        2
       ],
       "tag": "don"
     },
@@ -164,7 +194,7 @@
       "id": "don-2",
       "unitId": "don-lo-vuong",
       "at": [
-        19,
+        27,
         2
       ],
       "tag": "don"
@@ -173,8 +203,8 @@
       "id": "don-3",
       "unitId": "don-lo-vuong",
       "at": [
-        11,
-        2
+        16,
+        3
       ],
       "tag": "don"
     },
@@ -182,8 +212,8 @@
       "id": "cg-1",
       "unitId": "cung-lo-vuong",
       "at": [
-        5,
-        2
+        6,
+        3
       ],
       "behavior": "in-range"
     },
@@ -191,8 +221,8 @@
       "id": "cg-2",
       "unitId": "cung-lo-vuong",
       "at": [
-        13,
-        2
+        17,
+        4
       ],
       "behavior": "in-range"
     },
@@ -200,7 +230,7 @@
       "id": "cg-3",
       "unitId": "cung-lo-vuong",
       "at": [
-        18,
+        26,
         3
       ],
       "behavior": "in-range"
@@ -209,8 +239,8 @@
       "id": "gl-1",
       "unitId": "giac-lo-vuong",
       "at": [
-        3,
-        3
+        5,
+        8
       ],
       "behavior": "guard-area",
       "guardArea": "gac-gl-1"
@@ -219,8 +249,8 @@
       "id": "gl-2",
       "unitId": "giac-lo-vuong",
       "at": [
-        10,
-        3
+        15,
+        8
       ],
       "behavior": "guard-area",
       "guardArea": "gac-gl-2"
@@ -229,8 +259,8 @@
       "id": "gl-3",
       "unitId": "giac-lo-vuong",
       "at": [
-        19,
-        4
+        26,
+        8
       ],
       "behavior": "guard-area",
       "guardArea": "gac-gl-3"
@@ -239,8 +269,8 @@
       "id": "gl-4",
       "unitId": "giac-lo-vuong",
       "at": [
-        7,
-        5
+        9,
+        11
       ],
       "behavior": "charge"
     },
@@ -248,8 +278,8 @@
       "id": "gl-5",
       "unitId": "giac-lo-vuong",
       "at": [
-        15,
-        5
+        22,
+        11
       ],
       "behavior": "charge"
     },
@@ -257,8 +287,8 @@
       "id": "gl-6",
       "unitId": "giac-lo-vuong",
       "at": [
-        12,
-        0
+        15,
+        1
       ],
       "behavior": "hold"
     }
@@ -272,7 +302,7 @@
           "unitId": "giac-lo-vuong",
           "at": [
             0,
-            4
+            12
           ],
           "behavior": "charge"
         },
@@ -280,8 +310,8 @@
           "id": "gl-8",
           "unitId": "giac-lo-vuong",
           "at": [
-            21,
-            4
+            31,
+            12
           ],
           "behavior": "charge"
         }
@@ -303,7 +333,7 @@
           "id": "cg-4",
           "unitId": "cung-lo-vuong",
           "at": [
-            16,
+            24,
             0
           ],
           "behavior": "in-range"
@@ -336,9 +366,63 @@
           "id": "p7-ch07-lo-vuong"
         }
       ]
+    },
+    {
+      "id": "lang-tieu",
+      "trigger": {
+        "reached": "lang-tieu"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p7-ch07-lang-tieu"
+        },
+        {
+          "type": "set-tiles",
+          "area": "loi-tat",
+          "terrain": "hill"
+        }
+      ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong đồn núi",
+      "at": [
+        28,
+        1
+      ],
+      "loot": {
+        "promo": "an-trien"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương sau rừng",
+      "at": [
+        0,
+        13
+      ],
+      "loot": {
+        "weapon": "dai-dao"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương trên sườn núi",
+      "at": [
+        10,
+        0
+      ],
+      "loot": {
+        "item": "ruou-khao-quan"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -405,7 +489,8 @@
   },
   "hints": [
     "Ba đồn núi và Lỗ Vương đứng trên cao. Hỏa khí và hỏa pháo của Hồ Nguyên Trừng bắn từ xa, phá đồn mạnh hơn hẳn.",
-    "Quân giặc giữ các sườn núi, chỉ ra đánh khi quân ta bước vào khu của họ."
+    "Vách đá chắn ngang chân núi, chỉ có ba lối dốc lên. Quân giặc giữ các sườn núi, chỉ ra đánh khi quân ta bước vào khu của họ.",
+    "Lều tiều phu phía đông biết một lối mòn lên vách đá sau đồn đông."
   ],
   "rewards": {
     "materials": 2
@@ -419,5 +504,29 @@
   "dialogues": {
     "pre": "p7-ch07-pre",
     "post": "p7-ch07-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        11,
+        19
+      ],
+      "name": "Lò rèn Nông Cống",
+      "loot": {
+        "weapon": "giao-sat"
+      }
+    },
+    {
+      "id": "lang-nc",
+      "at": [
+        20,
+        19
+      ],
+      "name": "Làng dưới chân núi",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
 }

@@ -20,6 +20,12 @@
 * **Trần Khát Chân:** Ông cha ta ba đời làm tướng. Chưa đời nào để giặc đốt làng trước mắt mình.
 * *(Ghi chú: Toàn thư chép Khát Chân người Hà Lãng, Vĩnh Linh, ba đời làm thượng tướng quân.)*
 
+## p7-ch01-don-bien — Đồn biên
+* **Bối cảnh:** Đồn đất nhỏ phía đông làng biên. Mấy người lính già đang vót tên.
+* **Lính già:** Đồn này chỉ còn chúng tôi. Quân Chiêm qua đầm là cướp làng, chúng tôi xin ra giữ làng cùng tướng quân.
+* **Trần Khát Chân:** Giữ làng cho chắc, để ta đánh chỗ giặc dồn đông.
+* *(Ghi chú: Đồn biên và lính già là hư cấu của game.)*
+
 ## p7-ch01-voi — Voi chiến
 * **Bối cảnh:** Tiếng chiêng vang từ đầm lầy, một con voi lớn dẫn đầu toán sau.
 * **Trần Khát Chân:** Voi không qua được rừng nhanh. Kéo chúng vào chỗ cây dày rồi hãy đánh.
@@ -38,6 +44,12 @@
 * **Trần Khát Chân:** Thuyền lửa! Đừng để chúng chạm bến cổng. Cung thủ, bắn trước khi chúng vào sát.
 * *(Ghi chú: thuyền lửa là **chi tiết của game**.)*
 
+## p7-ch02-xuong-thuyen — Xưởng thuyền
+* **Bối cảnh:** Xưởng thuyền góc tây kinh thành. Hai chiến thuyền mới xảm xong, thợ đã chạy hết.
+* **Thợ cả:** Thuyền xảm xong hôm qua, chưa kịp hạ thủy thì giặc tới. Tướng quân cho người chèo ra thì chúng tôi đẩy xuống nước ngay.
+* **Trần Khát Chân:** Đẩy xuống! Có thêm thuyền thì thuyền lửa của giặc khó áp bến.
+* *(Ghi chú: Xưởng thuyền và hai chiến thuyền là hư cấu của game.)*
+
 ## p7-ch02-post — Kinh thành còn đó
 * **Bối cảnh:** Thuyền Chiêm quay ra sông lớn, mang theo của cướp được ở ngoài thành.
 * **Trần Khát Chân:** Giữ được thành mà không giữ được dân ngoài thành. Chừng nào còn đánh theo lối giữ, họ còn đến.
@@ -51,6 +63,12 @@
 * **Bối cảnh:** Một người áo ngắn từ bìa rừng tây bắc vẫy cờ nhỏ.
 * **Lương Nguyên Bưu:** Tôi người Tuyên Quang, quen đường rừng. Dải rừng hai bên đi vòng ra sau lưng giặc được.
 * *(Ghi chú: Toàn thư chép Lương Nguyên Bưu người Tuyên Quang, về sau làm Hành khiển. Vai trinh sát và việc ông có mặt ở đây là **suy diễn**.)*
+
+## p7-ch03-tho-san — Làng thợ săn
+* **Bối cảnh:** Làng nhỏ ven rừng tây nam thành Nghệ An. Thợ săn đang cột chó, giương nỏ.
+* **Thợ săn:** Quân Chiêm chặt cây rừng chúng tôi làm thang leo thành. Rừng này chúng tôi thuộc từng gốc, xin theo quan quân đánh vòng sau lưng giặc.
+* **Lương Nguyên Bưu:** Có người dẫn đường thì đội ta đi nhanh hơn.
+* *(Ghi chú: Làng thợ săn là hư cấu của game.)*
 
 ## p7-ch03-giai-vay — Mở cổng
 * **Bối cảnh:** Tướng Chiêm gục, quân vây tan.
@@ -81,6 +99,12 @@
 * **Lương Nguyên Bưu:** Ruộng ngập rồi! Voi lún tới gối.
 * *(Ghi chú: cống đê là **chi tiết của game**. Toàn thư năm 1389 chép ở Cổ Vô quân Chiêm đắp ngăn thượng lưu sông rồi phá đê, quân Quý Ly thua.)*
 
+## p7-ch04-lang-de — Làng đê
+* **Bối cảnh:** Làng nhỏ sau đê Hoàng Giang. Dân làng chưa kịp chạy, đang gánh gạo ra bờ đê.
+* **Bô lão:** Quân Chiêm đến thì làng này cũng mất. Gạo đây, quan quân ăn no mà giữ đê.
+* **Trần Khát Chân:** Cảm ơn các cụ. Giữ được hôm nay là có ngày đánh trả.
+* *(Ghi chú: Làng đê là hư cấu của game.)*
+
 ## p7-ch04-post — Sông Hải Triều
 * **Bối cảnh:** Quân Long Tiệp đóng đồn bên sông Hải Triều.
 * **Trần Khát Chân:** Đất này lưng tựa sông, thuyền họ phải tới gần mới thấy ta. Ở đây ta chờ.
@@ -102,6 +126,12 @@
 * **Ba Lậu Kê:** Chiếc thuyền sơn xanh là thuyền của quốc vương.
 * *(Ghi chú: Toàn thư chép Ba Lậu Kê chỉ chiếc thuyền sơn màu xanh là thuyền của vua Chiêm.)*
 
+## p7-ch05-lang-chai — Làng chài
+* **Bối cảnh:** Mấy túp lều chài ven bãi cạn phía nam. Ông lão chài ngồi vá lưới bên bếp lửa.
+* **Lão chài:** Đêm nào tôi cũng thả lưới quanh bến này, thuộc từng bụi lau. Quan quân cầm đuốc của tôi mà đi, bọn gác Chiêm đứng đâu tôi chỉ cho.
+* **Lương Nguyên Bưu:** Có người thuộc bến thì đêm nay không còn mù đường.
+* *(Ghi chú: Làng chài và lão chài là hư cấu của game.)*
+
 ## p7-ch05-post — Đêm trước trận
 * **Bối cảnh:** Trong đồn, đèn tắt dần.
 * **Trần Khát Chân:** Sáng mai, khi thuyền xanh tới gần, các cây súng cùng bắn một lúc. Ai bắn trước hiệu lệnh, chém.
@@ -121,6 +151,12 @@
 * **Phạm Ngưu Tất:** Trúng rồi! Thuyền họ rối cả.
 * *(Ghi chú: Toàn thư chép các cây súng cùng nhả đạn, bắn trúng thuyền Bồng Nga, xuyên suốt ván thuyền, Bồng Nga chết; chú thích bản dịch giải là hỏa súng.)*
 
+## p7-ch06-kho-hoa-duoc — Kho hỏa dược
+* **Bối cảnh:** Đồn đất nhỏ bờ đông. Một hỏa khí thủ ngồi canh mấy thùng thuốc súng phủ rơm cho khỏi ướt.
+* **Hỏa khí thủ:** Đội tôi lạc từ đêm qua, chỉ còn mình tôi giữ kho. Thuốc còn khô, xin cho tôi ra bờ bắn cùng.
+* **Hồ Nguyên Trừng:** Thuốc khô là quý. Ra bờ, nhắm thuyền lớn mà bắn.
+* *(Ghi chú: Đồn bờ đông và kho hỏa dược là hư cấu của game.)*
+
 ## p7-ch06-post — Đầu vua Chiêm
 * **Bối cảnh:** Nguyên Diệu cắt đầu Chế Bồng Nga chạy sang đồn quân ta, bị Phạm Nhũ Lặc, Dương Ngang giết.
 * **Trần Khát Chân:** Lê Khát Khiêm, đem đầu về hành tại Bình Than dâng Thượng hoàng.
@@ -138,6 +174,12 @@
 * **Bối cảnh:** Nguyễn Kỵ gục bên đồn núi.
 * **Trần Khát Chân:** Người bị ép theo hắn thì cho về làng. Không hỏi tội.
 * *(Ghi chú: lệnh tha người bị ép theo giặc phỏng theo các chiếu năm 1389–1390 trong Toàn thư; ở đây là **suy diễn**.)*
+
+## p7-ch07-lang-tieu — Lều tiều phu
+* **Bối cảnh:** Lều tranh dưới chân vách đá phía đông. Ông tiều phu đang bó củi.
+* **Tiều phu:** Đồn trên kia bắt dân làng gánh gạo lên núi. Sau vách này có lối mòn tôi đi kiếm củi, đường hẹp nhưng lên thẳng sau đồn đông.
+* **Trần Khát Chân:** Dẫn đường cho quân ta. Đánh sau lưng thì đồn núi cũng phải vỡ.
+* *(Ghi chú: Lều tiều phu và lối mòn là hư cấu của game.)*
 
 ## p7-ch07-post — Hai con đường
 * **Bối cảnh:** Ở chân núi, Hồ Nguyên Trừng thu xếp pháo về kinh.
@@ -167,6 +209,12 @@
 * *(Ghi chú: Trần Nguyên Hãn là dòng dõi Trần Quang Khải (Chiêu Minh Vương). Cuộc đưa cậu bé đi là **hư cấu**; mối nối với Khát Chân là **hư cấu**.)*
 * **Trần Nguyên Hãn:** Cháu đi được. Cháu không khóc đâu.
 
+## p7-ch09-cong-ngam — Cống ngầm
+* **Bối cảnh:** Góc tây nam trong thành Tây Đô. Một bà lão múc nước bên giếng, nhìn quanh rồi hạ giọng.
+* **Bà lão:** Cạnh giếng có cống ngầm thoát nước ra ngoài tường. Thợ xây thành để lại, lính tuần không canh. Người lớn cúi người thì chui lọt.
+* **Trần Khát Chân:** Đa tạ bà. Đi lối này thì khỏi qua cổng.
+* *(Ghi chú: Bà lão và cống ngầm là hư cấu của game.)*
+
 ## p7-ch09-ra-rung — Bìa rừng
 * **Bối cảnh:** Cả đoàn ra tới bìa rừng, thành đá khuất sau lưng.
 * **Trần Khát Chân:** Từ đây có người đưa cháu về quê ngoại. Nhớ lấy: tên cháu là của ông cha, đừng để ai bắt cháu đổi.
@@ -188,6 +236,12 @@
 * **Lương Nguyên Bưu:** Tên chúng ta đều ở đây. Họ đã biết nhiều hơn ta tưởng.
 * *(Ghi chú: Danh Sách Thanh Trừng là **hư cấu**.)*
 
+## p7-ch10-chua — Chùa nhỏ
+* **Bối cảnh:** Ngôi chùa nhỏ nép trong ngõ góc tây nam kinh thành. Vị sư già gõ mõ khuya.
+* **Sư già:** Đêm nào lính tuần cũng đi qua cổng chùa. Chốt nào thắp đèn, chốt nào đứng tối, bần tăng thuộc cả.
+* **Trần Khát Chân:** Xin thầy chỉ cho. Đêm nay không được để ai thấy.
+* *(Ghi chú: Ngôi chùa và vị sư là hư cấu của game.)*
+
 ## p7-ch10-post — Đốn Sơn
 * **Bối cảnh:** Thư đã tới đủ ba phủ.
 * **Trần Khát Chân:** Quý Ly sắp hội thề ở Đốn Sơn, sẽ ngồi trên lầu nhà ta. Đó là lúc.
@@ -205,6 +259,12 @@
 * **Bối cảnh:** Quân cấm vệ vây kín Đốn Sơn.
 * **Trần Khát Chân:** Ta ngăn tay các ngươi, thì tội là của ta. Đưa thằng bé xuống bến. Đi!
 * *(Ghi chú: Trần Nguyên Hãn có mặt ở Đốn Sơn và trận mở đường là **hư cấu**.)*
+
+## p7-ch11-den-son — Đồn núi phía đông
+* **Bối cảnh:** Đồn nhỏ trên sườn núi phía đông Đốn Sơn. Mấy gia nhân nhà Trần Khát Chân nấp sau hàng rào tre.
+* **Gia nhân:** Chúng con nghe tin quan lớn bị bắt, trốn lên đây. Xin ở lại chặn đường cấm vệ để quan lớn đưa cậu Hãn đi.
+* **Trần Khát Chân:** Các ngươi giữ được chừng nào hay chừng ấy, rồi tản vào rừng mà sống.
+* *(Ghi chú: Đồn núi và gia nhân là hư cấu của game.)*
 
 ## p7-ch11-ben — Bến sông
 * **Bối cảnh:** Chiếc thuyền nhỏ chở Nguyên Hãn rời bến.

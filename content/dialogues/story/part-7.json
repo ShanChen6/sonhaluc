@@ -19,6 +19,22 @@
       ]
     },
     {
+      "id": "p7-ch01-don-bien",
+      "title": "Đồn biên",
+      "setting": "Đồn đất nhỏ phía đông làng biên. Mấy người lính già đang vót tên.",
+      "lines": [
+        {
+          "speaker": "Lính già",
+          "text": "Đồn này chỉ còn chúng tôi. Quân Chiêm qua đầm là cướp làng, chúng tôi xin ra giữ làng cùng tướng quân."
+        },
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Giữ làng cho chắc, để ta đánh chỗ giặc dồn đông.",
+          "note": "Đồn biên và lính già là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p7-ch01-voi",
       "title": "Voi chiến",
       "setting": "Tiếng chiêng vang từ đầm lầy, một con voi lớn dẫn đầu toán sau.",
@@ -65,6 +81,22 @@
       ]
     },
     {
+      "id": "p7-ch02-xuong-thuyen",
+      "title": "Xưởng thuyền",
+      "setting": "Xưởng thuyền góc tây kinh thành. Hai chiến thuyền mới xảm xong, thợ đã chạy hết.",
+      "lines": [
+        {
+          "speaker": "Thợ cả",
+          "text": "Thuyền xảm xong hôm qua, chưa kịp hạ thủy thì giặc tới. Tướng quân cho người chèo ra thì chúng tôi đẩy xuống nước ngay."
+        },
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Đẩy xuống! Có thêm thuyền thì thuyền lửa của giặc khó áp bến.",
+          "note": "Xưởng thuyền và hai chiến thuyền là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p7-ch02-post",
       "title": "Kinh thành còn đó",
       "setting": "Thuyền Chiêm quay ra sông lớn, mang theo của cướp được ở ngoài thành.",
@@ -96,6 +128,22 @@
           "speaker": "Lương Nguyên Bưu",
           "text": "Tôi người Tuyên Quang, quen đường rừng. Dải rừng hai bên đi vòng ra sau lưng giặc được.",
           "note": "Toàn thư chép Lương Nguyên Bưu người Tuyên Quang, về sau làm Hành khiển. Vai trinh sát và việc ông có mặt ở đây là **suy diễn**."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch03-tho-san",
+      "title": "Làng thợ săn",
+      "setting": "Làng nhỏ ven rừng tây nam thành Nghệ An. Thợ săn đang cột chó, giương nỏ.",
+      "lines": [
+        {
+          "speaker": "Thợ săn",
+          "text": "Quân Chiêm chặt cây rừng chúng tôi làm thang leo thành. Rừng này chúng tôi thuộc từng gốc, xin theo quan quân đánh vòng sau lưng giặc."
+        },
+        {
+          "speaker": "Lương Nguyên Bưu",
+          "text": "Có người dẫn đường thì đội ta đi nhanh hơn.",
+          "note": "Làng thợ săn là hư cấu của game."
         }
       ]
     },
@@ -176,6 +224,22 @@
       ]
     },
     {
+      "id": "p7-ch04-lang-de",
+      "title": "Làng đê",
+      "setting": "Làng nhỏ sau đê Hoàng Giang. Dân làng chưa kịp chạy, đang gánh gạo ra bờ đê.",
+      "lines": [
+        {
+          "speaker": "Bô lão",
+          "text": "Quân Chiêm đến thì làng này cũng mất. Gạo đây, quan quân ăn no mà giữ đê."
+        },
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Cảm ơn các cụ. Giữ được hôm nay là có ngày đánh trả.",
+          "note": "Làng đê là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p7-ch04-post",
       "title": "Sông Hải Triều",
       "setting": "Quân Long Tiệp đóng đồn bên sông Hải Triều.",
@@ -231,6 +295,22 @@
       ]
     },
     {
+      "id": "p7-ch05-lang-chai",
+      "title": "Làng chài",
+      "setting": "Mấy túp lều chài ven bãi cạn phía nam. Ông lão chài ngồi vá lưới bên bếp lửa.",
+      "lines": [
+        {
+          "speaker": "Lão chài",
+          "text": "Đêm nào tôi cũng thả lưới quanh bến này, thuộc từng bụi lau. Quan quân cầm đuốc của tôi mà đi, bọn gác Chiêm đứng đâu tôi chỉ cho."
+        },
+        {
+          "speaker": "Lương Nguyên Bưu",
+          "text": "Có người thuộc bến thì đêm nay không còn mù đường.",
+          "note": "Làng chài và lão chài là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p7-ch05-post",
       "title": "Đêm trước trận",
       "setting": "Trong đồn, đèn tắt dần.",
@@ -281,6 +361,22 @@
       ]
     },
     {
+      "id": "p7-ch06-kho-hoa-duoc",
+      "title": "Kho hỏa dược",
+      "setting": "Đồn đất nhỏ bờ đông. Một hỏa khí thủ ngồi canh mấy thùng thuốc súng phủ rơm cho khỏi ướt.",
+      "lines": [
+        {
+          "speaker": "Hỏa khí thủ",
+          "text": "Đội tôi lạc từ đêm qua, chỉ còn mình tôi giữ kho. Thuốc còn khô, xin cho tôi ra bờ bắn cùng."
+        },
+        {
+          "speaker": "Hồ Nguyên Trừng",
+          "text": "Thuốc khô là quý. Ra bờ, nhắm thuyền lớn mà bắn.",
+          "note": "Đồn bờ đông và kho hỏa dược là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p7-ch06-post",
       "title": "Đầu vua Chiêm",
       "setting": "Nguyên Diệu cắt đầu Chế Bồng Nga chạy sang đồn quân ta, bị Phạm Nhũ Lặc, Dương Ngang giết.",
@@ -322,6 +418,22 @@
           "speaker": "Trần Khát Chân",
           "text": "Người bị ép theo hắn thì cho về làng. Không hỏi tội.",
           "note": "lệnh tha người bị ép theo giặc phỏng theo các chiếu năm 1389–1390 trong Toàn thư; ở đây là **suy diễn**."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch07-lang-tieu",
+      "title": "Lều tiều phu",
+      "setting": "Lều tranh dưới chân vách đá phía đông. Ông tiều phu đang bó củi.",
+      "lines": [
+        {
+          "speaker": "Tiều phu",
+          "text": "Đồn trên kia bắt dân làng gánh gạo lên núi. Sau vách này có lối mòn tôi đi kiếm củi, đường hẹp nhưng lên thẳng sau đồn đông."
+        },
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Dẫn đường cho quân ta. Đánh sau lưng thì đồn núi cũng phải vỡ.",
+          "note": "Lều tiều phu và lối mòn là hư cấu của game."
         }
       ]
     },
@@ -403,6 +515,22 @@
       ]
     },
     {
+      "id": "p7-ch09-cong-ngam",
+      "title": "Cống ngầm",
+      "setting": "Góc tây nam trong thành Tây Đô. Một bà lão múc nước bên giếng, nhìn quanh rồi hạ giọng.",
+      "lines": [
+        {
+          "speaker": "Bà lão",
+          "text": "Cạnh giếng có cống ngầm thoát nước ra ngoài tường. Thợ xây thành để lại, lính tuần không canh. Người lớn cúi người thì chui lọt."
+        },
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Đa tạ bà. Đi lối này thì khỏi qua cổng.",
+          "note": "Bà lão và cống ngầm là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p7-ch09-ra-rung",
       "title": "Bìa rừng",
       "setting": "Cả đoàn ra tới bìa rừng, thành đá khuất sau lưng.",
@@ -458,6 +586,22 @@
       ]
     },
     {
+      "id": "p7-ch10-chua",
+      "title": "Chùa nhỏ",
+      "setting": "Ngôi chùa nhỏ nép trong ngõ góc tây nam kinh thành. Vị sư già gõ mõ khuya.",
+      "lines": [
+        {
+          "speaker": "Sư già",
+          "text": "Đêm nào lính tuần cũng đi qua cổng chùa. Chốt nào thắp đèn, chốt nào đứng tối, bần tăng thuộc cả."
+        },
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Xin thầy chỉ cho. Đêm nay không được để ai thấy.",
+          "note": "Ngôi chùa và vị sư là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p7-ch10-post",
       "title": "Đốn Sơn",
       "setting": "Thư đã tới đủ ba phủ.",
@@ -502,6 +646,22 @@
           "speaker": "Trần Khát Chân",
           "text": "Ta ngăn tay các ngươi, thì tội là của ta. Đưa thằng bé xuống bến. Đi!",
           "note": "Trần Nguyên Hãn có mặt ở Đốn Sơn và trận mở đường là **hư cấu**."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch11-den-son",
+      "title": "Đồn núi phía đông",
+      "setting": "Đồn nhỏ trên sườn núi phía đông Đốn Sơn. Mấy gia nhân nhà Trần Khát Chân nấp sau hàng rào tre.",
+      "lines": [
+        {
+          "speaker": "Gia nhân",
+          "text": "Chúng con nghe tin quan lớn bị bắt, trốn lên đây. Xin ở lại chặn đường cấm vệ để quan lớn đưa cậu Hãn đi."
+        },
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Các ngươi giữ được chừng nào hay chừng ấy, rồi tản vào rừng mà sống.",
+          "note": "Đồn núi và gia nhân là hư cấu của game."
         }
       ]
     },

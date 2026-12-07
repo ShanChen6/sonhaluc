@@ -8,32 +8,57 @@
   "seed": 7106,
   "map": {
     "legend": {
-      ".": "plain",
-      "h": "hill",
+      "d": "dike",
       "f": "forest",
-      "R": "river",
+      "F": "fort",
+      "h": "hill",
+      ".": "plain",
+      "l": "reeds",
+      "r": "river",
+      "=": "road",
       "w": "shallow-water",
-      "D": "dike"
+      "L": "smithy",
+      "v": "village"
     },
     "rows": [
-      "RRRRRRRRRRRRRRRRRRRRRR",
-      "RRRRRRRRRRRRRRRRRRRRRR",
-      "RRRRRRRRRRRRRRRRRRRRRR",
-      "RRRRRRRRRRRRRRRRRRRRRR",
-      "RRRRRRRRRRRRRRRRRRRRRR",
-      "wwwwwwwwwwwwwwwwwwwwww",
-      "..f....DDDDhDDDDDD..f.",
-      "....f.......f.........",
-      ".f......h.......f..h..",
-      "ff....f.....f.....ff.."
+      "lllrrrrrrrrrrrrrrrrrrrrrrrrrrlll",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "llllrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "llllwwwwwwwwwwwwwwwwwwwwwwwwwwww",
+      ".......dddddddddhddddddddd......",
+      "..............................h.",
+      "================================",
+      "..ff...............ff.....ff....",
+      "...........ff......ff...........",
+      ".......h...ff...................",
+      ".......................h....F...",
+      ".....L..........................",
+      "fff......vv...fff............fff",
+      "fff...........fff.....v......fff",
+      "fff...........fff............fff"
     ]
   },
   "areas": {
     "go": {
       "tiles": [
         [
-          11,
-          6
+          16,
+          11
+        ]
+      ]
+    },
+    "kho-hoa-duoc": {
+      "tiles": [
+        [
+          28,
+          17
         ]
       ]
     }
@@ -46,104 +71,104 @@
       "id": "tran-khat-chan",
       "unitId": "tran-khat-chan",
       "at": [
-        4,
-        6
+        5,
+        12
       ]
     },
     {
       "id": "ba-lau-ke",
       "unitId": "ba-lau-ke",
       "at": [
-        4,
-        7
+        6,
+        13
       ]
     },
     {
       "id": "ho-nguyen-trung",
       "unitId": "ho-nguyen-trung",
       "at": [
-        6,
-        6
+        8,
+        12
       ]
     },
     {
       "id": "pham-nguu-tat",
       "unitId": "pham-nguu-tat",
       "at": [
-        2,
-        6
+        3,
+        12
       ]
     },
     {
       "id": "pham-to-thu",
       "unitId": "pham-to-thu",
       "at": [
-        5,
-        7
+        7,
+        13
       ]
     },
     {
       "id": "ha-duc-lan",
       "unitId": "ha-duc-lan",
       "at": [
-        3,
-        8
+        4,
+        14
       ]
     },
     {
       "id": "luong-nguyen-buu",
       "unitId": "luong-nguyen-buu",
       "at": [
-        7,
-        7
+        9,
+        13
       ]
     },
     {
       "id": "sung-1",
       "unitId": "hoa-khi-thu-p7",
       "at": [
-        8,
-        6
+        10,
+        12
       ]
     },
     {
       "id": "sung-2",
       "unitId": "hoa-khi-thu-p7",
       "at": [
-        6,
-        8
+        8,
+        14
       ]
     },
     {
       "id": "ts-1",
       "unitId": "thuyen-sung-p7",
       "at": [
-        2,
-        3
+        4,
+        7
       ]
     },
     {
       "id": "ts-2",
       "unitId": "thuyen-sung-p7",
       "at": [
-        4,
-        2
+        6,
+        6
       ]
     },
     {
       "id": "thuy-1",
       "unitId": "thuy-quan-p7",
       "at": [
-        1,
-        4
+        3,
+        9
       ]
     },
     {
       "id": "thuy-2",
       "unitId": "thuy-quan-p7",
       "at": [
-        5,
-        4
+        7,
+        9
       ]
     }
   ],
@@ -152,8 +177,8 @@
       "id": "tc-1",
       "unitId": "thuyen-chiem-p7",
       "at": [
-        9,
-        2
+        13,
+        5
       ],
       "behavior": "charge",
       "tag": "chiem"
@@ -162,8 +187,8 @@
       "id": "tc-2",
       "unitId": "thuyen-chiem-p7",
       "at": [
-        11,
-        4
+        16,
+        8
       ],
       "behavior": "charge",
       "tag": "chiem"
@@ -172,8 +197,8 @@
       "id": "tc-3",
       "unitId": "thuyen-chiem-p7",
       "at": [
-        12,
-        1
+        17,
+        3
       ],
       "behavior": "charge",
       "tag": "chiem"
@@ -182,8 +207,8 @@
       "id": "tc-4",
       "unitId": "thuyen-chiem-p7",
       "at": [
-        14,
-        3
+        20,
+        6
       ],
       "behavior": "hold",
       "tag": "chiem"
@@ -192,8 +217,8 @@
       "id": "tc-5",
       "unitId": "thuyen-chiem-p7",
       "at": [
-        15,
-        0
+        22,
+        1
       ],
       "behavior": "hold",
       "tag": "chiem"
@@ -202,8 +227,8 @@
       "id": "tc-6",
       "unitId": "thuyen-chiem-p7",
       "at": [
-        16,
-        2
+        23,
+        4
       ],
       "behavior": "hold",
       "tag": "chiem"
@@ -212,8 +237,8 @@
       "id": "tc-7",
       "unitId": "thuyen-chiem-p7",
       "at": [
-        17,
-        4
+        25,
+        8
       ],
       "behavior": "hold",
       "tag": "chiem"
@@ -222,8 +247,8 @@
       "id": "tc-8",
       "unitId": "thuyen-chiem-p7",
       "at": [
-        19,
-        1
+        27,
+        2
       ],
       "behavior": "hold",
       "tag": "chiem"
@@ -232,8 +257,8 @@
       "id": "tc-9",
       "unitId": "thuyen-chiem-p7",
       "at": [
-        20,
-        3
+        28,
+        5
       ],
       "behavior": "hold",
       "tag": "chiem"
@@ -242,8 +267,8 @@
       "id": "tc-10",
       "unitId": "thuyen-chiem-p7",
       "at": [
-        13,
-        4
+        18,
+        9
       ],
       "behavior": "charge",
       "tag": "chiem"
@@ -252,8 +277,8 @@
       "id": "bong-nga",
       "unitId": "thuyen-xanh-bong-nga",
       "at": [
-        18,
-        4
+        26,
+        6
       ],
       "behavior": "hold",
       "isBoss": true
@@ -262,8 +287,8 @@
       "id": "nguyen-dieu",
       "unitId": "nguyen-dieu",
       "at": [
-        16,
-        4
+        24,
+        7
       ],
       "behavior": "hold",
       "onZeroHp": "retreat"
@@ -272,8 +297,8 @@
       "id": "la-ngai",
       "unitId": "la-ngai",
       "at": [
-        21,
-        2
+        29,
+        3
       ],
       "behavior": "hold",
       "onZeroHp": "retreat"
@@ -282,8 +307,8 @@
       "id": "lt-1",
       "unitId": "lau-thuyen-chiem-p7",
       "at": [
-        19,
-        3
+        27,
+        4
       ],
       "behavior": "hold"
     },
@@ -291,8 +316,8 @@
       "id": "lt-2",
       "unitId": "lau-thuyen-chiem-p7",
       "at": [
-        20,
-        4
+        29,
+        7
       ],
       "behavior": "hold"
     }
@@ -305,8 +330,8 @@
           "id": "tc-11",
           "unitId": "thuyen-chiem-p7",
           "at": [
-            21,
-            0
+            31,
+            1
           ],
           "behavior": "charge"
         },
@@ -314,8 +339,8 @@
           "id": "tc-12",
           "unitId": "thuyen-chiem-p7",
           "at": [
-            21,
-            4
+            31,
+            8
           ],
           "behavior": "charge"
         }
@@ -389,10 +414,75 @@
           "id": "p7-ch06-sung"
         }
       ]
+    },
+    {
+      "id": "kho-hoa-duoc",
+      "trigger": {
+        "reached": "kho-hoa-duoc"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p7-ch06-kho-hoa-duoc"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "sung-3",
+              "unitId": "hoa-khi-thu-p7",
+              "at": [
+                28,
+                16
+              ],
+              "auto": true,
+              "behavior": "in-range"
+            }
+          ]
+        }
+      ]
     }
   ],
   "vision": 4,
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong đồn bờ đông",
+      "at": [
+        28,
+        17
+      ],
+      "loot": {
+        "weapon": "hoa-sung"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trong bãi lau",
+      "at": [
+        1,
+        10
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương làng ven sông",
+      "at": [
+        22,
+        20
+      ],
+      "loot": {
+        "promo": "chien-ma-lenh"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -458,8 +548,9 @@
     ]
   },
   "hints": [
-    "Thuyền Chiêm nhiều và giống nhau. Đưa Ba Lậu Kê lên gò giữa đê (ô đồi trên bờ) để ông chỉ thuyền sơn xanh: thuyền ấy luôn hiện trên bàn cờ từ lúc đó.",
-    "Hỏa khí thủ bắn xa 2 ô từ bờ sông; Hồ Nguyên Trừng bắn 2–3 ô, đánh thuyền lớn rất mạnh. Ba Lậu Kê gục là thua."
+    "Thuyền Chiêm nhiều và giống nhau. Đưa Ba Lậu Kê lên gò giữa đê (ô đồi trên bờ, giữa bản đồ) để ông chỉ thuyền sơn xanh: thuyền ấy luôn hiện trên bàn cờ từ lúc đó.",
+    "Hỏa khí thủ bắn xa 2 ô từ bờ sông; Hồ Nguyên Trừng bắn 2–3 ô, đánh thuyền lớn rất mạnh. Ba Lậu Kê gục là thua.",
+    "Đồn nhỏ bờ đông còn một kho hỏa dược và một hỏa khí thủ: tới đó là có thêm người bắn."
   ],
   "rewards": {
     "materials": 3
@@ -474,5 +565,29 @@
   "dialogues": {
     "pre": "p7-ch06-pre",
     "post": "p7-ch06-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        5,
+        18
+      ],
+      "name": "Lò rèn bờ nam",
+      "loot": {
+        "weapon": "giao-sat"
+      }
+    },
+    {
+      "id": "lang-vs",
+      "at": [
+        9,
+        19
+      ],
+      "name": "Làng ven sông",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
 }

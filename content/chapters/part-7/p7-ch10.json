@@ -8,65 +8,90 @@
   "seed": 7109,
   "map": {
     "legend": {
-      ".": "plain",
       "W": "citadel-wall",
-      "G": "gate",
-      "=": "road",
+      "F": "fort",
+      "g": "gate",
       "P": "palace",
+      ".": "plain",
+      "=": "road",
       "v": "village"
     },
     "rows": [
-      "WWWWWWWWWWWWWWWWWWWWWW",
-      "W.PP....=....=....PP.W",
-      "W.PP....=....=....PP.W",
-      "W.......=....=.......W",
-      "W=====================",
-      "W....v...=......v....W",
-      "W.PP.....=.......PP..W",
-      "W.PP.....=.......PP..W",
-      "W........=...........W",
-      "WWWWWWWWWGWWWWWWWWWWWW"
+      "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+      "WWWWWWWW....WWWWWWWW....WWWWWWWW",
+      "WW.PPP.W....W.PPPP.W....W.PPP.WW",
+      "WW.PPP.Wvv..W.PPPP.W.vv.W.PPP.WW",
+      "WW.....W....W.PPPP.W....W.....WW",
+      "WWWWgWWW....W......W....WWWgWWWW",
+      "W...........WWWgWWWW.=.........W",
+      "W....................=.........W",
+      "W==============================W",
+      "W.........=..........=.........W",
+      "W.vv..vv..=.vv...vv..=.v.vv..v.W",
+      "W.........=..........=.........W",
+      "W.........=..........=.........W",
+      "W==============================W",
+      "W.........=...=......=.........W",
+      "W.........=...=......=..WWWWWWWW",
+      "W.vv.F....=...=..vv..=..W.....WW",
+      "W....F.vv.=...=......=..g.PPP.WW",
+      "W.........=...=..vv..=..W.PPP.WW",
+      "W.vv......=...=......=..W.....WW",
+      "W.........=...=......=..WWWWWWWW",
+      "WWWWWWWWWWWWWWgWWWWWWWWWWWWWWWWW"
     ]
   },
   "areas": {
     "phu-1": {
       "rect": [
-        2,
-        1,
         3,
-        2
+        2,
+        5,
+        3
       ]
     },
     "phu-2": {
       "rect": [
-        18,
-        1,
-        19,
-        2
+        26,
+        2,
+        28,
+        3
       ]
     },
     "phu-3": {
       "rect": [
+        26,
         17,
-        6,
-        18,
-        7
+        28,
+        18
       ]
     },
     "den-1": {
       "rect": [
+        8,
         7,
-        2,
-        9,
-        4
+        12,
+        9
       ]
     },
     "den-4": {
       "rect": [
-        14,
-        4,
-        16,
-        6
+        19,
+        12,
+        23,
+        14
+      ]
+    },
+    "chua": {
+      "tiles": [
+        [
+          5,
+          16
+        ],
+        [
+          5,
+          17
+        ]
       ]
     }
   },
@@ -78,16 +103,16 @@
       "id": "tran-khat-chan",
       "unitId": "tran-khat-chan",
       "at": [
-        3,
-        7
+        14,
+        19
       ]
     },
     {
       "id": "ha-duc-lan",
       "unitId": "ha-duc-lan",
       "at": [
-        2,
-        6
+        13,
+        20
       ],
       "tag": "mat-su"
     },
@@ -95,8 +120,8 @@
       "id": "luong-nguyen-buu",
       "unitId": "luong-nguyen-buu",
       "at": [
-        4,
-        7
+        15,
+        20
       ],
       "tag": "mat-su"
     },
@@ -104,8 +129,8 @@
       "id": "pham-to-thu",
       "unitId": "pham-to-thu",
       "at": [
-        2,
-        8
+        13,
+        19
       ],
       "tag": "mat-su"
     },
@@ -113,8 +138,8 @@
       "id": "pham-nguu-tat",
       "unitId": "pham-nguu-tat",
       "at": [
-        4,
-        8
+        15,
+        19
       ]
     }
   ],
@@ -123,8 +148,8 @@
       "id": "gac-1",
       "unitId": "linh-tuan-phong",
       "at": [
-        8,
-        3
+        10,
+        8
       ],
       "behavior": "hold"
     },
@@ -132,8 +157,8 @@
       "id": "gac-2",
       "unitId": "linh-tuan-phong",
       "at": [
-        13,
-        2
+        4,
+        7
       ],
       "behavior": "hold"
     },
@@ -141,8 +166,8 @@
       "id": "gac-3",
       "unitId": "linh-tuan-phong",
       "at": [
-        9,
-        6
+        27,
+        7
       ],
       "behavior": "hold"
     },
@@ -150,8 +175,8 @@
       "id": "gac-4",
       "unitId": "linh-tuan-phong",
       "at": [
-        15,
-        5
+        21,
+        13
       ],
       "behavior": "hold"
     },
@@ -159,8 +184,8 @@
       "id": "cung-1",
       "unitId": "cung-tuan-phong",
       "at": [
-        11,
-        1
+        16,
+        5
       ],
       "behavior": "hold"
     },
@@ -168,8 +193,8 @@
       "id": "cung-2",
       "unitId": "cung-tuan-phong",
       "at": [
-        12,
-        8
+        17,
+        13
       ],
       "behavior": "hold"
     }
@@ -266,8 +291,8 @@
               "id": "gac-5",
               "unitId": "linh-tuan-phong",
               "at": [
-                13,
-                2
+                4,
+                7
               ],
               "behavior": "hold"
             },
@@ -275,8 +300,8 @@
               "id": "gac-6",
               "unitId": "linh-tuan-phong",
               "at": [
-                9,
-                6
+                27,
+                7
               ],
               "behavior": "hold"
             }
@@ -304,7 +329,7 @@
               "unitId": "ky-tuan-phong",
               "at": [
                 10,
-                8
+                19
               ],
               "behavior": "charge"
             },
@@ -312,8 +337,8 @@
               "id": "ky-2",
               "unitId": "ky-tuan-phong",
               "at": [
-                20,
-                3
+                29,
+                9
               ],
               "behavior": "charge"
             }
@@ -333,6 +358,29 @@
           "id": "p7-ch10-danh-sach"
         }
       ]
+    },
+    {
+      "id": "chua",
+      "trigger": {
+        "reached": "chua"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p7-ch10-chua"
+        },
+        {
+          "type": "reveal",
+          "units": [
+            "gac-1",
+            "gac-2",
+            "gac-3",
+            "gac-4",
+            "cung-1",
+            "cung-2"
+          ]
+        }
+      ]
     }
   ],
   "vision": 3,
@@ -342,9 +390,33 @@
       "tag": "danh-sach",
       "name": "Danh Sách Thanh Trừng (hư cấu)",
       "at": [
-        11,
+        15,
         2
       ]
+    },
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong chùa",
+      "at": [
+        5,
+        17
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trong phủ đông",
+      "at": [
+        28,
+        18
+      ],
+      "loot": {
+        "promo": "an-trien"
+      }
     }
   ],
   "objectives": {
@@ -426,7 +498,8 @@
   },
   "hints": [
     "Đêm: chỉ thấy lính gác trong 3 ô. Bước vào vùng đèn là báo động.",
-    "Chốt tây bắc và chốt đông có vùng đèn. Hai chốt giữa không có đèn nhưng lính gác đứng chặn đường; lượt 3 đổi gác, hai chốt ấy bỏ trống đến lượt 5. Ba mật sứ phải tới đúng phủ của mình."
+    "Ngã tư tây bắc và ngã tư đông có vùng đèn. Hai chốt trước cổng phủ tây và phủ bắc không có đèn nhưng lính gác đứng chặn cổng; lượt 3 đổi gác, hai chốt ấy bỏ trống đến lượt 5. Ba mật sứ phải tới đúng phủ của mình.",
+    "Ngôi chùa nhỏ góc tây nam có sư biết giờ tuần đêm: tới đó thì thấy hết chỗ lính gác đứng."
   ],
   "rewards": {
     "materials": 2
@@ -442,5 +515,29 @@
   "dialogues": {
     "pre": "p7-ch10-pre",
     "post": "p7-ch10-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "nha-1",
+      "at": [
+        2,
+        19
+      ],
+      "name": "Nhà góc tây nam",
+      "loot": {
+        "item": "luong-kho"
+      }
+    },
+    {
+      "id": "nha-2",
+      "at": [
+        29,
+        10
+      ],
+      "name": "Nhà ven đường",
+      "loot": {
+        "weapon": "kiem-sat"
+      }
+    }
+  ]
 }

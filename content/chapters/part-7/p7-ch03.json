@@ -8,49 +8,77 @@
   "seed": 7103,
   "map": {
     "legend": {
-      ".": "plain",
-      "h": "hill",
-      "f": "forest",
+      "c": "cave",
       "W": "citadel-wall",
-      "G": "gate",
-      "K": "fort"
+      "f": "forest",
+      "F": "fort",
+      "g": "gate",
+      "h": "hill",
+      ".": "plain",
+      "=": "road",
+      "L": "smithy",
+      "v": "village"
     },
     "rows": [
-      "fffff..h....h....ffff.",
-      "ff.f...........f..fff.",
-      "f..f..WWWGWWW..f...ff.",
-      "...f..W.....W..f......",
-      "ff.f..G..K..G..f..h...",
-      "...f..W.....W..f......",
-      ".f.f..WWWGWWW..f...f..",
-      "...f...........f......",
-      "ff.f.....h.....f..ff..",
-      "fffff.........fffffff."
+      "fffff...fff.................ffff",
+      "fffff...fff.........h.......ffff",
+      "fffffff.......hh................",
+      ".....ff.........................",
+      ".....ff................f........",
+      ".....ff................f........",
+      ".....ff................f........",
+      ".....f.....WWWWgWWWW...f........",
+      ".....ff....W.......W...f........",
+      ".....ff....W.......W...f...h....",
+      "===========g...F...g============",
+      ".....ff....W.......W...f........",
+      ".....ff....W.......W...f........",
+      ".....f.....WWWWgWWWW...f.....L..",
+      ".....ff................f........",
+      ".....ff................f........",
+      ".....ff................f........",
+      ".c...ff................f........",
+      "..vv.ff.......hh................",
+      "fffffff..ffff.............ffffff",
+      "fffff....ffff.............ffffff",
+      "fffff....ffff.............ffffff"
     ]
   },
   "areas": {
     "thanh": {
       "rect": [
-        7,
-        3,
-        11,
-        5
+        12,
+        8,
+        18,
+        12
       ]
     },
     "gac-voi-1": {
       "rect": [
-        15,
+        24,
         0,
-        18,
-        2
+        27,
+        3
       ]
     },
     "gac-voi-2": {
       "rect": [
-        15,
-        7,
+        24,
         18,
-        9
+        27,
+        21
+      ]
+    },
+    "lang-tho-san": {
+      "tiles": [
+        [
+          2,
+          18
+        ],
+        [
+          3,
+          18
+        ]
       ]
     }
   },
@@ -62,56 +90,56 @@
       "id": "tran-khat-chan",
       "unitId": "tran-khat-chan",
       "at": [
-        20,
-        4
+        29,
+        10
       ]
     },
     {
       "id": "cq-1",
       "unitId": "cam-quan-p7",
       "at": [
-        19,
-        3
+        28,
+        9
       ]
     },
     {
       "id": "cq-2",
       "unitId": "cam-quan-p7",
       "at": [
-        19,
-        5
+        28,
+        11
       ]
     },
     {
       "id": "ky-1",
       "unitId": "ky-binh-p7",
       "at": [
-        21,
-        3
+        30,
+        9
       ]
     },
     {
       "id": "cung-1",
       "unitId": "cung-thu-p7",
       "at": [
-        21,
-        5
+        30,
+        11
       ]
     },
     {
       "id": "ky-2",
       "unitId": "ky-binh-p7",
       "at": [
-        20,
-        6
+        29,
+        12
       ]
     },
     {
       "id": "ha-duc-lan",
       "unitId": "ha-duc-lan",
       "at": [
-        9,
-        4
+        15,
+        10
       ],
       "tag": "hai-nguoi"
     },
@@ -120,7 +148,7 @@
       "unitId": "luong-nguyen-buu",
       "at": [
         2,
-        0
+        1
       ],
       "tag": "hai-nguoi"
     },
@@ -128,16 +156,16 @@
       "id": "thu-1",
       "unitId": "cam-quan-p7",
       "at": [
-        8,
-        3
+        14,
+        9
       ]
     },
     {
       "id": "thu-2",
       "unitId": "cung-thu-p7",
       "at": [
-        10,
-        5
+        16,
+        11
       ]
     }
   ],
@@ -146,8 +174,8 @@
       "id": "tuong",
       "unitId": "tuong-chiem-p7",
       "at": [
-        13,
-        4
+        21,
+        10
       ],
       "behavior": "hold",
       "isBoss": true
@@ -156,8 +184,8 @@
       "id": "trai-1",
       "unitId": "trai-chiem-p7",
       "at": [
-        14,
-        2
+        21,
+        5
       ],
       "tag": "trai"
     },
@@ -165,8 +193,8 @@
       "id": "trai-2",
       "unitId": "trai-chiem-p7",
       "at": [
-        14,
-        7
+        21,
+        16
       ],
       "tag": "trai"
     },
@@ -174,8 +202,8 @@
       "id": "lc-1",
       "unitId": "linh-chiem-p7",
       "at": [
-        13,
-        3
+        20,
+        9
       ],
       "behavior": "hold"
     },
@@ -183,8 +211,8 @@
       "id": "lc-2",
       "unitId": "linh-chiem-p7",
       "at": [
-        13,
-        5
+        20,
+        11
       ],
       "behavior": "hold"
     },
@@ -192,8 +220,8 @@
       "id": "lc-3",
       "unitId": "linh-chiem-p7",
       "at": [
-        9,
-        1
+        15,
+        6
       ],
       "behavior": "hold"
     },
@@ -201,8 +229,8 @@
       "id": "lc-4",
       "unitId": "linh-chiem-p7",
       "at": [
-        9,
-        7
+        15,
+        14
       ],
       "behavior": "hold"
     },
@@ -210,8 +238,8 @@
       "id": "lc-5",
       "unitId": "linh-chiem-p7",
       "at": [
-        5,
-        4
+        10,
+        10
       ],
       "behavior": "hold"
     },
@@ -219,8 +247,8 @@
       "id": "cc-1",
       "unitId": "cung-chiem-p7",
       "at": [
-        8,
-        1
+        13,
+        5
       ],
       "behavior": "hold"
     },
@@ -228,8 +256,8 @@
       "id": "cc-2",
       "unitId": "cung-chiem-p7",
       "at": [
-        10,
-        7
+        17,
+        15
       ],
       "behavior": "hold"
     },
@@ -237,8 +265,8 @@
       "id": "cc-3",
       "unitId": "cung-chiem-p7",
       "at": [
-        17,
-        4
+        24,
+        10
       ],
       "behavior": "in-range"
     },
@@ -246,7 +274,7 @@
       "id": "voi-1",
       "unitId": "voi-chiem-p7",
       "at": [
-        16,
+        25,
         1
       ],
       "behavior": "guard-area",
@@ -256,8 +284,8 @@
       "id": "voi-2",
       "unitId": "voi-chiem-p7",
       "at": [
-        16,
-        8
+        25,
+        20
       ],
       "behavior": "guard-area",
       "guardArea": "gac-voi-2"
@@ -271,8 +299,8 @@
           "id": "lc-6",
           "unitId": "linh-chiem-p7",
           "at": [
-            4,
-            9
+            8,
+            21
           ],
           "behavior": "charge"
         },
@@ -280,8 +308,8 @@
           "id": "lc-7",
           "unitId": "linh-chiem-p7",
           "at": [
-            13,
-            9
+            20,
+            21
           ],
           "behavior": "charge"
         }
@@ -294,7 +322,7 @@
           "id": "lc-8",
           "unitId": "linh-chiem-p7",
           "at": [
-            4,
+            8,
             0
           ],
           "behavior": "charge"
@@ -303,7 +331,7 @@
           "id": "cc-4",
           "unitId": "cung-chiem-p7",
           "at": [
-            13,
+            20,
             0
           ],
           "behavior": "in-range"
@@ -366,9 +394,88 @@
           "id": "p7-ch03-giai-vay"
         }
       ]
+    },
+    {
+      "id": "lang-tho-san",
+      "trigger": {
+        "reached": "lang-tho-san"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p7-ch03-tho-san"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "ts-1",
+              "unitId": "dan-binh-p7",
+              "at": [
+                3,
+                17
+              ],
+              "auto": true,
+              "behavior": "charge"
+            },
+            {
+              "id": "ts-2",
+              "unitId": "dan-binh-p7",
+              "at": [
+                4,
+                18
+              ],
+              "auto": true,
+              "behavior": "charge"
+            }
+          ]
+        },
+        {
+          "type": "supply",
+          "value": 10
+        }
+      ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong hang",
+      "at": [
+        1,
+        17
+      ],
+      "loot": {
+        "weapon": "cung-go"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trong thành",
+      "at": [
+        12,
+        8
+      ],
+      "loot": {
+        "promo": "an-trien"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương trên đồi",
+      "at": [
+        20,
+        1
+      ],
+      "loot": {
+        "item": "ruou-khao-quan"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -432,7 +539,8 @@
   },
   "hints": [
     "Thành Nghệ An ở giữa bản đồ, quân ta đến từ phía đông. Lương Nguyên Bưu đang ở rừng tây bắc: dải rừng hai bên là đường mòn đánh vòng ra sau lưng quân Chiêm.",
-    "Voi chiến giữ hai góc đông, chỉ đánh khi quân ta bước vào khu của chúng."
+    "Voi chiến giữ hai góc đông, chỉ đánh khi quân ta bước vào khu của chúng.",
+    "Làng thợ săn ở góc tây nam biết đường rừng: tới đó họ ra đánh cùng."
   ],
   "rewards": {
     "materials": 2
@@ -447,5 +555,29 @@
   "dialogues": {
     "pre": "p7-ch03-pre",
     "post": "p7-ch03-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        29,
+        13
+      ],
+      "name": "Lò rèn ven đường",
+      "loot": {
+        "weapon": "giao-sat"
+      }
+    },
+    {
+      "id": "lang-ts",
+      "at": [
+        3,
+        18
+      ],
+      "name": "Làng thợ săn",
+      "loot": {
+        "item": "thuoc-nam"
+      }
+    }
+  ]
 }

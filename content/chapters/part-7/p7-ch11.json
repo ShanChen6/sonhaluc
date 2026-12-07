@@ -8,34 +8,58 @@
   "seed": 7110,
   "map": {
     "legend": {
-      ".": "plain",
-      "h": "hill",
+      "B": "ferry",
       "f": "forest",
+      "F": "fort",
+      "h": "hill",
       "P": "palace",
+      ".": "plain",
+      "r": "river",
       "=": "road",
       "w": "shallow-water",
-      "R": "river"
+      "L": "smithy",
+      "v": "village"
     },
     "rows": [
-      "ff...h....hhh....h..ff",
-      "f.......hhhhhhh.......",
-      "...f...hhh.P.hhh...f..",
-      "......hhh.PPP.hhh.....",
-      ".f.....hhh...hhh....f.",
-      "........hhh=hhh.......",
-      "..f.........=......f..",
-      "ff....f.....=....f....",
-      "wwww........=......fff",
-      "RRRww...f...=.....ffff"
+      "ffff........................ffff",
+      "ffff........hhhhhhhhh.......ffff",
+      "ffff.......hhhhhhhhhhh......ffff",
+      "..........hhhhhhhhhhhhh.........",
+      "..........hhhhPPPPPhhhh.........",
+      "..........hhhhPPPPPhhhh......F..",
+      "...fff....hhhhPPPPPhhhh.........",
+      "...fff....hhhhhh=hhhhhh.........",
+      "...fff.....hhhhh=hhhhh....fff...",
+      "................=.........fff...",
+      ".........fff....=.........fff...",
+      ".........fff....=...............",
+      ".........fff....=...............",
+      "................=.......vv......",
+      "================================",
+      ".......vv.......=..L............",
+      "www.............=...............",
+      "wwwwBBw.........=....ffff...ffff",
+      "wwwwwww....fff..=....ffff...ffff",
+      "rrrrrrwww..fff..=....ffff...ffff",
+      "rrrrrrwww..fff..=...........ffff",
+      "rrrrrrwww.......=...........ffff"
     ]
   },
   "areas": {
     "thoat": {
       "rect": [
         0,
-        8,
-        3,
-        9
+        16,
+        6,
+        21
+      ]
+    },
+    "den-son": {
+      "tiles": [
+        [
+          29,
+          5
+        ]
       ]
     }
   },
@@ -47,64 +71,64 @@
       "id": "tran-khat-chan",
       "unitId": "tran-khat-chan",
       "at": [
-        12,
-        4
+        16,
+        7
       ]
     },
     {
       "id": "tran-nguyen-han",
       "unitId": "tran-nguyen-han-p7",
       "at": [
-        12,
-        3
+        16,
+        6
       ]
     },
     {
       "id": "pham-nguu-tat",
       "unitId": "pham-nguu-tat",
       "at": [
-        11,
-        3
+        15,
+        7
       ]
     },
     {
       "id": "pham-to-thu",
       "unitId": "pham-to-thu",
       "at": [
-        13,
-        3
+        17,
+        7
       ]
     },
     {
       "id": "ha-duc-lan",
       "unitId": "ha-duc-lan",
       "at": [
-        11,
-        2
+        15,
+        6
       ]
     },
     {
       "id": "luong-nguyen-buu",
       "unitId": "luong-nguyen-buu",
       "at": [
-        11,
-        4
+        17,
+        6
       ]
     },
     {
       "id": "cq-1",
       "unitId": "cam-quan-p7",
       "at": [
-        13,
-        4
+        16,
+        8
       ]
     },
     {
       "id": "cung-1",
       "unitId": "cung-thu-p7",
       "at": [
-        12,
-        5
+        15,
+        8
       ]
     }
   ],
@@ -113,8 +137,8 @@
       "id": "tuong-ve",
       "unitId": "tuong-cam-ve-p7",
       "at": [
-        12,
-        0
+        16,
+        1
       ],
       "behavior": "hold",
       "isBoss": true
@@ -123,8 +147,8 @@
       "id": "tp-1",
       "unitId": "linh-tuan-phong",
       "at": [
-        5,
-        1
+        8,
+        3
       ],
       "behavior": "hold"
     },
@@ -132,8 +156,8 @@
       "id": "tp-2",
       "unitId": "linh-tuan-phong",
       "at": [
-        18,
-        1
+        24,
+        3
       ],
       "behavior": "hold"
     },
@@ -141,8 +165,8 @@
       "id": "tp-3",
       "unitId": "linh-tuan-phong",
       "at": [
-        4,
-        6
+        6,
+        11
       ],
       "behavior": "hold"
     },
@@ -150,8 +174,8 @@
       "id": "cp-1",
       "unitId": "cung-tuan-phong",
       "at": [
-        8,
-        0
+        12,
+        1
       ],
       "behavior": "hold"
     },
@@ -159,8 +183,8 @@
       "id": "cp-2",
       "unitId": "cung-tuan-phong",
       "at": [
-        16,
-        0
+        20,
+        1
       ],
       "behavior": "hold"
     },
@@ -168,8 +192,8 @@
       "id": "kp-1",
       "unitId": "ky-tuan-phong",
       "at": [
-        20,
-        5
+        27,
+        12
       ],
       "behavior": "hold"
     },
@@ -177,8 +201,8 @@
       "id": "kp-2",
       "unitId": "ky-tuan-phong",
       "at": [
-        6,
-        9
+        10,
+        17
       ],
       "behavior": "hold"
     }
@@ -191,8 +215,8 @@
           "id": "tp-4",
           "unitId": "linh-tuan-phong",
           "at": [
-            21,
-            8
+            31,
+            16
           ],
           "behavior": "charge"
         },
@@ -201,7 +225,7 @@
           "unitId": "ky-tuan-phong",
           "at": [
             0,
-            3
+            8
           ],
           "behavior": "charge"
         }
@@ -215,7 +239,7 @@
           "unitId": "linh-tuan-phong",
           "at": [
             0,
-            6
+            11
           ],
           "behavior": "charge"
         },
@@ -223,8 +247,8 @@
           "id": "cp-3",
           "unitId": "cung-tuan-phong",
           "at": [
-            21,
-            2
+            31,
+            4
           ],
           "behavior": "in-range"
         },
@@ -232,8 +256,8 @@
           "id": "kp-4",
           "unitId": "ky-tuan-phong",
           "at": [
-            14,
-            9
+            18,
+            21
           ],
           "behavior": "charge"
         }
@@ -246,7 +270,7 @@
           "id": "tp-6",
           "unitId": "linh-tuan-phong",
           "at": [
-            5,
+            6,
             0
           ],
           "behavior": "charge"
@@ -255,8 +279,8 @@
           "id": "tp-7",
           "unitId": "linh-tuan-phong",
           "at": [
-            17,
-            9
+            26,
+            21
           ],
           "behavior": "charge"
         },
@@ -265,7 +289,7 @@
           "unitId": "ky-tuan-phong",
           "at": [
             0,
-            5
+            10
           ],
           "behavior": "charge"
         }
@@ -279,7 +303,7 @@
           "unitId": "linh-tuan-phong",
           "at": [
             4,
-            7
+            12
           ],
           "behavior": "charge"
         },
@@ -287,8 +311,8 @@
           "id": "kp-6",
           "unitId": "ky-tuan-phong",
           "at": [
-            10,
-            9
+            14,
+            21
           ],
           "behavior": "charge"
         }
@@ -363,9 +387,84 @@
           "id": "p7-ch11-ben"
         }
       ]
+    },
+    {
+      "id": "den-son",
+      "trigger": {
+        "reached": "den-son"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p7-ch11-den-son"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "gn-1",
+              "unitId": "dan-binh-p7",
+              "at": [
+                29,
+                6
+              ],
+              "auto": true,
+              "behavior": "charge"
+            },
+            {
+              "id": "gn-2",
+              "unitId": "dan-binh-p7",
+              "at": [
+                30,
+                6
+              ],
+              "auto": true,
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong đồn núi",
+      "at": [
+        30,
+        5
+      ],
+      "loot": {
+        "promo": "chien-ma-lenh"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương ở bến",
+      "at": [
+        5,
+        17
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương trong rừng",
+      "at": [
+        9,
+        10
+      ],
+      "loot": {
+        "weapon": "giao-ky"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -430,7 +529,8 @@
   },
   "hints": [
     "Quân cấm vệ kéo tới từ mọi phía, càng về sau càng đông. Đưa Nguyên Hãn xuống bến sông góc tây nam; không cần đánh hết giặc.",
-    "Phạm Ngưu Tất, Phạm Tổ Thu đứng kề Trần Khát Chân thì ông nhận ít sát thương hơn. Trần Khát Chân hoặc Nguyên Hãn gục là thua."
+    "Phạm Ngưu Tất, Phạm Tổ Thu đứng kề Trần Khát Chân thì ông nhận ít sát thương hơn. Trần Khát Chân hoặc Nguyên Hãn gục là thua.",
+    "Đồn núi phía đông còn gia nhân của Trần Khát Chân giữ: tới đó họ ra chặn quân đuổi."
   ],
   "rewards": {
     "materials": 3
@@ -446,5 +546,29 @@
   "dialogues": {
     "pre": "p7-ch11-pre",
     "post": "p7-ch11-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        19,
+        15
+      ],
+      "name": "Lò rèn ven đường",
+      "loot": {
+        "weapon": "dao-phu"
+      }
+    },
+    {
+      "id": "lang-bs",
+      "at": [
+        7,
+        15
+      ],
+      "name": "Làng gần bến",
+      "loot": {
+        "item": "thuoc-nam"
+      }
+    }
+  ]
 }
