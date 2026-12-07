@@ -23,6 +23,12 @@
 * *(Ghi chú: Toàn thư chép Bặc, Điền, Hạp ngờ Lê Hoàn sẽ làm điều bất lợi cho vua nhỏ nên khởi binh. Sử thần Ngô Sĩ Liên bàn rằng hai ông một lòng phù tá nhà Đinh. Hồng Hiến là người phương Bắc theo giúp Lê Hoàn, theo Toàn thư.)*
 * **Lê Hoàn:** Đánh tướng, tha lính. Lính hai bên đều là người Đại Cồ Việt.
 
+## p3-ch01-truong-yen — Lối vào thung đá
+* **Bối cảnh:** Xóm nhỏ dưới chân núi đá phía bắc thành. Một ông lão chăn dê đứng chờ.
+* **Ông lão:** Quân hai bên đều là con em Hoa Lư cả. Sau núi kia có thung đá, xưa dân giấu của ở đó. Tôi chỉ lối cho các ông.
+* **Dương Vân Nga:** Đánh mà ít người chết thì sau này lòng dân còn yên.
+* *(Ghi chú: Ông lão và thung đá là hư cấu của game.)*
+
 ## p3-ch01-post — Ra sông
 * **Bối cảnh:** Đinh Điền và Nguyễn Bặc thua trên bộ, rút xuống thuyền.
 * **Phạm Cự Lạng:** Họ chưa chịu thôi. Thuyền đã dàn ở ngã ba sông.
@@ -35,6 +41,12 @@
 * *(Ghi chú: kỹ năng xem gió của Hồng Hiến là chi tiết lối chơi.)*
 * **Phạm Cự Lạng:** Thuyền chúng đậu sát nhau. Một chiếc bén lửa thì chiếc bên cạnh cũng khó thoát.
 * **Lê Hoàn:** Phạm Hạp đang chạy về phía đông. Để ông ấy về tới Cát Lợi thì loạn còn kéo dài. Chặn lại.
+
+## p3-ch02-xom-chai — Cầu phao ra cồn
+* **Bối cảnh:** Xóm chài bờ bắc. Dân chài đang kéo thuyền nan lên bờ tránh tên.
+* **Người chài:** Quân bên kia giấu một rương trên cồn giữa sông. Anh em kết thuyền nan làm cầu phao cho các ông sang.
+* **Phạm Cự Lạng:** Nhanh tay, lửa sắp lan ra giữa dòng.
+* *(Ghi chú: Xóm chài và cầu phao là hư cấu của game.)*
 
 ## p3-ch02-post — Hai cách chép
 * **Bối cảnh:** Đinh Điền đã tử trận, Nguyễn Bặc bị bắt. Phạm Hạp cũng bị bắt sống.
@@ -56,6 +68,12 @@
 * **Bối cảnh:** Lượt 4. Gió giật, sóng chồm qua mạn thuyền.
 * **Hồng Hiến:** Cơn thứ nhất. Thuyền nào không nấp sau đảo thì tơi tả cả, thuyền Chiêm cũng vậy.
 
+## p3-ch03-xom — Vũng kín gió
+* **Bối cảnh:** Xóm chài cửa biển. Dân đang chằng mái nhà chờ bão.
+* **Người chài:** Sau rạn đá kia có cái vũng, bão to mấy thuyền nằm trong đó cũng yên. Để anh em dỡ mấy tảng đá chắn lối cho thuyền quan vào.
+* **Hồng Hiến:** Nghe dân biển mà đặt thuyền thì bão không đáng sợ.
+* *(Ghi chú: Xóm chài và vũng kín là hư cấu của game.)*
+
 ## p3-ch03-post — Áo long cổn
 * **Bối cảnh:** Hạm đội Chiêm đã đắm trong bão. Năm Canh Thìn (980), ở Hoa Lư, tin báo nhà Tống sắp chia đường sang đánh.
 * **Phạm Cự Lạng:** Thưởng phạt không rõ thì quân lính không chịu gắng sức. Vua còn nhỏ, chúng tôi liều chết lập được chút công, ai biết cho? Chi bằng tôn Thập đạo tướng quân làm Thiên tử rồi hãy ra quân.
@@ -71,6 +89,12 @@
 * *(Ghi chú: Toàn thư chép Lê Hoàn sai đóng cọc ngăn sông ở “Chi Lăng”; vị trí còn tranh luận. Game đặt bãi cọc ở Bạch Đằng, nơi thủy quân Lưu Trừng tiến vào.)*
 * **Phạm Cự Lạng:** Bên Lạng Sơn quân bộ Tống cũng đang tới. Giữ được chúng ở đây mười ngày thì bệ hạ rảnh tay lên núi.
 * **Lê Hoàn:** Giữ ba hàng cọc. Mất cọc là mất sông.
+
+## p3-ch04-lang-go — Làng đốn gỗ
+* **Bối cảnh:** Làng ven rừng bờ bắc. Cọc gỗ lim chất thành đống bên đường.
+* **Trưởng làng:** Cọc cắm sông là gỗ làng này đốn cả. Nay giặc tới, trai làng xin cầm giáo theo quan, lại góp mấy thuyền thóc.
+* **Lê Hoàn:** Giữ được bãi cọc là giữ được làng. Cảm ơn bà con.
+* *(Ghi chú: Làng đốn gỗ là hư cấu của game.)*
 
 ## p3-ch04-post — Lên Lạng Sơn
 * **Bối cảnh:** Thủy quân Tống bị chặn lại ở bãi cọc.
@@ -90,6 +114,12 @@
 * **Hầu Nhân Bảo:** Giặc Giao Chỉ biết sợ rồi. Công đầu là của ta.
 * *(Ghi chú: lời Hầu Nhân Bảo là viết thêm.)*
 
+## p3-ch05-leu-thuoc — Lối dê đi
+* **Bối cảnh:** Lều lá dưới chân núi. Một người hái thuốc ngồi bên bếp than.
+* **Người hái thuốc:** Đêm nào lính Tống cũng đốt đuốc ở ngả giữa. Ngả bắc có lối dê đi vòng sau vách đá, ra thẳng cổng bắc trại. Tôi dọn mấy cành gai cho.
+* **Hồng Hiến:** Đi lối ấy thì trạm canh giữa đường không thấy ai.
+* *(Ghi chú: Người hái thuốc và lối dê là hư cấu của game.)*
+
 ## p3-ch05-post — Thung lũng
 * **Bối cảnh:** Đêm ấy, ở trại quân Đại Cồ Việt.
 * **Phạm Cự Lạng:** Y tin rồi. Mai y sẽ vào thung lũng nhận hàng.
@@ -105,6 +135,12 @@
 ## p3-ch06-co — Cờ hàng
 * **Bối cảnh:** Lượt 3. Trong thung lũng, quân Đại Cồ Việt giương cờ trắng.
 * **Hầu Nhân Bảo:** Theo ta vào nhận hàng!
+
+## p3-ch06-ban-muong — Thổ binh bản Mường
+* **Bối cảnh:** Bản nhỏ trên sườn núi phía tây ải. Tù trưởng đứng đợi với mấy trai bản cầm nỏ.
+* **Tù trưởng:** Quân Tống qua đây cướp trâu, đốt nhà. Trai bản thuộc từng hòn đá trong ải, xin theo quan đánh.
+* **Phạm Cự Lạng:** Có người thuộc đất thì phục binh càng chắc.
+* *(Ghi chú: Bản Mường và thổ binh là hư cấu của game.)*
 
 ## p3-ch06-post — Chém Nhân Bảo
 * **Bối cảnh:** Hầu Nhân Bảo đã bị chém. Quân Tống ở Lạng Sơn tan vỡ.
@@ -122,6 +158,12 @@
 * **Bối cảnh:** Lượt 7. Quân Tống ở Tây Kết nhổ trại rút đi.
 * **Lê Hoàn:** Đuổi! Bắt sống được tướng thì đưa về Hoa Lư.
 * *(Ghi chú: Toàn thư chép Trần Khâm Tộ nghe tin thủy quân thua thì rút; vua đuổi đánh, quân Tống chết quá nửa, bắt được tướng Quách Quân Biện, Triệu Phụng Huân đưa về Hoa Lư.)*
+
+## p3-ch07-lang-chai — Làng chài bờ nam
+* **Bối cảnh:** Làng chài bờ nam. Lưới phơi rách tả tơi, mấy nhà cháy dở.
+* **Bà lão:** Lính Tống lên bờ cướp cá, bắt cả thuyền. Các ông đuổi chúng đi rồi, làng còn ít gạo, xin góp cho quân.
+* **Dương Vân Nga:** Phần gạo này, quân ta nhớ ơn làng.
+* *(Ghi chú: Làng chài là hư cấu của game.)*
 
 ## p3-ch07-post — Hai tướng bị bắt
 * **Bối cảnh:** Quách Quân Biện và Triệu Phụng Huân bị giải về Hoa Lư.
@@ -143,6 +185,12 @@
 * **Ngô Tử Canh:** Quân nhà! Bệ hạ đem quân sang thật rồi.
 * *(Ghi chú: Toàn thư chép vua nổi giận vì sứ bị giữ, đóng chiến thuyền, tự làm tướng đi đánh.)*
 
+## p3-ch08-cong-nuoc — Cống nước
+* **Bối cảnh:** Lều tre sát chân tường thành phía tây nam. Một ông già người Việt bị bắt làm phu giữ cống.
+* **Ông già:** Tôi bị bắt từ hồi Chiêm cướp biên giới, giữ cống này mấy năm rồi. Các ông là người bên nhà phải không? Tôi kéo then cho mà ra.
+* **Từ Mục:** Ông ra cùng chúng tôi. Về nhà thôi.
+* *(Ghi chú: Ông già giữ cống là hư cấu của game.)*
+
 ## p3-ch08-post — Về tới quân nhà
 * **Bối cảnh:** Hai sứ giả đứng trước Lê Đại Hành.
 * **Từ Mục:** Thần đi sứ không xong, để mất thể diện nước.
@@ -154,6 +202,12 @@
 * *(Ghi chú: trận tượng binh Chiêm phục kích trên đèo là **hư cấu**.)*
 * **Ngô Tử Canh:** Voi lao thì không ai ghìm được. Nó mà lọt ra sau, đoàn quân đứt làm đôi.
 * **Lê Hoàn:** Vậy đứng chặn ngay trên đường. Đi theo nhóm, đừng tản.
+
+## p3-ch09-quan — Quán nước ven biển
+* **Bối cảnh:** Quán lá dưới chân đèo, sát bãi cát. Bà chủ quán bưng bát nước chè xanh.
+* **Bà chủ quán:** Đường đèo có người Chiêm nấp trong rừng mấy hôm nay. Men theo bãi biển thì khỏi chạm mặt, chỉ vướng mỏm đá kia. Nước ròng thì lội qua chân mỏm được, tôi chỉ chỗ cho.
+* **Ngô Tử Canh:** Lần trước đi sứ qua đây, cũng bà chỉ đường.
+* *(Ghi chú: Quán nước và lối ven biển là hư cấu của game.)*
 
 ## p3-ch09-post — Qua đèo
 * **Bối cảnh:** Đỉnh đèo. Phía nam là đất Chiêm.
@@ -171,6 +225,12 @@
 * **Bối cảnh:** Một cổng thành Chiêm vỡ. Vua Chiêm Bế Mi Thuế dẫn thân binh ra đánh.
 * **Lê Hoàn:** Đó là vua Chiêm. Theo ta!
 * *(Ghi chú: Toàn thư chép Bế Mi Thuế bị chém tại trận. Diễn biến phá cổng là chi tiết lối chơi.)*
+
+## p3-ch10-xom-phu — Xóm phu người Việt
+* **Bối cảnh:** Dãy lều thấp ngoài thành. Những người phu gầy gò ngước nhìn cờ Đại Cồ Việt.
+* **Người phu:** Chúng tôi bị bắt từ các trận cướp biên giới, bắt gánh đá xây thành. Xin quan cho cầm giáo đánh lại.
+* **Lê Hoàn:** Đánh xong trận này, ai cũng được về quê.
+* *(Ghi chú: Xóm phu là hư cấu của game.)*
 
 ## p3-ch10-post — Chép như đã làm
 * **Bối cảnh:** Bế Mi Thuế đã bị chém. Quân Đại Cồ Việt ở lại đất Chiêm.
@@ -207,6 +267,12 @@
 * **Bối cảnh:** Lượt 1. Ở góc đông bắc, một toán cấm quân bị vây trong sương.
 * **Lý Công Uẩn:** Còn đứng được thì còn đánh. Giữ hàng!
 * *(Ghi chú: Lý Công Uẩn sinh năm 974, về sau làm Điện tiền chỉ huy sứ thời Tiền Lê. Việc ông theo Lê Hoàn đánh Cử Long là **suy diễn** của game.)*
+
+## p3-ch12-ban — Dân bản bờ nam
+* **Bối cảnh:** Bản nhỏ bờ nam sông. Dân bản đứng nép sau hàng rào tre.
+* **Già bản:** Bọn Cử Long bắt bản này nộp gạo, không nộp thì đốt nhà. Nay quan quân tới, bản không nộp nữa.
+* **Lê Hoàn:** Từ nay gạo của bản là của bản. Giặc hết chỗ dựa rồi.
+* *(Ghi chú: Bản bờ nam là hư cấu của game.)*
 
 ## p3-ch12-post — Khép lại một triều
 * **Bối cảnh:** Cử Long đã yên. Lê Đại Hành nhìn người cấm quân trẻ.

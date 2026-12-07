@@ -31,6 +31,22 @@
       ]
     },
     {
+      "id": "p3-ch01-truong-yen",
+      "title": "Lối vào thung đá",
+      "setting": "Xóm nhỏ dưới chân núi đá phía bắc thành. Một ông lão chăn dê đứng chờ.",
+      "lines": [
+        {
+          "speaker": "Ông lão",
+          "text": "Quân hai bên đều là con em Hoa Lư cả. Sau núi kia có thung đá, xưa dân giấu của ở đó. Tôi chỉ lối cho các ông."
+        },
+        {
+          "speaker": "Dương Vân Nga",
+          "text": "Đánh mà ít người chết thì sau này lòng dân còn yên.",
+          "note": "Ông lão và thung đá là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p3-ch01-post",
       "title": "Ra sông",
       "setting": "Đinh Điền và Nguyễn Bặc thua trên bộ, rút xuống thuyền.",
@@ -63,6 +79,22 @@
         {
           "speaker": "Lê Hoàn",
           "text": "Phạm Hạp đang chạy về phía đông. Để ông ấy về tới Cát Lợi thì loạn còn kéo dài. Chặn lại."
+        }
+      ]
+    },
+    {
+      "id": "p3-ch02-xom-chai",
+      "title": "Cầu phao ra cồn",
+      "setting": "Xóm chài bờ bắc. Dân chài đang kéo thuyền nan lên bờ tránh tên.",
+      "lines": [
+        {
+          "speaker": "Người chài",
+          "text": "Quân bên kia giấu một rương trên cồn giữa sông. Anh em kết thuyền nan làm cầu phao cho các ông sang."
+        },
+        {
+          "speaker": "Phạm Cự Lạng",
+          "text": "Nhanh tay, lửa sắp lan ra giữa dòng.",
+          "note": "Xóm chài và cầu phao là hư cấu của game."
         }
       ]
     },
@@ -120,6 +152,22 @@
       ]
     },
     {
+      "id": "p3-ch03-xom",
+      "title": "Vũng kín gió",
+      "setting": "Xóm chài cửa biển. Dân đang chằng mái nhà chờ bão.",
+      "lines": [
+        {
+          "speaker": "Người chài",
+          "text": "Sau rạn đá kia có cái vũng, bão to mấy thuyền nằm trong đó cũng yên. Để anh em dỡ mấy tảng đá chắn lối cho thuyền quan vào."
+        },
+        {
+          "speaker": "Hồng Hiến",
+          "text": "Nghe dân biển mà đặt thuyền thì bão không đáng sợ.",
+          "note": "Xóm chài và vũng kín là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p3-ch03-post",
       "title": "Áo long cổn",
       "setting": "Hạm đội Chiêm đã đắm trong bão. Năm Canh Thìn (980), ở Hoa Lư, tin báo nhà Tống sắp chia đường sang đánh.",
@@ -161,6 +209,22 @@
         {
           "speaker": "Lê Hoàn",
           "text": "Giữ ba hàng cọc. Mất cọc là mất sông."
+        }
+      ]
+    },
+    {
+      "id": "p3-ch04-lang-go",
+      "title": "Làng đốn gỗ",
+      "setting": "Làng ven rừng bờ bắc. Cọc gỗ lim chất thành đống bên đường.",
+      "lines": [
+        {
+          "speaker": "Trưởng làng",
+          "text": "Cọc cắm sông là gỗ làng này đốn cả. Nay giặc tới, trai làng xin cầm giáo theo quan, lại góp mấy thuyền thóc."
+        },
+        {
+          "speaker": "Lê Hoàn",
+          "text": "Giữ được bãi cọc là giữ được làng. Cảm ơn bà con.",
+          "note": "Làng đốn gỗ là hư cấu của game."
         }
       ]
     },
@@ -216,6 +280,22 @@
       ]
     },
     {
+      "id": "p3-ch05-leu-thuoc",
+      "title": "Lối dê đi",
+      "setting": "Lều lá dưới chân núi. Một người hái thuốc ngồi bên bếp than.",
+      "lines": [
+        {
+          "speaker": "Người hái thuốc",
+          "text": "Đêm nào lính Tống cũng đốt đuốc ở ngả giữa. Ngả bắc có lối dê đi vòng sau vách đá, ra thẳng cổng bắc trại. Tôi dọn mấy cành gai cho."
+        },
+        {
+          "speaker": "Hồng Hiến",
+          "text": "Đi lối ấy thì trạm canh giữa đường không thấy ai.",
+          "note": "Người hái thuốc và lối dê là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p3-ch05-post",
       "title": "Thung lũng",
       "setting": "Đêm ấy, ở trại quân Đại Cồ Việt.",
@@ -255,6 +335,22 @@
         {
           "speaker": "Hầu Nhân Bảo",
           "text": "Theo ta vào nhận hàng!"
+        }
+      ]
+    },
+    {
+      "id": "p3-ch06-ban-muong",
+      "title": "Thổ binh bản Mường",
+      "setting": "Bản nhỏ trên sườn núi phía tây ải. Tù trưởng đứng đợi với mấy trai bản cầm nỏ.",
+      "lines": [
+        {
+          "speaker": "Tù trưởng",
+          "text": "Quân Tống qua đây cướp trâu, đốt nhà. Trai bản thuộc từng hòn đá trong ải, xin theo quan đánh."
+        },
+        {
+          "speaker": "Phạm Cự Lạng",
+          "text": "Có người thuộc đất thì phục binh càng chắc.",
+          "note": "Bản Mường và thổ binh là hư cấu của game."
         }
       ]
     },
@@ -302,6 +398,22 @@
           "speaker": "Lê Hoàn",
           "text": "Đuổi! Bắt sống được tướng thì đưa về Hoa Lư.",
           "note": "Toàn thư chép Trần Khâm Tộ nghe tin thủy quân thua thì rút; vua đuổi đánh, quân Tống chết quá nửa, bắt được tướng Quách Quân Biện, Triệu Phụng Huân đưa về Hoa Lư."
+        }
+      ]
+    },
+    {
+      "id": "p3-ch07-lang-chai",
+      "title": "Làng chài bờ nam",
+      "setting": "Làng chài bờ nam. Lưới phơi rách tả tơi, mấy nhà cháy dở.",
+      "lines": [
+        {
+          "speaker": "Bà lão",
+          "text": "Lính Tống lên bờ cướp cá, bắt cả thuyền. Các ông đuổi chúng đi rồi, làng còn ít gạo, xin góp cho quân."
+        },
+        {
+          "speaker": "Dương Vân Nga",
+          "text": "Phần gạo này, quân ta nhớ ơn làng.",
+          "note": "Làng chài là hư cấu của game."
         }
       ]
     },
@@ -362,6 +474,22 @@
       ]
     },
     {
+      "id": "p3-ch08-cong-nuoc",
+      "title": "Cống nước",
+      "setting": "Lều tre sát chân tường thành phía tây nam. Một ông già người Việt bị bắt làm phu giữ cống.",
+      "lines": [
+        {
+          "speaker": "Ông già",
+          "text": "Tôi bị bắt từ hồi Chiêm cướp biên giới, giữ cống này mấy năm rồi. Các ông là người bên nhà phải không? Tôi kéo then cho mà ra."
+        },
+        {
+          "speaker": "Từ Mục",
+          "text": "Ông ra cùng chúng tôi. Về nhà thôi.",
+          "note": "Ông già giữ cống là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p3-ch08-post",
       "title": "Về tới quân nhà",
       "setting": "Hai sứ giả đứng trước Lê Đại Hành.",
@@ -393,6 +521,22 @@
         {
           "speaker": "Lê Hoàn",
           "text": "Vậy đứng chặn ngay trên đường. Đi theo nhóm, đừng tản."
+        }
+      ]
+    },
+    {
+      "id": "p3-ch09-quan",
+      "title": "Quán nước ven biển",
+      "setting": "Quán lá dưới chân đèo, sát bãi cát. Bà chủ quán bưng bát nước chè xanh.",
+      "lines": [
+        {
+          "speaker": "Bà chủ quán",
+          "text": "Đường đèo có người Chiêm nấp trong rừng mấy hôm nay. Men theo bãi biển thì khỏi chạm mặt, chỉ vướng mỏm đá kia. Nước ròng thì lội qua chân mỏm được, tôi chỉ chỗ cho."
+        },
+        {
+          "speaker": "Ngô Tử Canh",
+          "text": "Lần trước đi sứ qua đây, cũng bà chỉ đường.",
+          "note": "Quán nước và lối ven biển là hư cấu của game."
         }
       ]
     },
@@ -440,6 +584,22 @@
           "speaker": "Lê Hoàn",
           "text": "Đó là vua Chiêm. Theo ta!",
           "note": "Toàn thư chép Bế Mi Thuế bị chém tại trận. Diễn biến phá cổng là chi tiết lối chơi."
+        }
+      ]
+    },
+    {
+      "id": "p3-ch10-xom-phu",
+      "title": "Xóm phu người Việt",
+      "setting": "Dãy lều thấp ngoài thành. Những người phu gầy gò ngước nhìn cờ Đại Cồ Việt.",
+      "lines": [
+        {
+          "speaker": "Người phu",
+          "text": "Chúng tôi bị bắt từ các trận cướp biên giới, bắt gánh đá xây thành. Xin quan cho cầm giáo đánh lại."
+        },
+        {
+          "speaker": "Lê Hoàn",
+          "text": "Đánh xong trận này, ai cũng được về quê.",
+          "note": "Xóm phu là hư cấu của game."
         }
       ]
     },
@@ -539,6 +699,22 @@
           "speaker": "Lý Công Uẩn",
           "text": "Còn đứng được thì còn đánh. Giữ hàng!",
           "note": "Lý Công Uẩn sinh năm 974, về sau làm Điện tiền chỉ huy sứ thời Tiền Lê. Việc ông theo Lê Hoàn đánh Cử Long là **suy diễn** của game."
+        }
+      ]
+    },
+    {
+      "id": "p3-ch12-ban",
+      "title": "Dân bản bờ nam",
+      "setting": "Bản nhỏ bờ nam sông. Dân bản đứng nép sau hàng rào tre.",
+      "lines": [
+        {
+          "speaker": "Già bản",
+          "text": "Bọn Cử Long bắt bản này nộp gạo, không nộp thì đốt nhà. Nay quan quân tới, bản không nộp nữa."
+        },
+        {
+          "speaker": "Lê Hoàn",
+          "text": "Từ nay gạo của bản là của bản. Giặc hết chỗ dựa rồi.",
+          "note": "Bản bờ nam là hư cấu của game."
         }
       ]
     },

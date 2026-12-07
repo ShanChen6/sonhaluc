@@ -8,44 +8,66 @@
   "seed": 2311,
   "map": {
     "legend": {
-      ".": "plain",
-      "=": "road",
-      "h": "hill",
+      "B": "ferry",
       "f": "forest",
+      "F": "fort",
+      "g": "gate",
+      "h": "hill",
       "M": "mountain",
-      "v": "village",
-      "R": "river",
-      "T": "mudflat"
+      "m": "mudflat",
+      ".": "plain",
+      "r": "river",
+      "=": "road",
+      "v": "village"
     },
     "rows": [
-      "MMMhMMMMhMMMMhMM....",
-      "M..=====..MM====....",
-      "M..=MMM=..MM=MM=MMMM",
-      "...=MhM====.=hM.f..M",
-      "v..=...f....=...f...",
-      ".==============.....",
-      "TTTTTTTTTTTTTTTTTTTT",
-      "RRRRRRRRRRRRRRRRRRRR",
-      "RRRRRRRRRRRRRRRRRRRR",
-      "TTTTTTTTTTTTTTTTTTTT",
-      "..f..v....f....h...."
+      "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM",
+      "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM",
+      ".....MMM.....fff......MMhhhhhhhh",
+      ".....MMM...MMfff......MMhf.....h",
+      ".vv..MMM...MM.........MMh......h",
+      ".v...MMM...MM...........h..=...h",
+      "...........MM...........h..=...h",
+      "........................h..=...h",
+      "........====================hhhh",
+      "........=.....=.MMM.=...........",
+      "=========.....=.MMM.=...........",
+      ".........MM.FFgFMMM.=...........",
+      "..fff....MM.g..F....============",
+      "..fff....MM.F..F.....fff....fff.",
+      "............FFFF.....fff....fff.",
+      "mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+      "rrrrrrrrrrrrrrBrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrBrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrBrrrrrrrrrrrrrrrrr",
+      "mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+      "...fff............fff....vv.....",
+      "...fff............fff..........."
     ]
   },
   "areas": {
     "vay": {
       "rect": [
-        16,
-        0,
-        19,
-        3
+        24,
+        2,
+        31,
+        8
       ]
     },
     "vay2": {
       "rect": [
+        12,
         11,
-        2,
         15,
-        5
+        14
+      ]
+    },
+    "ban": {
+      "tiles": [
+        [
+          25,
+          20
+        ]
       ]
     }
   },
@@ -58,15 +80,15 @@
       "unitId": "le-hoan-p3",
       "at": [
         2,
-        4
+        10
       ]
     },
     {
       "id": "pham-cu-lang",
       "unitId": "pham-cu-lang",
       "at": [
-        2,
-        3
+        3,
+        9
       ]
     },
     {
@@ -74,23 +96,23 @@
       "unitId": "duong-van-nga",
       "at": [
         1,
-        4
+        10
       ]
     },
     {
       "id": "ngo-tu-canh",
       "unitId": "ngo-tu-canh",
       "at": [
-        1,
-        3
+        2,
+        9
       ]
     },
     {
       "id": "tu-muc",
       "unitId": "tu-muc",
       "at": [
-        1,
-        5
+        2,
+        11
       ]
     },
     {
@@ -98,31 +120,31 @@
       "unitId": "quan-thap-dao-bo",
       "at": [
         3,
-        4
+        10
       ]
     },
     {
       "id": "td-cung-1",
       "unitId": "quan-thap-dao-cung",
       "at": [
-        0,
-        3
+        1,
+        9
       ]
     },
     {
       "id": "td-ky-1",
       "unitId": "quan-thap-dao-ky",
       "at": [
-        0,
-        5
+        1,
+        11
       ]
     },
     {
       "id": "ly-cong-uan",
       "unitId": "ly-cong-uan",
       "at": [
-        18,
-        1
+        28,
+        5
       ],
       "tag": "uan"
     }
@@ -133,7 +155,7 @@
       "unitId": "thu-linh-cu-long",
       "at": [
         13,
-        3
+        13
       ],
       "behavior": "hold",
       "isBoss": true
@@ -142,8 +164,8 @@
       "id": "cl-1",
       "unitId": "quan-cu-long",
       "at": [
-        12,
-        4
+        14,
+        12
       ],
       "behavior": "guard-area",
       "guardArea": "vay2"
@@ -152,8 +174,8 @@
       "id": "cl-2",
       "unitId": "cung-cu-long",
       "at": [
-        14,
-        4
+        13,
+        12
       ],
       "behavior": "in-range"
     },
@@ -161,8 +183,8 @@
       "id": "vay-1",
       "unitId": "quan-cu-long",
       "at": [
-        17,
-        1
+        27,
+        4
       ],
       "behavior": "charge"
     },
@@ -170,8 +192,8 @@
       "id": "vay-2",
       "unitId": "quan-cu-long",
       "at": [
-        18,
-        2
+        29,
+        6
       ],
       "behavior": "charge"
     },
@@ -179,8 +201,8 @@
       "id": "vay-3",
       "unitId": "cung-cu-long",
       "at": [
-        16,
-        3
+        26,
+        7
       ],
       "behavior": "in-range"
     },
@@ -188,8 +210,8 @@
       "id": "cl-3",
       "unitId": "quan-cu-long",
       "at": [
-        7,
-        4
+        9,
+        9
       ],
       "behavior": "charge"
     },
@@ -197,8 +219,44 @@
       "id": "cl-4",
       "unitId": "cung-cu-long",
       "at": [
-        9,
-        3
+        11,
+        7
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "vay-4",
+      "unitId": "quan-cu-long",
+      "at": [
+        30,
+        4
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "cl-7",
+      "unitId": "cung-cu-long",
+      "at": [
+        19,
+        10
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "cl-8",
+      "unitId": "quan-cu-long",
+      "at": [
+        22,
+        12
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "cl-9",
+      "unitId": "quan-cu-long",
+      "at": [
+        24,
+        20
       ],
       "behavior": "in-range"
     }
@@ -211,8 +269,8 @@
           "id": "cl-5",
           "unitId": "quan-cu-long",
           "at": [
-            19,
-            4
+            31,
+            12
           ],
           "behavior": "charge"
         },
@@ -220,8 +278,8 @@
           "id": "cl-6",
           "unitId": "quan-cu-long",
           "at": [
-            10,
-            10
+            14,
+            21
           ],
           "behavior": "charge"
         }
@@ -240,10 +298,68 @@
           "id": "p3-ch12-uan"
         }
       ]
+    },
+    {
+      "id": "ban",
+      "trigger": {
+        "reached": "ban"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p3-ch12-ban"
+        },
+        {
+          "type": "morale",
+          "faction": "enemy",
+          "value": -10
+        },
+        {
+          "type": "supply",
+          "value": 6
+        }
+      ]
     }
   ],
   "vision": 3,
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong đồn",
+      "at": [
+        12,
+        14
+      ],
+      "loot": {
+        "promo": "chien-ma-lenh"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trên núi",
+      "at": [
+        6,
+        2
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương bờ nam",
+      "at": [
+        19,
+        21
+      ],
+      "loot": {
+        "weapon": "no-cung"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -310,8 +426,9 @@
   },
   "hints": [
     "Sương mù: chỉ thấy địch trong 3 ô.",
-    "Lý Công Uẩn bị vây ở góc đông bắc: đem quân tới cứu sớm.",
-    "Lý Công Uẩn là nhân vật Di sản: thắng Phần 3 sẽ cho Phần 4 thêm điểm thưởng (không chuyển chỉ số)."
+    "Lý Công Uẩn bị vây trên đồi góc đông bắc: đem quân tới cứu sớm. Thủ lĩnh Cử Long ngồi trong đồn giữa bản đồ.",
+    "Lý Công Uẩn là nhân vật Di sản: thắng Phần 3 sẽ cho Phần 4 thêm điểm thưởng (không chuyển chỉ số).",
+    "Dân bản bờ nam bị Cử Long ép theo: qua bến đò tới đó thì giặc mất chỗ dựa."
   ],
   "rewards": {
     "materials": 3
@@ -325,5 +442,29 @@
   "dialogues": {
     "pre": "p3-ch12-pre",
     "post": "p3-ch12-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "lang-tay",
+      "at": [
+        1,
+        4
+      ],
+      "name": "Làng phía tây",
+      "loot": {
+        "item": "luong-kho"
+      }
+    },
+    {
+      "id": "ban",
+      "at": [
+        25,
+        20
+      ],
+      "name": "Bản bờ nam",
+      "loot": {
+        "materials": 1
+      }
+    }
+  ]
 }

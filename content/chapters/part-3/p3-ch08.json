@@ -8,36 +8,68 @@
   "seed": 2308,
   "map": {
     "legend": {
-      ".": "plain",
-      "h": "hill",
-      "f": "forest",
-      "v": "village",
-      "R": "river",
-      "w": "shallow-water",
       "W": "citadel-wall",
-      "G": "gate",
-      "P": "palace"
+      "f": "forest",
+      "g": "gate",
+      "G": "gate-closed",
+      "h": "hill",
+      "P": "palace",
+      ".": "plain",
+      "l": "reeds",
+      "r": "river",
+      "=": "road",
+      "w": "shallow-water",
+      "L": "smithy",
+      "v": "village"
     },
     "rows": [
-      "RRRRww....f...WWWWWWWW",
-      "RRRRww..h.....W......W",
-      "RRRRRww.......W.....PW",
-      "RRRRRww...f...W......W",
-      "RRRRRww.......G...P..W",
-      "RRRRRww...v...W......W",
-      "RRRRww....f...W......W",
-      "RRRRww...h....W.....PW",
-      "RRRRRww.......WWWWWWWW",
-      "RRRRRRww...f..h...f..."
+      "rrrrrrww.fff....................",
+      "rrrrrrww.fff....................",
+      "rrrrrrww......WWWWWWWWWWWWWWWWWW",
+      "rrrrrrww......W.......W........W",
+      "rrrrrrll.h....W.PP....W...PPPP.W",
+      "rrrrrrll......W..P...=W...PPPP.W",
+      "rrrrrrll......W......=W...PPPP.W",
+      "rrrrrrww......W.ff...=W........W",
+      "rrrrrrww......W.ff...=WWgWWWWWWW",
+      "rrrrrrww......W......=.........W",
+      "rrrrrrww......g============....W",
+      "rrrrrrww......W.......WWWWgWWWWW",
+      "rrrrrrww......W.......W........W",
+      "rrrrrrww......W.vv....W..W..W..W",
+      "rrrrrrww....hhW....h..g..W..W..W",
+      "rrrrrrww......W.......W........W",
+      "rrrrrrww......G.......W..W..W..W",
+      "rrrrrrww..fff.Wv..L...W..W..W..W",
+      "rrrrrrww..fff.W.......W........W",
+      "rrrrrrww..fff.WWWWWWWWWWWWWWWWWW",
+      "rrrrrrww.vv.....................",
+      "rrrrrrww........................"
     ]
   },
   "areas": {
     "thoat": {
       "rect": [
-        7,
-        3,
-        9,
-        5
+        8,
+        8,
+        11,
+        12
+      ]
+    },
+    "ben-nuoc": {
+      "tiles": [
+        [
+          15,
+          17
+        ]
+      ]
+    },
+    "cong-nuoc": {
+      "tiles": [
+        [
+          14,
+          16
+        ]
       ]
     }
   },
@@ -49,8 +81,8 @@
       "id": "ngo-tu-canh",
       "unitId": "ngo-tu-canh",
       "at": [
-        19,
-        1
+        24,
+        13
       ],
       "weaponId": "gay-tre"
     },
@@ -58,8 +90,8 @@
       "id": "tu-muc",
       "unitId": "tu-muc",
       "at": [
-        19,
-        7
+        30,
+        17
       ],
       "weaponId": "gay-tre"
     },
@@ -67,8 +99,8 @@
       "id": "le-hoan",
       "unitId": "le-hoan-p3",
       "at": [
-        7,
-        4
+        9,
+        10
       ]
     }
   ],
@@ -77,8 +109,8 @@
       "id": "nguc-1",
       "unitId": "linh-nguc-chiem",
       "at": [
-        17,
-        1
+        26,
+        13
       ],
       "behavior": "hold"
     },
@@ -86,8 +118,8 @@
       "id": "nguc-2",
       "unitId": "linh-nguc-chiem",
       "at": [
-        17,
-        7
+        29,
+        16
       ],
       "behavior": "hold"
     },
@@ -95,8 +127,8 @@
       "id": "nguc-3",
       "unitId": "linh-nguc-chiem",
       "at": [
-        16,
-        4
+        23,
+        16
       ],
       "behavior": "hold"
     },
@@ -105,7 +137,7 @@
       "unitId": "quan-chiem",
       "at": [
         15,
-        4
+        10
       ],
       "behavior": "hold"
     },
@@ -113,8 +145,8 @@
       "id": "gac-ngoai",
       "unitId": "cung-chiem",
       "at": [
-        12,
-        2
+        18,
+        9
       ],
       "behavior": "in-range"
     },
@@ -122,10 +154,46 @@
       "id": "tuan-1",
       "unitId": "linh-nguc-chiem",
       "at": [
-        19,
-        4
+        27,
+        15
       ],
       "behavior": "hold"
+    },
+    {
+      "id": "gac-dien-1",
+      "unitId": "quan-chiem",
+      "at": [
+        24,
+        9
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "gac-dien-2",
+      "unitId": "cung-chiem",
+      "at": [
+        28,
+        7
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "tuan-2",
+      "unitId": "linh-nguc-chiem",
+      "at": [
+        19,
+        13
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "gac-thap",
+      "unitId": "cung-chiem",
+      "at": [
+        17,
+        6
+      ],
+      "behavior": "in-range"
     }
   ],
   "reinforcements": [],
@@ -147,7 +215,8 @@
             "nguc-1",
             "nguc-2",
             "nguc-3",
-            "tuan-1"
+            "tuan-1",
+            "tuan-2"
           ],
           "behavior": "charge"
         },
@@ -159,8 +228,8 @@
               "id": "duoi-1",
               "unitId": "linh-nguc-chiem",
               "at": [
-                20,
-                3
+                30,
+                12
               ],
               "behavior": "charge"
             },
@@ -168,8 +237,8 @@
               "id": "duoi-2",
               "unitId": "linh-nguc-chiem",
               "at": [
-                20,
-                5
+                23,
+                18
               ],
               "behavior": "charge"
             }
@@ -195,8 +264,8 @@
               "id": "td-bo-1",
               "unitId": "quan-thap-dao-bo",
               "at": [
-                7,
-                4
+                9,
+                9
               ],
               "auto": true
             },
@@ -204,8 +273,8 @@
               "id": "td-cung-1",
               "unitId": "quan-thap-dao-cung",
               "at": [
-                7,
-                3
+                8,
+                11
               ],
               "auto": true
             },
@@ -213,12 +282,29 @@
               "id": "td-ky-1",
               "unitId": "quan-thap-dao-ky",
               "at": [
-                8,
-                5
+                10,
+                12
               ],
               "auto": true
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "ben-nuoc",
+      "trigger": {
+        "reached": "ben-nuoc"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "cong-nuoc",
+          "terrain": "gate"
+        },
+        {
+          "type": "scene",
+          "id": "p3-ch08-cong-nuoc"
         }
       ]
     }
@@ -230,9 +316,33 @@
       "tag": "quoc-thu",
       "name": "Quốc Thư Đại Cồ Việt",
       "at": [
-        20,
-        4
+        27,
+        5
       ]
+    },
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong tháp",
+      "at": [
+        16,
+        4
+      ],
+      "loot": {
+        "promo": "binh-phu"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương bên bờ sông",
+      "at": [
+        6,
+        20
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
     }
   ],
   "objectives": {
@@ -304,7 +414,8 @@
   "hints": [
     "Đêm: chỉ thấy người trong 2 ô. Hai sứ giả chỉ có gậy tre.",
     "Lượt 3 ngục báo động. Lê Hoàn chờ ngoài thành; lượt 6 quân Đại Cồ Việt tới cổng tây.",
-    "Phải đưa cả hai người tới vùng thoát."
+    "Phải đưa cả hai người tới vùng thoát.",
+    "Góc tây nam trong thành có cống nước ra sông, đang đóng. Lều người giữ cống ở ngay cạnh."
   ],
   "rewards": {
     "materials": 2,
@@ -322,5 +433,29 @@
   "dialogues": {
     "pre": "p3-ch08-pre",
     "post": "p3-ch08-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "kho-vu-khi",
+      "at": [
+        18,
+        17
+      ],
+      "name": "Kho vũ khí",
+      "loot": {
+        "weapon": "kiem-sat"
+      }
+    },
+    {
+      "id": "ben-nuoc",
+      "at": [
+        15,
+        17
+      ],
+      "name": "Lều người giữ cống",
+      "loot": {
+        "item": "thuoc-nam"
+      }
+    }
+  ]
 }

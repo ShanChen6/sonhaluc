@@ -8,26 +8,40 @@
   "seed": 2304,
   "map": {
     "legend": {
-      ".": "plain",
-      "=": "road",
-      "h": "hill",
       "f": "forest",
-      "v": "village",
-      "R": "river",
+      "F": "fort",
+      "h": "hill",
+      ".": "plain",
+      "r": "river",
+      "=": "road",
+      "L": "smithy",
       "S": "stake-field",
-      "T": "tidal-flat"
+      "T": "tidal-flat",
+      "v": "village"
     },
     "rows": [
-      "..h..f...v....f..hh...",
-      "f.....==========......",
-      "..v..==.....h...f..v..",
-      "TTTTTTTTTTTTTTTTTTTTTT",
-      "RRRRRRRRSSSRRRRRRRRRRR",
-      "RRRRRRRRSSSRRRRRRRRRRR",
-      "RRRRRRRRSSSRRRRRRRRRRR",
-      "TTTTTTTTTTTTTTTTTTTTTT",
-      "..f..h....v.....f..h..",
-      "h....f..hh.....v....f."
+      "....fff.vv..L....ff........fff..",
+      "....fff.v........ff........fff..",
+      "================================",
+      "FFF.................fff.........",
+      "FFF.......hh........fff..hh...vv",
+      "................................",
+      "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrSSSrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrSSSrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrSSSrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrSSSrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrSSSrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrSSSrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+      "FFF.............................",
+      "FFFff.........hh....vv..fff.....",
+      "..fff...................fff.....",
+      "================================",
+      ".........fff..................h.",
+      "......vv.fff.......h............"
     ],
     "current": "E",
     "environment": {
@@ -58,7 +72,16 @@
       "trapDamagePct": 40
     }
   },
-  "areas": {},
+  "areas": {
+    "lang-go": {
+      "tiles": [
+        [
+          8,
+          1
+        ]
+      ]
+    }
+  },
   "turnLimit": 10,
   "startingSupply": 60,
   "startingMorale": 60,
@@ -67,64 +90,64 @@
       "id": "le-hoan",
       "unitId": "le-hoan-p3",
       "at": [
-        3,
-        2
+        1,
+        3
       ]
     },
     {
       "id": "pham-cu-lang",
       "unitId": "pham-cu-lang",
       "at": [
-        4,
-        2
+        3,
+        3
       ]
     },
     {
       "id": "duong-van-nga",
       "unitId": "duong-van-nga",
       "at": [
-        2,
-        2
+        0,
+        4
       ]
     },
     {
       "id": "hong-hien",
       "unitId": "hong-hien",
       "at": [
-        1,
-        2
+        0,
+        3
       ]
     },
     {
       "id": "td-cung-1",
       "unitId": "quan-thap-dao-cung",
       "at": [
-        5,
-        2
+        4,
+        4
       ]
     },
     {
       "id": "td-cung-2",
       "unitId": "quan-thap-dao-cung",
       "at": [
-        5,
-        8
+        4,
+        17
       ]
     },
     {
       "id": "td-bo-1",
       "unitId": "quan-thap-dao-bo",
       "at": [
-        4,
-        8
+        3,
+        16
       ]
     },
     {
       "id": "thuy-1",
       "unitId": "thuy-quan-dai-co-viet",
       "at": [
-        4,
-        4
+        8,
+        9
       ],
       "tag": "thuyen-ta"
     },
@@ -132,8 +155,8 @@
       "id": "thuy-2",
       "unitId": "thuy-quan-dai-co-viet",
       "at": [
-        4,
-        5
+        8,
+        11
       ],
       "tag": "thuyen-ta"
     },
@@ -141,8 +164,8 @@
       "id": "thuy-3",
       "unitId": "thuy-quan-dai-co-viet",
       "at": [
-        4,
-        6
+        9,
+        13
       ],
       "tag": "thuyen-ta"
     },
@@ -150,8 +173,8 @@
       "id": "coc-1",
       "unitId": "coc-song",
       "at": [
-        11,
-        4
+        15,
+        8
       ],
       "moveType": "amphibious",
       "tag": "coc"
@@ -160,8 +183,8 @@
       "id": "coc-2",
       "unitId": "coc-song",
       "at": [
-        11,
-        6
+        15,
+        11
       ],
       "moveType": "amphibious",
       "tag": "coc"
@@ -170,8 +193,8 @@
       "id": "coc-3",
       "unitId": "coc-song",
       "at": [
-        7,
-        5
+        14,
+        13
       ],
       "moveType": "amphibious",
       "tag": "coc"
@@ -182,8 +205,8 @@
       "id": "luu-trung",
       "unitId": "luu-trung",
       "at": [
-        20,
-        5
+        29,
+        10
       ],
       "behavior": "hold",
       "isBoss": true,
@@ -193,8 +216,8 @@
       "id": "lau-1",
       "unitId": "lau-thuyen-tong",
       "at": [
-        17,
-        4
+        24,
+        8
       ],
       "behavior": "charge",
       "tag": "thuyen-tong"
@@ -203,8 +226,8 @@
       "id": "thuy-lau-1-1",
       "unitId": "quan-tong",
       "at": [
-        17,
-        4
+        24,
+        8
       ],
       "behavior": "charge",
       "aboard": "lau-1"
@@ -213,8 +236,8 @@
       "id": "lau-2",
       "unitId": "lau-thuyen-tong",
       "at": [
-        17,
-        6
+        24,
+        13
       ],
       "behavior": "charge",
       "tag": "thuyen-tong"
@@ -223,8 +246,8 @@
       "id": "thuy-lau-2-1",
       "unitId": "quan-tong",
       "at": [
-        17,
-        6
+        24,
+        13
       ],
       "behavior": "charge",
       "aboard": "lau-2"
@@ -233,8 +256,8 @@
       "id": "nhe-1",
       "unitId": "thuyen-nhe-tong",
       "at": [
-        15,
-        5
+        21,
+        10
       ],
       "behavior": "charge",
       "tag": "thuyen-tong"
@@ -243,11 +266,29 @@
       "id": "nhe-2",
       "unitId": "thuyen-nhe-tong",
       "at": [
-        19,
-        4
+        26,
+        11
       ],
       "behavior": "charge",
       "tag": "thuyen-tong"
+    },
+    {
+      "id": "bo-tong-1",
+      "unitId": "quan-tong",
+      "at": [
+        27,
+        3
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "bo-tong-2",
+      "unitId": "cung-tong",
+      "at": [
+        28,
+        18
+      ],
+      "behavior": "charge"
     }
   ],
   "reinforcements": [
@@ -258,8 +299,8 @@
           "id": "nhe-3",
           "unitId": "thuyen-nhe-tong",
           "at": [
-            21,
-            4
+            31,
+            8
           ],
           "behavior": "charge",
           "tag": "thuyen-tong"
@@ -268,8 +309,8 @@
           "id": "lau-3",
           "unitId": "lau-thuyen-tong",
           "at": [
-            21,
-            6
+            31,
+            12
           ],
           "behavior": "charge",
           "tag": "thuyen-tong"
@@ -278,8 +319,8 @@
           "id": "thuy-lau-3-1",
           "unitId": "quan-tong",
           "at": [
-            21,
-            6
+            31,
+            12
           ],
           "behavior": "charge",
           "aboard": "lau-3"
@@ -293,8 +334,8 @@
           "id": "nhe-4",
           "unitId": "thuyen-nhe-tong",
           "at": [
-            21,
-            5
+            31,
+            10
           ],
           "behavior": "charge",
           "tag": "thuyen-tong"
@@ -303,8 +344,8 @@
           "id": "lau-4",
           "unitId": "lau-thuyen-tong",
           "at": [
-            21,
-            4
+            31,
+            9
           ],
           "behavior": "charge",
           "tag": "thuyen-tong"
@@ -313,8 +354,8 @@
           "id": "thuy-lau-4-1",
           "unitId": "quan-tong",
           "at": [
-            21,
-            4
+            31,
+            9
           ],
           "behavior": "charge",
           "aboard": "lau-4"
@@ -323,8 +364,8 @@
           "id": "nhe-5",
           "unitId": "thuyen-nhe-tong",
           "at": [
-            21,
-            6
+            31,
+            13
           ],
           "behavior": "charge",
           "tag": "thuyen-tong"
@@ -332,7 +373,50 @@
       ]
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "id": "lang-go",
+      "trigger": {
+        "reached": "lang-go"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p3-ch04-lang-go"
+        },
+        {
+          "type": "supply",
+          "value": 10
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "dan-go-1",
+              "unitId": "dan-binh",
+              "at": [
+                9,
+                1
+              ],
+              "auto": true,
+              "behavior": "charge"
+            },
+            {
+              "id": "dan-go-2",
+              "unitId": "dan-binh",
+              "at": [
+                9,
+                0
+              ],
+              "auto": true,
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "fire": {
     "damage": 8,
     "winds": [
@@ -348,7 +432,42 @@
       "e"
     ]
   },
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trên bãi bồi",
+      "at": [
+        30,
+        6
+      ],
+      "loot": {
+        "promo": "binh-phu"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương ở làng bờ nam",
+      "at": [
+        7,
+        21
+      ],
+      "loot": {
+        "weapon": "cung-go"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương thợ săn",
+      "at": [
+        25,
+        17
+      ],
+      "supply": 6
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -417,7 +536,8 @@
     "Nước lên ba lượt rồi rút ba lượt. Khi nước rút, lâu thuyền mắc cọc giữa sông.",
     "Ba hàng cọc là công trình của ta: thuyền Tống nhắm vào đó.",
     "Cung thủ dùng \"Hỏa công\" khi thuyền Tống dồn hàng xuôi gió.",
-    "Thuyền lớn của địch chở lính: áp sát thuyền ta là chúng nhảy sang đánh (áp mạn). Thuyền ta chở quân cũng áp mạn được, hạ thuyền thường thì cướp được thuyền."
+    "Thuyền lớn của địch chở lính: áp sát thuyền ta là chúng nhảy sang đánh (áp mạn). Thuyền ta chở quân cũng áp mạn được, hạ thuyền thường thì cướp được thuyền.",
+    "Làng đốn gỗ phía bắc còn trai tráng muốn theo quân và lương để góp."
   ],
   "rewards": {
     "materials": 2
@@ -430,5 +550,29 @@
   "dialogues": {
     "pre": "p3-ch04-pre",
     "post": "p3-ch04-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        12,
+        0
+      ],
+      "name": "Lò rèn đóng cọc",
+      "loot": {
+        "weapon": "giao-sat"
+      }
+    },
+    {
+      "id": "lang-go",
+      "at": [
+        8,
+        1
+      ],
+      "name": "Làng đốn gỗ",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
 }

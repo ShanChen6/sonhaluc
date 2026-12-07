@@ -8,47 +8,81 @@
   "seed": 2301,
   "map": {
     "legend": {
-      ".": "plain",
-      "=": "road",
-      "F": "fort",
-      "h": "hill",
+      "x": "cliff",
+      "B": "ferry",
       "f": "forest",
-      "v": "village",
-      "x": "ferry",
-      "R": "river",
+      "F": "fort",
+      "g": "gate",
+      "h": "hill",
+      "M": "mountain",
+      ".": "plain",
+      "l": "reeds",
+      "r": "river",
+      "=": "road",
       "w": "shallow-water",
-      "r": "reeds"
+      "L": "smithy",
+      "v": "village"
     },
     "rows": [
-      "..h..f.......h....f...",
-      ".FFF.....=========....",
-      ".FFF..h..=...v....=.h.",
-      "..=......=.....f..=...",
-      "..=====..=...h....=..v",
-      "......=====.......=...",
-      "r..x.....r....x.....r.",
-      "wwwwwwwwwwwwwwwwwwwwww",
-      "RRRRRRRRRRRRRRRRRRRRRR",
-      "RRRRRRRRRRRRRRRRRRRRRR",
-      "RRRRRRRRRRRRRRRRRRRRRR",
-      "wwwwwwwwwwwwwwwwwwwwww"
+      "ffffffffffffxxxxxxxfffffffffffff",
+      "............x..f..x..........vv.",
+      ".fff...MM...x..f..x.....MM....v.",
+      ".fff...MM.v.x...h.x.....MM..fff.",
+      ".fff...MMvv.x.....x.....MM..fff.",
+      ".......MM...xxxxxxx.hh..........",
+      "................................",
+      ".FFFFF..==..====================",
+      ".F...F..=...=.........M.........",
+      ".F...========h..ff....M...h.....",
+      ".F...g......=...ff...===========",
+      ".F...F......=........=.....MM...",
+      ".FFFFF....MM==========.....MM...",
+      "..........MM......MM...fff.MM...",
+      "...h..L..fMM..h...MM...fff......",
+      ".........f........MM...fff...h..",
+      "llllwllBlllwlllllllwlllBllwlllll",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww",
+      "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww"
     ]
   },
   "areas": {
     "tay-do": {
       "rect": [
         1,
-        1,
-        3,
-        2
+        7,
+        5,
+        12
       ]
     },
     "giua": {
       "rect": [
-        8,
-        1,
-        15,
-        5
+        13,
+        6,
+        22,
+        13
+      ]
+    },
+    "truong-yen": {
+      "tiles": [
+        [
+          10,
+          3
+        ]
+      ]
+    },
+    "loi-nui": {
+      "tiles": [
+        [
+          12,
+          3
+        ],
+        [
+          12,
+          2
+        ]
       ]
     }
   },
@@ -60,56 +94,56 @@
       "id": "le-hoan",
       "unitId": "le-hoan-p3",
       "at": [
-        2,
-        2
+        3,
+        9
       ]
     },
     {
       "id": "pham-cu-lang",
       "unitId": "pham-cu-lang",
       "at": [
-        3,
-        2
+        4,
+        10
       ]
     },
     {
       "id": "duong-van-nga",
       "unitId": "duong-van-nga",
       "at": [
-        1,
-        2
+        2,
+        10
       ]
     },
     {
       "id": "hong-hien",
       "unitId": "hong-hien",
       "at": [
-        2,
-        1
+        3,
+        8
       ]
     },
     {
       "id": "td-bo-1",
       "unitId": "quan-thap-dao-bo",
       "at": [
-        3,
-        3
+        4,
+        9
       ]
     },
     {
       "id": "td-cung-1",
       "unitId": "quan-thap-dao-cung",
       "at": [
-        1,
-        3
+        2,
+        9
       ]
     },
     {
       "id": "td-ky-1",
       "unitId": "quan-thap-dao-ky",
       "at": [
-        2,
-        4
+        3,
+        11
       ]
     }
   ],
@@ -118,8 +152,8 @@
       "id": "dinh-dien",
       "unitId": "dinh-dien-khoi-binh",
       "at": [
-        11,
-        2
+        17,
+        8
       ],
       "behavior": "guard-area",
       "guardArea": "giua",
@@ -130,8 +164,8 @@
       "id": "nguyen-bac",
       "unitId": "nguyen-bac-khoi-binh",
       "at": [
-        13,
-        4
+        19,
+        11
       ],
       "behavior": "guard-area",
       "guardArea": "giua",
@@ -142,8 +176,8 @@
       "id": "kb-1",
       "unitId": "quan-khoi-binh",
       "at": [
-        9,
-        3
+        13,
+        7
       ],
       "behavior": "charge",
       "tag": "dcv"
@@ -152,8 +186,8 @@
       "id": "kb-2",
       "unitId": "quan-khoi-binh",
       "at": [
-        10,
-        5
+        14,
+        11
       ],
       "behavior": "charge",
       "tag": "dcv"
@@ -162,8 +196,8 @@
       "id": "kb-cung",
       "unitId": "cung-khoi-binh",
       "at": [
-        12,
-        1
+        18,
+        6
       ],
       "behavior": "in-range",
       "tag": "dcv"
@@ -172,10 +206,30 @@
       "id": "kb-3",
       "unitId": "quan-khoi-binh",
       "at": [
-        15,
-        3
+        21,
+        9
       ],
       "behavior": "charge",
+      "tag": "dcv"
+    },
+    {
+      "id": "kb-6",
+      "unitId": "cung-khoi-binh",
+      "at": [
+        24,
+        10
+      ],
+      "behavior": "in-range",
+      "tag": "dcv"
+    },
+    {
+      "id": "kb-7",
+      "unitId": "quan-khoi-binh",
+      "at": [
+        27,
+        6
+      ],
+      "behavior": "in-range",
       "tag": "dcv"
     }
   ],
@@ -187,8 +241,8 @@
           "id": "kb-4",
           "unitId": "quan-khoi-binh",
           "at": [
-            21,
-            2
+            31,
+            7
           ],
           "behavior": "charge",
           "tag": "dcv"
@@ -197,8 +251,8 @@
           "id": "kb-5",
           "unitId": "cung-khoi-binh",
           "at": [
-            21,
-            4
+            31,
+            10
           ],
           "behavior": "charge",
           "tag": "dcv"
@@ -219,9 +273,64 @@
           "text": "Quân hai bên đều là người Đại Cồ Việt. Giết thêm nữa thì lòng người không theo."
         }
       ]
+    },
+    {
+      "id": "truong-yen",
+      "trigger": {
+        "reached": "truong-yen"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "loi-nui",
+          "terrain": "plain"
+        },
+        {
+          "type": "scene",
+          "id": "p3-ch01-truong-yen"
+        }
+      ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong thung đá",
+      "at": [
+        14,
+        1
+      ],
+      "loot": {
+        "promo": "binh-phu"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương bỏ lại",
+      "at": [
+        30,
+        1
+      ],
+      "supply": 6,
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương trên bãi lau",
+      "at": [
+        30,
+        16
+      ],
+      "loot": {
+        "weapon": "giao-ky"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -312,7 +421,8 @@
   "hints": [
     "Nguyễn Bặc và Đinh Điền về 0 HP thì rút ra bờ sông, không chết ở trận này.",
     "Đánh hai tướng, tránh giết lính: quá 4 người thì không thắng được nữa.",
-    "Thắng chương này mở thăng cấp Nhiếp Chính Phó Vương cho Lê Hoàn."
+    "Thắng chương này mở thăng cấp Nhiếp Chính Phó Vương cho Lê Hoàn.",
+    "Xóm nhỏ phía bắc thành có người biết lối vào thung đá sau núi."
   ],
   "rewards": {
     "materials": 2
@@ -326,5 +436,29 @@
   "dialogues": {
     "pre": "p3-ch01-pre",
     "post": "p3-ch01-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        6,
+        14
+      ],
+      "name": "Lò rèn ngoài thành",
+      "loot": {
+        "weapon": "giao-sat"
+      }
+    },
+    {
+      "id": "truong-yen",
+      "at": [
+        10,
+        3
+      ],
+      "name": "Xóm Trường Yên",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
 }

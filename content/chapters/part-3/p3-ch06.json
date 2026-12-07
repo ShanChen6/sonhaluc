@@ -8,53 +8,95 @@
   "seed": 2306,
   "map": {
     "legend": {
+      "x": "cliff",
+      "f": "forest",
+      "F": "fort",
+      "g": "gate",
+      "h": "hill",
+      "M": "mountain",
       ".": "plain",
       "=": "road",
-      "h": "hill",
-      "f": "forest",
-      "M": "mountain"
+      "v": "village"
     },
     "rows": [
-      "MMMMMMMMMMMMMMMMMMMMMM",
-      "Mh..f.MMhh...hhMM..f.M",
-      "M.....MM.......MM.....",
-      "......==.......======.",
-      "=======.........M.....",
-      "M.....MM.......MM.f...",
-      "Mh..f.MMhh...hhMM....M",
-      "MMMMMMMMMMMMMMMMMMMMMM"
+      "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM",
+      "MM.......MMMMMMMMMMMMMMMMhhhhhhM",
+      "MM.....vvMMMMMMMMMMMMMMMMh....hM",
+      "MM......vMMMMMMMMMMMMMMMMhhhhhhM",
+      "MM.......MMMMMfffffffMMMMMMMMMMM",
+      "MMMM=MMMMMMMMMfffffffMMM........",
+      "....=.....MMMMMhhhhhMMMM..ff....",
+      ".ff.=.....xxxxxhxxxxxxxx..ff....",
+      ".ff.=.....xxxxxhxxxxxxxx..FFFFF.",
+      "....=................ff...F...F.",
+      "....=......f..............g...F.",
+      "==========================g...F=",
+      "..........................F...F.",
+      "..........xxxxxxxxxhxxxx..FFFFF.",
+      "......fff.xxxxxxxxxhxxxx.....fff",
+      "......fff.MMMMMhhhhhMMMM.....fff",
+      "..........MMMMfffffffMMM....=fff",
+      "MMMMMMMMMMMMMMfffffffMMMMMMM=MMM",
+      "MMMMMMMMMMMMMMMMMMMMMMMMM...=..M",
+      "MMMMMMMMMMMMMMMMMMMMMMMMM..v...M",
+      "MMMMMMMMMMMMMMMMMMMMMMMMM......M",
+      "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM"
     ]
   },
   "areas": {
     "thung-lung": {
       "rect": [
-        10,
-        2,
-        12,
-        5
+        15,
+        9,
+        18,
+        12
       ]
     },
     "dau-tay": {
       "tiles": [
         [
-          7,
-          3
+          10,
+          9
         ],
         [
-          7,
-          4
+          10,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          12
         ]
       ]
     },
     "dau-dong": {
       "tiles": [
         [
-          15,
-          3
+          23,
+          9
         ],
         [
-          15,
-          4
+          23,
+          10
+        ],
+        [
+          23,
+          11
+        ],
+        [
+          23,
+          12
+        ]
+      ]
+    },
+    "ban-muong": {
+      "tiles": [
+        [
+          8,
+          3
         ]
       ]
     }
@@ -68,15 +110,15 @@
       "unitId": "le-hoan-p3",
       "at": [
         3,
-        3
+        11
       ]
     },
     {
       "id": "pham-cu-lang",
       "unitId": "pham-cu-lang",
       "at": [
-        5,
-        4
+        6,
+        10
       ]
     },
     {
@@ -84,7 +126,7 @@
       "unitId": "duong-van-nga",
       "at": [
         2,
-        4
+        12
       ]
     },
     {
@@ -92,31 +134,31 @@
       "unitId": "hong-hien",
       "at": [
         2,
-        3
+        10
       ]
     },
     {
       "id": "td-bo-1",
       "unitId": "quan-thap-dao-bo",
       "at": [
-        4,
-        4
+        5,
+        11
       ]
     },
     {
       "id": "td-cung-1",
       "unitId": "quan-thap-dao-cung",
       "at": [
-        2,
-        2
+        3,
+        9
       ]
     },
     {
       "id": "td-cung-2",
       "unitId": "quan-thap-dao-cung",
       "at": [
-        3,
-        5
+        4,
+        13
       ]
     },
     {
@@ -124,7 +166,7 @@
       "unitId": "quan-thap-dao-ky",
       "at": [
         1,
-        4
+        11
       ]
     }
   ],
@@ -133,8 +175,8 @@
       "id": "ton-toan-hung",
       "unitId": "ton-toan-hung",
       "at": [
-        13,
-        3
+        16,
+        10
       ],
       "behavior": "charge",
       "isBoss": true,
@@ -144,8 +186,8 @@
       "id": "tong-1",
       "unitId": "quan-tong",
       "at": [
-        10,
-        3
+        12,
+        10
       ],
       "behavior": "charge"
     },
@@ -153,8 +195,8 @@
       "id": "tong-2",
       "unitId": "quan-tong",
       "at": [
-        10,
-        4
+        12,
+        11
       ],
       "behavior": "charge"
     },
@@ -162,8 +204,8 @@
       "id": "tong-3",
       "unitId": "quan-tong",
       "at": [
-        12,
-        2
+        14,
+        9
       ],
       "behavior": "charge"
     },
@@ -171,8 +213,8 @@
       "id": "tong-cung-1",
       "unitId": "cung-tong",
       "at": [
-        14,
-        4
+        18,
+        12
       ],
       "behavior": "in-range"
     },
@@ -180,8 +222,8 @@
       "id": "tong-ky-1",
       "unitId": "ky-tong",
       "at": [
-        15,
-        3
+        20,
+        10
       ],
       "behavior": "charge"
     },
@@ -189,8 +231,8 @@
       "id": "hau-nhan-bao",
       "unitId": "hau-nhan-bao",
       "at": [
-        20,
-        3
+        28,
+        10
       ],
       "behavior": "hold",
       "isBoss": true
@@ -199,8 +241,8 @@
       "id": "than-binh-1",
       "unitId": "quan-tong",
       "at": [
-        19,
-        2
+        27,
+        9
       ],
       "behavior": "hold"
     },
@@ -208,10 +250,37 @@
       "id": "than-binh-2",
       "unitId": "quan-tong",
       "at": [
-        19,
-        4
+        27,
+        12
       ],
       "behavior": "hold"
+    },
+    {
+      "id": "tong-4",
+      "unitId": "quan-tong",
+      "at": [
+        25,
+        6
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "tong-cung-2",
+      "unitId": "cung-tong",
+      "at": [
+        29,
+        3
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "tong-5",
+      "unitId": "quan-tong",
+      "at": [
+        26,
+        19
+      ],
+      "behavior": "in-range"
     }
   ],
   "reinforcements": [],
@@ -254,7 +323,7 @@
         {
           "type": "set-tiles",
           "area": "dau-dong",
-          "terrain": "mountain"
+          "terrain": "cliff"
         },
         {
           "type": "spawn",
@@ -264,8 +333,8 @@
               "id": "phuc-1",
               "unitId": "quan-thap-dao-bo",
               "at": [
-                9,
-                1
+                15,
+                6
               ],
               "auto": true
             },
@@ -273,8 +342,8 @@
               "id": "phuc-2",
               "unitId": "quan-thap-dao-cung",
               "at": [
-                13,
-                1
+                18,
+                6
               ],
               "auto": true
             },
@@ -282,8 +351,8 @@
               "id": "phuc-3",
               "unitId": "quan-thap-dao-bo",
               "at": [
-                9,
-                6
+                15,
+                15
               ],
               "auto": true
             },
@@ -291,8 +360,8 @@
               "id": "phuc-4",
               "unitId": "quan-thap-dao-cung",
               "at": [
-                13,
-                6
+                18,
+                15
               ],
               "auto": true
             }
@@ -311,9 +380,82 @@
           "value": -15
         }
       ]
+    },
+    {
+      "id": "ban-muong",
+      "trigger": {
+        "reached": "ban-muong"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p3-ch06-ban-muong"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "tho-binh-1",
+              "unitId": "dan-binh",
+              "at": [
+                7,
+                3
+              ],
+              "auto": true,
+              "behavior": "charge"
+            },
+            {
+              "id": "tho-binh-2",
+              "unitId": "dan-binh",
+              "at": [
+                7,
+                2
+              ],
+              "auto": true,
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trên đỉnh dốc",
+      "at": [
+        17,
+        4
+      ],
+      "loot": {
+        "promo": "chien-ma-lenh"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Lương Tống giấu ở bản",
+      "at": [
+        28,
+        20
+      ],
+      "supply": 8
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương trên đồi",
+      "at": [
+        27,
+        2
+      ],
+      "loot": {
+        "weapon": "giao-ky"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -376,8 +518,9 @@
   },
   "hints": [
     "Lượt 3 quân ta dựng cờ hàng; Hầu Nhân Bảo tiến vào thung lũng giữa bản đồ.",
-    "Nhân Bảo vào tới thung lũng thì đá lăn chặn đầu ải phía đông và phục binh ra.",
-    "Tôn Toàn Hưng về 0 HP thì rút lui."
+    "Nhân Bảo vào tới thung lũng giữa hẻm thì đá lăn chặn đầu hẻm phía đông và phục binh trên hai sườn đồi xông xuống.",
+    "Tôn Toàn Hưng về 0 HP thì rút lui.",
+    "Bản Mường phía tây bắc có thổ binh sẵn lòng giúp."
   ],
   "rewards": {
     "materials": 2
@@ -390,5 +533,18 @@
   "dialogues": {
     "pre": "p3-ch06-pre",
     "post": "p3-ch06-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "ban-muong",
+      "at": [
+        8,
+        3
+      ],
+      "name": "Bản Mường",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
 }
