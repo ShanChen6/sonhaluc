@@ -779,7 +779,10 @@ function startTurn(setup: BattleSetup, s: BattleState, f: Faction, events: Battl
       if (wave.turn !== s.turn) continue;
       for (const r of wave.units) {
         if (s.units.some((u) => u.id === r.id)) continue;
-        const spot = freeTileNear(setup, s, r);
+        // Lính ngồi sẵn trên thuyền: theo thuyền, thuyền không tới thì thôi.
+        const boat = r.aboard ? s.units.find((u) => u.id === r.aboard && u.hp > 0) : undefined;
+        if (r.aboard && !boat) continue;
+        const spot = boat ? boat.pos : freeTileNear(setup, s, r);
         if (!spot) continue;
         s.units.push({ ...r, pos: spot, acted: false });
         ids.push(r.id);

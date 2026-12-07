@@ -86,3 +86,23 @@ test("áp mạn: người trên thuyền đánh sang thuyền địch kề bên,
   assert.ok(e.hp > 0);
   assert.equal(s.counters["down:ho-tong"], 1);
 });
+
+test("AI địch: thuyền chở lính áp mạn thuyền ta kề bên", async () => {
+  const { nextEnemyCommand } = await import("../../../src/core/ai/ai");
+  const setup = mkSetup(ROWS);
+  let s = createBattle(
+    [
+      mkUnit("ta", "player", [2, 1], { moveType: "boat-light", weaponId: "thuyen-nhe", stats: { hp: 6, def: 0 } }),
+      mkUnit("lau", "enemy", [5, 1], { moveType: "boat-heavy", weaponId: "lau-thuyen", stats: { atk: 0 } }),
+      mkUnit("linh", "enemy", [5, 1], { aboard: "lau", stats: { atk: 20, dex: 40 } }),
+    ],
+    { seed: 3, morale: 50, playerSupply: 20 },
+  );
+  s = applyCommand(setup, s, { type: "end-turn" }).state;
+  const cmd = nextEnemyCommand(setup, s);
+  assert.equal(cmd.type, "act");
+  if (cmd.type === "act") {
+    assert.equal(cmd.unitId, "lau");
+    assert.deepEqual(cmd.action, { kind: "grapple", targetId: "ta" });
+  }
+});

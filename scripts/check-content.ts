@@ -160,7 +160,12 @@ function checkChapter(f: string, c: ChapterDef): void {
     if (p.goalArea && !(p.goalArea in c.areas)) err(`${p.id}: không có vùng ${p.goalArea}`);
     if (p.behavior === "flee" && !p.goalArea) err(`${p.id}: hành vi flee cần goalArea`);
     const def = unitDefs.get(p.unitId);
-    if (def && inBounds(p.at)) {
+    if (p.aboard) {
+      // Lính ngồi sẵn trên thuyền: thuyền phải có trong chương, cùng ô.
+      const boat = all.find((b) => b.id === p.aboard);
+      if (!boat) err(`${p.id}: không có thuyền ${p.aboard}`);
+      else if (boat.at[0] !== p.at[0] || boat.at[1] !== p.at[1]) err(`${p.id}: phải đặt cùng ô với thuyền ${p.aboard}`);
+    } else if (def && inBounds(p.at)) {
       const base = tileAt(p.at);
       const variants = overrides[base] ? [overrides[base].high, overrides[base].low] : [base];
       const mt = p.moveType ?? def.moveType;
@@ -172,6 +177,7 @@ function checkChapter(f: string, c: ChapterDef): void {
     if (!inBounds(p.at)) err(`${p.id}: vị trí ${p.at.join(",")} ra ngoài bản đồ`);
   }
   for (const p of [...c.player, ...c.enemies]) {
+    if (p.aboard) continue;
     const k = p.at.join(",");
     if (occupied.has(k)) err(`${p.id}: ô ${k} đã có quân`);
     occupied.add(k);

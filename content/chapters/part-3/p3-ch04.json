@@ -200,6 +200,16 @@
       "tag": "thuyen-tong"
     },
     {
+      "id": "thuy-lau-1-1",
+      "unitId": "quan-tong",
+      "at": [
+        17,
+        4
+      ],
+      "behavior": "charge",
+      "aboard": "lau-1"
+    },
+    {
       "id": "lau-2",
       "unitId": "lau-thuyen-tong",
       "at": [
@@ -208,6 +218,16 @@
       ],
       "behavior": "charge",
       "tag": "thuyen-tong"
+    },
+    {
+      "id": "thuy-lau-2-1",
+      "unitId": "quan-tong",
+      "at": [
+        17,
+        6
+      ],
+      "behavior": "charge",
+      "aboard": "lau-2"
     },
     {
       "id": "nhe-1",
@@ -253,6 +273,16 @@
           ],
           "behavior": "charge",
           "tag": "thuyen-tong"
+        },
+        {
+          "id": "thuy-lau-3-1",
+          "unitId": "quan-tong",
+          "at": [
+            21,
+            6
+          ],
+          "behavior": "charge",
+          "aboard": "lau-3"
         }
       ]
     },
@@ -278,6 +308,16 @@
           ],
           "behavior": "charge",
           "tag": "thuyen-tong"
+        },
+        {
+          "id": "thuy-lau-4-1",
+          "unitId": "quan-tong",
+          "at": [
+            21,
+            4
+          ],
+          "behavior": "charge",
+          "aboard": "lau-4"
         },
         {
           "id": "nhe-5",
@@ -376,7 +416,8 @@
   "hints": [
     "Nước lên ba lượt rồi rút ba lượt. Khi nước rút, lâu thuyền mắc cọc giữa sông.",
     "Ba hàng cọc là công trình của ta: thuyền Tống nhắm vào đó.",
-    "Cung thủ dùng \"Hỏa công\" khi thuyền Tống dồn hàng xuôi gió."
+    "Cung thủ dùng \"Hỏa công\" khi thuyền Tống dồn hàng xuôi gió.",
+    "Thuyền lớn của địch chở lính: áp sát thuyền ta là chúng nhảy sang đánh (áp mạn). Thuyền ta chở quân cũng áp mạn được, hạ thuyền thường thì cướp được thuyền."
   ],
   "rewards": {
     "materials": 2

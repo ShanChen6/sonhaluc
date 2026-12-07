@@ -326,6 +326,7 @@ function instantiate(p: Placement, faction: "player" | "enemy", areas: Record<st
     ...(p.onZeroHp ? { onZeroHp: p.onZeroHp } : practice && !def.structure ? { onZeroHp: "retreat" as const } : {}),
     ...(p.goalArea ? { goalArea: areas[p.goalArea] } : {}),
     ...(p.tag ? { tag: p.tag } : {}),
+    ...(p.aboard ? { aboard: p.aboard } : {}),
   };
 }
 

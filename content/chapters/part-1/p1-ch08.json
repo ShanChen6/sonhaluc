@@ -188,6 +188,16 @@
       "tag": "ho-tong"
     },
     {
+      "id": "thuy-lau-1-1",
+      "unitId": "linh-tuan-nam-han",
+      "at": [
+        30,
+        10
+      ],
+      "behavior": "charge",
+      "aboard": "lau-1"
+    },
+    {
       "id": "lau-2",
       "unitId": "lau-thuyen-nam-han",
       "at": [
@@ -198,6 +208,16 @@
       "tag": "ho-tong"
     },
     {
+      "id": "thuy-lau-2-1",
+      "unitId": "linh-tuan-nam-han",
+      "at": [
+        30,
+        14
+      ],
+      "behavior": "charge",
+      "aboard": "lau-2"
+    },
+    {
       "id": "lau-3",
       "unitId": "lau-thuyen-nam-han",
       "at": [
@@ -206,6 +226,16 @@
       ],
       "behavior": "charge",
       "tag": "ho-tong"
+    },
+    {
+      "id": "thuy-lau-3-1",
+      "unitId": "linh-tuan-nam-han",
+      "at": [
+        32,
+        17
+      ],
+      "behavior": "charge",
+      "aboard": "lau-3"
     },
     {
       "id": "nhe-1",
@@ -226,6 +256,26 @@
       ],
       "behavior": "charge",
       "tag": "ho-tong"
+    },
+    {
+      "id": "thuy-tai-1-1",
+      "unitId": "linh-tuan-nam-han",
+      "at": [
+        35,
+        10
+      ],
+      "behavior": "charge",
+      "aboard": "tai-1"
+    },
+    {
+      "id": "thuy-tai-1-2",
+      "unitId": "linh-tuan-nam-han",
+      "at": [
+        35,
+        10
+      ],
+      "behavior": "charge",
+      "aboard": "tai-1"
     }
   ],
   "reinforcements": [
@@ -241,6 +291,16 @@
           ],
           "behavior": "charge",
           "tag": "ho-tong"
+        },
+        {
+          "id": "thuy-lau-4-1",
+          "unitId": "linh-tuan-nam-han",
+          "at": [
+            38,
+            14
+          ],
+          "behavior": "charge",
+          "aboard": "lau-4"
         },
         {
           "id": "nhe-2",
@@ -276,6 +336,26 @@
           ],
           "behavior": "charge",
           "tag": "ho-tong"
+        },
+        {
+          "id": "thuy-tai-2-1",
+          "unitId": "linh-tuan-nam-han",
+          "at": [
+            39,
+            11
+          ],
+          "behavior": "charge",
+          "aboard": "tai-2"
+        },
+        {
+          "id": "thuy-tai-2-2",
+          "unitId": "linh-tuan-nam-han",
+          "at": [
+            39,
+            11
+          ],
+          "behavior": "charge",
+          "aboard": "tai-2"
         },
         {
           "id": "nhe-4",
@@ -363,7 +443,8 @@
     "Lượt 1–4 triều lên: cọc chìm, hãy nhử thuyền địch vào bãi cọc. Lượt 5–8 triều rút: cọc nhô lên khóa chân thuyền lớn.",
     "Thuyền nhẹ bị lâu thuyền khắc chế: đừng đánh tay đôi khi nước còn lên.",
     "Thắng chương này mở thăng cấp Ngô Vương cho Ngô Quyền.",
-    "Trên núi bờ nam có chòi canh nhìn ra cửa biển: lên được đó thì quân ta thêm vững dạ."
+    "Trên núi bờ nam có chòi canh nhìn ra cửa biển: lên được đó thì quân ta thêm vững dạ.",
+    "Thuyền lớn của địch chở lính: áp sát thuyền ta là chúng nhảy sang đánh (áp mạn). Thuyền ta chở quân cũng áp mạn được, hạ thuyền thường thì cướp được thuyền."
   ],
   "rewards": {
     "materials": 2,

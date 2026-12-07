@@ -178,6 +178,16 @@
       "tag": "thuyen-tong"
     },
     {
+      "id": "thuy-lau-1-1",
+      "unitId": "quan-tong",
+      "at": [
+        16,
+        4
+      ],
+      "behavior": "charge",
+      "aboard": "lau-1"
+    },
+    {
       "id": "lau-2",
       "unitId": "lau-thuyen-tong",
       "at": [
@@ -186,6 +196,16 @@
       ],
       "behavior": "charge",
       "tag": "thuyen-tong"
+    },
+    {
+      "id": "thuy-lau-2-1",
+      "unitId": "quan-tong",
+      "at": [
+        16,
+        6
+      ],
+      "behavior": "charge",
+      "aboard": "lau-2"
     },
     {
       "id": "nhe-1",
@@ -374,7 +394,8 @@
   "hints": [
     "Nước lên ba lượt rồi rút ba lượt (rút từ lượt 4). Khi nước rút, lâu thuyền mắc cọc và bãi bồi thành đất.",
     "Thuyền nhẹ của ta yếu hơn lâu thuyền: nhử chúng vào bãi cọc giữa sông.",
-    "Lượt 7 Trần Khâm Tộ rút khỏi Tây Kết ở bờ bắc. Quách Quân Biện và Triệu Phụng Huân về 0 HP thì bị bắt."
+    "Lượt 7 Trần Khâm Tộ rút khỏi Tây Kết ở bờ bắc. Quách Quân Biện và Triệu Phụng Huân về 0 HP thì bị bắt.",
+    "Thuyền lớn của địch chở lính: áp sát thuyền ta là chúng nhảy sang đánh (áp mạn). Thuyền ta chở quân cũng áp mạn được, hạ thuyền thường thì cướp được thuyền."
   ],
   "rewards": {
     "materials": 2,

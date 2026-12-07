@@ -194,6 +194,16 @@
       "behavior": "charge"
     },
     {
+      "id": "thuy-lt-1-1",
+      "unitId": "linh-nguyen",
+      "at": [
+        4,
+        3
+      ],
+      "behavior": "charge",
+      "aboard": "lt-1"
+    },
+    {
       "id": "lt-2",
       "unitId": "lau-thuyen-nguyen",
       "at": [
@@ -201,6 +211,16 @@
         6
       ],
       "behavior": "charge"
+    },
+    {
+      "id": "thuy-lt-2-1",
+      "unitId": "linh-nguyen",
+      "at": [
+        4,
+        6
+      ],
+      "behavior": "charge",
+      "aboard": "lt-2"
     },
     {
       "id": "lt-3",
@@ -212,6 +232,16 @@
       "behavior": "charge"
     },
     {
+      "id": "thuy-lt-3-1",
+      "unitId": "linh-nguyen",
+      "at": [
+        1,
+        3
+      ],
+      "behavior": "charge",
+      "aboard": "lt-3"
+    },
+    {
       "id": "lt-4",
       "unitId": "lau-thuyen-nguyen",
       "at": [
@@ -219,6 +249,16 @@
         6
       ],
       "behavior": "charge"
+    },
+    {
+      "id": "thuy-lt-4-1",
+      "unitId": "linh-nguyen",
+      "at": [
+        1,
+        6
+      ],
+      "behavior": "charge",
+      "aboard": "lt-4"
     },
     {
       "id": "tn-1",
@@ -289,6 +329,16 @@
           "behavior": "charge"
         },
         {
+          "id": "thuy-lt-5-1",
+          "unitId": "linh-nguyen",
+          "at": [
+            0,
+            4
+          ],
+          "behavior": "charge",
+          "aboard": "lt-5"
+        },
+        {
           "id": "lt-6",
           "unitId": "lau-thuyen-nguyen",
           "at": [
@@ -296,6 +346,16 @@
             5
           ],
           "behavior": "charge"
+        },
+        {
+          "id": "thuy-lt-6-1",
+          "unitId": "linh-nguyen",
+          "at": [
+            0,
+            5
+          ],
+          "behavior": "charge",
+          "aboard": "lt-6"
         }
       ]
     }
@@ -438,7 +498,8 @@
   },
   "hints": [
     "Lượt 1–4 triều lên, cọc ngập. Lượt 5–8 triều rút: cọc lộ ra, thuyền lớn đứng trên bãi cọc mất máu và mắc lại; bãi bồi hai bên thành bãi lầy.",
-    "Ô Mã Nhi và Phàn Tiếp về 0 HP thì bị bắt sống. Thuyền cung ta dùng Hỏa công."
+    "Ô Mã Nhi và Phàn Tiếp về 0 HP thì bị bắt sống. Thuyền cung ta dùng Hỏa công.",
+    "Thuyền lớn của địch chở lính: áp sát thuyền ta là chúng nhảy sang đánh (áp mạn). Thuyền ta chở quân cũng áp mạn được, hạ thuyền thường thì cướp được thuyền."
   ],
   "rewards": {
     "materials": 3

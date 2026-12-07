@@ -99,6 +99,8 @@ const placement = z
     tag: z.string().regex(/^[a-z0-9-]+$/).optional(),
     /** NPC tự hành (chỉ phe ta): máy đi sau lượt người chơi, theo `behavior`. */
     auto: z.boolean().optional(),
+    /** Ngồi sẵn trên thuyền (id đặt quân của thuyền, `at` trùng ô thuyền): lính thủy để áp mạn. */
+    aboard: z.string().optional(),
   })
   .strict();
 

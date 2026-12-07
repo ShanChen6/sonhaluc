@@ -255,4 +255,4 @@ Số trong `constants.json` → `naval` (số tạm).
 - **Đục thuyền** (`action: sabotage`): người đứng dưới nước kề thuyền địch gây `sabotageDamage` sát thương cố định, không bị đánh trả. Đếm `sabotage:<id>`.
 - **Thuyền chìm:** người trên thuyền rơi xuống nước ngay chỗ thuyền (hoặc ô kề). Ai không đứng được dưới nước thì tạm bơi như lội nước (`swimming` giữ cách đi cũ) tới khi bước lên ô không phải nước.
 - **Hình ảnh:** thuyền vẽ thân nhọn mũi, quay theo bước đi cuối (`facing`); lâu thuyền to và có lầu, thuyền vận tải có hòm, hỏa thuyền có lửa. Ô nước có mũi tên trắng chỉ hướng dòng chảy lúc này. Đồng hồ con nước ở cột bên.
-- AI địch chưa dùng áp mạn và đục thuyền.
+- **AI địch** áp mạn khi thuyền có lính (chấm điểm như đánh thường, thưởng thêm vì cướp được thuyền) và đục thuyền khi có người dưới nước. Lính thủy đặt sẵn trên thuyền bằng trường `aboard` của đặt quân (cùng ô với thuyền, kể cả trong đợt viện binh). Đã thêm lính thủy cho thuyền lớn ở p1-ch08, p3-ch04, p3-ch07, p6-ch14.

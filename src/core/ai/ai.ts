@@ -6,7 +6,7 @@ import { forecast, strikeStats, triangleSign, type CombatContext } from "../comb
 import { posKey, terrainAt, unKey, type Pos } from "../grid/grid";
 import { attackTiles, distanceField, inRange, reachable } from "../grid/pathfinding";
 import { createRng } from "../rng";
-import { alive, boardOf, combatContext, hiddenFrom, type BattleSetup, type BattleState, type Command } from "../turn/battle";
+import { alive, boardOf, combatContext, grappler, grappleTargets, hiddenFrom, sabotageTargets, type BattleSetup, type BattleState, type Command } from "../turn/battle";
 import { isShielded } from "../skills/skills";
 import type { UnitState } from "../types";
 
@@ -15,6 +15,8 @@ interface Candidate {
   targetId?: string;
   score: number;
   canKill: boolean;
+  /** Thuyền áp mạn mục tiêu, hoặc người dưới nước đục thuyền mục tiêu (thay cho đánh thường). */
+  kind?: "grapple" | "sabotage";
 }
 
 /** Xác suất hạ mục tiêu (bỏ qua chí mạng): đủ máu sau 1 hay 2 đòn trúng. */
@@ -98,6 +100,24 @@ function candidatesFor(setup: BattleSetup, s: BattleState, me: UnitState, threat
         w.damage * expDmg + w.kill * pKill + w.priority * priorityOf(setup, me, t) - riskW * (risk + counter) + w.terrain * terrain;
       out.push({ to, targetId: t.id, score, canKill: pKill > 0 });
     }
+    // Thủy chiến: thuyền chở lính áp mạn thuyền đối phương (hạ được thì cướp luôn thuyền).
+    const fighter = grappler(s, me);
+    if (fighter)
+      for (const t of grappleTargets(setup, s, me, to)) {
+        if (isShielded(s.units, t)) continue;
+        const fc = forecast(ctx, fighter, to, t);
+        if (!fc.attacker.canStrike) continue;
+        const a = fc.attacker;
+        const expDmg = (Math.min(t.hp, a.damage * a.strikes) * a.hit) / 100;
+        const pKill = killChance(a.damage, a.hit, a.strikes, t.hp);
+        const counter = fc.defender.strikes > 0 && pKill < 1 ? (Math.min(fighter.hp, fc.defender.damage * fc.defender.strikes) * fc.defender.hit) / 100 : 0;
+        const score = w.damage * expDmg + w.kill * pKill * 1.5 + w.priority * priorityOf(setup, me, t) - riskW * (risk + counter) + w.terrain * terrain;
+        out.push({ to, targetId: t.id, score, canKill: pKill > 0, kind: "grapple" });
+      }
+    for (const t of sabotageTargets(setup, s, me, to)) {
+      const dmg = Math.min(t.hp, setup.set.rules.naval?.sabotageDamage ?? 6);
+      out.push({ to, targetId: t.id, score: w.damage * dmg + (dmg >= t.hp ? w.kill : 0) - riskW * risk, canKill: dmg >= t.hp, kind: "sabotage" });
+    }
   }
   if (out.length > 0) return out;
 
@@ -150,7 +170,8 @@ function nextAiCommand(setup: BattleSetup, s: BattleState, side: "enemy" | "ally
   }
 
   const { me, c } = chosen!;
-  return { type: "act", unitId: me.id, to: c.to, action: c.targetId ? { kind: "attack", targetId: c.targetId } : { kind: "wait" } };
+  const action = !c.targetId ? ({ kind: "wait" } as const) : c.kind ? { kind: c.kind, targetId: c.targetId } : { kind: "attack" as const, targetId: c.targetId };
+  return { type: "act", unitId: me.id, to: c.to, action };
 }
 
 export function nextEnemyCommand(setup: BattleSetup, s: BattleState): Command {
