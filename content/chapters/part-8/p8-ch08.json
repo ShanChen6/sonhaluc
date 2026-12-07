@@ -8,45 +8,56 @@
   "seed": 8107,
   "map": {
     "legend": {
-      ".": "plain",
-      "f": "forest",
-      "h": "hill",
       "W": "citadel-wall",
-      "G": "gate",
+      "f": "forest",
+      "g": "gate",
+      "h": "hill",
       "P": "palace",
-      "R": "river",
+      ".": "plain",
+      "r": "river",
+      "=": "road",
+      "L": "smithy",
       "v": "village"
     },
     "rows": [
-      "f....h......f....RRR..",
-      ".f.........h.....RRR.v",
-      "....f............RRR..",
-      ".....WWWGWWWW....RRR..",
-      ".....W......W....RRRvv",
-      "..f..W..PP..W....RRRvv",
-      ".....G..PP..G....RRR..",
-      ".....W......W....RRR..",
-      "..h..W......W..f.RRR..",
-      ".....WWWGWWWW....RRR.f",
-      "..f.........f....RRR..",
-      ".f.....h.........RRR..",
-      "f...f.....f......RRR.."
+      "ff.....................L.rrr....",
+      "ff....................vv.rrr.v..",
+      ".........................rrr....",
+      "....hh..............ff...rrr....",
+      "....................ff...rrr....",
+      ".......WWWWWgWWWWWW......rrr....",
+      ".......W....=.....W......rrr....",
+      ".......W.v..=...v.W......rrr....",
+      ".ff....W....=.....W......rrr.vv.",
+      ".ff....W...P=PP...W......rrr.vv.",
+      ".......g==========g...h..rrr....",
+      ".......W...P=PP...W......rrr....",
+      "...h...W....=.....W......rrr....",
+      ".......W.v..=...v.W......rrr....",
+      ".......W....=.....W......rrr....",
+      ".......WWWWWgWWWWWW......rrr.fff",
+      "....................ff...rrr.fff",
+      "...ff...............ff...rrr.fff",
+      "...ff....................rrr....",
+      ".........h....fff........rrr....",
+      "..............fff........rrr....",
+      ".........................rrr...."
     ]
   },
   "areas": {
     "bo-de": {
       "rect": [
-        20,
-        4,
-        21,
-        5
+        29,
+        8,
+        30,
+        9
       ]
     },
     "bien-bac": {
       "rect": [
         0,
         0,
-        16,
+        24,
         0
       ]
     },
@@ -55,23 +66,43 @@
         0,
         0,
         0,
-        12
+        21
       ]
     },
     "bien-nam": {
       "rect": [
         0,
-        12,
-        16,
-        12
+        21,
+        24,
+        21
       ]
     },
     "thanh": {
       "rect": [
+        8,
         6,
-        4,
-        11,
-        8
+        17,
+        14
+      ]
+    },
+    "xom-tho": {
+      "tiles": [
+        [
+          22,
+          1
+        ],
+        [
+          23,
+          1
+        ]
+      ]
+    },
+    "cong-bac": {
+      "tiles": [
+        [
+          12,
+          5
+        ]
       ]
     }
   },
@@ -83,112 +114,112 @@
       "id": "le-loi",
       "unitId": "le-loi",
       "at": [
-        8,
-        11
+        12,
+        18
       ]
     },
     {
       "id": "dinh-le",
       "unitId": "dinh-le",
       "at": [
-        8,
-        10
+        12,
+        17
       ]
     },
     {
       "id": "nq-1",
       "unitId": "nghia-quan-lam-son",
       "at": [
-        7,
-        10
+        11,
+        17
       ]
     },
     {
       "id": "cung-1",
       "unitId": "cung-thu-lam-son",
       "at": [
-        9,
-        11
+        13,
+        18
       ]
     },
     {
       "id": "ly-trien",
       "unitId": "ly-trien",
       "at": [
-        8,
-        1
+        12,
+        3
       ]
     },
     {
       "id": "nq-2",
       "unitId": "nghia-quan-lam-son",
       "at": [
-        7,
-        2
+        11,
+        3
       ]
     },
     {
       "id": "cung-2",
       "unitId": "cung-thu-lam-son",
       "at": [
-        9,
-        1
+        13,
+        2
       ]
     },
     {
       "id": "nguyen-xi",
       "unitId": "nguyen-xi",
       "at": [
-        3,
-        6
+        4,
+        10
       ]
     },
     {
       "id": "td-1",
       "unitId": "thiet-dot-lam-son",
       "at": [
-        3,
-        5
+        4,
+        9
       ]
     },
     {
       "id": "nq-3",
       "unitId": "nghia-quan-lam-son",
       "at": [
-        3,
-        7
+        4,
+        11
       ]
     },
     {
       "id": "tran-nguyen-han",
       "unitId": "tran-nguyen-han",
       "at": [
-        14,
-        6
+        21,
+        10
       ]
     },
     {
       "id": "tq-1",
       "unitId": "thuy-quan-lam-son",
       "at": [
-        18,
-        3
+        26,
+        4
       ]
     },
     {
       "id": "tq-2",
       "unitId": "thuy-quan-lam-son",
       "at": [
-        18,
-        9
+        26,
+        16
       ]
     },
     {
       "id": "nguyen-trai",
       "unitId": "nguyen-trai",
       "at": [
-        21,
-        4
+        30,
+        8
       ]
     }
   ],
@@ -197,8 +228,8 @@
       "id": "vuong-thong-dq",
       "unitId": "vuong-thong",
       "at": [
-        8,
-        5
+        12,
+        9
       ],
       "behavior": "hold",
       "isBoss": true,
@@ -208,8 +239,8 @@
       "id": "dq-1",
       "unitId": "linh-minh",
       "at": [
-        8,
-        4
+        12,
+        7
       ],
       "behavior": "hold",
       "tag": "minh"
@@ -218,8 +249,8 @@
       "id": "dq-2",
       "unitId": "linh-minh",
       "at": [
-        8,
-        8
+        12,
+        13
       ],
       "behavior": "hold",
       "tag": "minh"
@@ -228,8 +259,8 @@
       "id": "dq-3",
       "unitId": "linh-minh",
       "at": [
-        6,
-        6
+        9,
+        10
       ],
       "behavior": "hold",
       "tag": "minh"
@@ -238,8 +269,8 @@
       "id": "dq-4",
       "unitId": "linh-minh",
       "at": [
-        11,
-        6
+        16,
+        10
       ],
       "behavior": "hold",
       "tag": "minh"
@@ -248,8 +279,8 @@
       "id": "dq-5",
       "unitId": "no-minh",
       "at": [
-        7,
-        5
+        11,
+        8
       ],
       "behavior": "hold",
       "tag": "minh"
@@ -258,8 +289,8 @@
       "id": "dq-6",
       "unitId": "no-minh",
       "at": [
-        10,
-        7
+        14,
+        12
       ],
       "behavior": "hold",
       "tag": "minh"
@@ -268,8 +299,8 @@
       "id": "dq-7",
       "unitId": "sung-minh",
       "at": [
-        9,
-        5
+        13,
+        8
       ],
       "behavior": "hold",
       "tag": "minh"
@@ -278,8 +309,8 @@
       "id": "dq-8",
       "unitId": "ky-minh",
       "at": [
-        9,
-        6
+        13,
+        10
       ],
       "behavior": "hold",
       "tag": "minh"
@@ -293,8 +324,8 @@
           "id": "su-1",
           "unitId": "gian-diep-minh",
           "at": [
-            7,
-            4
+            11,
+            6
           ],
           "behavior": "flee",
           "goalArea": "bien-bac",
@@ -304,8 +335,8 @@
           "id": "su-2",
           "unitId": "gian-diep-minh",
           "at": [
-            6,
-            7
+            8,
+            9
           ],
           "behavior": "flee",
           "goalArea": "bien-tay",
@@ -320,8 +351,8 @@
           "id": "su-3",
           "unitId": "gian-diep-minh",
           "at": [
-            9,
-            8
+            11,
+            14
           ],
           "behavior": "flee",
           "goalArea": "bien-nam",
@@ -331,8 +362,8 @@
           "id": "su-4",
           "unitId": "gian-diep-minh",
           "at": [
-            11,
-            4
+            14,
+            6
           ],
           "behavior": "flee",
           "goalArea": "bien-bac",
@@ -347,8 +378,8 @@
           "id": "su-5",
           "unitId": "gian-diep-minh",
           "at": [
-            10,
-            4
+            8,
+            11
           ],
           "behavior": "flee",
           "goalArea": "bien-tay",
@@ -358,8 +389,8 @@
           "id": "su-6",
           "unitId": "gian-diep-minh",
           "at": [
-            7,
-            8
+            14,
+            14
           ],
           "behavior": "flee",
           "goalArea": "bien-nam",
@@ -426,9 +457,63 @@
           "id": "p8-ch08-cao-dong"
         }
       ]
+    },
+    {
+      "id": "xom-tho",
+      "trigger": {
+        "reached": "xom-tho"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p8-ch08-xom-tho"
+        },
+        {
+          "type": "set-tiles",
+          "area": "cong-bac",
+          "terrain": "gate-closed"
+        }
+      ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương ở xóm thợ",
+      "at": [
+        23,
+        1
+      ],
+      "loot": {
+        "promo": "thien-menh-an"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trong rừng",
+      "at": [
+        0,
+        0
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương bờ đông",
+      "at": [
+        31,
+        15
+      ],
+      "loot": {
+        "weapon": "cung-go"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -507,7 +592,8 @@
   },
   "hints": [
     "Lượt 2, 4, 6 có sứ giả trong thành lẻn ra bằng bốn cửa, chạy về mép bắc, tây hoặc nam. Chặn ở cửa là chắc nhất.",
-    "Lượt 3 và lượt 6 quân trong thành xông ra. Nguyễn Trãi ở lầu Bồ Đề bên kia sông: để ông ở đó cho trọn nhiệm vụ nhân vật."
+    "Lượt 3 và lượt 6 quân trong thành xông ra. Nguyễn Trãi ở lầu Bồ Đề bên kia sông: để ông ở đó cho trọn nhiệm vụ nhân vật.",
+    "Xóm thợ phía đông bắc có thợ mộc: tới đó họ đóng chặn cửa bắc thành bằng gỗ."
   ],
   "rewards": {
     "materials": 3
@@ -525,5 +611,29 @@
   "dialogues": {
     "pre": "p8-ch08-pre",
     "post": "p8-ch08-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        23,
+        0
+      ],
+      "name": "Lò rèn xóm thợ",
+      "loot": {
+        "weapon": "giao-sat"
+      }
+    },
+    {
+      "id": "lang-bd",
+      "at": [
+        29,
+        1
+      ],
+      "name": "Xóm bờ đông",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
 }

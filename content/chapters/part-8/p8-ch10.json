@@ -8,52 +8,104 @@
   "seed": 8109,
   "map": {
     "legend": {
-      ".": "plain",
-      "M": "mountain",
-      "h": "hill",
-      "H": "hill",
+      "c": "cave",
       "f": "forest",
+      "h": "hill",
+      "M": "mountain",
+      ".": "plain",
+      "=": "road",
+      "L": "smithy",
       "s": "swamp",
-      "=": "road"
+      "v": "village"
     },
     "rows": [
-      "MMMM..==..MMMMMMMMMMMM",
-      "MMMh..==...hMMMMMMMMMM",
-      "MMhh...==...hhMMMMMMMM",
-      "MMf.....==....fhMMMMMM",
-      "Mff......==.....ffMMMM",
-      "Mf.ssss...==.ssss.fMMM",
-      "Mf.sssss...==sssss.fMM",
-      "Mff.ssss....==ssss.ffM",
-      "MMf..........==....fMM",
-      "MMhh....hh....==..hhMM",
-      "MMMh...hHHh....==.hMMM",
-      "MMMMf..hHHh.....==fMMM"
+      "MMMMMMMM..==...........MMMMMMMMM",
+      "MMMMMMMM...=...........MMMMMMMMM",
+      "MMMMMMM....==...........MMMMMMMM",
+      "MMMMMMM.....=...........MMMMMMMM",
+      "MMMMMM......==...........MMMMMMM",
+      "MMMMMMff.....=.........ffMMMMMMM",
+      "MMMMMff......==.........ffMMMMMM",
+      "MMMMMff.......=.........ffMMMMMM",
+      "MMMMff........==.........ffMMMMM",
+      "MMMMff...sss...=.........ffMMMMM",
+      "MMMff...sss....==.........ffMMMM",
+      "M...............=.ss......ffMMMM",
+      "M.vv............==.sss....ffMMMM",
+      "Mc...........s...=........ffMMMM",
+      "MMMff.........s..==.......ffMMMM",
+      "MMMff.............=.......f....M",
+      "MMMff.............==......f.vL.M",
+      "MMMff..............=......f....M",
+      "MMMff......hhh.....==.....ffMMMM",
+      "MMM........hhh......=.......MMMM",
+      "MMM........hhh......=.......MMMM",
+      "MMM.................=.......MMMM"
     ]
   },
   "areas": {
     "chi-lang": {
       "rect": [
-        2,
-        8,
-        19,
-        11
+        0,
+        11,
+        31,
+        21
       ]
     },
     "ma-yen": {
       "rect": [
-        8,
-        10,
-        9,
-        11
+        12,
+        19,
+        13,
+        20
       ]
     },
     "pha-luy": {
       "rect": [
-        4,
+        7,
         0,
-        9,
+        13,
         1
+      ]
+    },
+    "lang-ai": {
+      "tiles": [
+        [
+          2,
+          12
+        ],
+        [
+          3,
+          12
+        ]
+      ]
+    },
+    "doc-cay": {
+      "tiles": [
+        [
+          10,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          12,
+          2
+        ],
+        [
+          11,
+          3
+        ],
+        [
+          12,
+          3
+        ]
       ]
     }
   },
@@ -65,7 +117,7 @@
       "id": "le-luu",
       "unitId": "le-luu",
       "at": [
-        8,
+        11,
         4
       ]
     },
@@ -73,7 +125,7 @@
       "id": "lq-1",
       "unitId": "nghia-quan-lam-son",
       "at": [
-        9,
+        12,
         5
       ]
     },
@@ -81,72 +133,72 @@
       "id": "le-sat",
       "unitId": "le-sat",
       "at": [
-        3,
-        4
+        4,
+        13
       ]
     },
     {
       "id": "cung-1",
       "unitId": "cung-thu-lam-son",
       "at": [
-        2,
-        5
+        4,
+        14
       ]
     },
     {
       "id": "voi-1",
       "unitId": "voi-lam-son",
       "at": [
-        2,
-        6
+        5,
+        15
       ]
     },
     {
       "id": "nq-1",
       "unitId": "nghia-quan-lam-son",
       "at": [
-        3,
-        8
+        5,
+        12
       ]
     },
     {
       "id": "le-nhan-chu",
       "unitId": "le-nhan-chu",
       "at": [
-        18,
-        6
+        26,
+        13
       ]
     },
     {
       "id": "cung-2",
       "unitId": "cung-thu-lam-son",
       "at": [
-        19,
-        7
+        26,
+        14
       ]
     },
     {
       "id": "voi-2",
       "unitId": "voi-lam-son",
       "at": [
-        17,
-        4
+        25,
+        15
       ]
     },
     {
       "id": "td-1",
       "unitId": "thiet-dot-lam-son",
       "at": [
-        19,
-        8
+        26,
+        12
       ]
     },
     {
       "id": "hoa-1",
       "unitId": "hoa-thu-lam-son",
       "at": [
-        9,
-        10
+        12,
+        18
       ]
     }
   ],
@@ -155,7 +207,7 @@
       "id": "lieu-thang",
       "unitId": "lieu-thang",
       "at": [
-        6,
+        10,
         0
       ],
       "behavior": "hold",
@@ -166,7 +218,7 @@
       "id": "cl-1",
       "unitId": "ky-minh",
       "at": [
-        5,
+        9,
         0
       ],
       "behavior": "hold",
@@ -176,7 +228,7 @@
       "id": "cl-2",
       "unitId": "ky-minh",
       "at": [
-        7,
+        11,
         0
       ],
       "behavior": "hold",
@@ -186,7 +238,7 @@
       "id": "cl-3",
       "unitId": "ky-minh",
       "at": [
-        6,
+        10,
         1
       ],
       "behavior": "hold",
@@ -201,7 +253,7 @@
           "id": "cl-4",
           "unitId": "linh-minh",
           "at": [
-            6,
+            10,
             0
           ],
           "behavior": "charge",
@@ -211,7 +263,7 @@
           "id": "cl-5",
           "unitId": "linh-minh",
           "at": [
-            7,
+            11,
             0
           ],
           "behavior": "charge",
@@ -221,8 +273,8 @@
           "id": "cl-6",
           "unitId": "no-minh",
           "at": [
-            5,
-            1
+            9,
+            0
           ],
           "behavior": "in-range",
           "tag": "minh"
@@ -236,7 +288,7 @@
           "id": "luong-minh",
           "unitId": "tuong-minh",
           "at": [
-            6,
+            10,
             0
           ],
           "behavior": "charge",
@@ -246,7 +298,7 @@
           "id": "cl-7",
           "unitId": "linh-minh",
           "at": [
-            7,
+            11,
             0
           ],
           "behavior": "charge",
@@ -256,8 +308,8 @@
           "id": "cl-8",
           "unitId": "sung-minh",
           "at": [
-            4,
-            1
+            9,
+            0
           ],
           "behavior": "in-range",
           "tag": "minh"
@@ -271,7 +323,7 @@
           "id": "cl-9",
           "unitId": "linh-minh",
           "at": [
-            6,
+            10,
             0
           ],
           "behavior": "charge",
@@ -281,7 +333,7 @@
           "id": "cl-10",
           "unitId": "linh-minh",
           "at": [
-            7,
+            11,
             0
           ],
           "behavior": "charge",
@@ -291,8 +343,8 @@
           "id": "cl-11",
           "unitId": "ky-minh",
           "at": [
-            6,
-            1
+            9,
+            0
           ],
           "behavior": "charge",
           "tag": "minh"
@@ -358,9 +410,67 @@
           "value": -20
         }
       ]
+    },
+    {
+      "id": "lang-ai",
+      "trigger": {
+        "reached": "lang-ai"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p8-ch10-lang-ai"
+        },
+        {
+          "type": "set-tiles",
+          "area": "doc-cay",
+          "terrain": "forest"
+        },
+        {
+          "type": "supply",
+          "value": 6
+        }
+      ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong hang",
+      "at": [
+        1,
+        13
+      ],
+      "loot": {
+        "promo": "thien-menh-an"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trên Mã Yên",
+      "at": [
+        11,
+        18
+      ],
+      "loot": {
+        "weapon": "dai-dao"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương xóm đông",
+      "at": [
+        28,
+        16
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -435,7 +545,8 @@
   },
   "hints": [
     "Lê Lựu ở gần Pha Lũy phía bắc: lui dọc đường về nam, kéo kỵ binh Liễu Thăng vào thung. Lê Lựu tới nửa nam bàn cờ thì phục binh nổi dậy, sĩ khí giặc giảm.",
-    "Lê Sát (tây) và Lê Nhân Chú (đông) nấp trong rừng hai bên thung. Lê Sát hoặc Lê Lựu gục là thua."
+    "Lê Sát (tây) và Lê Nhân Chú (đông) nấp trong rừng hai bên thung. Lê Sát hoặc Lê Lựu gục là thua.",
+    "Bản nhỏ trên sườn tây có người đốn cây: tới đó họ chặt cây lấp đường về Pha Lũy, giặc khó rút."
   ],
   "rewards": {
     "materials": 3
@@ -450,5 +561,29 @@
   "dialogues": {
     "pre": "p8-ch10-pre",
     "post": "p8-ch10-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        29,
+        16
+      ],
+      "name": "Lò rèn xóm đông",
+      "loot": {
+        "weapon": "giao-ky"
+      }
+    },
+    {
+      "id": "lang-a",
+      "at": [
+        3,
+        12
+      ],
+      "name": "Bản dưới ải",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
 }

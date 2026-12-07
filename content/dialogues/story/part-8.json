@@ -34,6 +34,22 @@
       ]
     },
     {
+      "id": "p8-ch01-ban-muong",
+      "title": "Bản Mường",
+      "setting": "Bản Mường nhỏ ven rừng phía tây Lam Sơn. Trai bản đang mài dao bên nhà sàn.",
+      "lines": [
+        {
+          "speaker": "Trai bản",
+          "text": "Quân Minh bắt bản nộp gỗ quý, ai chậm là bị đánh. Nghe ông Lê Lợi tụ quân ở Lam Sơn, anh em trong bản xin theo."
+        },
+        {
+          "speaker": "Lê Lợi",
+          "text": "Có người thuộc rừng thì phục binh càng chắc.",
+          "note": "Bản Mường và trai bản là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p8-ch01-post",
       "title": "Hơn ba nghìn thủ cấp",
       "setting": "Quân Minh tháo chạy, khói còn bay trên bờ sông.",
@@ -118,6 +134,22 @@
       ]
     },
     {
+      "id": "p8-ch03-ban-nui",
+      "title": "Bản trên núi",
+      "setting": "Mấy nóc nhà sàn trên sườn núi phía tây bắc hẻm Mường Một. Thợ săn đang vót tên.",
+      "lines": [
+        {
+          "speaker": "Thợ săn",
+          "text": "Đoàn xe của giặc đi qua hẻm thì phải qua dưới bản này. Chúng tôi bắn chim quen tay, bắn giặc cũng được."
+        },
+        {
+          "speaker": "Lê Lợi",
+          "text": "Đứng trên cao mà bắn, đừng xuống hẻm.",
+          "note": "Bản trên núi và thợ săn là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p8-ch03-post",
       "title": "Lý Bân rút",
       "setting": "Quân Minh bỏ lại xe lương, lui về.",
@@ -158,6 +190,22 @@
         {
           "speaker": "Lê Lợi",
           "text": "Đi! Đừng để công anh ấy uổng."
+        }
+      ]
+    },
+    {
+      "id": "p8-ch04-hang-an",
+      "title": "Hang giấu lương",
+      "setting": "Hang đá nhỏ dưới chân núi phía tây nam. Mấy bao gạo và vò muối xếp sau tảng đá.",
+      "lines": [
+        {
+          "speaker": "Đinh Lễ",
+          "text": "Lương nghĩa quân giấu ở đây từ mùa trước, giặc chưa tìm ra. Anh em ăn no rồi mới đánh tiếp được."
+        },
+        {
+          "speaker": "Lê Lợi",
+          "text": "Lấy đủ ăn, phần còn lại lấp đá lại như cũ.",
+          "note": "Hang giấu lương là hư cấu của game."
         }
       ]
     },
@@ -218,6 +266,22 @@
       ]
     },
     {
+      "id": "p8-ch05-ban-voi",
+      "title": "Bản nuôi voi",
+      "setting": "Bản nhỏ bên bờ sông phía bắc Trà Lân. Một quản tượng đang tắm cho voi.",
+      "lines": [
+        {
+          "speaker": "Quản tượng",
+          "text": "Quân Minh bắt bản nộp voi, tôi giấu con này trong rừng. Nghĩa quân cần thì tôi cưỡi nó theo."
+        },
+        {
+          "speaker": "Trần Nguyên Hãn",
+          "text": "Voi khỏe thế này, phá trận giặc cứu viện thì hay lắm.",
+          "note": "Bản nuôi voi và quản tượng là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p8-ch05-post",
       "title": "Đất đứng chân",
       "setting": "Nghĩa quân vào thành Trà Lân.",
@@ -257,6 +321,22 @@
           "speaker": "Lý Triện",
           "text": "Hai trăm người, hai con voi mà vào được thành đá của họ Hồ.",
           "note": "Toàn thư chép Lê Lễ, Lê Triện, Lê Sát, Lê Nhân Chú, Lê Bị đem 200 quân, 2 voi đánh úp Tây Đô."
+        }
+      ]
+    },
+    {
+      "id": "p8-ch06-lang-chai",
+      "title": "Làng chài Diễn Châu",
+      "setting": "Làng chài bên sông phía nam Diễn Châu. Một chiếc thuyền lớn giấu dưới mái lá.",
+      "lines": [
+        {
+          "speaker": "Lão chài",
+          "text": "Thuyền lương giặc đi qua đây mỗi tuần trăng, chúng tôi đếm cả rồi. Chiếc này chúng tôi giấu không cho giặc trưng, xin chở quân đuổi chúng."
+        },
+        {
+          "speaker": "Đinh Lễ",
+          "text": "Thuyền lương chìm thì thành Tây Đô đói. Đẩy thuyền ra!",
+          "note": "Làng chài và chiếc thuyền là hư cấu của game."
         }
       ]
     },
@@ -317,6 +397,22 @@
       ]
     },
     {
+      "id": "p8-ch07-lang-nam",
+      "title": "Làng phía nam",
+      "setting": "Làng nhỏ phía nam cánh đồng Tam La. Trai làng cầm gậy tre đứng chờ ở đầu ngõ.",
+      "lines": [
+        {
+          "speaker": "Trai làng",
+          "text": "Có thằng lạ mặt chạy qua làng, hỏi đường về phía tây nam. Chúng tôi biết nó là người của giặc, xin đi chặn."
+        },
+        {
+          "speaker": "Lý Triện",
+          "text": "Chặn được nó thì giặc mất tai mắt.",
+          "note": "Làng phía nam và trai làng là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p8-ch07-post",
       "title": "Tốt Động, Chúc Động",
       "setting": "Đồng ruộng đầy cờ Minh bỏ lại.",
@@ -362,6 +458,22 @@
           "speaker": "Đinh Lễ",
           "text": "…Giữ vững cửa. Khóc anh ấy sau.",
           "note": "Toàn thư chép ngày 7 tháng 2 năm 1427 Phương Chính đánh úp Cảo Động, Lê Triện tử trận. Game đưa tin này vào giữa trận vây; Lý Triện vẫn đứng trên bàn cờ là theo lối chơi."
+        }
+      ]
+    },
+    {
+      "id": "p8-ch08-xom-tho",
+      "title": "Xóm thợ",
+      "setting": "Xóm thợ mộc ngoài thành Đông Quan, phía đông bắc. Gỗ lim xếp đầy sân.",
+      "lines": [
+        {
+          "speaker": "Thợ cả",
+          "text": "Giặc trong thành hay lẻn ra cửa bắc lúc đêm. Chúng tôi có sẵn gỗ, xin đóng chặn cửa ấy cho nghĩa quân."
+        },
+        {
+          "speaker": "Lý Triện",
+          "text": "Đóng chắc vào. Một cửa bị chặn là ta bớt một chỗ phải canh.",
+          "note": "Xóm thợ mộc là hư cấu của game."
         }
       ]
     },
@@ -440,6 +552,22 @@
       ]
     },
     {
+      "id": "p8-ch09-lang-nho",
+      "title": "Làng tây nam",
+      "setting": "Làng nhỏ phía tây nam. Trai làng cầm giáo tre đứng chờ đầu đình.",
+      "lines": [
+        {
+          "speaker": "Trai làng",
+          "text": "Thư của ông Nguyễn Trãi đọc khắp làng rồi. Giặc chịu hàng thì thôi, đứa nào không chịu thì chúng tôi chắn cho."
+        },
+        {
+          "speaker": "Nguyễn Trãi",
+          "text": "Chắn thôi, đừng giết. Đánh vào lòng người mới là đánh lâu dài.",
+          "note": "Làng tây nam là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p8-ch09-post",
       "title": "Đánh vào lòng người",
       "setting": "Cờ nghĩa quân cắm trên ba thành.",
@@ -474,6 +602,22 @@
         {
           "speaker": "Lê Nhân Chú",
           "text": "Hai bên vách cùng xông xuống!"
+        }
+      ]
+    },
+    {
+      "id": "p8-ch10-lang-ai",
+      "title": "Bản dưới ải",
+      "setting": "Bản nhỏ trên sườn tây thung Chi Lăng. Người trong bản mài rìu bên đống gỗ.",
+      "lines": [
+        {
+          "speaker": "Người trong bản",
+          "text": "Giặc vào thung rồi thì đường về Pha Lũy chỉ có một. Chúng tôi chặt cây lấp đường ấy, chúng muốn chạy cũng khó."
+        },
+        {
+          "speaker": "Lê Sát",
+          "text": "Lấp kín vào. Liễu Thăng đã vào thì đừng cho ra.",
+          "note": "Bản dưới ải và việc lấp đường là hư cấu của game."
         }
       ]
     },
@@ -529,6 +673,22 @@
       ]
     },
     {
+      "id": "p8-ch11-ban-thuong",
+      "title": "Bản phía tây nam",
+      "setting": "Bản nhỏ dưới chân núi phía tây nam. Phụ nữ trong bản gánh gạo, nắm cơm gói lá.",
+      "lines": [
+        {
+          "speaker": "Người trong bản",
+          "text": "Quân Minh qua đây cướp trâu. Nghĩa quân về thì bản góp gạo, ăn no mà đuổi giặc."
+        },
+        {
+          "speaker": "Phạm Văn Xảo",
+          "text": "Đa tạ bà con. Giặc chạy rồi thì trâu cũng về.",
+          "note": "Bản phía tây nam là hư cấu của game."
+        }
+      ]
+    },
+    {
       "id": "p8-ch11-post",
       "title": "Lãnh Câu, Đan Xá",
       "setting": "Đường lên bắc đầy giáp trụ bỏ lại.",
@@ -565,6 +725,22 @@
           "speaker": "Lê Nhân Chú",
           "text": "Người ngựa trong lũy không nhích được. Đợi trời tạnh, chúng phải liều ra.",
           "note": "Toàn thư chép mưa to gió lớn, người ngựa không nhích được; đêm chúng bắn súng làm hiệu gọi Đông Quan, Chí Linh mà không ai cứu."
+        }
+      ]
+    },
+    {
+      "id": "p8-ch12-lang-dong",
+      "title": "Làng bờ đông",
+      "setting": "Làng nhỏ bờ đông sông Xương Giang. Dân làng vác đòn gánh, giáo tre ra đầu làng.",
+      "lines": [
+        {
+          "speaker": "Dân làng",
+          "text": "Xe lương giặc phải qua cầu làng tôi mới vào được lũy. Chúng tôi chặn đường cùng quan quân."
+        },
+        {
+          "speaker": "Trần Nguyên Hãn",
+          "text": "Đứng sau quân ta mà chặn. Xe lương không qua cầu thì lũy giặc đói.",
+          "note": "Làng bờ đông là hư cấu của game."
         }
       ]
     },

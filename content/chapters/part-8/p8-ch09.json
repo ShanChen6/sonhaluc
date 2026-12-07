@@ -8,31 +8,56 @@
   "seed": 8108,
   "map": {
     "legend": {
-      ".": "plain",
       "f": "forest",
+      "F": "fort",
+      "g": "gate",
       "h": "hill",
-      "R": "river",
-      "#": "rampart",
-      "K": "fort",
-      "G": "gate",
-      "=": "road"
+      ".": "plain",
+      "R": "rampart",
+      "r": "river",
+      "=": "road",
+      "L": "smithy",
+      "v": "village"
     },
     "rows": [
-      "..f....h.....h....f...",
-      "f....f....hh.....f...f",
-      "..RR..............f...",
-      ".RRR..####...####.....",
-      "RRR..#KKK#..#KKK#..h..",
-      "RR...#KKK#..#KKK#.....",
-      "R.....#G#....#G#..####",
-      "..f..............#KKK#",
-      "....f....f.......#KKK#",
-      "..h........f......#G#.",
-      ".f....h.........f.....",
-      "ff.......=========..ff"
+      "....ff.....ff.......ff......ff..",
+      "....ff.....ff.......ff......ff..",
+      "rrrr..........RRRRR.........ff..",
+      "rrrr..........RFFFR.......h.....",
+      "rr............RFFFR.............",
+      "rr....RRRRR...RFFFR.............",
+      "rr....RFFFR...RRgRR.............",
+      "r.....RFFFR.....=.....RRRRR.....",
+      "r.....RFFFR.....=.....RFFFR.....",
+      "r.....RRgRR..h..=.....RFFFR...v.",
+      "................=.....RFFFR.....",
+      "................=.....RRgRR.....",
+      "..ff........ff..=...............",
+      "..ff........ff..=..ff...........",
+      "..ff............=..ff.......fff.",
+      "..........h.....=...........fff.",
+      "................=.....h.....fff.",
+      ".....h..........=...............",
+      "................=...............",
+      "fff.............=........L......",
+      "fff.vv....=============......fff",
+      "fff..........................fff"
     ]
   },
-  "areas": {},
+  "areas": {
+    "lang-nho": {
+      "tiles": [
+        [
+          4,
+          20
+        ],
+        [
+          5,
+          20
+        ]
+      ]
+    }
+  },
   "turnLimit": 12,
   "startingSupply": 50,
   "startingMorale": 60,
@@ -41,56 +66,56 @@
       "id": "nguyen-trai",
       "unitId": "nguyen-trai",
       "at": [
-        11,
-        11
+        16,
+        18
       ]
     },
     {
       "id": "td-1",
       "unitId": "thiet-dot-lam-son",
       "at": [
-        10,
-        10
+        15,
+        17
       ]
     },
     {
       "id": "td-2",
       "unitId": "thiet-dot-lam-son",
       "at": [
-        12,
-        10
+        17,
+        17
       ]
     },
     {
       "id": "cung-1",
       "unitId": "cung-thu-lam-son",
       "at": [
-        9,
-        11
+        15,
+        18
       ]
     },
     {
       "id": "nq-1",
       "unitId": "nghia-quan-lam-son",
       "at": [
-        13,
-        11
+        17,
+        18
       ]
     },
     {
       "id": "nq-2",
       "unitId": "nghia-quan-lam-son",
       "at": [
-        8,
-        10
+        14,
+        18
       ]
     },
     {
       "id": "voi-1",
       "unitId": "voi-lam-son",
       "at": [
-        14,
-        10
+        18,
+        18
       ]
     }
   ],
@@ -99,8 +124,8 @@
       "id": "luu-thanh",
       "unitId": "luu-thanh",
       "at": [
-        7,
-        4
+        8,
+        7
       ],
       "behavior": "hold",
       "tag": "tam-giang"
@@ -109,8 +134,8 @@
       "id": "tam-giang-1",
       "unitId": "linh-minh",
       "at": [
-        6,
-        5
+        7,
+        8
       ],
       "behavior": "hold",
       "tag": "tam-giang"
@@ -119,8 +144,8 @@
       "id": "tam-giang-2",
       "unitId": "no-minh",
       "at": [
-        8,
-        5
+        9,
+        6
       ],
       "behavior": "hold",
       "tag": "tam-giang"
@@ -129,7 +154,7 @@
       "id": "duong-bao-trinh",
       "unitId": "duong-bao-trinh",
       "at": [
-        14,
+        16,
         4
       ],
       "behavior": "hold",
@@ -139,7 +164,7 @@
       "id": "thi-cau-1",
       "unitId": "linh-minh",
       "at": [
-        13,
+        15,
         5
       ],
       "behavior": "hold",
@@ -149,8 +174,8 @@
       "id": "thi-cau-2",
       "unitId": "no-minh",
       "at": [
-        15,
-        5
+        17,
+        3
       ],
       "behavior": "hold",
       "tag": "thi-cau"
@@ -159,8 +184,8 @@
       "id": "truong-lan",
       "unitId": "truong-lan",
       "at": [
-        19,
-        7
+        24,
+        9
       ],
       "behavior": "hold",
       "tag": "dieu-dieu"
@@ -169,8 +194,8 @@
       "id": "dieu-dieu-1",
       "unitId": "linh-minh",
       "at": [
-        20,
-        8
+        25,
+        10
       ],
       "behavior": "hold",
       "tag": "dieu-dieu"
@@ -179,7 +204,7 @@
       "id": "dieu-dieu-2",
       "unitId": "sung-minh",
       "at": [
-        18,
+        23,
         8
       ],
       "behavior": "hold",
@@ -189,7 +214,7 @@
       "id": "kr-1",
       "unitId": "quan-minh-khong-rut",
       "at": [
-        3,
+        4,
         1
       ],
       "behavior": "charge",
@@ -199,7 +224,7 @@
       "id": "kr-2",
       "unitId": "quan-minh-khong-rut",
       "at": [
-        16,
+        22,
         0
       ],
       "behavior": "charge",
@@ -215,7 +240,7 @@
           "unitId": "quan-minh-khong-rut",
           "at": [
             0,
-            8
+            13
           ],
           "behavior": "charge",
           "tag": "minh"
@@ -224,7 +249,7 @@
           "id": "kr-4",
           "unitId": "ky-minh",
           "at": [
-            21,
+            31,
             0
           ],
           "behavior": "charge",
@@ -244,6 +269,44 @@
         {
           "type": "notice",
           "text": "Ba thành đã mở cửa ra hàng."
+        }
+      ]
+    },
+    {
+      "id": "lang-nho",
+      "trigger": {
+        "reached": "lang-nho"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p8-ch09-lang-nho"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "ln-1",
+              "unitId": "nghia-quan-lam-son",
+              "at": [
+                4,
+                19
+              ],
+              "auto": true,
+              "behavior": "charge"
+            },
+            {
+              "id": "ln-2",
+              "unitId": "nghia-quan-lam-son",
+              "at": [
+                5,
+                19
+              ],
+              "auto": true,
+              "behavior": "charge"
+            }
+          ]
         }
       ]
     }
@@ -268,7 +331,44 @@
       "scene": "p8-ch09-dieu-dieu"
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương làng tây nam",
+      "at": [
+        5,
+        20
+      ],
+      "loot": {
+        "promo": "an-trien"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trên đồi",
+      "at": [
+        26,
+        3
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương trong rừng",
+      "at": [
+        30,
+        16
+      ],
+      "loot": {
+        "weapon": "kiem-sat"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -338,10 +438,10 @@
     "character": [
       {
         "id": "nhanh",
-        "text": "Chiêu dụ xong trong 8 lượt",
+        "text": "Chiêu dụ xong trong 10 lượt",
         "condition": {
           "type": "turns-at-most",
-          "value": 8
+          "value": 10
         },
         "reward": {
           "materials": 1
@@ -375,7 +475,8 @@
   },
   "hints": [
     "Ba tướng giữ thành đứng yên trong thành. Đưa Nguyễn Trãi tới kề mỗi người và chọn Đối thoại: quân thành ấy sang phe ta.",
-    "Toán quân Minh không chịu hàng đổ tới từ phía bắc và phía tây. Hạ quá 3 quân Minh là mất nhiệm vụ phụ: chắn đường và che Nguyễn Trãi."
+    "Toán quân Minh không chịu hàng đổ tới từ phía bắc và phía tây. Hạ quá 3 quân Minh là mất nhiệm vụ phụ: chắn đường và che Nguyễn Trãi.",
+    "Làng tây nam có trai tráng xin theo: tới đó họ ra chắn toán quân Minh từ phía tây."
   ],
   "rewards": {
     "materials": 3
@@ -388,5 +489,29 @@
   "dialogues": {
     "pre": "p8-ch09-pre",
     "post": "p8-ch09-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        25,
+        19
+      ],
+      "name": "Lò rèn ven đường",
+      "loot": {
+        "weapon": "giao-sat"
+      }
+    },
+    {
+      "id": "lang-d",
+      "at": [
+        30,
+        9
+      ],
+      "name": "Xóm phía đông",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
 }

@@ -8,48 +8,76 @@
   "seed": 8101,
   "map": {
     "legend": {
-      ".": "plain",
-      "h": "hill",
+      "c": "cave",
       "f": "forest",
+      "h": "hill",
+      ".": "plain",
+      "r": "river",
       "=": "road",
-      "R": "river"
+      "w": "shallow-water",
+      "L": "smithy",
+      "v": "village"
     },
     "rows": [
-      "fffff.hh....hh.fffffff",
-      "ff...f.....f......ffff",
-      "f..f....=====...f...ff",
-      "...f..===...===.......",
-      "..f...=..f...f.==....f",
-      "....==..ff....f..=....",
-      ".f.=...fff..h...f.=...",
-      "...=..ff.......ff..=..",
-      "..=...f...h.........=.",
-      "RRRRRRRRRRRRRRRRRRRRRR"
+      "ffff........hhvvvvvhh.......ffff",
+      "ffff........hhvvvvvhh.......ffff",
+      "ffff........hhhhhhhhh.......ffff",
+      "ffff.fff........=.......fff.ffff",
+      ".....fff...h....=....h..fff.....",
+      ".....fff........=.......fff.....",
+      "..........=============.........",
+      ".vv.h.....=...........=....h..L.",
+      "..........=...........=.........",
+      "...ffff.===....hh.....==.ffff...",
+      "...ffff.=..............=.ffff...",
+      "...ffff.=.ffff....ffff.=.ffff...",
+      "...ffff.=.ffff....ffff.=.ffffc..",
+      "...ffff.=.ffff....ffff.=.ffff...",
+      "...ffff.=.ffff....ffff.=.ffff...",
+      "........=.ffff....ffff.=........",
+      "fff.....=..............=.....fff",
+      "fff.....=....ffffff....=.....fff",
+      "fff.....=....ffffff....=.....fff",
+      "fff.....=..............=.....fff",
+      "wwwwwwww..wwwwwwwwwwww..wwwwwwww",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr"
     ]
   },
   "areas": {
     "phuc-trai": {
       "rect": [
-        5,
-        5,
+        3,
         9,
-        7
+        13,
+        15
       ]
     },
     "phuc-phai": {
       "rect": [
-        13,
-        5,
-        17,
-        7
+        18,
+        9,
+        28,
+        15
       ]
     },
     "lam-son": {
       "rect": [
-        9,
-        0,
         13,
+        0,
+        19,
         1
+      ]
+    },
+    "ban-muong": {
+      "tiles": [
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          7
+        ]
       ]
     }
   },
@@ -61,7 +89,7 @@
       "id": "le-loi",
       "unitId": "le-loi",
       "at": [
-        10,
+        16,
         1
       ]
     },
@@ -69,7 +97,7 @@
       "id": "le-lai",
       "unitId": "le-lai",
       "at": [
-        11,
+        17,
         1
       ]
     },
@@ -77,56 +105,56 @@
       "id": "nguyen-xi",
       "unitId": "nguyen-xi",
       "at": [
-        7,
-        5
+        10,
+        12
       ]
     },
     {
       "id": "nq-1",
       "unitId": "nghia-quan-lam-son",
       "at": [
-        8,
-        6
+        11,
+        13
       ]
     },
     {
       "id": "nq-2",
       "unitId": "nghia-quan-lam-son",
       "at": [
-        14,
-        6
+        20,
+        12
       ]
     },
     {
       "id": "nq-3",
       "unitId": "nghia-quan-lam-son",
       "at": [
-        15,
-        4
+        21,
+        11
       ]
     },
     {
       "id": "cung-1",
       "unitId": "cung-thu-lam-son",
       "at": [
-        6,
-        4
+        9,
+        11
       ]
     },
     {
       "id": "cung-2",
       "unitId": "cung-thu-lam-son",
       "at": [
-        16,
-        5
+        22,
+        12
       ]
     },
     {
       "id": "nq-4",
       "unitId": "nghia-quan-lam-son",
       "at": [
-        9,
-        2
+        16,
+        3
       ]
     }
   ],
@@ -135,8 +163,8 @@
       "id": "ma-ky",
       "unitId": "ma-ky",
       "at": [
-        11,
-        8
+        16,
+        19
       ],
       "behavior": "hold",
       "isBoss": true,
@@ -146,8 +174,8 @@
       "id": "lm-1",
       "unitId": "linh-minh",
       "at": [
-        3,
-        8
+        7,
+        18
       ],
       "behavior": "march",
       "goalArea": "lam-son"
@@ -156,8 +184,8 @@
       "id": "lm-2",
       "unitId": "linh-minh",
       "at": [
-        4,
-        7
+        8,
+        17
       ],
       "behavior": "march",
       "goalArea": "lam-son"
@@ -166,8 +194,8 @@
       "id": "lm-3",
       "unitId": "linh-minh",
       "at": [
-        19,
-        7
+        23,
+        17
       ],
       "behavior": "march",
       "goalArea": "lam-son"
@@ -176,8 +204,8 @@
       "id": "lm-4",
       "unitId": "linh-minh",
       "at": [
-        20,
-        8
+        24,
+        18
       ],
       "behavior": "march",
       "goalArea": "lam-son"
@@ -186,8 +214,8 @@
       "id": "no-1",
       "unitId": "no-minh",
       "at": [
-        12,
-        8
+        17,
+        19
       ],
       "behavior": "in-range"
     },
@@ -195,8 +223,8 @@
       "id": "ky-1",
       "unitId": "ky-minh",
       "at": [
-        9,
-        8
+        15,
+        19
       ],
       "behavior": "charge"
     }
@@ -209,8 +237,8 @@
           "id": "lm-5",
           "unitId": "linh-minh",
           "at": [
-            0,
-            8
+            8,
+            20
           ],
           "behavior": "charge"
         },
@@ -218,8 +246,8 @@
           "id": "lm-6",
           "unitId": "linh-minh",
           "at": [
-            21,
-            8
+            23,
+            20
           ],
           "behavior": "charge"
         },
@@ -227,8 +255,8 @@
           "id": "no-2",
           "unitId": "no-minh",
           "at": [
-            13,
-            8
+            15,
+            20
           ],
           "behavior": "in-range"
         }
@@ -241,8 +269,8 @@
           "id": "ky-2",
           "unitId": "ky-minh",
           "at": [
-            2,
-            8
+            9,
+            20
           ],
           "behavior": "charge"
         },
@@ -250,8 +278,8 @@
           "id": "ky-3",
           "unitId": "ky-minh",
           "at": [
-            19,
-            8
+            22,
+            20
           ],
           "behavior": "charge"
         }
@@ -288,9 +316,84 @@
           "value": -20
         }
       ]
+    },
+    {
+      "id": "ban-muong",
+      "trigger": {
+        "reached": "ban-muong"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p8-ch01-ban-muong"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "bm-1",
+              "unitId": "nghia-quan-lam-son",
+              "at": [
+                1,
+                8
+              ],
+              "auto": true,
+              "behavior": "charge"
+            },
+            {
+              "id": "bm-2",
+              "unitId": "cung-thu-lam-son",
+              "at": [
+                2,
+                8
+              ],
+              "auto": true,
+              "behavior": "in-range"
+            }
+          ]
+        }
+      ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong hang",
+      "at": [
+        29,
+        12
+      ],
+      "loot": {
+        "weapon": "cung-go"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương ở bản Mường",
+      "at": [
+        2,
+        7
+      ],
+      "loot": {
+        "promo": "binh-phu"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương trong rừng",
+      "at": [
+        0,
+        0
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -347,7 +450,8 @@
   },
   "hints": [
     "Quân Minh tiến theo đường mòn lên phía Lam Sơn (mép bắc). Rừng hai bên đường là chỗ đặt phục binh.",
-    "Mã Kỳ đứng sau đội hình; về 0 HP thì ông chạy. Lê Lai đứng kề ai thì người ấy không bị địch nhắm tới."
+    "Mã Kỳ đứng sau đội hình; về 0 HP thì ông chạy. Lê Lai đứng kề ai thì người ấy không bị địch nhắm tới.",
+    "Bản Mường phía tây còn trai bản chưa theo nghĩa quân: tới đó họ ra đánh cùng."
   ],
   "rewards": {
     "materials": 2
@@ -361,5 +465,29 @@
   "dialogues": {
     "pre": "p8-ch01-pre",
     "post": "p8-ch01-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        30,
+        7
+      ],
+      "name": "Lò rèn trong núi",
+      "loot": {
+        "weapon": "giao-sat"
+      }
+    },
+    {
+      "id": "lang-ls",
+      "at": [
+        14,
+        0
+      ],
+      "name": "Làng Lam Sơn",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
 }

@@ -8,39 +8,62 @@
   "seed": 8103,
   "map": {
     "legend": {
-      ".": "plain",
-      "h": "hill",
+      "c": "cave",
       "f": "forest",
-      "M": "mountain"
+      "h": "hill",
+      "M": "mountain",
+      ".": "plain",
+      "L": "smithy",
+      "v": "village"
     },
     "rows": [
-      "ff..h.....hh.....h..ff",
-      "f.....f..hhhh..f......",
-      "..f...hhhhMMhhhh...f..",
-      "....hhhMMMMMMhhh......",
-      "..f.hhMMM..MMMhhh..f..",
-      "....hhhMM..MMhhh......",
-      ".f...hhhh..hhhh....f..",
-      "...f...ff..ff...f.....",
-      "ff..f..f....f..f...fff",
-      "fff......f.......f..ff"
+      "ffff..........hhhh..........ffff",
+      "ffff..........hhhh..........ffff",
+      "ffff..........hhhh..........ffff",
+      "...........hhhhhhhhhhh..........",
+      "..........hhhhhhhhhhhhh.........",
+      "........hhhhhMMhhMMMhhhhh.......",
+      ".......hhhhhMMMhhMMMMhhhhh......",
+      ".......hhhhMMM....MMMMhhhh......",
+      "..fff..hhhMMMM....MMMMMhhh.fff..",
+      "..fff.hhhhMMMM....MMMMMhhh.fff..",
+      "..fff..hhhMMMM....MMMMMhhh.fff..",
+      "..fff..hhhhMMMMhhMMMMMhhhh.fff..",
+      "..fff..hhhhhMMMhhMMMMhhhhh.fff..",
+      "........hhhhhMMhhMMMhhhhh.......",
+      "..........hhhhhhhhhhhhh.........",
+      ".L.........hhhhhhhhhhh..........",
+      ".............................vv.",
+      "...c.....ffff......ffff.........",
+      "ffffff...ffff......ffff.ffffffff",
+      "ffffff...ffff......ffff.ffffffff",
+      "ffffff..................ffffffff",
+      "ffffff..................ffffffff"
     ]
   },
   "areas": {
     "thoat": {
       "rect": [
-        8,
-        9,
-        12,
-        9
+        13,
+        20,
+        18,
+        21
       ]
     },
     "deo": {
       "rect": [
-        9,
+        14,
         0,
-        12,
-        2
+        17,
+        3
+      ]
+    },
+    "hang-an": {
+      "tiles": [
+        [
+          3,
+          17
+        ]
       ]
     }
   },
@@ -52,64 +75,64 @@
       "id": "le-loi",
       "unitId": "le-loi",
       "at": [
-        10,
-        4
+        15,
+        8
       ]
     },
     {
       "id": "le-lai",
       "unitId": "le-lai",
       "at": [
-        10,
-        3
+        16,
+        7
       ]
     },
     {
       "id": "dinh-le",
       "unitId": "dinh-le",
       "at": [
-        9,
-        4
+        14,
+        8
       ]
     },
     {
       "id": "nguyen-xi",
       "unitId": "nguyen-xi",
       "at": [
-        11,
-        5
+        17,
+        9
       ]
     },
     {
       "id": "nq-1",
       "unitId": "nghia-quan-lam-son",
       "at": [
-        9,
-        5
+        15,
+        9
       ]
     },
     {
       "id": "nq-2",
       "unitId": "nghia-quan-lam-son",
       "at": [
-        12,
-        1
+        16,
+        4
       ]
     },
     {
       "id": "cung-1",
       "unitId": "cung-thu-lam-son",
       "at": [
-        10,
-        5
+        16,
+        9
       ]
     },
     {
       "id": "nq-3",
       "unitId": "nghia-quan-lam-son",
       "at": [
-        8,
-        1
+        15,
+        5
       ]
     }
   ],
@@ -118,8 +141,8 @@
       "id": "lm-1",
       "unitId": "linh-minh",
       "at": [
-        4,
-        0
+        8,
+        1
       ],
       "behavior": "charge",
       "tag": "minh"
@@ -128,8 +151,8 @@
       "id": "lm-2",
       "unitId": "linh-minh",
       "at": [
-        16,
-        0
+        23,
+        1
       ],
       "behavior": "charge",
       "tag": "minh"
@@ -138,7 +161,7 @@
       "id": "no-1",
       "unitId": "no-minh",
       "at": [
-        7,
+        11,
         0
       ],
       "behavior": "in-range",
@@ -148,7 +171,7 @@
       "id": "no-2",
       "unitId": "no-minh",
       "at": [
-        14,
+        20,
         0
       ],
       "behavior": "in-range",
@@ -159,7 +182,7 @@
       "unitId": "linh-minh",
       "at": [
         1,
-        4
+        7
       ],
       "behavior": "charge",
       "tag": "minh"
@@ -168,8 +191,8 @@
       "id": "lm-4",
       "unitId": "linh-minh",
       "at": [
-        20,
-        4
+        30,
+        7
       ],
       "behavior": "charge",
       "tag": "minh"
@@ -178,7 +201,7 @@
       "id": "tuong",
       "unitId": "tuong-minh",
       "at": [
-        10,
+        16,
         0
       ],
       "behavior": "charge",
@@ -194,7 +217,7 @@
           "unitId": "linh-minh",
           "at": [
             0,
-            2
+            4
           ],
           "behavior": "charge",
           "tag": "minh"
@@ -203,8 +226,8 @@
           "id": "lm-6",
           "unitId": "linh-minh",
           "at": [
-            21,
-            2
+            31,
+            4
           ],
           "behavior": "charge",
           "tag": "minh"
@@ -213,7 +236,7 @@
           "id": "ky-1",
           "unitId": "ky-minh",
           "at": [
-            3,
+            5,
             0
           ],
           "behavior": "charge",
@@ -228,7 +251,7 @@
           "id": "lm-7",
           "unitId": "linh-minh",
           "at": [
-            5,
+            9,
             0
           ],
           "behavior": "charge",
@@ -238,7 +261,7 @@
           "id": "lm-8",
           "unitId": "linh-minh",
           "at": [
-            17,
+            22,
             0
           ],
           "behavior": "charge",
@@ -248,7 +271,7 @@
           "id": "no-3",
           "unitId": "no-minh",
           "at": [
-            11,
+            18,
             0
           ],
           "behavior": "in-range",
@@ -258,7 +281,7 @@
           "id": "ky-2",
           "unitId": "ky-minh",
           "at": [
-            21,
+            31,
             0
           ],
           "behavior": "charge",
@@ -274,7 +297,7 @@
           "unitId": "linh-minh",
           "at": [
             0,
-            6
+            13
           ],
           "behavior": "charge",
           "tag": "minh"
@@ -283,8 +306,8 @@
           "id": "lm-10",
           "unitId": "linh-minh",
           "at": [
-            21,
-            6
+            31,
+            13
           ],
           "behavior": "charge",
           "tag": "minh"
@@ -293,7 +316,7 @@
           "id": "ky-3",
           "unitId": "ky-minh",
           "at": [
-            10,
+            15,
             0
           ],
           "behavior": "charge",
@@ -303,7 +326,7 @@
           "id": "no-4",
           "unitId": "no-minh",
           "at": [
-            8,
+            12,
             0
           ],
           "behavior": "in-range",
@@ -338,9 +361,67 @@
           "text": "Lê Lợi đã xuống chân núi. Lê Lai còn phải giữ đèo cho tới hết lượt 8."
         }
       ]
+    },
+    {
+      "id": "hang-an",
+      "trigger": {
+        "reached": "hang-an"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p8-ch04-hang-an"
+        },
+        {
+          "type": "supply",
+          "value": 8
+        },
+        {
+          "type": "morale",
+          "faction": "player",
+          "value": 5
+        }
+      ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong hang",
+      "at": [
+        3,
+        17
+      ],
+      "loot": {
+        "promo": "an-trien"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương ở bản đông",
+      "at": [
+        30,
+        16
+      ],
+      "loot": {
+        "weapon": "giao-ky"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương trên núi",
+      "at": [
+        16,
+        12
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -407,7 +488,8 @@
   },
   "hints": [
     "Quân Minh vây núi từ ba phía, càng về sau càng đông. Đưa Lê Lợi xuống chân núi phía nam rồi giữ cho tới hết lượt 8.",
-    "Lê Lai đứng kề ai thì người ấy không bị địch nhắm tới. Lê Lợi hoặc Đinh Lễ gục là thua."
+    "Lê Lai đứng kề ai thì người ấy không bị địch nhắm tới. Lê Lợi hoặc Đinh Lễ gục là thua.",
+    "Hang đá góc tây nam là chỗ nghĩa quân giấu lương: tới đó được thêm lương và Sĩ khí."
   ],
   "rewards": {
     "materials": 2
@@ -422,5 +504,29 @@
   "dialogues": {
     "pre": "p8-ch04-pre",
     "post": "p8-ch04-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        1,
+        15
+      ],
+      "name": "Lò rèn chân núi",
+      "loot": {
+        "weapon": "kiem-sat"
+      }
+    },
+    {
+      "id": "ban-dong",
+      "at": [
+        29,
+        16
+      ],
+      "name": "Bản phía đông",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
 }

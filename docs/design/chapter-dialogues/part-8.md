@@ -25,6 +25,12 @@
 * **Lê Lợi:** Chúng đông, ta ít. Cứ để chúng vào sâu, phục binh trong rừng mới xông ra.
 * *(Ghi chú: Toàn thư năm 1418 chép Lê Lợi đặt phục ở Lạc Thủy, ngày 13 quân Minh tới, phục binh xông ra.)*
 
+## p8-ch01-ban-muong — Bản Mường
+* **Bối cảnh:** Bản Mường nhỏ ven rừng phía tây Lam Sơn. Trai bản đang mài dao bên nhà sàn.
+* **Trai bản:** Quân Minh bắt bản nộp gỗ quý, ai chậm là bị đánh. Nghe ông Lê Lợi tụ quân ở Lam Sơn, anh em trong bản xin theo.
+* **Lê Lợi:** Có người thuộc rừng thì phục binh càng chắc.
+* *(Ghi chú: Bản Mường và trai bản là hư cấu của game.)*
+
 ## p8-ch01-post — Hơn ba nghìn thủ cấp
 * **Bối cảnh:** Quân Minh tháo chạy, khói còn bay trên bờ sông.
 * **Nguyễn Xí:** Trận đầu đã thắng, nhưng Mã Kỳ còn sống. Chúng sẽ quay lại đông hơn.
@@ -56,6 +62,12 @@
 * **Lê Lai:** Nếu có người lên mỏm đá đầu hẻm, đẩy đá xuống thì chúng hết đường lui.
 * *(Ghi chú: đá lăn chặn hẻm là **chi tiết của game**.)*
 
+## p8-ch03-ban-nui — Bản trên núi
+* **Bối cảnh:** Mấy nóc nhà sàn trên sườn núi phía tây bắc hẻm Mường Một. Thợ săn đang vót tên.
+* **Thợ săn:** Đoàn xe của giặc đi qua hẻm thì phải qua dưới bản này. Chúng tôi bắn chim quen tay, bắn giặc cũng được.
+* **Lê Lợi:** Đứng trên cao mà bắn, đừng xuống hẻm.
+* *(Ghi chú: Bản trên núi và thợ săn là hư cấu của game.)*
+
 ## p8-ch03-post — Lý Bân rút
 * **Bối cảnh:** Quân Minh bỏ lại xe lương, lui về.
 * **Lê Lợi:** Chúng chết quá nửa mà vẫn còn quân ở khắp nơi. Ta thắng trận, chưa thắng thế.
@@ -72,6 +84,12 @@
 * **Lê Lai:** Lê Lợi ở đây! Kẻ nào dám bắt ta!
 * *(Ghi chú: **truyền thuyết**.)*
 * **Lê Lợi:** Đi! Đừng để công anh ấy uổng.
+
+## p8-ch04-hang-an — Hang giấu lương
+* **Bối cảnh:** Hang đá nhỏ dưới chân núi phía tây nam. Mấy bao gạo và vò muối xếp sau tảng đá.
+* **Đinh Lễ:** Lương nghĩa quân giấu ở đây từ mùa trước, giặc chưa tìm ra. Anh em ăn no rồi mới đánh tiếp được.
+* **Lê Lợi:** Lấy đủ ăn, phần còn lại lấp đá lại như cũ.
+* *(Ghi chú: Hang giấu lương là hư cấu của game.)*
 
 ## p8-ch04-post — Lời dặn
 * **Bối cảnh:** Chân núi phía nam, tàn quân tụ lại trong đêm.
@@ -95,6 +113,12 @@
 * **Lê Lợi:** Ông mở cửa, ta không giết một người nào.
 * *(Ghi chú: Toàn thư chép Cầm Bành biết viện binh không tới nên mở cửa hàng; Lê Lợi ra lệnh không giết ai.)*
 
+## p8-ch05-ban-voi — Bản nuôi voi
+* **Bối cảnh:** Bản nhỏ bên bờ sông phía bắc Trà Lân. Một quản tượng đang tắm cho voi.
+* **Quản tượng:** Quân Minh bắt bản nộp voi, tôi giấu con này trong rừng. Nghĩa quân cần thì tôi cưỡi nó theo.
+* **Trần Nguyên Hãn:** Voi khỏe thế này, phá trận giặc cứu viện thì hay lắm.
+* *(Ghi chú: Bản nuôi voi và quản tượng là hư cấu của game.)*
+
 ## p8-ch05-post — Đất đứng chân
 * **Bối cảnh:** Nghĩa quân vào thành Trà Lân.
 * **Trần Nguyên Hãn:** Có Nghệ An làm chỗ đứng, quân ta mới có lương lâu dài.
@@ -110,6 +134,12 @@
 * **Bối cảnh:** Quân ta lọt qua cửa thành Tây Đô.
 * **Lý Triện:** Hai trăm người, hai con voi mà vào được thành đá của họ Hồ.
 * *(Ghi chú: Toàn thư chép Lê Lễ, Lê Triện, Lê Sát, Lê Nhân Chú, Lê Bị đem 200 quân, 2 voi đánh úp Tây Đô.)*
+
+## p8-ch06-lang-chai — Làng chài Diễn Châu
+* **Bối cảnh:** Làng chài bên sông phía nam Diễn Châu. Một chiếc thuyền lớn giấu dưới mái lá.
+* **Lão chài:** Thuyền lương giặc đi qua đây mỗi tuần trăng, chúng tôi đếm cả rồi. Chiếc này chúng tôi giấu không cho giặc trưng, xin chở quân đuổi chúng.
+* **Đinh Lễ:** Thuyền lương chìm thì thành Tây Đô đói. Đẩy thuyền ra!
+* *(Ghi chú: Làng chài và chiếc thuyền là hư cấu của game.)*
 
 ## p8-ch06-post — Thế đã thành
 * **Bối cảnh:** Tin thắng từ ba nơi gửi về.
@@ -133,6 +163,12 @@
 * **Đinh Lễ:** Hắn khai giặc định đặt súng sau lưng ta. Truyền lệnh: nghe súng nổ cũng nằm im, đợi chúng vào sâu.
 * *(Ghi chú: Toàn thư chép Lê Lễ bắt được gián điệp, biết giặc định đặt súng sau lưng, ra lệnh nghe súng vẫn nằm im.)*
 
+## p8-ch07-lang-nam — Làng phía nam
+* **Bối cảnh:** Làng nhỏ phía nam cánh đồng Tam La. Trai làng cầm gậy tre đứng chờ ở đầu ngõ.
+* **Trai làng:** Có thằng lạ mặt chạy qua làng, hỏi đường về phía tây nam. Chúng tôi biết nó là người của giặc, xin đi chặn.
+* **Lý Triện:** Chặn được nó thì giặc mất tai mắt.
+* *(Ghi chú: Làng phía nam và trai làng là hư cấu của game.)*
+
 ## p8-ch07-post — Tốt Động, Chúc Động
 * **Bối cảnh:** Đồng ruộng đầy cờ Minh bỏ lại.
 * **Nguyễn Xí:** Trần Hiệp, Lý Lượng đều chết. Vương Thông chạy về Đông Quan.
@@ -151,6 +187,12 @@
 * **Nguyễn Xí:** Phương Chính đánh úp Cảo Động. Tướng quân Lý Triện tử trận.
 * **Đinh Lễ:** …Giữ vững cửa. Khóc anh ấy sau.
 * *(Ghi chú: Toàn thư chép ngày 7 tháng 2 năm 1427 Phương Chính đánh úp Cảo Động, Lê Triện tử trận. Game đưa tin này vào giữa trận vây; Lý Triện vẫn đứng trên bàn cờ là theo lối chơi.)*
+
+## p8-ch08-xom-tho — Xóm thợ
+* **Bối cảnh:** Xóm thợ mộc ngoài thành Đông Quan, phía đông bắc. Gỗ lim xếp đầy sân.
+* **Thợ cả:** Giặc trong thành hay lẻn ra cửa bắc lúc đêm. Chúng tôi có sẵn gỗ, xin đóng chặn cửa ấy cho nghĩa quân.
+* **Lý Triện:** Đóng chắc vào. Một cửa bị chặn là ta bớt một chỗ phải canh.
+* *(Ghi chú: Xóm thợ mộc là hư cấu của game.)*
 
 ## p8-ch08-post — Thành chưa hạ
 * **Bối cảnh:** Đông Quan vẫn đóng cửa.
@@ -179,6 +221,12 @@
 * **Nguyễn Trãi:** Đánh thì thắng, nhưng người hai bên đều chết. Không đánh mà thành vẫn về ta, thế mới là thắng.
 * *(Ghi chú: lời ba tướng giữ thành là viết thêm.)*
 
+## p8-ch09-lang-nho — Làng tây nam
+* **Bối cảnh:** Làng nhỏ phía tây nam. Trai làng cầm giáo tre đứng chờ đầu đình.
+* **Trai làng:** Thư của ông Nguyễn Trãi đọc khắp làng rồi. Giặc chịu hàng thì thôi, đứa nào không chịu thì chúng tôi chắn cho.
+* **Nguyễn Trãi:** Chắn thôi, đừng giết. Đánh vào lòng người mới là đánh lâu dài.
+* *(Ghi chú: Làng tây nam là hư cấu của game.)*
+
 ## p8-ch09-post — Đánh vào lòng người
 * **Bối cảnh:** Cờ nghĩa quân cắm trên ba thành.
 * **Nguyễn Trãi:** Còn Đông Quan. Và viện binh sắp qua ải.
@@ -192,6 +240,12 @@
 ## p8-ch10-phuc-binh — Phục binh nổi dậy
 * **Bối cảnh:** Kỵ binh Liễu Thăng tràn vào giữa thung.
 * **Lê Nhân Chú:** Hai bên vách cùng xông xuống!
+
+## p8-ch10-lang-ai — Bản dưới ải
+* **Bối cảnh:** Bản nhỏ trên sườn tây thung Chi Lăng. Người trong bản mài rìu bên đống gỗ.
+* **Người trong bản:** Giặc vào thung rồi thì đường về Pha Lũy chỉ có một. Chúng tôi chặt cây lấp đường ấy, chúng muốn chạy cũng khó.
+* **Lê Sát:** Lấp kín vào. Liễu Thăng đã vào thì đừng cho ra.
+* *(Ghi chú: Bản dưới ải và việc lấp đường là hư cấu của game.)*
 
 ## p8-ch10-post — Núi Mã Yên
 * **Bối cảnh:** Ấn tín của Liễu Thăng nằm trong tay quân ta.
@@ -213,6 +267,12 @@
 * **Bối cảnh:** Trại Minh náo loạn, cờ đổ.
 * **Lê Khả:** Chúng chạy rồi! Bây giờ mới đánh.
 
+## p8-ch11-ban-thuong — Bản phía tây nam
+* **Bối cảnh:** Bản nhỏ dưới chân núi phía tây nam. Phụ nữ trong bản gánh gạo, nắm cơm gói lá.
+* **Người trong bản:** Quân Minh qua đây cướp trâu. Nghĩa quân về thì bản góp gạo, ăn no mà đuổi giặc.
+* **Phạm Văn Xảo:** Đa tạ bà con. Giặc chạy rồi thì trâu cũng về.
+* *(Ghi chú: Bản phía tây nam là hư cấu của game.)*
+
 ## p8-ch11-post — Lãnh Câu, Đan Xá
 * **Bối cảnh:** Đường lên bắc đầy giáp trụ bỏ lại.
 * **Phạm Văn Xảo:** Mộc Thạnh chỉ còn một ngựa chạy thoát.
@@ -228,6 +288,12 @@
 * **Bối cảnh:** Mưa to gió lớn suốt mấy ngày, ruộng ngập nước.
 * **Lê Nhân Chú:** Người ngựa trong lũy không nhích được. Đợi trời tạnh, chúng phải liều ra.
 * *(Ghi chú: Toàn thư chép mưa to gió lớn, người ngựa không nhích được; đêm chúng bắn súng làm hiệu gọi Đông Quan, Chí Linh mà không ai cứu.)*
+
+## p8-ch12-lang-dong — Làng bờ đông
+* **Bối cảnh:** Làng nhỏ bờ đông sông Xương Giang. Dân làng vác đòn gánh, giáo tre ra đầu làng.
+* **Dân làng:** Xe lương giặc phải qua cầu làng tôi mới vào được lũy. Chúng tôi chặn đường cùng quan quân.
+* **Trần Nguyên Hãn:** Đứng sau quân ta mà chặn. Xe lương không qua cầu thì lũy giặc đói.
+* *(Ghi chú: Làng bờ đông là hư cấu của game.)*
 
 ## p8-ch12-post — Bắt sống
 * **Bối cảnh:** Thôi Tụ, Hoàng Phúc bị trói giải tới.

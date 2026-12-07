@@ -8,58 +8,83 @@
   "seed": 8105,
   "map": {
     "legend": {
-      ".": "plain",
-      "h": "hill",
+      "c": "cave",
       "f": "forest",
+      "F": "fort",
+      "g": "gate",
+      "h": "hill",
       "M": "mountain",
-      "#": "rampart",
-      "K": "fort",
-      "G": "gate",
+      ".": "plain",
+      "R": "rampart",
+      "r": "river",
       "w": "shallow-water",
-      "R": "river"
+      "L": "smithy",
+      "v": "village"
     },
     "rows": [
-      "f.RR..fM..hh..f.Mhh..hhf",
-      "..RR...M........M.h...h.",
-      "f.RR.f.M..####.....hh...",
-      ".wRRw..M.#KKKK#..h....hh",
-      "..RR...M.#KKKK#.M.hhh...",
-      "f.RR..fM.#KKKK#.M....h..",
-      "..RR...M..##G#..Mhh.....",
-      ".wRRw.fM........M..h.hh.",
-      "..RR......f..f..Mh...h..",
-      "f.RR............M.hh....",
-      "..RR.f.M.f....f.M....hh.",
-      "f.RR...M........Mh.....h"
+      "ff.rr.....M..........M........ff",
+      "ff.rr.....M.ff.....c.M........ff",
+      "...rr.....M.ff.............h..ff",
+      "...rr..ff.M.....................",
+      "..wrrw.ff.M..RRRRRR..M...hh.....",
+      "..wwww....M..RFFFFR..M....h.....",
+      "...rr.....M..RFFFFR..M..........",
+      "...rr.....M..RFFFFR..M.h........",
+      "...rr.....M..RFFFFR..M..........",
+      "...rr.....M..RFFFFR..M......hh..",
+      "...rr.....M..RRgRRR..M..........",
+      "...rr.....M..........M..........",
+      "..wrrwff..M..........M......ff..",
+      "..wrrwff..M.......ff.M..h...ff..",
+      "...rr.....M.......ff.M...h......",
+      "...rr.....M..ff......M..........",
+      "...rr.....M..ff......M..........",
+      "ff.rr.....M..........M.......hh.",
+      "ff.rr................M.fff......",
+      "..wwww...............M.fff......",
+      "vv.rr...L.M..........M.fff......",
+      "...rr.....M..........M........v."
     ]
   },
   "areas": {
     "tay-do": {
       "rect": [
-        10,
-        3,
-        13,
-        5
+        14,
+        5,
+        17,
+        9
       ]
     },
     "dien-chau": {
       "rect": [
         0,
         0,
-        6,
-        11
+        9,
+        21
       ]
     },
     "thuan-hoa": {
       "rect": [
-        17,
+        22,
         0,
-        23,
-        11
+        31,
+        21
+      ]
+    },
+    "lang-chai": {
+      "tiles": [
+        [
+          0,
+          20
+        ],
+        [
+          1,
+          20
+        ]
       ]
     }
   },
-  "turnLimit": 14,
+  "turnLimit": 16,
   "startingSupply": 60,
   "startingMorale": 60,
   "player": [
@@ -67,88 +92,88 @@
       "id": "dinh-le",
       "unitId": "dinh-le",
       "at": [
-        5,
-        9
+        7,
+        18
       ]
     },
     {
       "id": "nq-1",
       "unitId": "nghia-quan-lam-son",
       "at": [
-        5,
-        10
+        7,
+        19
       ]
     },
     {
       "id": "cung-1",
       "unitId": "cung-thu-lam-son",
       "at": [
-        4,
-        8
+        6,
+        17
       ]
     },
     {
       "id": "cung-2",
       "unitId": "cung-thu-lam-son",
       "at": [
-        6,
-        11
+        8,
+        19
       ]
     },
     {
       "id": "le-loi",
       "unitId": "le-loi",
       "at": [
-        11,
-        10
+        15,
+        19
       ]
     },
     {
       "id": "ly-trien",
       "unitId": "ly-trien",
       "at": [
-        12,
-        9
+        16,
+        18
       ]
     },
     {
       "id": "voi-1",
       "unitId": "voi-lam-son",
       "at": [
-        10,
-        9
+        14,
+        18
       ]
     },
     {
       "id": "nq-2",
       "unitId": "nghia-quan-lam-son",
       "at": [
-        13,
-        10
+        17,
+        19
       ]
     },
     {
       "id": "tran-nguyen-han",
       "unitId": "tran-nguyen-han",
       "at": [
-        20,
-        10
+        26,
+        19
       ]
     },
     {
       "id": "nq-3",
       "unitId": "nghia-quan-lam-son",
       "at": [
-        19,
-        11
+        27,
+        20
       ]
     },
     {
       "id": "td-1",
       "unitId": "thiet-dot-lam-son",
       "at": [
-        21,
-        11
+        25,
+        20
       ]
     }
   ],
@@ -157,8 +182,8 @@
       "id": "luong-1",
       "unitId": "thuyen-luong-minh",
       "at": [
-        2,
-        1
+        3,
+        2
       ],
       "behavior": "hold",
       "tag": "luong"
@@ -167,8 +192,8 @@
       "id": "luong-2",
       "unitId": "thuyen-luong-minh",
       "at": [
-        3,
-        4
+        4,
+        8
       ],
       "behavior": "hold",
       "tag": "luong"
@@ -177,8 +202,8 @@
       "id": "luong-3",
       "unitId": "thuyen-luong-minh",
       "at": [
-        2,
-        7
+        3,
+        14
       ],
       "behavior": "hold",
       "tag": "luong"
@@ -187,8 +212,8 @@
       "id": "dc-1",
       "unitId": "thuyen-minh",
       "at": [
-        3,
-        10
+        4,
+        17
       ],
       "behavior": "charge",
       "tag": "minh"
@@ -198,7 +223,7 @@
       "unitId": "linh-minh",
       "at": [
         0,
-        5
+        9
       ],
       "behavior": "charge",
       "tag": "minh"
@@ -207,8 +232,8 @@
       "id": "dc-3",
       "unitId": "no-minh",
       "at": [
-        5,
-        2
+        7,
+        6
       ],
       "behavior": "in-range",
       "tag": "minh"
@@ -217,8 +242,8 @@
       "id": "td-a",
       "unitId": "linh-minh",
       "at": [
-        11,
-        4
+        15,
+        6
       ],
       "behavior": "hold",
       "tag": "minh"
@@ -227,8 +252,8 @@
       "id": "td-b",
       "unitId": "linh-minh",
       "at": [
-        12,
-        4
+        16,
+        6
       ],
       "behavior": "hold",
       "tag": "minh"
@@ -237,8 +262,8 @@
       "id": "td-c",
       "unitId": "no-minh",
       "at": [
-        10,
-        3
+        14,
+        5
       ],
       "behavior": "hold",
       "tag": "minh"
@@ -247,8 +272,8 @@
       "id": "td-d",
       "unitId": "no-minh",
       "at": [
-        13,
-        3
+        17,
+        5
       ],
       "behavior": "hold",
       "tag": "minh"
@@ -257,8 +282,8 @@
       "id": "td-tuong",
       "unitId": "tuong-minh",
       "at": [
-        12,
-        5
+        16,
+        8
       ],
       "behavior": "hold",
       "tag": "minh"
@@ -267,8 +292,8 @@
       "id": "th-tuong",
       "unitId": "tuong-minh",
       "at": [
-        19,
-        2
+        26,
+        4
       ],
       "behavior": "hold",
       "tag": "minh",
@@ -278,8 +303,8 @@
       "id": "th-1",
       "unitId": "ky-minh",
       "at": [
-        18,
-        3
+        25,
+        6
       ],
       "behavior": "charge",
       "tag": "minh"
@@ -288,8 +313,8 @@
       "id": "th-2",
       "unitId": "linh-minh",
       "at": [
-        20,
-        4
+        27,
+        7
       ],
       "behavior": "charge",
       "tag": "minh"
@@ -298,8 +323,8 @@
       "id": "th-3",
       "unitId": "linh-minh",
       "at": [
-        17,
-        5
+        24,
+        9
       ],
       "behavior": "charge",
       "tag": "minh"
@@ -313,7 +338,7 @@
           "id": "dc-4",
           "unitId": "thuyen-minh",
           "at": [
-            2,
+            4,
             0
           ],
           "behavior": "charge",
@@ -323,8 +348,8 @@
           "id": "th-4",
           "unitId": "ky-minh",
           "at": [
-            23,
-            0
+            31,
+            3
           ],
           "behavior": "charge",
           "tag": "minh"
@@ -364,9 +389,74 @@
           "id": "p8-ch06-tay-do"
         }
       ]
+    },
+    {
+      "id": "lang-chai",
+      "trigger": {
+        "reached": "lang-chai"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p8-ch06-lang-chai"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "lc-1",
+              "unitId": "thuy-quan-lam-son",
+              "at": [
+                3,
+                20
+              ],
+              "auto": true,
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong thành Tây Đô",
+      "at": [
+        17,
+        9
+      ],
+      "loot": {
+        "promo": "chien-ma-lenh"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trong hang",
+      "at": [
+        19,
+        1
+      ],
+      "loot": {
+        "weapon": "no-cung"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương làng Thuận Hóa",
+      "at": [
+        30,
+        21
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -393,10 +483,10 @@
     "secondary": [
       {
         "id": "nhanh",
-        "text": "Xong trong 10 lượt",
+        "text": "Xong trong 12 lượt",
         "condition": {
           "type": "turns-at-most",
-          "value": 10
+          "value": 12
         },
         "reward": {
           "materials": 2
@@ -436,8 +526,9 @@
     ]
   },
   "hints": [
-    "Ba cánh đánh riêng, núi chắn giữa; chỉ có khe hở ở hàng dưới (giữa Diễn Châu và Tây Đô) và hàng trên (giữa Tây Đô và Thuận Hóa).",
-    "Thuyền lương đứng yên trên sông: cung thủ bắn từ bờ. Tướng Thuận Hóa chỉ rời đồi khi quân ta đã hạ 3 địch: dụ hắn xuống rồi vây."
+    "Ba cánh đánh riêng, núi chắn giữa; chỉ có khe hở ở phía nam (giữa Diễn Châu và Tây Đô) và phía bắc (giữa Tây Đô và Thuận Hóa).",
+    "Thuyền lương đứng yên trên sông: cung thủ bắn từ bờ. Tướng Thuận Hóa chỉ rời đồi khi quân ta đã hạ 3 địch: dụ hắn xuống rồi vây.",
+    "Làng chài góc tây nam Diễn Châu còn một chiến thuyền: tới đó là có thuyền đuổi thuyền lương."
   ],
   "rewards": {
     "materials": 2
@@ -453,5 +544,29 @@
   "dialogues": {
     "pre": "p8-ch06-pre",
     "post": "p8-ch06-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        8,
+        20
+      ],
+      "name": "Lò rèn Diễn Châu",
+      "loot": {
+        "weapon": "kiem-sat"
+      }
+    },
+    {
+      "id": "lang-c",
+      "at": [
+        1,
+        20
+      ],
+      "name": "Làng chài Diễn Châu",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
 }

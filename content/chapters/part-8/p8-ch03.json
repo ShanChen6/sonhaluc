@@ -8,55 +8,92 @@
   "seed": 8102,
   "map": {
     "legend": {
-      ".": "plain",
-      "M": "mountain",
+      "c": "cave",
+      "x": "cliff",
       "f": "forest",
-      "=": "road"
+      "h": "hill",
+      "M": "mountain",
+      ".": "plain",
+      "=": "road",
+      "L": "smithy",
+      "v": "village"
     },
     "rows": [
-      "MMMMMMMMMMMMMMMMMMMMMM",
-      "MMffMMMffffMMMffMMMffM",
-      "Mf..ff..f..f..ff..f..M",
-      "=========.....========",
-      "......=========.......",
-      "Mf..ff..f..f..ff..f..M",
-      "MMffMMMffffMMMffMMMffM",
-      "MMMMMMMMMMMMMMMMMMMMMM",
-      "MMMMMMMMMMMMMMMMMMMMMM",
-      "MMMMMMMMMMMMMMMMMMMMMM"
+      "hfhhhhhhfhfhhhhhhhhhhhMfffhfhhhh",
+      "hhfM....hhfhhhfhfhhffhhhhMhfhhhM",
+      "hMhh.vv.fhhhfhfhhhhhMhhhfhhfMfhh",
+      "Mhhf....hMhMhhhhhhhhhMhhhhhhhhhh",
+      "hhhMfhhhhfMhhffhhhMhfMhhhhMhhhfh",
+      "hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh",
+      "xxxxhxxxxxxxxxxhhxxxxxxxxxhxxxxx",
+      "..f......ff...ffff..f.fff.fff.ff",
+      "ff.ff...f...f..f.ffff.ff.f.ffh.f",
+      "................................",
+      "================================",
+      "================================",
+      "................................",
+      "..ffffffffff.fff.ff.fff...f.hf..",
+      "ff.ff..ffff.ff.f.ff.fffff.f..ff.",
+      "xxxxxxxxhxxxxxxxxxxxhxxxxxxxxxxx",
+      "hhhhhhhhhhhhhhhhhhhhhhh.hhhhhhhh",
+      "MhhhhhhhhfMhMhhhhfhhhhhcfhMhhfhh",
+      "MhhMMhhhhhhhhhhfhhhhhhhhhhfhfhhM",
+      "hhMMhhhhhhhMLvfhMfMhfhffhhffhMhf",
+      "hfMhfhMhhhfMMfhMhhMfhhhhhhfhhhhh",
+      "hMhfhhhfhfffhhMfhhhfhffffhfffffh"
     ]
   },
   "areas": {
     "cuoi": {
       "tiles": [
         [
-          21,
-          3
+          31,
+          9
         ],
         [
-          21,
-          4
+          31,
+          10
+        ],
+        [
+          31,
+          11
+        ],
+        [
+          31,
+          12
         ]
       ]
     },
     "vach": {
       "tiles": [
         [
-          20,
-          2
+          29,
+          8
         ],
         [
-          19,
-          5
+          28,
+          13
         ]
       ]
     },
     "ra": {
       "rect": [
         0,
-        3,
+        9,
         0,
-        4
+        12
+      ]
+    },
+    "ban-nui": {
+      "tiles": [
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          2
+        ]
       ]
     }
   },
@@ -68,72 +105,72 @@
       "id": "le-loi",
       "unitId": "le-loi",
       "at": [
-        10,
-        1
+        15,
+        7
       ]
     },
     {
       "id": "le-lai",
       "unitId": "le-lai",
       "at": [
-        11,
-        2
+        16,
+        7
       ]
     },
     {
       "id": "nq-1",
       "unitId": "nghia-quan-lam-son",
       "at": [
-        3,
-        1
+        4,
+        8
       ]
     },
     {
       "id": "nq-2",
       "unitId": "nghia-quan-lam-son",
       "at": [
-        8,
-        6
+        11,
+        13
       ]
     },
     {
       "id": "cung-1",
       "unitId": "cung-thu-lam-son",
       "at": [
-        7,
-        2
+        13,
+        8
       ]
     },
     {
       "id": "cung-2",
       "unitId": "cung-thu-lam-son",
       "at": [
-        14,
-        5
+        19,
+        13
       ]
     },
     {
       "id": "cung-3",
       "unitId": "cung-thu-lam-son",
       "at": [
-        19,
-        6
+        25,
+        13
       ]
     },
     {
       "id": "nq-3",
       "unitId": "nghia-quan-lam-son",
       "at": [
-        16,
-        1
+        22,
+        8
       ]
     },
     {
       "id": "cung-4",
       "unitId": "cung-thu-lam-son",
       "at": [
-        4,
-        5
+        6,
+        13
       ]
     }
   ],
@@ -142,8 +179,8 @@
       "id": "ly-ban",
       "unitId": "ly-ban",
       "at": [
-        20,
-        3
+        30,
+        10
       ],
       "behavior": "march",
       "goalArea": "ra",
@@ -154,8 +191,8 @@
       "id": "xe-1",
       "unitId": "xe-luong-minh",
       "at": [
-        18,
-        4
+        28,
+        11
       ],
       "behavior": "march",
       "goalArea": "ra",
@@ -165,8 +202,8 @@
       "id": "xe-2",
       "unitId": "xe-luong-minh",
       "at": [
-        16,
-        4
+        26,
+        11
       ],
       "behavior": "march",
       "goalArea": "ra",
@@ -176,8 +213,8 @@
       "id": "xe-3",
       "unitId": "xe-luong-minh",
       "at": [
-        14,
-        4
+        24,
+        11
       ],
       "behavior": "march",
       "goalArea": "ra",
@@ -187,8 +224,8 @@
       "id": "xe-4",
       "unitId": "xe-luong-minh",
       "at": [
-        21,
-        4
+        30,
+        11
       ],
       "behavior": "march",
       "goalArea": "ra",
@@ -198,8 +235,8 @@
       "id": "lm-1",
       "unitId": "linh-minh",
       "at": [
-        19,
-        4
+        29,
+        11
       ],
       "behavior": "march",
       "goalArea": "ra"
@@ -208,8 +245,8 @@
       "id": "lm-2",
       "unitId": "linh-minh",
       "at": [
-        17,
-        3
+        27,
+        10
       ],
       "behavior": "march",
       "goalArea": "ra"
@@ -218,8 +255,8 @@
       "id": "lm-3",
       "unitId": "linh-minh",
       "at": [
-        15,
-        3
+        25,
+        10
       ],
       "behavior": "march",
       "goalArea": "ra"
@@ -228,8 +265,8 @@
       "id": "no-1",
       "unitId": "no-minh",
       "at": [
-        20,
-        4
+        31,
+        10
       ],
       "behavior": "march",
       "goalArea": "ra"
@@ -238,8 +275,8 @@
       "id": "ky-1",
       "unitId": "ky-minh",
       "at": [
-        13,
-        4
+        23,
+        10
       ],
       "behavior": "march",
       "goalArea": "ra"
@@ -288,9 +325,72 @@
           "id": "p8-ch03-mai-phuc"
         }
       ]
+    },
+    {
+      "id": "ban-nui",
+      "trigger": {
+        "reached": "ban-nui"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p8-ch03-ban-nui"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "bn-1",
+              "unitId": "cung-thu-lam-son",
+              "at": [
+                5,
+                5
+              ],
+              "auto": true,
+              "behavior": "in-range"
+            },
+            {
+              "id": "bn-2",
+              "unitId": "cung-thu-lam-son",
+              "at": [
+                7,
+                5
+              ],
+              "auto": true,
+              "behavior": "in-range"
+            }
+          ]
+        }
+      ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong hang",
+      "at": [
+        23,
+        17
+      ],
+      "loot": {
+        "weapon": "no-cung"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương ở bản trên núi",
+      "at": [
+        6,
+        2
+      ],
+      "loot": {
+        "promo": "chien-ma-lenh"
+      }
+    }
+  ],
   "objectives": {
     "primary": {
       "id": "main",
@@ -353,7 +453,8 @@
   },
   "hints": [
     "Quân Lý Bân đi qua hẻm núi từ đông sang tây. Cung nỏ đứng trong rừng hai bên vách bắn xuống.",
-    "Cho một người lên mỏm đá ở đầu hẻm phía đông (ô cột 20 hàng 3, hoặc cột 19 hàng 6) thì đá lăn chặn đường lui: quân Minh quay ra đánh. Xe lương về 0 HP là quân ta thu được."
+    "Cho một người lên mỏm đá ở đầu hẻm phía đông (hai ô đồi sát đường ở cuối hẻm) thì đá lăn chặn đường lui: quân Minh quay ra đánh. Xe lương về 0 HP là quân ta thu được.",
+    "Dốc phía tây bắc dẫn lên một bản trên núi: tới đó có thêm cung thủ."
   ],
   "rewards": {
     "materials": 2
@@ -367,5 +468,29 @@
   "dialogues": {
     "pre": "p8-ch03-pre",
     "post": "p8-ch03-post"
-  }
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        12,
+        19
+      ],
+      "name": "Lò rèn bản nam",
+      "loot": {
+        "weapon": "giao-sat"
+      }
+    },
+    {
+      "id": "ban-nam",
+      "at": [
+        13,
+        19
+      ],
+      "name": "Bản phía nam",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
 }
