@@ -111,8 +111,8 @@ export default function SaBan3D({ title, rows, legend, units, stakeAreas, navLin
   const [selected, setSelected] = useState<string | null>(null);
   const [duel, setDuel] = useState<Duel | null>(null);
   const [menu, setMenu] = useState<MenuItem[] | null>(null);
-  const [hint, setHint] = useState("Chọn một quân ta (xanh) để xem vùng đi.");
-  const api = useRef<{ setTide: (low: boolean) => void } | null>(null);
+  const [hint, setHint] = useState("Chọn một quân ta (xanh) để xem vùng đi. Bàn phím: mũi tên di ô, Enter chọn, Esc hủy, E kết thúc lượt.");
+  const api = useRef<{ setTide: (low: boolean) => void; endTurn: () => void; key: (e: KeyboardEvent) => void } | null>(null);
 
   useEffect(() => {
     let disposed = false;
@@ -140,6 +140,17 @@ export default function SaBan3D({ title, rows, legend, units, stakeAreas, navLin
     };
   }, [rows, legend, units, stakeAreas]);
 
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.target instanceof HTMLElement && e.target.closest("[role=menu]")) return;
+      if (e.target instanceof HTMLButtonElement || e.target instanceof HTMLAnchorElement)
+        if (e.key === "Enter" || e.key === " ") return;
+      api.current?.key(e);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, []);
+
   return (
     <div className="scene-go flex min-h-dvh flex-col">
       <header className="flex flex-wrap items-center gap-3 border-b border-vang-khung/40 bg-go-lo/95 px-4 py-2">
@@ -149,6 +160,14 @@ export default function SaBan3D({ title, rows, legend, units, stakeAreas, navLin
           {fps} khung/giây
         </span>
         {navLinks}
+        <button
+          type="button"
+          className="min-h-11 rounded border border-vang-khung bg-go-lo px-3 text-sm text-vang-nhat hover:bg-white/10"
+          onClick={() => api.current?.endTurn()}
+          aria-keyshortcuts="E"
+        >
+          Kết thúc lượt (E)
+        </button>
         {stakeAreas.length > 0 && (
         <button
           type="button"
@@ -170,7 +189,20 @@ export default function SaBan3D({ title, rows, legend, units, stakeAreas, navLin
           {hint}
         </p>
         {menu && !duel && (
-          <div role="menu" aria-label="Hành động" className="khung-go absolute top-3 right-3 flex min-w-44 flex-col gap-1 p-2">
+          <div
+            role="menu"
+            aria-label="Hành động"
+            className="khung-go absolute top-3 right-3 flex min-w-44 flex-col gap-1 p-2"
+            onKeyDown={(e) => {
+              const items = [...e.currentTarget.querySelectorAll<HTMLButtonElement>("[role=menuitem]")];
+              const i = items.indexOf(document.activeElement as HTMLButtonElement);
+              if (e.key === "ArrowDown" || e.key === "s") items[(i + 1) % items.length]?.focus();
+              else if (e.key === "ArrowUp" || e.key === "w") items[(i - 1 + items.length) % items.length]?.focus();
+              else if (e.key === "Escape" || e.key === "Backspace") items.at(-1)?.click();
+              else return;
+              e.preventDefault();
+            }}
+          >
             {menu.map((m, i) => (
               <button
                 key={m.label}
@@ -243,7 +275,7 @@ interface BuildOpts {
   onHint: (s: string) => void;
   onDuel: (d: Duel | null) => void;
   onMenu: (m: MenuItem[] | null) => void;
-  api: { current: { setTide: (low: boolean) => void } | null };
+  api: { current: { setTide: (low: boolean) => void; endTurn: () => void; key: (e: KeyboardEvent) => void } | null };
 }
 
 type Three = typeof THREE;
@@ -459,7 +491,6 @@ function buildScene(
   water.position.y = HIGH_TIDE;
   scene.add(water);
   let tideTarget = HIGH_TIDE;
-  o.api.current = { setTide: (low) => (tideTarget = low ? LOW_TIDE : HIGH_TIDE) };
 
   // ---------- Quân ----------
   const units = o.units.map((u) => ({ ...u }));
@@ -690,12 +721,24 @@ function buildScene(
     menuOpen = false;
     o.onMenu(null);
     o.onSelect(null);
-    if (units.filter((v) => v.side === "ta").every((v) => acted.has(v.id))) {
-      // Hết lượt: mọi quân ta sáng lại (bản thử không có lượt địch).
-      for (const v of units) if (acted.has(v.id)) dim(v, false);
-      acted.clear();
-      o.onHint("Lượt mới: mọi quân ta đã sẵn sàng.");
-    } else o.onHint("Chọn một quân ta (xanh) để xem vùng đi.");
+    if (units.filter((v) => v.side === "ta").every((v) => acted.has(v.id))) newTurn();
+    else o.onHint("Chọn một quân ta (xanh) để xem vùng đi.");
+  };
+  // Lượt mới (bản thử chưa có lượt địch): quân ta sáng lại, camera và con trỏ về chủ tướng.
+  let turn = 1;
+  const newTurn = () => {
+    for (const v of units) if (acted.has(v.id)) dim(v, false);
+    acted.clear();
+    selected = null;
+    clearRange();
+    o.onSelect(null);
+    turn++;
+    const lord = units.find((v) => v.lord) ?? units.find((v) => v.side === "ta");
+    if (lord) {
+      setCursor(lord.x, lord.y);
+      panTo(lord.x, lord.y);
+    }
+    o.onHint(`Lượt ${turn}: mọi quân ta đã sẵn sàng.`);
   };
   const openMenu = (u: (typeof units)[number], from: [number, number], fromRot: number) => {
     menuOpen = true;
@@ -732,11 +775,75 @@ function buildScene(
     ]);
   };
 
+  // ---------- Con trỏ ô (bàn phím) và lia camera ----------
+  const cursor = new T.Mesh(
+    new T.RingGeometry(0.4, 0.5, 4, 1, Math.PI / 4),
+    new T.MeshBasicMaterial({ color: "#f3d48a", transparent: true, opacity: 0.95, depthWrite: false, side: T.DoubleSide }),
+  );
+  cursor.rotation.x = -Math.PI / 2;
+  cursor.scale.setScalar(Math.SQRT2);
+  scene.add(cursor);
+  const cur = { x: 0, y: 0 };
+  const setCursor = (x: number, y: number) => {
+    cur.x = Math.min(W - 1, Math.max(0, x));
+    cur.y = Math.min(H - 1, Math.max(0, y));
+  };
+  let pan: THREE.Vector3 | null = null;
+  const panTo = (x: number, y: number) => (pan = new T.Vector3(wx(x), 0, wz(y)));
+  const onKey = (e: KeyboardEvent) => {
+    if (duelScene || menuOpen || tweens.length) return;
+    const k = e.key;
+    const d: Record<string, [number, number]> = {
+      ArrowUp: [0, -1],
+      ArrowDown: [0, 1],
+      ArrowLeft: [-1, 0],
+      ArrowRight: [1, 0],
+      w: [0, -1],
+      s: [0, 1],
+      a: [-1, 0],
+      d: [1, 0],
+    };
+    const step = d[k];
+    if (step) {
+      setCursor(cur.x + step[0], cur.y + step[1]);
+      // Con trỏ ra gần mép màn hình thì camera đi theo.
+      const v = new T.Vector3(wx(cur.x), 0, wz(cur.y)).project(camera);
+      if (Math.abs(v.x) > 0.7 || Math.abs(v.y) > 0.6) panTo(cur.x, cur.y);
+    } else if (k === "Enter" || k === " ") act(cur.x, cur.y);
+    else if (k === "Escape" || k === "Backspace") {
+      if (selected) {
+        setCursor(selected.x, selected.y);
+        selected = null;
+        clearRange();
+        o.onSelect(null);
+        o.onHint("Chọn một quân ta (xanh) để xem vùng đi.");
+      }
+    } else if (k === "e" || k === "E") newTurn();
+    else if (k === "Tab") {
+      // Tab: nhảy tới quân ta kế tiếp chưa hành động.
+      const ready = units.filter((v) => v.side === "ta" && !acted.has(v.id));
+      if (!ready.length) return;
+      const i = ready.findIndex((v) => v.x === cur.x && v.y === cur.y);
+      const n = ready[(i + (e.shiftKey ? ready.length - 1 : 1)) % ready.length]!;
+      setCursor(n.x, n.y);
+      panTo(n.x, n.y);
+    } else return;
+    e.preventDefault();
+  };
+  o.api.current = { setTide: (low) => (tideTarget = low ? LOW_TIDE : HIGH_TIDE), endTurn: () => newTurn(), key: onKey };
+  {
+    const lord = o.units.find((v) => v.lord) ?? o.units.find((v) => v.side === "ta");
+    if (lord) setCursor(lord.x, lord.y);
+  }
+
   // ---------- Chọn bằng chuột / chạm ----------
   const ray = new T.Raycaster();
   const ndc = new T.Vector2();
   let downAt: [number, number] | null = null;
-  const onDown = (e: PointerEvent) => (downAt = [e.clientX, e.clientY]);
+  const onDown = (e: PointerEvent) => {
+    downAt = [e.clientX, e.clientY];
+    pan = null;
+  };
   const onUp = (e: PointerEvent) => {
     if (!downAt || Math.hypot(e.clientX - downAt[0], e.clientY - downAt[1]) > 6 || duelScene || menuOpen || tweens.length) return;
     const r = renderer.domElement.getBoundingClientRect();
@@ -759,6 +866,10 @@ function buildScene(
       x = hit.instanceId % W;
       y = Math.floor(hit.instanceId / W);
     }
+    setCursor(x, y);
+    act(x, y);
+  };
+  const act = (x: number, y: number) => {
     const there = occupied(x, y);
     if (selected && there && there.side !== selected.side && atkSet.has(y * W + x)) {
       // Đi tới ô kề địch gần nhất trong vùng đi rồi đánh.
@@ -887,6 +998,18 @@ function buildScene(
       stepDuel(dt);
       if (duelScene && duelCam) renderer.render(duelScene, duelCam);
       return;
+    }
+    cursor.position.set(wx(cur.x), overlayY(cur.x, cur.y) + 0.01, wz(cur.y));
+    (cursor.material as THREE.MeshBasicMaterial).opacity = 0.65 + Math.sin(elapsed * 5) * 0.3;
+    if (pan) {
+      const k = Math.min(1, dt * 5);
+      const dx = (pan.x - controls.target.x) * k;
+      const dz = (pan.z - controls.target.z) * k;
+      controls.target.x += dx;
+      controls.target.z += dz;
+      camera.position.x += dx;
+      camera.position.z += dz;
+      if (Math.hypot(pan.x - controls.target.x, pan.z - controls.target.z) < 0.02) pan = null;
     }
     controls.update();
     // Giữ tâm nhìn trong bản đồ: kéo không ra được vùng trống.
