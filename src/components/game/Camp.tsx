@@ -76,8 +76,6 @@ export interface RosterRow {
   takeOptions: { key: string; label: string }[];
   /** Gục ở trận trước: vào trận với ít HP hơn. */
   wounded: boolean;
-  /** Tên thuốc sẽ dùng để chữa (trong túi hoặc kho); không có thì không chữa được. */
-  treatWith?: string;
 }
 
 /** Một mặt hàng ở cửa hàng hoặc một món bán lại được. */
@@ -157,7 +155,6 @@ export function Prep({
   onView,
   onPromote,
   onRepair,
-  onTreat,
   onEquip,
   onDeploy,
   money,
@@ -194,7 +191,6 @@ export function Prep({
   onView: (r: ConversationRef) => void;
   onPromote: (unitId: string, classId: string) => void;
   onRepair: (unitId: string) => void;
-  onTreat: (unitId: string) => void;
   onEquip: (unitId: string, index: number) => void;
   onDeploy: (slotId: string, unitId: string) => void;
   /** Tiền (quan). */
@@ -289,11 +285,6 @@ export function Prep({
                     Thăng cấp: {p.label}
                   </Button>
                 ))}
-                {u.wounded && u.treatWith && (
-                  <Button variant="secondary" onClick={() => onTreat(u.id)}>
-                    Chữa thương ({u.treatWith})
-                  </Button>
-                )}
                 {u.canRepair && (
                   <Button variant="secondary" onClick={() => onRepair(u.id)}>
                     Sửa vũ khí ({repairCost} vật liệu)

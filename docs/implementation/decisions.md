@@ -6,6 +6,7 @@ Ngày theo giờ Việt Nam (UTC+7).
 
 | Ngày | Quyết định | Chi tiết |
 | :--- | :--- | :--- |
+| 08/12/2026 | **Thuốc hồi máu chỉ dùng khi còn HP**: đã gục thì không dùng vật phẩm; bị thương không chữa bằng thuốc ngoài trận, tự lành sau một trận thắng không gục | [combat-spec.md](combat-spec.md#bị-thương) |
 | 08/12/2026 | **Không có permadeath; gục trong trận = bị thương** (đóng câu hỏi mở số 3). Chết theo cốt truyện vẫn do kịch bản quyết định. Nhân vật gục (kể cả rút lui, bị bắt) ở trận thắng thì trận kế tiếp vào trận với 70% HP (`rules.wounded`, số tạm), thắng trận đó mà không gục thì lành. Trận tập (`practice`) không tính | [combat-spec.md](combat-spec.md#bị-thương) |
 | 08/12/2026 | **Email (tùy chọn) để lấy lại mật khẩu** cho tài khoản tên đăng nhập: ghi khi đăng ký hoặc ở màn Tài khoản, đường dẫn đặt lại 30 phút dùng một lần; gửi thư qua **Gmail** (mật khẩu ứng dụng, chưa cần tên miền riêng), Resend khi có tên miền | [accounts.md](accounts.md) mục 1a |
 | 08/12/2026 | **Hero landing là slider mỗi phần một slide**; ảnh giữ chất liệu màu tranh phong cảnh Hoa Lư (nắng vàng, sương, bán tả thực) nhưng **nội dung phải đúng phần** (nhân vật chính, trận chính); làm **chân dung nhân vật chính trước** rồi dùng làm ảnh tham chiếu cho key art | [nhan-dien.md](../design/art/prompts/nhan-dien.md) mục 7b |

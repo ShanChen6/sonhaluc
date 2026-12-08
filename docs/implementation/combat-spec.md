@@ -274,5 +274,5 @@ Shan chốt 08/12/2026: không có permadeath. Nhân vật chính chỉ chết k
 - Khi thắng trận, nhân vật phe ta có HP 0 (gục, rút lui hay bị bắt; không tính thoát khỏi bản đồ theo nhiệm vụ) được ghi `wounded` trong đội hình (`RosterEntry.wounded`).
 - Trận kế tiếp (chương chính hay Diễn võ trường), nhân vật đó vào trận với `rules.wounded.hpPercent`% HP tối đa (tạm 70%). Trận đó thắng mà không gục thì lành, gục nữa thì vẫn bị thương.
 - Trận tập (`practice`) không gây bị thương. Màn chuẩn bị và báo cáo chương ghi "Bị thương".
-- Chữa ngoài trận (Shan 08/12/2026): ở màn chuẩn bị, nút "Chữa thương" tiêu một lượt dùng của thuốc hồi máu (đồ dùng có hiệu ứng `heal`), lấy trong túi nhân vật trước rồi tới kho; chữa xong vào trận đủ HP (`treatWound`).
+- Thuốc hồi máu chỉ dùng được khi còn HP (Shan 08/12/2026): nhân vật đã gục không dùng được vật phẩm, và bị thương không chữa bằng thuốc ngoài trận. Vào trận sau với ít HP thì vẫn uống thuốc trong trận được như thường.
 
