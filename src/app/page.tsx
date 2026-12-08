@@ -99,52 +99,64 @@ export default function Home() {
       </header>
 
       <main id="noi-dung">
-        {/* Hero: huy hiệu núi sông + chữ trên nền gỗ. Ảnh hero riêng (prompt trong docs/design/art/prompts/nhan-dien.md)
-            sẽ thay khối logo khi Shan tạo xong. */}
-        <section aria-labelledby="ten-game" className="mx-auto max-w-6xl px-4 pt-10 pb-16 sm:px-6 lg:pt-16">
-          <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:gap-14">
-            <h1
-              id="ten-game"
-              className="mx-auto w-full max-w-sm bg-[radial-gradient(closest-side_at_50%_30%,rgb(62_138_122/0.3),transparent)] sm:max-w-md lg:max-w-none"
-            >
-              <Logo priority className="h-auto w-full drop-shadow-[0_12px_30px_rgb(0_0_0/0.6)]" />
-            </h1>
-            <div className="text-center lg:text-left">
-              <p className="kicker">Game chiến thuật theo lượt</p>
-              <p className="chu-thep-vang mt-4 text-3xl leading-tight font-bold text-balance sm:text-4xl">
-                Từ Bạch Đằng đến Đống Đa
-              </p>
-              <p className="mt-5 text-lg leading-relaxed text-pretty sm:text-xl">
-                Cầm quân qua tám thế kỷ sử Việt, từ cọc gỗ Bạch Đằng năm 938 tới mùa xuân Đống Đa năm 1789, trên những
-                tấm bản đồ ô vuông mà mỗi trận là một câu đố.
-              </p>
-              <div className="mt-8 flex flex-wrap justify-center gap-3 lg:justify-start">
-                <ButtonLink href="/game" size="lg">
-                  Chơi ngay
-                </ButtonLink>
-                <ButtonAnchor href="#cac-phan" variant="secondary" size="lg">
-                  Xem mười phần
-                </ButtonAnchor>
-              </div>
-              <p className="mt-4 text-sm text-tren-go-nhat">
-                Miễn phí, chơi trên trình duyệt, máy tính hay điện thoại.
-              </p>
-            </div>
+        {/* Hero: tranh sông núi mười phần (Shan tạo, prompt docs/design/art/prompts/nhan-dien.md mục 4) trải ngang,
+            huy hiệu và chữ đặt bên dưới, chồng lên mép tranh. */}
+        <section aria-labelledby="ten-game" className="pb-16">
+          <div className="relative mx-auto max-w-[1920px] overflow-hidden">
+            <Image
+              src="/brand/hero.webp"
+              alt="Tranh sơn mài dải sông núi Việt Nam từ bắc vào nam: cọc Bạch Đằng, đồng cờ lau, thành Thăng Long, thuyền chiến, đồn trên núi, trại trong rừng, lũy ven biển và cây hoa đào"
+              width={1916}
+              height={821}
+              priority
+              unoptimized
+              className="aspect-[4/3] h-auto w-full object-cover object-[center_55%] sm:aspect-[1916/821] sm:max-h-[min(560px,62vh)]"
+            />
+            {/* Mép tranh tan vào nền mực. */}
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_bottom,transparent_55%,var(--color-go)),linear-gradient(to_right,var(--color-go),transparent_8%,transparent_92%,var(--color-go))]"
+            />
           </div>
 
-          <dl className="mx-auto mt-12 grid max-w-3xl grid-cols-2 gap-px overflow-hidden rounded-sm border-[1.5px] border-vien-go bg-vien-go shadow-xl shadow-black/40 sm:grid-cols-4">
-            {[
-              ["Phần", String(parts.length)],
-              ["Chương", String(totalMain)],
-              ["Ngoại truyện", String(totalSide)],
-              ["Năm", "931–1789"],
-            ].map(([label, value]) => (
-              <div key={label} className="flex flex-col-reverse items-center bg-go-panel px-3 py-4">
-                <dt className="text-sm text-tren-go-nhat">{label}</dt>
-                <dd className="text-2xl font-bold text-vang-nhat tabular-nums">{value}</dd>
-              </div>
-            ))}
-          </dl>
+          <div className="relative mx-auto -mt-16 max-w-3xl px-4 text-center sm:-mt-24 sm:px-6">
+            <h1 id="ten-game" className="mx-auto w-full max-w-[16rem] sm:max-w-[18rem]">
+              <Logo priority className="h-auto w-full drop-shadow-[0_12px_30px_rgb(0_0_0/0.75)]" />
+            </h1>
+            <p className="kicker mt-6">Game chiến thuật theo lượt</p>
+            <p className="chu-thep-vang mt-3 text-3xl leading-tight font-bold text-balance sm:text-4xl">
+              Từ Bạch Đằng đến Đống Đa
+            </p>
+            <p className="mt-5 text-lg leading-relaxed text-pretty sm:text-xl">
+              Cầm quân qua tám thế kỷ sử Việt, từ cọc gỗ Bạch Đằng năm 938 tới mùa xuân Đống Đa năm 1789, trên những tấm
+              bản đồ ô vuông mà mỗi trận là một câu đố.
+            </p>
+            <div className="mt-8 flex flex-wrap justify-center gap-3">
+              <ButtonLink href="/game" size="lg">
+                Chơi ngay
+              </ButtonLink>
+              <ButtonAnchor href="#cac-phan" variant="secondary" size="lg">
+                Xem mười phần
+              </ButtonAnchor>
+            </div>
+            <p className="mt-4 text-sm text-tren-go-nhat">Miễn phí, chơi trên trình duyệt, máy tính hay điện thoại.</p>
+          </div>
+
+          <div className="mx-auto max-w-6xl px-4 sm:px-6">
+            <dl className="mx-auto mt-12 grid max-w-3xl grid-cols-2 gap-px overflow-hidden rounded-sm border-[1.5px] border-vien-go bg-vien-go shadow-xl shadow-black/40 sm:grid-cols-4">
+              {[
+                ["Phần", String(parts.length)],
+                ["Chương", String(totalMain)],
+                ["Ngoại truyện", String(totalSide)],
+                ["Năm", "931–1789"],
+              ].map(([label, value]) => (
+                <div key={label} className="flex flex-col-reverse items-center bg-go-panel px-3 py-4">
+                  <dt className="text-sm text-tren-go-nhat">{label}</dt>
+                  <dd className="text-2xl font-bold text-vang-nhat tabular-nums">{value}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
         </section>
 
         <section aria-labelledby="cac-phan" className="scroll-mt-16 px-3 py-4 sm:px-6">
@@ -189,9 +201,7 @@ export default function Home() {
             <div className="mt-10 grid gap-x-10 gap-y-8 md:grid-cols-2">
               {FEATURES.map((f, i) => (
                 <article key={f.title} className="flex gap-4">
-                  <Seal>
-                    {i + 1}
-                  </Seal>
+                  <Seal>{i + 1}</Seal>
                   <div>
                     <h3 className="text-lg font-bold text-vang-nhat">{f.title}</h3>
                     <p className="mt-2 leading-relaxed text-tren-go">{f.body}</p>
