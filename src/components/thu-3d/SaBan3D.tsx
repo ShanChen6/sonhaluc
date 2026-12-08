@@ -28,6 +28,11 @@ interface Props {
   navLinks?: ReactNode;
 }
 
+interface MenuItem {
+  label: string;
+  run: () => void;
+}
+
 interface Duel {
   attacker: ProtoUnit;
   defender: ProtoUnit;
@@ -105,6 +110,7 @@ export default function SaBan3D({ title, rows, legend, units, stakeAreas, navLin
   const [lowTide, setLowTide] = useState(false);
   const [selected, setSelected] = useState<string | null>(null);
   const [duel, setDuel] = useState<Duel | null>(null);
+  const [menu, setMenu] = useState<MenuItem[] | null>(null);
   const [hint, setHint] = useState("Chọn một quân ta (xanh) để xem vùng đi.");
   const api = useRef<{ setTide: (low: boolean) => void } | null>(null);
 
@@ -124,6 +130,7 @@ export default function SaBan3D({ title, rows, legend, units, stakeAreas, navLin
         onSelect: setSelected,
         onHint: setHint,
         onDuel: setDuel,
+        onMenu: setMenu,
         api,
       });
     })();
@@ -162,6 +169,22 @@ export default function SaBan3D({ title, rows, legend, units, stakeAreas, navLin
           {selected ? `${units.find((u) => u.id === selected)?.name}: ` : ""}
           {hint}
         </p>
+        {menu && !duel && (
+          <div role="menu" aria-label="Hành động" className="khung-go absolute top-3 right-3 flex min-w-44 flex-col gap-1 p-2">
+            {menu.map((m, i) => (
+              <button
+                key={m.label}
+                type="button"
+                role="menuitem"
+                autoFocus={i === 0}
+                onClick={m.run}
+                className="min-h-11 rounded px-3 text-left text-tren-go hover:bg-white/10 focus-visible:bg-white/10"
+              >
+                {m.label}
+              </button>
+            ))}
+          </div>
+        )}
         {duel && <DuelPanel duel={duel} />}
       </div>
     </div>
@@ -219,6 +242,7 @@ interface BuildOpts {
   onSelect: (id: string | null) => void;
   onHint: (s: string) => void;
   onDuel: (d: Duel | null) => void;
+  onMenu: (m: MenuItem[] | null) => void;
   api: { current: { setTide: (low: boolean) => void } | null };
 }
 
@@ -255,7 +279,7 @@ function buildScene(
   const sky = new T.Color("#e9cf9c");
   const scene = new T.Scene();
   scene.background = sky;
-  scene.fog = new T.Fog(sky, 34, 70);
+  scene.fog = new T.Fog(sky, 30, 60);
 
   const camera = new T.PerspectiveCamera(36, 1, 0.1, 200);
   // Mở cảnh nhìn vào quân chủ tướng; màn dọc (điện thoại) lùi xa hơn để thấy đủ đội hình.
@@ -269,7 +293,7 @@ function buildScene(
   controls.maxPolarAngle = 1.15;
   controls.minPolarAngle = 0.45;
   controls.minDistance = 8;
-  controls.maxDistance = 42;
+  controls.maxDistance = 26;
 
   scene.add(new T.HemisphereLight("#fff1d6", "#4a3a26", 1.1));
   const sun = new T.DirectionalLight("#ffd79a", 2.2);
@@ -301,6 +325,58 @@ function buildScene(
       tiles.setColorAt(i, col);
     }
   scene.add(tiles);
+
+  // ---------- Viền cảnh ngoài bản đồ (không đi vào được) ----------
+  // Kéo dài địa hình mép ra RIM ô: sông/bãi bùn chảy tiếp, đất liền chuyển dần thành rừng, đồi rồi núi.
+  const RIM = 14;
+  const WATERY = new Set(["river", "bridge", "mudflat", "shallow-water"]);
+  const rimCells: { x: number; y: number; t: string; top: number }[] = [];
+  for (let y = -RIM; y < H + RIM; y++)
+    for (let x = -RIM; x < W + RIM; x++) {
+      if (x >= 0 && y >= 0 && x < W && y < H) continue;
+      const cx = Math.min(W - 1, Math.max(0, x));
+      const cy = Math.min(H - 1, Math.max(0, y));
+      const d = Math.max(cx - x, x - cx, cy - y, y - cy);
+      const edge = terrainAt(cx, cy);
+      const r = hash(x, y, 7);
+      let t: string;
+      let top: number;
+      if (WATERY.has(edge)) {
+        t = "river";
+        top = HEIGHT.river!;
+      } else if (d >= 5 + Math.floor(r * 3)) {
+        t = "mountain";
+        top = 0.5 + (d - 4) * 0.35 + r * 0.6;
+      } else if (d >= 3 || edge === "forest" || r > 0.7) {
+        t = r > 0.35 ? "forest" : "hill";
+        top = t === "hill" ? 0.4 + r * 0.4 : 0.14;
+      } else {
+        t = edge === "mountain" || edge === "cliff" || edge === "citadel-wall" ? "mountain" : "plain";
+        top = t === "mountain" ? 1 + r : 0.12;
+      }
+      rimCells.push({ x, y, t, top });
+    }
+  const rim = new T.InstancedMesh(tileGeo, new T.MeshStandardMaterial({ roughness: 1 }), rimCells.length);
+  rim.receiveShadow = true;
+  rimCells.forEach((c, i) => {
+    const h = c.top + 1.2;
+    rim.setMatrixAt(i, m4.makeScale(1, h, 1).setPosition(wx(c.x), c.top - h / 2, wz(c.y)));
+    col.set(COLOR[c.t] ?? "#a3a76a").offsetHSL(0, -0.06, -0.07 + (hash(c.x, c.y, 3) - 0.5) * 0.05);
+    rim.setColorAt(i, col);
+  });
+  scene.add(rim);
+  // Khung gỗ mảnh đánh dấu mép vùng chơi.
+  const frameMat = new T.MeshStandardMaterial({ color: "#6b4a22", roughness: 0.8 });
+  for (const [sx, sz, px, pz] of [
+    [W + 0.3, 0.12, 0, -H / 2 - 0.06],
+    [W + 0.3, 0.12, 0, H / 2 + 0.06],
+    [0.12, H + 0.3, -W / 2 - 0.06, 0],
+    [0.12, H + 0.3, W / 2 + 0.06, 0],
+  ] as const) {
+    const bar = new T.Mesh(new T.BoxGeometry(sx, 0.08, sz), frameMat);
+    bar.position.set(px, 0.2, pz);
+    scene.add(bar);
+  }
 
   // ---------- Trang trí: cây, nhà, lau, cầu ----------
   const deco: { geo: THREE.BufferGeometry; color: string; mats: THREE.Matrix4[] }[] = [];
@@ -343,6 +419,15 @@ function buildScene(
           );
       if (t === "bridge") plank.push(new T.Matrix4().setPosition(wx(x), 0.1, wz(y)));
     }
+  for (const c of rimCells)
+    if (c.t === "forest")
+      for (let k = 0; k < 3; k++) {
+        const px = wx(c.x) + (hash(c.x, c.y, k) - 0.5) * 0.6;
+        const pz = wz(c.y) + (hash(c.x, c.y, k + 9) - 0.5) * 0.6;
+        const sz = 0.9 + hash(c.x, c.y, k + 4) * 0.6;
+        trunk.push(new T.Matrix4().makeScale(sz, sz, sz).setPosition(px, c.top + 0.12 * sz, pz));
+        crown.push(new T.Matrix4().makeScale(sz, sz, sz).setPosition(px, c.top + 0.55 * sz, pz));
+      }
   // Cọc: ở các bãi cắm cọc, trên ô sông và bãi bùn, đỉnh cọc thấp hơn mặt nước lúc triều lên.
   for (const [x0, y0, x1, y1] of o.stakeAreas)
     for (let y = y0; y <= y1; y++)
@@ -367,7 +452,7 @@ function buildScene(
 
   // ---------- Mặt nước ----------
   const water = new T.Mesh(
-    new T.PlaneGeometry(W + 0.5, H + 0.5, 48, 32),
+    new T.PlaneGeometry(W + RIM * 2, H + RIM * 2, 64, 48),
     new T.MeshStandardMaterial({ color: "#3a7f86", transparent: true, opacity: 0.78, roughness: 0.15, metalness: 0.1 }),
   );
   water.rotation.x = -Math.PI / 2;
@@ -382,7 +467,7 @@ function buildScene(
   for (const u of units) {
     const g = u.boat ? makeBoat(T) : makeFigure(T, u.side, u.lord ?? false, 1.5);
     g.position.set(wx(u.x), u.boat ? 0.02 : topOf(u.x, u.y), wz(u.y));
-    g.rotation.y = u.side === "ta" ? Math.PI / 2 : -Math.PI / 2;
+    g.rotation.y = u.side === "ta" ? 0 : Math.PI;
     g.userData.id = u.id;
     scene.add(g);
     figures.set(u.id, g);
@@ -407,6 +492,12 @@ function buildScene(
   let moveSet = new Set<number>();
   let atkSet = new Set<number>();
   let selected: (typeof units)[number] | null = null;
+  let prev = new Map<number, number>();
+  const pathTo = (k: number) => {
+    const path: number[] = [];
+    for (let c: number | undefined = k; c !== undefined && prev.has(c); c = prev.get(c)) path.unshift(c);
+    return path;
+  };
 
   const occupied = (x: number, y: number) => units.find((u) => u.x === x && u.y === y);
   const passable = (u: ProtoUnit, x: number, y: number) => {
@@ -418,6 +509,7 @@ function buildScene(
 
   const showRange = (u: (typeof units)[number]) => {
     const dist = new Map<number, number>([[u.y * W + u.x, 0]]);
+    prev = new Map();
     const q: [number, number][] = [[u.x, u.y]];
     while (q.length) {
       const [x, y] = q.shift()!;
@@ -435,6 +527,7 @@ function buildScene(
         const other = occupied(nx, ny);
         if (other && other.side !== u.side) continue;
         dist.set(ny * W + nx, d + 1);
+        prev.set(ny * W + nx, y * W + x);
         q.push([nx, ny]);
       }
     }
@@ -471,13 +564,14 @@ function buildScene(
   };
 
   // ---------- Đi bộ có tween ----------
-  const tweens: { obj: THREE.Object3D; from: THREE.Vector3; to: THREE.Vector3; t: number; dur: number; done?: () => void }[] = [];
+  // Đi theo đường BFS, từng ô một, quay mặt theo hướng mỗi bước (không đi xuyên địa hình).
+  const tweens: { obj: THREE.Object3D; pts: THREE.Vector3[]; t: number; done?: () => void }[] = [];
+  const STEP = 0.16;
   const moveTo = (u: (typeof units)[number], x: number, y: number, done?: () => void) => {
     const g = figures.get(u.id)!;
-    const to = new T.Vector3(wx(x), u.boat ? 0.02 : topOf(x, y), wz(y));
-    g.lookAt(to.x, g.position.y, to.z);
-    g.rotation.y += Math.PI / 2;
-    tweens.push({ obj: g, from: g.position.clone(), to, t: 0, dur: 0.35 + 0.06 * (Math.abs(u.x - x) + Math.abs(u.y - y)), done });
+    const path = pathTo(y * W + x);
+    const pts = [g.position.clone(), ...path.map((k) => new T.Vector3(wx(k % W), u.boat ? 0.02 : topOf(k % W, Math.floor(k / W)), wz(Math.floor(k / W))))];
+    tweens.push({ obj: g, pts, t: 0, done });
     u.x = x;
     u.y = y;
   };
@@ -532,11 +626,12 @@ function buildScene(
       if (g) scene.remove(g);
       units.splice(units.indexOf(duelData.def), 1);
     }
+    const att = duelData?.att;
     duelScene = null;
     duelCam = null;
     duelData = null;
     o.onDuel(null);
-    o.onHint("Chọn một quân ta (xanh) để xem vùng đi.");
+    if (att) finish(att);
   };
   const stepDuel = (dt: number) => {
     if (!duelData || !duelCam) return;
@@ -576,20 +671,94 @@ function buildScene(
     if (t > 4.2) endDuel();
   };
 
+  // ---------- Menu hành động sau khi đi (kiểu SRPG): Đánh / Chờ / Quay lại ----------
+  const acted = new Set<string>();
+  let menuOpen = false;
+  const dim = (u: ProtoUnit, on: boolean) =>
+    figures.get(u.id)?.traverse((ob) => {
+      const m = (ob as THREE.Mesh).material as THREE.MeshStandardMaterial | undefined;
+      if (m && "color" in m) {
+        if (on) {
+          m.userData.base ??= m.color.getHex();
+          m.color.multiplyScalar(0.45);
+        } else if (m.userData.base !== undefined) m.color.setHex(m.userData.base as number);
+      }
+    });
+  const finish = (u: ProtoUnit) => {
+    acted.add(u.id);
+    dim(u, true);
+    menuOpen = false;
+    o.onMenu(null);
+    o.onSelect(null);
+    if (units.filter((v) => v.side === "ta").every((v) => acted.has(v.id))) {
+      // Hết lượt: mọi quân ta sáng lại (bản thử không có lượt địch).
+      for (const v of units) if (acted.has(v.id)) dim(v, false);
+      acted.clear();
+      o.onHint("Lượt mới: mọi quân ta đã sẵn sàng.");
+    } else o.onHint("Chọn một quân ta (xanh) để xem vùng đi.");
+  };
+  const openMenu = (u: (typeof units)[number], from: [number, number], fromRot: number) => {
+    menuOpen = true;
+    o.onSelect(u.id);
+    const foes = units.filter((v) => v.side !== u.side && Math.abs(v.x - u.x) + Math.abs(v.y - u.y) === 1);
+    o.onHint(foes.length ? "Chọn hành động: đánh quân địch kề bên, hoặc chờ." : "Chọn hành động.");
+    o.onMenu([
+      ...foes.map((f) => ({
+        label: `Đánh ${f.name}`,
+        run: () => {
+          const g = figures.get(u.id)!;
+          g.rotation.y = Math.atan2(-(f.y - u.y), f.x - u.x);
+          menuOpen = false;
+          o.onMenu(null);
+          startDuel(u, f);
+        },
+      })),
+      { label: "Chờ", run: () => finish(u) },
+      {
+        label: "Quay lại",
+        run: () => {
+          const g = figures.get(u.id)!;
+          u.x = from[0];
+          u.y = from[1];
+          g.position.set(wx(u.x), u.boat ? 0.02 : topOf(u.x, u.y), wz(u.y));
+          g.rotation.y = fromRot;
+          menuOpen = false;
+          o.onMenu(null);
+          selected = u;
+          o.onHint("Ô xanh là vùng đi; bấm quân địch trên ô đỏ để giao chiến.");
+          showRange(u);
+        },
+      },
+    ]);
+  };
+
   // ---------- Chọn bằng chuột / chạm ----------
   const ray = new T.Raycaster();
   const ndc = new T.Vector2();
   let downAt: [number, number] | null = null;
   const onDown = (e: PointerEvent) => (downAt = [e.clientX, e.clientY]);
   const onUp = (e: PointerEvent) => {
-    if (!downAt || Math.hypot(e.clientX - downAt[0], e.clientY - downAt[1]) > 6 || duelScene) return;
+    if (!downAt || Math.hypot(e.clientX - downAt[0], e.clientY - downAt[1]) > 6 || duelScene || menuOpen || tweens.length) return;
     const r = renderer.domElement.getBoundingClientRect();
     ndc.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
     ray.setFromCamera(ndc, camera);
-    const hit = ray.intersectObject(tiles)[0];
-    if (hit?.instanceId === undefined) return;
-    const x = hit.instanceId % W;
-    const y = Math.floor(hit.instanceId / W);
+    // Bấm trúng hình quân thì lấy ô của quân đó (trước đây tia đi xuyên qua người, trúng ô phía sau).
+    const figHit = ray.intersectObjects([...figures.values()], true)[0];
+    let x: number;
+    let y: number;
+    if (figHit) {
+      let obj: THREE.Object3D | null = figHit.object;
+      while (obj && obj.userData.id === undefined) obj = obj.parent;
+      const u = units.find((v) => v.id === obj?.userData.id);
+      if (!u) return;
+      x = u.x;
+      y = u.y;
+    } else {
+      const hit = ray.intersectObject(tiles)[0];
+      if (hit?.instanceId === undefined) return;
+      x = hit.instanceId % W;
+      y = Math.floor(hit.instanceId / W);
+    }
     const there = occupied(x, y);
     if (selected && there && there.side !== selected.side && atkSet.has(y * W + x)) {
       // Đi tới ô kề địch gần nhất trong vùng đi rồi đánh.
@@ -605,18 +774,22 @@ function buildScene(
       clearRange();
       selected = null;
       o.onSelect(null);
-      moveTo(att, ax!, ay!, () => startDuel(att, there));
+      moveTo(att, ax!, ay!, () => {
+        figures.get(att.id)!.rotation.y = Math.atan2(-(there.y - att.y), there.x - att.x);
+        startDuel(att, there);
+      });
       return;
     }
-    if (selected && moveSet.has(y * W + x) && !there) {
-      moveTo(selected, x, y);
+    if (selected && moveSet.has(y * W + x) && (!there || there === selected)) {
+      const u = selected;
+      const from: [number, number] = [u.x, u.y];
+      const fromRot = figures.get(u.id)!.rotation.y;
       clearRange();
       selected = null;
-      o.onSelect(null);
-      o.onHint("Chọn một quân ta (xanh) để xem vùng đi.");
+      moveTo(u, x, y, () => openMenu(u, from, fromRot));
       return;
     }
-    if (there && there.side === "ta") {
+    if (there && there.side === "ta" && !acted.has(there.id)) {
       selected = there;
       o.onSelect(there.id);
       o.onHint("Ô xanh là vùng đi; bấm quân địch trên ô đỏ để giao chiến.");
@@ -631,6 +804,15 @@ function buildScene(
   renderer.domElement.addEventListener("pointerdown", onDown);
   // Móc cho kiểm thử: đổi tọa độ ô sang tọa độ màn hình.
   (window as unknown as { __thu3d?: unknown }).__thu3d = {
+    newTurn: () => {
+      for (const v of units) if (acted.has(v.id)) dim(v, false);
+      acted.clear();
+    },
+    focus: (x: number, y: number) => {
+      const d = camera.position.clone().sub(controls.target);
+      controls.target.set(wx(x), 0, wz(y));
+      camera.position.copy(controls.target).add(d);
+    },
     screen: (x: number, y: number) => {
       const v = new T.Vector3(wx(x), topOf(x, y), wz(y)).project(camera);
       const r = renderer.domElement.getBoundingClientRect();
@@ -680,10 +862,21 @@ function buildScene(
     for (let i = tweens.length - 1; i >= 0; i--) {
       const tw = tweens[i]!;
       tw.t += dt;
-      const k = Math.min(1, tw.t / tw.dur);
-      tw.obj.position.lerpVectors(tw.from, tw.to, k);
-      animateLegs(tw.obj as THREE.Group, k < 1 ? elapsed : 0);
-      if (k >= 1) {
+      const segs = tw.pts.length - 1;
+      const f = Math.min(segs, tw.t / STEP);
+      const seg = Math.min(segs - 1, Math.floor(f));
+      if (segs > 0) {
+        const a = tw.pts[seg]!;
+        const b = tw.pts[seg + 1]!;
+        const k = f - seg;
+        tw.obj.position.lerpVectors(a, b, k);
+        // Nhảy nhẹ khi lên xuống bậc địa hình.
+        tw.obj.position.y += Math.sin(k * Math.PI) * (Math.abs(b.y - a.y) > 0.05 ? 0.15 : 0.03);
+        tw.obj.rotation.y = Math.atan2(-(b.z - a.z), b.x - a.x);
+      }
+      const doneMove = f >= segs;
+      animateLegs(tw.obj as THREE.Group, doneMove ? 0 : elapsed);
+      if (doneMove) {
         tweens.splice(i, 1);
         tw.done?.();
       }
@@ -696,6 +889,15 @@ function buildScene(
       return;
     }
     controls.update();
+    // Giữ tâm nhìn trong bản đồ: kéo không ra được vùng trống.
+    const cx = Math.min(W / 2 - 2, Math.max(-W / 2 + 2, controls.target.x));
+    const cz = Math.min(H / 2 - 1, Math.max(-H / 2 + 1, controls.target.z));
+    if (cx !== controls.target.x || cz !== controls.target.z) {
+      camera.position.x += cx - controls.target.x;
+      camera.position.z += cz - controls.target.z;
+      controls.target.x = cx;
+      controls.target.z = cz;
+    }
     renderer.render(scene, camera);
   });
 
