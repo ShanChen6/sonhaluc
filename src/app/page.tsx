@@ -1,5 +1,8 @@
 import Image from "next/image";
+import { existsSync } from "node:fs";
+import { join } from "node:path";
 import { Logo } from "@/components/brand/Logo";
+import { HeroSlider, type HeroSlide } from "@/components/landing/HeroSlider";
 import Link from "next/link";
 import { PARTS } from "@/data/chapters";
 import { PART_INDEX } from "@/data/partIndex";
@@ -19,6 +22,20 @@ const EPIC_TITLE: Readonly<Record<number, string>> = {
   10: "Áo Vải Cờ Đào",
 };
 
+// Màu nhấn từng phần theo docs/design/art-direction.md (bảng màu 10 phần, đề xuất chưa chốt).
+const ACCENT: Readonly<Record<number, string>> = {
+  1: "#2c4a6e",
+  2: "#7a8a4a",
+  3: "#9a4a32",
+  4: "#c49a45",
+  5: "#3e8a7a",
+  6: "#b0331f",
+  7: "#5e4a6b",
+  8: "#3f6b3a",
+  9: "#8a6236",
+  10: "#c8493c",
+};
+
 const parts = PARTS.map((p) => {
   const chapters = PART_INDEX[p.part] ?? [];
   return {
@@ -28,6 +45,46 @@ const parts = PARTS.map((p) => {
     side: chapters.filter((c) => c.side).length,
   };
 });
+// Một câu giới thiệu mỗi phần cho slide hero.
+const BLURB: Readonly<Record<number, string>> = {
+  1: "Cắm cọc trên sông Bạch Đằng năm 938, khép lại nghìn năm Bắc thuộc.",
+  2: "Cậu bé cờ lau dẹp loạn mười hai sứ quân, dựng nước Đại Cồ Việt.",
+  3: "Phá quân Tống ở Chi Lăng và Bạch Đằng, rồi nam chinh Chiêm Thành.",
+  4: "Lên ngôi ở Hoa Lư, dời đô ra thành Đại La, đặt tên Thăng Long.",
+  5: "Đánh Ung Châu, giữ phòng tuyến sông Như Nguyệt trước quân Tống.",
+  6: "Ba lần kháng chiến chống quân Nguyên Mông dưới cờ nhà Trần.",
+  7: "Giữ cõi trong những năm cuối nhà Trần, giữa lúc Chiêm Thành mạnh lên.",
+  8: "Mười năm khởi nghĩa Lam Sơn, từ núi rừng Thanh Hóa tới thành Đông Quan.",
+  9: "Đắp lũy dài ở Quảng Bình, giữ vững đất Đàng Trong.",
+  10: "Áo vải cờ đào, đại phá quân Thanh mùa xuân năm Kỷ Dậu 1789.",
+};
+
+/** Slide hero: tranh chung rồi mỗi phần một slide. Ảnh phần ở public/brand/hero/phan-N.webp (chưa có thì để trống). */
+const slides: HeroSlide[] = [
+  {
+    key: "chung",
+    image: "/brand/hero.webp",
+    alt: "Tranh sơn mài dải sông núi Việt Nam từ bắc vào nam: cọc Bạch Đằng, đồng cờ lau, thành Thăng Long, thuyền chiến, đồn trên núi, trại trong rừng, lũy ven biển và cây hoa đào",
+    eyebrow: "Mười phần · 931–1789",
+    title: "Sơn Hà Lục",
+    body: "Tám thế kỷ sử Việt trong một cuốn sách, mỗi phần theo một nhân vật lịch sử.",
+    accent: "#d4a24c",
+  },
+  ...parts.map((p): HeroSlide => {
+    const file = `/brand/hero/phan-${p.part}.webp`;
+    return {
+      key: `phan-${p.part}`,
+      image: existsSync(join(process.cwd(), "public", file)) ? file : undefined,
+      alt: `Tranh Phần ${p.roman}: ${p.epic}`,
+      eyebrow: `Phần ${p.roman} · ${p.years}`,
+      title: p.epic ?? p.name,
+      subtitle: p.name,
+      body: BLURB[p.part] ?? "",
+      accent: ACCENT[p.part] ?? "#d4a24c",
+    };
+  }),
+];
+
 const totalMain = parts.reduce((n, p) => n + p.main, 0);
 const totalSide = parts.reduce((n, p) => n + p.side, 0);
 
@@ -85,54 +142,55 @@ export default function Home() {
       </header>
 
       <main id="noi-dung">
-        {/* Hero: huy hiệu núi sông + chữ trên nền gỗ. Ảnh hero riêng (prompt trong docs/design/art/prompts/nhan-dien.md)
-            sẽ thay khối logo khi Shan tạo xong. */}
-        <section aria-labelledby="ten-game" className="mx-auto max-w-6xl px-4 pt-10 pb-16 sm:px-6 lg:pt-16">
-          <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:gap-14">
-            <h1 id="ten-game" className="mx-auto w-full max-w-sm sm:max-w-md lg:max-w-none">
-              <Logo priority className="h-auto w-full drop-shadow-[0_12px_30px_rgb(0_0_0/0.6)]" />
+        {/* Hero: tranh sông núi mười phần (Shan tạo, prompt docs/design/art/prompts/nhan-dien.md mục 4) trải ngang,
+            huy hiệu và chữ đặt bên dưới, chồng lên mép tranh. */}
+        <section aria-labelledby="ten-game" className="pb-16">
+          <HeroSlider slides={slides} />
+
+          <div className="relative mx-auto mt-10 max-w-3xl px-4 text-center sm:px-6">
+            <h1 id="ten-game" className="mx-auto w-full max-w-[16rem] sm:max-w-[18rem]">
+              <Logo priority className="h-auto w-full drop-shadow-[0_12px_30px_rgb(0_0_0/0.75)]" />
             </h1>
-            <div className="text-center lg:text-left">
-              <p className="text-sm tracking-[0.3em] text-vang uppercase">Game chiến thuật theo lượt</p>
-              <p className="chu-thep-vang mt-4 text-3xl leading-tight font-bold text-balance sm:text-4xl">
-                Từ Bạch Đằng đến Đống Đa
-              </p>
-              <p className="mt-5 text-lg leading-relaxed text-pretty sm:text-xl">
-                Cầm quân qua tám thế kỷ sử Việt, từ cọc gỗ Bạch Đằng năm 938 tới mùa xuân Đống Đa năm 1789, trên những
-                tấm bản đồ ô vuông mà mỗi trận là một câu đố.
-              </p>
-              <div className="mt-8 flex flex-wrap justify-center gap-3 lg:justify-start">
-                <ButtonLink href="/game" size="lg">
-                  Chơi ngay
-                </ButtonLink>
-                <ButtonAnchor href="#cac-phan" variant="secondary" size="lg">
-                  Xem mười phần
-                </ButtonAnchor>
-              </div>
-              <p className="mt-4 text-sm text-tren-go-nhat">
-                Miễn phí, chơi trên trình duyệt, máy tính hay điện thoại.
-              </p>
+            <p className="kicker mt-6">Game chiến thuật theo lượt</p>
+            <p className="chu-thep-vang mt-3 text-3xl leading-tight font-bold text-balance sm:text-4xl">
+              Từ Bạch Đằng đến Đống Đa
+            </p>
+            <p className="mt-5 text-lg leading-relaxed text-pretty sm:text-xl">
+              Cầm quân qua tám thế kỷ sử Việt, từ cọc gỗ Bạch Đằng năm 938 tới mùa xuân Đống Đa năm 1789, trên những tấm
+              bản đồ ô vuông mà mỗi trận là một câu đố.
+            </p>
+            <div className="mt-8 flex flex-wrap justify-center gap-3">
+              <ButtonLink href="/game" size="lg">
+                Chơi ngay
+              </ButtonLink>
+              <ButtonAnchor href="#cac-phan" variant="secondary" size="lg">
+                Xem mười phần
+              </ButtonAnchor>
             </div>
+            <p className="mt-4 text-sm text-tren-go-nhat">Miễn phí, chơi trên trình duyệt, máy tính hay điện thoại.</p>
           </div>
 
-          <dl className="mx-auto mt-12 grid max-w-3xl grid-cols-2 gap-px overflow-hidden rounded-sm border-[1.5px] border-vien-go bg-vien-go shadow-xl shadow-black/40 sm:grid-cols-4">
-            {[
-              ["Phần", String(parts.length)],
-              ["Chương", String(totalMain)],
-              ["Ngoại truyện", String(totalSide)],
-              ["Năm", "931–1789"],
-            ].map(([label, value]) => (
-              <div key={label} className="flex flex-col-reverse items-center bg-go-panel px-3 py-4">
-                <dt className="text-sm text-tren-go-nhat">{label}</dt>
-                <dd className="text-2xl font-bold text-vang-nhat tabular-nums">{value}</dd>
-              </div>
-            ))}
-          </dl>
+          <div className="mx-auto max-w-6xl px-4 sm:px-6">
+            <dl className="mx-auto mt-12 grid max-w-3xl grid-cols-2 gap-px overflow-hidden rounded-sm border-[1.5px] border-vien-go bg-vien-go shadow-xl shadow-black/40 sm:grid-cols-4">
+              {[
+                ["Phần", String(parts.length)],
+                ["Chương", String(totalMain)],
+                ["Ngoại truyện", String(totalSide)],
+                ["Năm", "931–1789"],
+              ].map(([label, value]) => (
+                <div key={label} className="flex flex-col-reverse items-center bg-go-panel px-3 py-4">
+                  <dt className="text-sm text-tren-go-nhat">{label}</dt>
+                  <dd className="text-2xl font-bold text-vang-nhat tabular-nums">{value}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
         </section>
 
         <section aria-labelledby="cac-phan" className="scroll-mt-16 px-3 py-4 sm:px-6">
           <div className="khung-go mx-auto max-w-6xl px-5 py-10 sm:px-10 md:py-14">
-            <h2 id="cac-phan" className="section-title">
+            <p className="kicker">Mười cuộc trường chinh</p>
+            <h2 id="cac-phan" className="section-title mt-2">
               Mười phần sử thi
             </h2>
             <p className="mt-3 max-w-2xl text-tren-go-nhat">
@@ -140,7 +198,7 @@ export default function Home() {
             </p>
             <ol className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
               {parts.map((p) => (
-                <li key={p.part} className="part-card">
+                <li key={p.part} className="part-card" style={{ "--phan": ACCENT[p.part] } as React.CSSProperties}>
                   <div className="flex items-baseline justify-between gap-3">
                     <span className="font-bold text-vang" aria-hidden="true">
                       {p.roman}
@@ -164,15 +222,14 @@ export default function Home() {
 
         <section aria-labelledby="loi-choi" className="scroll-mt-16 px-3 py-4 sm:px-6">
           <div className="khung-go mx-auto max-w-6xl px-5 py-10 sm:px-10 md:py-14">
-            <h2 id="loi-choi" className="section-title">
+            <p className="kicker">Trên bàn cờ</p>
+            <h2 id="loi-choi" className="section-title mt-2">
               Lối chơi
             </h2>
             <div className="mt-10 grid gap-x-10 gap-y-8 md:grid-cols-2">
               {FEATURES.map((f, i) => (
                 <article key={f.title} className="flex gap-4">
-                  <Seal>
-                    {i + 1}
-                  </Seal>
+                  <Seal>{i + 1}</Seal>
                   <div>
                     <h3 className="text-lg font-bold text-vang-nhat">{f.title}</h3>
                     <p className="mt-2 leading-relaxed text-tren-go">{f.body}</p>
@@ -184,26 +241,30 @@ export default function Home() {
         </section>
 
         <section aria-labelledby="su-lieu" className="scroll-mt-16 px-3 py-4 sm:px-6">
-          <div className="khung-go mx-auto max-w-6xl px-5 py-10 sm:px-10 md:py-14">
-            <h2 id="su-lieu" className="section-title">
-              Viết theo sử
-            </h2>
-            <p className="mt-5 max-w-3xl leading-relaxed">
-              Cốt truyện được đối chiếu với ba bộ sử: <cite>Đại Việt sử ký toàn thư</cite>,{" "}
-              <cite>Hoàng Lê nhất thống chí</cite> và <cite>Đại Nam thực lục</cite>. Lời thoại riêng tư giữa các nhân
-              vật là hư cấu, nhưng không bao giờ đổi kết cục của một trận đánh hay số phận của một con người mà sử đã
-              chép.
-            </p>
-            <blockquote className="mt-8 max-w-3xl border-l-4 border-son pl-5 text-lg text-vang-nhat italic">
-              Truyền thuyết vẫn được kể, như chuyện Lê Lai liều mình cứu chúa hay Yết Kiêu lặn đục thuyền giặc, nhưng
-              luôn mang nhãn truyền thuyết.
-            </blockquote>
+          <div className="khung-go mx-auto max-w-6xl p-3 sm:p-5">
+            <div className="trang-giay px-5 py-10 sm:px-10 md:py-12">
+              <p className="kicker">Sử sách làm gốc</p>
+              <h2 id="su-lieu" className="section-title mt-2">
+                Viết theo sử
+              </h2>
+              <p className="mt-5 max-w-3xl leading-relaxed">
+                Cốt truyện được đối chiếu với ba bộ sử: <cite>Đại Việt sử ký toàn thư</cite>,{" "}
+                <cite>Hoàng Lê nhất thống chí</cite> và <cite>Đại Nam thực lục</cite>. Lời thoại riêng tư giữa các nhân
+                vật là hư cấu, nhưng không bao giờ đổi kết cục của một trận đánh hay số phận của một con người mà sử đã
+                chép.
+              </p>
+              <blockquote className="mt-8 max-w-3xl border-l-4 border-son pl-5 text-lg italic">
+                Truyền thuyết vẫn được kể, như chuyện Lê Lai liều mình cứu chúa hay Yết Kiêu lặn đục thuyền giặc, nhưng
+                luôn mang nhãn truyền thuyết.
+              </blockquote>
+            </div>
           </div>
         </section>
 
         <section aria-labelledby="bat-dau" className="px-3 py-4 pb-16 text-center sm:px-6">
           <div className="khung-go mx-auto max-w-6xl px-5 py-12 sm:px-10 md:py-16">
-            <h2 id="bat-dau" className="section-title">
+            <p className="kicker">Cuốn sách đang chờ</p>
+            <h2 id="bat-dau" className="section-title mt-2">
               Mở sách
             </h2>
             <p className="mt-4 text-tren-go-nhat">
