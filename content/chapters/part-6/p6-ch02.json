@@ -109,7 +109,8 @@
       ]
     }
   },
-  "turnLimit": 9,
+  "turnLimit": 12,
+  "enemyScale": { "hpMult": 1.1, "atk": 1 },
   "startingSupply": 60,
   "startingMorale": 55,
   "player": [
@@ -425,7 +426,7 @@
   "objectives": {
     "primary": {
       "id": "main",
-      "text": "Đưa vua Trần Thái Tông tới bến thuyền sông Lô trong 9 lượt",
+      "text": "Đưa vua Trần Thái Tông tới bến thuyền sông Lô trong 12 lượt",
       "condition": {
         "type": "reach-tile",
         "unitId": "tran-thai-tong",

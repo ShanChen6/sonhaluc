@@ -365,6 +365,7 @@
     }
   },
   "turnLimit": 10,
+  "enemyScale": { "hpMult": 1.1, "atk": 1 },
   "startingSupply": 30,
   "startingMorale": 55,
   "map": {

@@ -79,6 +79,8 @@ score = W_damage   × sát thương dự kiến (đã nhân Hit)
 
 Người chơi chọn độ khó khi bắt đầu mỗi phần (Shan chốt 05/12/2026); số nằm ở `aiDifficulty` trong `content/rules/constants.json`.
 
+**Chỉ số địch theo độ khó (Shan chốt 08/12/2026):** ngoài trọng số AI, quân địch (không tính công trình, quân đứng yên, thú hoang) đổi chỉ số theo `enemyDifficulty`: Dễ máu ×0.85, sức −1; Khó máu ×1.1, sức +1 (số tạm). Áp cho quân có sẵn, viện binh và quân do sự kiện đưa vào (`forDifficulty` trong `src/data/chapters.ts`). Số lượng quân không đổi.
+
 *Ghi chú M3 (05/12/2026):* bản đầu theo đặc tả cũ (Khó chỉ tăng `W_risk` lên 0.8) làm địch **dè dặt hơn nên dễ hơn**: bot thử thắng Ch.1 nhiều hơn ở Khó so với Dễ. Bộ số mới cho thứ tự đúng ở Ch.1 (bot thắng 32/29/26 trên 40 ván ở Dễ/Thường/Khó) và Khó rõ khó hơn ở Ch.6 (15 → 8), nhưng Dễ ở Ch.6 chưa dễ hơn Thường (11/40), vì địch liều lĩnh thì ít lao vào bãi cọc theo nhịp người chơi muốn. Chỉ đổi trọng số AI có thể không đủ để tạo khác biệt rõ; xem câu hỏi mở về độ khó.
 
 ## 4. Thứ tự đi trong lượt địch

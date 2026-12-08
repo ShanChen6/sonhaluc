@@ -26,166 +26,101 @@ import enemiesP10 from "../../content/units/enemies-part-10.json";
 import unitsP10 from "../../content/units/part-10.json";
 import unitsTraining from "../../content/units/thao-luyen.json";
 import unitsWild from "../../content/units/wild.json";
-import p1ch01 from "../../content/chapters/part-1/p1-ch01.json";
-import p1ch02 from "../../content/chapters/part-1/p1-ch02.json";
-import p1ch03 from "../../content/chapters/part-1/p1-ch03.json";
-import p1ch04 from "../../content/chapters/part-1/p1-ch04.json";
-import p1ch05 from "../../content/chapters/part-1/p1-ch05.json";
-import p1ch06 from "../../content/chapters/part-1/p1-ch06.json";
-import p1ch07 from "../../content/chapters/part-1/p1-ch07.json";
-import p1ch08 from "../../content/chapters/part-1/p1-ch08.json";
-import p1ch09 from "../../content/chapters/part-1/p1-ch09.json";
-import p1ch10 from "../../content/chapters/part-1/p1-ch10.json";
-import p1ch11 from "../../content/chapters/part-1/p1-ch11.json";
-import p2ch01 from "../../content/chapters/part-2/p2-ch01.json";
-import p2ch02 from "../../content/chapters/part-2/p2-ch02.json";
-import p2ch03 from "../../content/chapters/part-2/p2-ch03.json";
-import p2ch04 from "../../content/chapters/part-2/p2-ch04.json";
-import p2ch05 from "../../content/chapters/part-2/p2-ch05.json";
-import p2ch06 from "../../content/chapters/part-2/p2-ch06.json";
-import p2ch07 from "../../content/chapters/part-2/p2-ch07.json";
-import p2ch08 from "../../content/chapters/part-2/p2-ch08.json";
-import p2ch09 from "../../content/chapters/part-2/p2-ch09.json";
-import p2ch10 from "../../content/chapters/part-2/p2-ch10.json";
-import p2ch11 from "../../content/chapters/part-2/p2-ch11.json";
-import p2ch12 from "../../content/chapters/part-2/p2-ch12.json";
-import p3ch01 from "../../content/chapters/part-3/p3-ch01.json";
-import p3ch02 from "../../content/chapters/part-3/p3-ch02.json";
-import p3ch03 from "../../content/chapters/part-3/p3-ch03.json";
-import p3ch04 from "../../content/chapters/part-3/p3-ch04.json";
-import p3ch05 from "../../content/chapters/part-3/p3-ch05.json";
-import p3ch06 from "../../content/chapters/part-3/p3-ch06.json";
-import p3ch07 from "../../content/chapters/part-3/p3-ch07.json";
-import p3ch08 from "../../content/chapters/part-3/p3-ch08.json";
-import p3ch09 from "../../content/chapters/part-3/p3-ch09.json";
-import p3ch10 from "../../content/chapters/part-3/p3-ch10.json";
-import p3ch11 from "../../content/chapters/part-3/p3-ch11.json";
-import p3ch12 from "../../content/chapters/part-3/p3-ch12.json";
-import p4ch01 from "../../content/chapters/part-4/p4-ch01.json";
-import p4ch02 from "../../content/chapters/part-4/p4-ch02.json";
-import p4ch03 from "../../content/chapters/part-4/p4-ch03.json";
-import p4ch04 from "../../content/chapters/part-4/p4-ch04.json";
-import p4ch05 from "../../content/chapters/part-4/p4-ch05.json";
-import p4ch06 from "../../content/chapters/part-4/p4-ch06.json";
-import p4ch07 from "../../content/chapters/part-4/p4-ch07.json";
-import p4ch08 from "../../content/chapters/part-4/p4-ch08.json";
-import p4ch09 from "../../content/chapters/part-4/p4-ch09.json";
-import p4ch10 from "../../content/chapters/part-4/p4-ch10.json";
-import p5ch01 from "../../content/chapters/part-5/p5-ch01.json";
-import p5ch02 from "../../content/chapters/part-5/p5-ch02.json";
-import p5ch03 from "../../content/chapters/part-5/p5-ch03.json";
-import p5ch04 from "../../content/chapters/part-5/p5-ch04.json";
-import p5ch05 from "../../content/chapters/part-5/p5-ch05.json";
-import p5ch06 from "../../content/chapters/part-5/p5-ch06.json";
-import p5ch07 from "../../content/chapters/part-5/p5-ch07.json";
-import p5ch08 from "../../content/chapters/part-5/p5-ch08.json";
-import p5ch09 from "../../content/chapters/part-5/p5-ch09.json";
-import p5ch10 from "../../content/chapters/part-5/p5-ch10.json";
-import p5ch11 from "../../content/chapters/part-5/p5-ch11.json";
-import p6ch01 from "../../content/chapters/part-6/p6-ch01.json";
-import p6ch02 from "../../content/chapters/part-6/p6-ch02.json";
-import p6ch03 from "../../content/chapters/part-6/p6-ch03.json";
-import p6ch04 from "../../content/chapters/part-6/p6-ch04.json";
-import p6ch05 from "../../content/chapters/part-6/p6-ch05.json";
-import p6ch06 from "../../content/chapters/part-6/p6-ch06.json";
-import p6ch07 from "../../content/chapters/part-6/p6-ch07.json";
-import p6ch08 from "../../content/chapters/part-6/p6-ch08.json";
-import p6ch09 from "../../content/chapters/part-6/p6-ch09.json";
-import p6ch10 from "../../content/chapters/part-6/p6-ch10.json";
-import p6ch11 from "../../content/chapters/part-6/p6-ch11.json";
-import p6ch12 from "../../content/chapters/part-6/p6-ch12.json";
-import p6ch13 from "../../content/chapters/part-6/p6-ch13.json";
-import p6ch14 from "../../content/chapters/part-6/p6-ch14.json";
-import p6ch15 from "../../content/chapters/part-6/p6-ch15.json";
-import p6ch16 from "../../content/chapters/part-6/p6-ch16.json";
-import p7ch01 from "../../content/chapters/part-7/p7-ch01.json";
-import p7ch02 from "../../content/chapters/part-7/p7-ch02.json";
-import p7ch03 from "../../content/chapters/part-7/p7-ch03.json";
-import p7ch04 from "../../content/chapters/part-7/p7-ch04.json";
-import p7ch05 from "../../content/chapters/part-7/p7-ch05.json";
-import p7ch06 from "../../content/chapters/part-7/p7-ch06.json";
-import p7ch07 from "../../content/chapters/part-7/p7-ch07.json";
-import p7ch08 from "../../content/chapters/part-7/p7-ch08.json";
-import p7ch09 from "../../content/chapters/part-7/p7-ch09.json";
-import p7ch10 from "../../content/chapters/part-7/p7-ch10.json";
-import p7ch11 from "../../content/chapters/part-7/p7-ch11.json";
-import p8ch01 from "../../content/chapters/part-8/p8-ch01.json";
-import p8ch02 from "../../content/chapters/part-8/p8-ch02.json";
-import p8ch03 from "../../content/chapters/part-8/p8-ch03.json";
-import p8ch04 from "../../content/chapters/part-8/p8-ch04.json";
-import p8ch05 from "../../content/chapters/part-8/p8-ch05.json";
-import p8ch06 from "../../content/chapters/part-8/p8-ch06.json";
-import p8ch07 from "../../content/chapters/part-8/p8-ch07.json";
-import p8ch08 from "../../content/chapters/part-8/p8-ch08.json";
-import p8ch09 from "../../content/chapters/part-8/p8-ch09.json";
-import p8ch10 from "../../content/chapters/part-8/p8-ch10.json";
-import p8ch11 from "../../content/chapters/part-8/p8-ch11.json";
-import p8ch12 from "../../content/chapters/part-8/p8-ch12.json";
-import p8ch13 from "../../content/chapters/part-8/p8-ch13.json";
-import p9ch01 from "../../content/chapters/part-9/p9-ch01.json";
-import p9ch02 from "../../content/chapters/part-9/p9-ch02.json";
-import p9ch03 from "../../content/chapters/part-9/p9-ch03.json";
-import p9ch04 from "../../content/chapters/part-9/p9-ch04.json";
-import p9ch05 from "../../content/chapters/part-9/p9-ch05.json";
-import p9ch06 from "../../content/chapters/part-9/p9-ch06.json";
-import p9ch07 from "../../content/chapters/part-9/p9-ch07.json";
-import p9ch08 from "../../content/chapters/part-9/p9-ch08.json";
-import p9ch09 from "../../content/chapters/part-9/p9-ch09.json";
-import p9ch10 from "../../content/chapters/part-9/p9-ch10.json";
-import p9ch11 from "../../content/chapters/part-9/p9-ch11.json";
-import p10ch01 from "../../content/chapters/part-10/p10-ch01.json";
-import p10ch02 from "../../content/chapters/part-10/p10-ch02.json";
-import p10ch03 from "../../content/chapters/part-10/p10-ch03.json";
-import p10ch04 from "../../content/chapters/part-10/p10-ch04.json";
-import p10ch05 from "../../content/chapters/part-10/p10-ch05.json";
-import p10ch06 from "../../content/chapters/part-10/p10-ch06.json";
-import p10ch07 from "../../content/chapters/part-10/p10-ch07.json";
-import p10ch08 from "../../content/chapters/part-10/p10-ch08.json";
-import p10ch09 from "../../content/chapters/part-10/p10-ch09.json";
-import p10ch10 from "../../content/chapters/part-10/p10-ch10.json";
-import p10ch11 from "../../content/chapters/part-10/p10-ch11.json";
-import p10ch12 from "../../content/chapters/part-10/p10-ch12.json";
-import storyP1 from "../../content/dialogues/story/part-1.json";
-import storyP2 from "../../content/dialogues/story/part-2.json";
-import storyP3 from "../../content/dialogues/story/part-3.json";
-import storyP4 from "../../content/dialogues/story/part-4.json";
-import storyP5 from "../../content/dialogues/story/part-5.json";
-import storyP6 from "../../content/dialogues/story/part-6.json";
-import storyP7 from "../../content/dialogues/story/part-7.json";
-import storyP8 from "../../content/dialogues/story/part-8.json";
-import storyP9 from "../../content/dialogues/story/part-9.json";
-import storyP10 from "../../content/dialogues/story/part-10.json";
-import supportP1 from "../../content/dialogues/support/part-1.json";
-import supportP2 from "../../content/dialogues/support/part-2.json";
-import supportP3 from "../../content/dialogues/support/part-3.json";
-import supportP4 from "../../content/dialogues/support/part-4.json";
-import supportP5 from "../../content/dialogues/support/part-5.json";
-import supportP6 from "../../content/dialogues/support/part-6.json";
-import supportP7 from "../../content/dialogues/support/part-7.json";
-import supportP8 from "../../content/dialogues/support/part-8.json";
-import supportP9 from "../../content/dialogues/support/part-9.json";
-import supportP10 from "../../content/dialogues/support/part-10.json";
-import libraryP1 from "../../content/library/part-1.json";
-import libraryP2 from "../../content/library/part-2.json";
-import libraryP3 from "../../content/library/part-3.json";
-import libraryP4 from "../../content/library/part-4.json";
-import libraryP5 from "../../content/library/part-5.json";
-import libraryP6 from "../../content/library/part-6.json";
-import libraryP7 from "../../content/library/part-7.json";
-import libraryP8 from "../../content/library/part-8.json";
-import libraryP9 from "../../content/library/part-9.json";
-import libraryP10 from "../../content/library/part-10.json";
 import classTree from "../../content/classes/tree.json";
 import type { ClassDef } from "../core/progress/classes";
 import { applyRoster, chronicleExpBonus, emptyProgress, legacyBoost, linksFor, type Progress } from "../core/progress/campaign";
 import type { Difficulty } from "../core/types";
 import { item, LOOT_DEFS, RULESET, weapon } from "./rules";
+import { PART_INDEX } from "./partIndex";
 import { chapterSchema, classFileSchema, libraryFileSchema, storyFileSchema, supportFileSchema, unitFileSchema, type ChapterDef, type LibraryPage, type StoryScene, type SupportPairDef, type UnitDef } from "./schema";
 
 // Parse bằng Zod khi nạp: JSON nhập vào không mang kiểu tuple, và lỗi nội dung lộ ra ngay.
 export const UNIT_DEFS: UnitDef[] = [unitsP1, enemiesP1, unitsP2, enemiesP2, unitsP4, enemiesP4, unitsP5, enemiesP5, unitsP6, enemiesP6, unitsP7, enemiesP7, unitsP8, enemiesP8, unitsP9, enemiesP9, unitsP10, enemiesP10, unitsTraining, unitsWild].flatMap((f) => unitFileSchema.parse(f).units);
-/** Mọi chương đã có, theo thứ tự chơi (hết phần này sang phần sau). */
-export const CHAPTERS: ChapterDef[] = [p1ch01, p1ch02, p1ch03, p1ch04, p1ch05, p1ch06, p1ch07, p1ch08, p1ch09, p1ch10, p1ch11, p2ch01, p2ch02, p2ch03, p2ch04, p2ch05, p2ch06, p2ch07, p2ch08, p2ch09, p2ch10, p2ch11, p2ch12, p3ch01, p3ch02, p3ch03, p3ch04, p3ch05, p3ch06, p3ch07, p3ch08, p3ch09, p3ch10, p3ch11, p3ch12, p4ch01, p4ch02, p4ch03, p4ch04, p4ch05, p4ch06, p4ch07, p4ch08, p4ch09, p4ch10, p5ch01, p5ch02, p5ch03, p5ch04, p5ch05, p5ch06, p5ch07, p5ch08, p5ch09, p5ch10, p5ch11, p6ch01, p6ch02, p6ch03, p6ch04, p6ch05, p6ch06, p6ch07, p6ch08, p6ch09, p6ch10, p6ch11, p6ch12, p6ch13, p6ch14, p6ch15, p6ch16, p7ch01, p7ch02, p7ch03, p7ch04, p7ch05, p7ch06, p7ch07, p7ch08, p7ch09, p7ch10, p7ch11, p8ch01, p8ch02, p8ch03, p8ch04, p8ch05, p8ch06, p8ch07, p8ch08, p8ch09, p8ch10, p8ch11, p8ch12, p8ch13, p9ch01, p9ch02, p9ch03, p9ch04, p9ch05, p9ch06, p9ch07, p9ch08, p9ch09, p9ch10, p9ch11, p10ch01, p10ch02, p10ch03, p10ch04, p10ch05, p10ch06, p10ch07, p10ch08, p10ch09, p10ch10, p10ch11, p10ch12].map((c) => chapterSchema.parse(c));
+
+/**
+ * Nội dung theo phần (chương, cốt truyện, Support, thư viện) nạp khi cần bằng `loadPart`: mỗi phần một gói JS riêng,
+ * mở game không phải tải cả mười phần. Đơn vị và cây binh chủng nhẹ nên vẫn nạp sẵn (di sản cần đơn vị phần khác).
+ */
+interface PartContent {
+  readonly chapters: readonly ChapterDef[];
+  readonly story: readonly StoryScene[];
+  readonly support: readonly SupportPairDef[];
+  readonly library: readonly LibraryPage[];
+}
+
+const loadedParts = new Map<number, PartContent>();
+const pendingParts = new Map<number, Promise<void>>();
+let contentVersion = 0;
+const contentListeners = new Set<() => void>();
+
+type RawPart = { chapters: unknown[]; story: unknown; support: unknown; library: unknown };
+
+// Mỗi phần một import() viết rõ để bundler tách đúng mười gói.
+const PART_IMPORTS: Record<number, () => Promise<{ default: RawPart }>> = {
+  1: () => import("./parts/part-1"),
+  2: () => import("./parts/part-2"),
+  3: () => import("./parts/part-3"),
+  4: () => import("./parts/part-4"),
+  5: () => import("./parts/part-5"),
+  6: () => import("./parts/part-6"),
+  7: () => import("./parts/part-7"),
+  8: () => import("./parts/part-8"),
+  9: () => import("./parts/part-9"),
+  10: () => import("./parts/part-10"),
+};
+
+/** Parse bằng Zod khi nạp: JSON nhập vào không mang kiểu tuple, và lỗi nội dung lộ ra ngay. */
+function parsePart(raw: RawPart): PartContent {
+  return {
+    chapters: raw.chapters.map((c) => chapterSchema.parse(c)),
+    story: storyFileSchema.parse(raw.story).scenes,
+    support: supportFileSchema.parse(raw.support).pairs,
+    library: libraryFileSchema.parse(raw.library).pages,
+  };
+}
+
+function setPart(part: number, raw: RawPart): void {
+  loadedParts.set(part, parsePart(raw));
+  contentVersion++;
+  for (const l of contentListeners) l();
+}
+
+/** Nạp đồng bộ nội dung đã import sẵn (test và script chạy Node, không cần chia gói). */
+export function registerParts(raws: Readonly<Record<number, RawPart>>): void {
+  for (const [part, raw] of Object.entries(raws)) if (!loadedParts.has(Number(part))) setPart(Number(part), raw);
+}
+
+export const partLoaded = (part: number): boolean => loadedParts.has(part);
+
+/** Nạp nội dung một phần (gọi nhiều lần cũng chỉ tải một lần). */
+export function loadPart(part: number): Promise<void> {
+  if (loadedParts.has(part)) return Promise.resolve();
+  const load = PART_IMPORTS[part];
+  if (!load) return Promise.resolve();
+  let p = pendingParts.get(part);
+  if (!p) {
+    p = load().then((m) => {
+      pendingParts.delete(part);
+      if (!loadedParts.has(part)) setPart(part, m.default);
+    });
+    pendingParts.set(part, p);
+  }
+  return p;
+}
+
+export const loadAllParts = (): Promise<void> => Promise.all(Object.keys(PART_IMPORTS).map((p) => loadPart(Number(p)))).then(() => undefined);
+
+/** Cho React biết nội dung vừa nạp thêm (useSyncExternalStore). */
+export const subscribeContent = (l: () => void): (() => void) => (contentListeners.add(l), () => contentListeners.delete(l));
+export const getContentVersion = (): number => contentVersion;
+
+const partList = (): PartContent[] => [...loadedParts.entries()].sort((a, b) => a[0] - b[0]).map((e) => e[1]);
+
+/** Các chương đã nạp, theo thứ tự chơi (hết phần này sang phần sau). Phần chưa nạp thì chưa có ở đây. */
+export const loadedChapters = (): ChapterDef[] => partList().flatMap((c) => c.chapters);
+
+/** id chương của một phần theo thứ tự (luôn có, kể cả phần chưa nạp). */
+export const chapterIdsOf = (part: number, opts: { main?: boolean } = {}): string[] => (PART_INDEX[part] ?? []).filter((c) => !opts.main || !c.side).map((c) => c.id);
 
 export interface PartInfo {
   part: number;
@@ -211,28 +146,29 @@ export const PARTS: PartInfo[] = [
 ];
 
 export const partInfo = (part: number): PartInfo => PARTS.find((p) => p.part === part)!;
-export const chaptersOf = (part: number): ChapterDef[] => CHAPTERS.filter((c) => c.part === part);
+/** Chương của một phần (phần phải đã nạp bằng `loadPart`). */
+export const chaptersOf = (part: number): ChapterDef[] => [...(loadedParts.get(part)?.chapters ?? [])];
 /** Nhãn chương: "Chương N", ngoại truyện thì "Ngoại truyện". */
 export const chapterLabel = (c: Pick<ChapterDef, "number" | "side">): string => (c.side ? "Ngoại truyện" : `Chương ${c.number}`);
 
 /** Mười phần là chiến dịch độc lập: phần nào đã có chương thì mở ngay, chơi theo thứ tự nào cũng được. */
 export function partUnlocked(part: number): boolean {
-  return chaptersOf(part).length > 0;
+  return chapterIdsOf(part).length > 0;
 }
 
 /** Chương mở theo thứ tự trong phần: chương đầu mỗi phần luôn mở; chương khác mở khi chương liền trước cùng phần đã thắng. */
 export function chapterUnlocked(id: string, cleared: Readonly<Record<string, unknown>>): boolean {
-  const c = CHAPTERS.find((x) => x.id === id);
-  if (!c) return false;
-  const list = chaptersOf(c.part);
-  const i = list.indexOf(c);
-  return i === 0 || id in cleared || list[i - 1]!.id in cleared;
+  const part = Number(/^p(\d+)-/.exec(id)?.[1]);
+  const list = chapterIdsOf(part);
+  const i = list.indexOf(id);
+  if (i < 0) return false;
+  return i === 0 || id in cleared || list[i - 1]! in cleared;
 }
 
 /** Ấn Biên niên: phần đã thắng chương cuối (của các chương đã có, không tính ngoại truyện). */
 export function partSealed(part: number, cleared: Readonly<Record<string, unknown>>): boolean {
-  const list = chaptersOf(part).filter((c) => !c.side);
-  return list.length > 0 && list.at(-1)!.id in cleared;
+  const list = chapterIdsOf(part, { main: true });
+  return list.length > 0 && list.at(-1)! in cleared;
 }
 
 /** Số Ấn Biên niên của các phần khác `part`. */
@@ -248,11 +184,11 @@ export function hasLegacy(unitId: string, part: number, cleared: Readonly<Record
   return [...parts].some((p) => p < part && partSealed(p, cleared));
 }
 
-export const STORY: StoryScene[] = [storyP1, storyP2, storyP3, storyP4, storyP5, storyP6, storyP7, storyP8, storyP9, storyP10].flatMap((f) => storyFileSchema.parse(f).scenes);
-/** Cặp Support theo phần. */
-export const SUPPORTS: Record<number, SupportPairDef[]> = { 1: supportFileSchema.parse(supportP1).pairs, 2: supportFileSchema.parse(supportP2).pairs, 3: supportFileSchema.parse(supportP3).pairs, 4: supportFileSchema.parse(supportP4).pairs, 5: supportFileSchema.parse(supportP5).pairs, 6: supportFileSchema.parse(supportP6).pairs, 7: supportFileSchema.parse(supportP7).pairs, 8: supportFileSchema.parse(supportP8).pairs, 9: supportFileSchema.parse(supportP9).pairs, 10: supportFileSchema.parse(supportP10).pairs };
+/** Cặp Support của một phần (phần phải đã nạp). */
+export const supportsOf = (part: number): SupportPairDef[] => [...(loadedParts.get(part)?.support ?? [])];
 
-export const LIBRARY: LibraryPage[] = [libraryP1, libraryP2, libraryP3, libraryP4, libraryP5, libraryP6, libraryP7, libraryP8, libraryP9, libraryP10].flatMap((f) => libraryFileSchema.parse(f).pages);
+/** Trang thư viện của các phần đã nạp. */
+export const libraryPages = (): LibraryPage[] => partList().flatMap((c) => c.library);
 export const CLASSES: ClassDef[] = classFileSchema.parse(classTree).classes as ClassDef[];
 
 export const classById = (id: string | undefined): ClassDef | undefined => CLASSES.find((c) => c.id === id);
@@ -262,14 +198,14 @@ export const unitDef = (id: string | undefined): UnitDef | undefined => UNIT_DEF
 export const isKeyDef = (d: UnitDef | undefined): boolean => !!d && d.isHistorical && !d.transient && !d.structure;
 
 export function supportPair(id: string): SupportPairDef | undefined {
-  return Object.values(SUPPORTS)
-    .flat()
+  return partList()
+    .flatMap((c) => c.support)
     .find((p) => p.id === id);
 }
 
 export function chapterById(id: string): ChapterDef {
-  const c = CHAPTERS.find((x) => x.id === id);
-  if (!c) throw new Error(`Không có chương ${id}`);
+  const c = loadedChapters().find((x) => x.id === id);
+  if (!c) throw new Error(`Không có chương ${id} (hoặc phần chưa nạp)`);
   return c;
 }
 
@@ -277,7 +213,11 @@ export function chapterById(id: string): ChapterDef {
 export const sceneIds = (x: string | string[] | undefined): string[] => (x === undefined ? [] : typeof x === "string" ? [x] : x);
 
 export function sceneById(id: string): StoryScene | undefined {
-  return STORY.find((s) => s.id === id);
+  for (const c of loadedParts.values()) {
+    const s = c.story.find((x) => x.id === id);
+    if (s) return s;
+  }
+  return undefined;
 }
 
 function areaTiles(a: ChapterDef["areas"][string]): Pos[] {
@@ -341,10 +281,28 @@ function instantiate(p: Placement, faction: Faction, areas: Record<string, Pos[]
   };
 }
 
-function toEffect(e: NonNullable<ChapterDef["events"]>[number]["effects"][number], areas: Record<string, Pos[]>, practice?: boolean): Effect {
+type EnemyScale = { hpMult: number; atk: number };
+
+/** Hệ số quân địch: độ khó (rules.enemyDifficulty) nhân/cộng với chỉnh riêng của chương (`enemyScale`). */
+function enemyScaleOf(def: ChapterDef, difficulty: Difficulty | undefined): EnemyScale | undefined {
+  const d = difficulty ? RULESET.rules.enemyDifficulty?.[difficulty] : undefined;
+  const c = def.enemyScale;
+  if (!d && !c) return undefined;
+  return { hpMult: (d?.hpMult ?? 1) * (c?.hpMult ?? 1), atk: (d?.atk ?? 0) + (c?.atk ?? 0) };
+}
+
+/** Áp hệ số quân địch. Không đổi công trình, quân đứng yên, phe ta, thú hoang. */
+function forDifficulty(u: UnitState, k: EnemyScale | undefined): UnitState {
+  if (!k || u.faction !== "enemy" || u.structure || u.passive || (k.hpMult === 1 && k.atk === 0)) return u;
+  const hp = Math.max(1, Math.round(u.stats.hp * k.hpMult));
+  const stats = { ...u.stats, hp, atk: Math.max(0, u.stats.atk + k.atk) };
+  return { ...u, stats, hp };
+}
+
+function toEffect(e: NonNullable<ChapterDef["events"]>[number]["effects"][number], areas: Record<string, Pos[]>, practice?: boolean, scale?: EnemyScale): Effect {
   switch (e.type) {
     case "spawn":
-      return { type: "spawn", units: e.units.map((p) => instantiate(p, e.faction, areas, practice)), ...(e.exact ? { exact: true } : {}) };
+      return { type: "spawn", units: e.units.map((p) => forDifficulty(instantiate(p, e.faction, areas, practice), scale)), ...(e.exact ? { exact: true } : {}) };
     case "set-tiles":
       return { type: "set-tiles", tiles: areas[e.area] ?? [], terrain: e.terrain };
     case "damage":
@@ -432,10 +390,10 @@ export function fixedWeaponIds(def: ChapterDef): Set<string> {
 }
 
 /**
- * Thua khi quá giới hạn lượt: TẮT tạm (Shan 07/12/2026), bật lại khi cân bằng. `turnLimit` vẫn giữ trong file chương;
- * nhiệm vụ tinh thông "xong trong N lượt" vẫn tính.
+ * Thua khi quá giới hạn lượt. Tắt từ 07/12 tới khi cân bằng; bật lại 08/12/2026 sau khi nới giới hạn theo bot
+ * (docs/implementation/balance-report.md). Đổi về false nếu cần tắt lần nữa.
  */
-const TURN_LIMIT_ENFORCED = false;
+const TURN_LIMIT_ENFORCED = true;
 
 /** Bỏ đoạn "trong N lượt" khỏi lời nhiệm vụ chính khi không tính giới hạn lượt. */
 const withoutLimit = (o: Objectives): Objectives => (TURN_LIMIT_ENFORCED ? o : { ...o, primary: { ...o.primary, text: o.primary.text.replace(/,? trong \d+ lượt/, "") } });
@@ -444,6 +402,7 @@ export function loadChapter(id: string, opts: LoadOptions = {}): LoadedChapter {
   const { progress = emptyProgress(), difficulty = "normal" } = opts;
   const def = opts.def ?? chapterById(id);
   const areas = Object.fromEntries(Object.entries(def.areas).map(([k, v]) => [k, areaTiles(v)]));
+  const scale = enemyScaleOf(def, difficulty);
   const setup: BattleSetup = {
     grid: gridFromRows(def.map.rows, def.map.legend),
     set: RULESET,
@@ -452,12 +411,12 @@ export function loadChapter(id: string, opts: LoadOptions = {}): LoadedChapter {
     areas,
     environment: def.map.environment as TideRule | undefined,
     ...(def.map.current ? { current: def.map.current } : {}),
-    reinforcements: def.reinforcements.map((w) => ({ turn: w.turn, units: w.units.map((p) => instantiate(p, "enemy", areas, def.practice)) })),
+    reinforcements: def.reinforcements.map((w) => ({ turn: w.turn, units: w.units.map((p) => forDifficulty(instantiate(p, "enemy", areas, def.practice), scale)) })),
     items: def.items.map((it) => ({ ...it, at: [it.at[0], it.at[1]] as Pos })),
     ...(def.finds?.length ? { finds: def.finds.map((f) => ({ ...f, at: [f.at[0], f.at[1]] as Pos })) } : {}),
     lootDefs: LOOT_DEFS,
     difficulty,
-    script: (def.events ?? []).map((e): ScriptEvent => ({ id: e.id, trigger: e.trigger, ...(e.if ? { if: e.if } : {}), effects: e.effects.map((x) => toEffect(x, areas, def.practice)) })),
+    script: (def.events ?? []).map((e): ScriptEvent => ({ id: e.id, trigger: e.trigger, ...(e.if ? { if: e.if } : {}), effects: e.effects.map((x) => toEffect(x, areas, def.practice, scale)) })),
     ...(def.vision ? { vision: def.vision } : {}),
     ...(def.practice ? { practice: true } : {}),
     ...(def.fire ? { fire: def.fire } : {}),
@@ -486,11 +445,11 @@ export function loadChapter(id: string, opts: LoadOptions = {}): LoadedChapter {
     legacy.add(u.id);
     const stats = legacyBoost(u.stats, RULESET.rules.progress.legacyStat);
     return { ...u, stats, hp: stats.hp };
-  });
-  setup.supports = linksFor(SUPPORTS[def.part] ?? [], progress, players.map((u) => u.id));
+  }).map((u) => woundedStart(u, progress));
+  setup.supports = linksFor(supportsOf(def.part), progress, players.map((u) => u.id));
   const units = [
     ...players,
-    ...def.enemies.map((p) => instantiate(p, "enemy", areas, def.practice)).map((u, i) => (def.training ? scaleToLevel(u, unitDef(def.enemies[i]!.unitId)) : u)),
+    ...def.enemies.map((p) => instantiate(p, "enemy", areas, def.practice)).map((u, i) => forDifficulty(def.training ? scaleToLevel(u, unitDef(def.enemies[i]!.unitId)) : u, scale)),
     ...(def.wild ?? []).map((p) => instantiate(p, "wild", areas)),
   ];
   return {
@@ -500,6 +459,13 @@ export function loadChapter(id: string, opts: LoadOptions = {}): LoadedChapter {
     legacy,
     initial: (lootSeed?: number) => createBattle(units, { seed: def.seed, morale: def.startingMorale, playerSupply: def.startingSupply, ...(lootSeed !== undefined ? { lootSeed } : {}) }, setup),
   };
+}
+
+/** Nhân vật bị thương ở trận thắng trước vào trận với ít HP hơn (rules.wounded). */
+function woundedStart(u: UnitState, progress: Progress): UnitState {
+  const pct = RULESET.rules.wounded?.hpPercent;
+  if (!pct || !progress.roster[u.id]?.wounded) return u;
+  return { ...u, hp: Math.max(1, Math.round((u.stats.hp * pct) / 100)) };
 }
 
 /** Binh chủng hiện tại của một đơn vị phe ta: theo đội hình, còn lại theo UnitDef. */

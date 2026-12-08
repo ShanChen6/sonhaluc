@@ -74,7 +74,7 @@
       ]
     }
   },
-  "turnLimit": 15,
+  "turnLimit": 26,
   "startingSupply": 70,
   "startingMorale": 70,
   "player": [
@@ -390,7 +390,7 @@
   "objectives": {
     "primary": {
       "id": "main",
-      "text": "Dùng Ngô Quyền Đối thoại, thu phục cả 3 tù trưởng trong 15 lượt",
+      "text": "Dùng Ngô Quyền Đối thoại, thu phục cả 3 tù trưởng trong 26 lượt",
       "condition": {
         "type": "counter-at-least",
         "counter": "talked",

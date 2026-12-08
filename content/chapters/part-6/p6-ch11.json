@@ -90,7 +90,7 @@
       ]
     }
   },
-  "turnLimit": 12,
+  "turnLimit": 13,
   "startingSupply": 60,
   "startingMorale": 60,
   "player": [

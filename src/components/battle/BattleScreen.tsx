@@ -3,6 +3,7 @@
 // Màn trận: giữ BattleState, chuyển thao tác người chơi thành Command (ui-ux.md mục 2), chạy lượt địch
 // bằng AI từng bước để người chơi theo kịp. Bàn cờ PixiJS chỉ vẽ; HUD và menu là React.
 
+import { Button } from "@/components/ui";
 import dynamic from "next/dynamic";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { nextAllyCommand, nextEnemyCommand } from "@/core/ai/ai";
@@ -44,7 +45,7 @@ import type { StoryScene } from "@/data/schema";
 
 const BattleStage = dynamic(() => import("@/app/game/stage/BattleStage"), {
   ssr: false,
-  loading: () => <div className="flex h-full items-center justify-center text-dam">Đang trải bàn cờ…</div>,
+  loading: () => <div className="flex h-full items-center justify-center text-muted">Đang trải bàn cờ…</div>,
 });
 
 type Mode =
@@ -706,7 +707,7 @@ export default function BattleScreen({ setup, initial, resumed, onProgress, titl
             {mode.k === "skill" && <p>{SKILL_BUTTON[mode.skill].hint}</p>}
             {mode.k === "partner" && <p>Chọn đồng đội đứng kề có viền đỏ để trao đổi đồ.</p>}
             {mode.k === "drop" && <p>Chọn ô bờ tô xanh cạnh thuyền để thả quân (chuột hoặc mũi tên + Enter).</p>}
-            {mode.k === "trade" && <p className="text-dam">Trao đổi không hết lượt. Bấm một món để chuyển; xong thì vẫn đánh hoặc chờ được.</p>}
+            {mode.k === "trade" && <p className="text-muted">Trao đổi không hết lượt. Bấm một món để chuyển; xong thì vẫn đánh hoặc chờ được.</p>}
             {mode.k === "info" && selected && <UnitCard u={selected} cargo={passengersOf(state, selected).map((p) => p.name)} />}
             {entries.map((en, i) => (
               <button
@@ -727,38 +728,38 @@ export default function BattleScreen({ setup, initial, resumed, onProgress, titl
         )}
       </section>
 
-      <aside className="flex flex-col gap-3 border-t border-dam/30 bg-giay p-3 text-base lg:w-96 lg:overflow-y-auto lg:border-t-0 lg:border-l">
+      <aside className="flex flex-col gap-3 border-t border-line/30 bg-giay p-3 text-base lg:w-96 lg:overflow-y-auto lg:border-t-0 lg:border-l">
         <header className="flex flex-wrap items-center gap-x-3 gap-y-1">
-          <h1 className="flex-1 text-lg font-bold text-son">{title}</h1>
+          <h1 className="flex-1 text-lg font-bold text-heading">{title}</h1>
           <span data-testid="turn" className="text-sm whitespace-nowrap">
             Lượt {state.turn} · {state.phase === "player" ? "Phe ta" : "Phe địch"}
           </span>
           {onExit && (
-            <button className="btn-ghost text-sm whitespace-nowrap" onClick={onExit}>
+            <Button variant="secondary" className="text-sm whitespace-nowrap" onClick={onExit}>
               Rời trận
-            </button>
+            </Button>
           )}
         </header>
 
         <dl className="grid grid-cols-3 gap-2 text-sm">
           <Meter label="Sĩ khí ta" value={state.morale.player} tier={moraleTier(setup.set, state.morale.player)} />
           <Meter label="Sĩ khí địch" value={state.morale.enemy} tier={moraleTier(setup.set, state.morale.enemy)} />
-          <div className="rounded border border-dam/30 p-2">
-            <dt className="text-dam">Lương thảo</dt>
+          <div className="rounded-lg border border-line/30 p-2">
+            <dt className="text-muted">Lương thảo</dt>
             <dd className="font-semibold" data-testid="supply">
               {state.supply.player ?? "—"}
-              {state.supplyPenalty.player > 0 && <span className="text-son"> (−{state.supplyPenalty.player})</span>}
+              {state.supplyPenalty.player > 0 && <span className="text-accent-text"> (−{state.supplyPenalty.player})</span>}
             </dd>
           </div>
         </dl>
 
         {setup.practice && (
-          <p className="rounded border border-dam/30 p-2 text-sm" data-testid="practice">
+          <p className="rounded-lg border border-line/30 p-2 text-sm" data-testid="practice">
             <b>Diễn tập:</b> binh khí gỗ, không mất Độ bền; đơn vị về 0 HP chỉ rời sân tập.
           </p>
         )}
         {windAt(setup, state) && (
-          <p className="rounded border border-dam/30 p-2 text-sm" data-testid="wind">
+          <p className="rounded-lg border border-line/30 p-2 text-sm" data-testid="wind">
             <b>Gió {WIND_LABEL[windAt(setup, state)!]}</b>: lửa hỏa công lan sang thuyền đứng ngay phía {WIND_LABEL[windAt(setup, state)!]} của thuyền đang cháy.
             {seer && (
               <span data-testid="wind-forecast">
@@ -769,20 +770,20 @@ export default function BattleScreen({ setup, initial, resumed, onProgress, titl
           </p>
         )}
         {tideInfo && (
-          <p className="rounded border border-dam/30 p-2 text-sm" data-testid="tide">
+          <p className="rounded-lg border border-line/30 p-2 text-sm" data-testid="tide">
             <b>{tideInfo.tide === "high" ? "Nước lên" : "Nước rút"}</b>
             {tideInfo.tide === "high" ? ": cọc chìm, thuyền đi qua được." : ": bãi cọc lộ, thuyền lớn trên cọc bị mắc."}
-            <span className="text-dam"> Đổi con nước sau {tideInfo.next} lượt.</span>
+            <span className="text-muted"> Đổi con nước sau {tideInfo.next} lượt.</span>
           </p>
         )}
 
         {objStatus.length > 0 && (
-          <section aria-label="Nhiệm vụ" className="rounded border border-dam/30 p-2 text-sm" data-testid="objectives">
+          <section aria-label="Nhiệm vụ" className="rounded-lg border border-line/30 p-2 text-sm" data-testid="objectives">
             <h2 className="mb-1 font-semibold">Nhiệm vụ</h2>
             <ul className="flex flex-col gap-0.5">
               {objStatus.map(({ tier, obj, done }) => (
-                <li key={obj.id} className={done ? "text-dam line-through decoration-son/60" : ""}>
-                  <span aria-hidden>{done ? "✓" : "○"}</span> <span className="text-xs text-dam">{tier}:</span> {obj.text}
+                <li key={obj.id} className={done ? "text-muted line-through decoration-son/60" : ""}>
+                  <span aria-hidden>{done ? "✓" : "○"}</span> <span className="text-xs text-muted">{tier}:</span> {obj.text}
                   <span className="sr-only">{done ? " (đạt)" : " (chưa đạt)"}</span>
                 </li>
               ))}
@@ -801,18 +802,18 @@ export default function BattleScreen({ setup, initial, resumed, onProgress, titl
         )}
 
         <div className="flex flex-wrap gap-2">
-          <button className="btn" onClick={endTurn} disabled={!playerTurn}>
+          <Button onClick={endTurn} disabled={!playerTurn}>
             {confirmEnd ? "Còn quân chưa đi. Vẫn kết thúc?" : "Kết thúc lượt (E)"}
-          </button>
-          <button className="btn-ghost" aria-pressed={showDanger} onClick={() => setShowDanger((d) => !d)}>
+          </Button>
+          <Button variant="secondary" aria-pressed={showDanger} onClick={() => setShowDanger((d) => !d)}>
             Vùng nguy hiểm: {showDanger ? "bật" : "tắt"} (D)
-          </button>
-          <button className="btn-ghost" onClick={() => setSpeed((s) => (s + 1) % SPEEDS.length)}>
+          </Button>
+          <Button variant="secondary" onClick={() => setSpeed((s) => (s + 1) % SPEEDS.length)}>
             Tốc độ địch {SPEEDS[speed]!.label} (S)
-          </button>
+          </Button>
         </div>
 
-        <ol className="max-h-40 overflow-y-auto text-sm text-dam lg:max-h-none" aria-label="Nhật ký trận" data-testid="log">
+        <ol className="max-h-40 overflow-y-auto text-sm text-muted lg:max-h-none" aria-label="Nhật ký trận" data-testid="log">
           {log.map((l, i) => (
             <li key={`${i}-${l}`}>{l}</li>
           ))}
@@ -828,7 +829,7 @@ export default function BattleScreen({ setup, initial, resumed, onProgress, titl
       {result && !pendingScene && (
         <div className="fixed inset-0 z-10 flex items-center justify-center bg-muc/50 p-6" role="dialog" aria-modal="true" aria-labelledby="ket-qua">
           <div className="w-full max-w-sm rounded bg-giay p-6 text-center shadow-lg">
-            <h2 id="ket-qua" className="mb-2 text-2xl font-bold text-son">
+            <h2 id="ket-qua" className="mb-2 text-2xl font-bold text-heading">
               {result.outcome === "victory" ? "Thắng trận" : "Thua trận"}
             </h2>
             <p className="mb-3">
@@ -838,24 +839,24 @@ export default function BattleScreen({ setup, initial, resumed, onProgress, titl
               <ul className="mb-4 text-left text-sm" data-testid="result-objectives">
                 {objStatus.map(({ tier, obj, done }) => (
                   <li key={obj.id}>
-                    <span aria-hidden>{done ? "✓" : "✗"}</span> <span className="text-xs text-dam">{tier}:</span> {obj.text}
+                    <span aria-hidden>{done ? "✓" : "✗"}</span> <span className="text-xs text-muted">{tier}:</span> {obj.text}
                   </li>
                 ))}
               </ul>
             )}
             <div className="flex flex-wrap justify-center gap-2">
               {onFinish && result.outcome === "victory" ? (
-                <button className="btn" onClick={() => onFinish(result)} autoFocus>
+                <Button onClick={() => onFinish(result)} autoFocus>
                   Tiếp tục
-                </button>
+                </Button>
               ) : null}
-              <button className={onFinish && result.outcome === "victory" ? "btn-ghost" : "btn"} onClick={restart} autoFocus={!(onFinish && result.outcome === "victory")}>
+              <Button variant={onFinish && result.outcome === "victory" ? "secondary" : "primary"} onClick={restart} autoFocus={!(onFinish && result.outcome === "victory")}>
                 Đánh lại
-              </button>
+              </Button>
               {onExit && (
-                <button className="btn-ghost" onClick={onExit}>
+                <Button variant="secondary" onClick={onExit}>
                   Về danh sách chương
-                </button>
+                </Button>
               )}
             </div>
           </div>
@@ -886,7 +887,7 @@ function menuStyle(board: BoardLayout | null, at: Pos | null | undefined, box: H
 
 function KeyHelp() {
   return (
-    <details className="text-xs text-dam" data-testid="key-help" open>
+    <details className="text-xs text-muted" data-testid="key-help" open>
       <summary className="cursor-pointer">Điều khiển (chuột hoặc bàn phím)</summary>
       <ul className="mt-1 flex flex-col gap-0.5">
         <li>Chuột: chạm quân để chọn, chạm ô xanh để đi, kéo hoặc lăn chuột để cuộn bàn cờ.</li>
@@ -903,11 +904,11 @@ function KeyHelp() {
 
 function Meter({ label, value, tier }: { label: string; value: number; tier: "low" | "normal" | "high" }) {
   return (
-    <div className="rounded border border-dam/30 p-2">
-      <dt className="text-dam">{label}</dt>
+    <div className="rounded-lg border border-line/30 p-2">
+      <dt className="text-muted">{label}</dt>
       <dd className="font-semibold">
         {value}
-        <span className="ml-1 text-xs font-normal text-dam">{tier === "low" ? "suy kiệt" : tier === "high" ? "hưng phấn" : ""}</span>
+        <span className="ml-1 text-xs font-normal text-muted">{tier === "low" ? "suy kiệt" : tier === "high" ? "hưng phấn" : ""}</span>
       </dd>
     </div>
   );
@@ -916,16 +917,16 @@ function Meter({ label, value, tier }: { label: string; value: number; tier: "lo
 function UnitCard({ u, cargo }: { u: UnitState; cargo?: string[] }) {
   const s = u.stats;
   return (
-    <div className="rounded border border-dam/30 p-2 text-sm" data-testid="unit-card">
+    <div className="rounded-lg border border-line/30 p-2 text-sm" data-testid="unit-card">
       <p className="font-semibold">
-        {u.name} <span className="font-normal text-dam">({u.faction === "player" ? "ta" : u.faction === "wild" ? "thú hoang" : "địch"})</span>
+        {u.name} <span className="font-normal text-muted">({u.faction === "player" ? "ta" : u.faction === "wild" ? "thú hoang" : "địch"})</span>
         {u.moveType === "cavalry" && <span data-testid="role" className="font-normal"> · Kỵ binh</span>}
         {u.shield && <span data-testid="role" className="font-normal"> · Khiên binh</span>}
         {u.swimming && <span data-testid="swimming" className="font-normal"> · Đang bơi (đi chậm, không đánh trả)</span>}
-        {(u.isProtected || u.isBoss) && <span className="ml-1 text-son">★</span>}
-        {u.stuck && <span className="ml-1 text-son">(mắc cọc)</span>}
-        {u.structure && <span className="ml-1 text-dam">(công trình)</span>}
-        {u.faction === "player" && !u.structure && u.transient && <span className="ml-1 text-dam">{u.auto ? "(NPC tự hành)" : "(NPC)"}</span>}
+        {(u.isProtected || u.isBoss) && <span className="ml-1 text-heading">★</span>}
+        {u.stuck && <span className="ml-1 text-heading">(mắc cọc)</span>}
+        {u.structure && <span className="ml-1 text-muted">(công trình)</span>}
+        {u.faction === "player" && !u.structure && u.transient && <span className="ml-1 text-muted">{u.auto ? "(NPC tự hành)" : "(NPC)"}</span>}
       </p>
       {u.faction === "player" && u.level !== undefined && (
         <p>
@@ -939,7 +940,7 @@ function UnitCard({ u, cargo }: { u: UnitState; cargo?: string[] }) {
       {cargo && cargo.length > 0 && <p data-testid="cargo">Chở: {cargo.join(", ")} (thuyền đi chậm hơn)</p>}
       <p>
         {u.weapon.name} · Bền {u.durability}/{u.weapon.durability}
-        {u.durability === 0 && <span className="text-son"> (gãy)</span>}
+        {u.durability === 0 && <span className="text-accent-text"> (gãy)</span>}
       </p>
     </div>
   );
@@ -977,7 +978,7 @@ function ForecastPanel({ fc, me, foe }: { fc: Forecast; me: UnitState; foe: Unit
         {col(me, fc.attacker, fc.defender)}
         {col(foe, fc.defender, fc.attacker)}
       </div>
-      <p className="mt-1 text-dam">Bấm lần nữa vào mục tiêu hoặc Enter để đánh.</p>
+      <p className="mt-1 text-muted">Bấm lần nữa vào mục tiêu hoặc Enter để đánh.</p>
     </div>
   );
 }

@@ -4,7 +4,7 @@
 import trainingFile from "../../content/training/training.json";
 import type { Progress } from "../core/progress/campaign";
 import type { Difficulty } from "../core/types";
-import { chaptersOf, isKeyDef, partInfo, unitDef, UNIT_DEFS } from "./chapters";
+import { chapterIdsOf, chaptersOf, isKeyDef, partInfo, unitDef, UNIT_DEFS } from "./chapters";
 import { RULESET } from "./rules";
 import type { ChapterDef } from "./schema";
 
@@ -48,7 +48,7 @@ export function parseTrainingId(id: string): { part: number; tier: Difficulty } 
 }
 
 /** Chặng hiện tại: số chương (không tính ngoại truyện) đã thắng của phần. Diễn võ trường mở từ chặng 1. */
-export const trainingStage = (part: number, cleared: Readonly<Record<string, unknown>>): number => chaptersOf(part).filter((c) => !c.side && c.id in cleared).length;
+export const trainingStage = (part: number, cleared: Readonly<Record<string, unknown>>): number => chapterIdsOf(part, { main: true }).filter((id) => id in cleared).length;
 
 /** Số lần đã thắng mức `tier` trong chặng `stage`. */
 const runsOf = (progress: Progress, stage: number, tier: Difficulty): number => (progress.training?.stage === stage ? (progress.training.runs[tier] ?? 0) : 0);

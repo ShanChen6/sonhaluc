@@ -62,7 +62,7 @@
       ]
     }
   },
-  "turnLimit": 7,
+  "turnLimit": 12,
   "startingSupply": 30,
   "startingMorale": 55,
   "player": [
@@ -202,7 +202,7 @@
   "objectives": {
     "primary": {
       "id": "main",
-      "text": "Đánh đầu trò làng bên ra khỏi sân trong 7 lượt",
+      "text": "Đánh đầu trò làng bên ra khỏi sân trong 12 lượt",
       "condition": {
         "type": "defeat-unit",
         "unitId": "dau-tro"

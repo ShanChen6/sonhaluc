@@ -1,6 +1,5 @@
 // Đăng ký và đăng nhập bằng tên đăng nhập + mật khẩu. Mật khẩu băm bằng scrypt (có sẵn trong Node); sai liên
-// tiếp nhiều lần thì khóa tên đó một lúc để chống dò. Chưa có email nên quên mật khẩu là mất: màn đăng ký
-// khuyên liên kết thêm Google/GitHub.
+// tiếp nhiều lần thì khóa tên đó một lúc để chống dò. Email (tùy chọn) để lấy lại mật khẩu: ./recovery.
 
 import { randomBytes, scrypt as scryptCb, timingSafeEqual, type ScryptOptions } from "node:crypto";
 import type { AccountStore } from "./accounts";
@@ -84,3 +83,4 @@ export async function login(store: AccountStore, input: { username: string; pass
   await store.updatePassword(username, { failedCount: failed });
   return { ok: false, error: "wrong" };
 }
+

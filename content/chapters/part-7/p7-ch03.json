@@ -83,6 +83,7 @@
     }
   },
   "turnLimit": 10,
+  "enemyScale": { "hpMult": 1.2, "atk": 1 },
   "startingSupply": 60,
   "startingMorale": 55,
   "player": [

@@ -172,6 +172,8 @@ export const chapterSchema = z
       .strict(),
     areas: z.record(z.string(), z.union([z.object({ rect: z.tuple([z.number(), z.number(), z.number(), z.number()]) }).strict(), z.object({ tiles: z.array(pos) }).strict()])),
     turnLimit: z.number().int().positive(),
+    /** Chỉnh riêng quân địch của chương (cân bằng), cộng dồn với độ khó: máu ×hpMult, công +atk. */
+    enemyScale: z.object({ hpMult: z.number().positive().max(2), atk: z.number().int().min(-5).max(5) }).optional(),
     startingSupply: z.number().int().nonnegative(),
     startingMorale: z.number().int().min(0).max(100),
     player: z.array(placement).min(1),

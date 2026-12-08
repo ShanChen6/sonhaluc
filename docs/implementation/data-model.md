@@ -158,6 +158,8 @@ interface ChapterDef {
   };
   dialogues: { pre?: string; post?: string; supportsUnlocked: string[] };  // Ghi chú hội thoại / Support
   turnLimit?: number;
+  /** Chỉnh riêng quân địch của chương, cộng dồn với độ khó: máu ×hpMult, công +atk. */
+  enemyScale?: { hpMult: number; atk: number };
   enemies: EnemyPlacement[];           // vị trí, cấp, hành vi AI (xem ai-spec.md)
   reinforcements: { turn: number; units: EnemyPlacement[] }[];
 }

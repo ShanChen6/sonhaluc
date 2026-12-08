@@ -266,3 +266,13 @@ Số trong `constants.json` → `naval` (số tạm).
 - Thú nước `moveType: "aquatic"`: chỉ đi ô nước, đầm, lau (cá sấu thêm bãi bùn), không bị phạt bơi, gặm được thuyền như đục thuyền.
 - Trâu, người đi theo là NPC phe ta `auto` + `flee` tới `goalArea` (đếm `escaped:<tag>`). Sự kiện mới `held` (`{ held, unitId, turns }`): đơn vị đứng liền trong vùng đủ số lượt.
 - Đơn vị thú ở `content/units/wild.json` (hổ, báo, lợn rừng, gấu, voi rừng, cá sấu, cá mập, thuồng luồng là truyền thuyết). Số tạm.
+
+## Bị thương
+
+Shan chốt 08/12/2026: không có permadeath. Nhân vật chính chỉ chết khi cốt truyện chép như vậy; gục trong trận thì ghi là **bị thương**.
+
+- Khi thắng trận, nhân vật phe ta có HP 0 (gục, rút lui hay bị bắt; không tính thoát khỏi bản đồ theo nhiệm vụ) được ghi `wounded` trong đội hình (`RosterEntry.wounded`).
+- Trận kế tiếp (chương chính hay Diễn võ trường), nhân vật đó vào trận với `rules.wounded.hpPercent`% HP tối đa (tạm 70%). Trận đó thắng mà không gục thì lành, gục nữa thì vẫn bị thương.
+- Trận tập (`practice`) không gây bị thương. Màn chuẩn bị và báo cáo chương ghi "Bị thương".
+- Thuốc hồi máu chỉ dùng được khi còn HP (Shan 08/12/2026): nhân vật đã gục không dùng được vật phẩm, và bị thương không chữa bằng thuốc ngoài trận. Vào trận sau với ít HP thì vẫn uống thuốc trong trận được như thường.
+

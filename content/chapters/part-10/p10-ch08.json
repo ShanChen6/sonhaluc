@@ -132,7 +132,7 @@
       ]
     }
   },
-  "turnLimit": 7,
+  "turnLimit": 10,
   "startingSupply": 60,
   "startingMorale": 65,
   "player": [
@@ -550,7 +550,7 @@
     ]
   },
   "hints": [
-    "Đi từ Nghệ An (mép nam) ra Tam Điệp (mép bắc) trong 7 lượt, cả Nguyễn Huệ lẫn Hám Hổ Hầu. Nguyễn Huệ +2 Di chuyển, ai đứng kề ông lúc đầu lượt +1. Qua sông bằng hai bến đò.",
+    "Đi từ Nghệ An (mép nam) ra Tam Điệp (mép bắc) trong 10 lượt, cả Nguyễn Huệ lẫn Hám Hổ Hầu. Nguyễn Huệ +2 Di chuyển, ai đứng kề ông lúc đầu lượt +1. Qua sông bằng hai bến đò.",
     "Tới ba làng thì kén thêm lính. Do thám chạy về góc đông bắc. Nguyễn Huệ gục là thua.",
     "Hổ rình ở đèo tây bắc, lợn rừng ở rừng giữa: thú chỉ vồ ai bước vào lãnh thổ, nên đi vòng cũng được.",
     "Làng ven sông phía tây góp gạo cho đại quân: tới đó được thêm lương và Sĩ khí."

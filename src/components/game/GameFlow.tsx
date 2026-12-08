@@ -4,7 +4,7 @@
 // chọn chương → hội thoại trước trận → chuẩn bị trận → trận → tổng kết → hội thoại sau trận.
 
 import Link from "next/link";
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from "react";
 import BattleScreen, { type BattleResult } from "@/components/battle/BattleScreen";
 import { DifficultySelect, Library, Prep, Report, type RosterRow, type SlotRow } from "@/components/game/Camp";
 import { DIFFICULTY_LABEL } from "@/components/labels";
@@ -27,7 +27,7 @@ import {
 import { PROMOTION_ITEMS, promotedStats, promotionTargets } from "@/core/progress/classes";
 import { replay, type BattleState } from "@/core/turn/battle";
 import type { Difficulty } from "@/core/types";
-import { benchFor, canStandAt, chapterLabel, chaptersOf, chapterUnlocked, CHAPTERS, classById, classIdOf, partInfo, PARTS, partSealed, partUnlocked, sealsBesides, fixedWeaponIds, isKeyDef, LIBRARY, loadChapter, openSlots, placementUnitId, rewardsFor, sceneById, sceneIds, supportPair, SUPPORTS, unitDef } from "@/data/chapters";
+import { benchFor, canStandAt, chapterLabel, chaptersOf, chapterIdsOf, chapterUnlocked, classById, getContentVersion, loadAllParts, loadedChapters, loadPart, libraryPages, partLoaded, subscribeContent, classIdOf, partInfo, PARTS, partSealed, partUnlocked, sealsBesides, fixedWeaponIds, isKeyDef, loadChapter, openSlots, placementUnitId, rewardsFor, sceneById, sceneIds, supportPair, supportsOf, unitDef } from "@/data/chapters";
 import { goodsName, item, RULESET, shopFor, STOCK, weapon } from "@/data/rules";
 import { buy, equipFromBag, sell, toBag, toConvoy } from "@/core/progress/shop";
 import { parseTrainingId, recordTraining, TRAINING_TIERS, tierName, trainingDef, trainingId, trainingReward, trainingStage } from "@/data/training";
@@ -38,6 +38,7 @@ import { AccountBadge, AccountScreen, ConflictDialog, useCloud } from "./Account
 import { clearSuspended, fingerprintOf, loadSuspended, writeSuspended, type Suspended } from "@/lib/suspend";
 import { useArrowFocus } from "@/components/useArrowFocus";
 import { Logo } from "@/components/brand/Logo";
+import { Actions, Badge, Button, ButtonLink, ChoiceCard, LoadingScreen, Screen, ScreenHeader, Section, TextField } from "@/components/ui";
 
 /** Phần mới nhất đã mở trong bản lưu. */
 /** Phần chơi gần nhất: phần cao nhất đã thắng chương, chưa có thì Phần I. */
@@ -60,7 +61,7 @@ type Screen =
 
 /** Chương theo id; trận thao luyện trả về bản dựng sơ bộ (tên, phần), bản đầy đủ dựng theo tiến trình ở màn chuẩn bị và lúc vào trận. */
 const chapter = (id: string) => {
-  const c = CHAPTERS.find((x) => x.id === id);
+  const c = loadedChapters().find((x) => x.id === id);
   if (c) return c;
   const t = parseTrainingId(id)!;
   return trainingDef(t.part, t.tier, emptyProgress(), {});
@@ -68,7 +69,7 @@ const chapter = (id: string) => {
 /** Trận đang dở của phần này (chỉ có một ô); chương không còn thì bỏ. */
 const suspendedFor = (part: number): Suspended | null => {
   const s = loadSuspended();
-  return s && s.part === part && (CHAPTERS.some((c) => c.id === s.chapterId) || parseTrainingId(s.chapterId)) ? s : null;
+  return s && s.part === part && (chapterIdsOf(part).includes(s.chapterId) || parseTrainingId(s.chapterId)) ? s : null;
 };
 const newLootSeed = () => Math.floor(Math.random() * 0x7fffffff);
 /** Bản đầy đủ của trận thao luyện theo bản lưu (chương thường: undefined). */
@@ -100,6 +101,8 @@ export default function GameFlow() {
     // Vừa đăng nhập Google/GitHub xong (/game?login=ok|error): bỏ dấu trên đường dẫn.
     if (new URLSearchParams(window.location.search).has("login")) window.history.replaceState(null, "", "/game");
     void startCloud();
+    // Nạp sẵn nội dung phần sẽ "Tiếp tục" trong lúc người chơi còn ở màn đầu.
+    void loadPart(latestPart(loadSave()));
   }, []);
 
   // Bản lưu trên máy vừa được thay bằng bản từ tài khoản: đọc lại.
@@ -133,11 +136,21 @@ export default function GameFlow() {
   // Ngoài trận: mũi tên dời tiêu điểm giữa các nút, Enter bấm (trận có điều khiển bàn phím riêng).
   useArrowFocus(screen.k !== "battle" && screen.k !== "loading", JSON.stringify(screen).slice(0, 200));
 
-  const available = (n: number) => (save ? availableConversations(RULESET.rules, SUPPORTS[part] ?? [], campaignOf(save, part), n) : []);
+  const available = (n: number) => (save ? availableConversations(RULESET.rules, supportsOf(part), campaignOf(save, part), n) : []);
+
+  // Nội dung chương, cốt truyện, Support nạp theo phần: màn nào cần thì chờ phần đang chơi (thư viện: mọi phần).
+  useSyncExternalStore(subscribeContent, getContentVersion, getContentVersion);
+  const needsPart = !["loading", "title", "account", "name"].includes(screen.k);
+  const wantAll = screen.k === "library";
+  useEffect(() => {
+    if (needsPart) void (wantAll ? loadAllParts() : loadPart(part));
+  }, [needsPart, wantAll, part]);
+  const ready = !needsPart || (wantAll ? PARTS.every((p) => partLoaded(p.part)) : partLoaded(part));
+  if (!ready) return <LoadingScreen />;
 
   switch (screen.k) {
     case "loading":
-      return <main className="flex min-h-dvh items-center justify-center text-dam">Đang mở sách…</main>;
+      return <LoadingScreen />;
     case "title":
       return (
         <>
@@ -167,7 +180,7 @@ export default function GameFlow() {
     case "difficulty":
       return (
         <DifficultySelect
-          part={part}
+          roman={partInfo(part).roman}
           partName={partInfo(part).name}
           onBack={() => setScreen({ k: "title" })}
           onPick={(d) => {
@@ -195,7 +208,7 @@ export default function GameFlow() {
         />
       );
     case "library":
-      return <Library pages={LIBRARY.filter((p) => save!.cleared[p.chapterId])} onBack={() => setScreen({ k: "chapters" })} />;
+      return <Library pages={libraryPages().filter((p) => save!.cleared[p.chapterId])} onBack={() => setScreen({ k: "chapters" })} />;
     case "pre":
     case "post": {
       const ch = chapter(screen.id);
@@ -247,6 +260,7 @@ export default function GameFlow() {
           stats: u.stats,
           className: cls?.name ?? "—",
           weaponName: u.weapon.name,
+          wounded: !!progress.roster[u.id]?.wounded,
           durability: u.durability,
           maxDurability: u.weapon.durability,
           fixedWeapon: isFixed,
@@ -275,7 +289,7 @@ export default function GameFlow() {
           ],
         };
       });
-      const stock = shopFor(def.part, def.number, chaptersOf(def.part).filter((c) => !c.side).length);
+      const stock = shopFor(def.part, def.number, chapterIdsOf(def.part, { main: true }).length);
       const money = progress.inventory.money ?? 0;
       const priceOf = (id: string) => STOCK.find((r) => r.id === id)?.price ?? 0;
       const sellPercent = RULESET.rules.progress.sellPercent;
@@ -401,7 +415,7 @@ export default function GameFlow() {
           report={screen.report}
           progress={campaignOf(save!, chapter(screen.id).part)}
           available={available(chapter(screen.id).number)}
-          newPage={LIBRARY.find((p) => p.chapterId === screen.id)}
+          newPage={libraryPages().find((p) => p.chapterId === screen.id)}
           onView={(ref) => setScreen({ k: "support", ref, back: screen })}
           onContinue={() => setScreen(post ? { k: "post", id: screen.id } : { k: "chapters" })}
         />
@@ -510,31 +524,29 @@ function ChapterBattle({
 
 function Title({ save, onContinue, onNew, onAccount }: { save: SaveData | null; onContinue: () => void; onNew: () => void; onAccount: () => void }) {
   return (
-    <div className="scene-cham">
-      <main className="mx-auto flex min-h-dvh max-w-xl flex-col justify-center gap-8 px-6 py-12 text-center">
-        <div className="space-y-3">
-          <h1>
-            <Logo priority className="mx-auto h-auto w-full max-w-md" />
-          </h1>
-          <p className="text-lg">Bảy phần sử Việt, từ Bạch Đằng 938</p>
-          <p className="text-sm text-giay-cu/70">Bản chơi thử: đủ 12 chương Phần I (938–951) và các chương đầu Phần II (966–982).</p>
-        </div>
-        <div className="flex flex-col items-center gap-3">
-          {save && (
-            <button className="btn w-64" onClick={onContinue} autoFocus>
-              Tiếp tục ({save.playerName})
-            </button>
-          )}
-          <button className={save ? "btn-ghost w-64" : "btn w-64"} onClick={onNew} autoFocus={!save}>
-            {save ? "Đổi tên / chơi mới" : "Bắt đầu"}
-          </button>
-          <AccountBadge onOpen={onAccount} />
-          <Link href="/" className="text-sm text-giay-cu/70 underline">
-            Về trang đầu
-          </Link>
-        </div>
-      </main>
-    </div>
+    <Screen width="narrow" centered className="gap-8 text-center">
+      <div className="space-y-3">
+        <h1>
+          <Logo priority className="mx-auto h-auto w-full max-w-md" />
+        </h1>
+        <p className="text-lg">Bảy phần sử Việt, từ Bạch Đằng 938</p>
+        <p className="text-sm text-muted">Bản chơi thử: đủ 12 chương Phần I (938–951) và các chương đầu Phần II (966–982).</p>
+      </div>
+      <div className="flex flex-col items-center gap-3">
+        {save && (
+          <Button className="w-64" onClick={onContinue} autoFocus>
+            Tiếp tục ({save.playerName})
+          </Button>
+        )}
+        <Button variant={save ? "secondary" : "primary"} className="w-64" onClick={onNew} autoFocus={!save}>
+          {save ? "Đổi tên / chơi mới" : "Bắt đầu"}
+        </Button>
+        <AccountBadge onOpen={onAccount} />
+        <ButtonLink href="/" variant="quiet" className="text-sm">
+          Về trang đầu
+        </ButtonLink>
+      </div>
+    </Screen>
   );
 }
 
@@ -542,14 +554,15 @@ function NameForm({ initial, onSubmit, onBack }: { initial: string; onSubmit: (n
   const [value, setValue] = useState(initial);
   const [error, setError] = useState<string | null>(null);
   return (
-    <main className="mx-auto flex min-h-dvh max-w-xl flex-col justify-center gap-6 px-6 py-12">
-      <h1 className="text-3xl font-bold text-son">Mở sách Sơn Hà Lục</h1>
-      <p className="leading-relaxed">
-        Mỗi phần theo một nhân vật lịch sử: Ngô Quyền, Đinh Bộ Lĩnh, Lê Hoàn… Bạn cầm quân cùng họ qua những trận đánh mà sử đã chép.
-        Tên dưới đây chỉ dùng để đánh dấu bản lưu.
-      </p>
+    <Screen width="narrow" centered>
+      <ScreenHeader title="Mở sách Sơn Hà Lục">
+        <p>
+          Mỗi phần theo một nhân vật lịch sử: Ngô Quyền, Đinh Bộ Lĩnh, Lê Hoàn… Bạn cầm quân cùng họ qua những trận đánh mà sử đã chép.
+          Tên dưới đây chỉ dùng để đánh dấu bản lưu.
+        </p>
+      </ScreenHeader>
       <form
-        className="flex flex-col gap-2"
+        className="flex flex-col gap-4"
         onSubmit={(e) => {
           e.preventDefault();
           const n = cleanName(value);
@@ -557,36 +570,29 @@ function NameForm({ initial, onSubmit, onBack }: { initial: string; onSubmit: (n
           onSubmit(n);
         }}
       >
-        <label htmlFor="ten-nguoi-choi" className="font-semibold">
-          Tên người chơi
-        </label>
-        <input
+        <TextField
           id="ten-nguoi-choi"
-          className="rounded border border-dam/50 bg-white/60 px-3 py-2 text-lg"
+          label="Tên người chơi"
+          className="text-lg"
           value={value}
           maxLength={NAME_MAX}
           autoComplete="off"
           autoFocus
-          aria-describedby="ten-goi-y"
-          aria-invalid={!!error}
+          error={error}
+          hint={`Tối đa ${NAME_MAX} ký tự. Tên lưu trên máy này.`}
           onChange={(e) => {
             setValue(e.target.value);
             setError(null);
           }}
         />
-        <p id="ten-goi-y" className={error ? "text-sm text-son" : "text-sm text-dam"}>
-          {error ?? `Tối đa ${NAME_MAX} ký tự. Tên lưu trên máy này.`}
-        </p>
-        <div className="mt-2 flex gap-2">
-          <button type="submit" className="btn">
-            Vào truyện
-          </button>
-          <button type="button" className="btn-ghost" onClick={onBack}>
+        <Actions>
+          <Button type="submit">Vào truyện</Button>
+          <Button variant="secondary" onClick={onBack}>
             Quay lại
-          </button>
-        </div>
+          </Button>
+        </Actions>
       </form>
-    </main>
+    </Screen>
   );
 }
 
@@ -617,45 +623,52 @@ function ChapterSelect({
   const parts = PARTS.filter((p) => partUnlocked(p.part));
   const bonus = chronicleExpBonus(RULESET.rules, sealsBesides(part, save.cleared));
   return (
-    <main className="mx-auto flex min-h-dvh max-w-2xl flex-col gap-6 px-5 py-8">
-      <header className="flex flex-wrap items-baseline justify-between gap-2">
-        <h1 className="text-3xl font-bold text-son">
-          Phần {info.roman} · {info.name}
-        </h1>
-        <span className="text-sm text-dam">
-          {save.playerName} · Độ khó {DIFFICULTY_LABEL[difficulty].name}
-        </span>
-      </header>
-      <p className="text-sm text-dam" data-testid="legacy">
+    <Screen>
+      <ScreenHeader
+        title={
+          <>
+            Phần {info.roman} · {info.name}
+          </>
+        }
+        meta={
+          <>
+            {save.playerName} · Độ khó {DIFFICULTY_LABEL[difficulty].name}
+          </>
+        }
+      />
+      <p className="text-sm text-muted" data-testid="legacy">
         Ấn Biên niên: {PARTS.filter((p) => partSealed(p.part, save.cleared)).length}/{PARTS.length}
         {bonus > 0 ? ` · Di sản Biên niên: +${bonus}% EXP ở phần này` : ""}
       </p>
       {parts.length > 1 && (
         <nav className="flex flex-wrap gap-2" aria-label="Phần">
           {parts.map((p) => (
-            <button key={p.part} className={p.part === part ? "btn" : "btn-ghost"} aria-current={p.part === part ? "page" : undefined} onClick={() => onPart(p.part)} data-testid={`part-${p.part}`}>
+            <Button
+              key={p.part}
+              variant={p.part === part ? "primary" : "secondary"}
+              aria-current={p.part === part ? "page" : undefined}
+              onClick={() => onPart(p.part)}
+              data-testid={`part-${p.part}`}
+            >
               Phần {p.roman} · {p.years}
-            </button>
+            </Button>
           ))}
         </nav>
       )}
       {suspended && (
-        <section aria-labelledby="tran-do" className="flex flex-col gap-2 rounded border border-son p-4" data-testid="suspended">
-          <h2 id="tran-do" className="text-lg font-semibold">
-            Trận đang dở
-          </h2>
+        <Section title="Trận đang dở" boxed tone="accent" data-testid="suspended">
           <p className="text-sm">
             {suspendedLabel(suspended.chapterId)} · đang ở lượt {suspended.turn}. Vào chương khác thì trận này bị bỏ.
           </p>
-          <div className="flex flex-wrap gap-2">
-            <button className="btn" onClick={() => onResume(suspended)} autoFocus data-testid="resume">
+          <Actions>
+            <Button onClick={() => onResume(suspended)} autoFocus data-testid="resume">
               Đánh tiếp
-            </button>
-            <button className="btn-ghost" onClick={onDropSuspended} data-testid="drop-suspended">
+            </Button>
+            <Button variant="secondary" onClick={onDropSuspended} data-testid="drop-suspended">
               Bỏ trận này
-            </button>
-          </div>
-        </section>
+            </Button>
+          </Actions>
+        </Section>
       )}
       <ol className="flex flex-col gap-3" aria-label="Chương">
         {chaptersOf(part).map((c) => {
@@ -664,48 +677,53 @@ function ChapterSelect({
           const total = 1 + c.objectives.secondary.length + c.objectives.character.length + c.objectives.mastery.length;
           return (
             <li key={c.id}>
-              <button
-                className="flex w-full flex-col gap-1 rounded border border-dam/40 p-4 text-left hover:border-son focus-visible:outline-2 focus-visible:outline-son disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:border-dam/40"
+              <ChoiceCard
                 onClick={() => onPick(c.id)}
                 disabled={!open}
                 data-testid={`chapter-${c.id}`}
-              >
-                <span className="flex items-baseline justify-between gap-2">
-                  <span className="text-lg font-semibold">
+                title={
+                  <>
                     {chapterLabel(c)}: {c.title.split(" — ")[0]}
-                  </span>
-                  {!open && <span className="text-sm text-dam">Thắng chương trước để mở</span>}
-                  {rec && (
-                    <span className="text-sm text-son" data-testid={`cleared-${c.id}`}>
+                  </>
+                }
+                status={
+                  !open ? (
+                    <span className="text-sm text-muted">Thắng chương trước để mở</span>
+                  ) : rec ? (
+                    <Badge tone="accent" data-testid={`cleared-${c.id}`}>
                       Đã thắng · {rec.achieved.length}/{total} nhiệm vụ
-                    </span>
-                  )}
-                </span>
-                {open && <span className="text-sm text-dam">{c.context}</span>}
-              </button>
+                    </Badge>
+                  ) : undefined
+                }
+                description={open ? c.context : undefined}
+              />
             </li>
           );
         })}
       </ol>
       <TrainingGround save={save} part={part} onPick={onPick} />
-      <p className="text-sm text-dam">
-        Chương mở lần lượt khi thắng chương trước. Muốn thử lõi chiến đấu trên bản đồ trống: <Link href="/game/test" className="underline">trận thử</Link>.
+      <p className="text-sm text-muted">
+        Chương mở lần lượt khi thắng chương trước. Muốn thử lõi chiến đấu trên bản đồ trống:{" "}
+        <Link href="/game/test" className="underline underline-offset-4 hover:text-ink">
+          trận thử
+        </Link>
+        .
       </p>
-      <div className="flex flex-wrap gap-2">
-        <button className="btn-ghost" onClick={onLibrary}>
+      <Actions>
+        <Button variant="secondary" onClick={onLibrary}>
           Thư viện Sơn Hà Lục
-        </button>
-        <button className="btn-ghost" onClick={onBack}>
+        </Button>
+        <Button variant="secondary" onClick={onBack}>
           Về màn đầu
-        </button>
-      </div>
-    </main>
+        </Button>
+      </Actions>
+    </Screen>
   );
 }
 
 /** Tên ngắn của trận dở cho ô "Trận đang dở". */
 function suspendedLabel(id: string): string {
-  const c = CHAPTERS.find((x) => x.id === id);
+  const c = loadedChapters().find((x) => x.id === id);
   if (c) return `${chapterLabel(c)}: ${c.title.split(" — ")[0]}`;
   const t = parseTrainingId(id);
   return t ? `Diễn võ trường · ${tierName(t.tier)}` : id;
@@ -722,27 +740,24 @@ function TrainingGround({ save, part, onPick }: { save: SaveData; part: number; 
   const stage = trainingStage(part, save.cleared);
   const progress = campaignOf(save, part);
   return (
-    <section aria-labelledby="dien-vo" className="flex flex-col gap-2 rounded border border-dam/40 p-4" data-testid="training">
-      <h2 id="dien-vo" className="text-lg font-semibold">
-        Diễn võ trường
-      </h2>
+    <Section title="Diễn võ trường" boxed data-testid="training">
       {stage < 1 ? (
-        <p className="text-sm text-dam">Thắng Chương 1 để mở. Thao luyện là hư cấu, để nhân vật chủ chốt lên cấp và kiếm tiền.</p>
+        <p className="text-sm text-muted">Thắng Chương 1 để mở. Thao luyện là hư cấu, để nhân vật chủ chốt lên cấp và kiếm tiền.</p>
       ) : (
         <>
-          <p className="text-sm text-dam">Thao luyện (hư cấu) với quân diễn võ theo cấp đội hình. Thua không mất gì; EXP của binh lính thao luyện chuyển cho người nhận EXP phụ.</p>
-          <div className="flex flex-wrap gap-2">
+          <p className="text-sm text-muted">Thao luyện (hư cấu) với quân diễn võ theo cấp đội hình. Thua không mất gì; EXP của binh lính thao luyện chuyển cho người nhận EXP phụ.</p>
+          <Actions>
             {TRAINING_TIERS.map((t) => {
               const r = trainingReward(progress, stage, t);
               return (
-                <button key={t} className="btn-ghost" onClick={() => onPick(trainingId(part, t))} data-testid={`training-${t}`}>
+                <Button key={t} variant="secondary" onClick={() => onPick(trainingId(part, t))} data-testid={`training-${t}`}>
                   {tierName(t)} · {r.money} quan{r.materials ? ` · ${r.materials} vật liệu` : ""}
-                </button>
+                </Button>
               );
             })}
-          </div>
+          </Actions>
         </>
       )}
-    </section>
+    </Section>
   );
 }

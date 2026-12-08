@@ -97,7 +97,7 @@
       ]
     }
   },
-  "turnLimit": 8,
+  "turnLimit": 10,
   "startingSupply": 50,
   "startingMorale": 60,
   "player": [
@@ -394,7 +394,7 @@
   "objectives": {
     "primary": {
       "id": "main",
-      "text": "Đánh tan đoàn quân Lý Bân trong 8 lượt: hạ hoặc đuổi Lý Bân",
+      "text": "Đánh tan đoàn quân Lý Bân trong 10 lượt: hạ hoặc đuổi Lý Bân",
       "condition": {
         "type": "defeat-unit",
         "unitId": "ly-ban"

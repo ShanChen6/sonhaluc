@@ -34,6 +34,8 @@ Mỗi chương trong GDD đã có đủ 6 trường (Bối cảnh, Bản đồ &
 | Gợi ý xoay tua & Tài nguyên | `deployment.hints`, `startingSupply` | |
 | Ghi chú hội thoại / Support | `dialogues` | Liên kết tới `SupportConversation` mở trong chương |
 
+**Thêm chương mới**: thêm file JSON vào `content/chapters/part-N/`, import nó trong `src/data/parts/part-N.ts` và thêm id vào `src/data/partIndex.ts` (đúng thứ tự, ngoại truyện ghi `side: true`). Nội dung mỗi phần là một gói JS riêng, game chỉ tải khi người chơi vào phần đó (`loadPart`); test báo lỗi nếu `partIndex.ts` lệch.
+
 ## Hội thoại cốt truyện (trước và sau trận)
 
 Viết ở `docs/design/chapter-dialogues/part-<n>.md`, rồi chạy `pnpm story:build` để sinh `content/dialogues/story/part-<n>.json`. `pnpm content:check` báo lỗi nếu JSON chưa khớp với Markdown. Định dạng:

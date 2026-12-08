@@ -1,6 +1,7 @@
 // Phần dùng chung của route handler tài khoản: cookie phiên, chặn request từ trang khác, trả JSON.
 
-import { NextResponse, type NextRequest } from "next/server";
+import { after, NextResponse, type NextRequest } from "next/server";
+import { firstLink, MemoryMailer, type Mail, type Mailer } from "./mail";
 import { SESSION_COOKIE, SESSION_MAX_AGE, signSession, verifySession } from "./session";
 
 /** Cookie ngắn hạn giữ state và PKCE verifier trong lúc đăng nhập OAuth. */
@@ -45,3 +46,33 @@ export const text = (body: Record<string, unknown>, key: string): string => {
 };
 
 export const json = (body: unknown, status = 200): NextResponse => NextResponse.json(body, { status, headers: { "cache-control": "no-store" } });
+
+/**
+ * Gốc trang cho đường dẫn gửi qua email. Production không tin header Host (kẻ xấu đổi Host thì đường dẫn trong thư
+ * trỏ về trang của họ): dùng SITE_URL, hoặc tên miền production Vercel tự đặt.
+ */
+export function siteOrigin(request: NextRequest, env: Readonly<Record<string, string | undefined>> = process.env): string {
+  if (env.SITE_URL) return env.SITE_URL.replace(/\/+$/, "");
+  if (env.NODE_ENV === "production" && env.VERCEL_PROJECT_PRODUCTION_URL) return `https://${env.VERCEL_PROJECT_PRODUCTION_URL}`;
+  return request.nextUrl.origin;
+}
+
+/**
+ * Gửi thư sau khi đã trả lời (thời gian trả lời không lộ có gửi hay không). Hộp thư giả (dev/e2e) thì gửi ngay và trả
+ * đường dẫn trong thư để trang hiện ra cho người thử bấm; thư thật thì trả null.
+ */
+export async function deliver(mailer: Mailer, mail: Mail | null): Promise<string | null> {
+  if (mailer instanceof MemoryMailer) {
+    if (mail) await mailer.send(mail);
+    return firstLink(mail);
+  }
+  if (mail)
+    after(async () => {
+      try {
+        await mailer.send(mail);
+      } catch (e) {
+        console.error("mail failed", e);
+      }
+    });
+  return null;
+}

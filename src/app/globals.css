@@ -1,18 +1,91 @@
 @import "tailwindcss";
 
-/* Màu tạm theo định hướng "trang sách Sơn Hà Lục" (giấy dó, nét mực). Bảng màu chính thức Shan chốt sau. */
+/*
+ * Bảng màu gốc. Component KHÔNG dùng trực tiếp các màu này mà dùng token ngữ nghĩa bên dưới
+ * (bg-surface, text-ink, border-line…), để cùng một component chạy được trên cả hai nền.
+ * Xem docs/implementation/ui-components.md.
+ */
 @theme {
+  /* "Trang sách": giấy dó, nét mực, đỏ son (nền giấy, dùng cho bàn cờ). */
   --color-giay: #f3ead7;
   --color-muc: #1f1a14;
   --color-son: #9b2d20;
+  --color-son-nhat: #e8907d;
   --color-dam: #6b5d4b;
 
-  /* Nhận diện "sách bản đồ" (logo 06/12/2026): nền chàm sẫm có lưới, chữ vàng đồng, đỏ son. */
+  /* Nhận diện "sách bản đồ" (logo 06/12/2026): chữ vàng đồng, đỏ son. Nền chàm không còn dùng cho màn (Shan 08/12: quá sáng). */
   --color-cham: #162a31;
   --color-cham-nhat: #24474b;
   --color-vang: #d9a441;
   --color-vang-nhat: #f3d58a;
   --color-giay-cu: #ecdcb6;
+
+  /* Gỗ tối dân gian theo chất nền Cờ Lau (08/12/2026): nền mực, khung gỗ viền đồng, sơn mài, thếp vàng. */
+  --color-go: #17110e;
+  --color-go-lo: #1a120c;
+  --color-go-panel: #211611;
+  --color-go-vua: #2b1f15;
+  --color-go-nhat: #3d2c1d;
+  --color-vien-go: #6b4a22;
+  --color-vien-dong: #8f6a32;
+  --color-vang-khung: #c9a25a;
+  --color-tren-go: #ecd9ab;
+  --color-tren-go-nhat: #c2ad8b;
+  /* Dấu riêng Sơn Hà Lục trên nền gỗ: xanh ngọc của huy hiệu núi sông, giấy dó trang sách. */
+  --color-ngoc: #5fb3a3;
+  --color-ngoc-dam: #24474b;
+  --color-giay-do: #ecdcb6;
+  --color-giay-mep: #d2b47c;
+  --color-muc-ban-do: #3b2a1a;
+}
+
+/*
+ * Token ngữ nghĩa. Giá trị thật đổi theo nền: mặc định là nền giấy, trong .scene-go là nền gỗ tối.
+ * `inline` để tiện ích Tailwind đọc biến lúc chạy (đổi nền chỉ cần đổi class bọc ngoài).
+ */
+@theme inline {
+  --color-surface: var(--ui-surface);
+  --color-raised: var(--ui-raised);
+  --color-ink: var(--ui-ink);
+  --color-muted: var(--ui-muted);
+  --color-heading: var(--ui-heading);
+  --color-line: var(--ui-line);
+  --color-accent: var(--ui-accent);
+  --color-on-accent: var(--ui-on-accent);
+  --color-accent-text: var(--ui-accent-text);
+  --color-gold: var(--ui-gold);
+  --color-focus: var(--ui-focus);
+}
+
+/* Nền giấy (mặc định, bàn cờ). Tương phản: ink/surface 15:1, muted 5.3:1, accent-text 6.3:1. */
+:root,
+.scene-giay {
+  --ui-surface: var(--color-giay);
+  --ui-raised: #faf5e9;
+  --ui-ink: var(--color-muc);
+  --ui-muted: var(--color-dam);
+  --ui-heading: var(--color-son);
+  --ui-line: var(--color-dam);
+  --ui-accent: var(--color-son);
+  --ui-on-accent: var(--color-giay);
+  --ui-accent-text: var(--color-son);
+  --ui-gold: #8a6416;
+  --ui-focus: var(--color-muc);
+}
+
+/* Nền gỗ tối (mọi màn ngoài trận). Tương phản trên #17110e: ink 13.4:1, muted 8.6:1, heading 13:1, accent-text 7.8:1. */
+.scene-go {
+  --ui-surface: var(--color-go);
+  --ui-raised: var(--color-go-panel);
+  --ui-ink: var(--color-tren-go);
+  --ui-muted: var(--color-tren-go-nhat);
+  --ui-heading: var(--color-vang-nhat);
+  --ui-line: var(--color-vang-khung);
+  --ui-accent: #8f241d;
+  --ui-on-accent: #fff4d6;
+  --ui-accent-text: var(--color-son-nhat);
+  --ui-gold: var(--color-vang-khung);
+  --ui-focus: var(--color-vang);
 }
 
 html {
@@ -24,34 +97,308 @@ body {
   font-family: "Noto Serif", "Times New Roman", serif;
 }
 
-/* Màn mang nhận diện mới (trang đầu, màn tiêu đề): nền chàm có lưới bản đồ. */
-.scene-cham {
-  background-color: var(--color-cham);
-  background-image:
-    radial-gradient(ellipse at 50% 35%, rgb(36 71 75 / 0.55), transparent 70%),
-    linear-gradient(rgb(59 90 92 / 0.28) 1px, transparent 1px),
-    linear-gradient(90deg, rgb(59 90 92 / 0.28) 1px, transparent 1px);
-  background-size:
-    100% 100%,
-    48px 48px,
-    48px 48px;
-  color: var(--color-giay-cu);
+.scene-go,
+.scene-giay {
+  background-color: var(--ui-surface);
+  color: var(--ui-ink);
 }
 
+/* Kéo quá đầu/cuối trang không lộ nền giấy sau màn gỗ. */
+html:has(body > .scene-go:first-child) {
+  background: var(--color-go);
+}
+
+/* Chất liệu gỗ sơn mài cho Button (theo Cờ Lau): nút chính sơn son thếp viền vàng, nút phụ nền gỗ viền đồng. */
 @layer components {
-  .btn {
-    @apply min-h-11 rounded bg-son px-4 py-2 font-semibold text-giay transition-colors hover:bg-son/85 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-muc disabled:cursor-not-allowed disabled:opacity-50;
+  .scene-go [data-variant="primary"] {
+    border-color: var(--color-vang);
+    background: linear-gradient(180deg, #b4382c, #8f241d 55%, #5e1712);
+    text-shadow: 0 1px 2px rgb(0 0 0 / 0.6);
+    box-shadow:
+      inset 0 1px 0 rgb(255 217 160 / 0.25),
+      0 6px 18px -8px rgb(143 36 29 / 0.8);
   }
-  .btn-ghost {
-    @apply min-h-11 rounded border border-dam/50 px-4 py-2 transition-colors hover:bg-dam/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-muc;
+  .scene-go [data-variant="primary"]:not(:disabled):hover {
+    filter: brightness(1.1);
   }
-  .scene-cham .btn-ghost {
-    @apply border-vang/60 text-vang-nhat hover:bg-vang/10 focus-visible:outline-vang;
+  .scene-go [data-variant="secondary"] {
+    border-color: var(--color-vien-dong);
+    background-color: rgb(26 18 12 / 0.85);
   }
-  .scene-cham .btn {
-    @apply border border-vang/70 focus-visible:outline-vang;
+  .scene-go [data-variant="secondary"]:not(:disabled):hover {
+    border-color: var(--color-vang-khung);
+    background-color: var(--color-go-nhat);
   }
-  .zoom-btn {
-    @apply flex size-11 items-center justify-center rounded border border-dam/50 bg-giay/90 text-xl leading-none shadow-sm hover:bg-dam/10 focus-visible:outline-2 focus-visible:outline-muc;
+
+  /* Khung gỗ viền đồng có chỉ vàng trong, như .ui-frame--raised của Cờ Lau. */
+  .khung-go {
+    @apply relative rounded-xl border-[1.5px] border-vien-go text-tren-go;
+    background: linear-gradient(180deg, var(--color-go-vua), var(--color-go-panel) 40%, var(--color-go-lo));
+    box-shadow:
+      inset 0 1px 0 rgb(255 255 255 / 0.05),
+      0 8px 24px -14px rgb(0 0 0 / 0.8);
+  }
+  .khung-go::after {
+    content: "";
+    @apply pointer-events-none absolute inset-1 rounded-lg border border-vang-khung/45;
+  }
+
+  /* Chữ thếp vàng (tiêu đề trên nền gỗ). Trên nền giấy giữ màu heading. */
+  .scene-go .chu-thep-vang {
+    background: linear-gradient(180deg, #fff4d6 0%, #d4a24c 38%, #b77a26 62%, #f3d48a 100%);
+    background-clip: text;
+    color: transparent;
+  }
+}
+
+/* Riêng trang landing. */
+@layer components {
+  .nav-link {
+    @apply inline-flex min-h-11 items-center rounded px-3 text-tren-go/90 transition-colors hover:bg-vang/10 hover:text-vang-nhat focus-visible:outline-2 focus-visible:outline-vang;
+  }
+  .section-title {
+    @apply text-3xl font-bold sm:text-4xl;
+    background: linear-gradient(180deg, #fff4d6 0%, #d4a24c 38%, #b77a26 62%, #f3d48a 100%);
+    background-clip: text;
+    color: transparent;
+  }
+  /* Thẻ phần: dải màu nhấn của phần (--phan) trên đầu thẻ. */
+  .part-card {
+    @apply relative flex flex-col overflow-hidden rounded-lg border border-vien-go bg-go-panel p-5 pt-6 transition-colors hover:border-vang-khung;
+    background-image: linear-gradient(180deg, color-mix(in srgb, var(--phan) 22%, transparent), transparent 55%);
+  }
+  .part-card::before {
+    content: "";
+    @apply absolute inset-x-0 top-0 h-1;
+    background: var(--phan);
+  }
+  /* Slider hero. */
+  .slide-eyebrow {
+    @apply text-sm font-semibold tracking-[0.2em] uppercase;
+    color: color-mix(in srgb, var(--phan) 45%, var(--color-tren-go));
+  }
+  .slide-cho {
+    background:
+      radial-gradient(ellipse at 70% 40%, color-mix(in srgb, var(--phan) 55%, transparent), transparent 70%),
+      var(--color-go-panel);
+  }
+  .slider-nut {
+    @apply flex size-11 shrink-0 items-center justify-center rounded-full border border-vien-dong bg-go-lo/85 text-tren-go transition-colors hover:border-vang-khung hover:bg-go-nhat focus-visible:outline-2 focus-visible:outline-vang disabled:opacity-40;
+  }
+  .kicker {
+    @apply text-sm tracking-[0.25em] text-ngoc uppercase;
+  }
+  /* Trang giấy dó đặt trên khung gỗ: phần đọc dài (như Cờ Lau dùng giấy cho nội dung đọc). */
+  .trang-giay {
+    @apply relative rounded-md text-muc-ban-do;
+    background:
+      radial-gradient(ellipse at 25% 0%, #f4e6c3 0%, transparent 60%),
+      radial-gradient(ellipse at 100% 100%, rgb(185 143 82 / 0.5) 0%, transparent 55%),
+      var(--color-giay-do);
+    box-shadow:
+      inset 0 0 0 1px var(--color-giay-mep),
+      inset 0 0 40px rgb(122 82 40 / 0.25);
+  }
+  .trang-giay .kicker {
+    @apply text-ngoc-dam;
+  }
+  .trang-giay .section-title {
+    background: none;
+    color: var(--color-son);
+  }
+}
+
+html:has(.scene-go) {
+  scroll-behavior: smooth;
+}
+@media (prefers-reduced-motion: reduce) {
+  html:has(.scene-go) {
+    scroll-behavior: auto;
+  }
+}
+
+/* Thư cuộn treo (HangingScroll, src/components/ui/Scroll.tsx): màn đăng nhập, đăng ký. Theo chất thư cuộn của Cờ Lau:
+   đinh đồng, dây son, hai trục gỗ núm đồng, tờ giấy dó có xơ và mép ố, tua son. */
+@layer components {
+  .thu-cuon {
+    position: relative;
+    width: 100%;
+    max-width: 31rem;
+    margin-inline: auto;
+    padding: 0 1.25rem;
+    filter: drop-shadow(0 18px 14px rgb(0 0 0 / 0.55));
+  }
+  .thu-cuon__dinh {
+    position: relative;
+    z-index: 2;
+    display: block;
+    width: 1.1rem;
+    height: 1.1rem;
+    margin: 0 auto -0.55rem;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #fff4d6 0%, var(--color-vang-khung) 30%, var(--color-vien-dong) 70%, var(--color-go-lo) 100%);
+    box-shadow: 0 3px 5px rgb(0 0 0 / 0.6);
+  }
+  .thu-cuon__day {
+    display: block;
+    width: 100%;
+    height: 2.6rem;
+    margin-bottom: -0.55rem;
+    overflow: visible;
+  }
+  .thu-cuon__day path {
+    fill: none;
+    stroke: #8f241d;
+    stroke-width: 4;
+    stroke-linecap: round;
+    vector-effect: non-scaling-stroke;
+  }
+  .thu-cuon__truc {
+    position: relative;
+    z-index: 1;
+    height: 1.3rem;
+    border-radius: 0.65rem;
+    background:
+      linear-gradient(180deg, rgb(70 40 14 / 0.55) 0%, rgb(255 236 190 / 0.12) 45%, rgb(60 34 12 / 0.55) 100%),
+      #cdb88f;
+    box-shadow:
+      inset 0 0 0 1px rgb(70 42 16 / 0.45),
+      0 2px 4px rgb(0 0 0 / 0.45);
+  }
+  /* Trục gỗ nhô ra hai đầu, núm đồng tiện tròn. */
+  .thu-cuon__truc::before {
+    content: "";
+    position: absolute;
+    inset: 0.4rem -1rem;
+    z-index: -1;
+    border-radius: 0.3rem;
+    background: linear-gradient(180deg, var(--color-vien-dong), var(--color-go-nhat) 55%, var(--color-go-lo));
+  }
+  .thu-cuon__num {
+    position: absolute;
+    top: -0.2rem;
+    width: 1.6rem;
+    height: 1.6rem;
+    border-radius: 50%;
+    background: radial-gradient(circle at 36% 32%, var(--color-vang-nhat) 0%, var(--color-vien-dong) 50%, var(--color-go-lo) 100%);
+    box-shadow:
+      0 3px 4px rgb(0 0 0 / 0.5),
+      inset 0 -2px 3px rgb(0 0 0 / 0.3);
+  }
+  .thu-cuon__num--trai {
+    left: -1.55rem;
+  }
+  .thu-cuon__num--phai {
+    right: -1.55rem;
+  }
+  .thu-cuon__to {
+    position: relative;
+    margin: -0.35rem 0.75rem;
+    padding: 1.75rem 1.75rem 1.5rem;
+    color: var(--ui-ink);
+    background:
+      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='900' height='300'><filter id='x' x='0' y='0' width='100%' height='100%'><feTurbulence type='fractalNoise' baseFrequency='.012 .6' numOctaves='3' seed='7' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .42  0 0 0 0 .28  0 0 0 0 .11  0 0 0 1.6 -.75'/></filter><rect width='100%' height='100%' filter='url(%23x)'/></svg>"),
+      radial-gradient(circle at 6% 92%, rgb(125 72 26 / 0.3) 0%, transparent 22%),
+      radial-gradient(circle at 96% 6%, rgb(125 72 26 / 0.24) 0%, transparent 18%),
+      radial-gradient(ellipse at 50% 45%, transparent 55%, rgb(112 64 22 / 0.35) 100%),
+      linear-gradient(180deg, #f6eedb 0%, var(--color-giay) 55%, #e6d6b2 100%);
+    box-shadow:
+      inset 0 0 28px rgb(110 70 28 / 0.45),
+      inset 0 14px 14px -10px rgb(60 36 14 / 0.5),
+      inset 0 -14px 14px -10px rgb(60 36 14 / 0.5);
+  }
+  .thu-cuon__dau {
+    position: relative;
+    padding-right: 4rem;
+  }
+  .thu-cuon__tieu-de {
+    padding-bottom: 0.35rem;
+    border-bottom: 3px double rgb(31 26 20 / 0.4);
+    font-size: 1.75rem;
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: 0.02em;
+    color: var(--color-muc);
+  }
+  .thu-cuon__de {
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+    font-style: italic;
+    line-height: 1.45;
+    color: var(--color-dam);
+  }
+  .thu-cuon__an {
+    position: absolute;
+    top: -0.5rem;
+    right: -0.4rem;
+    width: 3.4rem;
+    height: 3.4rem;
+    color: var(--color-son);
+    opacity: 0.9;
+    mix-blend-mode: multiply;
+    transform: rotate(-7deg);
+  }
+  /* Nút phụ trên giấy: viền mực, nền giấy sáng (nút gỗ sẫm trên giấy trông như vá). */
+  .scene-go .thu-cuon__to [data-variant="secondary"] {
+    border-color: rgb(31 26 20 / 0.45);
+    background-color: rgb(250 245 233 / 0.55);
+    color: var(--color-muc);
+  }
+  .scene-go .thu-cuon__to [data-variant="secondary"]:not(:disabled):hover {
+    border-color: var(--color-muc);
+    background-color: rgb(250 245 233 / 0.9);
+  }
+  .thu-cuon__tua {
+    position: relative;
+    height: 2.2rem;
+  }
+  .thu-cuon__tua span {
+    position: absolute;
+    top: -0.15rem;
+    width: 0.8rem;
+    height: 1.9rem;
+    transform-origin: top center;
+    background:
+      radial-gradient(circle at 50% 0.35rem, #c4473a 0 0.3rem, transparent 0.32rem),
+      repeating-linear-gradient(90deg, #c4473a 0 2px, #8f241d 2px 3px, transparent 3px 4px) bottom / 100% 1.25rem no-repeat;
+  }
+  .thu-cuon__tua span:first-child {
+    left: -0.35rem;
+  }
+  .thu-cuon__tua span:last-child {
+    right: -0.35rem;
+  }
+  .thu-cuon:hover .thu-cuon__tua span,
+  .thu-cuon:focus-within .thu-cuon__tua span {
+    animation: tua-dung-dua 2.4s ease-in-out infinite;
+  }
+  .thu-cuon:hover .thu-cuon__tua span:last-child,
+  .thu-cuon:focus-within .thu-cuon__tua span:last-child {
+    animation-delay: -1.2s;
+  }
+  @media (max-width: 30rem) {
+    .thu-cuon {
+      padding-inline: 1rem;
+    }
+    .thu-cuon__to {
+      margin-inline: 0.5rem;
+      padding: 1.4rem 1rem 1.25rem;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .thu-cuon:hover .thu-cuon__tua span,
+    .thu-cuon:focus-within .thu-cuon__tua span {
+      animation: none;
+    }
+  }
+}
+
+@keyframes tua-dung-dua {
+  0%,
+  100% {
+    transform: rotate(-4deg);
+  }
+  50% {
+    transform: rotate(4deg);
   }
 }

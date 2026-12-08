@@ -12,6 +12,8 @@ export interface CloudAccount {
   readonly id: string;
   readonly name: string;
   readonly username: string | null;
+  /** Email đã xác nhận (để lấy lại mật khẩu), nếu có. */
+  readonly email: string | null;
   readonly providers: readonly Provider[];
 }
 
@@ -87,12 +89,14 @@ export interface CloudState {
   readonly status: CloudStatus;
   readonly account: CloudAccount | null;
   readonly providers: readonly Provider[];
+  /** Server gửi được thư (đã cấu hình SMTP): hiện ô email và lối "Quên mật khẩu?". */
+  readonly passwordReset: boolean;
   readonly conflict: Conflict | null;
   /** Tăng mỗi lần bản lưu trên máy bị thay bằng bản từ tài khoản: màn chơi đọc lại. */
   readonly replaced: number;
 }
 
-let state: CloudState = { status: "loading", account: null, providers: [], conflict: null, replaced: 0 };
+let state: CloudState = { status: "loading", account: null, providers: [], passwordReset: false, conflict: null, replaced: 0 };
 const listeners = new Set<() => void>();
 const timers: Partial<Record<LocalSlot, ReturnType<typeof setTimeout>>> = {};
 let started = false;
@@ -247,7 +251,7 @@ async function refreshMe(): Promise<void> {
     const r = await api("/api/auth/me");
     if (r.body.enabled !== true) return set({ status: "off", account: null, providers: [] });
     const account = (r.body.account as CloudAccount | null) ?? null;
-    set({ account, providers: (r.body.providers as Provider[]) ?? [], status: account ? "syncing" : "guest" });
+    set({ account, providers: (r.body.providers as Provider[]) ?? [], passwordReset: r.body.passwordReset === true, status: account ? "syncing" : "guest" });
   } catch {
     set({ status: "off", account: null });
   }
@@ -277,7 +281,7 @@ export async function resolveConflict(keep: "local" | "server"): Promise<void> {
   await syncNow();
 }
 
-export type AuthError = "badUsername" | "badPassword" | "mismatch" | "taken" | "hasPassword" | "wrong" | "locked" | "network";
+export type AuthError = "badUsername" | "badPassword" | "badEmail" | "mismatch" | "taken" | "hasPassword" | "wrong" | "locked" | "expired" | "tooMany" | "noPassword" | "network";
 
 async function afterLogin(): Promise<void> {
   await refreshMe();
@@ -295,9 +299,63 @@ export async function loginWithPassword(username: string, password: string): Pro
   return null;
 }
 
-export async function registerWithPassword(username: string, password: string, confirm: string): Promise<AuthError | null> {
+/** Kết quả một lần xin gửi thư. `devLink` chỉ có khi server dùng hộp thư giả (dev/e2e). */
+export interface MailSent {
+  readonly sent: boolean;
+  readonly devLink: string | null;
+}
+
+const mailSent = (body: Record<string, unknown>, key: string): MailSent => ({
+  sent: body[key] === true,
+  devLink: typeof body.devLink === "string" ? body.devLink : null,
+});
+
+/** Đăng ký; có email thì server gửi thư xác nhận (`sent`). */
+export async function registerWithPassword(username: string, password: string, confirm: string, email = ""): Promise<{ error: AuthError } | MailSent> {
+  let body: Record<string, unknown>;
   try {
-    const r = await api("/api/auth/password/register", { method: "POST", body: JSON.stringify({ username, password, confirm }) });
+    const r = await api("/api/auth/password/register", { method: "POST", body: JSON.stringify({ username, password, confirm, email }) });
+    if (r.status !== 200) return { error: (r.body.error as AuthError) ?? "network" };
+    body = r.body;
+  } catch {
+    return { error: "network" };
+  }
+  await afterLogin();
+  return mailSent(body, "emailSent");
+}
+
+/** Thêm/đổi email (server gửi thư xác nhận, email chỉ lưu khi bấm đường dẫn) hoặc xóa email (chuỗi rỗng). */
+export async function changeEmail(email: string, password: string): Promise<{ error: AuthError } | (MailSent & { removed: boolean })> {
+  try {
+    const r = await api("/api/auth/email", { method: "POST", body: JSON.stringify({ email, password }) });
+    if (r.status !== 200) return { error: (r.body.error as AuthError) ?? "network" };
+    // Chỉ đọc lại tài khoản (email), không đụng trạng thái đồng bộ.
+    const me = await api("/api/auth/me");
+    if (me.body.account) set({ account: me.body.account as CloudAccount });
+    return { ...mailSent(r.body, "sent"), removed: r.body.removed === true };
+  } catch {
+    return { error: "network" };
+  }
+}
+
+/**
+ * Xin thư đặt lại mật khẩu. Server không cho biết tên/email có trong sổ không. `devLink` chỉ có khi server dùng hộp
+ * thư giả (dev/e2e).
+ */
+export async function requestPasswordReset(login: string): Promise<{ error: AuthError | null; devLink?: string | null }> {
+  try {
+    const r = await api("/api/auth/password/forgot", { method: "POST", body: JSON.stringify({ login }) });
+    if (r.status !== 200) return { error: "network" };
+    return { error: null, devLink: typeof r.body.devLink === "string" ? r.body.devLink : null };
+  } catch {
+    return { error: "network" };
+  }
+}
+
+/** Đặt mật khẩu mới bằng đường dẫn trong thư; thành công thì đã đăng nhập. */
+export async function resetPasswordWithToken(token: string, password: string, confirm: string): Promise<AuthError | null> {
+  try {
+    const r = await api("/api/auth/password/reset", { method: "POST", body: JSON.stringify({ token, password, confirm }) });
     if (r.status !== 200) return (r.body.error as AuthError) ?? "network";
   } catch {
     return "network";

@@ -1,15 +1,21 @@
 // Bảng Postgres (Neon) của Sơn Hà Lục. Đổi schema xong chạy `pnpm db:generate` để sinh migration trong ./drizzle.
 
-import { bigint, index, integer, jsonb, pgTable, primaryKey, text } from "drizzle-orm/pg-core";
+import { bigint, index, integer, jsonb, pgTable, primaryKey, text, uniqueIndex } from "drizzle-orm/pg-core";
 
 /** Tài khoản đã đăng nhập ít nhất một lần. Khách chưa có dòng ở đây. */
-export const accounts = pgTable("accounts", {
-  id: text("id").primaryKey(),
-  /** Tên lấy từ nhà cung cấp lần đăng nhập gần nhất (hoặc tên đăng nhập), chỉ để hiển thị. */
-  name: text("name").notNull(),
-  createdAt: bigint("created_at", { mode: "number" }).notNull(),
-  lastLoginAt: bigint("last_login_at", { mode: "number" }).notNull(),
-});
+export const accounts = pgTable(
+  "accounts",
+  {
+    id: text("id").primaryKey(),
+    /** Tên lấy từ nhà cung cấp lần đăng nhập gần nhất (hoặc tên đăng nhập), chỉ để hiển thị. */
+    name: text("name").notNull(),
+    createdAt: bigint("created_at", { mode: "number" }).notNull(),
+    lastLoginAt: bigint("last_login_at", { mode: "number" }).notNull(),
+    /** Email đã xác nhận (chữ thường), để lấy lại mật khẩu. Mỗi email thuộc tối đa một tài khoản. */
+    email: text("email"),
+  },
+  (t) => [uniqueIndex("accounts_email_idx").on(t.email)],
+);
 
 /**
  * Danh tính gắn với tài khoản: mỗi (nhà cung cấp, id bên đó) thuộc đúng một tài khoản. Tên đăng nhập + mật khẩu
@@ -46,4 +52,24 @@ export const saves = pgTable(
     updatedAt: bigint("updated_at", { mode: "number" }).notNull(),
   },
   (t) => [primaryKey({ columns: [t.accountId, t.slot] })],
+);
+
+
+/**
+ * Mã một lần gửi qua email: xác nhận email (`verify`, kèm email đang chờ) hoặc đặt lại mật khẩu (`reset`, kèm email
+ * đã nhận thư). Chỉ giữ SHA-256 của mã; dùng là xóa.
+ */
+export const emailTokens = pgTable(
+  "email_tokens",
+  {
+    tokenHash: text("token_hash").primaryKey(),
+    purpose: text("purpose").notNull(),
+    accountId: text("account_id")
+      .notNull()
+      .references(() => accounts.id, { onDelete: "cascade" }),
+    email: text("email").notNull(),
+    createdAt: bigint("created_at", { mode: "number" }).notNull(),
+    expiresAt: bigint("expires_at", { mode: "number" }).notNull(),
+  },
+  (t) => [index("email_tokens_account_idx").on(t.accountId, t.purpose)],
 );
