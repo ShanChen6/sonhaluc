@@ -1,8 +1,6 @@
-// Gửi thư (hiện chỉ có thư lấy lại mật khẩu). Hai cách, chọn theo biến môi trường:
-//   - Gmail: GMAIL_USER + GMAIL_APP_PASSWORD (mật khẩu ứng dụng của tài khoản Google có bật xác minh 2 bước).
-//     Không cần tên miền riêng, khoảng 500 thư mỗi ngày.
-//   - Resend: RESEND_API_KEY + MAIL_FROM. Cần tên miền riêng đã xác minh trên Resend.
-// Không có cách nào thì: dev/e2e (bộ nhớ) giữ thư trong hộp thư giả; production tắt hẳn việc lấy lại mật khẩu.
+// Gửi thư (xác nhận email, đặt lại mật khẩu) qua SMTP bằng nodemailer, cấu hình bằng SMTP_* như Cờ Lau
+// (docs/implementation/accounts.md mục 5). Gmail: SMTP_HOST=smtp.gmail.com, SMTP_USER = địa chỉ Gmail, SMTP_PASS = mật
+// khẩu ứng dụng. Chưa cấu hình thì: dev/e2e (bộ nhớ) giữ thư trong hộp thư giả; production ẩn các form cần email.
 
 import { createTransport } from "nodemailer";
 
@@ -28,42 +26,31 @@ export class MemoryMailer implements Mailer {
   }
 }
 
-class ResendMailer implements Mailer {
-  constructor(
-    private readonly key: string,
-    private readonly from: string,
-  ) {}
-  async send(mail: Mail): Promise<void> {
-    const res = await fetch("https://api.resend.com/emails", {
-      method: "POST",
-      headers: { authorization: `Bearer ${this.key}`, "content-type": "application/json" },
-      body: JSON.stringify({ from: this.from, to: [mail.to], subject: mail.subject, text: mail.text, html: mail.html }),
-    });
-    if (!res.ok) throw new Error(`Resend ${res.status}: ${(await res.text()).slice(0, 200)}`);
-  }
-}
+/** Đường dẫn đầu tiên trong thư (để dev/e2e mở thẳng). */
+export const firstLink = (mail: Mail | null): string | null => (mail ? (/https?:\/\/\S+/.exec(mail.text)?.[0] ?? null) : null);
 
-class GmailMailer implements Mailer {
+class SmtpMailer implements Mailer {
   private readonly transport;
   constructor(
-    user: string,
-    pass: string,
+    env: Env,
     private readonly from: string,
   ) {
-    this.transport = createTransport({ service: "gmail", auth: { user, pass } });
+    const port = Number(env.SMTP_PORT ?? 587);
+    this.transport = createTransport({
+      host: env.SMTP_HOST,
+      port,
+      // Cổng 465 dùng TLS ngay từ đầu; 587 và 25 nâng lên TLS bằng STARTTLS.
+      secure: env.SMTP_SECURE ? env.SMTP_SECURE === "true" : port === 465,
+      // Mật khẩu ứng dụng Google hiện thành 4 nhóm cách nhau: bỏ khoảng trắng.
+      auth: env.SMTP_USER ? { user: env.SMTP_USER, pass: (env.SMTP_PASS ?? "").replace(/\s+/g, "") } : undefined,
+    });
   }
   async send(mail: Mail): Promise<void> {
     await this.transport.sendMail({ from: this.from, ...mail });
   }
 }
 
-/** Thư thật (Gmail hoặc Resend), hay null nếu chưa cấu hình. */
+/** Gửi thư thật qua SMTP, hoặc null nếu thiếu SMTP_HOST / SMTP_FROM. */
 export function realMailer(env: Env = process.env): Mailer | null {
-  if (env.GMAIL_USER && env.GMAIL_APP_PASSWORD) {
-    // Gmail chỉ cho gửi dưới tên địa chỉ của chính tài khoản đó; MAIL_FROM chỉ đổi tên hiển thị.
-    const from = env.MAIL_FROM?.includes(env.GMAIL_USER) ? env.MAIL_FROM : `Sơn Hà Lục <${env.GMAIL_USER}>`;
-    return new GmailMailer(env.GMAIL_USER, env.GMAIL_APP_PASSWORD.replace(/\s+/g, ""), from);
-  }
-  if (env.RESEND_API_KEY && env.MAIL_FROM) return new ResendMailer(env.RESEND_API_KEY, env.MAIL_FROM);
-  return null;
+  return env.SMTP_HOST && env.SMTP_FROM ? new SmtpMailer(env, env.SMTP_FROM) : null;
 }

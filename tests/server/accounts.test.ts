@@ -7,9 +7,9 @@ import { MemoryAccountStore, signIn, type AccountStore } from "../../src/server/
 import { DrizzleAccountStore, type Db } from "../../src/server/db/accounts";
 import { DrizzleSaveStore } from "../../src/server/db/saves";
 import { completeLogin, decodePending, encodePending, newPendingLogin } from "../../src/server/oauth";
-import { MemoryMailer, realMailer } from "../../src/server/mail";
-import { changeEmail, login, LOCK_MS, MAX_FAILURES, register } from "../../src/server/password";
-import { RESET_TTL_MS, RESETS_PER_HOUR, requestReset, resetPassword } from "../../src/server/reset";
+import { firstLink, realMailer } from "../../src/server/mail";
+import { login, LOCK_MS, MAX_FAILURES, register } from "../../src/server/password";
+import { changeEmail, confirmEmail, MAX_MAILS_PER_HOUR, requestEmailVerify, requestPasswordReset, RESET_TTL_MS, resetPassword, VERIFY_TTL_MS } from "../../src/server/recovery";
 import { MemorySaveStore, validSaveData, type SaveStore } from "../../src/server/saves";
 import { signSession, verifySession } from "../../src/server/session";
 import { newSave } from "../../src/lib/save";
@@ -68,48 +68,71 @@ for (const [name, make] of [
       assert.deepEqual(await login(store, { username: "lan.ng", password: "mat-khau-1" }, 4 + LOCK_MS), { ok: true, accountId: r.accountId });
     });
 
-    test("email: ghi khi đăng ký (tùy chọn), sai dạng thì từ chối, đổi phải nhập đúng mật khẩu", async () => {
+    test("email: chỉ lưu sau khi bấm đường dẫn xác nhận; mỗi email một tài khoản; đổi/xóa phải nhập mật khẩu", async () => {
       const store = await make();
       const base = { password: "mat-khau-1", confirm: "mat-khau-1" };
-      assert.deepEqual(await register(store, { ...base, username: "hoa", email: "khong-phai-email" }, null, 1, newId), { ok: false, error: "badEmail" });
-      const r = await register(store, { ...base, username: "hoa", email: "  Hoa@Gmail.COM " }, null, 1, newId);
-      assert.ok(r.ok);
-      assert.equal((await store.get(r.accountId))?.email, "hoa@gmail.com");
-      const r2 = await register(store, { ...base, username: "hoa2" }, null, 1, newId);
-      assert.ok(r2.ok);
-      assert.equal((await store.get(r2.accountId))?.email, null);
-      assert.deepEqual(await changeEmail(store, r2.accountId, { email: "hoa@gmail.com", password: "sai" }, 2), { ok: false, error: "wrong" });
-      assert.deepEqual(await changeEmail(store, r2.accountId, { email: "hoa@gmail.com", password: "mat-khau-1" }, 2), { ok: true, accountId: r2.accountId });
-      assert.deepEqual(await store.usernamesByEmail("hoa@gmail.com", 5), ["hoa", "hoa2"]);
-      assert.deepEqual(await changeEmail(store, r2.accountId, { email: "", password: "mat-khau-1" }, 3), { ok: true, accountId: r2.accountId });
-      assert.equal((await store.get(r2.accountId))?.email, null);
-      // Tài khoản chỉ có Google (không có mật khẩu) không ghi email được.
-      const g = await signIn(store, { provider: "google", subject: "g-hoa", name: "Hoa" }, null, 4, newId);
-      assert.deepEqual(await changeEmail(store, g, { email: "a@b.vn", password: "x" }, 4), { ok: false, error: "wrong" });
+      const tokenOf = (mail: { text: string } | null) => new URL(firstLink(mail as never)!).searchParams.get("t")!;
+      const a = await register(store, { ...base, username: "hoa" }, null, 1, newId);
+      const b = await register(store, { ...base, username: "hoa2" }, null, 1, newId);
+      assert.ok(a.ok && b.ok);
+      assert.deepEqual(await requestEmailVerify(store, a.accountId, "khong-phai-email", 2, "https://shl.test"), { ok: false, error: "badEmail" });
+      const va = await requestEmailVerify(store, a.accountId, "  Hoa@Gmail.COM ", 2, "https://shl.test");
+      assert.ok(va.ok && va.mail);
+      assert.equal(va.mail.to, "hoa@gmail.com");
+      assert.match(va.mail.text, /https:\/\/shl\.test\/api\/auth\/email\/verify\?t=/);
+      // Chưa bấm thì chưa có email.
+      assert.equal((await store.get(a.accountId))?.email, null);
+      // Hết 24 giờ thì đường dẫn hỏng.
+      assert.deepEqual(await confirmEmail(store, tokenOf(va.mail), 2 + VERIFY_TTL_MS), { ok: false, error: "badToken" });
+      const va2 = await requestEmailVerify(store, a.accountId, "hoa@gmail.com", 3, "https://shl.test");
+      assert.ok(va2.ok);
+      assert.deepEqual(await confirmEmail(store, tokenOf(va2.mail), 4), { ok: true, accountId: a.accountId });
+      assert.equal((await store.get(a.accountId))?.email, "hoa@gmail.com");
+      assert.deepEqual(await confirmEmail(store, tokenOf(va2.mail), 4), { ok: false, error: "badToken" });
+      // Email đang có thì không gửi gì.
+      assert.deepEqual(await requestEmailVerify(store, a.accountId, "hoa@gmail.com", 5, "https://shl.test"), { ok: true, mail: null });
+
+      // Tài khoản khác xin cùng email: thư vẫn gửi (không lộ), tới bước xác nhận mới báo trùng.
+      assert.deepEqual(await changeEmail(store, b.accountId, { email: "hoa@gmail.com", password: "sai" }, 6, "https://shl.test"), { ok: false, error: "wrong" });
+      const vb = await changeEmail(store, b.accountId, { email: "hoa@gmail.com", password: "mat-khau-1" }, 6, "https://shl.test");
+      assert.ok(vb.ok && vb.mail);
+      assert.deepEqual(await confirmEmail(store, tokenOf(vb.mail), 7), { ok: false, error: "emailTaken" });
+      assert.equal(await store.accountByEmail("hoa@gmail.com"), a.accountId);
+
+      // Xóa email; giới hạn 3 thư xác nhận một giờ (đếm các mã còn trong sổ: mã đã dùng không tính).
+      assert.deepEqual(await changeEmail(store, a.accountId, { email: "", password: "mat-khau-1" }, 8, "https://shl.test"), { ok: true, mail: null, removed: true });
+      assert.equal((await store.get(a.accountId))?.email, null);
+      assert.equal(await store.accountByEmail("hoa@gmail.com"), null);
+      for (let i = 0; i < MAX_MAILS_PER_HOUR; i++) assert.ok((await requestEmailVerify(store, b.accountId, `b${i}@vi.vn`, 9, "https://shl.test")).ok);
+      assert.deepEqual(await requestEmailVerify(store, b.accountId, "b9@vi.vn", 9, "https://shl.test"), { ok: false, error: "tooMany" });
+      // Tài khoản chỉ có Google không có email lấy lại mật khẩu.
+      const g = await signIn(store, { provider: "google", subject: "g-hoa", name: "Hoa" }, null, 10, newId);
+      assert.deepEqual(await requestEmailVerify(store, g, "g@vi.vn", 10, "https://shl.test"), { ok: false, error: "noPassword" });
     });
 
-    test("lấy lại mật khẩu: thư tới đúng email, đường dẫn dùng một lần, hết hạn sau 30 phút, giới hạn số thư", async () => {
+    test("lấy lại mật khẩu: thư tới email đã xác nhận, đường dẫn dùng một lần, 30 phút, đổi email thì hỏng", async () => {
       const store = await make();
-      const mailer = new MemoryMailer();
-      const r = await register(store, { username: "lan.reset", password: "mat-khau-1", confirm: "mat-khau-1", email: "lan@vi.vn" }, null, 1, newId);
+      const o = "https://shl.test";
+      const tokenOf = (mail: { text: string } | null) => new URL(firstLink(mail as never)!).searchParams.get("t")!;
+      const r = await register(store, { username: "lan.reset", password: "mat-khau-1", confirm: "mat-khau-1" }, null, 1, newId);
       assert.ok(r.ok);
-      await register(store, { username: "khong.email", password: "mat-khau-1", confirm: "mat-khau-1" }, null, 1, newId);
-      const tokenOf = (text: string) => /[?&]t=([\w-]+)/.exec(text)![1]!;
+      // Chưa xác nhận email: không gửi gì (route vẫn trả lời như nhau).
+      await requestEmailVerify(store, r.accountId, "lan@vi.vn", 1, o);
+      assert.equal(await requestPasswordReset(store, { login: "lan.reset" }, 2, o), null);
+      assert.equal(await requestPasswordReset(store, { login: "khongco" }, 2, o), null);
+      const v = await requestEmailVerify(store, r.accountId, "lan@vi.vn", 3, o);
+      assert.ok(v.ok);
+      await confirmEmail(store, tokenOf(v.mail), 3);
 
-      // Tên không có, tài khoản chưa ghi email, email lạ: không gửi gì (và route vẫn trả lời như nhau).
-      assert.equal(await requestReset(store, mailer, { login: "khongco" }, 10, "https://shl.test"), null);
-      assert.equal(await requestReset(store, mailer, { login: "khong.email" }, 10, "https://shl.test"), null);
-      assert.equal(await requestReset(store, mailer, { login: "la@vi.vn" }, 10, "https://shl.test"), null);
-      assert.equal(mailer.outbox.length, 0);
-
-      const byName = await requestReset(store, mailer, { login: "LAN.RESET" }, 10, "https://shl.test");
+      const byName = await requestPasswordReset(store, { login: "LAN.RESET" }, 10, o);
       assert.equal(byName?.to, "lan@vi.vn");
       assert.match(byName!.text, /https:\/\/shl\.test\/dat-lai-mat-khau\?t=/);
-      const byEmail = await requestReset(store, mailer, { login: "Lan@VI.vn" }, 11, "https://shl.test");
-      assert.equal(mailer.outbox.length, 2);
+      const byEmail = await requestPasswordReset(store, { login: "Lan@VI.vn" }, 11, o);
+      assert.ok(byEmail);
+      assert.equal(await requestPasswordReset(store, { login: "la@vi.vn" }, 11, o), null);
 
       // Mật khẩu mới sai dạng thì đường dẫn vẫn còn.
-      const t1 = tokenOf(byName!.text);
+      const t1 = tokenOf(byName);
       assert.deepEqual(await resetPassword(store, { token: t1, password: "ngan", confirm: "ngan" }, 20), { ok: false, error: "badPassword" });
       assert.deepEqual(await resetPassword(store, { token: t1, password: "mat-khau-2", confirm: "mat-khau-3" }, 20), { ok: false, error: "mismatch" });
       // Đang bị khóa vì sai nhiều lần: đặt lại xong mở khóa luôn.
@@ -119,16 +142,20 @@ for (const [name, make] of [
       assert.deepEqual(await login(store, { username: "lan.reset", password: "mat-khau-2" }, 21), { ok: true, accountId: r.accountId });
       // Dùng lại, hay dùng đường dẫn khác gửi trước đó: hết hiệu lực.
       assert.deepEqual(await resetPassword(store, { token: t1, password: "mat-khau-3", confirm: "mat-khau-3" }, 22), { ok: false, error: "expired" });
-      assert.deepEqual(await resetPassword(store, { token: tokenOf(byEmail!.text), password: "mat-khau-3", confirm: "mat-khau-3" }, 22), { ok: false, error: "expired" });
-      assert.deepEqual(await resetPassword(store, { token: "bia", password: "mat-khau-3", confirm: "mat-khau-3" }, 22), { ok: false, error: "expired" });
+      assert.deepEqual(await resetPassword(store, { token: tokenOf(byEmail), password: "mat-khau-3", confirm: "mat-khau-3" }, 22), { ok: false, error: "expired" });
 
-      // Quá 3 thư một giờ thì thôi gửi; hết hạn sau 30 phút.
-      const hour = 60 * 60 * 1000;
-      const late = await requestReset(store, mailer, { login: "lan.reset" }, 12 + hour, "https://shl.test");
-      assert.ok(late);
-      assert.deepEqual(await resetPassword(store, { token: tokenOf(late.text), password: "mat-khau-4", confirm: "mat-khau-4" }, 12 + hour + RESET_TTL_MS), { ok: false, error: "expired" });
-      for (let i = 1; i < RESETS_PER_HOUR; i++) assert.ok(await requestReset(store, mailer, { login: "lan.reset" }, 13 + hour, "https://shl.test"));
-      assert.equal(await requestReset(store, mailer, { login: "lan.reset" }, 14 + hour, "https://shl.test"), null);
+      // Hết hạn sau 30 phút.
+      const late = await requestPasswordReset(store, { login: "lan.reset" }, 30, o);
+      assert.deepEqual(await resetPassword(store, { token: tokenOf(late), password: "mat-khau-4", confirm: "mat-khau-4" }, 30 + RESET_TTL_MS), { ok: false, error: "expired" });
+      // Đổi sang email khác: đường dẫn gửi tới email cũ hỏng.
+      const old = await requestPasswordReset(store, { login: "lan.reset" }, 40, o);
+      assert.ok(old);
+      const v2 = await requestEmailVerify(store, r.accountId, "lan.moi@vi.vn", 41, o);
+      await confirmEmail(store, tokenOf(v2.ok ? v2.mail : null), 42);
+      assert.deepEqual(await resetPassword(store, { token: tokenOf(old), password: "mat-khau-5", confirm: "mat-khau-5" }, 43), { ok: false, error: "expired" });
+      // Quá 3 thư một giờ thì thôi gửi.
+      for (let i = 0; i < MAX_MAILS_PER_HOUR; i++) assert.ok(await requestPasswordReset(store, { login: "lan.reset" }, 44, o));
+      assert.equal(await requestPasswordReset(store, { login: "lan.reset" }, 45, o), null);
     });
 
     test("thêm tên đăng nhập vào tài khoản Google giữ nguyên tài khoản", async () => {
@@ -192,9 +219,8 @@ test("OAuth: state lệch thì từ chối; đúng thì đổi mã, đọc hồ 
   assert.deepEqual((await store.get(id!))?.providers, ["github"]);
 });
 
-test("gửi thư: Gmail khi có GMAIL_USER + GMAIL_APP_PASSWORD, Resend khi có RESEND_API_KEY + MAIL_FROM, không thì không", () => {
+test("gửi thư: SMTP khi có SMTP_HOST + SMTP_FROM (như Cờ Lau), không thì không", () => {
   assert.equal(realMailer({}), null);
-  assert.equal(realMailer({ RESEND_API_KEY: "k" }), null);
-  assert.ok(realMailer({ RESEND_API_KEY: "k", MAIL_FROM: "Sơn Hà Lục <thu@vi.vn>" }));
-  assert.ok(realMailer({ GMAIL_USER: "a@gmail.com", GMAIL_APP_PASSWORD: "abcd efgh ijkl mnop" }));
+  assert.equal(realMailer({ SMTP_HOST: "smtp.gmail.com" }), null);
+  assert.ok(realMailer({ SMTP_HOST: "smtp.gmail.com", SMTP_PORT: "465", SMTP_USER: "a@gmail.com", SMTP_PASS: "abcd efgh ijkl mnop", SMTP_FROM: "Sơn Hà Lục <a@gmail.com>" }));
 });

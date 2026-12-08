@@ -1,5 +1,5 @@
 // Đăng ký và đăng nhập bằng tên đăng nhập + mật khẩu. Mật khẩu băm bằng scrypt (có sẵn trong Node); sai liên
-// tiếp nhiều lần thì khóa tên đó một lúc để chống dò. Email (tùy chọn) để lấy lại mật khẩu: ./reset.
+// tiếp nhiều lần thì khóa tên đó một lúc để chống dò. Email (tùy chọn) để lấy lại mật khẩu: ./recovery.
 
 import { randomBytes, scrypt as scryptCb, timingSafeEqual, type ScryptOptions } from "node:crypto";
 import type { AccountStore } from "./accounts";
@@ -19,19 +19,6 @@ const KEY_LEN = 32;
 
 export const normalizeUsername = (raw: string): string => raw.trim().toLowerCase();
 
-/** Kiểm thô (có @, có dấu chấm ở tên miền, không khoảng trắng): thư lấy lại mật khẩu mới là phép thử thật. */
-export const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-export const EMAIL_MAX = 254;
-
-export const normalizeEmail = (raw: string): string => raw.trim().toLowerCase();
-
-/** Email đã chuẩn hóa; chuỗi rỗng là không ghi email (null); sai dạng thì undefined. */
-export function parseEmail(raw: string): string | null | undefined {
-  const email = normalizeEmail(raw);
-  if (!email) return null;
-  return email.length <= EMAIL_MAX && EMAIL_PATTERN.test(email) ? email : undefined;
-}
-
 /** Dạng `scrypt$N$r$p$muối$khóa`: đổi tham số sau này vẫn kiểm được mật khẩu cũ. */
 export async function hashPassword(password: string): Promise<string> {
   const salt = randomBytes(16);
@@ -50,7 +37,7 @@ export async function verifyPassword(password: string, stored: string): Promise<
 /** Băm sẵn một mật khẩu giả: tên không tồn tại cũng tốn thời gian như tên có thật. */
 let dummy: Promise<string> | null = null;
 
-export type PasswordError = "badUsername" | "badPassword" | "badEmail" | "mismatch" | "taken" | "hasPassword" | "wrong" | "locked";
+export type PasswordError = "badUsername" | "badPassword" | "mismatch" | "taken" | "hasPassword" | "wrong" | "locked";
 
 export type PasswordResult = { readonly ok: true; readonly accountId: string } | { readonly ok: false; readonly error: PasswordError };
 
@@ -60,7 +47,7 @@ export type PasswordResult = { readonly ok: true; readonly accountId: string } |
  */
 export async function register(
   store: AccountStore,
-  input: { username: string; password: string; confirm: string; email?: string },
+  input: { username: string; password: string; confirm: string },
   current: string | null,
   now: number,
   newId: () => string,
@@ -69,15 +56,11 @@ export async function register(
   if (!USERNAME_PATTERN.test(username)) return { ok: false, error: "badUsername" };
   if (input.password.length < PASSWORD_MIN || input.password.length > PASSWORD_MAX) return { ok: false, error: "badPassword" };
   if (input.password !== input.confirm) return { ok: false, error: "mismatch" };
-  const email = parseEmail(input.email ?? "");
-  if (email === undefined) return { ok: false, error: "badEmail" };
   const existing = current ? await store.get(current) : null;
   if (existing?.username) return { ok: false, error: "hasPassword" };
   const accountId = existing?.id ?? newId();
   const ok = await store.createPassword(accountId, username, await hashPassword(input.password), now);
-  if (!ok) return { ok: false, error: "taken" };
-  if (email) await store.setEmail(accountId, email);
-  return { ok: true, accountId };
+  return ok ? { ok: true, accountId } : { ok: false, error: "taken" };
 }
 
 export async function login(store: AccountStore, input: { username: string; password: string }, now: number): Promise<PasswordResult> {
@@ -101,17 +84,3 @@ export async function login(store: AccountStore, input: { username: string; pass
   return { ok: false, error: "wrong" };
 }
 
-/**
- * Ghi, đổi hoặc xóa (chuỗi rỗng) email của tài khoản đang đăng nhập. Phải nhập lại mật khẩu: ai chỉ lấy được cookie
- * phiên thì không đổi được email sang của mình rồi lấy luôn mật khẩu.
- */
-export async function changeEmail(store: AccountStore, accountId: string, input: { email: string; password: string }, now: number): Promise<PasswordResult> {
-  const email = parseEmail(input.email);
-  if (email === undefined) return { ok: false, error: "badEmail" };
-  const account = await store.get(accountId);
-  if (!account?.username) return { ok: false, error: "wrong" };
-  const r = await login(store, { username: account.username, password: input.password }, now);
-  if (!r.ok) return r;
-  await store.setEmail(accountId, email);
-  return { ok: true, accountId };
-}
