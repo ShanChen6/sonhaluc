@@ -33,6 +33,8 @@ import { buy, equipFromBag, sell, toBag, toConvoy } from "@/core/progress/shop";
 import { parseTrainingId, recordTraining, TRAINING_TIERS, tierName, trainingDef, trainingId, trainingReward, trainingStage } from "@/data/training";
 import type { StoryScene } from "@/data/schema";
 import { campaignOf, clearSave, cleanName, loadSave, NAME_MAX, newSave, recordClear, withCampaign, writeSave, type SaveData } from "@/lib/save";
+import { startCloud } from "@/lib/cloud";
+import { AccountBadge, AccountScreen, ConflictDialog, useCloud } from "./Account";
 import { clearSuspended, fingerprintOf, loadSuspended, writeSuspended, type Suspended } from "@/lib/suspend";
 import { useArrowFocus } from "@/components/useArrowFocus";
 import { Logo } from "@/components/brand/Logo";
@@ -44,6 +46,7 @@ const latestPart = (s: SaveData | null): number => Math.max(1, ...Object.keys(s?
 type Screen =
   | { k: "loading" }
   | { k: "title" }
+  | { k: "account" }
   | { k: "name" }
   | { k: "difficulty" }
   | { k: "chapters" }
@@ -94,7 +97,17 @@ export default function GameFlow() {
     // eslint-disable-next-line react-hooks/set-state-in-effect
     setSave(loadSave());
     setScreen({ k: "title" });
+    // Vừa đăng nhập Google/GitHub xong (/game?login=ok|error): bỏ dấu trên đường dẫn.
+    if (new URLSearchParams(window.location.search).has("login")) window.history.replaceState(null, "", "/game");
+    void startCloud();
   }, []);
+
+  // Bản lưu trên máy vừa được thay bằng bản từ tài khoản: đọc lại.
+  const { replaced } = useCloud();
+  useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    if (replaced > 0) setSave(loadSave());
+  }, [replaced]);
 
   const update = (s: SaveData | null) => {
     setSave(s);
@@ -126,7 +139,19 @@ export default function GameFlow() {
     case "loading":
       return <main className="flex min-h-dvh items-center justify-center text-dam">Đang mở sách…</main>;
     case "title":
-      return <Title save={save} onContinue={() => toPart(save)} onNew={() => setScreen({ k: "name" })} />;
+      return (
+        <>
+          <Title save={save} onContinue={() => toPart(save)} onNew={() => setScreen({ k: "name" })} onAccount={() => setScreen({ k: "account" })} />
+          <ConflictDialog />
+        </>
+      );
+    case "account":
+      return (
+        <>
+          <AccountScreen onBack={() => setScreen({ k: "title" })} />
+          <ConflictDialog />
+        </>
+      );
     case "name":
       return (
         <NameForm
@@ -483,7 +508,7 @@ function ChapterBattle({
   );
 }
 
-function Title({ save, onContinue, onNew }: { save: SaveData | null; onContinue: () => void; onNew: () => void }) {
+function Title({ save, onContinue, onNew, onAccount }: { save: SaveData | null; onContinue: () => void; onNew: () => void; onAccount: () => void }) {
   return (
     <div className="scene-cham">
       <main className="mx-auto flex min-h-dvh max-w-xl flex-col justify-center gap-8 px-6 py-12 text-center">
@@ -503,6 +528,7 @@ function Title({ save, onContinue, onNew }: { save: SaveData | null; onContinue:
           <button className={save ? "btn-ghost w-64" : "btn w-64"} onClick={onNew} autoFocus={!save}>
             {save ? "Đổi tên / chơi mới" : "Bắt đầu"}
           </button>
+          <AccountBadge onOpen={onAccount} />
           <Link href="/" className="text-sm text-giay-cu/70 underline">
             Về trang đầu
           </Link>

@@ -4,6 +4,7 @@
 
 import type { Progress } from "@/core/progress/campaign";
 import type { Command } from "@/core/turn/battle";
+import { notifyLocalSave } from "./localEvents";
 
 export const SUSPEND_KEY = "sonhaluc.suspend";
 const SUSPEND_VERSION = 1;
@@ -57,6 +58,7 @@ export function loadSuspended(): Suspended | null {
 export function writeSuspended(s: Suspended): void {
   try {
     window.localStorage.setItem(SUSPEND_KEY, JSON.stringify(s));
+    notifyLocalSave("suspend");
   } catch {
     // Không lưu được (chế độ riêng tư, đầy bộ nhớ): vẫn chơi tiếp, chỉ không mở lại được trận dở.
   }
@@ -65,6 +67,7 @@ export function writeSuspended(s: Suspended): void {
 export function clearSuspended(): void {
   try {
     window.localStorage.removeItem(SUSPEND_KEY);
+    notifyLocalSave("suspend");
   } catch {
     // bỏ qua
   }

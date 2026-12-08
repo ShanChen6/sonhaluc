@@ -3,6 +3,7 @@
 
 import { emptyProgress, type Progress } from "@/core/progress/campaign";
 import type { Difficulty } from "@/core/types";
+import { notifyLocalSave } from "./localEvents";
 
 export const SAVE_KEY = "sonhaluc.save";
 /**
@@ -142,6 +143,7 @@ export function loadSave(): SaveData | null {
 export function writeSave(s: SaveData): void {
   try {
     window.localStorage.setItem(SAVE_KEY, JSON.stringify(s));
+    notifyLocalSave("campaign");
   } catch {
     // Trình duyệt chặn lưu (chế độ riêng tư): vẫn chơi được, chỉ không giữ tiến độ.
   }
@@ -150,6 +152,7 @@ export function writeSave(s: SaveData): void {
 export function clearSave(): void {
   try {
     window.localStorage.removeItem(SAVE_KEY);
+    notifyLocalSave("campaign");
   } catch {
     // bỏ qua
   }

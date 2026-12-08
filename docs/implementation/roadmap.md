@@ -93,8 +93,9 @@ Chọn hai chương đối lập để kiểm chứng hệ thống:
 
 ## Sau M4 — Tài khoản riêng & lưu đám mây
 
-- [ ] Tài khoản riêng của Sơn Hà Lục (khách bằng cookie đã ký, OAuth Google/GitHub, tên đăng nhập + mật khẩu), dựa theo cách làm của Cờ Lau, database Neon riêng.
-- [ ] Lưu bản lưu lên server; gắn bản lưu trên máy vào tài khoản khi đăng nhập lần đầu.
+- [x] Tài khoản riêng của Sơn Hà Lục (OAuth Google/GitHub, tên đăng nhập + mật khẩu, phiên bằng cookie đã ký), dựa theo cách làm của Cờ Lau, database Neon riêng. Khách không cần cookie vì chơi bằng bản trên máy. Xem [accounts.md](accounts.md).
+- [x] Lưu bản lưu lên server (slot `campaign` và trận dở `suspend`, ghi kèm revision); gắn bản lưu trên máy vào tài khoản khi đăng nhập lần đầu; hai bên khác nhau thì hỏi giữ bản nào.
+- [ ] Bật trên Vercel: tạo database Neon, đặt `DATABASE_URL`, `SESSION_SECRET` và (tùy chọn) client OAuth (accounts.md mục 5).
 - [ ] Ghi chú cho giai đoạn sau: chuyển sang tài khoản chung ShanVerse khi có.
 
 ## M5 — Phần II đến VII

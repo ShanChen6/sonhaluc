@@ -157,3 +157,4 @@ Nguyên tắc:
 - Lưu cục bộ (`localStorage` / IndexedDB trên web) dạng JSON có `version` để migrate.
 - Khi có tài khoản riêng: cùng khối JSON đó được đẩy lên server (một bản ghi cho mỗi tài khoản và slot). Người chơi khách đăng nhập lần đầu thì bản lưu trên máy được gắn vào tài khoản.
 - Hai loại: **campaign save** (giữa các chương) và **suspend save** (giữa trận, một slot).
+- Đã làm (08/12/2026): tài khoản và đồng bộ bản lưu, chi tiết ở [accounts.md](accounts.md).
