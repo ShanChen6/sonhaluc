@@ -499,3 +499,29 @@ test("Diễn võ trường: mở sau Chương 1, vào trận thao luyện mức 
   await expect(page.getByTestId("objectives")).toContainText("Hạ hết quân diễn võ");
   expect(errors).toEqual([]);
 });
+
+test("trận đang dở: rời trận, tải lại trang, đánh tiếp đúng chỗ đã đi; vào chương khác thì bỏ", async ({ page }) => {
+  await newGame(page, "Dở");
+  await page.getByRole("button", { name: /Chương 1:/ }).click();
+  await skipToBattle(page);
+  const tap = await tapper(page);
+  await tap(3, 17);
+  await tap(2, 16);
+  await page.getByTestId("action-menu").getByRole("button", { name: "Chờ" }).click();
+  await page.getByRole("button", { name: "Rời trận" }).first().click();
+  await page.reload();
+  await page.getByRole("button", { name: /^Tiếp tục/ }).click();
+  const box = page.getByTestId("suspended");
+  await expect(box).toContainText("Chương 1");
+  await expect(box).toContainText("lượt 1");
+  await box.getByRole("button", { name: "Đánh tiếp" }).click();
+  const tap2 = await tapper(page);
+  await tap2(2, 16);
+  await expect(page.getByTestId("unit-card")).toContainText("Ngô Quyền");
+  await page.getByRole("button", { name: "Rời trận" }).first().click();
+  await page.getByRole("button", { name: /Chương 1:/ }).click();
+  await expect(page.getByRole("button", { name: "Bỏ qua" })).toBeVisible();
+  await page.goto("/game");
+  await page.getByRole("button", { name: /^Tiếp tục/ }).click();
+  await expect(page.getByTestId("suspended")).toHaveCount(0);
+});

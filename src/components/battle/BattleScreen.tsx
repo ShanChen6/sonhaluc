@@ -91,7 +91,12 @@ export interface BattleResult {
 
 interface Props {
   setup: BattleSetup;
-  initial: () => BattleState;
+  /** Trạng thái đầu trận. `fresh` = "Đánh lại": bỏ trận dở đã mở lại, vào lần mới. */
+  initial: (fresh?: boolean) => BattleState;
+  /** Trận mở lại từ trận đang dở: cảnh giữa trận đã xem thì không hiện lại. */
+  resumed?: boolean;
+  /** Gọi mỗi khi trạng thái trận đổi (để lưu trận đang dở). */
+  onProgress?: (s: BattleState) => void;
   title: string;
   objectives?: Objectives;
   /** Mẹo hiện ở đầu trận. */
@@ -220,15 +225,15 @@ function describe(e: BattleEvent, s: BattleState): string | null {
   }
 }
 
-export default function BattleScreen({ setup, initial, title, objectives, hints, onFinish, onExit, sceneOf }: Props) {
+export default function BattleScreen({ setup, initial, resumed, onProgress, title, objectives, hints, onFinish, onExit, sceneOf }: Props) {
   const [state, setState] = useState<BattleState>(initial);
   /** Số cảnh giữa trận đã xem; cảnh mới (state.scenes dài hơn) hiện đè lên bàn cờ và tạm dừng lượt địch. */
-  const [seenScenes, setSeenScenes] = useState(0);
+  const [seenScenes, setSeenScenes] = useState(() => (resumed ? state.scenes.length : 0));
   const pendingScene = sceneOf && seenScenes < state.scenes.length ? sceneOf(state.scenes[seenScenes]!) : undefined;
   const [mode, setMode] = useState<Mode>({ k: "idle" });
   // Con trỏ ô (chuột lướt qua hoặc phím mũi tên). Mở trận đặt ở chủ tướng để bàn cờ cuộn tới đó.
   const [inspect, setInspect] = useState<Pos | null>(() => {
-    const s0 = initial();
+    const s0 = state;
     const lead = s0.units.find((u) => u.faction === "player" && u.isProtected) ?? s0.units.find((u) => u.faction === "player");
     return lead ? [lead.pos[0], lead.pos[1]] : null;
   });
@@ -237,10 +242,12 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
   const [board, setBoard] = useState<BoardLayout | null>(null);
   const sectionRef = useRef<HTMLElement>(null);
   const [speed, setSpeed] = useState(0);
-  const [log, setLog] = useState<string[]>(() => ["Lượt 1 · Phe ta", ...(hints ?? []).map((h) => `Mẹo: ${h}`)]);
+  const [log, setLog] = useState<string[]>(() => [resumed ? `Lượt ${state.turn} · Mở lại trận đang dở` : "Lượt 1 · Phe ta", ...(hints ?? []).map((h) => `Mẹo: ${h}`)]);
   const [confirmEnd, setConfirmEnd] = useState(false);
   /** Người chơi đã bấm kết thúc lượt: NPC tự hành phe ta đang đi, xong thì sang lượt địch. */
   const [alliesMoving, setAlliesMoving] = useState(false);
+
+  useEffect(() => onProgress?.(state), [state, onProgress]);
 
   const ctx = useMemo(() => combatContext(setup, state), [setup, state]);
   const grid = useMemo(() => boardOf(setup, state), [setup, state]);
@@ -665,7 +672,7 @@ export default function BattleScreen({ setup, initial, title, objectives, hints,
   };
 
   const restart = () => {
-    setState(initial());
+    setState(initial(true));
     setAlliesMoving(false);
     setSeenScenes(0);
     setMode({ k: "idle" });

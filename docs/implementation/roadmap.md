@@ -71,14 +71,14 @@ Chọn hai chương đối lập để kiểm chứng hệ thống:
 - [x] Thăng cấp binh chủng (mốc Lv.10 + điều kiện cốt truyện/vật phẩm). *Bảng binh chủng Phần I ở GDD mục 3.3; điều kiện vật phẩm chưa có chương nào dùng.*
 - [x] Điểm Support, bậc C/B/A, hiệu ứng chỉ số khi đứng kề, mở hội thoại theo chương.
 - [x] Prep Phase: chọn đội hình, xoay tua nhân vật cùng Archetype, trang bị, sửa vũ khí. *Đổi người ở các ô không bắt buộc bằng đơn vị dự bị đứng được ở ô đó; ở Ch.1 và Ch.6 chưa có ai dự bị nên chưa thấy.*
-- [ ] Lưu/tải tiến trình (giữa chương và giữa các phần), gồm báu vật gia truyền của quân sư chuyển sang phần sau.
+- [x] Lưu/tải tiến trình (giữa chương và giữa các phần). *Trận đang dở (08/12/2026): một ô lưu riêng `sonhaluc.suspend` giữ seed đồ ghé được + nhật ký lệnh, mở lại bằng `replay`; nội dung chương đổi thì bỏ. Báu vật gia truyền đã bỏ cùng quân sư.*
 - [x] Thư viện *Sơn Hà Lục*: mở trang ghi chú lịch sử sau mỗi chương (đã có trang Ch.1 và Ch.6).
 - [x] Định dạng bản lưu JSON có `version`, tách khỏi tài khoản (để sau này chuyển lên server riêng, rồi sang tài khoản chung ShanVerse).
 
 - [x] Chọn độ khó Dễ / Bình thường / Khó trước khi vào mỗi phần (Shan thêm 05/12/2026).
 - [x] Kéo và phóng to bàn cờ (việc còn thiếu của M2).
 
-**Trạng thái (05/12/2026):** xong EXP, lên cấp, Support, độ khó, bản lưu v2, Thư viện, thăng cấp, kho đồ (vũ khí giữ Độ bền qua chương, vật liệu rèn, đổi và sửa vũ khí), chọn quân. Còn: lưu giữa chương. Báu vật gia truyền đã làm cùng Phần II. Theo Shan: làm lối chơi trước, cân bằng sau.
+**Trạng thái (05/12/2026):** xong EXP, lên cấp, Support, độ khó, bản lưu v2, Thư viện, thăng cấp, kho đồ (vũ khí giữ Độ bền qua chương, vật liệu rèn, đổi và sửa vũ khí), chọn quân. Lưu giữa chương xong 08/12/2026. Báu vật gia truyền đã làm cùng Phần II. Theo Shan: làm lối chơi trước, cân bằng sau.
 
 ## M4 — Trọn Phần I
 

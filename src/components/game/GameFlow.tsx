@@ -4,7 +4,7 @@
 // chọn chương → hội thoại trước trận → chuẩn bị trận → trận → tổng kết → hội thoại sau trận.
 
 import Link from "next/link";
-import { useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import BattleScreen, { type BattleResult } from "@/components/battle/BattleScreen";
 import { DifficultySelect, Library, Prep, Report, type RosterRow, type SlotRow } from "@/components/game/Camp";
 import { DIFFICULTY_LABEL } from "@/components/labels";
@@ -25,13 +25,15 @@ import {
   type VictoryReport,
 } from "@/core/progress/campaign";
 import { PROMOTION_ITEMS, promotedStats, promotionTargets } from "@/core/progress/classes";
+import { replay, type BattleState } from "@/core/turn/battle";
 import type { Difficulty } from "@/core/types";
-import { benchFor, canStandAt, chapterLabel, chaptersOf, chapterUnlocked, CHAPTERS, classById, classIdOf, partInfo, PARTS, partSealed, partUnlocked, sealsBesides, fixedWeaponIds, isKeyDef, LIBRARY, loadChapter, type LoadedChapter, openSlots, placementUnitId, rewardsFor, sceneById, sceneIds, supportPair, SUPPORTS, unitDef } from "@/data/chapters";
+import { benchFor, canStandAt, chapterLabel, chaptersOf, chapterUnlocked, CHAPTERS, classById, classIdOf, partInfo, PARTS, partSealed, partUnlocked, sealsBesides, fixedWeaponIds, isKeyDef, LIBRARY, loadChapter, openSlots, placementUnitId, rewardsFor, sceneById, sceneIds, supportPair, SUPPORTS, unitDef } from "@/data/chapters";
 import { goodsName, item, RULESET, shopFor, STOCK, weapon } from "@/data/rules";
 import { buy, equipFromBag, sell, toBag, toConvoy } from "@/core/progress/shop";
 import { parseTrainingId, recordTraining, TRAINING_TIERS, tierName, trainingDef, trainingId, trainingReward, trainingStage } from "@/data/training";
 import type { StoryScene } from "@/data/schema";
 import { campaignOf, clearSave, cleanName, loadSave, NAME_MAX, newSave, recordClear, withCampaign, writeSave, type SaveData } from "@/lib/save";
+import { clearSuspended, fingerprintOf, loadSuspended, writeSuspended, type Suspended } from "@/lib/suspend";
 import { useArrowFocus } from "@/components/useArrowFocus";
 import { Logo } from "@/components/brand/Logo";
 
@@ -48,7 +50,7 @@ type Screen =
   | { k: "library" }
   | { k: "pre"; id: string; i?: number }
   | { k: "prep"; id: string }
-  | { k: "battle"; id: string }
+  | { k: "battle"; id: string; resume?: Suspended }
   | { k: "report"; id: string; report: VictoryReport }
   | { k: "post"; id: string; i?: number }
   | { k: "support"; ref: ConversationRef; back: Screen };
@@ -60,6 +62,12 @@ const chapter = (id: string) => {
   const t = parseTrainingId(id)!;
   return trainingDef(t.part, t.tier, emptyProgress(), {});
 };
+/** Trận đang dở của phần này (chỉ có một ô); chương không còn thì bỏ. */
+const suspendedFor = (part: number): Suspended | null => {
+  const s = loadSuspended();
+  return s && s.part === part && (CHAPTERS.some((c) => c.id === s.chapterId) || parseTrainingId(s.chapterId)) ? s : null;
+};
+const newLootSeed = () => Math.floor(Math.random() * 0x7fffffff);
 /** Bản đầy đủ của trận thao luyện theo bản lưu (chương thường: undefined). */
 const trainingFor = (id: string, save: SaveData) => {
   const t = parseTrainingId(id);
@@ -101,6 +109,8 @@ export default function GameFlow() {
   };
 
   const startChapter = (id: string) => {
+    // Vào chương mới (có thể sửa đội hình, mua bán) thì bỏ trận đang dở: chỉ giữ một trận dở.
+    clearSuspended();
     setDeploy({});
     setExpHeir(undefined);
     const pre = sceneIds(chapter(id).dialogues.pre);
@@ -149,6 +159,12 @@ export default function GameFlow() {
           difficulty={difficulty}
           onPart={(p) => toPart(save, p)}
           onPick={startChapter}
+          suspended={suspendedFor(part)}
+          onResume={(s) => setScreen({ k: "battle", id: s.chapterId, resume: s })}
+          onDropSuspended={() => {
+            clearSuspended();
+            setScreen({ k: "chapters" });
+          }}
           onLibrary={() => setScreen({ k: "library" })}
           onBack={() => setScreen({ k: "title" })}
         />
@@ -338,6 +354,7 @@ export default function GameFlow() {
         <ChapterBattle
           key={screen.id}
           id={screen.id}
+          resume={screen.resume}
           save={save!}
           difficulty={difficulty}
           deploy={deploy}
@@ -368,11 +385,10 @@ export default function GameFlow() {
   }
 }
 
-/** Mỗi lần vào trận (kể cả "Đánh lại") rút seed mới cho đồ ghé được: đồ ngẫu nhiên lần này có, lần sau có thể không. */
-const newAttempt = (loaded: LoadedChapter) => () => loaded.initial(Math.floor(Math.random() * 0x7fffffff));
 
 function ChapterBattle({
   id,
+  resume,
   save,
   difficulty,
   deploy,
@@ -381,6 +397,8 @@ function ChapterBattle({
   onExit,
 }: {
   id: string;
+  /** Mở lại trận đang dở: dựng bằng tiến trình, đội hình lúc vào trận rồi chạy lại nhật ký lệnh. */
+  resume?: Suspended;
   save: SaveData;
   difficulty: Difficulty;
   deploy: Record<string, string>;
@@ -389,12 +407,59 @@ function ChapterBattle({
   onExit: () => void;
 }) {
   // Nạp một lần khi vào trận; tiến trình đổi sau khi thắng không làm dựng lại trận đang mở.
-  const [loaded] = useState(() => loadChapter(id, { progress: campaignOf(save, chapter(id).part), difficulty, deploy, expHeir, cleared: save.cleared, def: trainingFor(id, save) }));
-  const startProgress = useMemo(() => campaignOf(save, loaded.def.part), [loaded]); // eslint-disable-line react-hooks/exhaustive-deps
+  const [startProgress] = useState(() => resume?.progress ?? campaignOf(save, chapter(id).part));
+  const [loaded] = useState(() =>
+    loadChapter(id, { progress: startProgress, difficulty, deploy: resume?.deploy ?? deploy, expHeir: resume ? resume.expHeir : expHeir, cleared: save.cleared, def: trainingFor(id, save) }),
+  );
+  const [fingerprint] = useState(() => fingerprintOf(loaded.def));
+  // Mỗi lần vào trận (kể cả "Đánh lại") rút seed mới cho đồ ghé được: đồ ngẫu nhiên lần này có, lần sau có thể không.
+  const seed = useRef(resume?.lootSeed ?? newLootSeed());
+  // Trận dở chỉ mở lại khi nội dung chương chưa đổi và chạy lại được; không thì vào lần mới.
+  const [resumeState] = useState<BattleState | null>(() => {
+    if (!resume || resume.fingerprint !== fingerprint) return null;
+    try {
+      const s = replay(loaded.setup, loaded.initial(resume.lootSeed), resume.log);
+      return s.outcome === "ongoing" ? s : null;
+    } catch {
+      return null;
+    }
+  });
+  const restarted = useRef(false);
+  const initial = useCallback(
+    (fresh?: boolean) => {
+      if (fresh) {
+        restarted.current = true;
+        seed.current = newLootSeed();
+      }
+      return resumeState && !restarted.current ? resumeState : loaded.initial(seed.current);
+    },
+    [loaded, resumeState],
+  );
+  const onProgress = useCallback(
+    (s: BattleState) => {
+      if (s.outcome !== "ongoing") return clearSuspended();
+      if (!s.log.length) return;
+      writeSuspended({
+        version: 1,
+        chapterId: id,
+        part: loaded.def.part,
+        fingerprint,
+        progress: startProgress,
+        deploy: resume?.deploy ?? deploy,
+        ...((resume ? resume.expHeir : expHeir) !== undefined ? { expHeir: resume ? resume.expHeir : expHeir } : {}),
+        lootSeed: seed.current,
+        turn: s.turn,
+        log: s.log,
+      });
+    },
+    [id, loaded, fingerprint, startProgress, resume, deploy, expHeir],
+  );
   return (
     <BattleScreen
       setup={loaded.setup}
-      initial={newAttempt(loaded)}
+      initial={initial}
+      resumed={!!resumeState}
+      onProgress={onProgress}
       title={loaded.def.training ? loaded.def.title : `${loaded.def.side ? "Ngoại truyện" : `Ch.${loaded.def.number}`} · ${loaded.def.title.split(" — ")[0]}`}
       objectives={loaded.objectives}
       hints={loaded.def.hints}
@@ -505,6 +570,9 @@ function ChapterSelect({
   difficulty,
   onPart,
   onPick,
+  suspended,
+  onResume,
+  onDropSuspended,
   onLibrary,
   onBack,
 }: {
@@ -513,6 +581,9 @@ function ChapterSelect({
   difficulty: Difficulty;
   onPart: (part: number) => void;
   onPick: (id: string) => void;
+  suspended: Suspended | null;
+  onResume: (s: Suspended) => void;
+  onDropSuspended: () => void;
   onLibrary: () => void;
   onBack: () => void;
 }) {
@@ -541,6 +612,24 @@ function ChapterSelect({
             </button>
           ))}
         </nav>
+      )}
+      {suspended && (
+        <section aria-labelledby="tran-do" className="flex flex-col gap-2 rounded border border-son p-4" data-testid="suspended">
+          <h2 id="tran-do" className="text-lg font-semibold">
+            Trận đang dở
+          </h2>
+          <p className="text-sm">
+            {suspendedLabel(suspended.chapterId)} · đang ở lượt {suspended.turn}. Vào chương khác thì trận này bị bỏ.
+          </p>
+          <div className="flex flex-wrap gap-2">
+            <button className="btn" onClick={() => onResume(suspended)} autoFocus data-testid="resume">
+              Đánh tiếp
+            </button>
+            <button className="btn-ghost" onClick={onDropSuspended} data-testid="drop-suspended">
+              Bỏ trận này
+            </button>
+          </div>
+        </section>
       )}
       <ol className="flex flex-col gap-3" aria-label="Chương">
         {chaptersOf(part).map((c) => {
@@ -586,6 +675,14 @@ function ChapterSelect({
       </div>
     </main>
   );
+}
+
+/** Tên ngắn của trận dở cho ô "Trận đang dở". */
+function suspendedLabel(id: string): string {
+  const c = CHAPTERS.find((x) => x.id === id);
+  if (c) return `${chapterLabel(c)}: ${c.title.split(" — ")[0]}`;
+  const t = parseTrainingId(id);
+  return t ? `Diễn võ trường · ${tierName(t.tier)}` : id;
 }
 
 /** Cảnh hội thoại không tồn tại (content:check đã chặn, đây chỉ là chốt an toàn): đi tiếp ngay. */
