@@ -6,11 +6,14 @@ import { drizzle } from "drizzle-orm/neon-http";
 import { MemoryAccountStore, type AccountStore } from "./accounts";
 import { DrizzleAccountStore, type Db } from "./db/accounts";
 import { DrizzleSaveStore } from "./db/saves";
+import { MemoryMailer, realMailer, type Mailer } from "./mail";
 import { MemorySaveStore, type SaveStore } from "./saves";
 
 interface Stores {
   readonly accounts: AccountStore;
   readonly saves: SaveStore;
+  /** null: chưa cấu hình gửi thư, không lấy lại được mật khẩu. */
+  readonly mailer: Mailer | null;
 }
 
 let cached: Stores | null | undefined;
@@ -25,12 +28,14 @@ function stores(): Stores | null {
   const url = process.env.DATABASE_URL;
   if (url) {
     const db = drizzle(neon(url)) as unknown as Db;
-    cached = { accounts: new DrizzleAccountStore(db), saves: new DrizzleSaveStore(db) };
+    cached = { accounts: new DrizzleAccountStore(db), saves: new DrizzleSaveStore(db), mailer: realMailer() };
   } else {
-    cached = accountsEnabled() ? { accounts: new MemoryAccountStore(), saves: new MemorySaveStore() } : null;
+    // Tài khoản trong bộ nhớ chỉ là thử: thư cũng vào hộp thư giả, trừ khi đã cấu hình gửi thật.
+    cached = accountsEnabled() ? { accounts: new MemoryAccountStore(), saves: new MemorySaveStore(), mailer: realMailer() ?? new MemoryMailer() } : null;
   }
   return cached;
 }
 
 export const accountStore = (): AccountStore | null => stores()?.accounts ?? null;
 export const saveStore = (): SaveStore | null => stores()?.saves ?? null;
+export const mailer = (): Mailer | null => stores()?.mailer ?? null;

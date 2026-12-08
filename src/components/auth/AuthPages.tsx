@@ -15,9 +15,9 @@ import { PROVIDER_NAME, ProviderLogo } from "./ProviderLogo";
 
 type Mode = "login" | "register";
 
-const useCloud = (): CloudState => useSyncExternalStore(subscribeCloud, getCloudState, getCloudState);
+export const useCloud = (): CloudState => useSyncExternalStore(subscribeCloud, getCloudState, getCloudState);
 
-const LINK = "font-semibold text-accent-text underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus";
+export const LINK = "font-semibold text-accent-text underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus";
 
 const COPY: Record<Mode, { title: string; subtitle: string; divider: string; dividerAlone: string }> = {
   login: {
@@ -103,7 +103,20 @@ function Body({ mode, cloud }: { mode: Mode; cloud: CloudState }) {
       <ProviderRows providers={cloud.providers} verb={copy.title} />
       <Divider>{cloud.providers.length ? copy.divider : copy.dividerAlone}</Divider>
       <PasswordForm mode={mode} block onDone={() => router.replace("/game")} />
-      {mode === "register" && <p className="text-sm text-muted">Chưa có cách lấy lại mật khẩu: hãy nhớ kỹ, hoặc liên kết thêm Google/GitHub sau khi vào.</p>}
+      {mode === "login" && cloud.passwordReset && (
+        <p className="-mt-1 text-right text-sm">
+          <Link href="/quen-mat-khau" className={LINK}>
+            Quên mật khẩu?
+          </Link>
+        </p>
+      )}
+      {mode === "register" && (
+        <p className="text-sm text-muted">
+          {cloud.passwordReset
+            ? "Không ghi email thì quên mật khẩu là không lấy lại được: hãy nhớ kỹ, hoặc liên kết thêm Google/GitHub sau khi vào."
+            : "Máy chủ chưa gửi được thư nên chưa lấy lại được mật khẩu: hãy nhớ kỹ, hoặc liên kết thêm Google/GitHub sau khi vào."}
+        </p>
+      )}
       <p className="text-center text-sm">
         {mode === "login" ? (
           <>

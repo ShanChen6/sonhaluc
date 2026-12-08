@@ -4,12 +4,12 @@
 // trên máy và bản trên tài khoản cùng đổi. Đăng nhập, đăng ký là trang riêng /dang-nhap, /dang-ky (src/components/auth).
 // Logic đồng bộ ở src/lib/cloud.ts.
 
-import { useSyncExternalStore } from "react";
-import { getCloudState, logout, resolveConflict, subscribeCloud, syncNow, type CloudState, type Provider } from "@/lib/cloud";
+import { useState, useSyncExternalStore } from "react";
+import { changeEmail, getCloudState, logout, resolveConflict, subscribeCloud, syncNow, type AuthError, type CloudState, type Provider } from "@/lib/cloud";
 import type { SaveData } from "@/lib/save";
-import { PasswordForm } from "@/components/auth/PasswordForm";
+import { ERROR_TEXT, PasswordForm } from "@/components/auth/PasswordForm";
 import { PROVIDER_NAME } from "@/components/auth/ProviderLogo";
-import { Actions, Button, ButtonAnchor, ButtonLink, Dialog, Screen, ScreenHeader } from "@/components/ui";
+import { Actions, Button, ButtonAnchor, ButtonLink, Dialog, Screen, ScreenHeader, TextField } from "@/components/ui";
 
 export const useCloud = (): CloudState => useSyncExternalStore(subscribeCloud, getCloudState, getCloudState);
 
@@ -58,6 +58,63 @@ function ProviderButtons({ providers, linked }: { providers: readonly Provider[]
   );
 }
 
+/** Ghi, đổi hoặc xóa email lấy lại mật khẩu (phải nhập lại mật khẩu). Chỉ cho tài khoản có tên đăng nhập. */
+function EmailForm({ current }: { current: string | null }) {
+  const [email, setEmail] = useState(current ?? "");
+  const [password, setPassword] = useState("");
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState<AuthError | null>(null);
+  const [saved, setSaved] = useState(false);
+  return (
+    <details className="space-y-2" data-testid="email-section">
+      <summary className="min-h-11 cursor-pointer py-2 font-semibold">{current ? "Đổi email lấy lại mật khẩu" : "Thêm email để lấy lại mật khẩu"}</summary>
+      <form
+        className="flex flex-col gap-3"
+        data-testid="email-form"
+        onSubmit={async (e) => {
+          e.preventDefault();
+          setBusy(true);
+          setSaved(false);
+          const err = await changeEmail(email, password);
+          setBusy(false);
+          setError(err);
+          if (!err) {
+            setPassword("");
+            setSaved(true);
+          }
+        }}
+      >
+        <TextField
+          label="Email"
+          type="email"
+          name="email"
+          autoComplete="email"
+          autoCapitalize="none"
+          spellCheck={false}
+          value={email}
+          maxLength={254}
+          onChange={(e) => setEmail(e.target.value)}
+          hint="Để trống rồi lưu là xóa email."
+        />
+        <TextField label="Mật khẩu hiện tại" type="password" name="password" autoComplete="current-password" value={password} maxLength={128} onChange={(e) => setPassword(e.target.value)} required />
+        {error && (
+          <p className="text-sm font-semibold text-accent-text" role="alert">
+            {ERROR_TEXT[error]}
+          </p>
+        )}
+        {saved && (
+          <p className="text-sm" role="status">
+            Đã lưu.
+          </p>
+        )}
+        <Button type="submit" className="self-start" disabled={busy}>
+          {busy ? "Đang gửi…" : "Lưu email"}
+        </Button>
+      </form>
+    </details>
+  );
+}
+
 /** Màn tài khoản: xem trạng thái lưu, liên kết thêm, đăng xuất. Vừa đăng xuất thì mời sang trang đăng nhập. */
 export function AccountScreen({ onBack }: { onBack: () => void }) {
   const cloud = useCloud();
@@ -74,9 +131,15 @@ export function AccountScreen({ onBack }: { onBack: () => void }) {
             <p className="text-sm text-muted">
               Đăng nhập bằng: {[...a.providers.map((p) => PROVIDER_NAME[p]), ...(a.username ? [`tên đăng nhập ${a.username}`] : [])].join(", ")}
             </p>
+            {a.username && (
+              <p className="text-sm text-muted" data-testid="account-email">
+                Email lấy lại mật khẩu: {a.email ?? "chưa ghi"}
+              </p>
+            )}
             <p data-testid="cloud-status">{STATUS_TEXT[cloud.status]}</p>
           </div>
           <ProviderButtons providers={cloud.providers} linked={a.providers} />
+          {a.username && <EmailForm key={a.email ?? ""} current={a.email} />}
           {!a.username && (
             <details className="space-y-2">
               <summary className="min-h-11 cursor-pointer py-2 font-semibold">Thêm tên đăng nhập + mật khẩu</summary>

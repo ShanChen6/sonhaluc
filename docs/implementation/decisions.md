@@ -6,6 +6,7 @@ Ngày theo giờ Việt Nam (UTC+7).
 
 | Ngày | Quyết định | Chi tiết |
 | :--- | :--- | :--- |
+| 08/12/2026 | **Email (tùy chọn) để lấy lại mật khẩu** cho tài khoản tên đăng nhập: ghi khi đăng ký hoặc ở màn Tài khoản, đường dẫn đặt lại 30 phút dùng một lần; gửi thư qua **Gmail** (mật khẩu ứng dụng, chưa cần tên miền riêng), Resend khi có tên miền | [accounts.md](accounts.md) mục 1a |
 | 08/12/2026 | **Hero landing là slider mỗi phần một slide**; ảnh giữ chất liệu màu tranh phong cảnh Hoa Lư (nắng vàng, sương, bán tả thực) nhưng **nội dung phải đúng phần** (nhân vật chính, trận chính); làm **chân dung nhân vật chính trước** rồi dùng làm ảnh tham chiếu cho key art | [nhan-dien.md](../design/art/prompts/nhan-dien.md) mục 7b |
 | 08/12/2026 | **Trang đăng nhập, đăng ký riêng theo phong cách Cờ Lau** (`/dang-nhap`, `/dang-ky`): thư cuộn giấy dó treo trên nền gỗ, ấn son "Sơn Hà"; màn đầu trong game dẫn khách sang trang này | [accounts.md](accounts.md) mục 4 |
 | 08/12/2026 | **Chỉnh số liệu theo bot và bật lại thua do hết lượt** (Shan chọn): nới giới hạn lượt 33 chương, chương có `enemyScale` (−1 công địch) ở 20 chương chủ tướng hay gục; mọi số vẫn là số tạm | [balance-report.md](balance-report.md) |

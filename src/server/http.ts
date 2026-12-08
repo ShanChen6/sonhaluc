@@ -45,3 +45,13 @@ export const text = (body: Record<string, unknown>, key: string): string => {
 };
 
 export const json = (body: unknown, status = 200): NextResponse => NextResponse.json(body, { status, headers: { "cache-control": "no-store" } });
+
+/**
+ * Gốc trang cho đường dẫn gửi qua email. Production không tin header Host (kẻ xấu đổi Host thì đường dẫn trong thư
+ * trỏ về trang của họ): dùng SITE_URL, hoặc tên miền production Vercel tự đặt.
+ */
+export function siteOrigin(request: NextRequest, env: Readonly<Record<string, string | undefined>> = process.env): string {
+  if (env.SITE_URL) return env.SITE_URL.replace(/\/+$/, "");
+  if (env.NODE_ENV === "production" && env.VERCEL_PROJECT_PRODUCTION_URL) return `https://${env.VERCEL_PROJECT_PRODUCTION_URL}`;
+  return request.nextUrl.origin;
+}

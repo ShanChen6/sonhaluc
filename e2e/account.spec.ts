@@ -80,3 +80,57 @@ test("trang đăng nhập: lối chơi khách về game, đã đăng nhập thì
   await page.goto("/dang-nhap");
   await expect(page.getByTestId("already-in")).toContainText(username);
 });
+
+test("quên mật khẩu: ghi email khi đăng ký, xin thư, đặt mật khẩu mới bằng đường dẫn rồi vào game", async ({ page, context }) => {
+  const username = `hoa${Date.now().toString(36)}${Math.floor(Math.random() * 1e4)}`.slice(0, 20);
+  await page.goto("/dang-ky");
+  const f = page.getByTestId("register-form");
+  await f.getByLabel("Email (không bắt buộc)").fill("lan@khongcodauchamm");
+  await fill(page, "register-form", username, "mat-khau-1", "mat-khau-1");
+  await expect(f.getByRole("alert")).toContainText("Email chưa đúng dạng");
+  await f.getByLabel("Email (không bắt buộc)").fill(`${username}@vi.test`);
+  await fill(page, "register-form", username, "mat-khau-1", "mat-khau-1");
+  await expect(page).toHaveURL(/\/game$/);
+
+  // Màn tài khoản hiện email; đổi email phải nhập đúng mật khẩu.
+  await page.getByTestId("open-account").click();
+  await expect(page.getByTestId("account-email")).toContainText(`${username}@vi.test`);
+  await page.getByTestId("email-section").locator("summary").click();
+  const ef = page.getByTestId("email-form");
+  await ef.getByLabel("Email").fill(`${username}@moi.test`);
+  await ef.getByLabel("Mật khẩu hiện tại").fill("sai-mat-khau");
+  await ef.getByRole("button", { name: "Lưu email" }).click();
+  await expect(ef.getByRole("alert")).toContainText("Sai tên đăng nhập hoặc mật khẩu");
+  await ef.getByLabel("Mật khẩu hiện tại").fill("mat-khau-1");
+  await ef.getByRole("button", { name: "Lưu email" }).click();
+  await expect(page.getByTestId("account-email")).toContainText(`${username}@moi.test`);
+
+  // Quên mật khẩu trên một "máy khác".
+  await context.clearCookies();
+  await page.goto("/dang-nhap");
+  await page.getByRole("link", { name: "Quên mật khẩu?" }).click();
+  await expect(page.getByRole("heading", { name: "Quên mật khẩu", level: 1 })).toBeVisible();
+  await page.getByTestId("forgot-form").getByLabel("Tên đăng nhập hoặc email").fill(`${username}@MOI.test`);
+  await page.getByRole("button", { name: "Gửi thư đặt lại" }).click();
+  await expect(page.getByTestId("forgot-sent")).toBeVisible();
+  // Server thử giữ thư trong hộp thư giả và đưa đường dẫn ra trang.
+  await page.getByTestId("dev-reset-link").click();
+  const rf = page.getByTestId("reset-form");
+  await rf.getByLabel("Mật khẩu mới", { exact: true }).fill("mat-khau-moi");
+  await rf.getByLabel("Nhập lại mật khẩu mới").fill("mat-khau-moi");
+  const resetUrl = page.url();
+  await rf.getByRole("button", { name: "Đặt mật khẩu mới" }).click();
+  await expect(page).toHaveURL(/\/game$/);
+  await expect(page.getByTestId("account-badge")).toContainText(username);
+
+  // Đường dẫn chỉ dùng một lần; mật khẩu mới đăng nhập được.
+  await context.clearCookies();
+  await page.goto(resetUrl);
+  await rf.getByLabel("Mật khẩu mới", { exact: true }).fill("mat-khau-khac");
+  await rf.getByLabel("Nhập lại mật khẩu mới").fill("mat-khau-khac");
+  await rf.getByRole("button", { name: "Đặt mật khẩu mới" }).click();
+  await expect(rf.getByRole("alert")).toContainText("hết hạn");
+  await page.goto("/dang-nhap");
+  await fill(page, "login-form", username, "mat-khau-moi");
+  await expect(page).toHaveURL(/\/game$/);
+});
