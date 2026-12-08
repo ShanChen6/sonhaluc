@@ -1,6 +1,6 @@
 // Bảng Postgres (Neon) của Sơn Hà Lục. Đổi schema xong chạy `pnpm db:generate` để sinh migration trong ./drizzle.
 
-import { bigint, index, integer, jsonb, pgTable, primaryKey, text } from "drizzle-orm/pg-core";
+import { bigint, index, integer, jsonb, pgTable, primaryKey, text, uniqueIndex } from "drizzle-orm/pg-core";
 
 /** Tài khoản đã đăng nhập ít nhất một lần. Khách chưa có dòng ở đây. */
 export const accounts = pgTable(
@@ -11,13 +11,10 @@ export const accounts = pgTable(
     name: text("name").notNull(),
     createdAt: bigint("created_at", { mode: "number" }).notNull(),
     lastLoginAt: bigint("last_login_at", { mode: "number" }).notNull(),
-    /**
-     * Email để lấy lại mật khẩu (tùy chọn, đã chuẩn hóa chữ thường). Không duy nhất: một người có thể có vài tài
-     * khoản cùng email, thư lấy lại mật khẩu gửi một đường dẫn cho mỗi tên đăng nhập.
-     */
+    /** Email đã xác nhận (chữ thường), để lấy lại mật khẩu. Mỗi email thuộc tối đa một tài khoản. */
     email: text("email"),
   },
-  (t) => [index("accounts_email_idx").on(t.email)],
+  (t) => [uniqueIndex("accounts_email_idx").on(t.email)],
 );
 
 /**
@@ -57,18 +54,22 @@ export const saves = pgTable(
   (t) => [primaryKey({ columns: [t.accountId, t.slot] })],
 );
 
+
 /**
- * Đường dẫn đặt lại mật khẩu đã gửi qua email. Chỉ giữ SHA-256 của token (lộ bảng cũng không dùng được), sống
- * 30 phút, dùng một lần. Các dòng cũ cũng dùng để giới hạn số thư gửi cho mỗi tên đăng nhập.
+ * Mã một lần gửi qua email: xác nhận email (`verify`, kèm email đang chờ) hoặc đặt lại mật khẩu (`reset`, kèm email
+ * đã nhận thư). Chỉ giữ SHA-256 của mã; dùng là xóa.
  */
-export const passwordResets = pgTable(
-  "password_resets",
+export const emailTokens = pgTable(
+  "email_tokens",
   {
     tokenHash: text("token_hash").primaryKey(),
-    username: text("username").notNull(),
+    purpose: text("purpose").notNull(),
+    accountId: text("account_id")
+      .notNull()
+      .references(() => accounts.id, { onDelete: "cascade" }),
+    email: text("email").notNull(),
     createdAt: bigint("created_at", { mode: "number" }).notNull(),
     expiresAt: bigint("expires_at", { mode: "number" }).notNull(),
-    usedAt: bigint("used_at", { mode: "number" }),
   },
-  (t) => [index("password_resets_username_idx").on(t.username)],
+  (t) => [index("email_tokens_account_idx").on(t.accountId, t.purpose)],
 );

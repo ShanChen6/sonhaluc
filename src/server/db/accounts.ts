@@ -1,10 +1,10 @@
 // Tài khoản và danh tính trong Postgres. Neon HTTP không có transaction tương tác, nên mỗi bước là một câu lệnh
 // tự đứng được: hai request song song gắn cùng danh tính thì người gắn trước thắng.
 
-import { and, eq, gt, gte, isNull } from "drizzle-orm";
+import { and, eq, gte } from "drizzle-orm";
 import type { PgDatabase, PgQueryResultHKT } from "drizzle-orm/pg-core";
-import { PASSWORD_PROVIDER, type Account, type AccountStore, type OAuthProfile, type PasswordPatch, type PasswordRecord, type ProviderId, type ResetRecord } from "../accounts";
-import { accounts, identities, passwordResets } from "./schema";
+import { PASSWORD_PROVIDER, type Account, type AccountStore, type OAuthProfile, type PasswordPatch, type PasswordRecord, type EmailToken, type ProviderId, type TokenPurpose } from "../accounts";
+import { accounts, emailTokens, identities } from "./schema";
 
 export type Db = PgDatabase<PgQueryResultHKT, Record<string, never>>;
 
@@ -65,47 +65,47 @@ export class DrizzleAccountStore implements AccountStore {
       .where(and(eq(identities.provider, PASSWORD_PROVIDER), eq(identities.subject, username)));
   }
 
-  async setEmail(accountId: string, email: string | null): Promise<void> {
-    await this.db.update(accounts).set({ email }).where(eq(accounts.id, accountId));
+  async accountByEmail(email: string): Promise<string | null> {
+    const [row] = await this.db.select({ id: accounts.id }).from(accounts).where(eq(accounts.email, email)).limit(1);
+    return row?.id ?? null;
   }
 
-  async usernamesByEmail(email: string, limit: number): Promise<string[]> {
+  /** Chỉ mục duy nhất trên `accounts.email` giữ luật một email một tài khoản, kể cả khi hai request chạy song song. */
+  async setEmail(accountId: string, email: string | null): Promise<boolean> {
+    if (email) {
+      const owner = await this.accountByEmail(email);
+      if (owner !== null && owner !== accountId) return false;
+    }
+    try {
+      const rows = await this.db.update(accounts).set({ email }).where(eq(accounts.id, accountId)).returning({ id: accounts.id });
+      return rows.length > 0;
+    } catch {
+      return false;
+    }
+  }
+
+  async addToken(token: EmailToken): Promise<void> {
+    await this.db.insert(emailTokens).values(token);
+  }
+
+  /** DELETE … RETURNING: hai request dùng cùng mã thì chỉ một bên lấy được. */
+  async takeToken(tokenHash: string, purpose: TokenPurpose, now: number): Promise<EmailToken | null> {
+    const [row] = await this.db
+      .delete(emailTokens)
+      .where(and(eq(emailTokens.tokenHash, tokenHash), eq(emailTokens.purpose, purpose)))
+      .returning();
+    return row && now < row.expiresAt ? { ...row, purpose: row.purpose as TokenPurpose } : null;
+  }
+
+  async countTokens(accountId: string, purpose: TokenPurpose, since: number): Promise<number> {
     const rows = await this.db
-      .select({ username: identities.subject })
-      .from(identities)
-      .innerJoin(accounts, eq(accounts.id, identities.accountId))
-      .where(and(eq(identities.provider, PASSWORD_PROVIDER), eq(accounts.email, email)))
-      .orderBy(identities.subject)
-      .limit(limit);
-    return rows.map((r) => r.username);
-  }
-
-  async addReset(reset: ResetRecord): Promise<void> {
-    await this.db.insert(passwordResets).values(reset);
-  }
-
-  async countResets(username: string, since: number): Promise<number> {
-    const rows = await this.db
-      .select({ tokenHash: passwordResets.tokenHash })
-      .from(passwordResets)
-      .where(and(eq(passwordResets.username, username), gte(passwordResets.createdAt, since)));
+      .select({ tokenHash: emailTokens.tokenHash })
+      .from(emailTokens)
+      .where(and(eq(emailTokens.accountId, accountId), eq(emailTokens.purpose, purpose), gte(emailTokens.createdAt, since)));
     return rows.length;
   }
 
-  /** Một câu UPDATE có điều kiện: hai request dùng cùng đường dẫn thì chỉ một bên thành. */
-  async consumeReset(tokenHash: string, now: number): Promise<string | null> {
-    const [row] = await this.db
-      .update(passwordResets)
-      .set({ usedAt: now })
-      .where(and(eq(passwordResets.tokenHash, tokenHash), isNull(passwordResets.usedAt), gt(passwordResets.expiresAt, now)))
-      .returning({ username: passwordResets.username });
-    return row?.username ?? null;
-  }
-
-  async expireResets(username: string, now: number): Promise<void> {
-    await this.db
-      .update(passwordResets)
-      .set({ usedAt: now })
-      .where(and(eq(passwordResets.username, username), isNull(passwordResets.usedAt)));
+  async deleteTokens(accountId: string, purpose: TokenPurpose): Promise<void> {
+    await this.db.delete(emailTokens).where(and(eq(emailTokens.accountId, accountId), eq(emailTokens.purpose, purpose)));
   }
 }

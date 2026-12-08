@@ -8,7 +8,7 @@ import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { requestPasswordReset, resetPasswordWithToken, startCloud, type AuthError } from "@/lib/cloud";
 import { Button, ButtonLink, Callout, HangingScroll, Screen, TextField } from "@/components/ui";
-import { LINK, useCloud } from "./AuthPages";
+import { DevLink, LINK, useCloud } from "./AuthPages";
 import { ERROR_TEXT } from "./PasswordForm";
 
 function Frame({ testId, title, subtitle, children }: { testId: string; title: string; subtitle: string; children: React.ReactNode }) {
@@ -55,15 +55,9 @@ function ForgotBody() {
     return (
       <>
         <p role="status" data-testid="forgot-sent">
-          Nếu tên hoặc email này có trong sổ và tài khoản đã ghi email, thư có đường dẫn đặt lại sẽ tới trong vài phút. Đường dẫn dùng được 30 phút. Xem cả hộp thư rác.
+          Nếu tên hoặc email này có trong sổ và tài khoản đã xác nhận email, thư có đường dẫn đặt lại sẽ tới trong vài phút. Đường dẫn dùng được 30 phút. Xem cả hộp thư rác.
         </p>
-        {devLink && (
-          <Callout title="Hộp thư thử (chỉ khi chạy thử)">
-            <a href={devLink} className={LINK} data-testid="dev-reset-link">
-              Mở đường dẫn trong thư
-            </a>
-          </Callout>
-        )}
+        {devLink && <DevLink href={devLink} />}
         <BackToLogin />
       </>
     );
@@ -91,7 +85,7 @@ function ForgotBody() {
           value={login}
           maxLength={254}
           onChange={(e) => setLogin(e.target.value)}
-          hint="Thư gửi tới email bạn đã ghi cho tài khoản."
+          hint="Thư gửi tới email đã xác nhận của tài khoản."
           required
         />
         {error && (

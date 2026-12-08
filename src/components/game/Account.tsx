@@ -7,6 +7,7 @@
 import { useState, useSyncExternalStore } from "react";
 import { changeEmail, getCloudState, logout, resolveConflict, subscribeCloud, syncNow, type AuthError, type CloudState, type Provider } from "@/lib/cloud";
 import type { SaveData } from "@/lib/save";
+import { DevLink } from "@/components/auth/AuthPages";
 import { ERROR_TEXT, PasswordForm } from "@/components/auth/PasswordForm";
 import { PROVIDER_NAME } from "@/components/auth/ProviderLogo";
 import { Actions, Button, ButtonAnchor, ButtonLink, Dialog, Screen, ScreenHeader, TextField } from "@/components/ui";
@@ -58,13 +59,16 @@ function ProviderButtons({ providers, linked }: { providers: readonly Provider[]
   );
 }
 
-/** Ghi, đổi hoặc xóa email lấy lại mật khẩu (phải nhập lại mật khẩu). Chỉ cho tài khoản có tên đăng nhập. */
+/**
+ * Thêm, đổi hoặc xóa email lấy lại mật khẩu (phải nhập lại mật khẩu). Thêm/đổi thì server gửi thư xác nhận; email chỉ
+ * được lưu khi bấm đường dẫn trong thư. Chỉ cho tài khoản có tên đăng nhập.
+ */
 function EmailForm({ current }: { current: string | null }) {
   const [email, setEmail] = useState(current ?? "");
   const [password, setPassword] = useState("");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<AuthError | null>(null);
-  const [saved, setSaved] = useState(false);
+  const [done, setDone] = useState<{ text: string; devLink: string | null } | null>(null);
   return (
     <details className="space-y-2" data-testid="email-section">
       <summary className="min-h-11 cursor-pointer py-2 font-semibold">{current ? "Đổi email lấy lại mật khẩu" : "Thêm email để lấy lại mật khẩu"}</summary>
@@ -74,14 +78,20 @@ function EmailForm({ current }: { current: string | null }) {
         onSubmit={async (e) => {
           e.preventDefault();
           setBusy(true);
-          setSaved(false);
-          const err = await changeEmail(email, password);
+          setDone(null);
+          const r = await changeEmail(email, password);
           setBusy(false);
-          setError(err);
-          if (!err) {
-            setPassword("");
-            setSaved(true);
-          }
+          if ("error" in r) return setError(r.error);
+          setError(null);
+          setPassword("");
+          setDone({
+            text: r.removed
+              ? "Đã xóa email."
+              : r.sent
+                ? `Đã gửi thư xác nhận tới ${email.trim()}. Bấm đường dẫn trong thư (dùng được 24 giờ) thì email mới được lưu.`
+                : "Email này đã được xác nhận rồi.",
+            devLink: r.devLink,
+          });
         }}
       >
         <TextField
@@ -102,13 +112,14 @@ function EmailForm({ current }: { current: string | null }) {
             {ERROR_TEXT[error]}
           </p>
         )}
-        {saved && (
-          <p className="text-sm" role="status">
-            Đã lưu.
-          </p>
+        {done && (
+          <div className="space-y-2 text-sm" role="status" data-testid="email-status">
+            <p>{done.text}</p>
+            {done.devLink && <DevLink href={done.devLink} />}
+          </div>
         )}
         <Button type="submit" className="self-start" disabled={busy}>
-          {busy ? "Đang gửi…" : "Lưu email"}
+          {busy ? "Đang gửi…" : email.trim() ? "Gửi thư xác nhận" : "Xóa email"}
         </Button>
       </form>
     </details>
@@ -133,17 +144,17 @@ export function AccountScreen({ onBack }: { onBack: () => void }) {
             </p>
             {a.username && (
               <p className="text-sm text-muted" data-testid="account-email">
-                Email lấy lại mật khẩu: {a.email ?? "chưa ghi"}
+                Email lấy lại mật khẩu: {a.email ?? "chưa có"}
               </p>
             )}
             <p data-testid="cloud-status">{STATUS_TEXT[cloud.status]}</p>
           </div>
           <ProviderButtons providers={cloud.providers} linked={a.providers} />
-          {a.username && <EmailForm key={a.email ?? ""} current={a.email} />}
+          {a.username && cloud.passwordReset && <EmailForm key={a.email ?? ""} current={a.email} />}
           {!a.username && (
             <details className="space-y-2">
               <summary className="min-h-11 cursor-pointer py-2 font-semibold">Thêm tên đăng nhập + mật khẩu</summary>
-              <PasswordForm mode="register" onDone={() => undefined} />
+              <PasswordForm mode="register" withEmail={cloud.passwordReset} onDone={() => undefined} />
             </details>
           )}
           <Actions>

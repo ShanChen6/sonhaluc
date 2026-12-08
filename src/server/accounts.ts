@@ -49,24 +49,30 @@ export interface AccountStore {
   /** Gắn tên đăng nhập vào tài khoản (tạo tài khoản mang tên đó nếu chưa có). False nếu tên đã có người dùng. */
   createPassword(accountId: string, username: string, hash: string, now: number): Promise<boolean>;
   updatePassword(username: string, patch: PasswordPatch): Promise<void>;
-  setEmail(accountId: string, email: string | null): Promise<void>;
-  /** Các tên đăng nhập có tài khoản mang email này (tối đa `limit`). */
-  usernamesByEmail(email: string, limit: number): Promise<string[]>;
-  addReset(reset: ResetRecord): Promise<void>;
-  /** Số đường dẫn đặt lại đã tạo cho tên này từ thời điểm `since`. */
-  countResets(username: string, since: number): Promise<number>;
-  /** Dùng đường dẫn: còn hạn và chưa dùng thì đánh dấu đã dùng, trả tên đăng nhập; còn không thì null. */
-  consumeReset(tokenHash: string, now: number): Promise<string | null>;
-  /** Hủy mọi đường dẫn còn lại của tên này (sau khi đã đặt lại mật khẩu). */
-  expireResets(username: string, now: number): Promise<void>;
+  /** Tài khoản đang giữ email (đã xác nhận) này, nếu có. */
+  accountByEmail(email: string): Promise<string | null>;
+  /** Lưu email đã xác nhận (null là xóa). False nếu email đã thuộc tài khoản khác hoặc tài khoản không còn. */
+  setEmail(accountId: string, email: string | null): Promise<boolean>;
+  addToken(token: EmailToken): Promise<void>;
+  /** Lấy và hủy mã (dùng một lần). Null nếu không có, khác mục đích, hoặc đã hết hạn. */
+  takeToken(tokenHash: string, purpose: TokenPurpose, now: number): Promise<EmailToken | null>;
+  /** Số mã loại này đã tạo cho tài khoản từ thời điểm `since` (giới hạn số thư). */
+  countTokens(accountId: string, purpose: TokenPurpose, since: number): Promise<number>;
+  deleteTokens(accountId: string, purpose: TokenPurpose): Promise<void>;
 }
 
-export interface ResetRecord {
+/** Mã một lần gửi qua email: xác nhận email (`verify`) hoặc đặt lại mật khẩu (`reset`). */
+export type TokenPurpose = "verify" | "reset";
+
+export interface EmailToken {
+  /** SHA-256 của mã; bản thân mã chỉ nằm trong thư. */
   readonly tokenHash: string;
-  readonly username: string;
+  readonly purpose: TokenPurpose;
+  readonly accountId: string;
+  /** `verify`: email đang chờ xác nhận. `reset`: email đã nhận thư (đổi email thì mã cũ hỏng). */
+  readonly email: string;
   readonly createdAt: number;
   readonly expiresAt: number;
-  readonly usedAt: number | null;
 }
 
 /**
@@ -80,7 +86,7 @@ export async function signIn(store: AccountStore, profile: OAuthProfile, current
 
 export class MemoryAccountStore implements AccountStore {
   private readonly accounts = new Map<string, { id: string; name: string; createdAt: number; email: string | null }>();
-  private readonly resets = new Map<string, ResetRecord>();
+  private readonly tokens = new Map<string, EmailToken>();
   private readonly identities = new Map<string, { provider: ProviderId; accountId: string }>();
   private readonly passwords = new Map<string, PasswordRecord>();
 
@@ -120,35 +126,34 @@ export class MemoryAccountStore implements AccountStore {
     if (r) this.passwords.set(username, { ...r, ...patch });
   }
 
-  async setEmail(accountId: string, email: string | null): Promise<void> {
+  async accountByEmail(email: string): Promise<string | null> {
+    return [...this.accounts.values()].find((a) => a.email === email)?.id ?? null;
+  }
+
+  async setEmail(accountId: string, email: string | null): Promise<boolean> {
     const a = this.accounts.get(accountId);
-    if (a) this.accounts.set(accountId, { ...a, email });
+    const owner = email ? await this.accountByEmail(email) : null;
+    if (!a || (owner !== null && owner !== accountId)) return false;
+    this.accounts.set(accountId, { ...a, email });
+    return true;
   }
 
-  async usernamesByEmail(email: string, limit: number): Promise<string[]> {
-    return [...this.passwords.entries()]
-      .filter(([, r]) => this.accounts.get(r.accountId)?.email === email)
-      .map(([u]) => u)
-      .sort()
-      .slice(0, limit);
+  async addToken(token: EmailToken): Promise<void> {
+    this.tokens.set(token.tokenHash, token);
   }
 
-  async addReset(reset: ResetRecord): Promise<void> {
-    this.resets.set(reset.tokenHash, reset);
+  async takeToken(tokenHash: string, purpose: TokenPurpose, now: number): Promise<EmailToken | null> {
+    const t = this.tokens.get(tokenHash);
+    if (!t || t.purpose !== purpose) return null;
+    this.tokens.delete(tokenHash);
+    return now < t.expiresAt ? t : null;
   }
 
-  async countResets(username: string, since: number): Promise<number> {
-    return [...this.resets.values()].filter((r) => r.username === username && r.createdAt >= since).length;
+  async countTokens(accountId: string, purpose: TokenPurpose, since: number): Promise<number> {
+    return [...this.tokens.values()].filter((t) => t.accountId === accountId && t.purpose === purpose && t.createdAt >= since).length;
   }
 
-  async consumeReset(tokenHash: string, now: number): Promise<string | null> {
-    const r = this.resets.get(tokenHash);
-    if (!r || r.usedAt !== null || now >= r.expiresAt) return null;
-    this.resets.set(tokenHash, { ...r, usedAt: now });
-    return r.username;
-  }
-
-  async expireResets(username: string, now: number): Promise<void> {
-    for (const [k, r] of this.resets) if (r.username === username && r.usedAt === null) this.resets.set(k, { ...r, usedAt: now });
+  async deleteTokens(accountId: string, purpose: TokenPurpose): Promise<void> {
+    for (const [k, t] of this.tokens) if (t.accountId === accountId && t.purpose === purpose) this.tokens.delete(k);
   }
 }

@@ -2,7 +2,7 @@
 
 import type { NextRequest } from "next/server";
 import { json, readJson, sameOrigin, setSession, text } from "@/server/http";
-import { resetPassword } from "@/server/reset";
+import { resetPassword } from "@/server/recovery";
 import { accountStore } from "@/server/store";
 
 export async function POST(request: NextRequest) {

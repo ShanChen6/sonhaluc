@@ -14,19 +14,18 @@ Làm theo [decisions.md](decisions.md) (05/12/2026: tài khoản riêng, databas
 
 ## 1a. Email và lấy lại mật khẩu
 
-Shan 08/12/2026: "thêm lưu gmail để lấy lại mật khẩu". Chỉ tài khoản có tên đăng nhập + mật khẩu mới cần (Google/GitHub tự lo mật khẩu).
+Shan 08/12/2026: "thêm lưu gmail để lấy lại mật khẩu", rồi chọn **làm giống Cờ Lau** (`docs/07-architecture/ha-tang.md` mục 4 bên repo Cờ Lau). Code tự viết theo cùng thiết kế: `src/server/recovery.ts`, `src/server/mail.ts`. Chỉ tài khoản có tên đăng nhập + mật khẩu mới cần (Google/GitHub tự lo mật khẩu).
 
-- **Ghi email**: ô "Email (không bắt buộc)" khi đăng ký; sau này ghi, đổi hoặc xóa ở màn Tài khoản, **phải nhập lại mật khẩu** (ai chỉ trộm được cookie phiên thì không đổi email sang của mình để lấy luôn tài khoản). Cột `accounts.email`, chữ thường, kiểm dạng thô (`a@b.c`, ≤ 254 ký tự).
-- **Chưa xác minh email**: không gửi thư xác nhận khi ghi, cũng **không bắt duy nhất** (một người có vài tài khoản cùng email được). Gõ sai email thì chỉ là không nhận được thư. Ghi email của người khác thì người đó chỉ nhận được thư đặt lại cho tài khoản họ không biết, bỏ qua là xong.
-- **Quên mật khẩu** (`/quen-mat-khau`): nhập tên đăng nhập hoặc email. Server **luôn trả lời giống nhau** và gửi thư sau khi đã trả lời (`after()` của Next), nên không dò được tên hay email nào có trong sổ. Email gắn với nhiều tài khoản thì một thư liệt kê mỗi tên một đường dẫn (tối đa 5).
-- **Đường dẫn** `/dat-lai-mat-khau?t=<token>`: token ngẫu nhiên 32 byte, bảng `password_resets` chỉ giữ SHA-256 của token. Sống **30 phút, dùng một lần** (một câu `UPDATE … WHERE used_at IS NULL AND expires_at > now`). Mỗi tên tối đa **3 thư một giờ**. Trang đặt lại có `referrer: no-referrer` để token không lọt sang trang khác.
-- **Đặt mật khẩu mới**: kiểm mật khẩu trước rồi mới dùng token (gõ sai thì đường dẫn vẫn còn). Xong thì mở khóa tên (nếu đang bị khóa vì sai nhiều lần), hủy mọi đường dẫn còn lại của tên đó và đăng nhập luôn.
-- Gốc trang trong đường dẫn: `SITE_URL` nếu có, không thì tên miền production Vercel (`VERCEL_PROJECT_PRODUCTION_URL`, Vercel tự đặt); production không lấy theo header `Host` (chống đổi Host để thư trỏ sang trang lạ). Hệ quả: thư xin từ bản preview cũng trỏ về production, trừ khi đặt `SITE_URL` riêng cho preview.
-- **Chưa làm**: cookie phiên là chữ ký không trạng thái, nên đổi mật khẩu **không đăng xuất các máy khác** đang đăng nhập. Muốn có thì phải thêm số phiên bản phiên vào tài khoản.
-- **Gửi thư** (`src/server/mail.ts`), chọn theo biến môi trường (mục 5):
-  - **Gmail** (khuyên dùng lúc này): SMTP qua `nodemailer` bằng mật khẩu ứng dụng của một tài khoản Google. Không cần tên miền riêng, khoảng 500 thư mỗi ngày, thư đi từ địa chỉ Gmail đó.
-  - **Resend**: gọi thẳng API bằng `fetch`. Cần **tên miền riêng đã xác minh** (địa chỉ thử `onboarding@resend.dev` chỉ gửi được cho chính chủ tài khoản Resend), nên chỉ dùng khi game có tên miền riêng thay `sonhaluc.vercel.app`.
-  - Không cấu hình cách nào: production **ẩn hẳn** lối "Quên mật khẩu" (`/api/auth/me` trả `passwordReset: false`), ô email khi đăng ký vẫn hiện để ghi trước. Dev/e2e (bộ nhớ) dùng hộp thư giả: `/api/auth/password/forgot` trả luôn đường dẫn (`devLink`) để thử.
+- **Email phải xác nhận**: ghi ở ô "Email (không bắt buộc)" khi đăng ký, hoặc ở màn Tài khoản. Server gửi thư xác nhận tới chính email đó; chỉ khi bấm đường dẫn (`/api/auth/email/verify?t=…`, sống **24 giờ**) thì email mới lưu vào `accounts.email`. Kết quả hiện ở trang `/xac-nhan-email`. Đang có email mà xin đổi thì email cũ giữ nguyên tới khi xác nhận email mới.
+- **Mỗi email thuộc tối đa một tài khoản** (chỉ mục duy nhất). Không báo trùng lúc xin (không lộ email nào có chủ); bước xác nhận mới báo, cho người đọc được thư.
+- **Khác Cờ Lau một chút**: đổi hoặc xóa email ở màn Tài khoản phải **nhập lại mật khẩu**, để ai chỉ trộm được cookie phiên không gắn email của mình vào rồi lấy luôn tài khoản.
+- **Quên mật khẩu** (`/quen-mat-khau`, nút "Quên mật khẩu?" ở trang đăng nhập): nhập tên đăng nhập hoặc email. Chỉ gửi khi tài khoản có cả tên đăng nhập lẫn email đã xác nhận. Server **luôn trả lời giống nhau** và gửi thư sau khi đã trả lời (`after()` của Next), nên không dò được tên hay email nào có thật.
+- **Đường dẫn đặt lại** `/dat-lai-mat-khau?t=…`: sống **30 phút, dùng một lần**. Đặt mật khẩu mới xong thì mọi mã đặt lại khác hỏng, tên đang bị khóa vì sai nhiều lần được mở, và người chơi được đăng nhập luôn. Mã gửi tới email cũ hỏng khi đã đổi email. Trang có `referrer: no-referrer` để mã không lọt sang trang khác.
+- Bảng `email_tokens` (mục đích `verify`/`reset`) chỉ giữ SHA-256 của mã; dùng là xóa. Mỗi tài khoản tối đa **3 thư mỗi loại trong một giờ** (đếm mã còn trong bảng). Chưa có cron xóa mã hết hạn (Cờ Lau có): bảng nhỏ, để sau.
+- Gốc trang trong đường dẫn: `SITE_URL` nếu có, không thì tên miền production Vercel (`VERCEL_PROJECT_PRODUCTION_URL`); production không lấy theo header `Host`. Thư xin từ bản preview cũng trỏ về production, trừ khi đặt `SITE_URL` cho preview.
+- **Chưa làm** (Cờ Lau cũng vậy): cookie phiên chỉ là id có chữ ký, nên đặt lại mật khẩu không đăng xuất được máy khác.
+- **Gửi thư**: SMTP qua `nodemailer`, biến `SMTP_*` như Cờ Lau (mục 5). Thiếu `SMTP_HOST` hoặc `SMTP_FROM` thì production **ẩn** ô email và nút "Quên mật khẩu?" (`/api/auth/me` trả `passwordReset: false`). Dev/e2e (bộ nhớ) dùng hộp thư giả: API trả luôn đường dẫn trong thư (`devLink`) và trang hiện ô "Hộp thư thử".
+- Migration `0002` xóa các email ghi trước khi có bước xác nhận (bản 0001 chưa xác nhận), rồi đặt chỉ mục duy nhất.
 
 ## 2. Bản lưu trên server
 
@@ -65,7 +64,8 @@ Shan 08/12/2026: "thêm lưu gmail để lấy lại mật khẩu". Chỉ tài k
 | `GET /api/auth/me` | `{enabled, providers, passwordReset, account}` (account có `email`) |
 | `GET /api/auth/google`, `/github` | sang nhà cung cấp; quay về `…/callback` rồi `/game?login=ok`, lỗi hoặc hủy thì `/dang-nhap?loi=oauth` |
 | `POST /api/auth/password/register`, `/login` | JSON `{username, password, confirm?, email?}` |
-| `POST /api/auth/password/email` | `{email, password}`: ghi/đổi/xóa email (đã đăng nhập) |
+| `POST /api/auth/email` | `{email, password}`: gửi thư xác nhận email mới, hoặc xóa email (email rỗng); đã đăng nhập |
+| `GET /api/auth/email/verify?t=` | đường dẫn trong thư xác nhận → `/xac-nhan-email?ket-qua=ok\|trung\|het-han` |
 | `POST /api/auth/password/forgot` | `{login}` (tên hoặc email): luôn `{ok: true}` |
 | `POST /api/auth/password/reset` | `{token, password, confirm}`: đặt mật khẩu mới rồi đăng nhập; token hỏng/hết hạn → 410 |
 | `POST /api/auth/logout` | xóa cookie phiên |
@@ -79,8 +79,7 @@ Shan 08/12/2026: "thêm lưu gmail để lấy lại mật khẩu". Chỉ tài k
 | `SESSION_SECRET` | chuỗi ngẫu nhiên dài (ví dụ `openssl rand -base64 48`); bắt buộc ở production. |
 | `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` | tùy chọn; redirect URI `https://<tên miền>/api/auth/google/callback` |
 | `GITHUB_CLIENT_ID`, `GITHUB_CLIENT_SECRET` | tùy chọn; callback `https://<tên miền>/api/auth/github/callback` |
-| `GMAIL_USER`, `GMAIL_APP_PASSWORD` | gửi thư lấy lại mật khẩu qua Gmail (mục 1a). `GMAIL_APP_PASSWORD` là **mật khẩu ứng dụng** 16 ký tự (Tài khoản Google → Bảo mật → bật Xác minh 2 bước → Mật khẩu ứng dụng), không phải mật khẩu Gmail. |
-| `RESEND_API_KEY`, `MAIL_FROM` | thay cho Gmail khi có tên miền riêng đã xác minh trên Resend; `MAIL_FROM` ví dụ `Sơn Hà Lục <thu@ten-mien.vn>`. Có cả hai cách thì dùng Gmail. |
+| `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`, `SMTP_FROM` | gửi thư xác nhận email và đặt lại mật khẩu (mục 1a), giống Cờ Lau. `SMTP_PORT` mặc định 587 (465 thì tự dùng TLS; ép bằng `SMTP_SECURE=true\|false`). Dùng Gmail: `SMTP_HOST=smtp.gmail.com`, `SMTP_PORT=465`, `SMTP_USER` = địa chỉ Gmail, `SMTP_PASS` = **mật khẩu ứng dụng** 16 ký tự (Tài khoản Google → Bảo mật → bật Xác minh 2 bước → Mật khẩu ứng dụng), `SMTP_FROM` = `Sơn Hà Lục <địa chỉ Gmail đó>`. |
 | `SITE_URL` | tùy chọn; gốc trang trong đường dẫn gửi qua thư (mặc định tên miền production Vercel). |
 
 - Không có `DATABASE_URL` ở production thì tài khoản tắt hẳn (màn đầu không hiện nút đăng nhập), game vẫn chơi bằng bản trên máy.

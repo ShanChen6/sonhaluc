@@ -12,7 +12,7 @@ export interface CloudAccount {
   readonly id: string;
   readonly name: string;
   readonly username: string | null;
-  /** Email lấy lại mật khẩu, nếu đã ghi. */
+  /** Email đã xác nhận (để lấy lại mật khẩu), nếu có. */
   readonly email: string | null;
   readonly providers: readonly Provider[];
 }
@@ -89,7 +89,7 @@ export interface CloudState {
   readonly status: CloudStatus;
   readonly account: CloudAccount | null;
   readonly providers: readonly Provider[];
-  /** Server gửi được thư lấy lại mật khẩu (đã cấu hình Gmail hoặc Resend). */
+  /** Server gửi được thư (đã cấu hình SMTP): hiện ô email và lối "Quên mật khẩu?". */
   readonly passwordReset: boolean;
   readonly conflict: Conflict | null;
   /** Tăng mỗi lần bản lưu trên máy bị thay bằng bản từ tài khoản: màn chơi đọc lại. */
@@ -281,7 +281,7 @@ export async function resolveConflict(keep: "local" | "server"): Promise<void> {
   await syncNow();
 }
 
-export type AuthError = "badUsername" | "badPassword" | "badEmail" | "mismatch" | "taken" | "hasPassword" | "wrong" | "locked" | "expired" | "network";
+export type AuthError = "badUsername" | "badPassword" | "badEmail" | "mismatch" | "taken" | "hasPassword" | "wrong" | "locked" | "expired" | "tooMany" | "noPassword" | "network";
 
 async function afterLogin(): Promise<void> {
   await refreshMe();
@@ -299,27 +299,43 @@ export async function loginWithPassword(username: string, password: string): Pro
   return null;
 }
 
-export async function registerWithPassword(username: string, password: string, confirm: string, email = ""): Promise<AuthError | null> {
-  try {
-    const r = await api("/api/auth/password/register", { method: "POST", body: JSON.stringify({ username, password, confirm, email }) });
-    if (r.status !== 200) return (r.body.error as AuthError) ?? "network";
-  } catch {
-    return "network";
-  }
-  await afterLogin();
-  return null;
+/** Kết quả một lần xin gửi thư. `devLink` chỉ có khi server dùng hộp thư giả (dev/e2e). */
+export interface MailSent {
+  readonly sent: boolean;
+  readonly devLink: string | null;
 }
 
-/** Ghi, đổi hoặc xóa (chuỗi rỗng) email lấy lại mật khẩu của tài khoản đang đăng nhập. */
-export async function changeEmail(email: string, password: string): Promise<AuthError | null> {
+const mailSent = (body: Record<string, unknown>, key: string): MailSent => ({
+  sent: body[key] === true,
+  devLink: typeof body.devLink === "string" ? body.devLink : null,
+});
+
+/** Đăng ký; có email thì server gửi thư xác nhận (`sent`). */
+export async function registerWithPassword(username: string, password: string, confirm: string, email = ""): Promise<{ error: AuthError } | MailSent> {
+  let body: Record<string, unknown>;
   try {
-    const r = await api("/api/auth/password/email", { method: "POST", body: JSON.stringify({ email, password }) });
-    if (r.status !== 200) return (r.body.error as AuthError) ?? "network";
+    const r = await api("/api/auth/password/register", { method: "POST", body: JSON.stringify({ username, password, confirm, email }) });
+    if (r.status !== 200) return { error: (r.body.error as AuthError) ?? "network" };
+    body = r.body;
   } catch {
-    return "network";
+    return { error: "network" };
   }
-  await refreshMe();
-  return null;
+  await afterLogin();
+  return mailSent(body, "emailSent");
+}
+
+/** Thêm/đổi email (server gửi thư xác nhận, email chỉ lưu khi bấm đường dẫn) hoặc xóa email (chuỗi rỗng). */
+export async function changeEmail(email: string, password: string): Promise<{ error: AuthError } | (MailSent & { removed: boolean })> {
+  try {
+    const r = await api("/api/auth/email", { method: "POST", body: JSON.stringify({ email, password }) });
+    if (r.status !== 200) return { error: (r.body.error as AuthError) ?? "network" };
+    // Chỉ đọc lại tài khoản (email), không đụng trạng thái đồng bộ.
+    const me = await api("/api/auth/me");
+    if (me.body.account) set({ account: me.body.account as CloudAccount });
+    return { ...mailSent(r.body, "sent"), removed: r.body.removed === true };
+  } catch {
+    return { error: "network" };
+  }
 }
 
 /**
