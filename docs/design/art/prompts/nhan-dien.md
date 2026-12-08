@@ -150,36 +150,39 @@ buildings, Chinese or Japanese palace architecture, samurai armour, a single dom
 
 ### 7b. Slider hero theo từng phần (08/12/2026)
 
-Shan 08/12/2026: hero làm dạng **slide ảnh trượt ngang, mỗi phần một ảnh**; tranh sông núi chung (mục 7, đã có: `public/brand/hero.webp`) làm slide mở đầu. Cùng phong cách với tranh chung để các slide liền mạch. Chữ (số phần, tên phần, nút) do code đặt ở **góc dưới bên trái**, nên giữ vùng đó tối và yên.
+Shan 08/12/2026: hero làm dạng **slide ảnh trượt ngang, mỗi phần một ảnh**, theo phong cách **tranh phong cảnh điện ảnh** Shan gửi (ảnh mẫu Hoa Lư: `thiet-ke/anh-tao/hero-phan-02-v1.webp`, đã dùng cho Phần II). Đặc điểm: tranh vẽ kỹ thuật số bán tả thực như concept art phim lịch sử, ánh sáng giờ vàng hoặc bình minh, sương mù nhiều lớp, núi đá vôi và tre xanh, nhà tranh, cờ vải; **phong cảnh là chính**, người chỉ là chấm nhỏ hoặc không có. Chữ (số phần, tên phần) do code đặt ở **góc dưới bên trái**, nên phần đất hoặc nước phía trước để trống, yên.
 
-Khối chung (dán trước mỗi cảnh, thay `{scene}` và `{accent}`):
+Khối chung (dán trước mỗi cảnh, thay `{scene}` và `{light}`):
 
 ```text
-Key art for one chapter of a Vietnamese historical strategy game, in the style of a carved and
-lacquered wooden folk panel, like a Đông Hồ woodblock print painted on dark lacquered wood: flat
-shapes, bold dark outlines, visible wood grain, gold auspicious cloud scrolls. Limited palette of
-lacquer red (#8f241d), gilded gold (#d4a24c), aged paper cream (#ecdcb6), muted jade teal
-(#3e8a7a), with {accent} as the dominant colour of this scene. Scene: {scene}. Tiny figures only,
-no recognizable faces. The image sits on a very dark ink-brown background (#17110e) and fades
-softly into it on all edges, no frame. Keep the lower-left quarter dark and calm. 21:9.
+Cinematic environment matte painting for a Vietnamese historical strategy game, semi-realistic
+digital painting in the style of historical film concept art: {scene}. {light}. Layered
+atmospheric mist between the hills, volumetric light rays, rich greens, warm gold and soft blue
+tones, finely painted thatched roofs, bamboo groves and cloth banners on poles without symbols.
+Wide establishing shot, landscape is the subject, people only as tiny distant figures or none.
+Calm open foreground ground or water across the lower third, especially the lower-left, kept
+plain for title text. 16:9.
 
-Avoid: any text or letters, watermark, photorealistic, 3d render, glossy CGI, neon, modern
-buildings, Chinese or Japanese palace architecture, samurai armour, rising sun flag.
+Avoid: any text or letters, watermark, logos, flags with symbols, rising sun flag, close-up
+characters, faces, modern buildings, power lines, roads with cars, Chinese or Japanese palace
+architecture, samurai armour, anime character style, oversaturated neon.
 ```
 
-| Phần | `{scene}` | `{accent}` |
+| Phần | `{scene}` | `{light}` |
 | :--- | :--- | :--- |
-| 1 Sóng Dậy Bạch Đằng Giang (938) | `the Bạch Đằng estuary at ebb tide, rows of sharpened wooden stakes emerging from the water, large Southern Han warships stuck and listing on the stakes, small Vietnamese boats closing in, limestone hills on both banks` | `deep river indigo (#2c4a6e)` |
-| 2 Cờ Lau Dựng Đế Nghiệp (968) | `a field of white reed flowers by a river, village boys carrying reed banners in a mock battle, behind them the limestone peaks of Hoa Lư with a small walled citadel tucked between the mountains` | `reed green (#7a8a4a)` |
-| 3 Phá Tống Bình Chiêm (981) | `the narrow Chi Lăng mountain pass, Song cavalry trapped below steep cliffs, Early Lê soldiers rolling logs and stones from the ridges, banners on both heights` | `brick red (#9a4a32)` |
-| 4 Chiếu Dời Đô Khai Sáng (1010) | `royal boats sailing up the Red River toward the earthen walls of Đại La at dawn, a dragon shape formed only by golden clouds above the city` | `earth gold (#c49a45)` |
-| 5 Nam Quốc Sơn Hà (1077) | `a bamboo palisade and earthen rampart along the Như Nguyệt river at night, Song army camps with many torches on the far bank, a small temple on the near bank, defenders on the rampart` | `jade green (#3e8a7a)` |
-| 6 Hào Khí Đông A (1288) | `the Bạch Đằng river at night in 1288, Yuan junks burning among stakes in the water, Trần war boats with red banners, a commander watching from a hill` | `vermilion red (#b0331f)` |
-| 7 Hoàng Hôn Triều Trần (1390) | `a late Trần stone citadel gate under a dusk sky, Trần war boats on the river below firing small fire-lances, Champa war boats in the distance` | `dusk purple (#5e4a6b)` |
-| 8 Bình Ngô Đại Cáo (1418–1428) | `insurgent troops marching out of misty forested Lam Sơn mountains, war elephants among them, a narrow pass ahead with Ming camps far below` | `forest green (#3f6b3a)` |
-| 9 Trường Lũy Trấn Nam (1630s) | `a long earthen rampart crossing green hills from the mountains to the sea in Quảng Bình, small bronze cannons on the wall, the Nhật Lệ river mouth with sailing boats` | `rampart brown (#8a6236)` |
-| 10 Áo Vải Cờ Đào (1789) | `a spring dawn near Thăng Long after battle, peasant-army soldiers with peach-red banners, war elephants and wooden shields covered in straw, smoking Qing forts in the distance, peach blossoms in the foreground` | `peach red (#c8493c)` |
+| 1 Sóng Dậy Bạch Đằng Giang (938) | `the wide Bạch Đằng estuary at ebb tide among limestone islets, rows of sharpened wooden stakes rising from the shallow water, a few large foreign warships stranded far out on the stakes, small Vietnamese boats hidden in the mangroves of the near bank` | `cool blue dawn turning gold on the horizon` |
+| 2 Cờ Lau Dựng Đế Nghiệp (968) | **đã có** (ảnh Hoa Lư của Shan) | |
+| 3 Phá Tống Bình Chiêm (981) | `the narrow Chi Lăng pass between steep forested limestone cliffs, a dirt road winding through the valley floor, wooden palisades and lookout platforms on the ridges, piles of logs and boulders ready at the cliff edges` | `early morning, shafts of sunlight cutting through thick valley fog` |
+| 4 Chiếu Dời Đô Khai Sáng (1010) | `the broad Red River curving past the earthen walls and wooden gate towers of the old city of Đại La, a flotilla of royal boats with tall sails approaching, fields and villages on the far bank, golden clouds over the city` | `sunrise, warm gold light on the water` |
+| 5 Nam Quốc Sơn Hà (1077) | `a long earthen rampart topped with a sharpened bamboo palisade along the Như Nguyệt river, a small temple on the near bank, on the far bank a vast enemy camp with countless small campfires` | `deep blue night under a full moon, warm torchlight on the rampart` |
+| 6 Hào Khí Đông A (1288) | `the Bạch Đằng river among limestone hills, rows of wooden stakes in the water, distant enemy junks burning with rising smoke, Trần war boats waiting in a side channel, a hill with a command tent and red cloth banners` | `dramatic sunset, orange sky and smoke` |
+| 7 Hoàng Hôn Triều Trần (1390) | `a weathered stone citadel gate of the late Trần dynasty on a riverbank, moored war boats below, empty fields and a lonely road, distant war boats on a wide river` | `melancholic purple dusk, last light on the stone` |
+| 8 Bình Ngô Đại Cáo (1418–1428) | `the misty forested mountains of Lam Sơn in Thanh Hóa, a hidden rebel camp of thatched huts and wooden stockades in a jungle clearing, a stream, war elephants resting under giant trees` | `soft rain clearing, cool green light with a patch of sun` |
+| 9 Trường Lũy Trấn Nam (1630s) | `a long earthen rampart with wooden gates crossing green hills from the Trường Sơn mountains down to white sand dunes and the sea of Quảng Bình, the Nhật Lệ river mouth with sailing boats, small bronze cannons on the wall` | `bright clear morning, blue sea and warm sand` |
+| 10 Áo Vải Cờ Đào (1789) | `fields outside Thăng Long in early spring, peach blossom trees in full bloom in the foreground, a mound and burnt wooden forts with thin smoke in the distance, a quiet riverside village` | `soft pink and gold spring dawn with light mist` |
+| Slide mở đầu (cả dự án) | `a sweeping panorama of Vietnam's land from northern limestone mountains through river plains and villages to the central coast and the sea, one long river winding through it all` | `golden hour, clouds glowing gold` |
 
-- Thông số: 21:9, tạo 3072×1316 (cùng tỉ lệ tranh chung 1916×821), lưu vào `thiet-ke/anh-tao/hero-phan-NN-v1.png`. Claude xuất `webp` vào `public/brand/hero/phan-N.webp`.
-- Kiểm tra chung: không chữ; không cờ mặt trời; góc dưới trái tối, đủ chỗ cho chữ.
-- Kiểm tra lịch sử: Phần 1, 2, 4, 5, 8 **không** có hỏa khí; Phần 7 chỉ hỏa khí nhỏ (Toàn thư chép năm 1390 quân Trần dùng súng bắn chết Chế Bồng Nga); Phần 4 rồng chỉ là hình mây (truyền thuyết); Phần 10 ván phủ rơm là chi tiết trong *Hoàng Lê nhất thống chí*.
+- Thông số: 16:9, tạo 2560×1440. Lưu `thiet-ke/anh-tao/hero-phan-NN-v1.png` (slide mở đầu: `hero-chung-v2.png`). Claude xuất `webp` vào `public/brand/hero/phan-N.webp`.
+- Slider đang cắt khung 21:9 ở máy tính (giữ phần giữa) và 4:5 ở điện thoại, nên đặt chủ thể chính ở **giữa** tranh.
+- Kiểm tra chung: không chữ, không cờ có hình; góc dưới trái trống; không nhân vật cận mặt.
+- Kiểm tra lịch sử: Phần 1, 2, 4, 5, 8 **không** có hỏa khí; Phần 7 chỉ hỏa khí nhỏ (Toàn thư chép năm 1390 quân Trần dùng súng bắn chết Chế Bồng Nga); Phần 4 rồng chỉ là hình mây (truyền thuyết); thành Đại La năm 1010 là thành đất, chưa có thành gạch lớn.
