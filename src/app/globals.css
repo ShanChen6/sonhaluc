@@ -31,6 +31,12 @@
   --color-vang-khung: #c9a25a;
   --color-tren-go: #ecd9ab;
   --color-tren-go-nhat: #c2ad8b;
+  /* Dấu riêng Sơn Hà Lục trên nền gỗ: xanh ngọc của huy hiệu núi sông, giấy dó trang sách. */
+  --color-ngoc: #5fb3a3;
+  --color-ngoc-dam: #24474b;
+  --color-giay-do: #ecdcb6;
+  --color-giay-mep: #d2b47c;
+  --color-muc-ban-do: #3b2a1a;
 }
 
 /*
@@ -156,8 +162,36 @@ html:has(body > .scene-go:first-child) {
     background-clip: text;
     color: transparent;
   }
+  /* Thẻ phần: dải màu nhấn của phần (--phan) trên đầu thẻ. */
   .part-card {
-    @apply relative flex flex-col rounded-lg border border-vien-go bg-go-panel p-5 transition-colors hover:border-vang-khung;
+    @apply relative flex flex-col overflow-hidden rounded-lg border border-vien-go bg-go-panel p-5 pt-6 transition-colors hover:border-vang-khung;
+    background-image: linear-gradient(180deg, color-mix(in srgb, var(--phan) 22%, transparent), transparent 55%);
+  }
+  .part-card::before {
+    content: "";
+    @apply absolute inset-x-0 top-0 h-1;
+    background: var(--phan);
+  }
+  .kicker {
+    @apply text-sm tracking-[0.25em] text-ngoc uppercase;
+  }
+  /* Trang giấy dó đặt trên khung gỗ: phần đọc dài (như Cờ Lau dùng giấy cho nội dung đọc). */
+  .trang-giay {
+    @apply relative rounded-md text-muc-ban-do;
+    background:
+      radial-gradient(ellipse at 25% 0%, #f4e6c3 0%, transparent 60%),
+      radial-gradient(ellipse at 100% 100%, rgb(185 143 82 / 0.5) 0%, transparent 55%),
+      var(--color-giay-do);
+    box-shadow:
+      inset 0 0 0 1px var(--color-giay-mep),
+      inset 0 0 40px rgb(122 82 40 / 0.25);
+  }
+  .trang-giay .kicker {
+    @apply text-ngoc-dam;
+  }
+  .trang-giay .section-title {
+    background: none;
+    color: var(--color-son);
   }
 }
 
