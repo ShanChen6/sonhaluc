@@ -2,6 +2,10 @@ import Image from "next/image";
 import Link from "next/link";
 import { PARTS } from "@/data/chapters";
 import { PART_INDEX } from "@/data/partIndex";
+import { ButtonAnchor, ButtonLink, Seal, SkipLink } from "@/components/ui";
+
+const NAV_LINK = "inline-flex min-h-11 items-center rounded px-3 text-ink/90 transition-colors duration-150 hover:bg-gold/10 hover:text-heading focus-visible:outline-2 focus-visible:outline-focus";
+const SECTION_TITLE = "text-3xl font-bold text-heading sm:text-4xl";
 
 // Tên sử thi của từng phần theo docs/design/v10/gdd-10-phan.md (mục "Danh sách 10 phần").
 const EPIC_TITLE: Readonly<Record<number, string>> = {
@@ -51,9 +55,7 @@ const FEATURES = [
 export default function Home() {
   return (
     <div className="scene-cham min-h-dvh">
-      <a href="#noi-dung" className="skip-link">
-        Bỏ qua tới nội dung
-      </a>
+      <SkipLink />
 
       <header className="sticky top-0 z-20 border-b border-vang/20 bg-cham/90 backdrop-blur">
         <nav
@@ -75,27 +77,24 @@ export default function Home() {
           </Link>
           <ul className="ml-auto hidden items-center gap-1 text-sm md:flex">
             <li>
-              <a href="#cac-phan" className="nav-link">
+              <a href="#cac-phan" className={NAV_LINK}>
                 Mười phần
               </a>
             </li>
             <li>
-              <a href="#loi-choi" className="nav-link">
+              <a href="#loi-choi" className={NAV_LINK}>
                 Lối chơi
               </a>
             </li>
             <li>
-              <a href="#su-lieu" className="nav-link">
+              <a href="#su-lieu" className={NAV_LINK}>
                 Sử liệu
               </a>
             </li>
           </ul>
-          <Link
-            href="/game"
-            className="btn inline-flex items-center justify-center ml-auto md:ml-2"
-          >
+          <ButtonLink href="/game" className="ml-auto md:ml-2">
             Vào game
-          </Link>
+          </ButtonLink>
         </nav>
       </header>
 
@@ -127,18 +126,12 @@ export default function Home() {
               trận là một câu đố.
             </p>
             <div className="mt-8 flex flex-wrap justify-center gap-3">
-              <Link
-                href="/game"
-                className="btn inline-flex items-center justify-center px-6 text-lg"
-              >
+              <ButtonLink href="/game" size="lg">
                 Chơi ngay
-              </Link>
-              <a
-                href="#cac-phan"
-                className="btn-ghost inline-flex items-center justify-center px-6 text-lg"
-              >
+              </ButtonLink>
+              <ButtonAnchor href="#cac-phan" variant="secondary" size="lg">
                 Xem mười phần
-              </a>
+              </ButtonAnchor>
             </div>
             <p className="mt-4 text-sm text-giay-cu/75">
               Miễn phí, chơi trên trình duyệt, máy tính hay điện thoại.
@@ -170,7 +163,7 @@ export default function Home() {
           className="scroll-mt-16 border-t border-vang/20 py-16"
         >
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
-            <h2 id="cac-phan" className="section-title">
+            <h2 id="cac-phan" className={SECTION_TITLE}>
               Mười phần sử thi
             </h2>
             <p className="mt-3 max-w-2xl text-giay-cu/85">
@@ -179,7 +172,7 @@ export default function Home() {
             </p>
             <ol className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
               {parts.map((p) => (
-                <li key={p.part} className="part-card">
+                <li key={p.part} className="flex flex-col rounded-lg border border-line/25 bg-cham-nhat/40 p-5 transition-colors duration-150 hover:border-line/60">
                   <div className="flex items-baseline justify-between gap-3">
                     <span className="font-bold text-vang" aria-hidden="true">
                       {p.roman}
@@ -208,15 +201,15 @@ export default function Home() {
           className="scroll-mt-16 border-t border-vang/20 py-16"
         >
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
-            <h2 id="loi-choi" className="section-title">
+            <h2 id="loi-choi" className={SECTION_TITLE}>
               Lối chơi
             </h2>
             <div className="mt-10 grid gap-x-10 gap-y-8 md:grid-cols-2">
               {FEATURES.map((f, i) => (
                 <article key={f.title} className="flex gap-4">
-                  <span aria-hidden="true" className="seal">
+                  <Seal>
                     {i + 1}
-                  </span>
+                  </Seal>
                   <div>
                     <h3 className="text-lg font-bold text-vang-nhat">
                       {f.title}
@@ -236,7 +229,7 @@ export default function Home() {
           className="scroll-mt-16 border-t border-vang/20 py-16"
         >
           <div className="mx-auto max-w-3xl px-4 sm:px-6">
-            <h2 id="su-lieu" className="section-title">
+            <h2 id="su-lieu" className={SECTION_TITLE}>
               Viết theo sử
             </h2>
             <p className="mt-5 leading-relaxed">
@@ -259,19 +252,16 @@ export default function Home() {
           className="border-t border-vang/20 py-16 text-center"
         >
           <div className="mx-auto max-w-2xl px-4 sm:px-6">
-            <h2 id="bat-dau" className="section-title">
+            <h2 id="bat-dau" className={SECTION_TITLE}>
               Mở sách
             </h2>
             <p className="mt-4 text-giay-cu/85">
               Tiến trình được lưu ngay trên trình duyệt. Đăng nhập nếu muốn chơi
               tiếp trên máy khác.
             </p>
-            <Link
-              href="/game"
-              className="btn inline-flex items-center justify-center mt-8 px-8 text-lg"
-            >
+            <ButtonLink href="/game" size="lg" className="mt-8">
               Chơi ngay
-            </Link>
+            </ButtonLink>
           </div>
         </section>
       </main>

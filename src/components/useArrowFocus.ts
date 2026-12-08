@@ -11,7 +11,7 @@ function visible(el: HTMLElement) {
 /**
  * Màn ngoài trận (chọn chương, chuẩn bị, báo cáo…) chơi được bằng bàn phím mà không cần chuột:
  * mũi tên dời tiêu điểm sang nút trước/sau theo thứ tự trên trang, Enter/Space bấm nút (trình duyệt tự làm).
- * Mỗi lần đổi màn (`screenKey`), tiêu điểm đặt vào nút chính đầu tiên (.btn) để Enter đi tiếp ngay.
+ * Mỗi lần đổi màn (`screenKey`), tiêu điểm đặt vào nút chính đầu tiên (Button variant primary) để Enter đi tiếp ngay.
  */
 export function useArrowFocus(enabled: boolean, screenKey: string) {
   useEffect(() => {
@@ -19,7 +19,7 @@ export function useArrowFocus(enabled: boolean, screenKey: string) {
     const id = requestAnimationFrame(() => {
       const active = document.activeElement as HTMLElement | null;
       if (active && active !== document.body && document.contains(active)) return;
-      const first = [...document.querySelectorAll<HTMLElement>(`main .btn:not([disabled])`)].find(visible) ?? [...document.querySelectorAll<HTMLElement>(`main ${FOCUSABLE}`)].find(visible);
+      const first = [...document.querySelectorAll<HTMLElement>(`main [data-variant="primary"]:not([disabled])`)].find(visible) ?? [...document.querySelectorAll<HTMLElement>(`main ${FOCUSABLE}`)].find(visible);
       first?.focus();
     });
     return () => cancelAnimationFrame(id);

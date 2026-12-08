@@ -1,18 +1,75 @@
 @import "tailwindcss";
 
-/* Màu tạm theo định hướng "trang sách Sơn Hà Lục" (giấy dó, nét mực). Bảng màu chính thức Shan chốt sau. */
+/*
+ * Bảng màu gốc. Component KHÔNG dùng trực tiếp các màu này mà dùng token ngữ nghĩa bên dưới
+ * (bg-surface, text-ink, border-line…), để cùng một component chạy được trên cả hai nền.
+ * Xem docs/implementation/ui-components.md.
+ */
 @theme {
+  /* "Trang sách": giấy dó, nét mực, đỏ son (nền giấy, dùng cho bàn cờ). */
   --color-giay: #f3ead7;
   --color-muc: #1f1a14;
   --color-son: #9b2d20;
+  --color-son-nhat: #e8907d;
   --color-dam: #6b5d4b;
 
   /* Nhận diện "sách bản đồ" (logo 06/12/2026): nền chàm sẫm có lưới, chữ vàng đồng, đỏ son. */
   --color-cham: #162a31;
+  --color-cham-noi: #1d363d;
   --color-cham-nhat: #24474b;
   --color-vang: #d9a441;
   --color-vang-nhat: #f3d58a;
   --color-giay-cu: #ecdcb6;
+  --color-giay-cu-mo: #b8ab8c;
+}
+
+/*
+ * Token ngữ nghĩa. Giá trị thật đổi theo nền: mặc định là nền giấy, trong .scene-cham là nền chàm.
+ * `inline` để tiện ích Tailwind đọc biến lúc chạy (đổi nền chỉ cần đổi class bọc ngoài).
+ */
+@theme inline {
+  --color-surface: var(--ui-surface);
+  --color-raised: var(--ui-raised);
+  --color-ink: var(--ui-ink);
+  --color-muted: var(--ui-muted);
+  --color-heading: var(--ui-heading);
+  --color-line: var(--ui-line);
+  --color-accent: var(--ui-accent);
+  --color-on-accent: var(--ui-on-accent);
+  --color-accent-text: var(--ui-accent-text);
+  --color-gold: var(--ui-gold);
+  --color-focus: var(--ui-focus);
+}
+
+/* Nền giấy (mặc định). Tương phản: ink/surface 15:1, muted/surface 5.3:1, accent-text/surface 6.3:1. */
+:root,
+.scene-giay {
+  --ui-surface: var(--color-giay);
+  --ui-raised: #faf5e9;
+  --ui-ink: var(--color-muc);
+  --ui-muted: var(--color-dam);
+  --ui-heading: var(--color-son);
+  --ui-line: var(--color-dam);
+  --ui-accent: var(--color-son);
+  --ui-on-accent: var(--color-giay);
+  --ui-accent-text: var(--color-son);
+  --ui-gold: #8a6416;
+  --ui-focus: var(--color-muc);
+}
+
+/* Nền chàm. Tương phản: ink/surface 11:1, muted/surface 6.6:1, accent-text/surface 5.3:1, heading/surface 10.4:1. */
+.scene-cham {
+  --ui-surface: var(--color-cham);
+  --ui-raised: var(--color-cham-noi);
+  --ui-ink: var(--color-giay-cu);
+  --ui-muted: var(--color-giay-cu-mo);
+  --ui-heading: var(--color-vang-nhat);
+  --ui-line: var(--color-vang);
+  --ui-accent: var(--color-son);
+  --ui-on-accent: var(--color-giay-cu);
+  --ui-accent-text: var(--color-son-nhat);
+  --ui-gold: var(--color-vang);
+  --ui-focus: var(--color-vang);
 }
 
 html {
@@ -24,7 +81,7 @@ body {
   font-family: "Noto Serif", "Times New Roman", serif;
 }
 
-/* Màn mang nhận diện mới (trang đầu, màn tiêu đề): nền chàm có lưới bản đồ. */
+/* Màn mang nhận diện mới: nền chàm có lưới bản đồ. */
 .scene-cham {
   background-color: var(--color-cham);
   background-image:
@@ -35,49 +92,23 @@ body {
     100% 100%,
     48px 48px,
     48px 48px;
-  color: var(--color-giay-cu);
+  color: var(--ui-ink);
 }
 
-@layer components {
-  .btn {
-    @apply min-h-11 rounded bg-son px-4 py-2 font-semibold text-giay transition-colors hover:bg-son/85 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-muc disabled:cursor-not-allowed disabled:opacity-50;
-  }
-  .btn-ghost {
-    @apply min-h-11 rounded border border-dam/50 px-4 py-2 transition-colors hover:bg-dam/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-muc;
-  }
-  .scene-cham .btn-ghost {
-    @apply border-vang/60 text-vang-nhat hover:bg-vang/10 focus-visible:outline-vang;
-  }
-  .scene-cham .btn {
-    @apply border border-vang/70 focus-visible:outline-vang;
-  }
-  .zoom-btn {
-    @apply flex size-11 items-center justify-center rounded border border-dam/50 bg-giay/90 text-xl leading-none shadow-sm hover:bg-dam/10 focus-visible:outline-2 focus-visible:outline-muc;
-  }
+.scene-giay {
+  background-color: var(--ui-surface);
+  color: var(--ui-ink);
 }
 
-/* Trang landing. */
-@layer components {
-  .skip-link {
-    @apply sr-only rounded bg-son px-4 py-2 font-semibold text-giay focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50;
-  }
-  .nav-link {
-    @apply inline-flex min-h-11 items-center rounded px-3 text-giay-cu/90 transition-colors hover:bg-vang/10 hover:text-vang-nhat focus-visible:outline-2 focus-visible:outline-vang;
-  }
-  .section-title {
-    @apply text-3xl font-bold text-vang-nhat sm:text-4xl;
-  }
-  .part-card {
-    @apply flex flex-col rounded-lg border border-vang/25 bg-cham-nhat/40 p-5 transition-colors hover:border-vang/60;
-  }
-  .seal {
-    @apply flex size-11 shrink-0 items-center justify-center rounded border-2 border-son bg-son/15 text-lg font-bold text-vang-nhat;
-  }
+/* Kéo quá đầu/cuối trang không lộ nền giấy sau màn chàm. */
+html:has(body .scene-cham:first-child) {
+  background: var(--color-cham);
 }
 
 html:has(.scene-cham) {
   scroll-behavior: smooth;
 }
+
 @media (prefers-reduced-motion: reduce) {
   html:has(.scene-cham) {
     scroll-behavior: auto;

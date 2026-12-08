@@ -1,6 +1,6 @@
 # UI/UX & luồng màn hình
 
-> Trạng thái: **bản nháp** (05/12/2026). Tài liệu này chỉ quy định **luồng và cách tương tác**. Hình thức (màu, font, khung) để sau theo [định hướng đồ họa](../design/art-direction.md). M1–M4 dùng giao diện tạm.
+> Trạng thái: **bản nháp** (05/12/2026). Tài liệu này chỉ quy định **luồng và cách tương tác**. Hình thức (màu, font, khung) theo [định hướng đồ họa](../design/art-direction.md); component dùng chung và token màu ở [ui-components.md](ui-components.md) (08/12/2026).
 
 Bố cục responsive theo cỡ màn hình và lớp `InputAdapter` đã mô tả ở [architecture.md](architecture.md#responsive--điều-khiển). Tài liệu này mô tả từng màn và luồng đi giữa chúng.
 

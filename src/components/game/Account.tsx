@@ -17,6 +17,7 @@ import {
   type Provider,
 } from "@/lib/cloud";
 import type { SaveData } from "@/lib/save";
+import { Actions, Button, ButtonAnchor, Dialog, Screen, ScreenHeader, Tabs, TextField } from "@/components/ui";
 
 export const useCloud = (): CloudState => useSyncExternalStore(subscribeCloud, getCloudState, getCloudState);
 
@@ -37,11 +38,11 @@ export function AccountBadge({ onOpen }: { onOpen: () => void }) {
   const cloud = useCloud();
   if (cloud.status === "off" || cloud.status === "loading") return null;
   return (
-    <div className="space-y-2 text-sm text-giay-cu/80" data-testid="account-badge">
+    <div className="space-y-2 text-sm text-muted" data-testid="account-badge">
       <p>{cloud.account ? `${cloud.account.name} · ${STATUS_TEXT[cloud.status]}` : STATUS_TEXT.guest}</p>
-      <button className="btn-ghost w-64" onClick={onOpen} data-testid="open-account">
+      <Button variant="secondary" className="w-64" onClick={onOpen} data-testid="open-account">
         {cloud.account ? "Tài khoản" : "Đăng nhập để lưu lên máy chủ"}
-      </button>
+      </Button>
     </div>
   );
 }
@@ -57,8 +58,6 @@ const ERROR_TEXT: Record<AuthError, string> = {
   network: "Không tới được máy chủ. Hãy thử lại.",
 };
 
-const inputClass = "rounded border border-dam/50 bg-white/60 px-3 py-2 text-lg";
-
 function PasswordForm({ mode, onDone }: { mode: "login" | "register"; onDone: () => void }) {
   const [username, setUsername] = useState("");
   const [password, setPassword] = useState("");
@@ -68,7 +67,7 @@ function PasswordForm({ mode, onDone }: { mode: "login" | "register"; onDone: ()
   const register = mode === "register";
   return (
     <form
-      className="flex flex-col gap-2"
+      className="flex flex-col gap-3"
       data-testid={`${mode}-form`}
       onSubmit={async (e) => {
         e.preventDefault();
@@ -79,35 +78,26 @@ function PasswordForm({ mode, onDone }: { mode: "login" | "register"; onDone: ()
         else onDone();
       }}
     >
-      <label className="flex flex-col gap-1">
-        <span className="font-semibold">Tên đăng nhập</span>
-        <input className={inputClass} name="username" autoComplete="username" value={username} maxLength={20} onChange={(e) => setUsername(e.target.value)} required />
-      </label>
-      <label className="flex flex-col gap-1">
-        <span className="font-semibold">Mật khẩu</span>
-        <input
-          className={inputClass}
-          type="password"
-          name="password"
-          autoComplete={register ? "new-password" : "current-password"}
-          value={password}
-          maxLength={128}
-          onChange={(e) => setPassword(e.target.value)}
-          required
-        />
-      </label>
+      <TextField label="Tên đăng nhập" name="username" autoComplete="username" value={username} maxLength={20} onChange={(e) => setUsername(e.target.value)} required />
+      <TextField
+        label="Mật khẩu"
+        type="password"
+        name="password"
+        autoComplete={register ? "new-password" : "current-password"}
+        value={password}
+        maxLength={128}
+        onChange={(e) => setPassword(e.target.value)}
+        required
+      />
       {register && (
-        <label className="flex flex-col gap-1">
-          <span className="font-semibold">Nhập lại mật khẩu</span>
-          <input className={inputClass} type="password" name="confirm" autoComplete="new-password" value={confirm} maxLength={128} onChange={(e) => setConfirm(e.target.value)} required />
-        </label>
+        <TextField label="Nhập lại mật khẩu" type="password" name="confirm" autoComplete="new-password" value={confirm} maxLength={128} onChange={(e) => setConfirm(e.target.value)} required />
       )}
-      <p className={error ? "text-sm text-son" : "text-sm text-dam"} role={error ? "alert" : undefined}>
-        {error ? ERROR_TEXT[error] : register ? "Chưa có cách lấy lại mật khẩu: hãy nhớ kỹ, hoặc liên kết thêm Google/GitHub." : " "}
+      <p className={error ? "text-sm text-accent-text" : "text-sm text-muted"} role={error ? "alert" : undefined}>
+        {error ? ERROR_TEXT[error] : register ? "Chưa có cách lấy lại mật khẩu: hãy nhớ kỹ, hoặc liên kết thêm Google/GitHub." : " "}
       </p>
-      <button type="submit" className="btn self-start" disabled={busy}>
+      <Button type="submit" className="self-start" disabled={busy}>
         {register ? "Tạo tài khoản" : "Đăng nhập"}
-      </button>
+      </Button>
     </form>
   );
 }
@@ -119,9 +109,9 @@ function ProviderButtons({ providers, linked }: { providers: readonly Provider[]
     <div className="flex flex-wrap gap-2">
       {left.map((p) => (
         // Chuyển hẳn trang sang nhà cung cấp; quay về /game?login=ok.
-        <a key={p} className="btn-ghost" href={`/api/auth/${p}`}>
+        <ButtonAnchor key={p} variant="secondary" href={`/api/auth/${p}`}>
           {linked.length ? `Liên kết ${PROVIDER_NAME[p]}` : `Đăng nhập bằng ${PROVIDER_NAME[p]}`}
-        </a>
+        </ButtonAnchor>
       ))}
     </div>
   );
@@ -133,15 +123,15 @@ export function AccountScreen({ onBack }: { onBack: () => void }) {
   const [mode, setMode] = useState<"login" | "register">("login");
   const a = cloud.account;
   return (
-    <main className="mx-auto flex min-h-dvh max-w-xl flex-col justify-center gap-6 px-6 py-12" data-testid="account-screen">
-      <h1 className="text-3xl font-bold text-son">Tài khoản</h1>
+    <Screen width="narrow" centered data-testid="account-screen">
+      <ScreenHeader title="Tài khoản" />
       {a ? (
         <>
           <div className="space-y-1">
             <p className="text-lg font-semibold" data-testid="account-name">
               {a.name}
             </p>
-            <p className="text-sm text-dam">
+            <p className="text-sm text-muted">
               Đăng nhập bằng: {[...a.providers.map((p) => PROVIDER_NAME[p]), ...(a.username ? [`tên đăng nhập ${a.username}`] : [])].join(", ")}
             </p>
             <p data-testid="cloud-status">{STATUS_TEXT[cloud.status]}</p>
@@ -149,21 +139,19 @@ export function AccountScreen({ onBack }: { onBack: () => void }) {
           <ProviderButtons providers={cloud.providers} linked={a.providers} />
           {!a.username && (
             <details className="space-y-2">
-              <summary className="cursor-pointer font-semibold">Thêm tên đăng nhập + mật khẩu</summary>
+              <summary className="min-h-11 cursor-pointer py-2 font-semibold">Thêm tên đăng nhập + mật khẩu</summary>
               <PasswordForm mode="register" onDone={() => undefined} />
             </details>
           )}
-          <div className="flex flex-wrap gap-2">
-            <button className="btn" onClick={() => void syncNow()}>
-              Đồng bộ ngay
-            </button>
-            <button className="btn-ghost" onClick={() => void logout()} data-testid="logout">
+          <Actions>
+            <Button onClick={() => void syncNow()}>Đồng bộ ngay</Button>
+            <Button variant="secondary" onClick={() => void logout()} data-testid="logout">
               Đăng xuất
-            </button>
-            <button className="btn-ghost" onClick={onBack}>
+            </Button>
+            <Button variant="secondary" onClick={onBack}>
               Quay lại
-            </button>
-          </div>
+            </Button>
+          </Actions>
         </>
       ) : (
         <>
@@ -171,20 +159,23 @@ export function AccountScreen({ onBack }: { onBack: () => void }) {
             Đăng nhập để lưu tiến trình lên máy chủ và chơi tiếp trên máy khác. Lần đầu đăng nhập, bản đang chơi trên máy này được gắn vào tài khoản.
           </p>
           <ProviderButtons providers={cloud.providers} linked={[]} />
-          <div className="flex gap-2" role="tablist">
-            {(["login", "register"] as const).map((m) => (
-              <button key={m} role="tab" aria-selected={mode === m} className={mode === m ? "btn" : "btn-ghost"} onClick={() => setMode(m)} data-testid={`tab-${m}`}>
-                {m === "login" ? "Đăng nhập" : "Tạo tài khoản"}
-              </button>
-            ))}
-          </div>
-          <PasswordForm key={mode} mode={mode} onDone={onBack} />
-          <button className="btn-ghost self-start" onClick={onBack}>
+          <Tabs
+            label="Cách vào tài khoản"
+            value={mode}
+            onChange={setMode}
+            tabs={[
+              { value: "login", label: "Đăng nhập", testId: "tab-login" },
+              { value: "register", label: "Tạo tài khoản", testId: "tab-register" },
+            ]}
+          >
+            <PasswordForm key={mode} mode={mode} onDone={onBack} />
+          </Tabs>
+          <Button variant="secondary" className="self-start" onClick={onBack}>
             Quay lại
-          </button>
+          </Button>
         </>
       )}
-    </main>
+    </Screen>
   );
 }
 
@@ -196,27 +187,32 @@ function summary(s: SaveData): string {
 /** Hộp hỏi khi hai bên cùng đổi (chơi trên hai máy, hoặc lần đầu đăng nhập vào tài khoản đã có bản lưu). */
 export function ConflictDialog() {
   const { conflict } = useCloud();
-  if (!conflict) return null;
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4" role="dialog" aria-modal="true" aria-labelledby="conflict-title" data-testid="conflict">
-      <div className="max-w-md space-y-4 rounded-lg bg-giay p-6 text-muc shadow-xl">
-        <h2 id="conflict-title" className="text-xl font-bold text-son">
-          Giữ bản lưu nào?
-        </h2>
-        <p>Bản trên máy này và bản trên tài khoản khác nhau. Bản không giữ sẽ bị thay.</p>
-        <ul className="list-disc space-y-1 pl-5 text-sm">
-          <li>Trên máy này: {summary(conflict.local)}</li>
-          <li>Trên tài khoản: {summary(conflict.server)}</li>
-        </ul>
-        <div className="flex flex-wrap gap-2">
-          <button className="btn" onClick={() => void resolveConflict("local")} data-testid="keep-local" autoFocus>
+    <Dialog
+      open={!!conflict}
+      dismissible={false}
+      title="Giữ bản lưu nào?"
+      data-testid="conflict"
+      actions={
+        <>
+          <Button onClick={() => void resolveConflict("local")} data-testid="keep-local" autoFocus>
             Giữ bản trên máy này
-          </button>
-          <button className="btn-ghost" onClick={() => void resolveConflict("server")} data-testid="keep-server">
+          </Button>
+          <Button variant="secondary" onClick={() => void resolveConflict("server")} data-testid="keep-server">
             Dùng bản trên tài khoản
-          </button>
-        </div>
-      </div>
-    </div>
+          </Button>
+        </>
+      }
+    >
+      {conflict && (
+        <>
+          <p>Bản trên máy này và bản trên tài khoản khác nhau. Bản không giữ sẽ bị thay.</p>
+          <ul className="list-disc space-y-1 pl-5 text-sm">
+            <li>Trên máy này: {summary(conflict.local)}</li>
+            <li>Trên tài khoản: {summary(conflict.server)}</li>
+          </ul>
+        </>
+      )}
+    </Dialog>
   );
 }
