@@ -7,6 +7,7 @@ export { cn } from "./cn";
 export { Dialog } from "./Dialog";
 export { ActionSelect, SelectField, TextField, type Option } from "./Field";
 export { Actions, LoadingScreen, Screen, ScreenHeader, type Scene, type ScreenWidth } from "./Screen";
+export { Divider, HangingScroll, ScrollSeal } from "./Scroll";
 export { Section } from "./Section";
 export { Seal } from "./Seal";
 export { SkipLink } from "./SkipLink";

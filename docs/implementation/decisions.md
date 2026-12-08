@@ -6,6 +6,7 @@ Ngày theo giờ Việt Nam (UTC+7).
 
 | Ngày | Quyết định | Chi tiết |
 | :--- | :--- | :--- |
+| 08/12/2026 | **Trang đăng nhập, đăng ký riêng theo phong cách Cờ Lau** (`/dang-nhap`, `/dang-ky`): thư cuộn giấy dó treo trên nền gỗ, ấn son "Sơn Hà"; màn đầu trong game dẫn khách sang trang này | [accounts.md](accounts.md) mục 4 |
 | 08/12/2026 | **Chỉnh số liệu theo bot và bật lại thua do hết lượt** (Shan chọn): nới giới hạn lượt 33 chương, chương có `enemyScale` (−1 công địch) ở 20 chương chủ tướng hay gục; mọi số vẫn là số tạm | [balance-report.md](balance-report.md) |
 | 08/12/2026 | **Độ khó đổi chỉ số quân địch**: Dễ địch ít máu, sức yếu hơn; Khó địch nhiều máu, sức mạnh hơn (số tạm, chỉnh theo mô phỏng); số lượng quân không đổi; trọng số AI vẫn khác theo độ khó | [ai-spec.md](ai-spec.md) mục 3 |
 | 08/12/2026 | **Làm tài khoản và lưu tiến trình lên máy chủ ngay** (đóng câu hỏi mở số 2): đăng nhập Google/GitHub hoặc tên + mật khẩu; bản lưu và trận dở được đẩy lên tài khoản, lần đầu đăng nhập thì gắn bản đang chơi trên máy | [accounts.md](accounts.md) |

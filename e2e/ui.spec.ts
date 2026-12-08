@@ -7,7 +7,8 @@ test("trang mẫu bộ giao diện: đổi nền, tab bằng phím, hộp thoạ
   await expect(page.getByRole("heading", { level: 1, name: "Bộ giao diện Sơn Hà Lục" })).toBeVisible();
 
   await page.getByTestId("toggle-scene").click();
-  await expect(page.locator(".scene-giay")).toHaveCount(1);
+  // Thư cuộn mẫu luôn có một tờ giấy (.scene-giay) bên trong; đổi nền thì khung màn cũng thành giấy.
+  await expect(page.locator("body > .scene-giay")).toHaveCount(1);
 
   const tabs = page.getByRole("tablist", { name: "Ví dụ tab" });
   await tabs.getByRole("tab", { name: "Đăng nhập" }).focus();

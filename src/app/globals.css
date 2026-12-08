@@ -169,3 +169,189 @@ html:has(.scene-go) {
     scroll-behavior: auto;
   }
 }
+
+/* Thư cuộn treo (HangingScroll, src/components/ui/Scroll.tsx): màn đăng nhập, đăng ký. Theo chất thư cuộn của Cờ Lau:
+   đinh đồng, dây son, hai trục gỗ núm đồng, tờ giấy dó có xơ và mép ố, tua son. */
+@layer components {
+  .thu-cuon {
+    position: relative;
+    width: 100%;
+    max-width: 31rem;
+    margin-inline: auto;
+    padding: 0 1.25rem;
+    filter: drop-shadow(0 18px 14px rgb(0 0 0 / 0.55));
+  }
+  .thu-cuon__dinh {
+    position: relative;
+    z-index: 2;
+    display: block;
+    width: 1.1rem;
+    height: 1.1rem;
+    margin: 0 auto -0.55rem;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #fff4d6 0%, var(--color-vang-khung) 30%, var(--color-vien-dong) 70%, var(--color-go-lo) 100%);
+    box-shadow: 0 3px 5px rgb(0 0 0 / 0.6);
+  }
+  .thu-cuon__day {
+    display: block;
+    width: 100%;
+    height: 2.6rem;
+    margin-bottom: -0.55rem;
+    overflow: visible;
+  }
+  .thu-cuon__day path {
+    fill: none;
+    stroke: #8f241d;
+    stroke-width: 4;
+    stroke-linecap: round;
+    vector-effect: non-scaling-stroke;
+  }
+  .thu-cuon__truc {
+    position: relative;
+    z-index: 1;
+    height: 1.3rem;
+    border-radius: 0.65rem;
+    background:
+      linear-gradient(180deg, rgb(70 40 14 / 0.55) 0%, rgb(255 236 190 / 0.12) 45%, rgb(60 34 12 / 0.55) 100%),
+      #cdb88f;
+    box-shadow:
+      inset 0 0 0 1px rgb(70 42 16 / 0.45),
+      0 2px 4px rgb(0 0 0 / 0.45);
+  }
+  /* Trục gỗ nhô ra hai đầu, núm đồng tiện tròn. */
+  .thu-cuon__truc::before {
+    content: "";
+    position: absolute;
+    inset: 0.4rem -1rem;
+    z-index: -1;
+    border-radius: 0.3rem;
+    background: linear-gradient(180deg, var(--color-vien-dong), var(--color-go-nhat) 55%, var(--color-go-lo));
+  }
+  .thu-cuon__num {
+    position: absolute;
+    top: -0.2rem;
+    width: 1.6rem;
+    height: 1.6rem;
+    border-radius: 50%;
+    background: radial-gradient(circle at 36% 32%, var(--color-vang-nhat) 0%, var(--color-vien-dong) 50%, var(--color-go-lo) 100%);
+    box-shadow:
+      0 3px 4px rgb(0 0 0 / 0.5),
+      inset 0 -2px 3px rgb(0 0 0 / 0.3);
+  }
+  .thu-cuon__num--trai {
+    left: -1.55rem;
+  }
+  .thu-cuon__num--phai {
+    right: -1.55rem;
+  }
+  .thu-cuon__to {
+    position: relative;
+    margin: -0.35rem 0.75rem;
+    padding: 1.75rem 1.75rem 1.5rem;
+    color: var(--ui-ink);
+    background:
+      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='900' height='300'><filter id='x' x='0' y='0' width='100%' height='100%'><feTurbulence type='fractalNoise' baseFrequency='.012 .6' numOctaves='3' seed='7' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .42  0 0 0 0 .28  0 0 0 0 .11  0 0 0 1.6 -.75'/></filter><rect width='100%' height='100%' filter='url(%23x)'/></svg>"),
+      radial-gradient(circle at 6% 92%, rgb(125 72 26 / 0.3) 0%, transparent 22%),
+      radial-gradient(circle at 96% 6%, rgb(125 72 26 / 0.24) 0%, transparent 18%),
+      radial-gradient(ellipse at 50% 45%, transparent 55%, rgb(112 64 22 / 0.35) 100%),
+      linear-gradient(180deg, #f6eedb 0%, var(--color-giay) 55%, #e6d6b2 100%);
+    box-shadow:
+      inset 0 0 28px rgb(110 70 28 / 0.45),
+      inset 0 14px 14px -10px rgb(60 36 14 / 0.5),
+      inset 0 -14px 14px -10px rgb(60 36 14 / 0.5);
+  }
+  .thu-cuon__dau {
+    position: relative;
+    padding-right: 4rem;
+  }
+  .thu-cuon__tieu-de {
+    padding-bottom: 0.35rem;
+    border-bottom: 3px double rgb(31 26 20 / 0.4);
+    font-size: 1.75rem;
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: 0.02em;
+    color: var(--color-muc);
+  }
+  .thu-cuon__de {
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+    font-style: italic;
+    line-height: 1.45;
+    color: var(--color-dam);
+  }
+  .thu-cuon__an {
+    position: absolute;
+    top: -0.5rem;
+    right: -0.4rem;
+    width: 3.4rem;
+    height: 3.4rem;
+    color: var(--color-son);
+    opacity: 0.9;
+    mix-blend-mode: multiply;
+    transform: rotate(-7deg);
+  }
+  /* Nút phụ trên giấy: viền mực, nền giấy sáng (nút gỗ sẫm trên giấy trông như vá). */
+  .scene-go .thu-cuon__to [data-variant="secondary"] {
+    border-color: rgb(31 26 20 / 0.45);
+    background-color: rgb(250 245 233 / 0.55);
+    color: var(--color-muc);
+  }
+  .scene-go .thu-cuon__to [data-variant="secondary"]:not(:disabled):hover {
+    border-color: var(--color-muc);
+    background-color: rgb(250 245 233 / 0.9);
+  }
+  .thu-cuon__tua {
+    position: relative;
+    height: 2.2rem;
+  }
+  .thu-cuon__tua span {
+    position: absolute;
+    top: -0.15rem;
+    width: 0.8rem;
+    height: 1.9rem;
+    transform-origin: top center;
+    background:
+      radial-gradient(circle at 50% 0.35rem, #c4473a 0 0.3rem, transparent 0.32rem),
+      repeating-linear-gradient(90deg, #c4473a 0 2px, #8f241d 2px 3px, transparent 3px 4px) bottom / 100% 1.25rem no-repeat;
+  }
+  .thu-cuon__tua span:first-child {
+    left: -0.35rem;
+  }
+  .thu-cuon__tua span:last-child {
+    right: -0.35rem;
+  }
+  .thu-cuon:hover .thu-cuon__tua span,
+  .thu-cuon:focus-within .thu-cuon__tua span {
+    animation: tua-dung-dua 2.4s ease-in-out infinite;
+  }
+  .thu-cuon:hover .thu-cuon__tua span:last-child,
+  .thu-cuon:focus-within .thu-cuon__tua span:last-child {
+    animation-delay: -1.2s;
+  }
+  @media (max-width: 30rem) {
+    .thu-cuon {
+      padding-inline: 1rem;
+    }
+    .thu-cuon__to {
+      margin-inline: 0.5rem;
+      padding: 1.4rem 1rem 1.25rem;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .thu-cuon:hover .thu-cuon__tua span,
+    .thu-cuon:focus-within .thu-cuon__tua span {
+      animation: none;
+    }
+  }
+}
+
+@keyframes tua-dung-dua {
+  0%,
+  100% {
+    transform: rotate(-4deg);
+  }
+  50% {
+    transform: rotate(4deg);
+  }
+}

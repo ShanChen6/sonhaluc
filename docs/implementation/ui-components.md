@@ -34,6 +34,8 @@
 | `ActionSelect` | Ô chọn dùng như menu ("Đổi vũ khí…") | Chọn xong tự về placeholder |
 | `Tabs` | Thanh tab WAI-ARIA | Mũi tên trái/phải, Home/End |
 | `Dialog` | Hộp thoại modal trên `<dialog>` gốc | Giữ tiêu điểm, Esc đóng; `dismissible={false}` bắt buộc chọn |
+| `HangingScroll` | Thư cuộn giấy dó treo trên nền gỗ: tiêu đề gạch đôi, câu đề nghiêng, ấn son "Sơn Hà" (`ScrollSeal`). Trang đăng nhập, đăng ký | Trong tờ giấy là token nền giấy; nút phụ đổi sang nền giấy |
+| `Divider` | Gạch ngang có chữ giữa ("hoặc") | |
 | `SkipLink` | "Bỏ qua tới nội dung" | |
 
 ## Quy ước khi thêm màn mới

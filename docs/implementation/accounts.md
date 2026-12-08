@@ -36,17 +36,23 @@ Làm theo [decisions.md](decisions.md) (05/12/2026: tài khoản riêng, databas
 
 - Đăng xuất giữ bản lưu trên máy để chơi tiếp như khách, và quên dấu khớp: đăng nhập lại mà bản trên máy đã khác thì hỏi.
 
-## 4. API
+## 4. Trang đăng nhập, đăng ký
+
+- `/dang-nhap` và `/dang-ky` (Shan 08/12/2026, "theo phong cách Cờ Lau"): thư cuộn giấy dó treo giữa nền gỗ (`HangingScroll`), dòng đăng nhập Google/GitHub, form tên đăng nhập + mật khẩu, lối sang trang kia; trang đăng nhập có thêm lối "Chơi không cần tài khoản". Xong thì về `/game`. Code: `src/components/auth/`.
+- Tài khoản tắt (không có `DATABASE_URL`): hai trang báo "máy chủ chưa mở tài khoản" và chỉ có nút vào chơi. Đã đăng nhập: báo tên và nút vào chơi.
+- Màn đầu trong game: khách thấy nút "Đăng nhập để lưu lên máy chủ" dẫn tới `/dang-nhap`; đã đăng nhập thì nút "Tài khoản" mở màn tài khoản trong game (liên kết thêm, đồng bộ, đăng xuất).
+
+## 5. API
 
 | Route | Việc |
 |---|---|
 | `GET /api/auth/me` | `{enabled, providers, account}` |
-| `GET /api/auth/google`, `/github` | sang nhà cung cấp; quay về `…/callback` rồi `/game?login=ok\|error` |
+| `GET /api/auth/google`, `/github` | sang nhà cung cấp; quay về `…/callback` rồi `/game?login=ok`, lỗi hoặc hủy thì `/dang-nhap?loi=oauth` |
 | `POST /api/auth/password/register`, `/login` | JSON `{username, password, confirm?}` |
 | `POST /api/auth/logout` | xóa cookie phiên |
 | `GET /api/save?slot=` / `PUT /api/save` | xem mục 2 |
 
-## 5. Biến môi trường (Vercel)
+## 6. Biến môi trường (Vercel)
 
 | Biến | Ghi chú |
 |---|---|

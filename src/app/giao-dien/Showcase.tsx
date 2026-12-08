@@ -11,6 +11,8 @@ import {
   Card,
   ChoiceCard,
   Dialog,
+  Divider,
+  HangingScroll,
   IconButton,
   Screen,
   ScreenHeader,
@@ -111,6 +113,19 @@ export default function Showcase() {
               <ChoiceCard title="Ch.12: Hoa Lư" status={<span className="text-sm text-muted">Thắng chương trước để mở</span>} disabled />
             </li>
           </ul>
+        </Section>
+
+        <Section title="Thư cuộn treo (trang đăng nhập)">
+          <HangingScroll titleAs="h3" title="Tiêu đề" subtitle="Một câu đề nghiêng như lời đề thư.">
+            <div className="mt-5 flex flex-col gap-3">
+              <TextField label="Tên đăng nhập" />
+              <Button block>Nút chính</Button>
+              <Divider>hoặc</Divider>
+              <Button variant="secondary" block>
+                Nút phụ trên giấy
+              </Button>
+            </div>
+          </HangingScroll>
         </Section>
 
         <Section title="Ô nhập và ô chọn">
