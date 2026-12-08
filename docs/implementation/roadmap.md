@@ -95,7 +95,7 @@ Chọn hai chương đối lập để kiểm chứng hệ thống:
 
 - [x] Tài khoản riêng của Sơn Hà Lục (OAuth Google/GitHub, tên đăng nhập + mật khẩu, phiên bằng cookie đã ký), dựa theo cách làm của Cờ Lau, database Neon riêng. Khách không cần cookie vì chơi bằng bản trên máy. Xem [accounts.md](accounts.md).
 - [x] Lưu bản lưu lên server (slot `campaign` và trận dở `suspend`, ghi kèm revision); gắn bản lưu trên máy vào tài khoản khi đăng nhập lần đầu; hai bên khác nhau thì hỏi giữ bản nào.
-- [ ] Bật trên Vercel: tạo database Neon, đặt `DATABASE_URL`, `SESSION_SECRET` và (tùy chọn) client OAuth (accounts.md mục 5).
+- [x] Bật trên Vercel: tạo database Neon, đặt `DATABASE_URL`, `SESSION_SECRET` và client OAuth GitHub (Shan làm 08/12/2026, đã gộp vào `main`).
 - [ ] Ghi chú cho giai đoạn sau: chuyển sang tài khoản chung ShanVerse khi có.
 
 ## M5 — Phần II đến VII
@@ -127,5 +127,5 @@ GDD và kịch bản Support đã tách xong Phần VI và VII, xem [content-pip
 - [ ] Chốt hằng số cân bằng (thay toàn bộ giá trị tạm trong [combat-spec.md](combat-spec.md)), các mức độ khó.
 - [ ] Âm thanh, nhạc, hiệu ứng, minh họa nhân vật.
 - [ ] Kiểm tra độ chính xác lịch sử & ghi chú nguồn.
-- [ ] Tối ưu hiệu năng trên điện thoại tầm trung (tải lần đầu, FPS, pin).
+- [ ] Tối ưu hiệu năng trên điện thoại tầm trung (tải lần đầu, FPS, pin). *08/12/2026: nội dung chương, cốt truyện, Support, thư viện tách thành 10 gói theo phần (`src/data/parts/`, `loadPart`), chỉ tải phần đang chơi: JS tải khi mở /game giảm từ ~560 KB còn ~306 KB (gzip), không còn parse 119 chương lúc mở. Còn lại: đo FPS, pin trên máy thật.*
 - [ ] Bản địa hóa (tiếng Việt là ngôn ngữ gốc).

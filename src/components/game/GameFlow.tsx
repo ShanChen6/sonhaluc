@@ -4,7 +4,7 @@
 // chọn chương → hội thoại trước trận → chuẩn bị trận → trận → tổng kết → hội thoại sau trận.
 
 import Link from "next/link";
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from "react";
 import BattleScreen, { type BattleResult } from "@/components/battle/BattleScreen";
 import { DifficultySelect, Library, Prep, Report, type RosterRow, type SlotRow } from "@/components/game/Camp";
 import { DIFFICULTY_LABEL } from "@/components/labels";
@@ -27,7 +27,7 @@ import {
 import { PROMOTION_ITEMS, promotedStats, promotionTargets } from "@/core/progress/classes";
 import { replay, type BattleState } from "@/core/turn/battle";
 import type { Difficulty } from "@/core/types";
-import { benchFor, canStandAt, chapterLabel, chaptersOf, chapterUnlocked, CHAPTERS, classById, classIdOf, partInfo, PARTS, partSealed, partUnlocked, sealsBesides, fixedWeaponIds, isKeyDef, LIBRARY, loadChapter, openSlots, placementUnitId, rewardsFor, sceneById, sceneIds, supportPair, SUPPORTS, unitDef } from "@/data/chapters";
+import { benchFor, canStandAt, chapterLabel, chaptersOf, chapterIdsOf, chapterUnlocked, classById, getContentVersion, loadAllParts, loadedChapters, loadPart, libraryPages, partLoaded, subscribeContent, classIdOf, partInfo, PARTS, partSealed, partUnlocked, sealsBesides, fixedWeaponIds, isKeyDef, loadChapter, openSlots, placementUnitId, rewardsFor, sceneById, sceneIds, supportPair, supportsOf, unitDef } from "@/data/chapters";
 import { goodsName, item, RULESET, shopFor, STOCK, weapon } from "@/data/rules";
 import { buy, equipFromBag, sell, toBag, toConvoy } from "@/core/progress/shop";
 import { parseTrainingId, recordTraining, TRAINING_TIERS, tierName, trainingDef, trainingId, trainingReward, trainingStage } from "@/data/training";
@@ -60,7 +60,7 @@ type Screen =
 
 /** Chương theo id; trận thao luyện trả về bản dựng sơ bộ (tên, phần), bản đầy đủ dựng theo tiến trình ở màn chuẩn bị và lúc vào trận. */
 const chapter = (id: string) => {
-  const c = CHAPTERS.find((x) => x.id === id);
+  const c = loadedChapters().find((x) => x.id === id);
   if (c) return c;
   const t = parseTrainingId(id)!;
   return trainingDef(t.part, t.tier, emptyProgress(), {});
@@ -68,7 +68,7 @@ const chapter = (id: string) => {
 /** Trận đang dở của phần này (chỉ có một ô); chương không còn thì bỏ. */
 const suspendedFor = (part: number): Suspended | null => {
   const s = loadSuspended();
-  return s && s.part === part && (CHAPTERS.some((c) => c.id === s.chapterId) || parseTrainingId(s.chapterId)) ? s : null;
+  return s && s.part === part && (chapterIdsOf(part).includes(s.chapterId) || parseTrainingId(s.chapterId)) ? s : null;
 };
 const newLootSeed = () => Math.floor(Math.random() * 0x7fffffff);
 /** Bản đầy đủ của trận thao luyện theo bản lưu (chương thường: undefined). */
@@ -100,6 +100,8 @@ export default function GameFlow() {
     // Vừa đăng nhập Google/GitHub xong (/game?login=ok|error): bỏ dấu trên đường dẫn.
     if (new URLSearchParams(window.location.search).has("login")) window.history.replaceState(null, "", "/game");
     void startCloud();
+    // Nạp sẵn nội dung phần sẽ "Tiếp tục" trong lúc người chơi còn ở màn đầu.
+    void loadPart(latestPart(loadSave()));
   }, []);
 
   // Bản lưu trên máy vừa được thay bằng bản từ tài khoản: đọc lại.
@@ -133,7 +135,17 @@ export default function GameFlow() {
   // Ngoài trận: mũi tên dời tiêu điểm giữa các nút, Enter bấm (trận có điều khiển bàn phím riêng).
   useArrowFocus(screen.k !== "battle" && screen.k !== "loading", JSON.stringify(screen).slice(0, 200));
 
-  const available = (n: number) => (save ? availableConversations(RULESET.rules, SUPPORTS[part] ?? [], campaignOf(save, part), n) : []);
+  const available = (n: number) => (save ? availableConversations(RULESET.rules, supportsOf(part), campaignOf(save, part), n) : []);
+
+  // Nội dung chương, cốt truyện, Support nạp theo phần: màn nào cần thì chờ phần đang chơi (thư viện: mọi phần).
+  useSyncExternalStore(subscribeContent, getContentVersion, getContentVersion);
+  const needsPart = !["loading", "title", "account", "name"].includes(screen.k);
+  const wantAll = screen.k === "library";
+  useEffect(() => {
+    if (needsPart) void (wantAll ? loadAllParts() : loadPart(part));
+  }, [needsPart, wantAll, part]);
+  const ready = !needsPart || (wantAll ? PARTS.every((p) => partLoaded(p.part)) : partLoaded(part));
+  if (!ready) return <main className="flex min-h-dvh items-center justify-center text-dam">Đang mở sách…</main>;
 
   switch (screen.k) {
     case "loading":
@@ -195,7 +207,7 @@ export default function GameFlow() {
         />
       );
     case "library":
-      return <Library pages={LIBRARY.filter((p) => save!.cleared[p.chapterId])} onBack={() => setScreen({ k: "chapters" })} />;
+      return <Library pages={libraryPages().filter((p) => save!.cleared[p.chapterId])} onBack={() => setScreen({ k: "chapters" })} />;
     case "pre":
     case "post": {
       const ch = chapter(screen.id);
@@ -275,7 +287,7 @@ export default function GameFlow() {
           ],
         };
       });
-      const stock = shopFor(def.part, def.number, chaptersOf(def.part).filter((c) => !c.side).length);
+      const stock = shopFor(def.part, def.number, chapterIdsOf(def.part, { main: true }).length);
       const money = progress.inventory.money ?? 0;
       const priceOf = (id: string) => STOCK.find((r) => r.id === id)?.price ?? 0;
       const sellPercent = RULESET.rules.progress.sellPercent;
@@ -401,7 +413,7 @@ export default function GameFlow() {
           report={screen.report}
           progress={campaignOf(save!, chapter(screen.id).part)}
           available={available(chapter(screen.id).number)}
-          newPage={LIBRARY.find((p) => p.chapterId === screen.id)}
+          newPage={libraryPages().find((p) => p.chapterId === screen.id)}
           onView={(ref) => setScreen({ k: "support", ref, back: screen })}
           onContinue={() => setScreen(post ? { k: "post", id: screen.id } : { k: "chapters" })}
         />
@@ -705,7 +717,7 @@ function ChapterSelect({
 
 /** Tên ngắn của trận dở cho ô "Trận đang dở". */
 function suspendedLabel(id: string): string {
-  const c = CHAPTERS.find((x) => x.id === id);
+  const c = loadedChapters().find((x) => x.id === id);
   if (c) return `${chapterLabel(c)}: ${c.title.split(" — ")[0]}`;
   const t = parseTrainingId(id);
   return t ? `Diễn võ trường · ${tierName(t.tier)}` : id;

@@ -1,3 +1,4 @@
+import "../helpers/content";
 import { RULESET } from "../../src/data/rules";
 import assert from "node:assert/strict";
 import { test } from "node:test";
@@ -6,10 +7,10 @@ import { posKey } from "../../src/core/grid/grid";
 import { reachable } from "../../src/core/grid/pathfinding";
 import type { Condition } from "../../src/core/objectives/objectives";
 import { applyCommand, type BattleState } from "../../src/core/turn/battle";
-import { benchFor, canStandAt, chapterById, chapterLabel, chaptersOf, CHAPTERS, chapterUnlocked, hasLegacy, loadChapter, openSlots, PARTS, partSealed, partUnlocked, rewardsFor, sceneById, sceneIds, sealsBesides } from "../../src/data/chapters";
+import { benchFor, canStandAt, chapterById, chapterLabel, chaptersOf, chapterUnlocked, loadedChapters, hasLegacy, loadChapter, openSlots, PARTS, partSealed, partUnlocked, rewardsFor, sceneById, sceneIds, sealsBesides } from "../../src/data/chapters";
 
 test("mỗi chương nạp được, có người phải bảo vệ, không còn quân sư", () => {
-  for (const c of CHAPTERS) {
+  for (const c of loadedChapters()) {
     const { initial, setup } = loadChapter(c.id);
     const s = initial();
     assert.ok(s.units.some((u) => u.faction === "player" && u.isProtected), `${c.id}: có người phải bảo vệ`);
@@ -29,7 +30,7 @@ function primaryTargets(c: Condition, out: { area: string; unitId?: string }[] =
 }
 
 test("vùng của nhiệm vụ chính đi tới được (sau khi áp mọi thay đổi địa hình của kịch bản)", () => {
-  for (const c of CHAPTERS) {
+  for (const c of loadedChapters()) {
     const { initial, setup } = loadChapter(c.id);
     const s = initial();
     const tiles = [...(s.tiles ?? setup.grid.tiles)];
@@ -66,7 +67,7 @@ test("giới hạn lượt đang tắt: quá lượt không thua, nhiệm vụ c
 });
 
 // Người chơi chỉ bấm hết lượt; AI địch phải luôn ra lệnh hợp lệ tới khi trận kết thúc.
-for (const c of CHAPTERS) for (const difficulty of ["easy", "normal", "hard"] as const) {
+for (const c of loadedChapters()) for (const difficulty of ["easy", "normal", "hard"] as const) {
   test(`${c.id} (${difficulty}): AI địch luôn ra lệnh hợp lệ tới hết trận`, () => {
     const loaded = loadChapter(c.id, { difficulty });
     // Giới hạn lượt đang tắt trong game (chờ cân bằng): bật lại ở đây để trận đứng yên có hồi kết.
@@ -151,7 +152,7 @@ test("Phần 3 Lê Hoàn: 12 chương, nhân vật chính có mặt và phải b
     PARTS.map((p) => p.hero),
     ["ngo-quyen", "dinh-bo-linh", "le-hoan", "ly-cong-uan", "ly-thuong-kiet", "tran-hung-dao", "tran-khat-chan", "le-loi", "dao-duy-tu", "nguyen-hue"],
   );
-  const p3 = CHAPTERS.filter((c) => c.part === 3);
+  const p3 = loadedChapters().filter((c) => c.part === 3);
   assert.equal(p3.length, 12);
   for (const c of p3) assert.ok(loadChapter(c.id).initial().units.find((u) => u.id === "le-hoan")?.isProtected, `${c.id}: Lê Hoàn`);
 });
@@ -211,7 +212,7 @@ test("Phần 5 Lý Thường Kiệt: 11 chương; Lý Thường Kiệt giữ m�
   }
   const ch10 = loadChapter("p5-ch11").initial().units;
   assert.ok(ch10.find((u) => u.id === "su-gia")?.isProtected, "sứ giả cần bảo vệ");
-  const ch4 = CHAPTERS.find((c) => c.id === "p5-ch05")!;
+  const ch4 = loadedChapters().find((c) => c.id === "p5-ch05")!;
   assert.ok(ch4.player.some((p) => p.id === "luu-ky") && ch4.player.some((p) => p.id === "hoang-kim-man"), "hai phiên thần còn ở Ch.4");
   assert.equal(chaptersOf(5).slice(5).some((c) => c.player.some((p) => p.id === "luu-ky" || p.id === "hoang-kim-man")), false, "sau Ch.4 hai người đã hàng Tống");
 });
@@ -282,4 +283,12 @@ test("Phần 10 Quang Trung: 12 chương; Nguyễn Huệ vắng Ch.7, 11; ba tư
   assert.deepEqual(has("ngo-thi-nham"), [7, 8]);
   for (const id of ["bui-thi-xuan", "tran-quang-dieu", "vo-van-dung"]) assert.deepEqual(has(id), [], `${id} không ra trận`);
   assert.ok(partSealed(10, Object.fromEntries(p10.map((c) => [c.id, {}]))));
+});
+
+test("PART_INDEX (luôn nạp sẵn) khớp đúng chương, thứ tự và ngoại truyện của từng phần", async () => {
+  const { PART_INDEX } = await import("../../src/data/partIndex");
+  for (const p of PARTS) {
+    const expected = chaptersOf(p.part).map((c) => ({ id: c.id, ...(c.side ? { side: true } : {}) }));
+    assert.deepEqual(PART_INDEX[p.part], expected, `Phần ${p.part}: sửa src/data/partIndex.ts cho khớp`);
+  }
 });
