@@ -55,3 +55,31 @@ body {
     @apply flex size-11 items-center justify-center rounded border border-dam/50 bg-giay/90 text-xl leading-none shadow-sm hover:bg-dam/10 focus-visible:outline-2 focus-visible:outline-muc;
   }
 }
+
+/* Trang landing. */
+@layer components {
+  .skip-link {
+    @apply sr-only rounded bg-son px-4 py-2 font-semibold text-giay focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50;
+  }
+  .nav-link {
+    @apply inline-flex min-h-11 items-center rounded px-3 text-giay-cu/90 transition-colors hover:bg-vang/10 hover:text-vang-nhat focus-visible:outline-2 focus-visible:outline-vang;
+  }
+  .section-title {
+    @apply text-3xl font-bold text-vang-nhat sm:text-4xl;
+  }
+  .part-card {
+    @apply flex flex-col rounded-lg border border-vang/25 bg-cham-nhat/40 p-5 transition-colors hover:border-vang/60;
+  }
+  .seal {
+    @apply flex size-11 shrink-0 items-center justify-center rounded border-2 border-son bg-son/15 text-lg font-bold text-vang-nhat;
+  }
+}
+
+html:has(.scene-cham) {
+  scroll-behavior: smooth;
+}
+@media (prefers-reduced-motion: reduce) {
+  html:has(.scene-cham) {
+    scroll-behavior: auto;
+  }
+}
