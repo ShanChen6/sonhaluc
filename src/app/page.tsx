@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { Logo } from "@/components/brand/Logo";
 import Link from "next/link";
 import { PARTS } from "@/data/chapters";
 import { PART_INDEX } from "@/data/partIndex";
@@ -50,12 +51,12 @@ const FEATURES = [
 
 export default function Home() {
   return (
-    <div className="scene-cham min-h-dvh">
+    <div className="scene-go min-h-dvh">
       <a href="#noi-dung" className="skip-link">
         Bỏ qua tới nội dung
       </a>
 
-      <header className="sticky top-0 z-20 border-b border-vang/20 bg-cham/90 backdrop-blur">
+      <header className="sticky top-0 z-20 border-b border-vang/20 bg-go/90 backdrop-blur">
         <nav
           aria-label="Chính"
           className="mx-auto flex max-w-6xl items-center gap-4 px-4 py-2 sm:px-6"
@@ -100,52 +101,55 @@ export default function Home() {
       </header>
 
       <main id="noi-dung">
-        {/* Hero: ảnh sách bản đồ đã mang sẵn tên game, nên h1 chỉ dành cho trình đọc màn hình. */}
+        {/* Hero: huy hiệu núi sông + chữ trên nền gỗ. Ảnh hero riêng (prompt trong docs/design/art/prompts/nhan-dien.md)
+            sẽ thay khối logo khi Shan tạo xong. */}
         <section
           aria-labelledby="ten-game"
-          className="mx-auto max-w-6xl px-4 pt-6 pb-14 sm:px-6 sm:pt-10"
+          className="mx-auto max-w-6xl px-4 pt-10 pb-16 sm:px-6 lg:pt-16"
         >
-          <h1 id="ten-game" className="sr-only">
-            Sơn Hà Lục
-          </h1>
-          <Image
-            src="/brand/sach-ban-do.webp"
-            alt="Cuốn sách mở ra tấm bản đồ Việt Nam giữa núi non, mây và sóng, bên dưới là dòng chữ Sơn Hà Lục: từ Bạch Đằng đến Đống Đa"
-            width={1200}
-            height={630}
-            priority
-            unoptimized
-            className="h-auto w-full rounded-lg border border-vang/30 shadow-2xl shadow-black/40"
-          />
-          <div className="mx-auto mt-10 max-w-3xl text-center">
-            <p className="text-sm tracking-[0.3em] text-vang uppercase">
-              Game chiến thuật theo lượt
-            </p>
-            <p className="mt-4 text-xl leading-relaxed text-balance sm:text-2xl">
-              Cầm quân qua tám thế kỷ sử Việt, từ cọc gỗ Bạch Đằng năm 938 tới
-              mùa xuân Đống Đa năm 1789, trên những tấm bản đồ ô vuông mà mỗi
-              trận là một câu đố.
-            </p>
-            <div className="mt-8 flex flex-wrap justify-center gap-3">
-              <Link
-                href="/game"
-                className="btn inline-flex items-center justify-center px-6 text-lg"
-              >
-                Chơi ngay
-              </Link>
-              <a
-                href="#cac-phan"
-                className="btn-ghost inline-flex items-center justify-center px-6 text-lg"
-              >
-                Xem mười phần
-              </a>
+          <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:gap-14">
+            <h1
+              id="ten-game"
+              className="mx-auto w-full max-w-sm sm:max-w-md lg:max-w-none"
+            >
+              <Logo
+                priority
+                className="h-auto w-full drop-shadow-[0_12px_30px_rgb(0_0_0/0.6)]"
+              />
+            </h1>
+            <div className="text-center lg:text-left">
+              <p className="text-sm tracking-[0.3em] text-vang uppercase">
+                Game chiến thuật theo lượt
+              </p>
+              <p className="mt-4 text-3xl leading-tight font-bold text-balance text-vang-nhat sm:text-4xl">
+                Từ Bạch Đằng đến Đống Đa
+              </p>
+              <p className="mt-5 text-lg leading-relaxed text-pretty sm:text-xl">
+                Cầm quân qua tám thế kỷ sử Việt, từ cọc gỗ Bạch Đằng năm 938 tới
+                mùa xuân Đống Đa năm 1789, trên những tấm bản đồ ô vuông mà mỗi
+                trận là một câu đố.
+              </p>
+              <div className="mt-8 flex flex-wrap justify-center gap-3 lg:justify-start">
+                <Link
+                  href="/game"
+                  className="btn inline-flex items-center justify-center px-6 text-lg"
+                >
+                  Chơi ngay
+                </Link>
+                <a
+                  href="#cac-phan"
+                  className="btn-ghost inline-flex items-center justify-center px-6 text-lg"
+                >
+                  Xem mười phần
+                </a>
+              </div>
+              <p className="mt-4 text-sm text-giay-cu/75">
+                Miễn phí, chơi trên trình duyệt, máy tính hay điện thoại.
+              </p>
             </div>
-            <p className="mt-4 text-sm text-giay-cu/75">
-              Miễn phí, chơi trên trình duyệt, máy tính hay điện thoại.
-            </p>
           </div>
 
-          <dl className="mx-auto mt-12 grid max-w-3xl grid-cols-2 gap-px overflow-hidden rounded-lg border border-vang/25 bg-vang/25 sm:grid-cols-4">
+          <dl className="mx-auto mt-12 grid max-w-3xl grid-cols-2 gap-px overflow-hidden rounded-sm border-2 border-vang/45 bg-vang/30 shadow-xl shadow-black/40 sm:grid-cols-4">
             {[
               ["Phần", String(parts.length)],
               ["Chương", String(totalMain)],
@@ -154,7 +158,7 @@ export default function Home() {
             ].map(([label, value]) => (
               <div
                 key={label}
-                className="flex flex-col-reverse items-center bg-cham px-3 py-4"
+                className="flex flex-col-reverse items-center bg-go-vua px-3 py-4"
               >
                 <dt className="text-sm text-giay-cu/75">{label}</dt>
                 <dd className="text-2xl font-bold text-vang-nhat tabular-nums">

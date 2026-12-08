@@ -13,6 +13,11 @@
   --color-vang: #d9a441;
   --color-vang-nhat: #f3d58a;
   --color-giay-cu: #ecdcb6;
+
+  /* Gỗ tối dân gian (landing, 08/12/2026): nền gỗ mun/gụ, sơn son, thếp vàng. */
+  --color-go: #1b120c;
+  --color-go-vua: #2a1b11;
+  --color-go-nhat: #3d2817;
 }
 
 html {
@@ -56,6 +61,21 @@ body {
   }
 }
 
+/* Nền gỗ tối có vân (trang landing). Vân gỗ là nhiễu SVG kéo dãn theo chiều ngang. */
+.scene-go {
+  background-color: var(--color-go);
+  background-image:
+    radial-gradient(ellipse at 50% 0%, rgb(120 66 28 / 0.28), transparent 60%),
+    radial-gradient(ellipse at 50% 120%, rgb(0 0 0 / 0.55), transparent 60%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='2560' height='640'%3E%3Cfilter id='v'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.005 0.09' numOctaves='3' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.55 0 0 0 0 0.33 0 0 0 0 0.16 0 0 0 0.42 -0.1'/%3E%3C/filter%3E%3Crect width='2560' height='640' filter='url(%23v)'/%3E%3C/svg%3E");
+  background-size:
+    100% 100%,
+    100% 100%,
+    2560px 640px;
+  background-position: center top;
+  color: var(--color-giay-cu);
+}
+
 /* Trang landing. */
 @layer components {
   .skip-link {
@@ -68,18 +88,31 @@ body {
     @apply text-3xl font-bold text-vang-nhat sm:text-4xl;
   }
   .part-card {
-    @apply flex flex-col rounded-lg border border-vang/25 bg-cham-nhat/40 p-5 transition-colors hover:border-vang/60;
+    @apply relative flex flex-col rounded-sm border border-vang/35 bg-go-vua/85 p-5 shadow-lg shadow-black/40 outline outline-1 -outline-offset-[6px] outline-son/45 transition-colors hover:border-vang/70;
+  }
+  /* Khung kép kiểu tranh dân gian: viền vàng ngoài, chỉ son trong. */
+  .khung {
+    @apply rounded-sm border-2 border-vang/50 bg-go-vua/70 p-1 shadow-2xl shadow-black/50;
+  }
+  .khung > * {
+    @apply rounded-sm border border-son/60;
+  }
+  .scene-go .btn-ghost {
+    @apply border-vang/60 text-vang-nhat hover:bg-vang/10 focus-visible:outline-vang;
+  }
+  .scene-go .btn {
+    @apply border border-vang/70 focus-visible:outline-vang;
   }
   .seal {
     @apply flex size-11 shrink-0 items-center justify-center rounded border-2 border-son bg-son/15 text-lg font-bold text-vang-nhat;
   }
 }
 
-html:has(.scene-cham) {
+html:has(.scene-go) {
   scroll-behavior: smooth;
 }
 @media (prefers-reduced-motion: reduce) {
-  html:has(.scene-cham) {
+  html:has(.scene-go) {
     scroll-behavior: auto;
   }
 }
