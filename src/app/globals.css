@@ -13,18 +13,28 @@
   --color-son-nhat: #e8907d;
   --color-dam: #6b5d4b;
 
-  /* Nhận diện "sách bản đồ" (logo 06/12/2026): nền chàm sẫm có lưới, chữ vàng đồng, đỏ son. */
+  /* Nhận diện "sách bản đồ" (logo 06/12/2026): chữ vàng đồng, đỏ son. Nền chàm không còn dùng cho màn (Shan 08/12: quá sáng). */
   --color-cham: #162a31;
-  --color-cham-noi: #1d363d;
   --color-cham-nhat: #24474b;
   --color-vang: #d9a441;
   --color-vang-nhat: #f3d58a;
   --color-giay-cu: #ecdcb6;
-  --color-giay-cu-mo: #b8ab8c;
+
+  /* Gỗ tối dân gian theo chất nền Cờ Lau (08/12/2026): nền mực, khung gỗ viền đồng, sơn mài, thếp vàng. */
+  --color-go: #17110e;
+  --color-go-lo: #1a120c;
+  --color-go-panel: #211611;
+  --color-go-vua: #2b1f15;
+  --color-go-nhat: #3d2c1d;
+  --color-vien-go: #6b4a22;
+  --color-vien-dong: #8f6a32;
+  --color-vang-khung: #c9a25a;
+  --color-tren-go: #ecd9ab;
+  --color-tren-go-nhat: #c2ad8b;
 }
 
 /*
- * Token ngữ nghĩa. Giá trị thật đổi theo nền: mặc định là nền giấy, trong .scene-cham là nền chàm.
+ * Token ngữ nghĩa. Giá trị thật đổi theo nền: mặc định là nền giấy, trong .scene-go là nền gỗ tối.
  * `inline` để tiện ích Tailwind đọc biến lúc chạy (đổi nền chỉ cần đổi class bọc ngoài).
  */
 @theme inline {
@@ -41,7 +51,7 @@
   --color-focus: var(--ui-focus);
 }
 
-/* Nền giấy (mặc định). Tương phản: ink/surface 15:1, muted/surface 5.3:1, accent-text/surface 6.3:1. */
+/* Nền giấy (mặc định, bàn cờ). Tương phản: ink/surface 15:1, muted 5.3:1, accent-text 6.3:1. */
 :root,
 .scene-giay {
   --ui-surface: var(--color-giay);
@@ -57,18 +67,18 @@
   --ui-focus: var(--color-muc);
 }
 
-/* Nền chàm. Tương phản: ink/surface 11:1, muted/surface 6.6:1, accent-text/surface 5.3:1, heading/surface 10.4:1. */
-.scene-cham {
-  --ui-surface: var(--color-cham);
-  --ui-raised: var(--color-cham-noi);
-  --ui-ink: var(--color-giay-cu);
-  --ui-muted: var(--color-giay-cu-mo);
+/* Nền gỗ tối (mọi màn ngoài trận). Tương phản trên #17110e: ink 13.4:1, muted 8.6:1, heading 13:1, accent-text 7.8:1. */
+.scene-go {
+  --ui-surface: var(--color-go);
+  --ui-raised: var(--color-go-panel);
+  --ui-ink: var(--color-tren-go);
+  --ui-muted: var(--color-tren-go-nhat);
   --ui-heading: var(--color-vang-nhat);
-  --ui-line: var(--color-vang);
-  --ui-accent: var(--color-son);
-  --ui-on-accent: var(--color-giay-cu);
+  --ui-line: var(--color-vang-khung);
+  --ui-accent: #8f241d;
+  --ui-on-accent: #fff4d6;
   --ui-accent-text: var(--color-son-nhat);
-  --ui-gold: var(--color-vang);
+  --ui-gold: var(--color-vang-khung);
   --ui-focus: var(--color-vang);
 }
 
@@ -81,36 +91,81 @@ body {
   font-family: "Noto Serif", "Times New Roman", serif;
 }
 
-/* Màn mang nhận diện mới: nền chàm có lưới bản đồ. */
-.scene-cham {
-  background-color: var(--color-cham);
-  background-image:
-    radial-gradient(ellipse at 50% 35%, rgb(36 71 75 / 0.55), transparent 70%),
-    linear-gradient(rgb(59 90 92 / 0.28) 1px, transparent 1px),
-    linear-gradient(90deg, rgb(59 90 92 / 0.28) 1px, transparent 1px);
-  background-size:
-    100% 100%,
-    48px 48px,
-    48px 48px;
-  color: var(--ui-ink);
-}
-
+.scene-go,
 .scene-giay {
   background-color: var(--ui-surface);
   color: var(--ui-ink);
 }
 
-/* Kéo quá đầu/cuối trang không lộ nền giấy sau màn chàm. */
-html:has(body .scene-cham:first-child) {
-  background: var(--color-cham);
+/* Kéo quá đầu/cuối trang không lộ nền giấy sau màn gỗ. */
+html:has(body > .scene-go:first-child) {
+  background: var(--color-go);
 }
 
-html:has(.scene-cham) {
+/* Chất liệu gỗ sơn mài cho Button (theo Cờ Lau): nút chính sơn son thếp viền vàng, nút phụ nền gỗ viền đồng. */
+@layer components {
+  .scene-go [data-variant="primary"] {
+    border-color: var(--color-vang);
+    background: linear-gradient(180deg, #b4382c, #8f241d 55%, #5e1712);
+    text-shadow: 0 1px 2px rgb(0 0 0 / 0.6);
+    box-shadow:
+      inset 0 1px 0 rgb(255 217 160 / 0.25),
+      0 6px 18px -8px rgb(143 36 29 / 0.8);
+  }
+  .scene-go [data-variant="primary"]:not(:disabled):hover {
+    filter: brightness(1.1);
+  }
+  .scene-go [data-variant="secondary"] {
+    border-color: var(--color-vien-dong);
+    background-color: rgb(26 18 12 / 0.85);
+  }
+  .scene-go [data-variant="secondary"]:not(:disabled):hover {
+    border-color: var(--color-vang-khung);
+    background-color: var(--color-go-nhat);
+  }
+
+  /* Khung gỗ viền đồng có chỉ vàng trong, như .ui-frame--raised của Cờ Lau. */
+  .khung-go {
+    @apply relative rounded-xl border-[1.5px] border-vien-go text-tren-go;
+    background: linear-gradient(180deg, var(--color-go-vua), var(--color-go-panel) 40%, var(--color-go-lo));
+    box-shadow:
+      inset 0 1px 0 rgb(255 255 255 / 0.05),
+      0 8px 24px -14px rgb(0 0 0 / 0.8);
+  }
+  .khung-go::after {
+    content: "";
+    @apply pointer-events-none absolute inset-1 rounded-lg border border-vang-khung/45;
+  }
+
+  /* Chữ thếp vàng (tiêu đề trên nền gỗ). Trên nền giấy giữ màu heading. */
+  .scene-go .chu-thep-vang {
+    background: linear-gradient(180deg, #fff4d6 0%, #d4a24c 38%, #b77a26 62%, #f3d48a 100%);
+    background-clip: text;
+    color: transparent;
+  }
+}
+
+/* Riêng trang landing. */
+@layer components {
+  .nav-link {
+    @apply inline-flex min-h-11 items-center rounded px-3 text-tren-go/90 transition-colors hover:bg-vang/10 hover:text-vang-nhat focus-visible:outline-2 focus-visible:outline-vang;
+  }
+  .section-title {
+    @apply text-3xl font-bold sm:text-4xl;
+    background: linear-gradient(180deg, #fff4d6 0%, #d4a24c 38%, #b77a26 62%, #f3d48a 100%);
+    background-clip: text;
+    color: transparent;
+  }
+  .part-card {
+    @apply relative flex flex-col rounded-lg border border-vien-go bg-go-panel p-5 transition-colors hover:border-vang-khung;
+  }
+}
+
+html:has(.scene-go) {
   scroll-behavior: smooth;
 }
-
 @media (prefers-reduced-motion: reduce) {
-  html:has(.scene-cham) {
+  html:has(.scene-go) {
     scroll-behavior: auto;
   }
 }

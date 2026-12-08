@@ -1,14 +1,14 @@
 # Bộ component giao diện dùng chung
 
-> 08/12/2026. Code ở `src/components/ui/` (nhập từ `@/components/ui`). Mẫu sống: trang `/giao-dien` (không cho máy tìm kiếm lập chỉ mục), có nút đổi nền chàm/giấy.
+> 08/12/2026. Code ở `src/components/ui/` (nhập từ `@/components/ui`). Mẫu sống: trang `/giao-dien` (không cho máy tìm kiếm lập chỉ mục), có nút đổi nền gỗ/giấy.
 
 ## Nguyên tắc
 
 - **Không viết màu thô trong component.** Dùng token ngữ nghĩa: `bg-surface`, `bg-raised`, `text-ink`, `text-muted`, `text-heading`, `border-line`, `bg-accent`, `text-on-accent`, `text-accent-text`, `text-gold`, `outline-focus`. Giá trị thật của token đổi theo nền bọc ngoài (`globals.css`).
 - **Hai nền:**
-  - `scene-cham` (mặc định của `Screen`): nhận diện "sách bản đồ" theo logo, cho mọi màn ngoài trận (màn đầu, chọn chương, chuẩn bị, tổng kết, hội thoại, tài khoản, thư viện, landing).
+  - `scene-go` (mặc định của `Screen`): gỗ tối dân gian theo chất nền Cờ Lau (Shan 08/12/2026), cho mọi màn ngoài trận (màn đầu, chọn chương, chuẩn bị, tổng kết, hội thoại, tài khoản, thư viện) và landing. Nút chính sơn son viền vàng, nút phụ nền gỗ viền đồng. Tiêu đề lớn của landing dùng chữ thếp vàng (`chu-thep-vang`, `section-title`).
   - `scene-giay` / `:root`: giấy dó, nét mực. Bàn cờ và HUD trong trận vẫn dùng nền này để bản đồ dễ đọc.
-- Tương phản đã đo (WCAG AA ≥ 4.5:1): chàm `ink` 11:1, `muted` 6.6:1, `accent-text` 5.3:1; giấy `ink` 15:1, `muted` 5.3:1, `accent-text` 6.3:1. Thêm màu mới thì đo lại.
+- Tương phản đã đo (WCAG AA ≥ 4.5:1): gỗ `ink` 13.4:1, `muted` 8.6:1, `accent-text` 7.8:1; giấy `ink` 15:1, `muted` 5.3:1, `accent-text` 6.3:1. Thêm màu mới thì đo lại.
 - Mọi nút, ô chọn cao tối thiểu 44px (`min-h-11`); viền tiêu điểm `outline-focus` luôn hiện khi dùng bàn phím.
 - Không truyền thông tin chỉ bằng màu: trạng thái luôn có chữ (`Badge`).
 

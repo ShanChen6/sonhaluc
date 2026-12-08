@@ -35,7 +35,7 @@ const SWATCHES = [
 ] as const;
 
 export default function Showcase() {
-  const [scene, setScene] = useState<Scene>("cham");
+  const [scene, setScene] = useState<Scene>("go");
   const [open, setOpen] = useState(false);
   const [tab, setTab] = useState<"a" | "b">("a");
   const [name, setName] = useState("");
@@ -48,12 +48,12 @@ export default function Showcase() {
         eyebrow="src/components/ui"
         title="Bộ giao diện Sơn Hà Lục"
         meta={
-          <Button variant="secondary" onClick={() => setScene(scene === "cham" ? "giay" : "cham")} data-testid="toggle-scene">
-            Đổi sang nền {scene === "cham" ? "giấy" : "chàm"}
+          <Button variant="secondary" onClick={() => setScene(scene === "go" ? "giay" : "go")} data-testid="toggle-scene">
+            Đổi sang nền {scene === "go" ? "giấy" : "gỗ"}
           </Button>
         }
       >
-        <p className="text-muted">Mọi màn ngoài trận dùng các component dưới đây. Màu đi qua token ngữ nghĩa nên cùng một component chạy được trên nền chàm (mặc định) và nền giấy (bàn cờ).</p>
+        <p className="text-muted">Mọi màn ngoài trận dùng các component dưới đây. Màu đi qua token ngữ nghĩa nên cùng một component chạy được trên nền gỗ tối (mặc định, theo chất nền Cờ Lau) và nền giấy (bàn cờ).</p>
       </ScreenHeader>
 
       <Section title="Màu (token)">

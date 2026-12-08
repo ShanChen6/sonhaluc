@@ -1,7 +1,7 @@
 import type { ComponentProps, ReactNode } from "react";
 import { cn } from "./cn";
 
-export type Scene = "cham" | "giay";
+export type Scene = "go" | "giay";
 export type ScreenWidth = "narrow" | "normal" | "wide";
 
 const WIDTH: Record<ScreenWidth, string> = {
@@ -11,11 +11,11 @@ const WIDTH: Record<ScreenWidth, string> = {
 };
 
 /**
- * Khung một màn ngoài trận: nền (chàm hoặc giấy), <main> căn giữa, bề ngang đọc dễ.
+ * Khung một màn ngoài trận: nền (gỗ tối hoặc giấy), <main> căn giữa, bề ngang đọc dễ.
  * `centered`: nội dung đứng giữa theo chiều dọc (màn ít nội dung như đặt tên, chọn độ khó).
  */
 export function Screen({
-  scene = "cham",
+  scene = "go",
   width = "normal",
   centered = false,
   className,
@@ -23,7 +23,7 @@ export function Screen({
   ...rest
 }: { scene?: Scene; width?: ScreenWidth; centered?: boolean } & ComponentProps<"main">) {
   return (
-    <div className={cn("min-h-dvh", scene === "cham" ? "scene-cham" : "scene-giay")}>
+    <div className={cn("min-h-dvh", scene === "go" ? "scene-go" : "scene-giay")}>
       <main className={cn("mx-auto flex min-h-dvh flex-col gap-6 py-8", WIDTH[width], centered && "justify-center py-12", className)} {...rest}>
         {children}
       </main>
@@ -65,9 +65,9 @@ export function Actions({ className, ...rest }: ComponentProps<"div">) {
 }
 
 /** Màn chờ nạp nội dung. */
-export function LoadingScreen({ label = "Đang mở sách…", scene = "cham" }: { label?: string; scene?: Scene }) {
+export function LoadingScreen({ label = "Đang mở sách…", scene = "go" }: { label?: string; scene?: Scene }) {
   return (
-    <div className={cn("min-h-dvh", scene === "cham" ? "scene-cham" : "scene-giay")}>
+    <div className={cn("min-h-dvh", scene === "go" ? "scene-go" : "scene-giay")}>
       <main className="flex min-h-dvh items-center justify-center text-muted" role="status">
         {label}
       </main>
