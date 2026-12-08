@@ -16,6 +16,7 @@ import {
   equip,
   rankUp,
   repair,
+  treatWound,
   settleVictory,
   type ConversationRef,
   emptyProgress,
@@ -73,6 +74,13 @@ const suspendedFor = (part: number): Suspended | null => {
 };
 const newLootSeed = () => Math.floor(Math.random() * 0x7fffffff);
 /** Bản đầy đủ của trận thao luyện theo bản lưu (chương thường: undefined). */
+const isHealItem = (id: string) => item(id).effect.type === "heal";
+/** Món thuốc sẽ dùng để chữa bị thương (túi trước, kho sau), giống thứ tự trong `treatWound`. */
+const healName = (progress: Progress, unitId: string): string | undefined => {
+  const g = (progress.roster[unitId]?.bag ?? []).find((b) => "itemId" in b && isHealItem(b.itemId)) ?? (progress.inventory.goods ?? []).find((x) => isHealItem(x.itemId));
+  return g && "itemId" in g ? item(g.itemId).name : undefined;
+};
+
 const trainingFor = (id: string, save: SaveData) => {
   const t = parseTrainingId(id);
   return t ? trainingDef(t.part, t.tier, campaignOf(save, t.part), save.cleared) : undefined;
@@ -261,6 +269,7 @@ export default function GameFlow() {
           className: cls?.name ?? "—",
           weaponName: u.weapon.name,
           wounded: !!progress.roster[u.id]?.wounded,
+          treatWith: healName(progress, u.id),
           durability: u.durability,
           maxDurability: u.weapon.durability,
           fixedWeapon: isFixed,
@@ -348,6 +357,7 @@ export default function GameFlow() {
             const to = classById(path?.classId);
             if (path && to) setProgress(applyPromotion(pr, id, to.id, promotedStats(entry.stats, to), path.item));
           }}
+          onTreat={(id) => setProgress(treatWound(progress, id, isHealItem))}
           onRepair={(id) => {
             const pr = withEntry(progress, id);
             const w = pr.roster[id]!.weapon!;
