@@ -5,7 +5,7 @@
 // giao chiến 3D. Chỉ là bản thử cảm giác và tốc độ: không dùng luật trận thật, số liệu giao chiến là số mẫu, hình người
 // và thuyền là khối tạm (không phải asset).
 
-import { useEffect, useRef, useState } from "react";
+import { type ReactNode, useEffect, useRef, useState } from "react";
 import type * as THREE from "three";
 
 export interface ProtoUnit {
@@ -25,6 +25,7 @@ interface Props {
   legend: Record<string, string>;
   units: ProtoUnit[];
   stakeAreas: [number, number, number, number][];
+  navLinks?: ReactNode;
 }
 
 interface Duel {
@@ -52,7 +53,21 @@ const HEIGHT: Record<string, number> = {
   mudflat: -0.06,
   river: -0.45,
   bridge: -0.45,
+  road: 0.1,
+  mountain: 1.3,
+  "shallow-water": -0.2,
+  swamp: 0.04,
+  fort: 0.4,
+  "citadel-wall": 0.85,
+  "gate-closed": 0.7,
+  "cave-sealed": 0.9,
+  cave: 0.6,
+  cliff: 1.0,
+  palace: 0.3,
 };
+
+/** Ô không đi bộ qua được (sông chỉ cho quân lội nước hoặc thuyền). */
+const BLOCKED = new Set(["mountain", "cliff", "citadel-wall", "gate-closed", "cave-sealed"]);
 
 const COLOR: Record<string, string> = {
   plain: "#a3a76a",
@@ -64,6 +79,17 @@ const COLOR: Record<string, string> = {
   mudflat: "#7a6548",
   river: "#3d5552",
   bridge: "#3d5552",
+  road: "#bba27a",
+  mountain: "#7a7466",
+  "shallow-water": "#4f6f68",
+  swamp: "#6d7347",
+  fort: "#8a7357",
+  "citadel-wall": "#8c8378",
+  "gate-closed": "#6b4a2e",
+  "cave-sealed": "#5e584e",
+  cave: "#6e6658",
+  cliff: "#857c6c",
+  palace: "#a8463a",
 };
 
 /** Băm cố định (không dùng ngẫu nhiên) để mỗi lần tải sa bàn giống nhau. */
@@ -73,7 +99,7 @@ const hash = (x: number, y: number, k = 0) => {
   return ((h ^ (h >>> 16)) >>> 0) / 4294967295;
 };
 
-export default function SaBan3D({ title, rows, legend, units, stakeAreas }: Props) {
+export default function SaBan3D({ title, rows, legend, units, stakeAreas, navLinks }: Props) {
   const host = useRef<HTMLDivElement>(null);
   const [fps, setFps] = useState(0);
   const [lowTide, setLowTide] = useState(false);
@@ -115,6 +141,8 @@ export default function SaBan3D({ title, rows, legend, units, stakeAreas }: Prop
         <span className="ml-auto text-sm text-tren-go-nhat tabular-nums" aria-live="off">
           {fps} khung/giây
         </span>
+        {navLinks}
+        {stakeAreas.length > 0 && (
         <button
           type="button"
           className="min-h-11 rounded border border-vien-dong bg-go-lo px-3 text-sm text-tren-go hover:border-vang-khung"
@@ -126,6 +154,7 @@ export default function SaBan3D({ title, rows, legend, units, stakeAreas }: Prop
         >
           {lowTide ? "Cho triều lên" : "Cho triều rút"}
         </button>
+        )}
       </header>
       <div className="relative flex-1">
         <div ref={host} className="absolute inset-0" />
@@ -209,7 +238,9 @@ function buildScene(
   const topOf = (x: number, y: number) => {
     const t = terrainAt(x, y);
     const base = HEIGHT[t] ?? 0.12;
-    return t === "hill" ? base + hash(x, y) * 0.25 : base + (hash(x, y) - 0.5) * 0.03;
+    if (t === "hill") return base + hash(x, y) * 0.25;
+    if (t === "mountain" || t === "cliff") return base + hash(x, y) * 0.5;
+    return base + (hash(x, y) - 0.5) * 0.03;
   };
 
   // ---------- Renderer, camera ----------
@@ -227,9 +258,13 @@ function buildScene(
   scene.fog = new T.Fog(sky, 34, 70);
 
   const camera = new T.PerspectiveCamera(36, 1, 0.1, 200);
-  camera.position.set(-6, 20, 21);
+  // Mở cảnh nhìn vào quân chủ tướng; màn dọc (điện thoại) lùi xa hơn để thấy đủ đội hình.
+  const lord = o.units.find((u) => u.lord) ?? o.units.find((u) => u.side === "ta");
+  const focus = new T.Vector3(lord ? wx(lord.x) + 3 : 0, 0, lord ? wz(lord.y) - 3 : 0);
+  const far = host.clientWidth < host.clientHeight ? 1.25 : 1;
+  camera.position.set(focus.x - 2 * far, 17 * far, focus.z + 16 * far);
   const controls = new MapControlsCtor(camera, renderer.domElement);
-  controls.target.set(-4, 0, 2);
+  controls.target.copy(focus);
   controls.enableDamping = true;
   controls.maxPolarAngle = 1.15;
   controls.minPolarAngle = 0.45;
@@ -376,6 +411,7 @@ function buildScene(
   const occupied = (x: number, y: number) => units.find((u) => u.x === x && u.y === y);
   const passable = (u: ProtoUnit, x: number, y: number) => {
     const t = terrainAt(x, y);
+    if (BLOCKED.has(t)) return false;
     return t !== "river" || u.amphibious || u.boat;
   };
   const overlayY = (x: number, y: number) => Math.max(topOf(x, y), water.position.y) + 0.02;
