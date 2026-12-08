@@ -1,10 +1,10 @@
 // Tài khoản và danh tính trong Postgres. Neon HTTP không có transaction tương tác, nên mỗi bước là một câu lệnh
 // tự đứng được: hai request song song gắn cùng danh tính thì người gắn trước thắng.
 
-import { and, eq } from "drizzle-orm";
+import { and, eq, gt, gte, isNull } from "drizzle-orm";
 import type { PgDatabase, PgQueryResultHKT } from "drizzle-orm/pg-core";
-import { PASSWORD_PROVIDER, type Account, type AccountStore, type OAuthProfile, type PasswordPatch, type PasswordRecord, type ProviderId } from "../accounts";
-import { accounts, identities } from "./schema";
+import { PASSWORD_PROVIDER, type Account, type AccountStore, type OAuthProfile, type PasswordPatch, type PasswordRecord, type ProviderId, type ResetRecord } from "../accounts";
+import { accounts, identities, passwordResets } from "./schema";
 
 export type Db = PgDatabase<PgQueryResultHKT, Record<string, never>>;
 
@@ -35,7 +35,7 @@ export class DrizzleAccountStore implements AccountStore {
     const ids = await this.db.select({ provider: identities.provider, subject: identities.subject }).from(identities).where(eq(identities.accountId, id));
     const providers = [...new Set(ids.filter((i) => i.provider !== PASSWORD_PROVIDER).map((i) => i.provider as ProviderId))].sort();
     const username = ids.find((i) => i.provider === PASSWORD_PROVIDER)?.subject ?? null;
-    return { id: row.id, name: row.name, providers, username, createdAt: row.createdAt };
+    return { id: row.id, name: row.name, providers, username, email: row.email, createdAt: row.createdAt };
   }
 
   async getPassword(username: string): Promise<PasswordRecord | null> {
@@ -63,5 +63,49 @@ export class DrizzleAccountStore implements AccountStore {
       .update(identities)
       .set({ passwordHash: patch.hash, failedCount: patch.failedCount, lockedUntil: patch.lockedUntil })
       .where(and(eq(identities.provider, PASSWORD_PROVIDER), eq(identities.subject, username)));
+  }
+
+  async setEmail(accountId: string, email: string | null): Promise<void> {
+    await this.db.update(accounts).set({ email }).where(eq(accounts.id, accountId));
+  }
+
+  async usernamesByEmail(email: string, limit: number): Promise<string[]> {
+    const rows = await this.db
+      .select({ username: identities.subject })
+      .from(identities)
+      .innerJoin(accounts, eq(accounts.id, identities.accountId))
+      .where(and(eq(identities.provider, PASSWORD_PROVIDER), eq(accounts.email, email)))
+      .orderBy(identities.subject)
+      .limit(limit);
+    return rows.map((r) => r.username);
+  }
+
+  async addReset(reset: ResetRecord): Promise<void> {
+    await this.db.insert(passwordResets).values(reset);
+  }
+
+  async countResets(username: string, since: number): Promise<number> {
+    const rows = await this.db
+      .select({ tokenHash: passwordResets.tokenHash })
+      .from(passwordResets)
+      .where(and(eq(passwordResets.username, username), gte(passwordResets.createdAt, since)));
+    return rows.length;
+  }
+
+  /** Một câu UPDATE có điều kiện: hai request dùng cùng đường dẫn thì chỉ một bên thành. */
+  async consumeReset(tokenHash: string, now: number): Promise<string | null> {
+    const [row] = await this.db
+      .update(passwordResets)
+      .set({ usedAt: now })
+      .where(and(eq(passwordResets.tokenHash, tokenHash), isNull(passwordResets.usedAt), gt(passwordResets.expiresAt, now)))
+      .returning({ username: passwordResets.username });
+    return row?.username ?? null;
+  }
+
+  async expireResets(username: string, now: number): Promise<void> {
+    await this.db
+      .update(passwordResets)
+      .set({ usedAt: now })
+      .where(and(eq(passwordResets.username, username), isNull(passwordResets.usedAt)));
   }
 }

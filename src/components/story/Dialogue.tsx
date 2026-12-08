@@ -5,6 +5,7 @@
 
 import { useCallback, useEffect, useState } from "react";
 import type { StoryScene } from "@/data/schema";
+import { Actions, Button, Callout, Screen, ScreenHeader } from "@/components/ui";
 
 interface Props {
   scene: StoryScene;
@@ -37,45 +38,40 @@ export default function Dialogue({ scene, onDone }: Props) {
   }, [next, onDone]);
 
   return (
-    <main className="mx-auto flex min-h-dvh max-w-2xl flex-col gap-6 px-5 py-8" data-testid="dialogue">
-      <header className="space-y-2">
-        <h1 className="text-2xl font-bold text-son">{scene.title}</h1>
-        <p className="text-dam italic">{scene.setting}</p>
-      </header>
+    <Screen data-testid="dialogue">
+      <ScreenHeader size="md" title={scene.title}>
+        <p className="text-muted italic">{scene.setting}</p>
+      </ScreenHeader>
 
       <button
         type="button"
         onClick={next}
-        className="flex min-h-48 flex-1 flex-col items-start gap-3 rounded border border-dam/40 bg-giay p-5 text-left focus-visible:outline-2 focus-visible:outline-son"
+        className="flex min-h-48 flex-1 flex-col items-start gap-3 rounded-lg border border-line/40 bg-raised/70 p-5 text-left focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
         aria-label={last ? "Kết thúc hội thoại" : "Câu tiếp theo"}
       >
-        <span className="text-lg font-semibold text-son" data-testid="speaker">
+        <span className="text-lg font-semibold text-heading" data-testid="speaker">
           {speaker}
         </span>
         <span className="text-lg leading-relaxed" aria-live="polite">
           {line.text}
         </span>
-        <span className="mt-auto self-end text-sm text-dam">
+        <span className="mt-auto self-end text-sm text-muted">
           {i + 1}/{scene.lines.length} · {last ? "Chạm để kết thúc" : "Chạm để tiếp"}
         </span>
       </button>
 
-      {showNote && line.note && (
-        <p className="rounded border-l-4 border-son bg-giay p-3 text-sm" role="note">
-          {line.note}
-        </p>
-      )}
+      {showNote && line.note && <Callout role="note">{line.note}</Callout>}
 
-      <div className="flex flex-wrap gap-2">
+      <Actions>
         {line.note && (
-          <button type="button" className="btn-ghost" aria-expanded={showNote} onClick={() => setShowNote((v) => !v)}>
+          <Button variant="secondary" aria-expanded={showNote} onClick={() => setShowNote((v) => !v)}>
             Ghi chú lịch sử
-          </button>
+          </Button>
         )}
-        <button type="button" className="btn-ghost ml-auto" onClick={onDone}>
+        <Button variant="secondary" className="ml-auto" onClick={onDone}>
           Bỏ qua
-        </button>
-      </div>
-    </main>
+        </Button>
+      </Actions>
+    </Screen>
   );
 }

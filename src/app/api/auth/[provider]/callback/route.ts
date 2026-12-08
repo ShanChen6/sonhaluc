@@ -1,5 +1,5 @@
 // GET /api/auth/:provider/callback: nhà cung cấp chuyển về. Thành công thì đặt cookie phiên và về /game?login=ok
-// (màn chơi đồng bộ bản lưu ngay sau đó); hủy hoặc lỗi thì về /game?login=error.
+// (màn chơi đồng bộ bản lưu ngay sau đó); hủy hoặc lỗi thì về trang đăng nhập báo lỗi (/dang-nhap?loi=oauth).
 
 import { NextResponse, type NextRequest } from "next/server";
 import { PENDING_COOKIE, sessionOf, setSession } from "@/server/http";
@@ -27,7 +27,7 @@ export async function GET(request: NextRequest, ctx: { params: Promise<{ provide
           newId: newAccountId,
         })
       : null;
-  const res = NextResponse.redirect(new URL(`/game?login=${accountId ? "ok" : "error"}`, origin));
+  const res = NextResponse.redirect(new URL(accountId ? "/game?login=ok" : "/dang-nhap?loi=oauth", origin));
   res.cookies.set(PENDING_COOKIE, "", { path: "/api/auth", maxAge: 0 });
   if (accountId) setSession(res, accountId);
   return res;

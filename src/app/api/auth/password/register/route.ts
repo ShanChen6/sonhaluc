@@ -1,4 +1,4 @@
-// POST /api/auth/password/register {username, password, confirm}: tạo tài khoản bằng tên đăng nhập + mật khẩu,
+// POST /api/auth/password/register {username, password, confirm, email?}: tạo tài khoản bằng tên đăng nhập + mật khẩu,
 // hoặc thêm tên đăng nhập vào tài khoản đang đăng nhập bằng Google/GitHub.
 
 import type { NextRequest } from "next/server";
@@ -14,7 +14,7 @@ export async function POST(request: NextRequest) {
   const body = await readJson(request);
   const r = await register(
     store,
-    { username: text(body, "username"), password: text(body, "password"), confirm: text(body, "confirm") },
+    { username: text(body, "username"), password: text(body, "password"), confirm: text(body, "confirm"), email: text(body, "email") },
     sessionOf(request),
     Date.now(),
     newAccountId,
