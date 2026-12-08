@@ -1,0 +1,533 @@
+{
+  "id": "p6-ch09",
+  "part": 6,
+  "stage": 2,
+  "number": 9,
+  "title": "Trận Phục Kích Hàm Tử (1285)",
+  "context": "Tháng 4 năm 1285 quan quân giao chiến với quân Nguyên ở Hàm Tử Quan. Quân Chiêu Văn Vương Trần Nhật Duật có cả người Tống mặc áo Tống, cầm cung tên; quân Nguyên tưởng người Tống sang giúp nên thua chạy (Toàn thư). Toàn thư không chép Quốc Toản, Quang Khải, Phạm Ngũ Lão ở Hàm Tử: họ có mặt là suy diễn; hai phó tướng không định danh.",
+  "seed": 6108,
+  "map": {
+    "legend": {
+      "f": "forest",
+      "h": "hill",
+      ".": "plain",
+      "l": "reeds",
+      "r": "river",
+      "=": "road",
+      "w": "shallow-water",
+      "v": "village"
+    },
+    "rows": [
+      ".....fff...............fff......",
+      ".....fff............vv.fff......",
+      "================================",
+      "................hh..............",
+      "..........lllll............lll..",
+      "lllllll...lllll....llll....lll..",
+      "lllllll...lllll....llll....lll..",
+      "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww",
+      "..llllll=..lllll......llll......",
+      "..llllll=..lllll......llll....h.",
+      "..llllll=.........hh..llll......",
+      "........=.......................",
+      "================================",
+      "....v.....vv..fff...........ffff",
+      "fff...........fff...........ffff",
+      "fff...........fff...........ffff"
+    ]
+  },
+  "areas": {
+    "ben-ham-tu": {
+      "tiles": [
+        [
+          4,
+          19
+        ]
+      ]
+    }
+  },
+  "turnLimit": 12,
+  "startingSupply": 60,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "tran-nhat-duat",
+      "unitId": "tran-nhat-duat",
+      "at": [
+        3,
+        15
+      ]
+    },
+    {
+      "id": "tran-quoc-toan",
+      "unitId": "tran-quoc-toan",
+      "at": [
+        12,
+        14
+      ]
+    },
+    {
+      "id": "tran-hung-dao",
+      "unitId": "tran-hung-dao",
+      "at": [
+        8,
+        17
+      ]
+    },
+    {
+      "id": "tran-quang-khai",
+      "unitId": "tran-quang-khai",
+      "at": [
+        9,
+        16
+      ]
+    },
+    {
+      "id": "pham-ngu-lao",
+      "unitId": "pham-ngu-lao",
+      "at": [
+        14,
+        15
+      ]
+    },
+    {
+      "id": "tong-1",
+      "unitId": "quan-tong-chieu-van",
+      "at": [
+        2,
+        15
+      ],
+      "tag": "tong"
+    },
+    {
+      "id": "tong-2",
+      "unitId": "quan-tong-chieu-van",
+      "at": [
+        4,
+        15
+      ],
+      "tag": "tong"
+    },
+    {
+      "id": "tong-3",
+      "unitId": "quan-tong-chieu-van",
+      "at": [
+        4,
+        5
+      ],
+      "tag": "tong"
+    },
+    {
+      "id": "thuy-1",
+      "unitId": "thuy-quan-tran",
+      "at": [
+        0,
+        11
+      ]
+    },
+    {
+      "id": "thuy-2",
+      "unitId": "thuy-quan-tran",
+      "at": [
+        0,
+        9
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "pho-1",
+      "unitId": "pho-tuong-nguyen",
+      "at": [
+        24,
+        13
+      ],
+      "behavior": "charge",
+      "tag": "pho"
+    },
+    {
+      "id": "pho-2",
+      "unitId": "pho-tuong-nguyen",
+      "at": [
+        24,
+        7
+      ],
+      "behavior": "charge",
+      "tag": "pho"
+    },
+    {
+      "id": "lt-1",
+      "unitId": "lau-thuyen-nguyen",
+      "at": [
+        27,
+        9
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "lt-2",
+      "unitId": "lau-thuyen-nguyen",
+      "at": [
+        27,
+        11
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "tn-1",
+      "unitId": "thuyen-nguyen",
+      "at": [
+        21,
+        9
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "tn-2",
+      "unitId": "thuyen-nguyen",
+      "at": [
+        21,
+        11
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "ln-1",
+      "unitId": "linh-nguyen",
+      "at": [
+        23,
+        14
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "ln-2",
+      "unitId": "linh-nguyen",
+      "at": [
+        26,
+        15
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "ln-3",
+      "unitId": "linh-nguyen",
+      "at": [
+        23,
+        5
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "cn-1",
+      "unitId": "cung-nguyen",
+      "at": [
+        28,
+        16
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "cn-2",
+      "unitId": "cung-nguyen",
+      "at": [
+        28,
+        3
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "tn-5",
+      "unitId": "thuyen-nguyen",
+      "at": [
+        17,
+        10
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "ln-6",
+      "unitId": "linh-nguyen",
+      "at": [
+        18,
+        14
+      ],
+      "behavior": "charge"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 3,
+      "units": [
+        {
+          "id": "tn-3",
+          "unitId": "thuyen-nguyen",
+          "at": [
+            31,
+            9
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "tn-4",
+          "unitId": "thuyen-nguyen",
+          "at": [
+            31,
+            11
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "ln-4",
+          "unitId": "linh-nguyen",
+          "at": [
+            31,
+            15
+          ],
+          "behavior": "charge"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "units": [
+        {
+          "id": "ky-1",
+          "unitId": "ky-nguyen",
+          "at": [
+            31,
+            18
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "ln-5",
+          "unitId": "linh-nguyen",
+          "at": [
+            31,
+            4
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "cn-3",
+          "unitId": "cung-nguyen",
+          "at": [
+            31,
+            14
+          ],
+          "behavior": "in-range"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "quan-that",
+      "trigger": {
+        "turn": 2,
+        "phase": "player"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p6-ch09-quan-that"
+        },
+        {
+          "type": "morale",
+          "faction": "enemy",
+          "value": -20
+        }
+      ]
+    },
+    {
+      "id": "pho",
+      "trigger": {
+        "counter": "down:pho",
+        "atLeast": 2
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Hai phó tướng Nguyên đã ngã. Cánh quân phía nam tan vỡ."
+        }
+      ]
+    },
+    {
+      "id": "ben-ham-tu",
+      "trigger": {
+        "reached": "ben-ham-tu"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p6-ch09-ben"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "thuyen-ben",
+              "unitId": "thuy-quan-tran",
+              "at": [
+                4,
+                13
+              ],
+              "auto": true,
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong lau",
+      "at": [
+        25,
+        16
+      ],
+      "loot": {
+        "promo": "chien-ma-lenh"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương bờ bắc",
+      "at": [
+        21,
+        1
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Hạ cả 2 phó tướng cánh quân Nguyên",
+      "condition": {
+        "type": "counter-at-least",
+        "counter": "down:pho",
+        "value": 2
+      }
+    },
+    "secondary": [
+      {
+        "id": "tong",
+        "text": "Không người Tống nào của Chiêu Văn Vương gục",
+        "condition": {
+          "type": "counter-at-most",
+          "counter": "down:tong",
+          "value": 0
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "quoc-toan",
+        "text": "Trần Quốc Toản tự tay hạ 1 phó tướng",
+        "condition": {
+          "type": "any",
+          "of": [
+            {
+              "type": "counter-at-least",
+              "counter": "down-by:tran-quoc-toan:pho-1",
+              "value": 1
+            },
+            {
+              "type": "counter-at-least",
+              "counter": "down-by:tran-quoc-toan:pho-2",
+              "value": 1
+            }
+          ]
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "lau",
+        "text": "Đánh từ lau sậy: không ai gục, xong trong 9 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 9
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "chien-ma-lenh": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Lau sậy hai bên sông che quân ta. Lượt 2 quân Nguyên thấy người Tống trong hàng ngũ ta: Sĩ khí của chúng sụt.",
+    "Quân người Tống đứng kề Trần Nhật Duật đánh mạnh hơn.",
+    "Bến Hàm Tử phía tây nam còn một chiến thuyền chưa ra trận."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "tran-nhat-duat",
+      "tran-quoc-toan",
+      "tran-hung-dao",
+      "tran-quang-khai"
+    ]
+  },
+  "dialogues": {
+    "pre": "p6-ch09-pre",
+    "post": "p6-ch09-post"
+  },
+  "finds": [
+    {
+      "id": "ben-ham-tu",
+      "at": [
+        4,
+        19
+      ],
+      "name": "Bến Hàm Tử",
+      "loot": {
+        "item": "luong-kho"
+      }
+    },
+    {
+      "id": "lang-nam",
+      "at": [
+        11,
+        19
+      ],
+      "name": "Làng bờ nam",
+      "loot": {
+        "materials": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,583 @@
+{
+  "id": "p7-ch03",
+  "part": 7,
+  "stage": 1,
+  "number": 3,
+  "title": "Giải Vây Nghệ An (1380)",
+  "context": "Tháng 2 năm 1380 Chiêm Thành xúi người Tân Bình, Thuận Hóa ra cướp Nghệ An, Diễn Châu, bắt người cướp của (Toàn thư). Toàn thư không chép trận vây thành nào ở Nghệ An; trận giải vây là hư cấu. Hà Đức Lân và Lương Nguyên Bưu về sau làm quan Hành khiển, cùng chết với Trần Khát Chân năm 1399; việc họ ở Nghệ An và theo ông từ đây là suy diễn.",
+  "seed": 7103,
+  "map": {
+    "legend": {
+      "c": "cave",
+      "W": "citadel-wall",
+      "f": "forest",
+      "F": "fort",
+      "g": "gate",
+      "h": "hill",
+      ".": "plain",
+      "=": "road",
+      "L": "smithy",
+      "v": "village"
+    },
+    "rows": [
+      "fffff...fff.................ffff",
+      "fffff...fff.........h.......ffff",
+      "fffffff.......hh................",
+      ".....ff.........................",
+      ".....ff................f........",
+      ".....ff................f........",
+      ".....ff................f........",
+      ".....f.....WWWWgWWWW...f........",
+      ".....ff....W.......W...f........",
+      ".....ff....W.......W...f...h....",
+      "===========g...F...g============",
+      ".....ff....W.......W...f........",
+      ".....ff....W.......W...f........",
+      ".....f.....WWWWgWWWW...f.....L..",
+      ".....ff................f........",
+      ".....ff................f........",
+      ".....ff................f........",
+      ".c...ff................f........",
+      "..vv.ff.......hh................",
+      "fffffff..ffff.............ffffff",
+      "fffff....ffff.............ffffff",
+      "fffff....ffff.............ffffff"
+    ]
+  },
+  "areas": {
+    "thanh": {
+      "rect": [
+        12,
+        8,
+        18,
+        12
+      ]
+    },
+    "gac-voi-1": {
+      "rect": [
+        24,
+        0,
+        27,
+        3
+      ]
+    },
+    "gac-voi-2": {
+      "rect": [
+        24,
+        18,
+        27,
+        21
+      ]
+    },
+    "lang-tho-san": {
+      "tiles": [
+        [
+          2,
+          18
+        ],
+        [
+          3,
+          18
+        ]
+      ]
+    }
+  },
+  "turnLimit": 10,
+  "startingSupply": 60,
+  "startingMorale": 55,
+  "player": [
+    {
+      "id": "tran-khat-chan",
+      "unitId": "tran-khat-chan",
+      "at": [
+        29,
+        10
+      ]
+    },
+    {
+      "id": "cq-1",
+      "unitId": "cam-quan-p7",
+      "at": [
+        28,
+        9
+      ]
+    },
+    {
+      "id": "cq-2",
+      "unitId": "cam-quan-p7",
+      "at": [
+        28,
+        11
+      ]
+    },
+    {
+      "id": "ky-1",
+      "unitId": "ky-binh-p7",
+      "at": [
+        30,
+        9
+      ]
+    },
+    {
+      "id": "cung-1",
+      "unitId": "cung-thu-p7",
+      "at": [
+        30,
+        11
+      ]
+    },
+    {
+      "id": "ky-2",
+      "unitId": "ky-binh-p7",
+      "at": [
+        29,
+        12
+      ]
+    },
+    {
+      "id": "ha-duc-lan",
+      "unitId": "ha-duc-lan",
+      "at": [
+        15,
+        10
+      ],
+      "tag": "hai-nguoi"
+    },
+    {
+      "id": "luong-nguyen-buu",
+      "unitId": "luong-nguyen-buu",
+      "at": [
+        2,
+        1
+      ],
+      "tag": "hai-nguoi"
+    },
+    {
+      "id": "thu-1",
+      "unitId": "cam-quan-p7",
+      "at": [
+        14,
+        9
+      ]
+    },
+    {
+      "id": "thu-2",
+      "unitId": "cung-thu-p7",
+      "at": [
+        16,
+        11
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "tuong",
+      "unitId": "tuong-chiem-p7",
+      "at": [
+        21,
+        10
+      ],
+      "behavior": "hold",
+      "isBoss": true
+    },
+    {
+      "id": "trai-1",
+      "unitId": "trai-chiem-p7",
+      "at": [
+        21,
+        5
+      ],
+      "tag": "trai"
+    },
+    {
+      "id": "trai-2",
+      "unitId": "trai-chiem-p7",
+      "at": [
+        21,
+        16
+      ],
+      "tag": "trai"
+    },
+    {
+      "id": "lc-1",
+      "unitId": "linh-chiem-p7",
+      "at": [
+        20,
+        9
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "lc-2",
+      "unitId": "linh-chiem-p7",
+      "at": [
+        20,
+        11
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "lc-3",
+      "unitId": "linh-chiem-p7",
+      "at": [
+        15,
+        6
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "lc-4",
+      "unitId": "linh-chiem-p7",
+      "at": [
+        15,
+        14
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "lc-5",
+      "unitId": "linh-chiem-p7",
+      "at": [
+        10,
+        10
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "cc-1",
+      "unitId": "cung-chiem-p7",
+      "at": [
+        13,
+        5
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "cc-2",
+      "unitId": "cung-chiem-p7",
+      "at": [
+        17,
+        15
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "cc-3",
+      "unitId": "cung-chiem-p7",
+      "at": [
+        24,
+        10
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "voi-1",
+      "unitId": "voi-chiem-p7",
+      "at": [
+        25,
+        1
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-voi-1"
+    },
+    {
+      "id": "voi-2",
+      "unitId": "voi-chiem-p7",
+      "at": [
+        25,
+        20
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-voi-2"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 4,
+      "units": [
+        {
+          "id": "lc-6",
+          "unitId": "linh-chiem-p7",
+          "at": [
+            8,
+            21
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "lc-7",
+          "unitId": "linh-chiem-p7",
+          "at": [
+            20,
+            21
+          ],
+          "behavior": "charge"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "units": [
+        {
+          "id": "lc-8",
+          "unitId": "linh-chiem-p7",
+          "at": [
+            8,
+            0
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "cc-4",
+          "unitId": "cung-chiem-p7",
+          "at": [
+            20,
+            0
+          ],
+          "behavior": "in-range"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "buu",
+      "trigger": {
+        "turn": 1,
+        "phase": "player"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p7-ch03-duong-mon"
+        }
+      ]
+    },
+    {
+      "id": "cong-thanh",
+      "trigger": {
+        "turn": 3,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Quân Chiêm bắt đầu đánh vào thành."
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "lc-3",
+            "lc-4",
+            "lc-5"
+          ],
+          "behavior": "charge"
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "cc-1",
+            "cc-2"
+          ],
+          "behavior": "in-range"
+        }
+      ]
+    },
+    {
+      "id": "thang",
+      "trigger": {
+        "defeated": "tuong"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p7-ch03-giai-vay"
+        }
+      ]
+    },
+    {
+      "id": "lang-tho-san",
+      "trigger": {
+        "reached": "lang-tho-san"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p7-ch03-tho-san"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "ts-1",
+              "unitId": "dan-binh-p7",
+              "at": [
+                3,
+                17
+              ],
+              "auto": true,
+              "behavior": "charge"
+            },
+            {
+              "id": "ts-2",
+              "unitId": "dan-binh-p7",
+              "at": [
+                4,
+                18
+              ],
+              "auto": true,
+              "behavior": "charge"
+            }
+          ]
+        },
+        {
+          "type": "supply",
+          "value": 10
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong hang",
+      "at": [
+        1,
+        17
+      ],
+      "loot": {
+        "weapon": "cung-go"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trong thành",
+      "at": [
+        12,
+        8
+      ],
+      "loot": {
+        "promo": "an-trien"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương trên đồi",
+      "at": [
+        20,
+        1
+      ],
+      "loot": {
+        "item": "ruou-khao-quan"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Hạ tướng Chiêm vây thành trong 10 lượt",
+      "condition": {
+        "type": "defeat-unit",
+        "unitId": "tuong"
+      }
+    },
+    "secondary": [
+      {
+        "id": "hai-nguoi",
+        "text": "Hà Đức Lân và Lương Nguyên Bưu đều không gục",
+        "condition": {
+          "type": "counter-at-most",
+          "counter": "down:hai-nguoi",
+          "value": 0
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "trai",
+        "text": "Phá cả 2 doanh trại Chiêm",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "down:trai",
+          "value": 2
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không ai gục, xong trong 8 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 8
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "chien-ma-lenh": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Thành Nghệ An ở giữa bản đồ, quân ta đến từ phía đông. Lương Nguyên Bưu đang ở rừng tây bắc: dải rừng hai bên là đường mòn đánh vòng ra sau lưng quân Chiêm.",
+    "Voi chiến giữ hai góc đông, chỉ đánh khi quân ta bước vào khu của chúng.",
+    "Làng thợ săn ở góc tây nam biết đường rừng: tới đó họ ra đánh cùng."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "tran-khat-chan",
+      "ha-duc-lan",
+      "luong-nguyen-buu"
+    ]
+  },
+  "dialogues": {
+    "pre": "p7-ch03-pre",
+    "post": "p7-ch03-post"
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        29,
+        13
+      ],
+      "name": "Lò rèn ven đường",
+      "loot": {
+        "weapon": "giao-sat"
+      }
+    },
+    {
+      "id": "lang-ts",
+      "at": [
+        3,
+        18
+      ],
+      "name": "Làng thợ săn",
+      "loot": {
+        "item": "thuoc-nam"
+      }
+    }
+  ]
+}

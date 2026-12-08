@@ -1,0 +1,455 @@
+{
+  "id": "p1-ch06",
+  "part": 1,
+  "stage": 2,
+  "number": 6,
+  "title": "Mật Thám Thành Đại La",
+  "context": "Năm 937 nha tướng Kiều Công Tiễn giết Dương Đình Nghệ, chiếm thành Đại La. Ngô Quyền dẫn vài người lẻn vào thành dò thực hư. Mật thư Công Tiễn gửi Nam Hán là hư cấu; sử chỉ chép Công Tiễn sai người cầu cứu Nam Hán.",
+  "seed": 935,
+  "map": {
+    "rows": [
+      "...............v....hhhhh....fff",
+      ".............vv.....hhhhh....fff",
+      "fffff........................fff",
+      "fffff...wwwwwwwwwwwwwwwwwwww.fff",
+      "fffff...wWWWWWWWWWWWWWWWWWWw.fff",
+      "........wW..Lv...=....WWWWWw.fff",
+      "........wR.......=..F.W..WWw.fff",
+      "........wW.......=....W..WWw....",
+      "........wW....F..=....WGWWWw....",
+      "........wW......P=PP......Ww....",
+      "========bg================Ww.hhh",
+      "........wW......P=PP......Ww.hhh",
+      "........wW.......=........Ww.hhh",
+      "hhhh....wW.F.fff.=........Ww.hhh",
+      "hhhh....wR...fff.=........Ww.hhh",
+      "hhhh....wW.v.fff.=..vv....Ww....",
+      "hhhh....wW..v....=........Ww....",
+      "........wWWWWWWWWWWWWWWWWWWw....",
+      "....fff.wwwwwwwwwwwwwwwwwwww....",
+      "....fff.....................rrrr",
+      "....fff...sssssssssss.......rrrr",
+      "..........sssssssssss.......rrrr"
+    ],
+    "legend": {
+      "b": "bridge",
+      "W": "citadel-wall",
+      "f": "forest",
+      "F": "fort",
+      "g": "gate",
+      "G": "gate-closed",
+      "h": "hill",
+      "P": "palace",
+      ".": "plain",
+      "R": "rampart",
+      "r": "river",
+      "=": "road",
+      "w": "shallow-water",
+      "L": "smithy",
+      "s": "swamp",
+      "v": "village"
+    }
+  },
+  "areas": {
+    "thoat": {
+      "rect": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    "command": {
+      "rect": [
+        16,
+        9,
+        19,
+        11
+      ]
+    },
+    "quan-ruou": {
+      "rect": [
+        13,
+        1,
+        14,
+        1
+      ]
+    },
+    "thang-day": {
+      "tiles": [
+        [
+          14,
+          4
+        ]
+      ]
+    },
+    "kho-vu-khi": {
+      "tiles": [
+        [
+          23,
+          8
+        ]
+      ]
+    }
+  },
+  "turnLimit": 14,
+  "startingSupply": 70,
+  "startingMorale": 65,
+  "player": [
+    {
+      "id": "ngo-quyen",
+      "unitId": "ngo-quyen",
+      "at": [
+        1,
+        20
+      ]
+    },
+    {
+      "id": "dinh-cong-tru",
+      "unitId": "dinh-cong-tru",
+      "at": [
+        0,
+        19
+      ]
+    },
+    {
+      "id": "no-thu",
+      "unitId": "no-thu-ai-chau",
+      "at": [
+        2,
+        21
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "thap-1",
+      "unitId": "thap-no",
+      "at": [
+        9,
+        6
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "thap-2",
+      "unitId": "thap-no",
+      "at": [
+        9,
+        14
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "gac-1",
+      "unitId": "linh-gac-dem",
+      "at": [
+        15,
+        9
+      ],
+      "behavior": "guard-area",
+      "guardArea": "command"
+    },
+    {
+      "id": "gac-2",
+      "unitId": "linh-gac-dem",
+      "at": [
+        15,
+        11
+      ],
+      "behavior": "guard-area",
+      "guardArea": "command"
+    },
+    {
+      "id": "gac-3",
+      "unitId": "linh-gac-dem",
+      "at": [
+        17,
+        6
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "gac-4",
+      "unitId": "linh-gac-dem",
+      "at": [
+        17,
+        14
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "gac-5",
+      "unitId": "cung-thu-don",
+      "at": [
+        20,
+        10
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "tuan-1",
+      "unitId": "linh-gac-dem",
+      "at": [
+        5,
+        10
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "gac-6",
+      "unitId": "linh-gac-dem",
+      "at": [
+        10,
+        10
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "gac-kho",
+      "unitId": "linh-khien-don",
+      "at": [
+        23,
+        9
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "tuan-2",
+      "unitId": "linh-gac-dem",
+      "at": [
+        14,
+        2
+      ],
+      "behavior": "hold"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "lay-thu",
+      "trigger": {
+        "counter": "collected:mat-thu",
+        "atLeast": 1
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Mất mật thư: trong thành nổi trống báo động."
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "gac-1",
+            "gac-2",
+            "gac-3",
+            "gac-4",
+            "tuan-1",
+            "gac-6",
+            "tuan-2"
+          ],
+          "behavior": "charge"
+        },
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "duoi-1",
+              "unitId": "linh-gac-dem",
+              "at": [
+                16,
+                5
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "duoi-2",
+              "unitId": "linh-gac-dem",
+              "at": [
+                18,
+                5
+              ],
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thang-day",
+      "trigger": {
+        "reached": "quan-ruou"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "thang-day",
+          "terrain": "rampart"
+        },
+        {
+          "type": "scene",
+          "id": "p1-ch06-thang-day"
+        }
+      ]
+    },
+    {
+      "id": "mo-kho",
+      "trigger": {
+        "counter": "collected:chia-khoa",
+        "atLeast": 1
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "kho-vu-khi",
+          "terrain": "gate"
+        },
+        {
+          "type": "notice",
+          "text": "Chìa khóa vừa ổ: cửa kho vũ khí mở."
+        }
+      ]
+    }
+  ],
+  "vision": 2,
+  "items": [
+    {
+      "id": "mat-thu",
+      "tag": "mat-thu",
+      "name": "Mật thư của Kiều Công Tiễn",
+      "at": [
+        17,
+        10
+      ]
+    },
+    {
+      "id": "chia-khoa",
+      "tag": "chia-khoa",
+      "name": "Chìa khóa kho vũ khí",
+      "at": [
+        11,
+        13
+      ]
+    },
+    {
+      "id": "ruong-hiem",
+      "tag": "ruong",
+      "name": "Rương thợ rèn bỏ lại",
+      "at": [
+        24,
+        6
+      ],
+      "loot": {
+        "materials": 3
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Lấy Mật Thư ở điện giữa thành rồi đưa một người ra vùng thoát góc tây bắc",
+      "condition": {
+        "type": "all",
+        "of": [
+          {
+            "type": "collect",
+            "itemTag": "mat-thu",
+            "count": 1
+          },
+          {
+            "type": "units-in-area",
+            "area": "thoat"
+          }
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "chia-khoa",
+        "text": "Trộm Chìa Khóa Kho Vũ Khí",
+        "condition": {
+          "type": "collect",
+          "itemTag": "chia-khoa",
+          "count": 1
+        },
+        "reward": {
+          "weapons": [
+            "no-cung"
+          ]
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "no-thu",
+        "text": "Nỏ thủ Ái Châu hạ một lính gác",
+        "condition": {
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "no-thu"
+          ],
+          "value": 1
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "lang-le",
+        "text": "Không đơn vị nào gục, xong trong 11 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 11
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "chien-ma-lenh": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Trận đêm: chỉ thấy địch trong 2 ô quanh quân ta.",
+    "Cửa tây có lính gác. Phố quán ngoài cửa bắc đông người qua lại, có khi có người giúp.",
+    "Lấy mật thư là cả thành báo động: tính đường rút trước khi vào điện.",
+    "Chỉ cần một người đứng ở vùng thoát (góc tây bắc) sau khi đã có mật thư. Kho vũ khí mở bằng chìa khóa."
+  ],
+  "rewards": {
+    "materials": 1
+  },
+  "deployment": {
+    "forced": [
+      "ngo-quyen"
+    ]
+  },
+  "dialogues": {
+    "pre": "p1-ch06-pre",
+    "post": "p1-ch06-post"
+  },
+  "finds": [
+    {
+      "id": "lo-ren-thanh",
+      "at": [
+        12,
+        5
+      ],
+      "name": "Lò rèn trong thành",
+      "loot": {
+        "weapon": "kiem-sat"
+      }
+    }
+  ]
+}

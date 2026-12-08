@@ -6,6 +6,13 @@
   --color-muc: #1f1a14;
   --color-son: #9b2d20;
   --color-dam: #6b5d4b;
+
+  /* Nhận diện "sách bản đồ" (logo 06/12/2026): nền chàm sẫm có lưới, chữ vàng đồng, đỏ son. */
+  --color-cham: #162a31;
+  --color-cham-nhat: #24474b;
+  --color-vang: #d9a441;
+  --color-vang-nhat: #f3d58a;
+  --color-giay-cu: #ecdcb6;
 }
 
 html {
@@ -15,4 +22,36 @@ html {
 
 body {
   font-family: "Noto Serif", "Times New Roman", serif;
+}
+
+/* Màn mang nhận diện mới (trang đầu, màn tiêu đề): nền chàm có lưới bản đồ. */
+.scene-cham {
+  background-color: var(--color-cham);
+  background-image:
+    radial-gradient(ellipse at 50% 35%, rgb(36 71 75 / 0.55), transparent 70%),
+    linear-gradient(rgb(59 90 92 / 0.28) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(59 90 92 / 0.28) 1px, transparent 1px);
+  background-size:
+    100% 100%,
+    48px 48px,
+    48px 48px;
+  color: var(--color-giay-cu);
+}
+
+@layer components {
+  .btn {
+    @apply min-h-11 rounded bg-son px-4 py-2 font-semibold text-giay transition-colors hover:bg-son/85 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-muc disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-ghost {
+    @apply min-h-11 rounded border border-dam/50 px-4 py-2 transition-colors hover:bg-dam/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-muc;
+  }
+  .scene-cham .btn-ghost {
+    @apply border-vang/60 text-vang-nhat hover:bg-vang/10 focus-visible:outline-vang;
+  }
+  .scene-cham .btn {
+    @apply border border-vang/70 focus-visible:outline-vang;
+  }
+  .zoom-btn {
+    @apply flex size-11 items-center justify-center rounded border border-dam/50 bg-giay/90 text-xl leading-none shadow-sm hover:bg-dam/10 focus-visible:outline-2 focus-visible:outline-muc;
+  }
 }

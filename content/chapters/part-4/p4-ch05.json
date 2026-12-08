@@ -1,0 +1,611 @@
+{
+  "id": "p4-ch05",
+  "part": 4,
+  "stage": 2,
+  "number": 5,
+  "title": "Hành Quân Dời Đô (1010)",
+  "context": "Mùa thu năm 1010, Lý Thái Tổ dời đô từ Hoa Lư ra thành Đại La; thuyền ngự tạm đỗ dưới thành thì có rồng vàng hiện lên, nhân đó đổi tên là Thăng Long (Toàn thư). Ghềnh xoáy, cá sấu ở bãi cạn và cướp thủy dọc đường là chi tiết của game.",
+  "seed": 4105,
+  "map": {
+    "legend": {
+      "B": "ferry",
+      "f": "forest",
+      "F": "fort",
+      "h": "hill",
+      "m": "mudflat",
+      ".": "plain",
+      "r": "river",
+      "=": "road",
+      "w": "shallow-water",
+      "v": "village"
+    },
+    "rows": [
+      "...fff........fff...............",
+      "...fff........fff..vv...........",
+      "...........==================FFF",
+      "============..........fff....FFF",
+      ".......ff...wwwwwwww..fff.hh.FFF",
+      ".vv....ff...rrrrrrrr..fff....FFF",
+      "............rrwrrrrr............",
+      "wwwwwwwwwwwwrrrrmmrrwwwwwwwwwwBB",
+      "rrrrrrrrrrrrrrrrmmrrrrrrrrrrrrBB",
+      "rrrrrrrrrwrrrrrrrrwrrrrwrrrrrrBB",
+      "rrrrrmmmrrrrrrrrrrrrrrrrrmmrrrBB",
+      "rrrrrmmmrrrrrrrrrrrrrrrrrmmrrrBB",
+      "rrrrwrrrrrrrrrwwwwwwrrrrrrrrwrBB",
+      "rrrrrrrrrrrrrr......rrrrrrrrrrBB",
+      "wwwwwwwwwwww........wwwwwwwwwwBB",
+      ".........hh......h..............",
+      ".......vv....................vvv",
+      "================================",
+      "............fff..............vvv",
+      "..fff.......fff.....ffff.....vvv",
+      "..fff...............ffff..h.....",
+      "..fff..........................."
+    ]
+  },
+  "areas": {
+    "ben": {
+      "rect": [
+        30,
+        7,
+        31,
+        14
+      ]
+    },
+    "ghenh": {
+      "tiles": [
+        [
+          9,
+          9
+        ],
+        [
+          4,
+          12
+        ],
+        [
+          14,
+          6
+        ],
+        [
+          18,
+          9
+        ],
+        [
+          23,
+          9
+        ],
+        [
+          28,
+          12
+        ]
+      ]
+    },
+    "bai-sau-1": {
+      "rect": [
+        4,
+        9,
+        8,
+        12
+      ]
+    },
+    "bai-sau-2": {
+      "rect": [
+        15,
+        6,
+        18,
+        9
+      ]
+    },
+    "bai-sau-3": {
+      "rect": [
+        24,
+        9,
+        27,
+        12
+      ]
+    },
+    "lang-bac": {
+      "tiles": [
+        [
+          20,
+          1
+        ]
+      ]
+    }
+  },
+  "turnLimit": 14,
+  "startingSupply": 70,
+  "startingMorale": 65,
+  "player": [
+    {
+      "id": "ngu-1",
+      "unitId": "thuyen-ngu",
+      "at": [
+        0,
+        9
+      ]
+    },
+    {
+      "id": "ngu-2",
+      "unitId": "thuyen-ngu",
+      "at": [
+        0,
+        10
+      ]
+    },
+    {
+      "id": "ngu-3",
+      "unitId": "thuyen-ngu",
+      "at": [
+        0,
+        11
+      ]
+    },
+    {
+      "id": "ngu-4",
+      "unitId": "thuyen-ngu",
+      "at": [
+        0,
+        12
+      ]
+    },
+    {
+      "id": "thuy-1",
+      "unitId": "thuy-quan-ly",
+      "at": [
+        1,
+        9
+      ]
+    },
+    {
+      "id": "thuy-2",
+      "unitId": "thuy-quan-ly",
+      "at": [
+        1,
+        12
+      ]
+    },
+    {
+      "id": "ly-cong-uan",
+      "unitId": "ly-cong-uan-p4",
+      "at": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": "dao-cam-moc",
+      "unitId": "dao-cam-moc",
+      "at": [
+        0,
+        4
+      ]
+    },
+    {
+      "id": "dt-cung-1",
+      "unitId": "cung-dien-tien",
+      "at": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "le-phung-hieu",
+      "unitId": "le-phung-hieu",
+      "at": [
+        2,
+        16
+      ]
+    },
+    {
+      "id": "ly-nhan-nghia",
+      "unitId": "ly-nhan-nghia",
+      "at": [
+        1,
+        16
+      ]
+    },
+    {
+      "id": "van-hanh",
+      "unitId": "van-hanh",
+      "at": [
+        0,
+        16
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "cuop-1",
+      "unitId": "thuyen-cuop",
+      "at": [
+        10,
+        12
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "cuop-2",
+      "unitId": "thuyen-cuop",
+      "at": [
+        13,
+        8
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "cuop-3",
+      "unitId": "thuyen-cuop",
+      "at": [
+        19,
+        6
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "cuop-4",
+      "unitId": "thuyen-cuop",
+      "at": [
+        22,
+        12
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "dau-so",
+      "unitId": "dau-so-cuop-thuy",
+      "at": [
+        27,
+        9
+      ],
+      "behavior": "hold",
+      "isBoss": true
+    },
+    {
+      "id": "bo-1",
+      "unitId": "cung-cuop-dai-la",
+      "at": [
+        9,
+        5
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "bo-2",
+      "unitId": "cung-cuop-dai-la",
+      "at": [
+        11,
+        15
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "bo-3",
+      "unitId": "giac-cuop-dai-la",
+      "at": [
+        17,
+        2
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "bo-4",
+      "unitId": "giac-cuop-dai-la",
+      "at": [
+        19,
+        16
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "bo-7",
+      "unitId": "cung-cuop-dai-la",
+      "at": [
+        24,
+        6
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "bo-8",
+      "unitId": "cung-cuop-dai-la",
+      "at": [
+        27,
+        15
+      ],
+      "behavior": "in-range"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 4,
+      "units": [
+        {
+          "id": "cuop-5",
+          "unitId": "thuyen-cuop",
+          "at": [
+            31,
+            9
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "cuop-6",
+          "unitId": "thuyen-cuop",
+          "at": [
+            31,
+            12
+          ],
+          "behavior": "charge"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "units": [
+        {
+          "id": "bo-5",
+          "unitId": "giac-cuop-dai-la",
+          "at": [
+            31,
+            17
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "bo-6",
+          "unitId": "giac-cuop-dai-la",
+          "at": [
+            28,
+            2
+          ],
+          "behavior": "charge"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "xoay",
+      "trigger": {
+        "turn": 1,
+        "every": 1
+      },
+      "effects": [
+        {
+          "type": "damage",
+          "area": "ghenh",
+          "value": 4,
+          "text": "Nước xoáy ở ghềnh quăng quật thuyền bè."
+        }
+      ]
+    },
+    {
+      "id": "rong",
+      "trigger": {
+        "reached": "ben",
+        "unitId": "ngu-1"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p4-ch05-rong"
+        },
+        {
+          "type": "morale",
+          "faction": "player",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-bac",
+      "trigger": {
+        "reached": "lang-bac"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p4-ch05-lang-bac"
+        },
+        {
+          "type": "supply",
+          "value": 8
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "dan-dai-la-1",
+              "unitId": "dan-binh",
+              "at": [
+                19,
+                1
+              ],
+              "auto": true,
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương của đầu sỏ",
+      "at": [
+        31,
+        3
+      ],
+      "loot": {
+        "promo": "chien-ma-lenh"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương bờ nam",
+      "at": [
+        3,
+        21
+      ],
+      "loot": {
+        "weapon": "giao-ky"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Đưa cả 4 thuyền ngự vào bến Đại La",
+      "condition": {
+        "type": "units-in-area",
+        "area": "ben",
+        "units": [
+          "ngu-1",
+          "ngu-2",
+          "ngu-3",
+          "ngu-4"
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "nhanh",
+        "text": "Xong trong 12 lượt",
+        "condition": {
+          "type": "turns-at-most",
+          "value": 12
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "phung-hieu",
+        "text": "Lê Phụng Hiểu hạ ít nhất 2 địch",
+        "condition": {
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "le-phung-hieu"
+          ],
+          "value": 2
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không đơn vị nào gục, hạ đầu sỏ cướp thủy",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "defeat-unit",
+              "unitId": "dau-so"
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "binh-phu": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Ô nước nông giữa dòng là ghềnh xoáy: thuyền nào đứng đó đầu lượt mất 4 HP. Bãi bồi giữa sông thuyền không qua được.",
+    "Thuyền ngự gục là thua. Quân bộ đi hai bờ dẹp cung thủ cướp.",
+    "Cá sấu nằm ở ba bãi bồi giữa sông: chúng chỉ vồ ai lại gần bãi của chúng, kể cả thuyền cướp.",
+    "Làng bờ bắc phía trên khúc quanh bị cướp quấy: dẹp xong thì dân góp lương và người."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "ngu-1",
+      "ngu-2",
+      "ngu-3",
+      "ngu-4",
+      "ly-cong-uan"
+    ]
+  },
+  "dialogues": {
+    "pre": "p4-ch05-pre",
+    "post": "p4-ch05-post"
+  },
+  "wild": [
+    {
+      "id": "sau-1",
+      "unitId": "ca-sau",
+      "at": [
+        6,
+        10
+      ],
+      "territory": "bai-sau-1",
+      "onZeroHp": "retreat",
+      "tag": "ca-sau"
+    },
+    {
+      "id": "sau-2",
+      "unitId": "ca-sau",
+      "at": [
+        16,
+        7
+      ],
+      "territory": "bai-sau-2",
+      "onZeroHp": "retreat",
+      "tag": "ca-sau"
+    },
+    {
+      "id": "sau-3",
+      "unitId": "ca-sau",
+      "at": [
+        25,
+        11
+      ],
+      "territory": "bai-sau-3",
+      "onZeroHp": "retreat",
+      "tag": "ca-sau"
+    }
+  ],
+  "finds": [
+    {
+      "id": "lang-bac",
+      "at": [
+        20,
+        1
+      ],
+      "name": "Làng bờ bắc",
+      "loot": {
+        "item": "luong-kho"
+      }
+    },
+    {
+      "id": "lang-nam",
+      "at": [
+        8,
+        16
+      ],
+      "name": "Làng bờ nam",
+      "loot": {
+        "item": "thuoc-nam"
+      }
+    }
+  ]
+}

@@ -1,0 +1,542 @@
+{
+  "id": "p4-ch08",
+  "part": 4,
+  "stage": 3,
+  "number": 8,
+  "title": "Chinh Phạt Diễn Châu (1012)",
+  "context": "Năm 1012 Lý Thái Tổ thân đi đánh Diễn Châu; khi về đến Vũng Biện gặp trời tối sầm, gió sấm dữ dội, vua đốt hương khấn trời thì gió sấm yên (Toàn thư). Ba tù trưởng và bãi lội trên sông là chi tiết của game; trận gió sấm được dời vào cuối trận.",
+  "seed": 4108,
+  "map": {
+    "legend": {
+      "Z": "ford-lam",
+      "f": "forest",
+      "F": "fort",
+      "g": "gate",
+      "h": "hill",
+      ".": "plain",
+      "r": "river",
+      "=": "road",
+      "v": "village"
+    },
+    "rows": [
+      "fff...........rrr...........fff.",
+      "fff...........rrr..fff......fff.",
+      "fff........h..rrr..fff....FFFFF.",
+      "..............rrr.........F...F.",
+      ".....ff.......rrr........=g...F.",
+      ".....ff.......ZZZ........=F...F.",
+      "..............rrr........=FFFFF.",
+      "........hh....rrr...hh...=......",
+      "..............rrr........=......",
+      "..............rrr........=......",
+      "==============rrr===============",
+      "..............rrr...............",
+      "..............rrr...............",
+      "....h.......v.rrr...............",
+      "..............rrr.....fff.......",
+      "..............rrr.....fff..hh...",
+      "...fff........ZZZ.....fff.......",
+      "...fff........rrr...............",
+      "...fff........rrr............fff",
+      ".........fff..rrr............fff",
+      ".........fff..rrr............fff",
+      "..............rrr............fff"
+    ],
+    "environment": {
+      "kind": "tide",
+      "pattern": [
+        "high",
+        "high",
+        "low",
+        "low"
+      ],
+      "startTurn": 1,
+      "overrides": {
+        "ford-lam": {
+          "high": "river",
+          "low": "shallow-water"
+        }
+      },
+      "trapTile": "ford-lam",
+      "trapMoveTypes": [],
+      "trapDamagePct": 0
+    }
+  },
+  "areas": {
+    "lam": {
+      "rect": [
+        14,
+        0,
+        16,
+        21
+      ]
+    },
+    "ben-do": {
+      "tiles": [
+        [
+          12,
+          13
+        ]
+      ]
+    },
+    "cau-tre": {
+      "tiles": [
+        [
+          14,
+          12
+        ],
+        [
+          15,
+          12
+        ],
+        [
+          16,
+          12
+        ]
+      ]
+    }
+  },
+  "turnLimit": 15,
+  "startingSupply": 70,
+  "startingMorale": 65,
+  "player": [
+    {
+      "id": "ly-cong-uan",
+      "unitId": "ly-cong-uan-p4",
+      "at": [
+        2,
+        10
+      ]
+    },
+    {
+      "id": "dao-cam-moc",
+      "unitId": "dao-cam-moc",
+      "at": [
+        1,
+        10
+      ]
+    },
+    {
+      "id": "van-hanh",
+      "unitId": "van-hanh",
+      "at": [
+        1,
+        9
+      ]
+    },
+    {
+      "id": "le-phung-hieu",
+      "unitId": "le-phung-hieu",
+      "at": [
+        3,
+        10
+      ]
+    },
+    {
+      "id": "ly-nhan-nghia",
+      "unitId": "ly-nhan-nghia",
+      "at": [
+        2,
+        9
+      ]
+    },
+    {
+      "id": "dt-bo-1",
+      "unitId": "quan-dien-tien",
+      "at": [
+        3,
+        11
+      ]
+    },
+    {
+      "id": "dt-cung-1",
+      "unitId": "cung-dien-tien",
+      "at": [
+        2,
+        11
+      ]
+    },
+    {
+      "id": "dt-ky-1",
+      "unitId": "ky-dien-tien",
+      "at": [
+        1,
+        11
+      ]
+    },
+    {
+      "id": "lang-1",
+      "unitId": "lang-ven-de",
+      "at": [
+        24,
+        1
+      ],
+      "tag": "lang"
+    },
+    {
+      "id": "lang-2",
+      "unitId": "lang-ven-de",
+      "at": [
+        21,
+        19
+      ],
+      "tag": "lang"
+    },
+    {
+      "id": "lang-3",
+      "unitId": "lang-ven-de",
+      "at": [
+        7,
+        16
+      ],
+      "tag": "lang"
+    }
+  ],
+  "enemies": [
+    {
+      "id": "dau-so",
+      "unitId": "dau-so-dien-chau",
+      "at": [
+        28,
+        4
+      ],
+      "behavior": "hold",
+      "isBoss": true
+    },
+    {
+      "id": "ve-1",
+      "unitId": "quan-dien-chau",
+      "at": [
+        27,
+        3
+      ],
+      "behavior": "guard-area",
+      "guardArea": "lam"
+    },
+    {
+      "id": "ve-2",
+      "unitId": "cung-dien-chau",
+      "at": [
+        29,
+        5
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "tu-1",
+      "unitId": "tu-truong-dien-chau",
+      "at": [
+        19,
+        4
+      ],
+      "behavior": "hold",
+      "tag": "tu-1"
+    },
+    {
+      "id": "tu-1-b",
+      "unitId": "quan-dien-chau",
+      "at": [
+        20,
+        4
+      ],
+      "behavior": "hold",
+      "tag": "tu-1"
+    },
+    {
+      "id": "tu-2",
+      "unitId": "tu-truong-dien-chau",
+      "at": [
+        18,
+        11
+      ],
+      "behavior": "hold",
+      "tag": "tu-2"
+    },
+    {
+      "id": "tu-2-b",
+      "unitId": "quan-dien-chau",
+      "at": [
+        19,
+        11
+      ],
+      "behavior": "hold",
+      "tag": "tu-2"
+    },
+    {
+      "id": "tu-3",
+      "unitId": "tu-truong-dien-chau",
+      "at": [
+        19,
+        16
+      ],
+      "behavior": "hold",
+      "tag": "tu-3"
+    },
+    {
+      "id": "tu-3-b",
+      "unitId": "cung-dien-chau",
+      "at": [
+        20,
+        17
+      ],
+      "behavior": "hold",
+      "tag": "tu-3"
+    },
+    {
+      "id": "cuop-1",
+      "unitId": "quan-dien-chau",
+      "at": [
+        9,
+        20
+      ],
+      "behavior": "raid"
+    },
+    {
+      "id": "cuop-2",
+      "unitId": "quan-dien-chau",
+      "at": [
+        8,
+        21
+      ],
+      "behavior": "raid"
+    },
+    {
+      "id": "cuop-3",
+      "unitId": "quan-dien-chau",
+      "at": [
+        31,
+        0
+      ],
+      "behavior": "raid"
+    },
+    {
+      "id": "cuop-4",
+      "unitId": "quan-dien-chau",
+      "at": [
+        31,
+        20
+      ],
+      "behavior": "raid"
+    },
+    {
+      "id": "dc-5",
+      "unitId": "quan-dien-chau",
+      "at": [
+        28,
+        8
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "dc-6",
+      "unitId": "cung-dien-chau",
+      "at": [
+        24,
+        12
+      ],
+      "behavior": "in-range"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "bao",
+      "trigger": {
+        "turn": 9
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p4-ch08-bao"
+        },
+        {
+          "type": "damage",
+          "area": "lam",
+          "value": 5,
+          "text": "Trời đất tối sầm, gió sấm dữ dội trên sông."
+        }
+      ]
+    },
+    {
+      "id": "khan",
+      "trigger": {
+        "turn": 10
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p4-ch08-khan"
+        },
+        {
+          "type": "morale",
+          "faction": "player",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "id": "ben-do",
+      "trigger": {
+        "reached": "ben-do"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "cau-tre",
+          "terrain": "bridge"
+        },
+        {
+          "type": "scene",
+          "id": "p4-ch08-ben-do"
+        }
+      ]
+    }
+  ],
+  "talks": [
+    {
+      "by": "dao-cam-moc",
+      "target": "tu-1",
+      "tag": "tu-1",
+      "scene": "p4-ch08-tu-truong"
+    },
+    {
+      "by": "dao-cam-moc",
+      "target": "tu-2",
+      "tag": "tu-2",
+      "scene": "p4-ch08-tu-truong"
+    },
+    {
+      "by": "dao-cam-moc",
+      "target": "tu-3",
+      "tag": "tu-3",
+      "scene": "p4-ch08-tu-truong"
+    }
+  ],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong đồn Diễn Châu",
+      "at": [
+        29,
+        3
+      ],
+      "loot": {
+        "promo": "chien-ma-lenh"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trong rừng",
+      "at": [
+        30,
+        20
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương bỏ lại",
+      "at": [
+        1,
+        1
+      ],
+      "supply": 6
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Hạ đầu sỏ Diễn Châu",
+      "condition": {
+        "type": "defeat-unit",
+        "unitId": "dau-so"
+      }
+    },
+    "secondary": [
+      {
+        "id": "lang",
+        "text": "Giữ 3 làng không bị phá",
+        "condition": {
+          "type": "counter-at-most",
+          "counter": "down:lang",
+          "value": 0
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "thuyet",
+        "text": "Đào Cam Mộc thuyết được cả 3 tù trưởng",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "talked",
+          "value": 3
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không ai gục, xong trong 12 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 12
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "chien-ma-lenh": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Hai bãi lội ngang sông chỉ lội qua được lúc nước ròng: 2 lượt nước lên, 2 lượt nước ròng (ròng ở lượt 3–4, 7–8…).",
+    "Đào Cam Mộc đứng kề một tù trưởng thì Đối thoại: cả toán thôi đánh. Toán cướp nhắm vào làng.",
+    "Ông lái đò ở bến bờ tây có tre để bắc cầu, qua lúc nào cũng được."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "ly-cong-uan"
+    ]
+  },
+  "dialogues": {
+    "pre": "p4-ch08-pre",
+    "post": "p4-ch08-post"
+  },
+  "finds": [
+    {
+      "id": "ben-do",
+      "at": [
+        12,
+        13
+      ],
+      "name": "Bến đò bờ tây",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
+}

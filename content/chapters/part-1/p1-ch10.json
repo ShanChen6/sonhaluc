@@ -1,0 +1,625 @@
+{
+  "id": "p1-ch10",
+  "part": 1,
+  "stage": 3,
+  "number": 10,
+  "title": "Dựng Đô Cổ Loa",
+  "context": "Năm 939 Ngô Quyền xưng vương, đóng đô ở Cổ Loa, lập Dương thị làm hoàng hậu, đặt trăm quan. Trận tập kích vào thành trong lúc dựng đô là hư cấu.",
+  "seed": 939,
+  "map": {
+    "legend": {
+      "b": "bridge",
+      "C": "cave-sealed",
+      "W": "citadel-wall",
+      "f": "forest",
+      "g": "gate",
+      "h": "hill",
+      "P": "palace",
+      ".": "plain",
+      "=": "road",
+      "w": "shallow-water",
+      "L": "smithy",
+      "v": "village"
+    },
+    "rows": [
+      "ff............................hh",
+      "..wwwwwwwwwwwwwbbwwwwwwwwwwwwwhh",
+      "..wWWWWWWWWWWWWggWWWWWWWWWWWWw..",
+      "..wWffff.......=............Ww..",
+      "..wWffff.......=.........vv.Ww..",
+      "..wWffff.......=............Ww..",
+      "..wW....WWWWWWWgWWWWWWWW....Ww..",
+      "..wW....W..............W....Ww..",
+      "..wW....W.vv........vv.W....Ww..",
+      "..wW....W.L............g....Ww..",
+      "..bg====W.....PPPP.....W====gb..",
+      "..wW....g.....PPPP.....W....Ww..",
+      "..wW....W.........WWWW.W....Ww..",
+      "..wW....W.........C..W.W....Ww..",
+      "..wW....W.........WWWW.W....Ww..",
+      "..wW....WWWWWWWWgWWWWWWW....Ww..",
+      "..wW.vv.........=.......ffffWw..",
+      "..wW............=.......ffffWw..",
+      "..wW............=.......ffffWw..",
+      "..wWWWWWWWWWWWWggWWWWWWWWWWWWw..",
+      "..wwwwwwwwwwwwwbbwwwwwwwwwwwww..",
+      "hhhh........................ffff"
+    ]
+  },
+  "areas": {
+    "center": {
+      "rect": [
+        14,
+        10,
+        17,
+        11
+      ]
+    },
+    "toi-bac": {
+      "tiles": [
+        [
+          15,
+          3
+        ],
+        [
+          16,
+          3
+        ]
+      ]
+    },
+    "cong-bac": {
+      "tiles": [
+        [
+          15,
+          2
+        ],
+        [
+          16,
+          2
+        ]
+      ]
+    },
+    "toi-dong": {
+      "tiles": [
+        [
+          27,
+          10
+        ]
+      ]
+    },
+    "cong-dong": {
+      "tiles": [
+        [
+          28,
+          10
+        ]
+      ]
+    },
+    "toi-nam": {
+      "tiles": [
+        [
+          15,
+          18
+        ],
+        [
+          16,
+          18
+        ]
+      ]
+    },
+    "cong-nam": {
+      "tiles": [
+        [
+          15,
+          19
+        ],
+        [
+          16,
+          19
+        ]
+      ]
+    },
+    "gieng-ngoc": {
+      "tiles": [
+        [
+          11,
+          13
+        ]
+      ]
+    },
+    "ham": {
+      "tiles": [
+        [
+          18,
+          13
+        ]
+      ]
+    }
+  },
+  "turnLimit": 14,
+  "startingSupply": 80,
+  "startingMorale": 70,
+  "player": [
+    {
+      "id": "ngo-quyen",
+      "unitId": "ngo-quyen",
+      "at": [
+        15,
+        9
+      ]
+    },
+    {
+      "id": "duong-tam-kha",
+      "unitId": "duong-tam-kha",
+      "at": [
+        14,
+        4
+      ]
+    },
+    {
+      "id": "dinh-cong-tru",
+      "unitId": "dinh-cong-tru",
+      "at": [
+        5,
+        10
+      ]
+    },
+    {
+      "id": "nghia-binh-1",
+      "unitId": "nghia-binh-ai-chau",
+      "at": [
+        25,
+        10
+      ]
+    },
+    {
+      "id": "thap-bac",
+      "unitId": "thap-canh-co-loa",
+      "at": [
+        10,
+        4
+      ],
+      "tag": "thap"
+    },
+    {
+      "id": "thap-tay",
+      "unitId": "thap-canh-co-loa",
+      "at": [
+        5,
+        13
+      ],
+      "tag": "thap"
+    },
+    {
+      "id": "thap-dong",
+      "unitId": "thap-canh-co-loa",
+      "at": [
+        25,
+        7
+      ],
+      "tag": "thap"
+    },
+    {
+      "id": "thap-nam",
+      "unitId": "thap-canh-co-loa",
+      "at": [
+        21,
+        17
+      ],
+      "tag": "thap"
+    },
+    {
+      "id": "no-thu",
+      "unitId": "no-thu-ai-chau",
+      "at": [
+        17,
+        4
+      ]
+    },
+    {
+      "id": "duong-nhu-ngoc",
+      "unitId": "duong-nhu-ngoc",
+      "at": [
+        16,
+        12
+      ]
+    },
+    {
+      "id": "nguyen-tat-to",
+      "unitId": "nguyen-tat-to",
+      "at": [
+        4,
+        8
+      ],
+      "moveType": "amphibious"
+    }
+  ],
+  "enemies": [
+    {
+      "id": "kich-1",
+      "unitId": "quan-tap-kich",
+      "at": [
+        0,
+        9
+      ],
+      "behavior": "raid"
+    },
+    {
+      "id": "kich-2",
+      "unitId": "quan-tap-kich",
+      "at": [
+        0,
+        12
+      ],
+      "behavior": "raid"
+    },
+    {
+      "id": "kich-cung-1",
+      "unitId": "cung-tap-kich",
+      "at": [
+        8,
+        0
+      ],
+      "behavior": "charge"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "dot-2",
+      "trigger": {
+        "turn": 3,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Một toán tập kích vượt hào phía bắc."
+        },
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "kich-3",
+              "unitId": "quan-tap-kich",
+              "at": [
+                15,
+                0
+              ],
+              "behavior": "raid"
+            },
+            {
+              "id": "kich-4",
+              "unitId": "cung-tap-kich",
+              "at": [
+                17,
+                0
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "kich-5",
+              "unitId": "quan-tap-kich",
+              "at": [
+                13,
+                0
+              ],
+              "behavior": "raid"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dot-3",
+      "trigger": {
+        "turn": 5,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Quân tập kích đánh vào cổng đông."
+        },
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "kich-6",
+              "unitId": "quan-tap-kich",
+              "at": [
+                31,
+                9
+              ],
+              "behavior": "raid"
+            },
+            {
+              "id": "kich-7",
+              "unitId": "quan-tap-kich",
+              "at": [
+                31,
+                11
+              ],
+              "behavior": "raid"
+            },
+            {
+              "id": "kich-8",
+              "unitId": "thu-linh-tap-kich",
+              "at": [
+                31,
+                10
+              ],
+              "behavior": "charge",
+              "isBoss": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dot-4",
+      "trigger": {
+        "turn": 7,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "kich-9",
+              "unitId": "quan-tap-kich",
+              "at": [
+                15,
+                21
+              ],
+              "behavior": "raid"
+            },
+            {
+              "id": "kich-10",
+              "unitId": "cung-tap-kich",
+              "at": [
+                17,
+                21
+              ],
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dot-5",
+      "trigger": {
+        "turn": 9,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Đợt tập kích cuối dồn vào cổng tây."
+        },
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "kich-11",
+              "unitId": "quan-tap-kich",
+              "at": [
+                1,
+                7
+              ],
+              "behavior": "raid"
+            },
+            {
+              "id": "kich-12",
+              "unitId": "quan-tap-kich",
+              "at": [
+                0,
+                14
+              ],
+              "behavior": "raid"
+            },
+            {
+              "id": "kich-13",
+              "unitId": "cung-tap-kich",
+              "at": [
+                1,
+                11
+              ],
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cau-bac",
+      "trigger": {
+        "reached": "toi-bac"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "cong-bac",
+          "terrain": "citadel-wall"
+        },
+        {
+          "type": "notice",
+          "text": "Cầu treo cổng bắc đã kéo lên: cổng bắc đóng."
+        }
+      ]
+    },
+    {
+      "id": "cau-dong",
+      "trigger": {
+        "reached": "toi-dong"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "cong-dong",
+          "terrain": "citadel-wall"
+        },
+        {
+          "type": "notice",
+          "text": "Cầu treo cổng đông đã kéo lên: cổng đông đóng."
+        }
+      ]
+    },
+    {
+      "id": "cau-nam",
+      "trigger": {
+        "reached": "toi-nam"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "cong-nam",
+          "terrain": "citadel-wall"
+        },
+        {
+          "type": "notice",
+          "text": "Cầu treo cổng nam đã kéo lên: cổng nam đóng."
+        }
+      ]
+    },
+    {
+      "id": "gieng-ngoc",
+      "trigger": {
+        "reached": "gieng-ngoc"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "ham",
+          "terrain": "cave"
+        },
+        {
+          "type": "scene",
+          "id": "p1-ch10-gieng-ngoc"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ruong-hiem",
+      "tag": "ruong",
+      "name": "Hòm ấn tín cũ",
+      "at": [
+        20,
+        13
+      ],
+      "loot": {
+        "promo": "an-trien"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Giữ Cổ Loa hết 10 lượt",
+      "condition": {
+        "type": "turn-reached",
+        "value": 11
+      }
+    },
+    "secondary": [
+      {
+        "id": "thap",
+        "text": "Không để mất tháp canh nào trong 4 tháp",
+        "condition": {
+          "type": "counter-at-most",
+          "counter": "down:thap",
+          "value": 0
+        },
+        "reward": {
+          "items": {
+            "binh-phu": 1
+          }
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "ngo-quyen",
+        "text": "Ngô Quyền đứng ở điện giữa thành ít nhất 1 lượt",
+        "condition": {
+          "type": "unit-action",
+          "unitId": "ngo-quyen",
+          "action": "stand-on",
+          "area": "center",
+          "turns": 1
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "morale",
+        "text": "Kết thúc trận với Sĩ khí từ 80 trở lên",
+        "condition": {
+          "type": "morale-at-least",
+          "value": 80
+        },
+        "reward": {
+          "weapons": [
+            "no-cung"
+          ]
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Tháp canh là công trình của ta: bắn cung được nhưng không di chuyển.",
+    "Đứng vào ô tời ngay trong cổng bắc, cổng đông hoặc cổng nam để kéo cầu treo, đóng cổng đó lại. Cổng tây không có tời.",
+    "Quân tập kích nhắm vào tháp canh trước.",
+    "Trong vòng thành giữa có giếng cổ; người giữ giếng biết chuyện cũ của thành."
+  ],
+  "rewards": {
+    "materials": 2,
+    "weapons": [
+      "giao-ky"
+    ]
+  },
+  "deployment": {
+    "forced": [
+      "ngo-quyen"
+    ]
+  },
+  "dialogues": {
+    "pre": "p1-ch10-pre",
+    "post": "p1-ch10-post"
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        10,
+        9
+      ],
+      "name": "Lò rèn Cổ Loa",
+      "loot": {
+        "materials": 2
+      }
+    },
+    {
+      "id": "xom-tho",
+      "at": [
+        25,
+        4
+      ],
+      "name": "Xóm thợ đắp thành",
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ]
+}

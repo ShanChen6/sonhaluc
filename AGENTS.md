@@ -1,6 +1,6 @@
 # Hướng dẫn cho AI làm việc trong repo Sơn Hà Lục
 
-Game chiến thuật theo lượt về lịch sử Việt Nam, 7 phần / 84 chương, chỉ chạy trên web. Đọc [README.md](README.md) trước.
+Game chiến thuật theo lượt về lịch sử Việt Nam, mỗi phần theo một nhân vật lịch sử (Ngô Quyền, Đinh Bộ Lĩnh, Lê Hoàn…), chỉ chạy trên web. Đọc [README.md](README.md) trước.
 
 ## Tài liệu
 
@@ -28,3 +28,13 @@ Game chiến thuật theo lượt về lịch sử Việt Nam, 7 phần / 84 ch�
 - Commit message bằng **tiếng Anh**, theo Conventional Commits (xem [git-workflow.md](docs/implementation/git-workflow.md)).
 - Tác giả và người commit: `Shan <131275070+ShanChen6@users.noreply.github.com>`.
 - **Không** thêm dòng `Co-Authored-By`, `Claude-Session`, “Generated with/by Claude Code” hay “Requested by Shan · project thread” vào commit hoặc PR.
+
+<!-- BEGIN:nextjs-agent-rules -->
+
+## This is NOT the Next.js you know
+
+This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
+
+This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
+
+<!-- END:nextjs-agent-rules -->

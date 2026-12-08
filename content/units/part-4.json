@@ -1,0 +1,563 @@
+{
+  "$comment": "Phần 4 (thiết kế 10 phần): nhân vật phe ta. Chỉ số là số tạm.",
+  "units": [
+    {
+      "id": "ly-cong-uan-p4",
+      "name": "Lý Công Uẩn",
+      "label": "Uẩn",
+      "part": 4,
+      "isHistorical": true,
+      "isProtected": true,
+      "archetypes": [
+        "lord",
+        "vanguard"
+      ],
+      "moveType": "foot",
+      "classId": "than-thuong-tuong",
+      "weaponId": "giao-sat",
+      "skills": [
+        "thien-do-chieu"
+      ],
+      "personalSkill": {
+        "name": "Thiên Đô Chiếu",
+        "text": "Bản tạm: mỗi đồng minh đứng trong 2 ô quanh Lý Công Uẩn bớt 1 Lương thảo tiêu hao mỗi lượt. (Bản theo GDD: +2 Di chuyển toàn đội trong 1 lượt, làm sau.)"
+      },
+      "level": 8,
+      "legacyOf": "ly-cong-uan",
+      "chapters": [
+        "p4-ch01",
+        "p4-ch02",
+        "p4-ch03",
+        "p4-ch04",
+        "p4-ch05",
+        "p4-ch06",
+        "p4-ch07",
+        "p4-ch08",
+        "p4-ch09"
+      ],
+      "stats": {
+        "hp": 30,
+        "atk": 11,
+        "def": 8,
+        "res": 5,
+        "dex": 10,
+        "spd": 9,
+        "lck": 9,
+        "mov": 5
+      },
+      "growthRates": {
+        "hp": 70,
+        "atk": 55,
+        "def": 45,
+        "res": 30,
+        "dex": 50,
+        "spd": 45,
+        "lck": 50,
+        "mov": 0
+      }
+    },
+    {
+      "id": "dao-cam-moc",
+      "name": "Đào Cam Mộc",
+      "label": "Mộc",
+      "part": 4,
+      "isHistorical": true,
+      "archetypes": [
+        "tactician"
+      ],
+      "moveType": "foot",
+      "classId": "muu-si",
+      "weaponId": "quat-lenh",
+      "personalSkill": {
+        "name": "Biện Sĩ Thuyết Khách",
+        "text": "Đối thoại được với đội trưởng, tù trưởng mà chương cho phép: cả toán của người ấy chịu theo, không phải đánh."
+      },
+      "level": 6,
+      "chapters": [
+        "p4-ch02",
+        "p4-ch03",
+        "p4-ch04",
+        "p4-ch05",
+        "p4-ch06",
+        "p4-ch07",
+        "p4-ch08",
+        "p4-ch09"
+      ],
+      "stats": {
+        "hp": 20,
+        "atk": 5,
+        "def": 3,
+        "res": 9,
+        "dex": 8,
+        "spd": 7,
+        "lck": 8,
+        "mov": 5
+      },
+      "growthRates": {
+        "hp": 40,
+        "atk": 25,
+        "def": 20,
+        "res": 55,
+        "dex": 50,
+        "spd": 40,
+        "lck": 50,
+        "mov": 0
+      }
+    },
+    {
+      "id": "van-hanh",
+      "name": "Vạn Hạnh",
+      "label": "Hạnh",
+      "part": 4,
+      "isHistorical": true,
+      "archetypes": [
+        "support",
+        "tactician"
+      ],
+      "moveType": "foot",
+      "classId": "thay-thuoc",
+      "weaponId": "quat-lenh",
+      "skills": [
+        "an-dan",
+        "sam-ky"
+      ],
+      "personalSkill": {
+        "name": "Sấm Ký Tiên Tri",
+        "text": "Trận đêm, sương mù: nhìn thấy địch trong ít nhất 4 ô quanh mình. Kèm An Dân: hồi 8 HP cho đồng minh đứng kề, dùng mỗi lượt."
+      },
+      "level": 7,
+      "chapters": [
+        "p4-ch03",
+        "p4-ch04",
+        "p4-ch05",
+        "p4-ch06",
+        "p4-ch07",
+        "p4-ch08"
+      ],
+      "stats": {
+        "hp": 19,
+        "atk": 3,
+        "def": 3,
+        "res": 11,
+        "dex": 7,
+        "spd": 5,
+        "lck": 10,
+        "mov": 5
+      },
+      "growthRates": {
+        "hp": 35,
+        "atk": 15,
+        "def": 20,
+        "res": 60,
+        "dex": 40,
+        "spd": 30,
+        "lck": 55,
+        "mov": 0
+      }
+    },
+    {
+      "id": "le-phung-hieu",
+      "name": "Lê Phụng Hiểu",
+      "label": "Hiểu",
+      "part": 4,
+      "isHistorical": true,
+      "archetypes": [
+        "vanguard"
+      ],
+      "moveType": "foot",
+      "classId": "son-cuoc",
+      "weaponId": "dao-phu",
+      "skills": [
+        "than-luc-bang-son"
+      ],
+      "personalSkill": {
+        "name": "Thần Lực Băng Sơn",
+        "text": "Đánh địch có Phòng thủ cao hơn mình (kể cả đá chắn, cổng) thì gây thêm 3 sát thương."
+      },
+      "level": 7,
+      "chapters": [
+        "p4-ch05",
+        "p4-ch06",
+        "p4-ch07",
+        "p4-ch08",
+        "p4-ch09",
+        "p4-ch10"
+      ],
+      "stats": {
+        "hp": 30,
+        "atk": 12,
+        "def": 6,
+        "res": 1,
+        "dex": 8,
+        "spd": 7,
+        "lck": 5,
+        "mov": 5
+      },
+      "growthRates": {
+        "hp": 80,
+        "atk": 65,
+        "def": 40,
+        "res": 15,
+        "dex": 45,
+        "spd": 40,
+        "lck": 30,
+        "mov": 0
+      }
+    },
+    {
+      "id": "ly-nhan-nghia",
+      "name": "Lý Nhân Nghĩa",
+      "label": "Nghĩa",
+      "part": 4,
+      "isHistorical": true,
+      "archetypes": [
+        "wall",
+        "flanker"
+      ],
+      "moveType": "cavalry",
+      "classId": "khinh-ky",
+      "weaponId": "giao-ky",
+      "skills": [
+        "dong-dich-truong"
+      ],
+      "personalSkill": {
+        "name": "Trung Quân Ái Quốc",
+        "text": "Đồng minh đứng kề nhận ít hơn 1 sát thương."
+      },
+      "level": 7,
+      "chapters": [
+        "p4-ch04",
+        "p4-ch05",
+        "p4-ch06",
+        "p4-ch07",
+        "p4-ch08",
+        "p4-ch09",
+        "p4-ch10"
+      ],
+      "stats": {
+        "hp": 27,
+        "atk": 9,
+        "def": 8,
+        "res": 4,
+        "dex": 8,
+        "spd": 8,
+        "lck": 7,
+        "mov": 6
+      },
+      "growthRates": {
+        "hp": 65,
+        "atk": 45,
+        "def": 50,
+        "res": 25,
+        "dex": 45,
+        "spd": 40,
+        "lck": 40,
+        "mov": 0
+      }
+    },
+    {
+      "id": "ly-phat-ma",
+      "name": "Lý Phật Mã",
+      "label": "Mã",
+      "part": 4,
+      "isHistorical": true,
+      "isProtected": true,
+      "archetypes": [
+        "lord",
+        "vanguard"
+      ],
+      "moveType": "foot",
+      "classId": "kiem-si",
+      "weaponId": "kiem-sat",
+      "skills": [
+        "khai-thien"
+      ],
+      "personalSkill": {
+        "name": "Khai Thiên",
+        "text": "Mở giao tranh với tướng địch thì gây thêm 2 sát thương."
+      },
+      "level": 9,
+      "chapters": [
+        "p4-ch10"
+      ],
+      "stats": {
+        "hp": 28,
+        "atk": 10,
+        "def": 7,
+        "res": 5,
+        "dex": 11,
+        "spd": 11,
+        "lck": 9,
+        "mov": 5
+      },
+      "growthRates": {
+        "hp": 65,
+        "atk": 50,
+        "def": 40,
+        "res": 30,
+        "dex": 55,
+        "spd": 55,
+        "lck": 45,
+        "mov": 0
+      }
+    },
+    {
+      "id": "le-long-viet",
+      "name": "Lê Long Việt",
+      "label": "Việt",
+      "part": 4,
+      "isHistorical": true,
+      "isProtected": true,
+      "archetypes": [
+        "lord"
+      ],
+      "moveType": "foot",
+      "weaponId": "kiem-sat",
+      "level": 4,
+      "transient": true,
+      "stats": {
+        "hp": 20,
+        "atk": 5,
+        "def": 4,
+        "res": 4,
+        "dex": 5,
+        "spd": 5,
+        "lck": 6,
+        "mov": 5
+      }
+    },
+    {
+      "id": "trung-than",
+      "name": "Trung thần bị giam",
+      "label": "Quan",
+      "part": 4,
+      "isHistorical": false,
+      "archetypes": [
+        "support"
+      ],
+      "moveType": "foot",
+      "weaponId": "quat-lenh",
+      "level": 3,
+      "transient": true,
+      "stats": {
+        "hp": 14,
+        "atk": 1,
+        "def": 2,
+        "res": 4,
+        "dex": 3,
+        "spd": 4,
+        "lck": 4,
+        "mov": 4
+      }
+    },
+    {
+      "id": "thuyen-ngu",
+      "name": "Thuyền ngự",
+      "label": "Ngự",
+      "part": 4,
+      "isHistorical": false,
+      "isProtected": true,
+      "archetypes": [
+        "wall"
+      ],
+      "moveType": "boat-heavy",
+      "weaponId": "thuyen-van-tai",
+      "level": 5,
+      "transient": true,
+      "stats": {
+        "hp": 24,
+        "atk": 1,
+        "def": 5,
+        "res": 2,
+        "dex": 2,
+        "spd": 3,
+        "lck": 3,
+        "mov": 4
+      }
+    },
+    {
+      "id": "quan-dien-tien",
+      "name": "Điện tiền quân",
+      "label": "Bộ",
+      "part": 4,
+      "isHistorical": false,
+      "archetypes": [
+        "wall"
+      ],
+      "moveType": "foot",
+      "classId": "giao-binh",
+      "weaponId": "giao-sat",
+      "level": 5,
+      "stats": {
+        "hp": 21,
+        "atk": 6,
+        "def": 5,
+        "res": 1,
+        "dex": 5,
+        "spd": 5,
+        "lck": 3,
+        "mov": 5
+      },
+      "growthRates": {
+        "hp": 60,
+        "atk": 40,
+        "def": 40,
+        "res": 15,
+        "dex": 40,
+        "spd": 35,
+        "lck": 30,
+        "mov": 0
+      }
+    },
+    {
+      "id": "cung-dien-tien",
+      "name": "Cung thủ điện tiền",
+      "label": "Cung",
+      "part": 4,
+      "isHistorical": false,
+      "archetypes": [
+        "ranged"
+      ],
+      "moveType": "foot",
+      "classId": "cung-thu",
+      "weaponId": "cung-go",
+      "level": 5,
+      "stats": {
+        "hp": 18,
+        "atk": 6,
+        "def": 3,
+        "res": 2,
+        "dex": 7,
+        "spd": 5,
+        "lck": 3,
+        "mov": 5
+      },
+      "growthRates": {
+        "hp": 50,
+        "atk": 40,
+        "def": 25,
+        "res": 20,
+        "dex": 50,
+        "spd": 40,
+        "lck": 30,
+        "mov": 0
+      }
+    },
+    {
+      "id": "ky-dien-tien",
+      "name": "Kỵ binh điện tiền",
+      "label": "Kỵ",
+      "part": 4,
+      "isHistorical": false,
+      "archetypes": [
+        "flanker"
+      ],
+      "moveType": "cavalry",
+      "classId": "khinh-ky",
+      "weaponId": "giao-ky",
+      "level": 5,
+      "stats": {
+        "hp": 21,
+        "atk": 7,
+        "def": 4,
+        "res": 1,
+        "dex": 6,
+        "spd": 7,
+        "lck": 3,
+        "mov": 6
+      },
+      "growthRates": {
+        "hp": 55,
+        "atk": 45,
+        "def": 30,
+        "res": 10,
+        "dex": 40,
+        "spd": 45,
+        "lck": 30,
+        "mov": 0
+      }
+    },
+    {
+      "id": "thuy-quan-ly",
+      "name": "Thủy quân nhà Lý",
+      "label": "Thủy",
+      "part": 4,
+      "isHistorical": false,
+      "archetypes": [
+        "vanguard"
+      ],
+      "moveType": "boat-light",
+      "classId": "thuy-binh",
+      "weaponId": "thuyen-nhe",
+      "level": 5,
+      "stats": {
+        "hp": 20,
+        "atk": 6,
+        "def": 4,
+        "res": 1,
+        "dex": 5,
+        "spd": 6,
+        "lck": 3,
+        "mov": 6
+      },
+      "growthRates": {
+        "hp": 55,
+        "atk": 40,
+        "def": 35,
+        "res": 10,
+        "dex": 40,
+        "spd": 40,
+        "lck": 30,
+        "mov": 0
+      }
+    },
+    {
+      "id": "duc-thanh-vuong-dong-minh",
+      "name": "Dực Thánh Vương",
+      "label": "Dực",
+      "part": 4,
+      "isHistorical": true,
+      "archetypes": [
+        "vanguard"
+      ],
+      "moveType": "cavalry",
+      "weaponId": "giao-ky",
+      "level": 9,
+      "transient": true,
+      "stats": {
+        "hp": 28,
+        "atk": 10,
+        "def": 7,
+        "res": 3,
+        "dex": 8,
+        "spd": 8,
+        "lck": 5,
+        "mov": 6
+      }
+    },
+    {
+      "id": "vu-duc-vuong-dong-minh",
+      "name": "Vũ Đức Vương",
+      "label": "Vũ",
+      "part": 4,
+      "isHistorical": true,
+      "archetypes": [
+        "vanguard"
+      ],
+      "moveType": "foot",
+      "weaponId": "kiem-sat",
+      "level": 9,
+      "transient": true,
+      "stats": {
+        "hp": 28,
+        "atk": 10,
+        "def": 7,
+        "res": 3,
+        "dex": 8,
+        "spd": 8,
+        "lck": 5,
+        "mov": 5
+      }
+    }
+  ]
+}

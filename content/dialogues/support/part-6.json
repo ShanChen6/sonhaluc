@@ -1,0 +1,665 @@
+{
+  "$comment": "Sinh từ docs/design/support-dialogues.md bằng pnpm story:build. Không sửa tay.",
+  "part": 6,
+  "pairs": [
+    {
+      "id": "tran-hung-dao--yet-kieu",
+      "units": [
+        "tran-hung-dao",
+        "yet-kieu"
+      ],
+      "names": [
+        "Trần Hưng Đạo",
+        "Yết Kiêu"
+      ],
+      "axis": "Trục chủ và gia nô – sáu trụ cánh",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            7,
+            7
+          ],
+          "title": "Bến Bãi Tân",
+          "setting": "Cuối năm 1284, thủy quân tan cả; Hưng Đạo Vương đến Bãi Tân và thấy chỉ còn thuyền của Yết Kiêu.",
+          "lines": [
+            {
+              "speaker": "Trần Hưng Đạo",
+              "text": "Cả thủy quân đã tan. Sao ngươi còn ở đây?"
+            },
+            {
+              "speaker": "Yết Kiêu",
+              "text": "Đại Vương chưa tới, tôi không dời thuyền."
+            },
+            {
+              "speaker": "Trần Hưng Đạo",
+              "text": "Dã Tượng cũng nói thế. Ta tưởng hắn nói cho ta yên lòng."
+            },
+            {
+              "speaker": "Yết Kiêu",
+              "text": "Dã Tượng không biết nói dối. Tôi cũng không.",
+              "note": "Toàn thư năm 1284 chép Yết Kiêu giữ thuyền ở Bãi Tân, Dã Tượng nói Yết Kiêu chưa thấy Đại Vương thì không dời thuyền."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            14,
+            14
+          ],
+          "title": "Người ta đồn",
+          "setting": "Năm 1288, bên bãi cọc vừa cắm xong.",
+          "lines": [
+            {
+              "speaker": "Yết Kiêu",
+              "text": "Người ta đồn tôi lặn được cả ngày dưới nước, đục thủng thuyền giặc."
+            },
+            {
+              "speaker": "Trần Hưng Đạo",
+              "text": "Ngươi có làm được không?"
+            },
+            {
+              "speaker": "Yết Kiêu",
+              "text": "Tôi bơi giỏi. Còn chuyện cả ngày dưới nước thì để người đời kể."
+            },
+            {
+              "speaker": "Trần Hưng Đạo",
+              "text": "Ta không cần chuyện kể. Ta cần ngươi biết chỗ nào cọc nông, chỗ nào cọc sâu.",
+              "note": "chuyện Yết Kiêu lặn đục thuyền là **truyền thuyết**; Toàn thư chỉ chép ông dự công dẹp Ô Mã Nhi, Toa Đô."
+            }
+          ]
+        },
+        {
+          "rank": "A",
+          "chapterRange": [
+            15,
+            15
+          ],
+          "title": "Triều xuống",
+          "setting": "Năm 1288, sau trận Bạch Đằng, nước sông còn đỏ.",
+          "lines": [
+            {
+              "speaker": "Trần Hưng Đạo",
+              "text": "Năm ấy ở Bãi Tân, nếu ngươi dời thuyền, ta đã phải chạy theo chân núi."
+            },
+            {
+              "speaker": "Yết Kiêu",
+              "text": "Đại Vương sẽ tìm được đường khác."
+            },
+            {
+              "speaker": "Trần Hưng Đạo",
+              "text": "Có thể. Nhưng ta sẽ không biết ai đáng tin đến thế."
+            },
+            {
+              "speaker": "Yết Kiêu",
+              "text": "Đại Vương chưa rời sông, tôi chưa rời thuyền. Giờ thì sông yên rồi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "da-tuong--yet-kieu",
+      "units": [
+        "yet-kieu",
+        "da-tuong"
+      ],
+      "names": [
+        "Yết Kiêu",
+        "Dã Tượng"
+      ],
+      "axis": "Trục hai gia thần",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            7,
+            7
+          ],
+          "title": "Người đi bộ, người giữ thuyền",
+          "setting": "Năm 1285, trên thuyền rời vòng vây.",
+          "lines": [
+            {
+              "speaker": "Dã Tượng",
+              "text": "Ta đi theo Đại Vương bằng chân. Ngươi giữ thuyền. Ai cực hơn?"
+            },
+            {
+              "speaker": "Yết Kiêu",
+              "text": "Ngươi. Ta chỉ ngồi đợi."
+            },
+            {
+              "speaker": "Dã Tượng",
+              "text": "Đợi lúc thủy quân tan cả, kỵ binh giặc sắp tới, là việc khó nhất."
+            },
+            {
+              "speaker": "Yết Kiêu",
+              "text": "Vì ta biết ngươi sẽ đưa Đại Vương tới. Ngươi nói được thì làm được."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            14,
+            14
+          ],
+          "title": "Voi và nước",
+          "setting": "Năm 1288, ở bờ sông Bạch Đằng.",
+          "lines": [
+            {
+              "speaker": "Yết Kiêu",
+              "text": "Voi của ngươi không xuống nước được. Mai ngươi đứng đâu?"
+            },
+            {
+              "speaker": "Dã Tượng",
+              "text": "Đứng trên bờ. Giặc trèo lên khỏi thuyền mắc cọc thì gặp ta."
+            },
+            {
+              "speaker": "Yết Kiêu",
+              "text": "Vậy dưới nước là của ta, trên bờ là của ngươi.",
+              "note": "Toàn thư chép Dã Tượng, Yết Kiêu là gia thần, có dự công dẹp Ô Mã Nhi, Toa Đô; vai từng người ở Bạch Đằng là **suy diễn**."
+            }
+          ]
+        },
+        {
+          "rank": "A",
+          "chapterRange": [
+            15,
+            15
+          ],
+          "title": "Sau trận",
+          "setting": "Năm 1288, hai người ngồi trên bờ nhìn thuyền giặc mắc cọc.",
+          "lines": [
+            {
+              "speaker": "Dã Tượng",
+              "text": "Người ta sẽ chép tên các vương, các tướng. Gia nô như ta, ai chép?"
+            },
+            {
+              "speaker": "Yết Kiêu",
+              "text": "Đại Vương nhớ. Thế là đủ.",
+              "note": "Toàn thư (năm 1300) chép Hưng Đạo Vương khéo tiến cử người tài, kể tên Dã Tượng, Yết Kiêu là gia thần của ông."
+            },
+            {
+              "speaker": "Dã Tượng",
+              "text": "Vậy là sử cũng chép rồi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pham-ngu-lao--tran-hung-dao",
+      "units": [
+        "tran-hung-dao",
+        "pham-ngu-lao"
+      ],
+      "names": [
+        "Trần Hưng Đạo",
+        "Phạm Ngũ Lão"
+      ],
+      "axis": "Trục chủ tướng & môn khách",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            9,
+            9
+          ],
+          "title": "Người đọc sách cầm giáo",
+          "setting": "Năm 1285, trong lau sậy ở Hàm Tử.",
+          "lines": [
+            {
+              "speaker": "Phạm Ngũ Lão",
+              "text": "Tôi xuất thân trong hàng quân ngũ. Vậy mà Đại Vương cho tôi cầm giáo bên cạnh vương hầu."
+            },
+            {
+              "speaker": "Trần Hưng Đạo",
+              "text": "Ta không chọn người theo dòng họ. Ngươi đọc sách, có chí lớn. Thế là đủ.",
+              "note": "Toàn thư (năm 1320) chép Ngũ Lão người Phù Ủng, hơn hai mươi tuổi được Hưng Đạo Vương thấy là có kỳ tài, gả con gái nuôi cho, làm gia thần; ông thích đọc sách, ngâm thơ. Ông dự trận Hàm Tử là **suy diễn**."
+            },
+            {
+              "speaker": "Phạm Ngũ Lão",
+              "text": "Đọc sách mà không đánh giặc thì sách cũng như giấy gói."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            11,
+            11
+          ],
+          "title": "Đầu đường giặc chạy",
+          "setting": "Năm 1285, sau trận Tây Kết, tin Thoát Hoan chui vào ống đồng chạy về.",
+          "lines": [
+            {
+              "speaker": "Phạm Ngũ Lão",
+              "text": "Đường đường thái tử nước lớn mà chui vào ống đồng."
+            },
+            {
+              "speaker": "Trần Hưng Đạo",
+              "text": "Đừng cười kẻ chạy. Năm trước ta cũng chạy về Bãi Tân."
+            },
+            {
+              "speaker": "Phạm Ngũ Lão",
+              "text": "Đại Vương chạy để quay lại đánh. Hắn chạy để không quay lại."
+            },
+            {
+              "speaker": "Trần Hưng Đạo",
+              "text": "Hắn sẽ quay lại. Vua Nguyên không chịu thua hai lần.",
+              "note": "Toàn thư năm 1285 chép Lý Quán giấu Thoát Hoan vào đồ đồng chạy về Bắc."
+            }
+          ]
+        },
+        {
+          "rank": "A",
+          "chapterRange": [
+            14,
+            15
+          ],
+          "title": "Quân quý ở tinh nhuệ",
+          "setting": "Năm 1288, trước trận Bạch Đằng.",
+          "lines": [
+            {
+              "speaker": "Phạm Ngũ Lão",
+              "text": "Đại Vương nói đúng, hắn quay lại thật."
+            },
+            {
+              "speaker": "Trần Hưng Đạo",
+              "text": "Năm ngoái quan chấp chính xin bắt thêm tráng đinh. Ta bảo quân quý ở tinh nhuệ, không quý ở số đông.",
+              "note": "Toàn thư năm 1287 chép câu \"quân quý ở tinh nhuệ, không quý ở số đông\" và câu \"năm nay đánh giặc nhàn\" của Hưng Đạo Vương."
+            },
+            {
+              "speaker": "Phạm Ngũ Lão",
+              "text": "Vậy đội tôi ít người, nhưng không ai bỏ ai."
+            },
+            {
+              "speaker": "Trần Hưng Đạo",
+              "text": "Ta biết. Người ta gọi quân ngươi là đội quân cha con.",
+              "note": "Toàn thư (năm 1320) chép quân Ngũ Lão chỉ huy \"thực là đội quân phụ tử\"."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tran-hung-dao--tran-quang-khai",
+      "units": [
+        "tran-hung-dao",
+        "tran-quang-khai"
+      ],
+      "names": [
+        "Trần Hưng Đạo",
+        "Trần Quang Khải"
+      ],
+      "axis": "Trục hai trụ cột triều Trần",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            9,
+            9
+          ],
+          "title": "Sau buổi tắm",
+          "setting": "Năm 1285, trước trận Hàm Tử.",
+          "lines": [
+            {
+              "speaker": "Trần Quang Khải",
+              "text": "Người ta vẫn nhắc chuyện ông tắm cho tôi. Ông có thấy ngượng không?"
+            },
+            {
+              "speaker": "Trần Hưng Đạo",
+              "text": "Không. Ta chỉ tiếc đã không làm sớm hơn.",
+              "note": "Toàn thư chép Quốc Tuấn tắm cho Quang Khải để giải hòa, không ghi năm."
+            },
+            {
+              "speaker": "Trần Quang Khải",
+              "text": "Nhà ông và nhà tôi có chuyện cũ. Giặc đến thì chuyện cũ phải đứng sau."
+            },
+            {
+              "speaker": "Trần Hưng Đạo",
+              "text": "Ông đánh Chương Dương, ta lo Vạn Kiếp. Gặp nhau ở kinh thành."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            11,
+            11
+          ],
+          "title": "Ở kinh thành",
+          "setting": "Năm 1285, sau khi kinh thành được lấy lại.",
+          "lines": [
+            {
+              "speaker": "Trần Quang Khải",
+              "text": "Tôi đã làm hai câu thơ cho trận Chương Dương. Ông có muốn nghe không?"
+            },
+            {
+              "speaker": "Trần Hưng Đạo",
+              "text": "Thơ để ông làm. Ta chỉ biết viết hịch."
+            },
+            {
+              "speaker": "Trần Quang Khải",
+              "text": "Hịch của ông làm người ta muốn đánh. Thơ của tôi chỉ làm người ta nhớ."
+            },
+            {
+              "speaker": "Trần Hưng Đạo",
+              "text": "Đánh xong thì cần người nhớ. Ông giữ phần ấy.",
+              "note": "bài \"Hịch tướng sĩ\" được truyền là của Hưng Đạo Vương; Toàn thư (năm 1300) chép ông soạn sách khích lệ tướng sĩ, dẫn chuyện Kỷ Tín, Do Vu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tran-quang-khai--tran-quoc-toan",
+      "units": [
+        "tran-quoc-toan",
+        "tran-quang-khai"
+      ],
+      "names": [
+        "Trần Quốc Toản",
+        "Trần Quang Khải"
+      ],
+      "axis": "Trục cờ thêu sáu chữ",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            9,
+            10
+          ],
+          "title": "Bến Chương Dương",
+          "setting": "Năm 1285, trước trận Chương Dương, Quang Khải nhìn lá cờ của Hoài Văn hầu.",
+          "lines": [
+            {
+              "speaker": "Trần Quang Khải",
+              "text": "\"Phá cường địch, báo hoàng ân.\" Cờ của cháu to hơn cờ của ta."
+            },
+            {
+              "speaker": "Trần Quốc Toản",
+              "text": "Năm ở Bình Than, cháu nhỏ tuổi không được dự bàn. Cháu về nhà gọi gia nô, may lá cờ này."
+            },
+            {
+              "speaker": "Trần Quang Khải",
+              "text": "Ta nghe nói cháu tức quá, bóp nát quả cam vua ban mà không biết."
+            },
+            {
+              "speaker": "Trần Quốc Toản",
+              "text": "Chuyện ấy người ta kể nhiều hơn cháu nhớ.",
+              "note": "Toàn thư năm 1282 chép Quốc Toản bóp nát quả cam vua ban ở Bình Than; năm 1285 chép ông cùng Quang Khải đánh ở Chương Dương."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            11,
+            11
+          ],
+          "title": "Giặc lui tránh",
+          "setting": "Năm 1285, sau trận Tây Kết.",
+          "lines": [
+            {
+              "speaker": "Trần Quang Khải",
+              "text": "Lính giặc thấy cờ cháu là lui tránh. Cháu không sợ sao?"
+            },
+            {
+              "speaker": "Trần Quốc Toản",
+              "text": "Sợ. Nhưng cháu đứng trước thì gia nô của cháu không ai đứng sau."
+            },
+            {
+              "speaker": "Trần Quang Khải",
+              "text": "Hôm nay không ai còn chê cháu nhỏ. Lần sau bàn việc, cháu ngồi cạnh ta.",
+              "note": "Toàn thư chép Quốc Toản khi đối trận tự xông lên trước, giặc thấy phải lui tránh; khi ông mất, vua thân làm văn tế, gia phong tước vương. Toàn thư không chép năm ông mất."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tran-nhat-duat--tran-quang-khai",
+      "units": [
+        "tran-nhat-duat",
+        "tran-quang-khai"
+      ],
+      "names": [
+        "Trần Nhật Duật",
+        "Trần Quang Khải"
+      ],
+      "axis": "Trục Hàm Tử – Chương Dương",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            9,
+            9
+          ],
+          "title": "Người hiểu tiếng giặc",
+          "setting": "Tháng 4 năm 1285, trong doanh trại ven sông, trước khi hai cánh quân chia đường.",
+          "lines": [
+            {
+              "speaker": "Trần Quang Khải",
+              "text": "Nghe nói chú đọc được thư của giặc mà không cần thông ngôn."
+            },
+            {
+              "speaker": "Trần Nhật Duật",
+              "text": "Người Tống chạy sang ta nhiều. Tôi thu nạp họ, học tiếng họ. Triệu Trung theo tôi làm gia tướng."
+            },
+            {
+              "speaker": "Trần Quang Khải",
+              "text": "Giữa lúc này, hiểu lòng người là việc khó nhất. Ích Tắc đã ra hàng giặc."
+            },
+            {
+              "speaker": "Trần Nhật Duật",
+              "text": "Có người hàng thì cũng có người ở lại. Ta đánh cho thắng, kẻ dao động sẽ tự quay về.",
+              "note": "Toàn thư năm 1285 chép Chiêu Quốc Vương Ích Tắc hàng Nguyên và chép quân người Tống của Nhật Duật."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            11,
+            11
+          ],
+          "title": "Áo ngự",
+          "setting": "Sau khi Toa Đô bị chém, tin các vương hầu đầu hàng vẫn làm lòng quân xao động.",
+          "lines": [
+            {
+              "speaker": "Trần Nhật Duật",
+              "text": "Thượng hoàng cởi áo ngự đắp cho xác Toa Đô. Người ta bảo vua thương cả giặc."
+            },
+            {
+              "speaker": "Trần Quang Khải",
+              "text": "Vua thương người biết chết vì chủ. Thứ đáng thương ấy, giặc có mà kẻ hàng giặc thì không."
+            },
+            {
+              "speaker": "Trần Nhật Duật",
+              "text": "Anh nói nặng quá."
+            },
+            {
+              "speaker": "Trần Quang Khải",
+              "text": "Ta nói cho ta nghe. Phản bội của người thân đau hơn mũi tên của giặc."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tran-khanh-du--yet-kieu",
+      "units": [
+        "tran-khanh-du",
+        "yet-kieu"
+      ],
+      "names": [
+        "Trần Khánh Dư",
+        "Yết Kiêu"
+      ],
+      "axis": "Trục hai thủy tướng",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            13,
+            13
+          ],
+          "title": "Ngoài cửa sông",
+          "setting": "Đêm đầu năm 1288, thuyền Khánh Dư chờ ở cửa sông Trúc Động.",
+          "lines": [
+            {
+              "speaker": "Trần Khánh Dư",
+              "text": "Ngươi là gia nô của Hưng Đạo. Ta là người từng bị tước hết quan tước. Đêm nay hai ta cùng một thuyền."
+            },
+            {
+              "speaker": "Yết Kiêu",
+              "text": "Dưới nước không ai hỏi ai từng làm gì."
+            },
+            {
+              "speaker": "Trần Khánh Dư",
+              "text": "Câu ấy ta nhớ. Lên bờ rồi người ta sẽ hỏi.",
+              "note": "trận đêm Trúc Động là **hư cấu**; Toàn thư không chép Khánh Dư và Yết Kiêu cùng trận."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            14,
+            14
+          ],
+          "title": "Nón Ma Lôi",
+          "setting": "Năm 1288, Yết Kiêu thấy quân Vân Đồn ai cũng đội nón Ma Lôi.",
+          "lines": [
+            {
+              "speaker": "Yết Kiêu",
+              "text": "Nón của quân ông giống hệt nhau."
+            },
+            {
+              "speaker": "Trần Khánh Dư",
+              "text": "Lệnh của ta. Đội nón phương Bắc thì lúc vội khó phân biệt ta với giặc."
+            },
+            {
+              "speaker": "Yết Kiêu",
+              "text": "Người ta bảo nón ấy là của nhà ông chở đến bán."
+            },
+            {
+              "speaker": "Trần Khánh Dư",
+              "text": "Lệnh đúng, lòng tham cũng thật. Cả hai, sử sẽ chép.",
+              "note": "Toàn thư năm 1287 chép chuyện nón Ma Lôi và chê Khánh Dư tham lam."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tran-hung-dao--tran-khanh-du",
+      "units": [
+        "tran-hung-dao",
+        "tran-khanh-du"
+      ],
+      "names": [
+        "Trần Hưng Đạo",
+        "Trần Khánh Dư"
+      ],
+      "axis": "Trục người có tội & người tin dùng",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            14,
+            14
+          ],
+          "title": "Xiềng ở Vân Đồn",
+          "setting": "Năm 1288, Hưng Đạo Vương nhắc lại chuyện cuối năm trước.",
+          "lines": [
+            {
+              "speaker": "Trần Hưng Đạo",
+              "text": "Ta giao biên thùy cho ngươi, ngươi để giặc qua. Rồi ngươi xin khất hai ba ngày."
+            },
+            {
+              "speaker": "Trần Khánh Dư",
+              "text": "Chiến thuyền qua rồi, thuyền lương ắt theo sau. Chúng nặng, chậm, hộ tống thưa."
+            },
+            {
+              "speaker": "Trần Hưng Đạo",
+              "text": "Nếu ngươi sai?"
+            },
+            {
+              "speaker": "Trần Khánh Dư",
+              "text": "Thì tôi về chịu búa rìu, không oán ai."
+            },
+            {
+              "speaker": "Trần Hưng Đạo",
+              "text": "Ngươi không sai. Năm nay giặc đói từ trước khi tới sông này.",
+              "note": "Toàn thư năm 1287 chép Hưng Đạo Vương giao việc biên thùy cho Khánh Dư; Khánh Dư thua, bị xiềng, xin khất rồi đánh bại đoàn thuyền vận tải."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "da-tuong--tran-hung-dao",
+      "units": [
+        "tran-hung-dao",
+        "da-tuong"
+      ],
+      "names": [
+        "Trần Hưng Đạo",
+        "Dã Tượng"
+      ],
+      "axis": "Trục chủ tướng & người đi theo",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            11,
+            11
+          ],
+          "title": "Ba khe ra biển",
+          "setting": "Năm 1285, trước khi Toa Đô bỏ doanh.",
+          "lines": [
+            {
+              "speaker": "Dã Tượng",
+              "text": "Đại Vương bảo tôi giữ khe giữa. Nếu Toa Đô chạy qua khe khác?"
+            },
+            {
+              "speaker": "Trần Hưng Đạo",
+              "text": "Thì người khác giữ. Ta đặt ngươi ở chỗ khó nhất vì ngươi không lùi."
+            },
+            {
+              "speaker": "Dã Tượng",
+              "text": "Voi không biết lùi. Tôi cũng vậy."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            15,
+            15
+          ],
+          "title": "Lối chân núi",
+          "setting": "Năm 1288, sau trận Bạch Đằng.",
+          "lines": [
+            {
+              "speaker": "Trần Hưng Đạo",
+              "text": "Năm ấy ta định rút theo lối chân núi. Ngươi bảo ta đi Bãi Tân."
+            },
+            {
+              "speaker": "Dã Tượng",
+              "text": "Tôi chỉ biết Yết Kiêu đang đợi."
+            },
+            {
+              "speaker": "Trần Hưng Đạo",
+              "text": "Người biết người khác đang đợi mình, ít khi đi lạc đường.",
+              "note": "Toàn thư năm 1284 chép Hưng Đạo Vương định rút theo lối chân núi, Dã Tượng nói Yết Kiêu chưa thấy Đại Vương thì không dời thuyền."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

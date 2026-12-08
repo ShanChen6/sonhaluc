@@ -1,0 +1,590 @@
+{
+  "id": "p8-ch12",
+  "part": 8,
+  "stage": 3,
+  "number": 12,
+  "title": "Xương Giang (1427)",
+  "context": "Thành Xương Giang đã bị Trần Nguyên Hãn, Lê Sát hạ ngày 8 tháng 9 năm 1427, sau hơn sáu tháng vây. Tháng 10 tàn quân Liễu Thăng do Thôi Tụ, Hoàng Phúc đắp lũy giữa đồng Xương Giang; mưa to gió lớn, người ngựa không nhích được; đêm bắn súng làm hiệu gọi Đông Quan, Chí Linh, không ai tới; Trần Hãn chặn đường lương; Lê Vấn, Lê Khôi đem 3000 Thiết đột, 4 voi cùng Lê Sát, Lê Nhân Chú đánh, ngày 15 bắt sống Thôi Tụ, Hoàng Phúc (Toàn thư).",
+  "seed": 8111,
+  "map": {
+    "legend": {
+      "b": "bridge",
+      "f": "forest",
+      "g": "gate",
+      "h": "hill",
+      ".": "plain",
+      "R": "rampart",
+      "r": "river",
+      "=": "road",
+      "L": "smithy",
+      "v": "village"
+    },
+    "rows": [
+      "fff....................rrr...fff",
+      "fff....................rrr...fff",
+      "fff....................rrr......",
+      "...hh............h.....rrr..vv..",
+      "......RRRRRRRRRR......rrr.......",
+      "......R........R......rrr.......",
+      "......R........R......rrr.......",
+      "......R...vv...R.....rrr........",
+      "......R........R.....rrr...fff..",
+      "......R........R.....rrr...fff..",
+      "..h...RRRRRgRRRR.....rrr........",
+      "...........=........rrr.h.......",
+      "...........=........rrr.........",
+      "...........=........rrr.........",
+      "...........========bbb==========",
+      "....fff............rrr..........",
+      "....fff............rrr..........",
+      ".............fff...rrr........L.",
+      "ffff.....h...fff..rrr.....fff...",
+      "ffff.........fff..rrr.....fff...",
+      "ffff..............rrr.....fff...",
+      "ffff.............rrr............"
+    ]
+  },
+  "areas": {
+    "luy": {
+      "rect": [
+        7,
+        5,
+        14,
+        9
+      ]
+    },
+    "dong": {
+      "rect": [
+        0,
+        0,
+        31,
+        21
+      ]
+    },
+    "lang-dong": {
+      "tiles": [
+        [
+          28,
+          3
+        ],
+        [
+          29,
+          3
+        ]
+      ]
+    }
+  },
+  "turnLimit": 12,
+  "startingSupply": 60,
+  "startingMorale": 65,
+  "player": [
+    {
+      "id": "le-sat",
+      "unitId": "le-sat",
+      "at": [
+        6,
+        14
+      ]
+    },
+    {
+      "id": "le-nhan-chu",
+      "unitId": "le-nhan-chu",
+      "at": [
+        8,
+        15
+      ]
+    },
+    {
+      "id": "td-1",
+      "unitId": "thiet-dot-lam-son",
+      "at": [
+        5,
+        13
+      ]
+    },
+    {
+      "id": "td-2",
+      "unitId": "thiet-dot-lam-son",
+      "at": [
+        7,
+        13
+      ]
+    },
+    {
+      "id": "voi-1",
+      "unitId": "voi-lam-son",
+      "at": [
+        4,
+        12
+      ]
+    },
+    {
+      "id": "voi-2",
+      "unitId": "voi-lam-son",
+      "at": [
+        9,
+        13
+      ]
+    },
+    {
+      "id": "cung-1",
+      "unitId": "cung-thu-lam-son",
+      "at": [
+        6,
+        15
+      ]
+    },
+    {
+      "id": "hoa-1",
+      "unitId": "hoa-thu-lam-son",
+      "at": [
+        8,
+        16
+      ]
+    },
+    {
+      "id": "tran-nguyen-han",
+      "unitId": "tran-nguyen-han",
+      "at": [
+        28,
+        15
+      ]
+    },
+    {
+      "id": "nq-1",
+      "unitId": "nghia-quan-lam-son",
+      "at": [
+        29,
+        14
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "thoi-tu",
+      "unitId": "thoi-tu",
+      "at": [
+        10,
+        6
+      ],
+      "behavior": "hold",
+      "isBoss": true,
+      "onZeroHp": "capture",
+      "tag": "minh"
+    },
+    {
+      "id": "hoang-phuc",
+      "unitId": "hoang-phuc",
+      "at": [
+        11,
+        6
+      ],
+      "behavior": "hold",
+      "onZeroHp": "capture",
+      "tag": "minh"
+    },
+    {
+      "id": "xg-1",
+      "unitId": "linh-minh",
+      "at": [
+        8,
+        5
+      ],
+      "behavior": "hold",
+      "tag": "minh"
+    },
+    {
+      "id": "xg-2",
+      "unitId": "linh-minh",
+      "at": [
+        13,
+        5
+      ],
+      "behavior": "hold",
+      "tag": "minh"
+    },
+    {
+      "id": "xg-3",
+      "unitId": "no-minh",
+      "at": [
+        8,
+        9
+      ],
+      "behavior": "hold",
+      "tag": "minh"
+    },
+    {
+      "id": "xg-4",
+      "unitId": "no-minh",
+      "at": [
+        13,
+        9
+      ],
+      "behavior": "hold",
+      "tag": "minh"
+    },
+    {
+      "id": "xg-5",
+      "unitId": "sung-minh",
+      "at": [
+        10,
+        8
+      ],
+      "behavior": "hold",
+      "tag": "minh"
+    },
+    {
+      "id": "xg-6",
+      "unitId": "linh-minh",
+      "at": [
+        11,
+        12
+      ],
+      "behavior": "charge",
+      "tag": "minh"
+    },
+    {
+      "id": "xg-7",
+      "unitId": "ky-minh",
+      "at": [
+        16,
+        2
+      ],
+      "behavior": "charge",
+      "tag": "minh"
+    },
+    {
+      "id": "xg-8",
+      "unitId": "linh-minh",
+      "at": [
+        3,
+        7
+      ],
+      "behavior": "charge",
+      "tag": "minh"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 2,
+      "units": [
+        {
+          "id": "xe-1",
+          "unitId": "xe-luong-minh",
+          "at": [
+            31,
+            13
+          ],
+          "behavior": "flee",
+          "goalArea": "luy",
+          "tag": "luong"
+        },
+        {
+          "id": "xe-2",
+          "unitId": "xe-luong-minh",
+          "at": [
+            31,
+            15
+          ],
+          "behavior": "flee",
+          "goalArea": "luy",
+          "tag": "luong"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "units": [
+        {
+          "id": "xe-3",
+          "unitId": "xe-luong-minh",
+          "at": [
+            31,
+            13
+          ],
+          "behavior": "flee",
+          "goalArea": "luy",
+          "tag": "luong"
+        },
+        {
+          "id": "xg-9",
+          "unitId": "linh-minh",
+          "at": [
+            31,
+            15
+          ],
+          "behavior": "charge",
+          "tag": "minh"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "mua",
+      "trigger": {
+        "turn": 3,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p8-ch12-mua"
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "xg-1",
+            "xg-2",
+            "xg-3",
+            "xg-4",
+            "xg-5",
+            "xg-6",
+            "xg-7",
+            "xg-8",
+            "xg-9"
+          ],
+          "behavior": "hold"
+        }
+      ]
+    },
+    {
+      "id": "tin-hieu",
+      "trigger": {
+        "turn": 4,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Đêm, trong lũy bắn súng làm hiệu gọi Đông Quan, Chí Linh. Không ai tới cứu."
+        },
+        {
+          "type": "morale",
+          "faction": "enemy",
+          "value": -10
+        }
+      ]
+    },
+    {
+      "id": "tanh",
+      "trigger": {
+        "turn": 6,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Mưa tạnh. Quân trong lũy liều mình đánh ra."
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "xg-1",
+            "xg-2",
+            "xg-3",
+            "xg-4",
+            "xg-5",
+            "xg-6",
+            "xg-7",
+            "xg-8",
+            "xg-9"
+          ],
+          "behavior": "charge"
+        }
+      ]
+    },
+    {
+      "id": "lang-dong",
+      "trigger": {
+        "reached": "lang-dong"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p8-ch12-lang-dong"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "ld-1",
+              "unitId": "nghia-quan-lam-son",
+              "at": [
+                28,
+                4
+              ],
+              "auto": true,
+              "behavior": "charge"
+            },
+            {
+              "id": "ld-2",
+              "unitId": "nghia-quan-lam-son",
+              "at": [
+                29,
+                4
+              ],
+              "auto": true,
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương làng bờ đông",
+      "at": [
+        29,
+        3
+      ],
+      "loot": {
+        "promo": "thien-menh-an"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trong lũy",
+      "at": [
+        7,
+        5
+      ],
+      "loot": {
+        "weapon": "dai-dao"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương trong rừng",
+      "at": [
+        0,
+        21
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Bắt sống Thôi Tụ và Hoàng Phúc",
+      "condition": {
+        "type": "all",
+        "of": [
+          {
+            "type": "defeat-unit",
+            "unitId": "thoi-tu"
+          },
+          {
+            "type": "defeat-unit",
+            "unitId": "hoang-phuc"
+          }
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "luong",
+        "text": "Không để xe lương nào vào được lũy",
+        "condition": {
+          "type": "counter-at-most",
+          "counter": "escaped:luong",
+          "value": 0
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "han",
+        "text": "Trần Nguyên Hãn chặn đường lương: hạ ít nhất 2 đơn vị",
+        "condition": {
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "tran-nguyen-han"
+          ],
+          "value": 2
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không ai gục, xong trong 10 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 10
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "thien-menh-an": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Lượt 3 đến lượt 5 mưa to: quân Minh đứng yên trong lũy. Lượt 6 mưa tạnh, chúng liều mình đánh ra.",
+    "Xe lương Minh từ phía đông tìm đường vào lũy: để Trần Nguyên Hãn chặn ở cầu. Thôi Tụ, Hoàng Phúc gục là bị bắt sống. Lê Sát gục là thua.",
+    "Làng bờ đông phía bắc có dân binh: tới đó họ ra chặn xe lương cùng Trần Nguyên Hãn."
+  ],
+  "rewards": {
+    "materials": 3
+  },
+  "deployment": {
+    "forced": [
+      "le-sat",
+      "le-nhan-chu",
+      "tran-nguyen-han"
+    ]
+  },
+  "dialogues": {
+    "pre": "p8-ch12-pre",
+    "post": "p8-ch12-post"
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        30,
+        17
+      ],
+      "name": "Lò rèn bờ đông",
+      "loot": {
+        "weapon": "giao-ky"
+      }
+    },
+    {
+      "id": "lang-d",
+      "at": [
+        28,
+        3
+      ],
+      "name": "Làng bờ đông",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
+}

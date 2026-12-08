@@ -1,0 +1,511 @@
+{
+  "id": "p6-ch13",
+  "part": 6,
+  "stage": 2,
+  "number": 13,
+  "title": "Đêm Đen Sông Trúc Động (1288)",
+  "context": "Đầu năm 1288, trước trận Bạch Đằng. Toàn thư chép Yết Kiêu là gia thần của Hưng Đạo Vương, có dự công dẹp Ô Mã Nhi; chuyện ông lặn đục thuyền giặc là truyền thuyết. Trận đêm ở Trúc Động, bốn chiến thuyền và Sơ Đồ Hành Quân Đường Thủy là hư cấu.",
+  "seed": 6112,
+  "map": {
+    "legend": {
+      "f": "forest",
+      "m": "mudflat",
+      "l": "reeds",
+      "r": "river"
+    },
+    "rows": [
+      "ffffffffffffffffffffffffffffffff",
+      "llllllllllllllllllllllllllllllll",
+      "llllllllllllllllllllllllllllllll",
+      "llrrrrrrrrrrrrrrrrrrrrrrrrrrrrll",
+      "llrrrrrrrrrrrrrrrrrrrrrrrrrrrrll",
+      "llrrrrrrrrrrrrrrrrrrrrrrrrrrrrll",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrllllrrrrrrrrrrrrrr",
+      "rrrrrrllrrrrrrlmmlrrrrrrllrrrrrr",
+      "rrrrrrllrrrrrrlmmlrrrrrrllrrrrrr",
+      "rrrrrrrrrrrrrrllllrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "lllrrrrrrrrrrrrrrrrrrrrrrrrrrrll",
+      "lllrrrrrrrrrrrrrrrrrrrrrrrrrrrll",
+      "lllrrrrrrrrrrrrrrrrrrrrrrrrrrrll",
+      "llllllllllllllllllllllllllllllll",
+      "llllllllllllllllllllllllllllllll",
+      "ffffffffffffffffffffffffffffffff"
+    ]
+  },
+  "areas": {
+    "den-1": {
+      "rect": [
+        5,
+        3,
+        9,
+        7
+      ]
+    },
+    "den-2": {
+      "rect": [
+        21,
+        3,
+        25,
+        7
+      ]
+    },
+    "den-3": {
+      "rect": [
+        5,
+        14,
+        9,
+        18
+      ]
+    },
+    "den-4": {
+      "rect": [
+        21,
+        14,
+        25,
+        18
+      ]
+    },
+    "den-tuan": {
+      "rect": [
+        12,
+        6,
+        19,
+        8
+      ]
+    },
+    "lau-an": {
+      "tiles": [
+        [
+          15,
+          10
+        ]
+      ]
+    }
+  },
+  "turnLimit": 10,
+  "startingSupply": 45,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "yet-kieu",
+      "unitId": "yet-kieu",
+      "at": [
+        1,
+        10
+      ]
+    },
+    {
+      "id": "tran-khanh-du",
+      "unitId": "tran-khanh-du",
+      "at": [
+        1,
+        11
+      ]
+    },
+    {
+      "id": "thuy-1",
+      "unitId": "thuy-quan-tran",
+      "at": [
+        2,
+        8
+      ]
+    },
+    {
+      "id": "thuy-2",
+      "unitId": "thuy-quan-tran",
+      "at": [
+        2,
+        13
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "lau-1",
+      "unitId": "lau-thuyen-nguyen",
+      "at": [
+        7,
+        5
+      ],
+      "behavior": "hold",
+      "tag": "lau"
+    },
+    {
+      "id": "lau-2",
+      "unitId": "lau-thuyen-nguyen",
+      "at": [
+        23,
+        5
+      ],
+      "behavior": "hold",
+      "tag": "lau"
+    },
+    {
+      "id": "lau-3",
+      "unitId": "lau-thuyen-nguyen",
+      "at": [
+        7,
+        16
+      ],
+      "behavior": "hold",
+      "tag": "lau"
+    },
+    {
+      "id": "lau-4",
+      "unitId": "lau-thuyen-nguyen",
+      "at": [
+        23,
+        16
+      ],
+      "behavior": "hold",
+      "tag": "lau"
+    },
+    {
+      "id": "tuan-1",
+      "unitId": "tuan-thuyen-nguyen",
+      "at": [
+        14,
+        7
+      ],
+      "behavior": "hold",
+      "tag": "tuan"
+    },
+    {
+      "id": "tuan-2",
+      "unitId": "tuan-thuyen-nguyen",
+      "at": [
+        18,
+        7
+      ],
+      "behavior": "hold",
+      "tag": "tuan"
+    },
+    {
+      "id": "tuan-3",
+      "unitId": "tuan-thuyen-nguyen",
+      "at": [
+        28,
+        11
+      ],
+      "behavior": "hold",
+      "tag": "tuan"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "bao-den-1",
+      "trigger": {
+        "reached": "den-1"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Đèn đuốc trên thuyền soi thấy bóng người: trống báo động!"
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "tuan-1",
+            "tuan-2",
+            "tuan-3"
+          ],
+          "behavior": "charge"
+        },
+        {
+          "type": "counter",
+          "name": "bao-dong",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "bao-den-2",
+      "trigger": {
+        "reached": "den-2"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Đèn đuốc trên thuyền soi thấy bóng người: trống báo động!"
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "tuan-1",
+            "tuan-2",
+            "tuan-3"
+          ],
+          "behavior": "charge"
+        },
+        {
+          "type": "counter",
+          "name": "bao-dong",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "bao-den-3",
+      "trigger": {
+        "reached": "den-3"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Đèn đuốc trên thuyền soi thấy bóng người: trống báo động!"
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "tuan-1",
+            "tuan-2",
+            "tuan-3"
+          ],
+          "behavior": "charge"
+        },
+        {
+          "type": "counter",
+          "name": "bao-dong",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "bao-den-4",
+      "trigger": {
+        "reached": "den-4"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Đèn đuốc trên thuyền soi thấy bóng người: trống báo động!"
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "tuan-1",
+            "tuan-2",
+            "tuan-3"
+          ],
+          "behavior": "charge"
+        },
+        {
+          "type": "counter",
+          "name": "bao-dong",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "bao-den-tuan",
+      "trigger": {
+        "reached": "den-tuan"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Đèn đuốc trên thuyền soi thấy bóng người: trống báo động!"
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "tuan-1",
+            "tuan-2",
+            "tuan-3"
+          ],
+          "behavior": "charge"
+        },
+        {
+          "type": "counter",
+          "name": "bao-dong",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "vien",
+      "trigger": {
+        "counter": "bao-dong",
+        "atLeast": 1
+      },
+      "effects": [
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "vb-1",
+              "unitId": "thuyen-nguyen",
+              "at": [
+                31,
+                9
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "vb-2",
+              "unitId": "thuyen-nguyen",
+              "at": [
+                31,
+                12
+              ],
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "so-do",
+      "trigger": {
+        "counter": "collected:so-do",
+        "atLeast": 1
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p6-ch13-so-do"
+        }
+      ]
+    },
+    {
+      "id": "lau-an",
+      "trigger": {
+        "reached": "lau-an"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p6-ch13-lau-an"
+        },
+        {
+          "type": "reveal",
+          "units": [
+            "lau-1",
+            "lau-2",
+            "lau-3",
+            "lau-4",
+            "tuan-1",
+            "tuan-2",
+            "tuan-3"
+          ]
+        }
+      ]
+    }
+  ],
+  "vision": 3,
+  "items": [
+    {
+      "id": "so-do",
+      "tag": "so-do",
+      "name": "Sơ Đồ Hành Quân Đường Thủy (hư cấu)",
+      "at": [
+        30,
+        10
+      ]
+    },
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương giấu trong lau",
+      "at": [
+        16,
+        10
+      ],
+      "loot": {
+        "promo": "an-trien"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Đánh chìm cả 4 chiến thuyền lớn của Ô Mã Nhi",
+      "condition": {
+        "type": "counter-at-least",
+        "counter": "down:lau",
+        "value": 4
+      }
+    },
+    "secondary": [
+      {
+        "id": "so-do",
+        "text": "Lấy Sơ Đồ Hành Quân Đường Thủy (hư cấu)",
+        "condition": {
+          "type": "collect",
+          "itemTag": "so-do",
+          "count": 1
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "kieu",
+        "text": "Yết Kiêu đánh chìm ít nhất 2 chiến thuyền lớn",
+        "condition": {
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "yet-kieu"
+          ],
+          "value": 2
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "lang-le",
+        "text": "Không ánh đèn nào phát hiện, không ai gục",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "counter-at-most",
+              "counter": "bao-dong",
+              "value": 0
+            },
+            {
+              "type": "no-unit-lost"
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "chien-ma-lenh": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Đêm: chỉ thấy địch trong 3 ô. Quanh mỗi chiến thuyền lớn và dải giữa sông phía bắc cồn có đèn đuốc: bước vào vùng sáng là báo động.",
+    "Yết Kiêu đi được trong lau sậy và dưới nước, đánh thuyền rất mạnh. Đánh từ ô ngay kề thuyền lớn cũng là bước vào vùng sáng; tính trước nước đi.",
+    "Trên cồn lau giữa sông có chỗ nấp của dân chài: từ đó nhìn thấy hết thuyền giặc."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "yet-kieu",
+      "tran-khanh-du"
+    ]
+  },
+  "dialogues": {
+    "pre": "p6-ch13-pre",
+    "post": "p6-ch13-post"
+  }
+}

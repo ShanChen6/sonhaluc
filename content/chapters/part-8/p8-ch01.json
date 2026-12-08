@@ -1,0 +1,493 @@
+{
+  "id": "p8-ch01",
+  "part": 8,
+  "stage": 1,
+  "number": 1,
+  "title": "Hội Thề Lũng Nhai (1416–1418)",
+  "context": "Ngày Canh Thân tháng giêng năm 1418 Lê Lợi khởi binh ở Lam Sơn; ngày 9 nội quan nhà Minh Mã Kỳ đem đại binh tới, Lê Lợi lui về Lạc Thủy đặt phục; ngày 13 quân Minh tới, phục binh xông ra, chém hơn 3.000 thủ cấp (Toàn thư). Hội thề Lũng Nhai năm 1416 do các sách đời sau chép (Toàn thư chỉ nhắc Lũng Nhai khi ban thưởng năm 1428); GDD ghi \"18 anh em\" theo các sách ấy.",
+  "seed": 8101,
+  "map": {
+    "legend": {
+      "c": "cave",
+      "f": "forest",
+      "h": "hill",
+      ".": "plain",
+      "r": "river",
+      "=": "road",
+      "w": "shallow-water",
+      "L": "smithy",
+      "v": "village"
+    },
+    "rows": [
+      "ffff........hhvvvvvhh.......ffff",
+      "ffff........hhvvvvvhh.......ffff",
+      "ffff........hhhhhhhhh.......ffff",
+      "ffff.fff........=.......fff.ffff",
+      ".....fff...h....=....h..fff.....",
+      ".....fff........=.......fff.....",
+      "..........=============.........",
+      ".vv.h.....=...........=....h..L.",
+      "..........=...........=.........",
+      "...ffff.===....hh.....==.ffff...",
+      "...ffff.=..............=.ffff...",
+      "...ffff.=.ffff....ffff.=.ffff...",
+      "...ffff.=.ffff....ffff.=.ffffc..",
+      "...ffff.=.ffff....ffff.=.ffff...",
+      "...ffff.=.ffff....ffff.=.ffff...",
+      "........=.ffff....ffff.=........",
+      "fff.....=..............=.....fff",
+      "fff.....=....ffffff....=.....fff",
+      "fff.....=....ffffff....=.....fff",
+      "fff.....=..............=.....fff",
+      "wwwwwwww..wwwwwwwwwwww..wwwwwwww",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr"
+    ]
+  },
+  "areas": {
+    "phuc-trai": {
+      "rect": [
+        3,
+        9,
+        13,
+        15
+      ]
+    },
+    "phuc-phai": {
+      "rect": [
+        18,
+        9,
+        28,
+        15
+      ]
+    },
+    "lam-son": {
+      "rect": [
+        13,
+        0,
+        19,
+        1
+      ]
+    },
+    "ban-muong": {
+      "tiles": [
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          7
+        ]
+      ]
+    }
+  },
+  "turnLimit": 10,
+  "startingSupply": 55,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "le-loi",
+      "unitId": "le-loi",
+      "at": [
+        16,
+        1
+      ]
+    },
+    {
+      "id": "le-lai",
+      "unitId": "le-lai",
+      "at": [
+        17,
+        1
+      ]
+    },
+    {
+      "id": "nguyen-xi",
+      "unitId": "nguyen-xi",
+      "at": [
+        10,
+        12
+      ]
+    },
+    {
+      "id": "nq-1",
+      "unitId": "nghia-quan-lam-son",
+      "at": [
+        11,
+        13
+      ]
+    },
+    {
+      "id": "nq-2",
+      "unitId": "nghia-quan-lam-son",
+      "at": [
+        20,
+        12
+      ]
+    },
+    {
+      "id": "nq-3",
+      "unitId": "nghia-quan-lam-son",
+      "at": [
+        21,
+        11
+      ]
+    },
+    {
+      "id": "cung-1",
+      "unitId": "cung-thu-lam-son",
+      "at": [
+        9,
+        11
+      ]
+    },
+    {
+      "id": "cung-2",
+      "unitId": "cung-thu-lam-son",
+      "at": [
+        22,
+        12
+      ]
+    },
+    {
+      "id": "nq-4",
+      "unitId": "nghia-quan-lam-son",
+      "at": [
+        16,
+        3
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "ma-ky",
+      "unitId": "ma-ky",
+      "at": [
+        16,
+        19
+      ],
+      "behavior": "hold",
+      "isBoss": true,
+      "onZeroHp": "retreat"
+    },
+    {
+      "id": "lm-1",
+      "unitId": "linh-minh",
+      "at": [
+        7,
+        18
+      ],
+      "behavior": "march",
+      "goalArea": "lam-son"
+    },
+    {
+      "id": "lm-2",
+      "unitId": "linh-minh",
+      "at": [
+        8,
+        17
+      ],
+      "behavior": "march",
+      "goalArea": "lam-son"
+    },
+    {
+      "id": "lm-3",
+      "unitId": "linh-minh",
+      "at": [
+        23,
+        17
+      ],
+      "behavior": "march",
+      "goalArea": "lam-son"
+    },
+    {
+      "id": "lm-4",
+      "unitId": "linh-minh",
+      "at": [
+        24,
+        18
+      ],
+      "behavior": "march",
+      "goalArea": "lam-son"
+    },
+    {
+      "id": "no-1",
+      "unitId": "no-minh",
+      "at": [
+        17,
+        19
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "ky-1",
+      "unitId": "ky-minh",
+      "at": [
+        15,
+        19
+      ],
+      "behavior": "charge"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 3,
+      "units": [
+        {
+          "id": "lm-5",
+          "unitId": "linh-minh",
+          "at": [
+            8,
+            20
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "lm-6",
+          "unitId": "linh-minh",
+          "at": [
+            23,
+            20
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "no-2",
+          "unitId": "no-minh",
+          "at": [
+            15,
+            20
+          ],
+          "behavior": "in-range"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "units": [
+        {
+          "id": "ky-2",
+          "unitId": "ky-minh",
+          "at": [
+            9,
+            20
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "ky-3",
+          "unitId": "ky-minh",
+          "at": [
+            22,
+            20
+          ],
+          "behavior": "charge"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "phuc",
+      "trigger": {
+        "turn": 2,
+        "phase": "player"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p8-ch01-phuc-binh"
+        }
+      ]
+    },
+    {
+      "id": "ky",
+      "trigger": {
+        "defeated": "ma-ky"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Mã Kỳ bỏ chạy, quân Minh rối loạn."
+        },
+        {
+          "type": "morale",
+          "faction": "enemy",
+          "value": -20
+        }
+      ]
+    },
+    {
+      "id": "ban-muong",
+      "trigger": {
+        "reached": "ban-muong"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p8-ch01-ban-muong"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "bm-1",
+              "unitId": "nghia-quan-lam-son",
+              "at": [
+                1,
+                8
+              ],
+              "auto": true,
+              "behavior": "charge"
+            },
+            {
+              "id": "bm-2",
+              "unitId": "cung-thu-lam-son",
+              "at": [
+                2,
+                8
+              ],
+              "auto": true,
+              "behavior": "in-range"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong hang",
+      "at": [
+        29,
+        12
+      ],
+      "loot": {
+        "weapon": "cung-go"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương ở bản Mường",
+      "at": [
+        2,
+        7
+      ],
+      "loot": {
+        "promo": "binh-phu"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương trong rừng",
+      "at": [
+        0,
+        0
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Đẩy lùi toán quân Minh của Mã Kỳ: hạ hoặc đuổi Mã Kỳ",
+      "condition": {
+        "type": "defeat-unit",
+        "unitId": "ma-ky"
+      }
+    },
+    "secondary": [
+      {
+        "id": "ven-toan",
+        "text": "Không đơn vị nào gục",
+        "condition": {
+          "type": "no-unit-lost"
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "xi",
+        "text": "Nguyễn Xí đánh từ rừng hạ ít nhất 2 địch",
+        "condition": {
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "nguyen-xi"
+          ],
+          "value": 2
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "nhanh",
+        "text": "Xong trong 6 lượt",
+        "condition": {
+          "type": "turns-at-most",
+          "value": 6
+        },
+        "reward": {
+          "items": {
+            "binh-phu": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Quân Minh tiến theo đường mòn lên phía Lam Sơn (mép bắc). Rừng hai bên đường là chỗ đặt phục binh.",
+    "Mã Kỳ đứng sau đội hình; về 0 HP thì ông chạy. Lê Lai đứng kề ai thì người ấy không bị địch nhắm tới.",
+    "Bản Mường phía tây còn trai bản chưa theo nghĩa quân: tới đó họ ra đánh cùng."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "le-loi",
+      "le-lai"
+    ]
+  },
+  "dialogues": {
+    "pre": "p8-ch01-pre",
+    "post": "p8-ch01-post"
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        30,
+        7
+      ],
+      "name": "Lò rèn trong núi",
+      "loot": {
+        "weapon": "giao-sat"
+      }
+    },
+    {
+      "id": "lang-ls",
+      "at": [
+        14,
+        0
+      ],
+      "name": "Làng Lam Sơn",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
+}

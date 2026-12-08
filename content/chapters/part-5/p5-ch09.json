@@ -1,0 +1,674 @@
+{
+  "id": "p5-ch09",
+  "part": 5,
+  "stage": 3,
+  "number": 9,
+  "title": "Tử Thủ Bờ Nam Như Nguyệt (1077)",
+  "context": "Đầu năm 1077 quân Tống ở bờ bắc sông Như Nguyệt. Vương Tiến bắc cầu phao, quân Miêu Lý vượt sông đánh vào chiến lũy, bị phục binh đánh tan khi cầu bị phá; lần sau quân Tống dùng bè lớn cũng không qua được (sách sử Tống; Toàn thư chỉ chép quân Tống thua ở Như Nguyệt, chết hơn nghìn người). Dây néo là chi tiết của game.",
+  "seed": 5108,
+  "map": {
+    "legend": {
+      "f": "forest",
+      "F": "fort",
+      "h": "hill",
+      ".": "plain",
+      "r": "river",
+      "=": "road",
+      "L": "smithy",
+      "v": "village"
+    },
+    "rows": [
+      "ffff....=...fff........=...ffff.",
+      "ffff....=...fff..hh....=...ffff.",
+      "........=..............=........",
+      "================================",
+      "........=..............=........",
+      "........=..............=........",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "................................",
+      ".....F....................F.....",
+      "...............F................",
+      "...==========================...",
+      "...............=................",
+      "......hh.......=........hh......",
+      ".fff......fff..=...fff......fff.",
+      ".fff......fff..=...fff......fff.",
+      ".fff......fff..=...fff......fff.",
+      "...............=................",
+      ".....v.........vv........L......",
+      "...............=................"
+    ]
+  },
+  "areas": {
+    "cau-1": {
+      "tiles": [
+        [
+          8,
+          6
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          9
+        ]
+      ]
+    },
+    "cau-2": {
+      "tiles": [
+        [
+          23,
+          6
+        ],
+        [
+          23,
+          7
+        ],
+        [
+          23,
+          8
+        ],
+        [
+          23,
+          9
+        ]
+      ]
+    },
+    "lang-sau": {
+      "tiles": [
+        [
+          16,
+          20
+        ]
+      ]
+    }
+  },
+  "turnLimit": 12,
+  "startingSupply": 70,
+  "startingMorale": 65,
+  "player": [
+    {
+      "id": "ly-thuong-kiet",
+      "unitId": "ly-thuong-kiet",
+      "at": [
+        15,
+        14
+      ]
+    },
+    {
+      "id": "tong-dan",
+      "unitId": "tong-dan",
+      "at": [
+        14,
+        13
+      ]
+    },
+    {
+      "id": "ly-ke-nguyen",
+      "unitId": "ly-ke-nguyen",
+      "at": [
+        0,
+        8
+      ]
+    },
+    {
+      "id": "thuy-1",
+      "unitId": "thuy-quan-p5",
+      "at": [
+        31,
+        7
+      ]
+    },
+    {
+      "id": "cq-1",
+      "unitId": "cam-quan-ly",
+      "at": [
+        6,
+        12
+      ]
+    },
+    {
+      "id": "cq-2",
+      "unitId": "cam-quan-ly",
+      "at": [
+        25,
+        12
+      ]
+    },
+    {
+      "id": "cung-1",
+      "unitId": "cung-thu-ly",
+      "at": [
+        16,
+        13
+      ]
+    },
+    {
+      "id": "cung-2",
+      "unitId": "cung-thu-ly",
+      "at": [
+        7,
+        12
+      ]
+    },
+    {
+      "id": "ky-1",
+      "unitId": "ky-binh-ly",
+      "at": [
+        17,
+        14
+      ]
+    },
+    {
+      "id": "luy-1",
+      "unitId": "chien-luy",
+      "at": [
+        5,
+        11
+      ],
+      "tag": "luy"
+    },
+    {
+      "id": "luy-2",
+      "unitId": "chien-luy",
+      "at": [
+        15,
+        12
+      ],
+      "tag": "luy"
+    },
+    {
+      "id": "luy-3",
+      "unitId": "chien-luy",
+      "at": [
+        26,
+        11
+      ],
+      "tag": "luy"
+    }
+  ],
+  "enemies": [
+    {
+      "id": "bb-1",
+      "unitId": "cung-tong-p5",
+      "at": [
+        5,
+        2
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "bb-2",
+      "unitId": "cung-tong-p5",
+      "at": [
+        26,
+        2
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "bb-3",
+      "unitId": "linh-tong",
+      "at": [
+        11,
+        4
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "bb-4",
+      "unitId": "linh-tong",
+      "at": [
+        20,
+        4
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "bb-5",
+      "unitId": "cung-tong-p5",
+      "at": [
+        15,
+        4
+      ],
+      "behavior": "in-range"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 10,
+      "units": [
+        {
+          "id": "be-1",
+          "unitId": "thuyen-tong",
+          "at": [
+            0,
+            6
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "be-2",
+          "unitId": "thuyen-tong",
+          "at": [
+            31,
+            9
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "be-3",
+          "unitId": "thuyen-tong",
+          "at": [
+            15,
+            7
+          ],
+          "behavior": "charge"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "bac-cau-1",
+      "trigger": {
+        "turn": 3,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p5-ch09-cau"
+        },
+        {
+          "type": "set-tiles",
+          "area": "cau-1",
+          "terrain": "bridge"
+        },
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "neo-1",
+              "unitId": "day-neo",
+              "at": [
+                8,
+                10
+              ]
+            },
+            {
+              "id": "mieu-ly",
+              "unitId": "mieu-ly",
+              "at": [
+                8,
+                4
+              ],
+              "behavior": "charge",
+              "onZeroHp": "retreat"
+            },
+            {
+              "id": "c1-0",
+              "unitId": "linh-tong",
+              "at": [
+                7,
+                4
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "c1-1",
+              "unitId": "linh-tong",
+              "at": [
+                9,
+                4
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "c1-2",
+              "unitId": "linh-tong",
+              "at": [
+                8,
+                3
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "c1-3",
+              "unitId": "linh-tong",
+              "at": [
+                7,
+                3
+              ],
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bac-cau-2",
+      "trigger": {
+        "turn": 7,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p5-ch09-cau-2"
+        },
+        {
+          "type": "set-tiles",
+          "area": "cau-2",
+          "terrain": "bridge"
+        },
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "neo-2",
+              "unitId": "day-neo",
+              "at": [
+                23,
+                10
+              ]
+            },
+            {
+              "id": "vuong-tien",
+              "unitId": "vuong-tien",
+              "at": [
+                23,
+                4
+              ],
+              "behavior": "charge",
+              "onZeroHp": "retreat"
+            },
+            {
+              "id": "c2-0",
+              "unitId": "linh-tong",
+              "at": [
+                22,
+                4
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "c2-1",
+              "unitId": "linh-tong",
+              "at": [
+                24,
+                4
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "c2-2",
+              "unitId": "linh-tong",
+              "at": [
+                23,
+                3
+              ],
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat-1",
+      "trigger": {
+        "defeated": "neo-1"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "cau-1",
+          "terrain": "shallow-water"
+        },
+        {
+          "type": "damage",
+          "area": "cau-1",
+          "value": 12,
+          "faction": "enemy",
+          "text": "Dây néo đứt, cầu phao trôi tuột: lính Tống trên cầu rơi xuống sông."
+        },
+        {
+          "type": "counter",
+          "name": "cat",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "cat-2",
+      "trigger": {
+        "defeated": "neo-2"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "cau-2",
+          "terrain": "shallow-water"
+        },
+        {
+          "type": "damage",
+          "area": "cau-2",
+          "value": 12,
+          "faction": "enemy",
+          "text": "Dây néo đứt, cầu phao trôi tuột: lính Tống trên cầu rơi xuống sông."
+        },
+        {
+          "type": "counter",
+          "name": "cat",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "be",
+      "trigger": {
+        "turn": 10,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Quân Tống chuyển sang dùng bè lớn vượt sông."
+        }
+      ]
+    },
+    {
+      "id": "cat-som",
+      "trigger": {
+        "counter": "cat",
+        "atLeast": 1
+      },
+      "if": {
+        "type": "not",
+        "of": {
+          "type": "turn-reached",
+          "value": 6
+        }
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "cat-som",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "lang-sau",
+      "trigger": {
+        "reached": "lang-sau"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p5-ch09-lang-sau"
+        },
+        {
+          "type": "supply",
+          "value": 10
+        },
+        {
+          "type": "morale",
+          "faction": "player",
+          "value": 5
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong rừng",
+      "at": [
+        30,
+        18
+      ],
+      "loot": {
+        "promo": "chien-ma-lenh"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương bỏ lại",
+      "at": [
+        1,
+        18
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Giữ cả 3 chiến lũy tới hết lượt 12",
+      "condition": {
+        "type": "all",
+        "of": [
+          {
+            "type": "counter-at-most",
+            "counter": "down:luy",
+            "value": 0
+          },
+          {
+            "type": "turn-reached",
+            "value": 13
+          }
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "cat",
+        "text": "Cắt đứt cả hai cầu phao",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "cat",
+          "value": 2
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "tong-dan",
+        "text": "Tông Đản đánh lui Miêu Lý",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "down-by:tong-dan:mieu-ly",
+          "value": 1
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không ai gục, cắt cầu phao thứ nhất trước lượt 6",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "counter-at-least",
+              "counter": "cat-som",
+              "value": 1
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "thien-menh-an": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Lượt 3 quân Tống bắc cầu phao ở bến tây, lượt 7 ở bến đông. Hạ \"dây néo\" ở đầu cầu bờ nam thì cầu trôi, lính trên cầu rơi xuống sông.",
+    "Mất một chiến lũy là thua. Lượt 10 quân Tống vượt sông bằng bè.",
+    "Làng hậu tuyến phía nam góp lương, cổ vũ quân giữ lũy."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "ly-thuong-kiet",
+      "tong-dan"
+    ]
+  },
+  "dialogues": {
+    "pre": "p5-ch09-pre",
+    "post": "p5-ch09-post"
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        25,
+        20
+      ],
+      "name": "Lò rèn hậu tuyến",
+      "loot": {
+        "weapon": "giao-ky"
+      }
+    },
+    {
+      "id": "lang-sau",
+      "at": [
+        16,
+        20
+      ],
+      "name": "Làng hậu tuyến",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
+}

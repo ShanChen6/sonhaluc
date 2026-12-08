@@ -1,0 +1,572 @@
+{
+  "id": "p10-ch07",
+  "part": 10,
+  "stage": 2,
+  "number": 7,
+  "title": "Phòng Tuyến Tam Điệp (Cuối 1788)",
+  "context": "Mùa đông năm 1788 Tôn Sĩ Nghị đem quân Thanh qua ải Nam Quan. Ngô Thì Nhậm bàn với Ngô Văn Sở: đánh không được, giữ không vững, chỉ nên rút thủy quân ra Biện Sơn, bộ binh về giữ núi Tam Điệp, rồi cho người chạy giấy về Phú Xuân. Phan Văn Lân không chịu, đem 1.000 quân lội sông Như Nguyệt giữa trời rét, thua, một mình chạy về. Sở giấu tin thua, rút quân; giữa trưa qua Phú Xuyên người ta mới biết, hôm sau tới Yên Mô đóng dọc núi Tam Điệp. Sở sai Nguyễn Văn Tuyết chạy trạm vào Nam; ngày 20 Sở về Tam Điệp, ngày 24 Tuyết tới Phú Xuân (Hoàng Lê nhất thống chí, hồi 13–14). Quân Thanh, hương binh đuổi theo trên đường rút là cách kể của game.",
+  "seed": 10107,
+  "map": {
+    "legend": {
+      "f": "forest",
+      "F": "fort",
+      "h": "hill",
+      "M": "mountain",
+      ".": "plain",
+      "r": "river",
+      "=": "road",
+      "w": "shallow-water",
+      "v": "village"
+    },
+    "rows": [
+      "..........FFFFF.............rrrr",
+      "..ff......FFFFF...ff........rrrr",
+      "..ff......FFFFF...ff........rrrr",
+      "............=...............rrrr",
+      ".......h....=...........ff..rrrr",
+      "..vv........=...........ff..rrrr",
+      "............=....v..........rrrr",
+      "....ff......=........h......rrrr",
+      "....ff..=============.......rrrr",
+      "........=...........=.vv....rrrr",
+      "...v....=......ff...=.....v.rrrr",
+      "........=......ff...=.......rrrr",
+      "........=...........=======.rrrr",
+      ".ff.....=.................=.rrrr",
+      ".ff.....=.v...........ff..=.rrrr",
+      ".ff.....=.......h.....ff..=.rrrr",
+      "........=...ff............=.rrrr",
+      ".....h..=...ff............=.rrrr",
+      "........=.........ff......===wrr",
+      "MMMMMMM...MMM.MMMMMMMMMMM.....MM",
+      "MMMMM.......M..MMMMMMMMMM.....MM",
+      "MMMMM.......M..MMMMMMMMMM.....MM"
+    ]
+  },
+  "areas": {
+    "tam-diep": {
+      "rect": [
+        5,
+        20,
+        14,
+        21
+      ]
+    },
+    "tram": {
+      "rect": [
+        28,
+        20,
+        29,
+        21
+      ]
+    },
+    "gac-hb-1": {
+      "rect": [
+        0,
+        3,
+        5,
+        9
+      ]
+    },
+    "gac-hb-2": {
+      "rect": [
+        14,
+        4,
+        20,
+        9
+      ]
+    },
+    "gac-hb-3": {
+      "rect": [
+        20,
+        1,
+        26,
+        6
+      ]
+    },
+    "gac-hb-4": {
+      "rect": [
+        8,
+        12,
+        14,
+        17
+      ]
+    },
+    "gac-hb-5": {
+      "rect": [
+        0,
+        10,
+        5,
+        16
+      ]
+    },
+    "gac-hb-6": {
+      "rect": [
+        20,
+        12,
+        27,
+        17
+      ]
+    },
+    "kho-luong": {
+      "tiles": [
+        [
+          22,
+          9
+        ],
+        [
+          23,
+          9
+        ]
+      ]
+    }
+  },
+  "turnLimit": 10,
+  "startingSupply": 50,
+  "startingMorale": 55,
+  "player": [
+    {
+      "id": "ngo-van-so",
+      "unitId": "ngo-van-so",
+      "at": [
+        12,
+        1
+      ]
+    },
+    {
+      "id": "ngo-thi-nham",
+      "unitId": "ngo-thi-nham",
+      "at": [
+        13,
+        1
+      ]
+    },
+    {
+      "id": "phan-van-lan",
+      "unitId": "phan-van-lan",
+      "at": [
+        11,
+        1
+      ]
+    },
+    {
+      "id": "nguyen-van-tuyet",
+      "unitId": "nguyen-van-tuyet",
+      "at": [
+        14,
+        1
+      ]
+    },
+    {
+      "id": "bb-1",
+      "unitId": "bo-binh-tay-son",
+      "at": [
+        10,
+        2
+      ]
+    },
+    {
+      "id": "bb-2",
+      "unitId": "bo-binh-tay-son",
+      "at": [
+        12,
+        2
+      ]
+    },
+    {
+      "id": "bb-3",
+      "unitId": "bo-binh-tay-son",
+      "at": [
+        13,
+        2
+      ]
+    },
+    {
+      "id": "sung-1",
+      "unitId": "sung-tay-son",
+      "at": [
+        11,
+        0
+      ]
+    },
+    {
+      "id": "sung-2",
+      "unitId": "sung-tay-son",
+      "at": [
+        14,
+        0
+      ]
+    },
+    {
+      "id": "ky-1",
+      "unitId": "ky-binh-tay-son",
+      "at": [
+        15,
+        2
+      ]
+    },
+    {
+      "id": "thuy-1",
+      "unitId": "thuy-binh-tay-son",
+      "at": [
+        29,
+        1
+      ]
+    },
+    {
+      "id": "thuy-2",
+      "unitId": "thuy-binh-tay-son",
+      "at": [
+        30,
+        3
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "hb-1",
+      "unitId": "huong-binh-le",
+      "at": [
+        3,
+        6
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-hb-1",
+      "tag": "le"
+    },
+    {
+      "id": "hb-2",
+      "unitId": "huong-binh-le",
+      "at": [
+        17,
+        7
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-hb-2",
+      "tag": "le"
+    },
+    {
+      "id": "hb-3",
+      "unitId": "huong-binh-le",
+      "at": [
+        23,
+        3
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-hb-3",
+      "tag": "le"
+    },
+    {
+      "id": "hb-4",
+      "unitId": "huong-binh-le",
+      "at": [
+        10,
+        15
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-hb-4",
+      "tag": "le"
+    },
+    {
+      "id": "hb-5",
+      "unitId": "huong-binh-le",
+      "at": [
+        3,
+        12
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-hb-5",
+      "tag": "le"
+    },
+    {
+      "id": "hb-6",
+      "unitId": "huong-binh-le",
+      "at": [
+        24,
+        15
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-hb-6",
+      "tag": "le"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 2,
+      "units": [
+        {
+          "id": "tq-1",
+          "unitId": "ky-thanh",
+          "at": [
+            0,
+            0
+          ],
+          "behavior": "charge",
+          "tag": "thanh"
+        },
+        {
+          "id": "tq-2",
+          "unitId": "ky-thanh",
+          "at": [
+            5,
+            0
+          ],
+          "behavior": "charge",
+          "tag": "thanh"
+        },
+        {
+          "id": "tq-3",
+          "unitId": "ky-thanh",
+          "at": [
+            20,
+            0
+          ],
+          "behavior": "charge",
+          "tag": "thanh"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "units": [
+        {
+          "id": "tq-4",
+          "unitId": "linh-thanh",
+          "at": [
+            16,
+            0
+          ],
+          "behavior": "charge",
+          "tag": "thanh"
+        },
+        {
+          "id": "tq-5",
+          "unitId": "ky-thanh",
+          "at": [
+            24,
+            0
+          ],
+          "behavior": "charge",
+          "tag": "thanh"
+        },
+        {
+          "id": "tq-6",
+          "unitId": "ky-thanh",
+          "at": [
+            1,
+            0
+          ],
+          "behavior": "charge",
+          "tag": "thanh"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "tin",
+      "trigger": {
+        "turn": 2,
+        "phase": "player"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p10-ch07-tin"
+        }
+      ]
+    },
+    {
+      "id": "kho-luong",
+      "trigger": {
+        "reached": "kho-luong"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p10-ch07-kho-luong"
+        },
+        {
+          "type": "supply",
+          "value": 8
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "kl-1",
+              "unitId": "ky-binh-tay-son",
+              "at": [
+                22,
+                10
+              ],
+              "auto": true,
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong hang",
+      "at": [
+        14,
+        21
+      ],
+      "loot": {
+        "promo": "thien-menh-an"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương ở kho lương",
+      "at": [
+        23,
+        9
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương trong rừng",
+      "at": [
+        2,
+        1
+      ],
+      "loot": {
+        "weapon": "giao-ky"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Đưa Ngô Thì Nhậm, Ngô Văn Sở về Tam Điệp; Nguyễn Văn Tuyết tới trạm phía đông nam",
+      "condition": {
+        "type": "all",
+        "of": [
+          {
+            "type": "reach-tile",
+            "unitId": "ngo-thi-nham",
+            "area": "tam-diep"
+          },
+          {
+            "type": "reach-tile",
+            "unitId": "ngo-van-so",
+            "area": "tam-diep"
+          },
+          {
+            "type": "reach-tile",
+            "unitId": "nguyen-van-tuyet",
+            "area": "tram"
+          }
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "ven-quan",
+        "text": "Lui mà không mất một người (\"không bỏ mất một mũi tên\")",
+        "condition": {
+          "type": "no-unit-lost"
+        },
+        "reward": {
+          "materials": 3
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "lan",
+        "text": "Phan Văn Lân hạ ít nhất 3 địch",
+        "condition": {
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "phan-van-lan"
+          ],
+          "value": 3
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không ai gục, xong trong 8 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 8
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "an-trien": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Từ Thăng Long (phía bắc) lui về núi Tam Điệp (mép nam). Hương binh nhà Lê giữ các làng dọc đường, kỵ binh Thanh đuổi từ lượt 2.",
+    "Nguyễn Văn Tuyết phải tới trạm ở góc đông nam để chạy giấy về Phú Xuân. Ngô Thì Nhậm gục là thua.",
+    "Kho lương phía đông còn một kỵ binh canh: tới đó lấy được lương và có thêm kỵ binh đi cùng."
+  ],
+  "rewards": {
+    "materials": 3
+  },
+  "deployment": {
+    "forced": [
+      "ngo-van-so",
+      "ngo-thi-nham",
+      "phan-van-lan",
+      "nguyen-van-tuyet"
+    ]
+  },
+  "dialogues": {
+    "pre": "p10-ch07-pre",
+    "post": "p10-ch07-post"
+  },
+  "finds": [
+    {
+      "id": "lang-a",
+      "at": [
+        17,
+        6
+      ],
+      "name": "Làng ven đường",
+      "loot": {
+        "item": "luong-kho"
+      }
+    },
+    {
+      "id": "lang-b",
+      "at": [
+        10,
+        14
+      ],
+      "name": "Làng giữa đường",
+      "loot": {
+        "weapon": "kiem-sat"
+      }
+    }
+  ]
+}

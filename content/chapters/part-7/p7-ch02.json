@@ -1,0 +1,598 @@
+{
+  "id": "p7-ch02",
+  "part": 7,
+  "stage": 1,
+  "number": 2,
+  "title": "Thăng Long Rực Lửa (1378)",
+  "context": "Tháng 6 năm 1378 quân Chiêm theo đường sông Đại Hoàng ra cướp kinh thành, Đỗ Tử Bình chống không nổi (Toàn thư; năm trước, 1377, quân Chiêm cũng đã vào kinh thành). Trần Khát Chân giữ thành là suy diễn; thuyền lửa và ba cổng ven sông là chi tiết của game.",
+  "seed": 7102,
+  "map": {
+    "legend": {
+      "W": "citadel-wall",
+      "B": "ferry",
+      "f": "forest",
+      "g": "gate",
+      "P": "palace",
+      ".": "plain",
+      "r": "river",
+      "=": "road",
+      "w": "shallow-water",
+      "L": "smithy",
+      "v": "village"
+    },
+    "rows": [
+      "ff........ff..PPPPP.ff........ff",
+      "ff........ff.PPPPPPP..........ff",
+      "...vv.=......PPPPPPP.....=..vv..",
+      "......=..v...PPPPPPP..v..=......",
+      "......=.........=........=.L....",
+      "......=.........=........=......",
+      ".==============================.",
+      "BB..............................",
+      "WWWWWWgWWWWWWWWWgWWWWWWWWgWWWWWW",
+      "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrww",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrww",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrww",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrww",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrww",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrww",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrww",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrww",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrww",
+      "wwwrwwwwrwwwwrwwwwrwwwwrwwwwwwww",
+      "..fffff.............ffff........",
+      "..fffff...vv........ffff...v...."
+    ]
+  },
+  "areas": {
+    "cong-1": {
+      "tiles": [
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          9
+        ]
+      ]
+    },
+    "cong-2": {
+      "tiles": [
+        [
+          16,
+          8
+        ],
+        [
+          16,
+          9
+        ]
+      ]
+    },
+    "cong-3": {
+      "tiles": [
+        [
+          25,
+          8
+        ],
+        [
+          25,
+          9
+        ]
+      ]
+    },
+    "cong": {
+      "tiles": [
+        [
+          6,
+          8
+        ],
+        [
+          16,
+          8
+        ],
+        [
+          25,
+          8
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          16,
+          9
+        ],
+        [
+          25,
+          9
+        ]
+      ]
+    },
+    "xuong-thuyen": {
+      "tiles": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          7
+        ]
+      ]
+    }
+  },
+  "turnLimit": 9,
+  "startingSupply": 60,
+  "startingMorale": 55,
+  "player": [
+    {
+      "id": "tran-khat-chan",
+      "unitId": "tran-khat-chan",
+      "at": [
+        16,
+        6
+      ]
+    },
+    {
+      "id": "cq-1",
+      "unitId": "cam-quan-p7",
+      "at": [
+        6,
+        7
+      ]
+    },
+    {
+      "id": "cq-2",
+      "unitId": "cam-quan-p7",
+      "at": [
+        25,
+        7
+      ]
+    },
+    {
+      "id": "cq-3",
+      "unitId": "cam-quan-p7",
+      "at": [
+        16,
+        8
+      ]
+    },
+    {
+      "id": "cung-1",
+      "unitId": "cung-thu-p7",
+      "at": [
+        14,
+        7
+      ]
+    },
+    {
+      "id": "cung-2",
+      "unitId": "cung-thu-p7",
+      "at": [
+        18,
+        7
+      ]
+    },
+    {
+      "id": "cung-3",
+      "unitId": "cung-thu-p7",
+      "at": [
+        5,
+        7
+      ]
+    },
+    {
+      "id": "thuy-1",
+      "unitId": "thuy-quan-p7",
+      "at": [
+        10,
+        11
+      ]
+    },
+    {
+      "id": "thuy-2",
+      "unitId": "thuy-quan-p7",
+      "at": [
+        21,
+        11
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "hoa-1",
+      "unitId": "thuyen-hoa-chiem",
+      "at": [
+        5,
+        16
+      ],
+      "behavior": "charge",
+      "tag": "hoa"
+    },
+    {
+      "id": "tc-1",
+      "unitId": "thuyen-chiem-p7",
+      "at": [
+        12,
+        15
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "tc-2",
+      "unitId": "thuyen-chiem-p7",
+      "at": [
+        20,
+        15
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "lt-1",
+      "unitId": "lau-thuyen-chiem-p7",
+      "at": [
+        16,
+        17
+      ],
+      "behavior": "charge"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 3,
+      "units": [
+        {
+          "id": "hoa-2",
+          "unitId": "thuyen-hoa-chiem",
+          "at": [
+            26,
+            17
+          ],
+          "behavior": "charge",
+          "tag": "hoa"
+        },
+        {
+          "id": "tc-3",
+          "unitId": "thuyen-chiem-p7",
+          "at": [
+            0,
+            12
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "tc-4",
+          "unitId": "thuyen-chiem-p7",
+          "at": [
+            29,
+            12
+          ],
+          "behavior": "charge"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "units": [
+        {
+          "id": "hoa-3",
+          "unitId": "thuyen-hoa-chiem",
+          "at": [
+            16,
+            18
+          ],
+          "behavior": "charge",
+          "tag": "hoa"
+        },
+        {
+          "id": "lt-2",
+          "unitId": "lau-thuyen-chiem-p7",
+          "at": [
+            9,
+            17
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "tc-5",
+          "unitId": "thuyen-chiem-p7",
+          "at": [
+            23,
+            17
+          ],
+          "behavior": "charge"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "units": [
+        {
+          "id": "tuong",
+          "unitId": "lau-thuyen-chiem-p7",
+          "at": [
+            15,
+            18
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "tc-6",
+          "unitId": "thuyen-chiem-p7",
+          "at": [
+            0,
+            14
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "tc-7",
+          "unitId": "thuyen-chiem-p7",
+          "at": [
+            29,
+            14
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "lc-1",
+          "unitId": "linh-chiem-p7",
+          "at": [
+            31,
+            18
+          ],
+          "behavior": "charge"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "chay-hoa-1",
+      "trigger": {
+        "reached": "cong",
+        "unitId": "hoa-1"
+      },
+      "effects": [
+        {
+          "type": "damage",
+          "area": "cong",
+          "value": 5,
+          "faction": "player",
+          "text": "Thuyền lửa áp bến, lửa bén vào cổng thành!"
+        },
+        {
+          "type": "counter",
+          "name": "chay",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "chay-hoa-2",
+      "trigger": {
+        "reached": "cong",
+        "unitId": "hoa-2"
+      },
+      "effects": [
+        {
+          "type": "damage",
+          "area": "cong",
+          "value": 5,
+          "faction": "player",
+          "text": "Thuyền lửa áp bến, lửa bén vào cổng thành!"
+        },
+        {
+          "type": "counter",
+          "name": "chay",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "chay-hoa-3",
+      "trigger": {
+        "reached": "cong",
+        "unitId": "hoa-3"
+      },
+      "effects": [
+        {
+          "type": "damage",
+          "area": "cong",
+          "value": 5,
+          "faction": "player",
+          "text": "Thuyền lửa áp bến, lửa bén vào cổng thành!"
+        },
+        {
+          "type": "counter",
+          "name": "chay",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "thuyen-lua",
+      "trigger": {
+        "turn": 3,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p7-ch02-lua"
+        }
+      ]
+    },
+    {
+      "id": "xuong-thuyen",
+      "trigger": {
+        "reached": "xuong-thuyen"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p7-ch02-xuong-thuyen"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "xt-1",
+              "unitId": "thuy-quan-p7",
+              "at": [
+                0,
+                9
+              ],
+              "auto": true,
+              "behavior": "charge"
+            },
+            {
+              "id": "xt-2",
+              "unitId": "thuy-quan-p7",
+              "at": [
+                1,
+                9
+              ],
+              "auto": true,
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong điện",
+      "at": [
+        16,
+        0
+      ],
+      "loot": {
+        "promo": "binh-phu"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương ở xưởng thuyền",
+      "at": [
+        0,
+        6
+      ],
+      "loot": {
+        "weapon": "no-cung"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương làng bờ nam",
+      "at": [
+        27,
+        21
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Giữ Hoàng thành hết lượt 9",
+      "condition": {
+        "type": "turn-reached",
+        "value": 10
+      }
+    },
+    "secondary": [
+      {
+        "id": "hoa",
+        "text": "Diệt cả 3 thuyền lửa của quân Chiêm",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "down:hoa",
+          "value": 3
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "chay",
+        "text": "Không thuyền lửa nào áp được bến cổng thành",
+        "condition": {
+          "type": "counter-at-most",
+          "counter": "chay",
+          "value": 0
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không đơn vị nào gục",
+        "condition": {
+          "type": "no-unit-lost"
+        },
+        "reward": {
+          "items": {
+            "an-trien": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Thuyền lửa nhắm vào ba bến cổng thành ven sông. Thuyền lửa áp được bến thì mọi người đứng ở cổng và bến ấy mất 5 HP.",
+    "Lượt 3, 5, 7 có thêm thuyền Chiêm. Cung thủ đứng trên bờ bắn được thuyền ở mép sông.",
+    "Xưởng thuyền góc tây kinh thành còn hai chiến thuyền chưa ai chèo: đi tới đó là có thêm thuyền ra sông."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "tran-khat-chan"
+    ]
+  },
+  "dialogues": {
+    "pre": "p7-ch02-pre",
+    "post": "p7-ch02-post"
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        27,
+        4
+      ],
+      "name": "Lò rèn phường thợ",
+      "loot": {
+        "weapon": "kiem-sat"
+      }
+    },
+    {
+      "id": "kho-dien",
+      "at": [
+        13,
+        1
+      ],
+      "name": "Kho trong điện",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
+}

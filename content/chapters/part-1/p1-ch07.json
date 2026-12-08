@@ -1,0 +1,587 @@
+{
+  "id": "p1-ch07",
+  "part": 1,
+  "stage": 2,
+  "number": 7,
+  "title": "Diệt Trừ Nội Phản (938)",
+  "context": "Năm 938 Ngô Quyền đem quân từ Ái Châu ra đánh Kiều Công Tiễn ở Đại La, giết Công Tiễn trước khi quân Nam Hán kịp sang cứu. Nguyễn Tất Tố là nhân vật theo thần tích địa phương, Toàn thư không chép.",
+  "seed": 936,
+  "map": {
+    "rows": [
+      "fffff.....hhhhh...ffffff..llrrrr",
+      "fffff.....hhhhh...ffffff..llrrrr",
+      "fffff..wwwwwwwwwbwwwwwwwwwllrrrr",
+      "fffff..wWWWWWWWWGWWWWWWWWwllrrrr",
+      "hh.....wW.......=...WWWWWwllrrrr",
+      "hh.....wWR.Lvv..=...W..WWw..rrrr",
+      "hh..v..wRR......=...W..WWw..rrrr",
+      "...L...wWR...F..=...WgWWWw.Brrrr",
+      ".......wWR.....P=PP.....Ww.Brrrr",
+      ".......wWR.....P=PP.....Ww.Brrrr",
+      "=======bgR==============W===rrrr",
+      ".......wWR.....P=PP.....Ww.Brrrr",
+      ".......wWR......=.......Ww.Brrrr",
+      ".......wWR...F..=..F....Ww.Brrrr",
+      ".......wRR......=.fff.v.Ww..rrrr",
+      "WWWWWWWwWR..v...=.fff.v.Ww..rrrr",
+      "W..F..WwW.......=.......Ww..rrrr",
+      "W.....WwWWWWWWWWWWWWGWWWWw..rrrr",
+      "W.....gwwwwwwwwwwwwwwwwwww..rrrr",
+      "W.....W.sssssss.fffffffhhhh.rrrr",
+      "W.....W.sssssss.fffffffhhhh.rrrr",
+      "WWWWWWW.sssssss.fffffffhhhh.rrrr"
+    ],
+    "legend": {
+      "b": "bridge",
+      "W": "citadel-wall",
+      "B": "ferry",
+      "f": "forest",
+      "F": "fort",
+      "g": "gate",
+      "G": "gate-closed",
+      "h": "hill",
+      "P": "palace",
+      ".": "plain",
+      "R": "rampart",
+      "l": "reeds",
+      "r": "river",
+      "=": "road",
+      "w": "shallow-water",
+      "L": "smithy",
+      "s": "swamp",
+      "v": "village"
+    }
+  },
+  "areas": {
+    "command": {
+      "rect": [
+        15,
+        8,
+        18,
+        11
+      ]
+    },
+    "walls": {
+      "tiles": [
+        [
+          9,
+          5
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          7
+        ],
+        [
+          9,
+          8
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          9,
+          12
+        ],
+        [
+          9,
+          13
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          9,
+          14
+        ],
+        [
+          9,
+          15
+        ]
+      ]
+    },
+    "side-gate-tile": {
+      "tiles": [
+        [
+          16,
+          3
+        ]
+      ]
+    },
+    "nguc": {
+      "rect": [
+        1,
+        16,
+        6,
+        20
+      ]
+    },
+    "cong-nuoc": {
+      "tiles": [
+        [
+          20,
+          17
+        ]
+      ]
+    }
+  },
+  "turnLimit": 12,
+  "startingSupply": 70,
+  "startingMorale": 65,
+  "player": [
+    {
+      "id": "ngo-quyen",
+      "unitId": "ngo-quyen",
+      "at": [
+        2,
+        10
+      ]
+    },
+    {
+      "id": "dinh-cong-tru",
+      "unitId": "dinh-cong-tru",
+      "at": [
+        3,
+        9
+      ]
+    },
+    {
+      "id": "duong-tam-kha",
+      "unitId": "duong-tam-kha",
+      "at": [
+        3,
+        11
+      ]
+    },
+    {
+      "id": "duong-nhu-ngoc",
+      "unitId": "duong-nhu-ngoc",
+      "at": [
+        1,
+        10
+      ]
+    },
+    {
+      "id": "no-thu",
+      "unitId": "no-thu-ai-chau",
+      "at": [
+        2,
+        8
+      ]
+    },
+    {
+      "id": "nghia-binh-1",
+      "unitId": "nghia-binh-ai-chau",
+      "at": [
+        2,
+        12
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "cong-tay",
+      "unitId": "then-cong",
+      "at": [
+        8,
+        10
+      ],
+      "tag": "cong"
+    },
+    {
+      "id": "thap-1",
+      "unitId": "thap-no",
+      "at": [
+        8,
+        6
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "thap-2",
+      "unitId": "thap-no",
+      "at": [
+        8,
+        14
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "thu-1",
+      "unitId": "linh-thu-thanh",
+      "at": [
+        9,
+        9
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "thu-2",
+      "unitId": "linh-thu-thanh",
+      "at": [
+        9,
+        11
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "thu-3",
+      "unitId": "linh-dao-don",
+      "at": [
+        14,
+        9
+      ],
+      "behavior": "guard-area",
+      "guardArea": "command"
+    },
+    {
+      "id": "thu-4",
+      "unitId": "linh-thu-thanh",
+      "at": [
+        17,
+        13
+      ],
+      "behavior": "guard-area",
+      "guardArea": "command"
+    },
+    {
+      "id": "cung-thanh",
+      "unitId": "cung-thu-don",
+      "at": [
+        16,
+        6
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "kieu-cong-tien",
+      "unitId": "kieu-cong-tien",
+      "at": [
+        16,
+        9
+      ],
+      "behavior": "hold",
+      "isBoss": true
+    },
+    {
+      "id": "nguc-1",
+      "unitId": "nguc-giam",
+      "at": [
+        2,
+        19
+      ],
+      "tag": "nguc"
+    },
+    {
+      "id": "gac-nguc",
+      "unitId": "cai-nguc",
+      "at": [
+        4,
+        18
+      ],
+      "behavior": "guard-area",
+      "guardArea": "nguc"
+    },
+    {
+      "id": "gac-nguc-2",
+      "unitId": "linh-khien-don",
+      "at": [
+        5,
+        17
+      ],
+      "behavior": "guard-area",
+      "guardArea": "nguc"
+    },
+    {
+      "id": "gac-kho",
+      "unitId": "linh-dao-don",
+      "at": [
+        21,
+        8
+      ],
+      "behavior": "hold"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "giai-cuu",
+      "trigger": {
+        "defeated": "nguc-1"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p1-ch07-tat-to"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "nguyen-tat-to",
+              "unitId": "nguyen-tat-to",
+              "at": [
+                2,
+                19
+              ],
+              "moveType": "amphibious"
+            }
+          ]
+        },
+        {
+          "type": "counter",
+          "name": "thu-phuc-tat-to",
+          "add": 1
+        },
+        {
+          "type": "set-tiles",
+          "area": "cong-nuoc",
+          "terrain": "gate"
+        },
+        {
+          "type": "notice",
+          "text": "Nguyễn Tất Tố chỉ cống nước dưới tường nam: cống đã mở."
+        }
+      ]
+    },
+    {
+      "id": "cong-phu",
+      "trigger": {
+        "turn": 5,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Cổng phụ phía bắc mở: quân trong thành đánh ra."
+        },
+        {
+          "type": "set-tiles",
+          "area": "side-gate-tile",
+          "terrain": "gate"
+        },
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "phan-cong-1",
+              "unitId": "linh-thu-thanh",
+              "at": [
+                16,
+                4
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "phan-cong-2",
+              "unitId": "linh-dao-don",
+              "at": [
+                15,
+                4
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "phan-cong-3",
+              "unitId": "cung-thu-don",
+              "at": [
+                17,
+                4
+              ],
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ke-vai",
+      "trigger": {
+        "defeated": "kieu-cong-tien"
+      },
+      "if": {
+        "type": "adjacent",
+        "a": "dinh-cong-tru",
+        "b": "ngo-quyen"
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "cong-tru-ke-vai",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "vien-nam-han",
+      "trigger": {
+        "turn": 6,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Thuyền Nam Hán cập bến phía đông: viện binh đã tới."
+        },
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "vien-1",
+              "unitId": "thuyen-nhe-nam-han",
+              "at": [
+                29,
+                9
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "vien-2",
+              "unitId": "thuyen-nhe-nam-han",
+              "at": [
+                29,
+                12
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "vien-3",
+              "unitId": "linh-tuan-nam-han",
+              "at": [
+                27,
+                8
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "vien-4",
+              "unitId": "cung-tuan-nam-han",
+              "at": [
+                27,
+                12
+              ],
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ruong-hiem",
+      "tag": "ruong",
+      "name": "Rương binh khí trong thành",
+      "at": [
+        22,
+        5
+      ],
+      "loot": {
+        "weapon": "dai-dao"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Hạ Kiều Công Tiễn trước lượt 13",
+      "condition": {
+        "type": "defeat-unit",
+        "unitId": "kieu-cong-tien"
+      }
+    },
+    "secondary": [
+      {
+        "id": "tat-to",
+        "text": "Phá ngục phía tây nam, thu phục Nguyễn Tất Tố",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "thu-phuc-tat-to",
+          "value": 1
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "cong-tru",
+        "text": "Đinh Công Trứ đứng kề Ngô Quyền khi Kiều Công Tiễn gục",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "cong-tru-ke-vai",
+          "value": 1
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "truoc-vien",
+        "text": "Hạ Kiều Công Tiễn trước khi viện binh Nam Hán tới (xong trong 7 lượt)",
+        "condition": {
+          "type": "turns-at-most",
+          "value": 7
+        },
+        "reward": {
+          "items": {
+            "chien-ma-lenh": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Then cổng tây phải phá mới vào được. Lượt 6 thuyền Nam Hán cập bến phía đông.",
+    "Ngục ở góc tây nam: phá cửa ngục thì Nguyễn Tất Tố theo về phe ta, ông biết một lối vào thành khác.",
+    "Cổng phụ phía bắc mở ở lượt 5."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "ngo-quyen"
+    ]
+  },
+  "dialogues": {
+    "pre": "p1-ch07-pre",
+    "post": "p1-ch07-post"
+  },
+  "finds": [
+    {
+      "id": "lo-ren-ngoai-o",
+      "at": [
+        3,
+        7
+      ],
+      "name": "Lò rèn ngoại ô",
+      "loot": {
+        "weapon": "giao-sat"
+      }
+    }
+  ]
+}

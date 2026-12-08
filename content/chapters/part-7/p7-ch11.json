@@ -1,0 +1,574 @@
+{
+  "id": "p7-ch11",
+  "part": 7,
+  "stage": 3,
+  "number": 11,
+  "title": "Hội Thề Đốn Sơn (1399)",
+  "context": "Năm 1399, sau khi Thuận Tông bị ép đi tu rồi bị giết, Quý Ly làm lễ hội thề ở Đốn Sơn, ngồi trên lầu nhà Trần Khát Chân. Phạm Tổ Thu và thích khách Phạm Ngưu Tất cầm gươm định xông lên, Khát Chân trừng mắt ngăn lại nên việc không thành; Ngưu Tất vứt gươm nói \"Chết uổng cả lũ thôi\". Việc lộ, Trần Hãng, Trần Khát Chân, Phạm Khả Vĩnh, Hà Đức Lân, Lương Nguyên Bưu, Phạm Ngưu Tất cùng hơn 370 người bị giết (Toàn thư). Trận mở đường cho Trần Nguyên Hãn là hư cấu; kết chương giữ đúng kết cục.",
+  "seed": 7110,
+  "map": {
+    "legend": {
+      "B": "ferry",
+      "f": "forest",
+      "F": "fort",
+      "h": "hill",
+      "P": "palace",
+      ".": "plain",
+      "r": "river",
+      "=": "road",
+      "w": "shallow-water",
+      "L": "smithy",
+      "v": "village"
+    },
+    "rows": [
+      "ffff........................ffff",
+      "ffff........hhhhhhhhh.......ffff",
+      "ffff.......hhhhhhhhhhh......ffff",
+      "..........hhhhhhhhhhhhh.........",
+      "..........hhhhPPPPPhhhh.........",
+      "..........hhhhPPPPPhhhh......F..",
+      "...fff....hhhhPPPPPhhhh.........",
+      "...fff....hhhhhh=hhhhhh.........",
+      "...fff.....hhhhh=hhhhh....fff...",
+      "................=.........fff...",
+      ".........fff....=.........fff...",
+      ".........fff....=...............",
+      ".........fff....=...............",
+      "................=.......vv......",
+      "================================",
+      ".......vv.......=..L............",
+      "www.............=...............",
+      "wwwwBBw.........=....ffff...ffff",
+      "wwwwwww....fff..=....ffff...ffff",
+      "rrrrrrwww..fff..=....ffff...ffff",
+      "rrrrrrwww..fff..=...........ffff",
+      "rrrrrrwww.......=...........ffff"
+    ]
+  },
+  "areas": {
+    "thoat": {
+      "rect": [
+        0,
+        16,
+        6,
+        21
+      ]
+    },
+    "den-son": {
+      "tiles": [
+        [
+          29,
+          5
+        ]
+      ]
+    }
+  },
+  "turnLimit": 10,
+  "startingSupply": 50,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "tran-khat-chan",
+      "unitId": "tran-khat-chan",
+      "at": [
+        16,
+        7
+      ]
+    },
+    {
+      "id": "tran-nguyen-han",
+      "unitId": "tran-nguyen-han-p7",
+      "at": [
+        16,
+        6
+      ]
+    },
+    {
+      "id": "pham-nguu-tat",
+      "unitId": "pham-nguu-tat",
+      "at": [
+        15,
+        7
+      ]
+    },
+    {
+      "id": "pham-to-thu",
+      "unitId": "pham-to-thu",
+      "at": [
+        17,
+        7
+      ]
+    },
+    {
+      "id": "ha-duc-lan",
+      "unitId": "ha-duc-lan",
+      "at": [
+        15,
+        6
+      ]
+    },
+    {
+      "id": "luong-nguyen-buu",
+      "unitId": "luong-nguyen-buu",
+      "at": [
+        17,
+        6
+      ]
+    },
+    {
+      "id": "cq-1",
+      "unitId": "cam-quan-p7",
+      "at": [
+        16,
+        8
+      ]
+    },
+    {
+      "id": "cung-1",
+      "unitId": "cung-thu-p7",
+      "at": [
+        15,
+        8
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "tuong-ve",
+      "unitId": "tuong-cam-ve-p7",
+      "at": [
+        16,
+        1
+      ],
+      "behavior": "hold",
+      "isBoss": true
+    },
+    {
+      "id": "tp-1",
+      "unitId": "linh-tuan-phong",
+      "at": [
+        8,
+        3
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "tp-2",
+      "unitId": "linh-tuan-phong",
+      "at": [
+        24,
+        3
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "tp-3",
+      "unitId": "linh-tuan-phong",
+      "at": [
+        6,
+        11
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "cp-1",
+      "unitId": "cung-tuan-phong",
+      "at": [
+        12,
+        1
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "cp-2",
+      "unitId": "cung-tuan-phong",
+      "at": [
+        20,
+        1
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "kp-1",
+      "unitId": "ky-tuan-phong",
+      "at": [
+        27,
+        12
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "kp-2",
+      "unitId": "ky-tuan-phong",
+      "at": [
+        10,
+        17
+      ],
+      "behavior": "hold"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 2,
+      "units": [
+        {
+          "id": "tp-4",
+          "unitId": "linh-tuan-phong",
+          "at": [
+            31,
+            16
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "kp-3",
+          "unitId": "ky-tuan-phong",
+          "at": [
+            0,
+            8
+          ],
+          "behavior": "charge"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "units": [
+        {
+          "id": "tp-5",
+          "unitId": "linh-tuan-phong",
+          "at": [
+            0,
+            11
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "cp-3",
+          "unitId": "cung-tuan-phong",
+          "at": [
+            31,
+            4
+          ],
+          "behavior": "in-range"
+        },
+        {
+          "id": "kp-4",
+          "unitId": "ky-tuan-phong",
+          "at": [
+            18,
+            21
+          ],
+          "behavior": "charge"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "units": [
+        {
+          "id": "tp-6",
+          "unitId": "linh-tuan-phong",
+          "at": [
+            6,
+            0
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "tp-7",
+          "unitId": "linh-tuan-phong",
+          "at": [
+            26,
+            21
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "kp-5",
+          "unitId": "ky-tuan-phong",
+          "at": [
+            0,
+            10
+          ],
+          "behavior": "charge"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "units": [
+        {
+          "id": "tp-8",
+          "unitId": "linh-tuan-phong",
+          "at": [
+            4,
+            12
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "kp-6",
+          "unitId": "ky-tuan-phong",
+          "at": [
+            14,
+            21
+          ],
+          "behavior": "charge"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "truy",
+      "trigger": {
+        "turn": 1,
+        "phase": "player"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p7-ch11-truy"
+        }
+      ]
+    },
+    {
+      "id": "vay",
+      "trigger": {
+        "turn": 1,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Quân cấm vệ đang khép vòng vây."
+        }
+      ]
+    },
+    {
+      "id": "ap",
+      "trigger": {
+        "turn": 2,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "set-behavior",
+          "units": [
+            "tuong-ve",
+            "tp-1",
+            "tp-2",
+            "tp-3",
+            "kp-1",
+            "kp-2"
+          ],
+          "behavior": "charge"
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "cp-1",
+            "cp-2"
+          ],
+          "behavior": "in-range"
+        }
+      ]
+    },
+    {
+      "id": "ra",
+      "trigger": {
+        "reached": "thoat",
+        "unitId": "tran-nguyen-han"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p7-ch11-ben"
+        }
+      ]
+    },
+    {
+      "id": "den-son",
+      "trigger": {
+        "reached": "den-son"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p7-ch11-den-son"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "gn-1",
+              "unitId": "dan-binh-p7",
+              "at": [
+                29,
+                6
+              ],
+              "auto": true,
+              "behavior": "charge"
+            },
+            {
+              "id": "gn-2",
+              "unitId": "dan-binh-p7",
+              "at": [
+                30,
+                6
+              ],
+              "auto": true,
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong đồn núi",
+      "at": [
+        30,
+        5
+      ],
+      "loot": {
+        "promo": "chien-ma-lenh"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương ở bến",
+      "at": [
+        5,
+        17
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương trong rừng",
+      "at": [
+        9,
+        10
+      ],
+      "loot": {
+        "weapon": "giao-ky"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Mở đường đưa Trần Nguyên Hãn tới bến sông phía tây nam",
+      "condition": {
+        "type": "reach-tile",
+        "unitId": "tran-nguyen-han",
+        "area": "thoat"
+      }
+    },
+    "secondary": [
+      {
+        "id": "tuong",
+        "text": "Hạ tướng cấm vệ đuổi theo (hư cấu)",
+        "condition": {
+          "type": "defeat-unit",
+          "unitId": "tuong-ve"
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "song-ve",
+        "text": "Phạm Ngưu Tất đứng kề Trần Khát Chân khi hết lượt ít nhất 3 lượt",
+        "condition": {
+          "type": "adjacent-turns",
+          "a": "pham-nguu-tat",
+          "b": "tran-khat-chan",
+          "turns": 3
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không ai gục, xong trong 8 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 8
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "thien-menh-an": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Quân cấm vệ kéo tới từ mọi phía, càng về sau càng đông. Đưa Nguyên Hãn xuống bến sông góc tây nam; không cần đánh hết giặc.",
+    "Phạm Ngưu Tất, Phạm Tổ Thu đứng kề Trần Khát Chân thì ông nhận ít sát thương hơn. Trần Khát Chân hoặc Nguyên Hãn gục là thua.",
+    "Đồn núi phía đông còn gia nhân của Trần Khát Chân giữ: tới đó họ ra chặn quân đuổi."
+  ],
+  "rewards": {
+    "materials": 3
+  },
+  "deployment": {
+    "forced": [
+      "tran-khat-chan",
+      "tran-nguyen-han",
+      "pham-nguu-tat",
+      "pham-to-thu"
+    ]
+  },
+  "dialogues": {
+    "pre": "p7-ch11-pre",
+    "post": "p7-ch11-post"
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        19,
+        15
+      ],
+      "name": "Lò rèn ven đường",
+      "loot": {
+        "weapon": "dao-phu"
+      }
+    },
+    {
+      "id": "lang-bs",
+      "at": [
+        7,
+        15
+      ],
+      "name": "Làng gần bến",
+      "loot": {
+        "item": "thuoc-nam"
+      }
+    }
+  ]
+}

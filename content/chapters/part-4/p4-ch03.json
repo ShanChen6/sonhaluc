@@ -1,0 +1,587 @@
+{
+  "id": "p4-ch03",
+  "part": 4,
+  "stage": 1,
+  "number": 3,
+  "title": "Giải Mã Sấm Ký Cổ Pháp (1009)",
+  "context": "Năm 1009 ở hương Diên Uẩn, châu Cổ Pháp, cây gạo bị sét đánh hiện bài sấm; sư Vạn Hạnh đoán họ Lý sẽ lên. Ngọa Triều tin lời sấm, ngầm tìm người họ Lý mà giết (Toàn thư). Bốn bia đá và trận pháp trong rừng là hư cấu.",
+  "seed": 4103,
+  "map": {
+    "legend": {
+      "c": "cave",
+      "x": "cliff",
+      "f": "forest",
+      "h": "hill",
+      "P": "palace",
+      ".": "plain",
+      "=": "road",
+      "v": "village"
+    },
+    "rows": [
+      "ffffffffffffffffffffffffffffffff",
+      "ffffffffffffffffffff.v.fffffffff",
+      "ffffffffff....ffffff...fffffffff",
+      "ffffhhfff.....ffffffffffffffffff",
+      "ffffhhffffffffffffffffff======ff",
+      "ffffhhff========ffffffff=fffffff",
+      "ffffffff=ffffff=ffffffhh=fffffff",
+      "ffffffff=ffffff=f.x.ffhh=ffffhhf",
+      ".......f=ffffff=fx.xffff=ffffhhf",
+      ".PPP...f=ffffff=f.x.ffff=fffffff",
+      ".PPP...f=ffffff======fff=fffffff",
+      ".PPP...f=ffffff=ffffffff=fffffff",
+      "=========ffffff=ffffffff=f..x.ff",
+      ".......f=ffffff=ffffffff=f.x.xff",
+      ".......f=ff.x.f=ffffffff=f..x.ff",
+      "ffffffff=ffx.xf==========fffffff",
+      "ffffffff=ff.x.ffffffffffffffffff",
+      "fffff...=fffffffffffffffffffffff",
+      "fffff...=============fffff....ff",
+      "fffff.v.fffffhhfffffffffff..c.ff",
+      "fffffffffffffhhfffffffffff....ff",
+      "ffffffffffffffffffffffffffffffff"
+    ]
+  },
+  "areas": {
+    "bia-1": {
+      "tiles": [
+        [
+          9,
+          3
+        ]
+      ]
+    },
+    "bia-2": {
+      "tiles": [
+        [
+          12,
+          15
+        ]
+      ]
+    },
+    "bia-3": {
+      "tiles": [
+        [
+          28,
+          13
+        ]
+      ]
+    },
+    "bia-4": {
+      "tiles": [
+        [
+          18,
+          8
+        ]
+      ]
+    },
+    "vong-2": {
+      "tiles": [
+        [
+          11,
+          15
+        ],
+        [
+          13,
+          15
+        ],
+        [
+          12,
+          14
+        ],
+        [
+          12,
+          16
+        ]
+      ]
+    },
+    "vong-3": {
+      "tiles": [
+        [
+          27,
+          13
+        ],
+        [
+          29,
+          13
+        ],
+        [
+          28,
+          12
+        ],
+        [
+          28,
+          14
+        ]
+      ]
+    },
+    "vong-4": {
+      "tiles": [
+        [
+          17,
+          8
+        ],
+        [
+          19,
+          8
+        ],
+        [
+          18,
+          7
+        ],
+        [
+          18,
+          9
+        ]
+      ]
+    },
+    "chua": {
+      "tiles": [
+        [
+          3,
+          10
+        ]
+      ]
+    }
+  },
+  "turnLimit": 16,
+  "startingSupply": 50,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "ly-cong-uan",
+      "unitId": "ly-cong-uan-p4",
+      "at": [
+        2,
+        12
+      ]
+    },
+    {
+      "id": "van-hanh",
+      "unitId": "van-hanh",
+      "at": [
+        2,
+        10
+      ]
+    },
+    {
+      "id": "dao-cam-moc",
+      "unitId": "dao-cam-moc",
+      "at": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "dt-bo-1",
+      "unitId": "quan-dien-tien",
+      "at": [
+        1,
+        12
+      ]
+    },
+    {
+      "id": "dt-cung-1",
+      "unitId": "cung-dien-tien",
+      "at": [
+        2,
+        13
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "truy-1",
+      "unitId": "quan-truy-ly",
+      "at": [
+        11,
+        11
+      ],
+      "behavior": "guard-area",
+      "guardArea": "bia-2"
+    },
+    {
+      "id": "truy-2",
+      "unitId": "quan-truy-ly",
+      "at": [
+        16,
+        17
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "truy-3",
+      "unitId": "cung-truy-ly",
+      "at": [
+        25,
+        9
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "truy-4",
+      "unitId": "quan-truy-ly",
+      "at": [
+        29,
+        11
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "truy-5",
+      "unitId": "quan-truy-ly",
+      "at": [
+        21,
+        2
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "truy-6",
+      "unitId": "cung-truy-ly",
+      "at": [
+        19,
+        13
+      ],
+      "behavior": "in-range"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "bia-1",
+      "trigger": {
+        "reached": "bia-1"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Vạn Hạnh đọc chữ trên bia thứ 1. Gốc cây thăm thẳm: bia thứ hai ở phía nam, giữa rừng sâu."
+        },
+        {
+          "type": "counter",
+          "name": "bia",
+          "add": 1
+        },
+        {
+          "type": "set-tiles",
+          "area": "vong-2",
+          "terrain": "plain"
+        },
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "s1-a",
+              "unitId": "quan-truy-ly",
+              "at": [
+                31,
+                10
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "s1-b",
+              "unitId": "quan-truy-ly",
+              "at": [
+                14,
+                0
+              ],
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bia-2",
+      "trigger": {
+        "reached": "bia-2"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Vạn Hạnh đọc chữ trên bia thứ 2. Đông mặt trời mọc: bia thứ ba nằm sát mép rừng phía đông."
+        },
+        {
+          "type": "counter",
+          "name": "bia",
+          "add": 1
+        },
+        {
+          "type": "set-tiles",
+          "area": "vong-3",
+          "terrain": "plain"
+        },
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "s2-a",
+              "unitId": "quan-truy-ly",
+              "at": [
+                31,
+                19
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "s2-b",
+              "unitId": "cung-truy-ly",
+              "at": [
+                6,
+                21
+              ],
+              "behavior": "in-range"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bia-3",
+      "trigger": {
+        "reached": "bia-3"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Vạn Hạnh đọc chữ trên bia thứ 3. Tây sao náu hình: bia cuối ở giữa rừng, lùi về phía tây bắc bia thứ ba."
+        },
+        {
+          "type": "counter",
+          "name": "bia",
+          "add": 1
+        },
+        {
+          "type": "set-tiles",
+          "area": "vong-4",
+          "terrain": "plain"
+        },
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "s3-a",
+              "unitId": "quan-truy-ly",
+              "at": [
+                0,
+                18
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "s3-b",
+              "unitId": "quan-truy-ly",
+              "at": [
+                31,
+                3
+              ],
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bia-4",
+      "trigger": {
+        "reached": "bia-4"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Vạn Hạnh đọc chữ trên bia thứ 4. Đủ bốn bia. Bài sấm đã đọc trọn."
+        },
+        {
+          "type": "counter",
+          "name": "bia",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "han-tu",
+      "trigger": {
+        "reached": "bia-4",
+        "unitId": "van-hanh"
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "van-hanh-doc",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "nua-duong",
+      "trigger": {
+        "counter": "bia",
+        "atLeast": 2
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p4-ch03-sam"
+        }
+      ]
+    },
+    {
+      "id": "chua",
+      "trigger": {
+        "reached": "chua"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p4-ch03-chua"
+        },
+        {
+          "type": "reveal",
+          "units": [
+            "truy-1",
+            "truy-2",
+            "truy-3",
+            "truy-4",
+            "truy-5",
+            "truy-6"
+          ]
+        }
+      ]
+    }
+  ],
+  "vision": 3,
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong hang",
+      "at": [
+        28,
+        19
+      ],
+      "loot": {
+        "promo": "an-trien"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trong bãi trống",
+      "at": [
+        11,
+        2
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Chạm đủ 4 bia đá theo lời sấm",
+      "condition": {
+        "type": "counter-at-least",
+        "counter": "bia",
+        "value": 4
+      }
+    },
+    "secondary": [
+      {
+        "id": "nhanh",
+        "text": "Xong trong 10 lượt",
+        "condition": {
+          "type": "turns-at-most",
+          "value": 10
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "van-hanh",
+        "text": "Vạn Hạnh tự tay chạm bia cuối",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "van-hanh-doc",
+          "value": 1
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không đơn vị nào gục, xong trong 12 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 12
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "an-trien": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Sương mù: chỉ thấy địch trong 3 ô; Vạn Hạnh thấy 4 ô.",
+    "Bia thứ nhất ở phía bắc chùa. Chạm một bia thì đá quanh bia kế tiếp mở ra, và quân Ngọa Triều đi tìm người họ Lý kéo tới.",
+    "Sư trong chùa Cổ Pháp biết quân lùng bắt đóng ở đâu: vào chùa trước khi đi."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "ly-cong-uan",
+      "van-hanh"
+    ]
+  },
+  "dialogues": {
+    "pre": "p4-ch03-pre",
+    "post": "p4-ch03-post"
+  },
+  "finds": [
+    {
+      "id": "am-nam",
+      "at": [
+        6,
+        19
+      ],
+      "name": "Am tranh phía nam",
+      "loot": {
+        "item": "thuoc-nam"
+      }
+    },
+    {
+      "id": "xom-bac",
+      "at": [
+        21,
+        1
+      ],
+      "name": "Xóm tiều phu",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
+}

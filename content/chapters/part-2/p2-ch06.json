@@ -1,0 +1,563 @@
+{
+  "id": "p2-ch06",
+  "part": 2,
+  "stage": 2,
+  "number": 6,
+  "title": "Mê Cung Đỗ Động Giang",
+  "context": "Sứ quân Đỗ Cảnh Thạc giữ Đỗ Động Giang. Toàn thư chép Đinh Bộ Lĩnh đánh Đỗ Động mãi chưa được; sau mới dẹp yên. Ba kho lương và ba rương là chi tiết của game.",
+  "seed": 2205,
+  "map": {
+    "legend": {
+      "c": "cave",
+      "x": "cliff",
+      "f": "forest",
+      "g": "gate",
+      "h": "hill",
+      "M": "mountain",
+      "P": "palace",
+      ".": "plain",
+      "R": "rampart",
+      "r": "river",
+      "=": "road",
+      "w": "shallow-water",
+      "L": "smithy",
+      "s": "swamp",
+      "v": "village"
+    },
+    "rows": [
+      "....................rr.....MMMMM",
+      "RRRRRRR...........xxrr.....MMMcM",
+      "Rv....R.xxxx.xxxx.x.rr.....MMMMM",
+      "R.....R....x.x....x.rr.....M...M",
+      "R.....g..x.x.x.xxxx.rr..v..M.P.M",
+      "R.....R..x...x......rr....==...M",
+      "Rv....R..xxxxx.xxxx.rr....=M...M",
+      "RRRRRRR......x.x..x.rr....=MMMMM",
+      "........xxxx.x.x.xx.rr....=MMMMM",
+      "...........x...x....rr....=MMMMM",
+      ".L.......x.xxxxx.xxxww=====.....",
+      ".........x.......x..ww..........",
+      "...v.....xxxxxxx.x.xrr......hhhh",
+      "...............x...xrr.fff..hhhh",
+      "sssss....xxxxx.xxx.xrr.fff..hhhh",
+      "sssss....x...x.....xrr.fff......",
+      "sssss....x.x.xxxxx.xrr..........",
+      "sssss......x.......xrr..........",
+      "........xxxx.xxxxx.xww..........",
+      "..ffff.............xrr..........",
+      "..ffff...xxxxxxxxx..rr..........",
+      "....................rr.........."
+    ]
+  },
+  "areas": {
+    "o-man": {
+      "rect": [
+        1,
+        2,
+        5,
+        6
+      ]
+    },
+    "chot": {
+      "tiles": [
+        [
+          29,
+          4
+        ]
+      ]
+    },
+    "kho-bac": {
+      "rect": [
+        15,
+        0,
+        19,
+        3
+      ]
+    },
+    "kho-nam": {
+      "rect": [
+        24,
+        16,
+        30,
+        20
+      ]
+    },
+    "leu-tieu": {
+      "tiles": [
+        [
+          3,
+          12
+        ]
+      ]
+    },
+    "loi-tat": {
+      "tiles": [
+        [
+          11,
+          10
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          13,
+          10
+        ],
+        [
+          14,
+          10
+        ],
+        [
+          15,
+          10
+        ],
+        [
+          17,
+          10
+        ],
+        [
+          18,
+          10
+        ],
+        [
+          19,
+          10
+        ]
+      ]
+    }
+  },
+  "turnLimit": 16,
+  "startingSupply": 55,
+  "startingMorale": 50,
+  "player": [
+    {
+      "id": "dinh-bo-linh",
+      "unitId": "dinh-bo-linh",
+      "at": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "nguyen-bac",
+      "unitId": "nguyen-bac",
+      "at": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "dinh-dien",
+      "unitId": "dinh-dien",
+      "at": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "dinh-lien",
+      "unitId": "dinh-lien",
+      "at": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "pham-phong-at",
+      "unitId": "pham-phong-at",
+      "at": [
+        3,
+        5
+      ]
+    },
+    {
+      "id": "luu-co",
+      "unitId": "luu-co",
+      "at": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "trinh-tu",
+      "unitId": "trinh-tu",
+      "at": [
+        4,
+        5
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "do-1",
+      "unitId": "quan-do-dong",
+      "at": [
+        10,
+        4
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "do-2",
+      "unitId": "quan-do-dong",
+      "at": [
+        13,
+        9
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "do-cung-1",
+      "unitId": "cung-do-dong",
+      "at": [
+        16,
+        5
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "do-ky-1",
+      "unitId": "ky-do-dong",
+      "at": [
+        22,
+        14
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "do-4",
+      "unitId": "quan-do-dong",
+      "at": [
+        28,
+        4
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "do-cung-2",
+      "unitId": "cung-do-dong",
+      "at": [
+        30,
+        5
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "canh-thac",
+      "unitId": "do-canh-thac-su-quan",
+      "at": [
+        29,
+        4
+      ],
+      "behavior": "hold",
+      "isBoss": true
+    },
+    {
+      "id": "kho-1",
+      "unitId": "kho-luong-su-quan",
+      "at": [
+        16,
+        0
+      ],
+      "tag": "kho"
+    },
+    {
+      "id": "kho-2",
+      "unitId": "kho-luong-su-quan",
+      "at": [
+        9,
+        19
+      ],
+      "tag": "kho"
+    },
+    {
+      "id": "kho-3",
+      "unitId": "kho-luong-su-quan",
+      "at": [
+        27,
+        18
+      ],
+      "tag": "kho"
+    },
+    {
+      "id": "do-5",
+      "unitId": "quan-do-dong",
+      "at": [
+        17,
+        3
+      ],
+      "behavior": "guard-area",
+      "guardArea": "kho-bac"
+    },
+    {
+      "id": "do-6",
+      "unitId": "quan-do-dong",
+      "at": [
+        26,
+        18
+      ],
+      "behavior": "guard-area",
+      "guardArea": "kho-nam"
+    },
+    {
+      "id": "do-7",
+      "unitId": "quan-do-dong",
+      "at": [
+        12,
+        15
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "do-cung-3",
+      "unitId": "cung-do-dong",
+      "at": [
+        23,
+        9
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "do-8",
+      "unitId": "quan-do-dong",
+      "at": [
+        8,
+        19
+      ],
+      "behavior": "in-range"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "het-luong",
+      "trigger": {
+        "counter": "down:kho",
+        "atLeast": 3
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p2-ch06-luong"
+        },
+        {
+          "type": "notice",
+          "text": "Ba kho lương đã cháy. Đỗ Cảnh Thạc rời động ra liều đánh."
+        },
+        {
+          "type": "morale",
+          "faction": "enemy",
+          "value": -20
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "canh-thac",
+            "do-4",
+            "do-cung-2"
+          ],
+          "behavior": "charge"
+        }
+      ]
+    },
+    {
+      "id": "canh-thac-ra",
+      "trigger": {
+        "turn": 10,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Đỗ Cảnh Thạc rời động, xuống giữ bờ sông."
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "canh-thac",
+            "do-4",
+            "do-cung-2"
+          ],
+          "behavior": "charge"
+        }
+      ]
+    },
+    {
+      "id": "leu-tieu",
+      "trigger": {
+        "reached": "leu-tieu"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "loi-tat",
+          "terrain": "plain"
+        },
+        {
+          "type": "scene",
+          "id": "p2-ch06-leu-tieu"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong động",
+      "at": [
+        30,
+        1
+      ],
+      "loot": {
+        "weapon": "no-cung"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trong động",
+      "at": [
+        19,
+        0
+      ],
+      "supply": 6,
+      "loot": {
+        "item": "ruou-khao-quan"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương trong động",
+      "at": [
+        31,
+        21
+      ],
+      "loot": {
+        "promo": "binh-phu"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Hạ Đỗ Cảnh Thạc",
+      "condition": {
+        "type": "defeat-unit",
+        "unitId": "canh-thac"
+      }
+    },
+    "secondary": [
+      {
+        "id": "ruong",
+        "text": "Mở cả 3 rương",
+        "condition": {
+          "type": "collect",
+          "itemTag": "ruong",
+          "count": 3
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "tu-kho",
+        "text": "Trịnh Tú phá ít nhất một kho lương",
+        "condition": {
+          "type": "any",
+          "of": [
+            {
+              "type": "counter-at-least",
+              "counter": "down-by:trinh-tu:kho-1",
+              "value": 1
+            },
+            {
+              "type": "counter-at-least",
+              "counter": "down-by:trinh-tu:kho-2",
+              "value": 1
+            },
+            {
+              "type": "counter-at-least",
+              "counter": "down-by:trinh-tu:kho-3",
+              "value": 1
+            }
+          ]
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "nhanh",
+        "text": "Phá đủ 3 kho và thắng trong 11 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "counter-at-least",
+              "counter": "down:kho",
+              "value": 3
+            },
+            {
+              "type": "turns-at-most",
+              "value": 11
+            }
+          ]
+        },
+        "reward": {
+          "weapons": [
+            "dai-dao"
+          ]
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Đỗ Cảnh Thạc ngồi trong động phía đông sông; chưa hết lương thì ông không ra.",
+    "Phá cả 3 kho lương thì quân Đỗ Động mất Sĩ khí và ông phải ra đánh.",
+    "Vách đá giữa đồng là mê cung: lối vào ở nhiều chỗ, có chỗ cụt. Tiều phu quanh đây biết đường tắt.",
+    "Hai chỗ lội qua sông: giữa bản đồ và phía nam."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "dinh-bo-linh"
+    ]
+  },
+  "dialogues": {
+    "pre": "p2-ch06-pre",
+    "post": "p2-ch06-post"
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        1,
+        10
+      ],
+      "name": "Lò rèn ngoài trại",
+      "loot": {
+        "weapon": "giao-sat"
+      }
+    },
+    {
+      "id": "leu-tieu",
+      "at": [
+        3,
+        12
+      ],
+      "name": "Lều tiều phu",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
+}

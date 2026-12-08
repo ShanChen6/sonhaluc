@@ -1,0 +1,690 @@
+{
+  "id": "p6-ch15",
+  "part": 6,
+  "stage": 3,
+  "number": 15,
+  "title": "Đại Thắng Bạch Đằng (1288)",
+  "context": "Ngày 8 tháng 3 năm 1288 quân Nguyên đến sông Bạch Đằng. Quân ta đánh rồi giả thua chạy; nước triều đang lên, giặc đuổi theo; nước triều rút, thuyền giặc mắc cọc, đổ nghiêng. Nguyễn Khoái bắt Áo Lỗ Xích; Đỗ Hành bắt Ô Mã Nhi, Tích Lệ Cơ; Phàn Tiếp bị bắt (Toàn thư). Toàn thư không chép Yết Kiêu, Dã Tượng, Phạm Ngũ Lão ở trận này theo từng người (Yết Kiêu, Dã Tượng có dự công dẹp Ô Mã Nhi).",
+  "seed": 6114,
+  "map": {
+    "legend": {
+      "f": "forest",
+      "h": "hill",
+      ".": "plain",
+      "l": "reeds",
+      "r": "river",
+      "=": "road",
+      "S": "stake-field",
+      "T": "tidal-flat",
+      "v": "village"
+    },
+    "rows": [
+      "........................................",
+      "..ffff.....hhlllll..ffff...........ffff.",
+      "..ffff.......lllll..ffff...........ffff.",
+      "..ffff.......lrrrl..ffff......vv...ffff.",
+      "......vv.....lrrrl......................",
+      "=============lrrrl======================",
+      "........fff..lrrrl.........fff..........",
+      "........fff..lrrrl......hh.fff..hh......",
+      ".............lrrrl....................v.",
+      "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+      "rrrrrrrrrrrrrrrrrrrrrrSSSSSSrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrSSSSSSrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrSSSSSSrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrSSSSSSrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrSSSSSSrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrSSSSSSrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrSSSSSSrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrSSSSSSrrrrrrrrrrrr",
+      "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+      "..............................lrrrl.....",
+      "...ffff.hh.........fff........lrrrl.hh..",
+      "...ffff............fff........lrrrl.....",
+      "==============================lrrrl=====",
+      "..............................lrrrl.....",
+      "..........ffff..hh....vv.fff..lrrrl.fff.",
+      ".....vv...ffff...........fff..lllll.fff.",
+      "..........ffff...........fff..lllll.fff.",
+      "........................................"
+    ],
+    "current": "E",
+    "environment": {
+      "kind": "tide",
+      "pattern": [
+        "high",
+        "high",
+        "high",
+        "high",
+        "low",
+        "low",
+        "low",
+        "low"
+      ],
+      "startTurn": 1,
+      "overrides": {
+        "stake-field": {
+          "high": "stake-hidden",
+          "low": "stake-revealed"
+        },
+        "tidal-flat": {
+          "high": "shallow-water",
+          "low": "mudflat"
+        }
+      },
+      "trapTile": "stake-field",
+      "trapMoveTypes": [
+        "boat-heavy"
+      ],
+      "trapDamagePct": 40
+    }
+  },
+  "areas": {
+    "bien": {
+      "rect": [
+        39,
+        10,
+        39,
+        17
+      ]
+    },
+    "yen-giang": {
+      "tiles": [
+        [
+          31,
+          3
+        ]
+      ]
+    }
+  },
+  "turnLimit": 12,
+  "startingSupply": 65,
+  "startingMorale": 70,
+  "player": [
+    {
+      "id": "tran-hung-dao",
+      "unitId": "tran-hung-dao",
+      "at": [
+        30,
+        20
+      ]
+    },
+    {
+      "id": "yet-kieu",
+      "unitId": "yet-kieu",
+      "at": [
+        28,
+        13
+      ]
+    },
+    {
+      "id": "da-tuong",
+      "unitId": "da-tuong",
+      "at": [
+        26,
+        6
+      ]
+    },
+    {
+      "id": "nguyen-khoai",
+      "unitId": "nguyen-khoai",
+      "at": [
+        28,
+        20
+      ]
+    },
+    {
+      "id": "pham-ngu-lao",
+      "unitId": "pham-ngu-lao",
+      "at": [
+        27,
+        7
+      ]
+    },
+    {
+      "id": "thuy-1",
+      "unitId": "thuy-quan-tran",
+      "at": [
+        15,
+        5
+      ]
+    },
+    {
+      "id": "thuy-2",
+      "unitId": "thuy-quan-tran",
+      "at": [
+        32,
+        22
+      ]
+    },
+    {
+      "id": "tien-1",
+      "unitId": "thuyen-cung-tran",
+      "at": [
+        15,
+        7
+      ]
+    },
+    {
+      "id": "tien-2",
+      "unitId": "thuyen-cung-tran",
+      "at": [
+        32,
+        24
+      ]
+    },
+    {
+      "id": "cung-1",
+      "unitId": "cung-thu-tran",
+      "at": [
+        24,
+        20
+      ]
+    },
+    {
+      "id": "cung-2",
+      "unitId": "cung-thu-tran",
+      "at": [
+        24,
+        6
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "o-ma-nhi",
+      "unitId": "o-ma-nhi",
+      "at": [
+        4,
+        13
+      ],
+      "behavior": "charge",
+      "isBoss": true,
+      "onZeroHp": "capture"
+    },
+    {
+      "id": "pham-tiep",
+      "unitId": "pham-tiep",
+      "at": [
+        4,
+        14
+      ],
+      "behavior": "charge",
+      "onZeroHp": "capture"
+    },
+    {
+      "id": "lt-1",
+      "unitId": "lau-thuyen-nguyen",
+      "at": [
+        7,
+        11
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "thuy-lt-1-1",
+      "unitId": "linh-nguyen",
+      "at": [
+        7,
+        11
+      ],
+      "behavior": "charge",
+      "aboard": "lt-1"
+    },
+    {
+      "id": "lt-2",
+      "unitId": "lau-thuyen-nguyen",
+      "at": [
+        7,
+        16
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "thuy-lt-2-1",
+      "unitId": "linh-nguyen",
+      "at": [
+        7,
+        16
+      ],
+      "behavior": "charge",
+      "aboard": "lt-2"
+    },
+    {
+      "id": "lt-3",
+      "unitId": "lau-thuyen-nguyen",
+      "at": [
+        2,
+        11
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "thuy-lt-3-1",
+      "unitId": "linh-nguyen",
+      "at": [
+        2,
+        11
+      ],
+      "behavior": "charge",
+      "aboard": "lt-3"
+    },
+    {
+      "id": "lt-4",
+      "unitId": "lau-thuyen-nguyen",
+      "at": [
+        2,
+        16
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "thuy-lt-4-1",
+      "unitId": "linh-nguyen",
+      "at": [
+        2,
+        16
+      ],
+      "behavior": "charge",
+      "aboard": "lt-4"
+    },
+    {
+      "id": "tn-1",
+      "unitId": "thuyen-nguyen",
+      "at": [
+        9,
+        13
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "tn-2",
+      "unitId": "thuyen-nguyen",
+      "at": [
+        9,
+        14
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "tn-3",
+      "unitId": "thuyen-nguyen",
+      "at": [
+        6,
+        13
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "ln-1",
+      "unitId": "linh-nguyen",
+      "at": [
+        5,
+        6
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "ln-2",
+      "unitId": "linh-nguyen",
+      "at": [
+        5,
+        21
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "kn-1",
+      "unitId": "ky-nguyen",
+      "at": [
+        2,
+        4
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "tn-4",
+      "unitId": "thuyen-nguyen",
+      "at": [
+        11,
+        12
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "tn-5",
+      "unitId": "thuyen-nguyen",
+      "at": [
+        11,
+        15
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "ln-3",
+      "unitId": "linh-nguyen",
+      "at": [
+        8,
+        4
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "kn-2",
+      "unitId": "ky-nguyen",
+      "at": [
+        2,
+        22
+      ],
+      "behavior": "charge"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 3,
+      "units": [
+        {
+          "id": "lt-5",
+          "unitId": "lau-thuyen-nguyen",
+          "at": [
+            0,
+            12
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "thuy-lt-5-1",
+          "unitId": "linh-nguyen",
+          "at": [
+            0,
+            12
+          ],
+          "behavior": "charge",
+          "aboard": "lt-5"
+        },
+        {
+          "id": "lt-6",
+          "unitId": "lau-thuyen-nguyen",
+          "at": [
+            0,
+            15
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "thuy-lt-6-1",
+          "unitId": "linh-nguyen",
+          "at": [
+            0,
+            15
+          ],
+          "behavior": "charge",
+          "aboard": "lt-6"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "nhu",
+      "trigger": {
+        "turn": 1,
+        "phase": "player"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Triều đang lên, cọc ngập dưới nước. Đánh rồi giả thua, nhử thuyền giặc qua bãi cọc về phía đông."
+        }
+      ]
+    },
+    {
+      "id": "rut",
+      "trigger": {
+        "turn": 5,
+        "phase": "player"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p6-ch15-trieu-rut"
+        },
+        {
+          "type": "morale",
+          "faction": "enemy",
+          "value": -15
+        }
+      ]
+    },
+    {
+      "id": "bat-o",
+      "trigger": {
+        "defeated": "o-ma-nhi"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p6-ch15-bat"
+        }
+      ]
+    },
+    {
+      "id": "yen-giang",
+      "trigger": {
+        "reached": "yen-giang"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p6-ch15-yen-giang"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "lua-1",
+              "unitId": "thuyen-cung-tran",
+              "at": [
+                16,
+                8
+              ],
+              "auto": true,
+              "behavior": "charge"
+            },
+            {
+              "id": "lua-2",
+              "unitId": "thuyen-cung-tran",
+              "at": [
+                14,
+                8
+              ],
+              "auto": true,
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fire": {
+    "damage": 8,
+    "winds": [
+      "e",
+      "e",
+      "e",
+      "e",
+      "e",
+      "w",
+      "e",
+      "e",
+      "n",
+      "e",
+      "e",
+      "e"
+    ]
+  },
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong làng bờ bắc",
+      "at": [
+        30,
+        3
+      ],
+      "loot": {
+        "promo": "thien-menh-an"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trong rừng",
+      "at": [
+        37,
+        25
+      ],
+      "loot": {
+        "weapon": "dai-dao"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương bỏ lại",
+      "at": [
+        3,
+        1
+      ],
+      "supply": 8
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Bắt sống Ô Mã Nhi và Phàn Tiếp",
+      "condition": {
+        "type": "all",
+        "of": [
+          {
+            "type": "defeat-unit",
+            "unitId": "o-ma-nhi"
+          },
+          {
+            "type": "defeat-unit",
+            "unitId": "pham-tiep"
+          }
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "coc",
+        "text": "Ít nhất 3 chiến thuyền giặc mắc cọc",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "stake-trap",
+          "value": 3
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "khoai",
+        "text": "Nguyễn Khoái hạ ít nhất 2 địch",
+        "condition": {
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "nguyen-khoai"
+          ],
+          "value": 2
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không ai gục, xong trong 10 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 10
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "thien-menh-an": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Lượt 1–4 triều lên, cọc ngập. Lượt 5–8 triều rút: cọc lộ ra, thuyền lớn đứng trên bãi cọc mất máu và mắc lại; bãi bồi hai bên thành bãi lầy.",
+    "Ô Mã Nhi và Phàn Tiếp về 0 HP thì bị bắt sống. Thuyền cung ta dùng Hỏa công.",
+    "Thuyền lớn của địch chở lính: áp sát thuyền ta là chúng nhảy sang đánh (áp mạn). Thuyền ta chở quân cũng áp mạn được, hạ thuyền thường thì cướp được thuyền.",
+    "Làng bờ bắc giấu hai thuyền lửa trong lạch lau: tới làng thì thuyền ra trận."
+  ],
+  "rewards": {
+    "materials": 3
+  },
+  "deployment": {
+    "forced": [
+      "tran-hung-dao",
+      "nguyen-khoai"
+    ]
+  },
+  "dialogues": {
+    "pre": "p6-ch15-pre",
+    "post": "p6-ch15-post"
+  },
+  "finds": [
+    {
+      "id": "yen-giang",
+      "at": [
+        31,
+        3
+      ],
+      "name": "Làng bờ bắc",
+      "loot": {
+        "item": "luong-kho"
+      }
+    },
+    {
+      "id": "lang-nam",
+      "at": [
+        22,
+        24
+      ],
+      "name": "Làng bờ nam",
+      "loot": {
+        "item": "thuoc-nam"
+      }
+    },
+    {
+      "id": "xom-cua",
+      "at": [
+        38,
+        8
+      ],
+      "name": "Xóm cửa biển",
+      "loot": {
+        "materials": 1
+      }
+    }
+  ]
+}

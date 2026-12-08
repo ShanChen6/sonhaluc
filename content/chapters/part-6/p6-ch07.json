@@ -1,0 +1,600 @@
+{
+  "id": "p6-ch07",
+  "part": 6,
+  "stage": 2,
+  "number": 7,
+  "title": "Thoát Vòng Vây Vạn Kiếp (1285)",
+  "context": "Cuối năm 1284 quân Nguyên của Thoát Hoan phá các ải, quân ta lui về Vạn Kiếp; Yết Kiêu giữ thuyền ở Bãi Tân chờ Hưng Đạo Vương. Đầu năm 1285 thế giặc bức bách, hai vua ngầm đi thuyền nhỏ đến Tam Trĩ, sai người đưa thuyền ngự ra Ngọc Sơn để đánh lừa giặc (Toàn thư). Trận trong sương, cá mập ở cửa sông và thuyền chỉ huy là chi tiết của game; GDD ghi \"50 vạn quân\" theo lời phao của giặc.",
+  "seed": 6106,
+  "map": {
+    "legend": {
+      "f": "forest",
+      "h": "hill",
+      ".": "plain",
+      "l": "reeds",
+      "r": "river",
+      "w": "shallow-water",
+      "s": "swamp",
+      "v": "village"
+    },
+    "rows": [
+      "................fff.........rrrr",
+      ".fff............fff.....rrrrrrrr",
+      ".fff......hh............rrrrrrrr",
+      ".fff....................rrrrrrrr",
+      ".......v.....rrrrrrrrrrrrrr.....",
+      ".............rrrrrrrrrrrrrr.....",
+      ".....lllll...rrrrrrrrrrrrrr.....",
+      ".....lllll...rrr..ffff.....fff..",
+      "rrrrrrrrrrrrrrrr..ffff.....fff..",
+      "rrrrrrrrrrrrrrrrsssss......fff..",
+      "rrrrrrrrrrrrrrrrsssss....hh.....",
+      "rrrrrrrrrrrrrr..sssss...........",
+      "rrrrrrrrrrrrrr.........vv....v..",
+      "rrrrrrrrrrrrrrrr..........lll...",
+      ".....lllll...rrr.........lrrr...",
+      ".....lllll...wwwlll......lrrr...",
+      ".............rrrlll......lrrr...",
+      "..fff........rrrrrrrrrrrrl......",
+      "..fff........rrrrrrrrrrrr...rrrr",
+      "..fff...fff..rrrrrrrrrrrrrrrrrrr",
+      ".....h..fff...........rrrrrrrrrr",
+      "........fff...........rrrrrrrrrr"
+    ]
+  },
+  "areas": {
+    "tam-tri": {
+      "rect": [
+        29,
+        18,
+        31,
+        21
+      ]
+    },
+    "ngoc-son": {
+      "rect": [
+        29,
+        0,
+        31,
+        3
+      ]
+    },
+    "luong-sau": {
+      "rect": [
+        2,
+        8,
+        9,
+        13
+      ]
+    },
+    "cua-song": {
+      "rect": [
+        22,
+        17,
+        30,
+        21
+      ]
+    },
+    "xom-chai": {
+      "tiles": [
+        [
+          24,
+          12
+        ]
+      ]
+    },
+    "lach": {
+      "tiles": [
+        [
+          25,
+          14
+        ],
+        [
+          25,
+          15
+        ],
+        [
+          25,
+          16
+        ],
+        [
+          25,
+          17
+        ],
+        [
+          26,
+          13
+        ],
+        [
+          27,
+          13
+        ],
+        [
+          28,
+          13
+        ]
+      ]
+    }
+  },
+  "turnLimit": 12,
+  "startingSupply": 60,
+  "startingMorale": 55,
+  "player": [
+    {
+      "id": "thuyen-hai-vua",
+      "unitId": "thuyen-hai-vua",
+      "at": [
+        1,
+        11
+      ]
+    },
+    {
+      "id": "thuyen-ngu",
+      "unitId": "thuyen-ngu-gia",
+      "at": [
+        1,
+        9
+      ]
+    },
+    {
+      "id": "yet-kieu",
+      "unitId": "yet-kieu",
+      "at": [
+        3,
+        10
+      ]
+    },
+    {
+      "id": "tran-hung-dao",
+      "unitId": "tran-hung-dao",
+      "at": [
+        2,
+        15
+      ]
+    },
+    {
+      "id": "da-tuong",
+      "unitId": "da-tuong",
+      "at": [
+        3,
+        6
+      ]
+    },
+    {
+      "id": "thuy-1",
+      "unitId": "thuy-quan-tran",
+      "at": [
+        2,
+        12
+      ]
+    },
+    {
+      "id": "thuy-2",
+      "unitId": "thuy-quan-tran",
+      "at": [
+        2,
+        8
+      ]
+    },
+    {
+      "id": "tien-1",
+      "unitId": "thuyen-cung-tran",
+      "at": [
+        0,
+        10
+      ]
+    },
+    {
+      "id": "cq-1",
+      "unitId": "cam-quan-tran",
+      "at": [
+        1,
+        15
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "ch-1",
+      "unitId": "thuyen-chi-huy-nguyen",
+      "at": [
+        14,
+        6
+      ],
+      "behavior": "hold",
+      "tag": "chi-huy"
+    },
+    {
+      "id": "ch-2",
+      "unitId": "thuyen-chi-huy-nguyen",
+      "at": [
+        20,
+        5
+      ],
+      "behavior": "hold",
+      "tag": "chi-huy"
+    },
+    {
+      "id": "ch-3",
+      "unitId": "thuyen-chi-huy-nguyen",
+      "at": [
+        19,
+        17
+      ],
+      "behavior": "hold",
+      "tag": "chi-huy"
+    },
+    {
+      "id": "tn-1",
+      "unitId": "thuyen-nguyen",
+      "at": [
+        10,
+        9
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "tn-2",
+      "unitId": "thuyen-nguyen",
+      "at": [
+        11,
+        12
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "tn-3",
+      "unitId": "thuyen-nguyen",
+      "at": [
+        17,
+        4
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "tn-4",
+      "unitId": "thuyen-nguyen",
+      "at": [
+        15,
+        16
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "lt-1",
+      "unitId": "lau-thuyen-nguyen",
+      "at": [
+        26,
+        2
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "lt-2",
+      "unitId": "lau-thuyen-nguyen",
+      "at": [
+        24,
+        19
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "kb-1",
+      "unitId": "ky-nguyen",
+      "at": [
+        8,
+        3
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "kb-2",
+      "unitId": "ky-nguyen",
+      "at": [
+        9,
+        17
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "cn-1",
+      "unitId": "cung-nguyen",
+      "at": [
+        19,
+        7
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "cn-2",
+      "unitId": "cung-nguyen",
+      "at": [
+        17,
+        14
+      ],
+      "behavior": "in-range"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 4,
+      "units": [
+        {
+          "id": "tn-5",
+          "unitId": "thuyen-nguyen",
+          "at": [
+            0,
+            8
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "tn-6",
+          "unitId": "thuyen-nguyen",
+          "at": [
+            0,
+            13
+          ],
+          "behavior": "charge"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "units": [
+        {
+          "id": "kb-3",
+          "unitId": "ky-nguyen",
+          "at": [
+            0,
+            5
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "kb-4",
+          "unitId": "ky-nguyen",
+          "at": [
+            0,
+            16
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "tn-7",
+          "unitId": "thuyen-nguyen",
+          "at": [
+            31,
+            2
+          ],
+          "behavior": "charge"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "nghi-binh",
+      "trigger": {
+        "reached": "ngoc-son",
+        "unitId": "thuyen-ngu"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Thuyền ngự đã ra tới Ngọc Sơn. Giặc tưởng hai vua đi đường ấy."
+        },
+        {
+          "type": "counter",
+          "name": "nghi-binh",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "thoat",
+      "trigger": {
+        "reached": "tam-tri",
+        "unitId": "thuyen-hai-vua"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p6-ch07-tam-tri"
+        }
+      ]
+    },
+    {
+      "id": "truy",
+      "trigger": {
+        "turn": 4,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Thuyền Nguyên từ Vạn Kiếp đuổi theo sau lưng."
+        }
+      ]
+    },
+    {
+      "id": "xom-chai",
+      "trigger": {
+        "reached": "xom-chai"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p6-ch07-xom-chai"
+        },
+        {
+          "type": "set-tiles",
+          "area": "lach",
+          "terrain": "river"
+        }
+      ]
+    }
+  ],
+  "vision": 3,
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Xác thuyền buôn",
+      "at": [
+        20,
+        10
+      ],
+      "loot": {
+        "promo": "thien-menh-an"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trong rừng",
+      "at": [
+        28,
+        8
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Đưa thuyền nhỏ của hai vua tới Tam Trĩ (góc đông nam)",
+      "condition": {
+        "type": "reach-tile",
+        "unitId": "thuyen-hai-vua",
+        "area": "tam-tri"
+      }
+    },
+    "secondary": [
+      {
+        "id": "chi-huy",
+        "text": "Đánh chìm 3 thuyền chỉ huy của giặc",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "down:chi-huy",
+          "value": 3
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "nghi-binh",
+        "text": "Thuyền ngự đi nghi binh ra tới Ngọc Sơn (góc đông bắc)",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "nghi-binh",
+          "value": 1
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "kieu",
+        "text": "Yết Kiêu đánh chìm ít nhất 2 thuyền, không ai gục",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "feat-at-least",
+              "feat": "kill",
+              "units": [
+                "yet-kieu"
+              ],
+              "value": 2
+            },
+            {
+              "type": "no-unit-lost"
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "an-trien": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Sương mù: chỉ thấy địch trong 3 ô. Thuyền nhỏ của hai vua đi nhánh sông phía nam ra Tam Trĩ; thuyền ngự đi nhánh phía bắc ra Ngọc Sơn để nghi binh.",
+    "Yết Kiêu đi được cả dưới nước và đánh thuyền rất mạnh. Thuyền hai vua gục là thua. Thuyền hai vua đi nhánh sông phía nam, thuyền ngự đi nhánh phía bắc.",
+    "Cá mập theo con nước vào lạch sâu phía tây và cửa sông Tam Trĩ: chúng gặm được thuyền nhẹ, chỉ đánh ai vào vùng nước của chúng.",
+    "Xóm chài giữa hai nhánh sông biết lạch tắt qua bãi lau ra cửa Tam Trĩ."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "thuyen-hai-vua",
+      "thuyen-ngu",
+      "yet-kieu",
+      "tran-hung-dao"
+    ]
+  },
+  "dialogues": {
+    "pre": "p6-ch07-pre",
+    "post": "p6-ch07-post"
+  },
+  "wild": [
+    {
+      "id": "map-1",
+      "unitId": "ca-map",
+      "at": [
+        6,
+        10
+      ],
+      "territory": "luong-sau",
+      "onZeroHp": "retreat",
+      "tag": "map"
+    },
+    {
+      "id": "map-2",
+      "unitId": "ca-map",
+      "at": [
+        25,
+        19
+      ],
+      "territory": "cua-song",
+      "onZeroHp": "retreat",
+      "tag": "map"
+    }
+  ],
+  "finds": [
+    {
+      "id": "xom-chai",
+      "at": [
+        24,
+        12
+      ],
+      "name": "Xóm chài giữa hai nhánh",
+      "loot": {
+        "item": "luong-kho"
+      }
+    },
+    {
+      "id": "lang-bac",
+      "at": [
+        7,
+        4
+      ],
+      "name": "Làng bờ bắc",
+      "loot": {
+        "materials": 1
+      }
+    }
+  ]
+}

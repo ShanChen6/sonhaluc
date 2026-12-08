@@ -1,0 +1,605 @@
+{
+  "id": "p10-ch10",
+  "part": 10,
+  "stage": 3,
+  "number": 10,
+  "title": "Huyết Chiến Đồn Ngọc Hồi (Mùng 5 Tết 1789)",
+  "context": "Vua Quang Trung cho ghép 60 tấm ván thành 20 bức, phủ rơm dấp nước, mỗi bức 10 người khiêng, lưng giắt dao ngắn, 20 người cầm binh khí theo sau; vua cưỡi voi đốc thúc, mờ sáng mồng 5 tiến sát đồn Ngọc Hồi. Quân Thanh bắn súng không trúng; nhân gió bắc phun khói lửa ra, chốc lát trời trở gió nam, quân Thanh tự hại mình. Tới sát nhau thì quăng ván, cầm dao ngắn xông vào; quân Thanh vỡ chạy (Hoàng Lê nhất thống chí, hồi 14). Tên tướng giữ đồn Hứa Thế Hanh theo Cương mục và sử nhà Thanh; HLNTC không chép. Chông sắt, địa lôi trong GDD không thấy chép nên game bỏ.",
+  "seed": 10110,
+  "map": {
+    "legend": {
+      "c": "cave",
+      "f": "forest",
+      "F": "fort",
+      "g": "gate",
+      "h": "hill",
+      ".": "plain",
+      "R": "rampart",
+      "=": "road",
+      "L": "smithy",
+      "v": "village"
+    },
+    "rows": [
+      "ffff.............hhhhhh.............ffff",
+      "ffff.............hhhhhh.............ffff",
+      "ffff........RRRRRRRRRRRRRRRRR.......ffff",
+      "............RFFFFFFFFFFFFFFFR...........",
+      ".........v..RFFFFFFFFFFFFFFFR.v.........",
+      "...hh.......RFFFFFFFFFFFFFFFR......hh...",
+      "............RFFFFFFFFFFFFFFFR...........",
+      "............RRRRRRRggRRRRRRRR...........",
+      "...................==...................",
+      ".....ff............==............ff.....",
+      ".....ff............==............ff.....",
+      ".....ff............==............ff.....",
+      "...................==...................",
+      ".c.................==...................",
+      ".........ff........==........ff.......L.",
+      ".........ff........==........ff.........",
+      "...................==...................",
+      "..............h....==....h..............",
+      "..fff..............==..............fff..",
+      "..fff..............==..............fff..",
+      "..fff..............==..............fff..",
+      "...................==...................",
+      "......vv...........==...........vv......",
+      ".............fff...==...fff.............",
+      "........h....fff...==...fff....h........",
+      "fff..........fff...==...fff..........fff",
+      "fff................==................fff",
+      "fff................==................fff"
+    ]
+  },
+  "areas": {
+    "truoc-don": {
+      "rect": [
+        10,
+        8,
+        30,
+        12
+      ]
+    },
+    "don": {
+      "rect": [
+        13,
+        3,
+        27,
+        6
+      ]
+    },
+    "xom-rom": {
+      "tiles": [
+        [
+          6,
+          22
+        ],
+        [
+          7,
+          22
+        ]
+      ]
+    }
+  },
+  "turnLimit": 14,
+  "startingSupply": 60,
+  "startingMorale": 65,
+  "player": [
+    {
+      "id": "nguyen-hue",
+      "unitId": "nguyen-hue",
+      "at": [
+        19,
+        19
+      ],
+      "moveType": "heavy"
+    },
+    {
+      "id": "phan-van-lan",
+      "unitId": "phan-van-lan",
+      "at": [
+        17,
+        18
+      ]
+    },
+    {
+      "id": "ngo-van-so",
+      "unitId": "ngo-van-so",
+      "at": [
+        20,
+        20
+      ]
+    },
+    {
+      "id": "ham-ho-hau",
+      "unitId": "ham-ho-hau",
+      "at": [
+        21,
+        20
+      ]
+    },
+    {
+      "id": "van-1",
+      "unitId": "doi-khieng-van",
+      "at": [
+        17,
+        16
+      ]
+    },
+    {
+      "id": "van-2",
+      "unitId": "doi-khieng-van",
+      "at": [
+        18,
+        16
+      ]
+    },
+    {
+      "id": "van-3",
+      "unitId": "doi-khieng-van",
+      "at": [
+        21,
+        16
+      ]
+    },
+    {
+      "id": "van-4",
+      "unitId": "doi-khieng-van",
+      "at": [
+        22,
+        16
+      ]
+    },
+    {
+      "id": "bb-1",
+      "unitId": "bo-binh-tay-son",
+      "at": [
+        18,
+        18
+      ]
+    },
+    {
+      "id": "bb-2",
+      "unitId": "bo-binh-tay-son",
+      "at": [
+        21,
+        18
+      ]
+    },
+    {
+      "id": "bb-3",
+      "unitId": "bo-binh-tay-son",
+      "at": [
+        20,
+        18
+      ]
+    },
+    {
+      "id": "voi-1",
+      "unitId": "voi-tay-son",
+      "at": [
+        22,
+        19
+      ]
+    },
+    {
+      "id": "hh-1",
+      "unitId": "hoa-ho-tay-son",
+      "at": [
+        16,
+        19
+      ]
+    },
+    {
+      "id": "hh-2",
+      "unitId": "hoa-ho-tay-son",
+      "at": [
+        23,
+        19
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "hua-the-hanh",
+      "unitId": "hua-the-hanh",
+      "at": [
+        20,
+        4
+      ],
+      "behavior": "hold",
+      "isBoss": true,
+      "tag": "thanh"
+    },
+    {
+      "id": "nh-1",
+      "unitId": "linh-thanh",
+      "at": [
+        19,
+        5
+      ],
+      "behavior": "hold",
+      "tag": "thanh"
+    },
+    {
+      "id": "nh-2",
+      "unitId": "linh-thanh",
+      "at": [
+        21,
+        5
+      ],
+      "behavior": "hold",
+      "tag": "thanh"
+    },
+    {
+      "id": "nh-3",
+      "unitId": "linh-thanh",
+      "at": [
+        17,
+        4
+      ],
+      "behavior": "hold",
+      "tag": "thanh"
+    },
+    {
+      "id": "nh-4",
+      "unitId": "linh-thanh",
+      "at": [
+        23,
+        4
+      ],
+      "behavior": "hold",
+      "tag": "thanh"
+    },
+    {
+      "id": "nh-5",
+      "unitId": "sung-thanh",
+      "at": [
+        15,
+        5
+      ],
+      "behavior": "hold",
+      "tag": "thanh"
+    },
+    {
+      "id": "nh-6",
+      "unitId": "sung-thanh",
+      "at": [
+        25,
+        5
+      ],
+      "behavior": "hold",
+      "tag": "thanh"
+    },
+    {
+      "id": "phao-1",
+      "unitId": "phao-thanh",
+      "at": [
+        14,
+        7
+      ],
+      "tag": "thanh"
+    },
+    {
+      "id": "phao-2",
+      "unitId": "phao-thanh",
+      "at": [
+        17,
+        7
+      ],
+      "tag": "thanh"
+    },
+    {
+      "id": "phao-3",
+      "unitId": "phao-thanh",
+      "at": [
+        23,
+        7
+      ],
+      "tag": "thanh"
+    },
+    {
+      "id": "phao-4",
+      "unitId": "phao-thanh",
+      "at": [
+        26,
+        7
+      ],
+      "tag": "thanh"
+    },
+    {
+      "id": "ng-1",
+      "unitId": "linh-thanh",
+      "at": [
+        15,
+        10
+      ],
+      "behavior": "charge",
+      "tag": "thanh"
+    },
+    {
+      "id": "ng-2",
+      "unitId": "linh-thanh",
+      "at": [
+        25,
+        10
+      ],
+      "behavior": "charge",
+      "tag": "thanh"
+    },
+    {
+      "id": "ng-3",
+      "unitId": "ky-thanh",
+      "at": [
+        9,
+        9
+      ],
+      "behavior": "charge",
+      "tag": "thanh"
+    },
+    {
+      "id": "ng-4",
+      "unitId": "ky-thanh",
+      "at": [
+        31,
+        9
+      ],
+      "behavior": "charge",
+      "tag": "thanh"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 5,
+      "units": [
+        {
+          "id": "vien-1",
+          "unitId": "ky-thanh",
+          "at": [
+            0,
+            4
+          ],
+          "behavior": "charge",
+          "tag": "thanh"
+        },
+        {
+          "id": "vien-2",
+          "unitId": "ky-thanh",
+          "at": [
+            39,
+            4
+          ],
+          "behavior": "charge",
+          "tag": "thanh"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "khoi",
+      "trigger": {
+        "turn": 2,
+        "phase": "player"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p10-ch10-khoi"
+        },
+        {
+          "type": "damage",
+          "area": "truoc-don",
+          "value": 3,
+          "faction": "player",
+          "text": "Gió bắc: quân Thanh phun khói lửa xuống trước đồn."
+        }
+      ]
+    },
+    {
+      "id": "gio-nam",
+      "trigger": {
+        "turn": 3,
+        "phase": "player"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p10-ch10-gio-nam"
+        },
+        {
+          "type": "damage",
+          "area": "don",
+          "value": 4,
+          "faction": "enemy",
+          "text": "Trời trở gió nam: khói lửa quật lại vào đồn Thanh."
+        }
+      ]
+    },
+    {
+      "id": "xom-rom",
+      "trigger": {
+        "reached": "xom-rom"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p10-ch10-xom-rom"
+        },
+        {
+          "type": "supply",
+          "value": 6
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "xr-1",
+              "unitId": "doi-khieng-van",
+              "at": [
+                6,
+                21
+              ],
+              "auto": true,
+              "behavior": "charge"
+            },
+            {
+              "id": "xr-2",
+              "unitId": "doi-khieng-van",
+              "at": [
+                7,
+                21
+              ],
+              "auto": true,
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong đồn Ngọc Hồi",
+      "at": [
+        27,
+        3
+      ],
+      "loot": {
+        "promo": "thien-menh-an"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trong hang",
+      "at": [
+        1,
+        13
+      ],
+      "loot": {
+        "weapon": "hoa-sung"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương xóm đông",
+      "at": [
+        33,
+        22
+      ],
+      "loot": {
+        "item": "ruou-khao-quan"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Phá đồn Ngọc Hồi, hạ Hứa Thế Hanh",
+      "condition": {
+        "type": "defeat-unit",
+        "unitId": "hua-the-hanh"
+      }
+    },
+    "secondary": [
+      {
+        "id": "nhanh",
+        "text": "Hạ Hứa Thế Hanh trước lượt 11",
+        "condition": {
+          "type": "turns-at-most",
+          "value": 10
+        },
+        "reward": {
+          "materials": 3
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "lan",
+        "text": "Phan Văn Lân (tiền quân) hạ ít nhất 3 địch",
+        "condition": {
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "phan-van-lan"
+          ],
+          "value": 3
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không ai gục, xong trong 12 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 12
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "thien-menh-an": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Đội khiêng ván rơm: ai đứng kề họ nhận ít sát thương hơn. Pháo đài trên lũy không đi được nhưng bắn xa.",
+    "Lượt 2 quân Thanh phun khói lửa xuống trước đồn; lượt 3 gió đổi, khói quật vào đồn. Nguyễn Huệ cưỡi voi. Nguyễn Huệ gục là thua.",
+    "Xóm phía tây nam đang bó rơm ướt làm ván: tới đó được thêm lương và hai đội khiêng ván."
+  ],
+  "rewards": {
+    "materials": 4
+  },
+  "deployment": {
+    "forced": [
+      "nguyen-hue",
+      "phan-van-lan",
+      "ngo-van-so"
+    ]
+  },
+  "dialogues": {
+    "pre": "p10-ch10-pre",
+    "post": "p10-ch10-post"
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        38,
+        14
+      ],
+      "name": "Lò rèn phía đông",
+      "loot": {
+        "weapon": "dai-dao"
+      }
+    },
+    {
+      "id": "lang-t",
+      "at": [
+        9,
+        4
+      ],
+      "name": "Xóm bên đồn",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
+}

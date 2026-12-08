@@ -1,0 +1,509 @@
+{
+  "id": "p6-ch03",
+  "part": 6,
+  "stage": 1,
+  "number": 3,
+  "title": "Vườn Không Nhà Trống (1258)",
+  "context": "Sau trận Bình Lệ Nguyên, triều đình rời kinh thành; quân Mông Cổ vào Thăng Long (Toàn thư). Năm kho lương và việc chuyển lương là chi tiết của game; chữ \"vườn không nhà trống\" là cách gọi đời sau.",
+  "seed": 6103,
+  "map": {
+    "legend": {
+      "W": "citadel-wall",
+      "f": "forest",
+      "g": "gate",
+      "P": "palace",
+      ".": "plain",
+      "=": "road",
+      "v": "village"
+    },
+    "rows": [
+      "fff..........................fff",
+      "fff..........................fff",
+      "...WWWWWWWWWWWWWgWWWWWWWWWWWWfff",
+      "...Wvv...vv.....=v...vv...vvW...",
+      "...Wvv...vv.....=....vv...vvW...",
+      "...W..====================..W...",
+      "...W..=.........=........=..W...",
+      "...W..=.....WWWWgWWW.....=..W...",
+      "...W..=.vv..WPPPPPPW..vv.=..W...",
+      "...W..=.vv..WPPPPPPW..vv.=..W...",
+      "...g========gPPPPPPg========g...",
+      "...W..=.....WPPPPPPW.....=..W...",
+      "...Wvv=.....WPPPPPPW.....=vvW...",
+      "...Wvv=..vv.WWWggWWW.vv..=vvW...",
+      "...W..=..vv....==....vv..=..W...",
+      "...W..=........==........=..W...",
+      "...W..====================..W...",
+      "...Wvv..fff....==...fff...vvW...",
+      "...Wvv..fff....==...fff...vvW...",
+      "...WWWWWWWWWWWW==WWWWWWWWWWWW...",
+      "fffff......................fffff",
+      "fffff......................fffff"
+    ]
+  },
+  "areas": {
+    "thoat": {
+      "rect": [
+        13,
+        20,
+        18,
+        21
+      ]
+    },
+    "lau-bac": {
+      "tiles": [
+        [
+          17,
+          3
+        ]
+      ]
+    },
+    "cong-bac": {
+      "tiles": [
+        [
+          16,
+          2
+        ]
+      ]
+    }
+  },
+  "turnLimit": 12,
+  "startingSupply": 55,
+  "startingMorale": 55,
+  "player": [
+    {
+      "id": "tran-hung-dao",
+      "unitId": "tran-hung-dao",
+      "at": [
+        15,
+        14
+      ]
+    },
+    {
+      "id": "tran-thu-do",
+      "unitId": "tran-thu-do",
+      "at": [
+        16,
+        14
+      ]
+    },
+    {
+      "id": "cq-1",
+      "unitId": "cam-quan-tran",
+      "at": [
+        14,
+        14
+      ]
+    },
+    {
+      "id": "cq-2",
+      "unitId": "cam-quan-tran",
+      "at": [
+        17,
+        14
+      ]
+    },
+    {
+      "id": "ky-1",
+      "unitId": "ky-binh-tran",
+      "at": [
+        8,
+        10
+      ]
+    },
+    {
+      "id": "ky-2",
+      "unitId": "ky-binh-tran",
+      "at": [
+        23,
+        10
+      ]
+    },
+    {
+      "id": "cung-1",
+      "unitId": "cung-thu-tran",
+      "at": [
+        15,
+        15
+      ]
+    },
+    {
+      "id": "dan-1",
+      "unitId": "dan-binh-tran",
+      "at": [
+        16,
+        15
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "kb-1",
+      "unitId": "ky-binh-mong",
+      "at": [
+        10,
+        0
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "kb-2",
+      "unitId": "ky-binh-mong",
+      "at": [
+        22,
+        0
+      ],
+      "behavior": "charge"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 3,
+      "units": [
+        {
+          "id": "kb-3",
+          "unitId": "ky-binh-mong",
+          "at": [
+            0,
+            5
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "kb-4",
+          "unitId": "ky-binh-mong",
+          "at": [
+            31,
+            5
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "xa-1",
+          "unitId": "ky-xa-mong",
+          "at": [
+            15,
+            0
+          ],
+          "behavior": "in-range"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "units": [
+        {
+          "id": "bb-1",
+          "unitId": "bo-binh-mong",
+          "at": [
+            0,
+            10
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "bb-2",
+          "unitId": "bo-binh-mong",
+          "at": [
+            31,
+            10
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "xa-2",
+          "unitId": "ky-xa-mong",
+          "at": [
+            17,
+            0
+          ],
+          "behavior": "in-range"
+        },
+        {
+          "id": "kb-5",
+          "unitId": "ky-binh-mong",
+          "at": [
+            4,
+            0
+          ],
+          "behavior": "charge"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "units": [
+        {
+          "id": "tien-phong",
+          "unitId": "tuong-tien-phong-mong",
+          "at": [
+            16,
+            0
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "bb-3",
+          "unitId": "bo-binh-mong",
+          "at": [
+            0,
+            14
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "bb-4",
+          "unitId": "bo-binh-mong",
+          "at": [
+            31,
+            14
+          ],
+          "behavior": "charge"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "som",
+      "trigger": {
+        "counter": "collected:luong",
+        "atLeast": 5
+      },
+      "if": {
+        "type": "not",
+        "of": {
+          "type": "turn-reached",
+          "value": 8
+        }
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "luong-som",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "du",
+      "trigger": {
+        "counter": "collected:luong",
+        "atLeast": 5
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Năm kho đã chuyển hết. Kinh thành chỉ còn nhà trống: đưa Trần Hưng Đạo ra cửa nam."
+        }
+      ]
+    },
+    {
+      "id": "giac",
+      "trigger": {
+        "turn": 3,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p6-ch03-giac"
+        }
+      ]
+    },
+    {
+      "id": "lau-bac",
+      "trigger": {
+        "reached": "lau-bac"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p6-ch03-lau-bac"
+        },
+        {
+          "type": "set-tiles",
+          "area": "cong-bac",
+          "terrain": "gate-closed"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "kho-1",
+      "tag": "luong",
+      "name": "Kho lương",
+      "at": [
+        5,
+        4
+      ]
+    },
+    {
+      "id": "kho-2",
+      "tag": "luong",
+      "name": "Kho lương",
+      "at": [
+        27,
+        4
+      ]
+    },
+    {
+      "id": "kho-3",
+      "tag": "luong",
+      "name": "Kho lương",
+      "at": [
+        9,
+        9
+      ]
+    },
+    {
+      "id": "kho-4",
+      "tag": "luong",
+      "name": "Kho lương",
+      "at": [
+        23,
+        9
+      ]
+    },
+    {
+      "id": "kho-5",
+      "tag": "luong",
+      "name": "Kho lương",
+      "at": [
+        10,
+        14
+      ]
+    },
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong cung",
+      "at": [
+        14,
+        9
+      ],
+      "loot": {
+        "promo": "an-trien"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Chuyển hết 5 kho lương rồi đưa Trần Hưng Đạo ra cửa nam",
+      "condition": {
+        "type": "all",
+        "of": [
+          {
+            "type": "collect",
+            "itemTag": "luong",
+            "count": 5
+          },
+          {
+            "type": "units-in-area",
+            "area": "thoat",
+            "units": [
+              "tran-hung-dao"
+            ]
+          }
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "som",
+        "text": "Chuyển xong 5 kho trước lượt 8",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "luong-som",
+          "value": 1
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "dao",
+        "text": "Trần Hưng Đạo hạ ít nhất 2 địch",
+        "condition": {
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "tran-hung-dao"
+          ],
+          "value": 2
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không ai gục, Lương thảo dùng không quá 25",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "supply-used-at-most",
+              "value": 25
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "an-trien": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Đứng vào ô kho là chuyển xong kho ấy. Năm kho ở các phường quanh hoàng thành.",
+    "Quân Mông Cổ vào từ cửa bắc và hai cửa bên. Chuyển xong thì đưa Trần Hưng Đạo ra ngoài cửa nam.",
+    "Lên lầu cửa bắc thì đóng được cổng, giặc phải vòng qua cửa bên."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "tran-hung-dao"
+    ]
+  },
+  "dialogues": {
+    "pre": "p6-ch03-pre",
+    "post": "p6-ch03-post"
+  },
+  "finds": [
+    {
+      "id": "lau-bac",
+      "at": [
+        17,
+        3
+      ],
+      "name": "Lầu cửa bắc",
+      "loot": {
+        "item": "luong-kho"
+      }
+    },
+    {
+      "id": "phuong-dong",
+      "at": [
+        26,
+        17
+      ],
+      "name": "Phường góc đông nam",
+      "loot": {
+        "item": "thuoc-nam"
+      }
+    }
+  ]
+}

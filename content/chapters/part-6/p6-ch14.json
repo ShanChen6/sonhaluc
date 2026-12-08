@@ -1,0 +1,1058 @@
+{
+  "id": "p6-ch14",
+  "part": 6,
+  "stage": 3,
+  "number": 14,
+  "title": "Dàn Trận Bạch Đằng (1288)",
+  "context": "Tháng 3 năm 1288 Hưng Đạo Vương cho cắm cọc ở sông Bạch Đằng, phủ cỏ lên trên (Toàn thư). Tám hàng cọc, bốn đội thuyền lửa, ba nhánh sông và thuyền do thám là chi tiết của game.",
+  "seed": 6113,
+  "map": {
+    "legend": {
+      "f": "forest",
+      "h": "hill",
+      ".": "plain",
+      "l": "reeds",
+      "r": "river",
+      "v": "village"
+    },
+    "rows": [
+      "fff......fff........fff......fff",
+      "fff......fff..hh.vv.fff......fff",
+      "..lll.....................lll...",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrll............................",
+      "rrrr....ff.............hh.......",
+      "rrrr....ff......................",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrll..............ff............",
+      "rrrr........hh....ff............",
+      "rrrr............................",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "..lll......................lll..",
+      ".....fff...vv..hh.....fff.......",
+      ".....fff..............fff......."
+    ]
+  },
+  "areas": {
+    "coc-1": {
+      "tiles": [
+        [
+          12,
+          3
+        ]
+      ]
+    },
+    "coc-2": {
+      "tiles": [
+        [
+          16,
+          5
+        ]
+      ]
+    },
+    "coc-3": {
+      "tiles": [
+        [
+          11,
+          10
+        ]
+      ]
+    },
+    "coc-4": {
+      "tiles": [
+        [
+          15,
+          12
+        ]
+      ]
+    },
+    "coc-5": {
+      "tiles": [
+        [
+          13,
+          9
+        ]
+      ]
+    },
+    "coc-6": {
+      "tiles": [
+        [
+          17,
+          11
+        ]
+      ]
+    },
+    "coc-7": {
+      "tiles": [
+        [
+          12,
+          17
+        ]
+      ]
+    },
+    "coc-8": {
+      "tiles": [
+        [
+          16,
+          16
+        ]
+      ]
+    },
+    "lua-1": {
+      "tiles": [
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    "lua-2": {
+      "tiles": [
+        [
+          27,
+          2
+        ]
+      ]
+    },
+    "lua-3": {
+      "tiles": [
+        [
+          3,
+          13
+        ]
+      ]
+    },
+    "lua-4": {
+      "tiles": [
+        [
+          3,
+          19
+        ]
+      ]
+    },
+    "bai-coc": {
+      "rect": [
+        10,
+        3,
+        18,
+        18
+      ]
+    },
+    "lang-coc": {
+      "tiles": [
+        [
+          18,
+          1
+        ]
+      ]
+    }
+  },
+  "turnLimit": 12,
+  "startingSupply": 60,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "tran-hung-dao",
+      "unitId": "tran-hung-dao",
+      "at": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "yet-kieu",
+      "unitId": "yet-kieu",
+      "at": [
+        2,
+        10
+      ]
+    },
+    {
+      "id": "tran-khanh-du",
+      "unitId": "tran-khanh-du",
+      "at": [
+        3,
+        11
+      ]
+    },
+    {
+      "id": "da-tuong",
+      "unitId": "da-tuong",
+      "at": [
+        5,
+        7
+      ]
+    },
+    {
+      "id": "nguyen-khoai",
+      "unitId": "nguyen-khoai",
+      "at": [
+        5,
+        14
+      ]
+    },
+    {
+      "id": "pham-ngu-lao",
+      "unitId": "pham-ngu-lao",
+      "at": [
+        6,
+        7
+      ]
+    },
+    {
+      "id": "thuy-1",
+      "unitId": "thuy-quan-tran",
+      "at": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "thuy-2",
+      "unitId": "thuy-quan-tran",
+      "at": [
+        2,
+        9
+      ]
+    },
+    {
+      "id": "thuy-3",
+      "unitId": "thuy-quan-tran",
+      "at": [
+        2,
+        17
+      ]
+    },
+    {
+      "id": "dan-1",
+      "unitId": "dan-binh-tran",
+      "at": [
+        2,
+        20
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "ln-0",
+      "unitId": "linh-nguyen",
+      "at": [
+        30,
+        0
+      ],
+      "behavior": "hold"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 3,
+      "units": [
+        {
+          "id": "tham-1",
+          "unitId": "tuan-thuyen-nguyen",
+          "at": [
+            31,
+            4
+          ],
+          "behavior": "flee",
+          "goalArea": "bai-coc",
+          "tag": "tham"
+        },
+        {
+          "id": "tham-2",
+          "unitId": "tuan-thuyen-nguyen",
+          "at": [
+            31,
+            17
+          ],
+          "behavior": "flee",
+          "goalArea": "bai-coc",
+          "tag": "tham"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "units": [
+        {
+          "id": "tham-3",
+          "unitId": "tuan-thuyen-nguyen",
+          "at": [
+            31,
+            10
+          ],
+          "behavior": "flee",
+          "goalArea": "bai-coc",
+          "tag": "tham"
+        },
+        {
+          "id": "tham-4",
+          "unitId": "tuan-thuyen-nguyen",
+          "at": [
+            31,
+            11
+          ],
+          "behavior": "flee",
+          "goalArea": "bai-coc",
+          "tag": "tham"
+        },
+        {
+          "id": "kn-1",
+          "unitId": "ky-nguyen",
+          "at": [
+            31,
+            7
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "kn-2",
+          "unitId": "ky-nguyen",
+          "at": [
+            31,
+            14
+          ],
+          "behavior": "charge"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "units": [
+        {
+          "id": "tham-5",
+          "unitId": "tuan-thuyen-nguyen",
+          "at": [
+            31,
+            3
+          ],
+          "behavior": "flee",
+          "goalArea": "bai-coc",
+          "tag": "tham"
+        },
+        {
+          "id": "tn-1",
+          "unitId": "thuyen-nguyen",
+          "at": [
+            31,
+            12
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "ln-1",
+          "unitId": "linh-nguyen",
+          "at": [
+            31,
+            20
+          ],
+          "behavior": "charge"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "xay-coc-1",
+      "trigger": {
+        "reached": "coc-1"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "coc-1",
+          "terrain": "stake-hidden"
+        },
+        {
+          "type": "counter",
+          "name": "coc",
+          "add": 1
+        },
+        {
+          "type": "notice",
+          "text": "Cắm xong một hàng cọc, phủ cỏ lên trên."
+        }
+      ]
+    },
+    {
+      "id": "xay-coc-2",
+      "trigger": {
+        "reached": "coc-2"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "coc-2",
+          "terrain": "stake-hidden"
+        },
+        {
+          "type": "counter",
+          "name": "coc",
+          "add": 1
+        },
+        {
+          "type": "notice",
+          "text": "Cắm xong một hàng cọc, phủ cỏ lên trên."
+        }
+      ]
+    },
+    {
+      "id": "xay-coc-3",
+      "trigger": {
+        "reached": "coc-3"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "coc-3",
+          "terrain": "stake-hidden"
+        },
+        {
+          "type": "counter",
+          "name": "coc",
+          "add": 1
+        },
+        {
+          "type": "notice",
+          "text": "Cắm xong một hàng cọc, phủ cỏ lên trên."
+        }
+      ]
+    },
+    {
+      "id": "xay-coc-4",
+      "trigger": {
+        "reached": "coc-4"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "coc-4",
+          "terrain": "stake-hidden"
+        },
+        {
+          "type": "counter",
+          "name": "coc",
+          "add": 1
+        },
+        {
+          "type": "notice",
+          "text": "Cắm xong một hàng cọc, phủ cỏ lên trên."
+        }
+      ]
+    },
+    {
+      "id": "xay-coc-5",
+      "trigger": {
+        "reached": "coc-5"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "coc-5",
+          "terrain": "stake-hidden"
+        },
+        {
+          "type": "counter",
+          "name": "coc",
+          "add": 1
+        },
+        {
+          "type": "notice",
+          "text": "Cắm xong một hàng cọc, phủ cỏ lên trên."
+        }
+      ]
+    },
+    {
+      "id": "xay-coc-6",
+      "trigger": {
+        "reached": "coc-6"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "coc-6",
+          "terrain": "stake-hidden"
+        },
+        {
+          "type": "counter",
+          "name": "coc",
+          "add": 1
+        },
+        {
+          "type": "notice",
+          "text": "Cắm xong một hàng cọc, phủ cỏ lên trên."
+        }
+      ]
+    },
+    {
+      "id": "xay-coc-7",
+      "trigger": {
+        "reached": "coc-7"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "coc-7",
+          "terrain": "stake-hidden"
+        },
+        {
+          "type": "counter",
+          "name": "coc",
+          "add": 1
+        },
+        {
+          "type": "notice",
+          "text": "Cắm xong một hàng cọc, phủ cỏ lên trên."
+        }
+      ]
+    },
+    {
+      "id": "xay-coc-8",
+      "trigger": {
+        "reached": "coc-8"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "coc-8",
+          "terrain": "stake-hidden"
+        },
+        {
+          "type": "counter",
+          "name": "coc",
+          "add": 1
+        },
+        {
+          "type": "notice",
+          "text": "Cắm xong một hàng cọc, phủ cỏ lên trên."
+        }
+      ]
+    },
+    {
+      "id": "xay-lua-1",
+      "trigger": {
+        "reached": "lua-1"
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "lua",
+          "add": 1
+        },
+        {
+          "type": "notice",
+          "text": "Một đội thuyền lửa đã nấp vào bãi lau."
+        }
+      ]
+    },
+    {
+      "id": "xay-lua-2",
+      "trigger": {
+        "reached": "lua-2"
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "lua",
+          "add": 1
+        },
+        {
+          "type": "notice",
+          "text": "Một đội thuyền lửa đã nấp vào bãi lau."
+        }
+      ]
+    },
+    {
+      "id": "xay-lua-3",
+      "trigger": {
+        "reached": "lua-3"
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "lua",
+          "add": 1
+        },
+        {
+          "type": "notice",
+          "text": "Một đội thuyền lửa đã nấp vào bãi lau."
+        }
+      ]
+    },
+    {
+      "id": "xay-lua-4",
+      "trigger": {
+        "reached": "lua-4"
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "lua",
+          "add": 1
+        },
+        {
+          "type": "notice",
+          "text": "Một đội thuyền lửa đã nấp vào bãi lau."
+        }
+      ]
+    },
+    {
+      "id": "lo",
+      "trigger": {
+        "counter": "escaped:tham",
+        "atLeast": 1
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Một thuyền do thám của giặc đã nhòm thấy bãi cọc."
+        }
+      ]
+    },
+    {
+      "id": "xong",
+      "trigger": {
+        "counter": "coc",
+        "atLeast": 8
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p6-ch14-coc"
+        }
+      ]
+    },
+    {
+      "id": "lang-coc",
+      "trigger": {
+        "reached": "lang-coc"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p6-ch14-lang-coc"
+        },
+        {
+          "type": "supply",
+          "value": 10
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "coc-1",
+      "tag": "nen",
+      "name": "Chỗ cắm cọc",
+      "at": [
+        12,
+        3
+      ]
+    },
+    {
+      "id": "coc-2",
+      "tag": "nen",
+      "name": "Chỗ cắm cọc",
+      "at": [
+        16,
+        5
+      ]
+    },
+    {
+      "id": "coc-3",
+      "tag": "nen",
+      "name": "Chỗ cắm cọc",
+      "at": [
+        11,
+        10
+      ]
+    },
+    {
+      "id": "coc-4",
+      "tag": "nen",
+      "name": "Chỗ cắm cọc",
+      "at": [
+        15,
+        12
+      ]
+    },
+    {
+      "id": "coc-5",
+      "tag": "nen",
+      "name": "Chỗ cắm cọc",
+      "at": [
+        13,
+        9
+      ]
+    },
+    {
+      "id": "coc-6",
+      "tag": "nen",
+      "name": "Chỗ cắm cọc",
+      "at": [
+        17,
+        11
+      ]
+    },
+    {
+      "id": "coc-7",
+      "tag": "nen",
+      "name": "Chỗ cắm cọc",
+      "at": [
+        12,
+        17
+      ]
+    },
+    {
+      "id": "coc-8",
+      "tag": "nen",
+      "name": "Chỗ cắm cọc",
+      "at": [
+        16,
+        16
+      ]
+    },
+    {
+      "id": "lua-1",
+      "tag": "nen",
+      "name": "Bãi lau giấu thuyền lửa",
+      "at": [
+        3,
+        2
+      ]
+    },
+    {
+      "id": "lua-2",
+      "tag": "nen",
+      "name": "Bãi lau giấu thuyền lửa",
+      "at": [
+        27,
+        2
+      ]
+    },
+    {
+      "id": "lua-3",
+      "tag": "nen",
+      "name": "Bãi lau giấu thuyền lửa",
+      "at": [
+        3,
+        13
+      ]
+    },
+    {
+      "id": "lua-4",
+      "tag": "nen",
+      "name": "Bãi lau giấu thuyền lửa",
+      "at": [
+        3,
+        19
+      ]
+    },
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trên đảo giữa",
+      "at": [
+        28,
+        8
+      ],
+      "loot": {
+        "promo": "chien-ma-lenh"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương bờ nam",
+      "at": [
+        30,
+        21
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Cắm đủ 8 hàng cọc và giấu đủ 4 đội thuyền lửa",
+      "condition": {
+        "type": "all",
+        "of": [
+          {
+            "type": "counter-at-least",
+            "counter": "coc",
+            "value": 8
+          },
+          {
+            "type": "counter-at-least",
+            "counter": "lua",
+            "value": 4
+          }
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "kin",
+        "text": "Không thuyền do thám nào lọt vào bãi cọc",
+        "condition": {
+          "type": "counter-at-most",
+          "counter": "escaped:tham",
+          "value": 0
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "kieu",
+        "text": "Yết Kiêu cắm ít nhất 3 hàng cọc",
+        "condition": {
+          "type": "any",
+          "of": [
+            {
+              "type": "all",
+              "of": [
+                {
+                  "type": "reach-tile",
+                  "unitId": "yet-kieu",
+                  "area": "coc-1"
+                },
+                {
+                  "type": "reach-tile",
+                  "unitId": "yet-kieu",
+                  "area": "coc-2"
+                },
+                {
+                  "type": "reach-tile",
+                  "unitId": "yet-kieu",
+                  "area": "coc-3"
+                }
+              ]
+            },
+            {
+              "type": "all",
+              "of": [
+                {
+                  "type": "reach-tile",
+                  "unitId": "yet-kieu",
+                  "area": "coc-3"
+                },
+                {
+                  "type": "reach-tile",
+                  "unitId": "yet-kieu",
+                  "area": "coc-4"
+                },
+                {
+                  "type": "reach-tile",
+                  "unitId": "yet-kieu",
+                  "area": "coc-5"
+                }
+              ]
+            },
+            {
+              "type": "all",
+              "of": [
+                {
+                  "type": "reach-tile",
+                  "unitId": "yet-kieu",
+                  "area": "coc-4"
+                },
+                {
+                  "type": "reach-tile",
+                  "unitId": "yet-kieu",
+                  "area": "coc-5"
+                },
+                {
+                  "type": "reach-tile",
+                  "unitId": "yet-kieu",
+                  "area": "coc-6"
+                }
+              ]
+            },
+            {
+              "type": "all",
+              "of": [
+                {
+                  "type": "reach-tile",
+                  "unitId": "yet-kieu",
+                  "area": "coc-6"
+                },
+                {
+                  "type": "reach-tile",
+                  "unitId": "yet-kieu",
+                  "area": "coc-7"
+                },
+                {
+                  "type": "reach-tile",
+                  "unitId": "yet-kieu",
+                  "area": "coc-8"
+                }
+              ]
+            },
+            {
+              "type": "all",
+              "of": [
+                {
+                  "type": "reach-tile",
+                  "unitId": "yet-kieu",
+                  "area": "coc-2"
+                },
+                {
+                  "type": "reach-tile",
+                  "unitId": "yet-kieu",
+                  "area": "coc-4"
+                },
+                {
+                  "type": "reach-tile",
+                  "unitId": "yet-kieu",
+                  "area": "coc-6"
+                }
+              ]
+            },
+            {
+              "type": "all",
+              "of": [
+                {
+                  "type": "reach-tile",
+                  "unitId": "yet-kieu",
+                  "area": "coc-1"
+                },
+                {
+                  "type": "reach-tile",
+                  "unitId": "yet-kieu",
+                  "area": "coc-3"
+                },
+                {
+                  "type": "reach-tile",
+                  "unitId": "yet-kieu",
+                  "area": "coc-5"
+                }
+              ]
+            },
+            {
+              "type": "all",
+              "of": [
+                {
+                  "type": "reach-tile",
+                  "unitId": "yet-kieu",
+                  "area": "coc-5"
+                },
+                {
+                  "type": "reach-tile",
+                  "unitId": "yet-kieu",
+                  "area": "coc-7"
+                },
+                {
+                  "type": "reach-tile",
+                  "unitId": "yet-kieu",
+                  "area": "coc-8"
+                }
+              ]
+            },
+            {
+              "type": "all",
+              "of": [
+                {
+                  "type": "reach-tile",
+                  "unitId": "yet-kieu",
+                  "area": "coc-1"
+                },
+                {
+                  "type": "reach-tile",
+                  "unitId": "yet-kieu",
+                  "area": "coc-7"
+                },
+                {
+                  "type": "reach-tile",
+                  "unitId": "yet-kieu",
+                  "area": "coc-8"
+                }
+              ]
+            }
+          ]
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ngan-sach",
+        "text": "Lương thảo dùng không quá 30, không ai gục",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "supply-used-at-most",
+              "value": 30
+            },
+            {
+              "type": "no-unit-lost"
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "binh-phu": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Đứng vào một chỗ cắm cọc (giữa ba nhánh sông) là cắm xong hàng ấy; chỉ thuyền và Yết Kiêu tới được. Đứng vào bãi lau đánh dấu là giấu xong một đội thuyền lửa.",
+    "Từ lượt 3 thuyền do thám của giặc tìm vào bãi cọc. Đánh chìm chúng trước khi chúng lọt vào.",
+    "Làng đẵn gỗ lim bờ bắc góp thêm lương cho quân cắm cọc."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "tran-hung-dao",
+      "yet-kieu",
+      "tran-khanh-du"
+    ]
+  },
+  "dialogues": {
+    "pre": "p6-ch14-pre",
+    "post": "p6-ch14-post"
+  },
+  "finds": [
+    {
+      "id": "lang-coc",
+      "at": [
+        18,
+        1
+      ],
+      "name": "Làng đẵn gỗ lim",
+      "loot": {
+        "item": "luong-kho"
+      }
+    },
+    {
+      "id": "lang-nam",
+      "at": [
+        12,
+        20
+      ],
+      "name": "Làng bờ nam",
+      "loot": {
+        "materials": 1
+      }
+    }
+  ]
+}

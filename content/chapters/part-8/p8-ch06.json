@@ -1,0 +1,572 @@
+{
+  "id": "p8-ch06",
+  "part": 8,
+  "stage": 2,
+  "number": 6,
+  "title": "Ba Mặt Trận (1425)",
+  "context": "Năm 1425 nghĩa quân chia đánh nhiều nơi (Toàn thư): tháng 5 Lê Lễ (Đinh Lễ) phục ở Diễn Châu, cướp hơn 300 thuyền lương của Trương Hùng rồi đuổi tới Tây Đô; Lê Lễ, Lê Triện (Lý Triện), Lê Sát, Lê Nhân Chú đem 200 quân, 2 voi đánh úp Tây Đô; tháng 7 Trần Hãn (Trần Nguyên Hãn) đem 1000 quân, 1 voi đánh Tân Bình, Thuận Hóa, phục ở Hà Khương, giả thua dụ địch. Gộp ba trận vào một bàn cờ và để Lê Lợi đi cùng cánh Tây Đô là cách kể của game.",
+  "seed": 8105,
+  "map": {
+    "legend": {
+      "c": "cave",
+      "f": "forest",
+      "F": "fort",
+      "g": "gate",
+      "h": "hill",
+      "M": "mountain",
+      ".": "plain",
+      "R": "rampart",
+      "r": "river",
+      "w": "shallow-water",
+      "L": "smithy",
+      "v": "village"
+    },
+    "rows": [
+      "ff.rr.....M..........M........ff",
+      "ff.rr.....M.ff.....c.M........ff",
+      "...rr.....M.ff.............h..ff",
+      "...rr..ff.M.....................",
+      "..wrrw.ff.M..RRRRRR..M...hh.....",
+      "..wwww....M..RFFFFR..M....h.....",
+      "...rr.....M..RFFFFR..M..........",
+      "...rr.....M..RFFFFR..M.h........",
+      "...rr.....M..RFFFFR..M..........",
+      "...rr.....M..RFFFFR..M......hh..",
+      "...rr.....M..RRgRRR..M..........",
+      "...rr.....M..........M..........",
+      "..wrrwff..M..........M......ff..",
+      "..wrrwff..M.......ff.M..h...ff..",
+      "...rr.....M.......ff.M...h......",
+      "...rr.....M..ff......M..........",
+      "...rr.....M..ff......M..........",
+      "ff.rr.....M..........M.......hh.",
+      "ff.rr................M.fff......",
+      "..wwww...............M.fff......",
+      "vv.rr...L.M..........M.fff......",
+      "...rr.....M..........M........v."
+    ]
+  },
+  "areas": {
+    "tay-do": {
+      "rect": [
+        14,
+        5,
+        17,
+        9
+      ]
+    },
+    "dien-chau": {
+      "rect": [
+        0,
+        0,
+        9,
+        21
+      ]
+    },
+    "thuan-hoa": {
+      "rect": [
+        22,
+        0,
+        31,
+        21
+      ]
+    },
+    "lang-chai": {
+      "tiles": [
+        [
+          0,
+          20
+        ],
+        [
+          1,
+          20
+        ]
+      ]
+    }
+  },
+  "turnLimit": 16,
+  "startingSupply": 60,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "dinh-le",
+      "unitId": "dinh-le",
+      "at": [
+        7,
+        18
+      ]
+    },
+    {
+      "id": "nq-1",
+      "unitId": "nghia-quan-lam-son",
+      "at": [
+        7,
+        19
+      ]
+    },
+    {
+      "id": "cung-1",
+      "unitId": "cung-thu-lam-son",
+      "at": [
+        6,
+        17
+      ]
+    },
+    {
+      "id": "cung-2",
+      "unitId": "cung-thu-lam-son",
+      "at": [
+        8,
+        19
+      ]
+    },
+    {
+      "id": "le-loi",
+      "unitId": "le-loi",
+      "at": [
+        15,
+        19
+      ]
+    },
+    {
+      "id": "ly-trien",
+      "unitId": "ly-trien",
+      "at": [
+        16,
+        18
+      ]
+    },
+    {
+      "id": "voi-1",
+      "unitId": "voi-lam-son",
+      "at": [
+        14,
+        18
+      ]
+    },
+    {
+      "id": "nq-2",
+      "unitId": "nghia-quan-lam-son",
+      "at": [
+        17,
+        19
+      ]
+    },
+    {
+      "id": "tran-nguyen-han",
+      "unitId": "tran-nguyen-han",
+      "at": [
+        26,
+        19
+      ]
+    },
+    {
+      "id": "nq-3",
+      "unitId": "nghia-quan-lam-son",
+      "at": [
+        27,
+        20
+      ]
+    },
+    {
+      "id": "td-1",
+      "unitId": "thiet-dot-lam-son",
+      "at": [
+        25,
+        20
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "luong-1",
+      "unitId": "thuyen-luong-minh",
+      "at": [
+        3,
+        2
+      ],
+      "behavior": "hold",
+      "tag": "luong"
+    },
+    {
+      "id": "luong-2",
+      "unitId": "thuyen-luong-minh",
+      "at": [
+        4,
+        8
+      ],
+      "behavior": "hold",
+      "tag": "luong"
+    },
+    {
+      "id": "luong-3",
+      "unitId": "thuyen-luong-minh",
+      "at": [
+        3,
+        14
+      ],
+      "behavior": "hold",
+      "tag": "luong"
+    },
+    {
+      "id": "dc-1",
+      "unitId": "thuyen-minh",
+      "at": [
+        4,
+        17
+      ],
+      "behavior": "charge",
+      "tag": "minh"
+    },
+    {
+      "id": "dc-2",
+      "unitId": "linh-minh",
+      "at": [
+        0,
+        9
+      ],
+      "behavior": "charge",
+      "tag": "minh"
+    },
+    {
+      "id": "dc-3",
+      "unitId": "no-minh",
+      "at": [
+        7,
+        6
+      ],
+      "behavior": "in-range",
+      "tag": "minh"
+    },
+    {
+      "id": "td-a",
+      "unitId": "linh-minh",
+      "at": [
+        15,
+        6
+      ],
+      "behavior": "hold",
+      "tag": "minh"
+    },
+    {
+      "id": "td-b",
+      "unitId": "linh-minh",
+      "at": [
+        16,
+        6
+      ],
+      "behavior": "hold",
+      "tag": "minh"
+    },
+    {
+      "id": "td-c",
+      "unitId": "no-minh",
+      "at": [
+        14,
+        5
+      ],
+      "behavior": "hold",
+      "tag": "minh"
+    },
+    {
+      "id": "td-d",
+      "unitId": "no-minh",
+      "at": [
+        17,
+        5
+      ],
+      "behavior": "hold",
+      "tag": "minh"
+    },
+    {
+      "id": "td-tuong",
+      "unitId": "tuong-minh",
+      "at": [
+        16,
+        8
+      ],
+      "behavior": "hold",
+      "tag": "minh"
+    },
+    {
+      "id": "th-tuong",
+      "unitId": "tuong-minh",
+      "at": [
+        26,
+        4
+      ],
+      "behavior": "hold",
+      "tag": "minh",
+      "isBoss": true
+    },
+    {
+      "id": "th-1",
+      "unitId": "ky-minh",
+      "at": [
+        25,
+        6
+      ],
+      "behavior": "charge",
+      "tag": "minh"
+    },
+    {
+      "id": "th-2",
+      "unitId": "linh-minh",
+      "at": [
+        27,
+        7
+      ],
+      "behavior": "charge",
+      "tag": "minh"
+    },
+    {
+      "id": "th-3",
+      "unitId": "linh-minh",
+      "at": [
+        24,
+        9
+      ],
+      "behavior": "charge",
+      "tag": "minh"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 4,
+      "units": [
+        {
+          "id": "dc-4",
+          "unitId": "thuyen-minh",
+          "at": [
+            4,
+            0
+          ],
+          "behavior": "charge",
+          "tag": "minh"
+        },
+        {
+          "id": "th-4",
+          "unitId": "ky-minh",
+          "at": [
+            31,
+            3
+          ],
+          "behavior": "charge",
+          "tag": "minh"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "du",
+      "trigger": {
+        "counter": "down:minh",
+        "atLeast": 3
+      },
+      "effects": [
+        {
+          "type": "set-behavior",
+          "units": [
+            "th-tuong"
+          ],
+          "behavior": "charge"
+        },
+        {
+          "type": "notice",
+          "text": "Tướng giữ Thuận Hóa đuổi theo quân ta: cứ giả thua, dụ hắn xuống đồng bằng."
+        }
+      ]
+    },
+    {
+      "id": "thanh",
+      "trigger": {
+        "reached": "tay-do"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p8-ch06-tay-do"
+        }
+      ]
+    },
+    {
+      "id": "lang-chai",
+      "trigger": {
+        "reached": "lang-chai"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p8-ch06-lang-chai"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "lc-1",
+              "unitId": "thuy-quan-lam-son",
+              "at": [
+                3,
+                20
+              ],
+              "auto": true,
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong thành Tây Đô",
+      "at": [
+        17,
+        9
+      ],
+      "loot": {
+        "promo": "chien-ma-lenh"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trong hang",
+      "at": [
+        19,
+        1
+      ],
+      "loot": {
+        "weapon": "no-cung"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương làng Thuận Hóa",
+      "at": [
+        30,
+        21
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Cướp hoặc đánh chìm 3 thuyền lương ở Diễn Châu, đột vào thành Tây Đô, hạ tướng giữ Thuận Hóa",
+      "condition": {
+        "type": "all",
+        "of": [
+          {
+            "type": "counter-at-least",
+            "counter": "down:luong",
+            "value": 3
+          },
+          {
+            "type": "area-reached",
+            "area": "tay-do"
+          },
+          {
+            "type": "defeat-unit",
+            "unitId": "th-tuong"
+          }
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "nhanh",
+        "text": "Xong trong 12 lượt",
+        "condition": {
+          "type": "turns-at-most",
+          "value": 12
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "han",
+        "text": "Trần Nguyên Hãn hạ ít nhất 2 địch ở Thuận Hóa",
+        "condition": {
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "tran-nguyen-han"
+          ],
+          "value": 2
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không đơn vị nào gục",
+        "condition": {
+          "type": "no-unit-lost"
+        },
+        "reward": {
+          "items": {
+            "chien-ma-lenh": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Ba cánh đánh riêng, núi chắn giữa; chỉ có khe hở ở phía nam (giữa Diễn Châu và Tây Đô) và phía bắc (giữa Tây Đô và Thuận Hóa).",
+    "Thuyền lương đứng yên trên sông: cung thủ bắn từ bờ. Tướng Thuận Hóa chỉ rời đồi khi quân ta đã hạ 3 địch: dụ hắn xuống rồi vây.",
+    "Làng chài góc tây nam Diễn Châu còn một chiến thuyền: tới đó là có thuyền đuổi thuyền lương."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "dinh-le",
+      "le-loi",
+      "ly-trien",
+      "tran-nguyen-han"
+    ]
+  },
+  "dialogues": {
+    "pre": "p8-ch06-pre",
+    "post": "p8-ch06-post"
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        8,
+        20
+      ],
+      "name": "Lò rèn Diễn Châu",
+      "loot": {
+        "weapon": "kiem-sat"
+      }
+    },
+    {
+      "id": "lang-c",
+      "at": [
+        1,
+        20
+      ],
+      "name": "Làng chài Diễn Châu",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
+}

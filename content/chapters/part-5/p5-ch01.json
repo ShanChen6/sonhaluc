@@ -1,0 +1,598 @@
+{
+  "id": "p5-ch01",
+  "part": 5,
+  "stage": 1,
+  "number": 1,
+  "title": "Nam Tiến Bình Chiêm (1069)",
+  "context": "Mùa xuân năm 1069 Lý Thánh Tông thân đi đánh Chiêm Thành; Lý Thường Kiệt làm tướng tiên phong, bắt được vua Chiêm là Chế Củ (Toàn thư, năm 1069 và tiểu sử năm 1105). Trận ở cửa biển, ba tháp canh và đường thoát ra biển là chi tiết của game.",
+  "seed": 5101,
+  "map": {
+    "legend": {
+      "x": "cliff",
+      "B": "ferry",
+      "f": "forest",
+      "h": "hill",
+      "M": "mountain",
+      ".": "plain",
+      "r": "river",
+      "=": "road",
+      "w": "shallow-water",
+      "L": "smithy",
+      "v": "village"
+    },
+    "rows": [
+      "fff....................xxrrrrrrr",
+      "fff........hh......fff.xxrrrrrrr",
+      "fff..............v.fff.xxrrrrrrr",
+      "...vv.=======..........xxrrrrrrr",
+      "......=................MMrrrrrrr",
+      "......=......wwwwwwwwwwMMrrrrrrr",
+      ".L..hh=..ff..wrrrrrrrrrxxrrrrrrr",
+      "......=..ff..wrrrrrrrrrxxrrrrrrr",
+      "......=......wrrrrrrrrrxxrrrrrrr",
+      "......=......wrrwwwwrrrxxrrrrrrr",
+      "=============wrrwBBwrrrrrrrrrrrr",
+      "......=......wrrwBBwrrrrrrrrrrrr",
+      "......=......wrrwwwwrrrxxrrrrrrr",
+      "......=.ff...wrrrrrrrrrxxrrrrrrr",
+      "..fff.=.ff...wrrrrrrrrrxxrrrrrrr",
+      "..fff.=...h..wrrrrrrrrrxxrrrrrrr",
+      "..fff.=......wwwwwwwwwwMMrrrrrrr",
+      "......=................MMrrrrrrr",
+      "......=======..........xxrrrrrrr",
+      "ff............fff.v.hh.xxrrrrrrr",
+      "ff.......vv...fff......xxrrrrrrr",
+      "ff............fff......xxrrrrrrr"
+    ]
+  },
+  "areas": {
+    "bien": {
+      "rect": [
+        29,
+        0,
+        31,
+        21
+      ]
+    },
+    "cua": {
+      "rect": [
+        23,
+        10,
+        24,
+        11
+      ]
+    },
+    "ben": {
+      "rect": [
+        14,
+        7,
+        21,
+        14
+      ]
+    },
+    "lang-chai": {
+      "tiles": [
+        [
+          18,
+          19
+        ]
+      ]
+    }
+  },
+  "turnLimit": 12,
+  "startingSupply": 70,
+  "startingMorale": 65,
+  "player": [
+    {
+      "id": "ly-thuong-kiet",
+      "unitId": "ly-thuong-kiet",
+      "at": [
+        3,
+        10
+      ]
+    },
+    {
+      "id": "ly-thanh-tong",
+      "unitId": "ly-thanh-tong",
+      "at": [
+        0,
+        10
+      ]
+    },
+    {
+      "id": "cq-1",
+      "unitId": "cam-quan-ly",
+      "at": [
+        3,
+        9
+      ]
+    },
+    {
+      "id": "cq-2",
+      "unitId": "cam-quan-ly",
+      "at": [
+        3,
+        11
+      ]
+    },
+    {
+      "id": "cung-1",
+      "unitId": "cung-thu-ly",
+      "at": [
+        2,
+        10
+      ]
+    },
+    {
+      "id": "ky-1",
+      "unitId": "ky-binh-ly",
+      "at": [
+        2,
+        9
+      ]
+    },
+    {
+      "id": "thuy-1",
+      "unitId": "thuy-quan-p5",
+      "at": [
+        27,
+        7
+      ]
+    },
+    {
+      "id": "thuy-2",
+      "unitId": "thuy-quan-p5",
+      "at": [
+        27,
+        14
+      ]
+    },
+    {
+      "id": "tien-1",
+      "unitId": "thuyen-cung-ly",
+      "at": [
+        28,
+        10
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "che-cu",
+      "unitId": "che-cu",
+      "at": [
+        17,
+        10
+      ],
+      "behavior": "hold",
+      "isBoss": true,
+      "onZeroHp": "capture",
+      "goalArea": "bien"
+    },
+    {
+      "id": "tc-1",
+      "unitId": "thuyen-chiem-p5",
+      "at": [
+        18,
+        11
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "tc-2",
+      "unitId": "thuyen-chiem-p5",
+      "at": [
+        20,
+        8
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "tc-3",
+      "unitId": "thuyen-chiem-p5",
+      "at": [
+        20,
+        13
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "lc-1",
+      "unitId": "linh-chiem",
+      "at": [
+        10,
+        5
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "lc-2",
+      "unitId": "linh-chiem",
+      "at": [
+        10,
+        15
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "lc-3",
+      "unitId": "linh-chiem",
+      "at": [
+        11,
+        10
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "lc-4",
+      "unitId": "linh-chiem",
+      "at": [
+        14,
+        2
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "lc-5",
+      "unitId": "linh-chiem",
+      "at": [
+        14,
+        19
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "cc-1",
+      "unitId": "cung-chiem-p5",
+      "at": [
+        12,
+        7
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "cc-2",
+      "unitId": "cung-chiem-p5",
+      "at": [
+        12,
+        13
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "thap-1",
+      "unitId": "thap-canh-chiem",
+      "at": [
+        22,
+        4
+      ],
+      "tag": "thap"
+    },
+    {
+      "id": "thap-2",
+      "unitId": "thap-canh-chiem",
+      "at": [
+        22,
+        17
+      ],
+      "tag": "thap"
+    },
+    {
+      "id": "thap-3",
+      "unitId": "thap-canh-chiem",
+      "at": [
+        12,
+        10
+      ],
+      "tag": "thap"
+    },
+    {
+      "id": "tc-4",
+      "unitId": "thuyen-chiem-p5",
+      "at": [
+        22,
+        10
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "lc-8",
+      "unitId": "linh-chiem",
+      "at": [
+        8,
+        3
+      ],
+      "behavior": "in-range"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 4,
+      "units": [
+        {
+          "id": "lc-6",
+          "unitId": "linh-chiem",
+          "at": [
+            16,
+            0
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "lc-7",
+          "unitId": "linh-chiem",
+          "at": [
+            16,
+            21
+          ],
+          "behavior": "charge"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "chay",
+      "trigger": {
+        "turn": 3,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p5-ch01-chay"
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "che-cu",
+            "tc-1"
+          ],
+          "behavior": "flee",
+          "goalArea": "bien"
+        }
+      ]
+    },
+    {
+      "id": "ap-sat",
+      "trigger": {
+        "reached": "ben"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Quân ta áp sát bến. Chế Củ rời bến, tìm đường ra biển!"
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "che-cu",
+            "tc-1"
+          ],
+          "behavior": "flee",
+          "goalArea": "bien"
+        }
+      ]
+    },
+    {
+      "id": "thoat",
+      "trigger": {
+        "reached": "bien",
+        "unitId": "che-cu"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Chế Củ đã ra khỏi cửa biển. Không còn bắt được nữa."
+        }
+      ]
+    },
+    {
+      "id": "thap-som",
+      "trigger": {
+        "counter": "down:thap",
+        "atLeast": 3
+      },
+      "if": {
+        "type": "not",
+        "of": {
+          "type": "turn-reached",
+          "value": 8
+        }
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "thap-som",
+          "add": 1
+        },
+        {
+          "type": "notice",
+          "text": "Ba tháp canh đã đổ: ven biển không còn ai đốt lửa báo."
+        }
+      ]
+    },
+    {
+      "id": "bat",
+      "trigger": {
+        "defeated": "che-cu"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p5-ch01-bat"
+        }
+      ]
+    },
+    {
+      "id": "lang-chai",
+      "trigger": {
+        "reached": "lang-chai"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p5-ch01-lang-chai"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "thuyen-chai-1",
+              "unitId": "thuy-quan-p5",
+              "at": [
+                18,
+                16
+              ],
+              "auto": true,
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong kho bến",
+      "at": [
+        16,
+        9
+      ],
+      "loot": {
+        "promo": "chien-ma-lenh"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trên đồi",
+      "at": [
+        12,
+        1
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương ở xóm nam",
+      "at": [
+        10,
+        20
+      ],
+      "supply": 6
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Bắt sống vua Chiêm Chế Củ trước khi ông ra khỏi cửa biển",
+      "condition": {
+        "type": "defeat-unit",
+        "unitId": "che-cu"
+      }
+    },
+    "secondary": [
+      {
+        "id": "thap",
+        "text": "Hạ 3 tháp canh bờ biển trước lượt 8",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "thap-som",
+          "value": 1
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "kiet",
+        "text": "Lý Thường Kiệt hạ ít nhất 3 địch",
+        "condition": {
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "ly-thuong-kiet"
+          ],
+          "value": 3
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không đơn vị nào gục, xong trong 10 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 10
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "binh-phu": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Chế Củ ở bến giữa vụng. Lượt 3, hoặc khi quân ta áp sát bến, ông sẽ chạy ra biển qua khe hai ô giữa hai dãy núi phía đông.",
+    "Đưa thuyền ta chặn khe cửa biển. Chế Củ về 0 HP thì bị bắt sống. Lý Thánh Tông gục là thua.",
+    "Làng chài bờ nam vụng không ưa quân Chiêm: tới đó có thuyền chài theo đánh."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "ly-thuong-kiet",
+      "ly-thanh-tong"
+    ]
+  },
+  "dialogues": {
+    "pre": "p5-ch01-pre",
+    "post": "p5-ch01-post"
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        1,
+        6
+      ],
+      "name": "Lò rèn ven đường",
+      "loot": {
+        "weapon": "giao-sat"
+      }
+    },
+    {
+      "id": "lang-chai",
+      "at": [
+        18,
+        19
+      ],
+      "name": "Làng chài bờ nam",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
+}

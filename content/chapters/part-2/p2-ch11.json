@@ -1,0 +1,604 @@
+{
+  "id": "p2-ch11",
+  "part": 2,
+  "stage": 3,
+  "number": 11,
+  "title": "Lập Lại Kỷ Cương",
+  "context": "Đinh Tiên Hoàng muốn lấy uy chế ngự thiên hạ, đặt vạc dầu ở sân, nuôi hổ báo trong cũi, ai trái phép thì bỏ vào (Toàn thư, năm 968). Các ổ giặc và quan thu thuế làm bậy trong trận là hư cấu.",
+  "seed": 2210,
+  "map": {
+    "legend": {
+      "B": "ferry",
+      "f": "forest",
+      "F": "fort",
+      "h": "hill",
+      ".": "plain",
+      "l": "reeds",
+      "r": "river",
+      "=": "road",
+      "w": "shallow-water",
+      "L": "smithy",
+      "v": "village"
+    },
+    "rows": [
+      "ffffffffffffffffffffffffffffffff",
+      ".........hh.........h.....fffh..",
+      "..FFFF.........vv.........fff.h.",
+      "..FFFF.......=.v.v........fff...",
+      "..FFF====================.......",
+      "..FFF=..................=.......",
+      ".....=.fff..............=.vv....",
+      ".....=.fff....ff........=..v....",
+      "...hh=.fff....ff.....hh......fff",
+      ".....=.......................fff",
+      ".....=.......................fff",
+      ".....===vv=================.....",
+      ".fff.....v......=.vv............",
+      ".fff............=..v..ffff..hh..",
+      ".fff..v.....h.........ffff......",
+      "................L...............",
+      "rrrrrBrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "..............fffffff...hh......",
+      "..lll.........ffff.ff...hh......",
+      "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww",
+      "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww"
+    ]
+  },
+  "areas": {
+    "o-1": {
+      "rect": [
+        14,
+        1,
+        18,
+        4
+      ]
+    },
+    "o-2": {
+      "rect": [
+        25,
+        5,
+        28,
+        8
+      ]
+    },
+    "o-3": {
+      "rect": [
+        7,
+        10,
+        10,
+        13
+      ]
+    },
+    "o-4": {
+      "rect": [
+        17,
+        11,
+        20,
+        14
+      ]
+    },
+    "xom-chai": {
+      "rect": [
+        5,
+        13,
+        6,
+        14
+      ]
+    },
+    "cau-van": {
+      "tiles": [
+        [
+          7,
+          16
+        ],
+        [
+          7,
+          17
+        ]
+      ]
+    }
+  },
+  "turnLimit": 14,
+  "startingSupply": 70,
+  "startingMorale": 55,
+  "player": [
+    {
+      "id": "dinh-bo-linh",
+      "unitId": "dinh-bo-linh",
+      "at": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "le-hoan",
+      "unitId": "le-hoan",
+      "at": [
+        4,
+        3
+      ]
+    },
+    {
+      "id": "nguyen-bac",
+      "unitId": "nguyen-bac",
+      "at": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "dinh-dien",
+      "unitId": "dinh-dien",
+      "at": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "dinh-lien",
+      "unitId": "dinh-lien",
+      "at": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "pham-hap",
+      "unitId": "pham-hap",
+      "at": [
+        5,
+        3
+      ]
+    },
+    {
+      "id": "pham-phong-at",
+      "unitId": "pham-phong-at",
+      "at": [
+        5,
+        5
+      ]
+    },
+    {
+      "id": "luu-co",
+      "unitId": "luu-co",
+      "at": [
+        2,
+        4
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "lang-giac-1",
+      "unitId": "giac-cuop-hoa-lu",
+      "at": [
+        8,
+        5
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "lang-giac-2",
+      "unitId": "giac-cuop-hoa-lu",
+      "at": [
+        20,
+        10
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "lang-giac-3",
+      "unitId": "giac-cuop-hoa-lu",
+      "at": [
+        23,
+        3
+      ],
+      "behavior": "hold"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "lo-1",
+      "trigger": {
+        "reached": "o-1"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Đám người trong làng rút vũ khí: đầu sỏ lộ mặt!"
+        },
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "dau-so-1",
+              "unitId": "dau-so",
+              "at": [
+                16,
+                3
+              ],
+              "behavior": "charge",
+              "tag": "dau-so"
+            },
+            {
+              "id": "tay-chan-1-0",
+              "unitId": "giac-cuop-hoa-lu",
+              "at": [
+                15,
+                4
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "tay-chan-1-1",
+              "unitId": "giac-cuop-hoa-lu",
+              "at": [
+                17,
+                2
+              ],
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lo-2",
+      "trigger": {
+        "reached": "o-2"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Đám người trong làng rút vũ khí: đầu sỏ lộ mặt!"
+        },
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "dau-so-2",
+              "unitId": "dau-so",
+              "at": [
+                27,
+                7
+              ],
+              "behavior": "charge",
+              "tag": "dau-so"
+            },
+            {
+              "id": "tay-chan-2-0",
+              "unitId": "giac-cuop-hoa-lu",
+              "at": [
+                26,
+                5
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "tay-chan-2-1",
+              "unitId": "giac-cuop-hoa-lu",
+              "at": [
+                28,
+                8
+              ],
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lo-3",
+      "trigger": {
+        "reached": "o-3"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Đám người trong làng rút vũ khí: đầu sỏ lộ mặt!"
+        },
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "dau-so-3",
+              "unitId": "dau-so",
+              "at": [
+                9,
+                12
+              ],
+              "behavior": "charge",
+              "tag": "dau-so"
+            },
+            {
+              "id": "tay-chan-3-0",
+              "unitId": "giac-cuop-hoa-lu",
+              "at": [
+                8,
+                10
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "tay-chan-3-1",
+              "unitId": "giac-cuop-hoa-lu",
+              "at": [
+                10,
+                13
+              ],
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lo-4",
+      "trigger": {
+        "reached": "o-4"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Đám người trong làng rút vũ khí: đầu sỏ lộ mặt!"
+        },
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "dau-so-4",
+              "unitId": "dau-so",
+              "at": [
+                19,
+                13
+              ],
+              "behavior": "charge",
+              "tag": "dau-so"
+            },
+            {
+              "id": "tay-chan-4-0",
+              "unitId": "giac-cuop-hoa-lu",
+              "at": [
+                18,
+                11
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "tay-chan-4-1",
+              "unitId": "giac-cuop-hoa-lu",
+              "at": [
+                20,
+                14
+              ],
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yen",
+      "trigger": {
+        "counter": "down:dau-so",
+        "atLeast": 4
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p2-ch11-yen"
+        }
+      ]
+    },
+    {
+      "id": "cau-van",
+      "trigger": {
+        "reached": "xom-chai"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "cau-van",
+          "terrain": "bridge"
+        },
+        {
+          "type": "scene",
+          "id": "p2-ch11-cau-van"
+        }
+      ]
+    }
+  ],
+  "vision": 3,
+  "items": [
+    {
+      "id": "hom-1",
+      "tag": "hom-thue",
+      "name": "Hòm thuế bị giấu",
+      "at": [
+        1,
+        0
+      ],
+      "loot": {
+        "money": 300
+      }
+    },
+    {
+      "id": "hom-2",
+      "tag": "hom-thue",
+      "name": "Hòm thuế bị giấu",
+      "at": [
+        29,
+        4
+      ],
+      "loot": {
+        "money": 300
+      }
+    },
+    {
+      "id": "hom-3",
+      "tag": "hom-thue",
+      "name": "Hòm thuế bị giấu",
+      "at": [
+        11,
+        7
+      ],
+      "loot": {
+        "money": 300
+      }
+    },
+    {
+      "id": "hom-4",
+      "tag": "hom-thue",
+      "name": "Hòm thuế bị giấu",
+      "at": [
+        27,
+        19
+      ],
+      "loot": {
+        "money": 500
+      }
+    },
+    {
+      "id": "ruong-hiem",
+      "tag": "ruong",
+      "name": "Rương của quan thu thuế",
+      "at": [
+        22,
+        19
+      ],
+      "loot": {
+        "promo": "binh-phu"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Dẹp cả 4 ổ giặc (hạ 4 đầu sỏ)",
+      "condition": {
+        "type": "counter-at-least",
+        "counter": "down:dau-so",
+        "value": 4
+      }
+    },
+    "secondary": [
+      {
+        "id": "thue",
+        "text": "Thu hồi cả 4 hòm thuế",
+        "condition": {
+          "type": "collect",
+          "itemTag": "hom-thue",
+          "count": 4
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "hap",
+        "text": "Phạm Hạp hạ ít nhất một đầu sỏ",
+        "condition": {
+          "type": "any",
+          "of": [
+            {
+              "type": "counter-at-least",
+              "counter": "down-by:pham-hap:dau-so-1",
+              "value": 1
+            },
+            {
+              "type": "counter-at-least",
+              "counter": "down-by:pham-hap:dau-so-2",
+              "value": 1
+            },
+            {
+              "type": "counter-at-least",
+              "counter": "down-by:pham-hap:dau-so-3",
+              "value": 1
+            },
+            {
+              "type": "counter-at-least",
+              "counter": "down-by:pham-hap:dau-so-4",
+              "value": 1
+            }
+          ]
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "nhanh",
+        "text": "Xong trong 10 lượt, không đơn vị nào gục",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "turns-at-most",
+              "value": 10
+            },
+            {
+              "type": "no-unit-lost"
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "chien-ma-lenh": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Đầu sỏ lẫn trong dân: chỉ lộ mặt khi quân ta bước vào vùng làng của chúng.",
+    "Tầm nhìn 3 ô: đi theo nhóm để không bị vây khi đầu sỏ lộ mặt.",
+    "Một hòm thuế bị đem giấu bên kia sông: xóm chài phía tây biết lối sang."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "dinh-bo-linh",
+      "le-hoan"
+    ]
+  },
+  "dialogues": {
+    "pre": "p2-ch11-pre",
+    "post": "p2-ch11-post"
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        16,
+        15
+      ],
+      "name": "Lò rèn ven sông",
+      "loot": {
+        "weapon": "giao-sat"
+      }
+    },
+    {
+      "id": "xom-chai",
+      "at": [
+        6,
+        14
+      ],
+      "name": "Xóm chài",
+      "loot": {
+        "materials": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,464 @@
+{
+  "id": "p3-ch01",
+  "part": 3,
+  "stage": 1,
+  "number": 1,
+  "title": "Biến Cố Hoa Lư (979)",
+  "context": "Vua Đinh Toàn mới sáu tuổi; Thập đạo tướng quân Lê Hoàn nhiếp chính, xưng Phó vương. Nguyễn Bặc, Đinh Điền và Phạm Hạp ngờ Hoàn bất lợi cho vua nhỏ, khởi binh chia đường thủy bộ tiến về kinh. Hoàn đem quân đón đánh (Toàn thư, năm 979).",
+  "seed": 2301,
+  "map": {
+    "legend": {
+      "x": "cliff",
+      "B": "ferry",
+      "f": "forest",
+      "F": "fort",
+      "g": "gate",
+      "h": "hill",
+      "M": "mountain",
+      ".": "plain",
+      "l": "reeds",
+      "r": "river",
+      "=": "road",
+      "w": "shallow-water",
+      "L": "smithy",
+      "v": "village"
+    },
+    "rows": [
+      "ffffffffffffxxxxxxxfffffffffffff",
+      "............x..f..x..........vv.",
+      ".fff...MM...x..f..x.....MM....v.",
+      ".fff...MM.v.x...h.x.....MM..fff.",
+      ".fff...MMvv.x.....x.....MM..fff.",
+      ".......MM...xxxxxxx.hh..........",
+      "................................",
+      ".FFFFF..==..====================",
+      ".F...F..=...=.........M.........",
+      ".F...========h..ff....M...h.....",
+      ".F...g......=...ff...===========",
+      ".F...F......=........=.....MM...",
+      ".FFFFF....MM==========.....MM...",
+      "..........MM......MM...fff.MM...",
+      "...h..L..fMM..h...MM...fff......",
+      ".........f........MM...fff...h..",
+      "llllwllBlllwlllllllwlllBllwlllll",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww",
+      "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww"
+    ]
+  },
+  "areas": {
+    "tay-do": {
+      "rect": [
+        1,
+        7,
+        5,
+        12
+      ]
+    },
+    "giua": {
+      "rect": [
+        13,
+        6,
+        22,
+        13
+      ]
+    },
+    "truong-yen": {
+      "tiles": [
+        [
+          10,
+          3
+        ]
+      ]
+    },
+    "loi-nui": {
+      "tiles": [
+        [
+          12,
+          3
+        ],
+        [
+          12,
+          2
+        ]
+      ]
+    }
+  },
+  "turnLimit": 12,
+  "startingSupply": 60,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "le-hoan",
+      "unitId": "le-hoan-p3",
+      "at": [
+        3,
+        9
+      ]
+    },
+    {
+      "id": "pham-cu-lang",
+      "unitId": "pham-cu-lang",
+      "at": [
+        4,
+        10
+      ]
+    },
+    {
+      "id": "duong-van-nga",
+      "unitId": "duong-van-nga",
+      "at": [
+        2,
+        10
+      ]
+    },
+    {
+      "id": "hong-hien",
+      "unitId": "hong-hien",
+      "at": [
+        3,
+        8
+      ]
+    },
+    {
+      "id": "td-bo-1",
+      "unitId": "quan-thap-dao-bo",
+      "at": [
+        4,
+        9
+      ]
+    },
+    {
+      "id": "td-cung-1",
+      "unitId": "quan-thap-dao-cung",
+      "at": [
+        2,
+        9
+      ]
+    },
+    {
+      "id": "td-ky-1",
+      "unitId": "quan-thap-dao-ky",
+      "at": [
+        3,
+        11
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "dinh-dien",
+      "unitId": "dinh-dien-khoi-binh",
+      "at": [
+        17,
+        8
+      ],
+      "behavior": "guard-area",
+      "guardArea": "giua",
+      "isBoss": true,
+      "onZeroHp": "retreat"
+    },
+    {
+      "id": "nguyen-bac",
+      "unitId": "nguyen-bac-khoi-binh",
+      "at": [
+        19,
+        11
+      ],
+      "behavior": "guard-area",
+      "guardArea": "giua",
+      "isBoss": true,
+      "onZeroHp": "retreat"
+    },
+    {
+      "id": "kb-1",
+      "unitId": "quan-khoi-binh",
+      "at": [
+        13,
+        7
+      ],
+      "behavior": "charge",
+      "tag": "dcv"
+    },
+    {
+      "id": "kb-2",
+      "unitId": "quan-khoi-binh",
+      "at": [
+        14,
+        11
+      ],
+      "behavior": "charge",
+      "tag": "dcv"
+    },
+    {
+      "id": "kb-cung",
+      "unitId": "cung-khoi-binh",
+      "at": [
+        18,
+        6
+      ],
+      "behavior": "in-range",
+      "tag": "dcv"
+    },
+    {
+      "id": "kb-3",
+      "unitId": "quan-khoi-binh",
+      "at": [
+        21,
+        9
+      ],
+      "behavior": "charge",
+      "tag": "dcv"
+    },
+    {
+      "id": "kb-6",
+      "unitId": "cung-khoi-binh",
+      "at": [
+        24,
+        10
+      ],
+      "behavior": "in-range",
+      "tag": "dcv"
+    },
+    {
+      "id": "kb-7",
+      "unitId": "quan-khoi-binh",
+      "at": [
+        27,
+        6
+      ],
+      "behavior": "in-range",
+      "tag": "dcv"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 3,
+      "units": [
+        {
+          "id": "kb-4",
+          "unitId": "quan-khoi-binh",
+          "at": [
+            31,
+            7
+          ],
+          "behavior": "charge",
+          "tag": "dcv"
+        },
+        {
+          "id": "kb-5",
+          "unitId": "cung-khoi-binh",
+          "at": [
+            31,
+            10
+          ],
+          "behavior": "charge",
+          "tag": "dcv"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "qua-tay",
+      "trigger": {
+        "counter": "down:dcv",
+        "atLeast": 5
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Quân hai bên đều là người Đại Cồ Việt. Giết thêm nữa thì lòng người không theo."
+        }
+      ]
+    },
+    {
+      "id": "truong-yen",
+      "trigger": {
+        "reached": "truong-yen"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "loi-nui",
+          "terrain": "plain"
+        },
+        {
+          "type": "scene",
+          "id": "p3-ch01-truong-yen"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong thung đá",
+      "at": [
+        14,
+        1
+      ],
+      "loot": {
+        "promo": "binh-phu"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương bỏ lại",
+      "at": [
+        30,
+        1
+      ],
+      "supply": 6,
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương trên bãi lau",
+      "at": [
+        30,
+        16
+      ],
+      "loot": {
+        "weapon": "giao-ky"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Đẩy lui Nguyễn Bặc và Đinh Điền, hạ không quá 4 lính Đại Cồ Việt",
+      "condition": {
+        "type": "all",
+        "of": [
+          {
+            "type": "defeat-unit",
+            "unitId": "dinh-dien"
+          },
+          {
+            "type": "defeat-unit",
+            "unitId": "nguyen-bac"
+          },
+          {
+            "type": "counter-at-most",
+            "counter": "down:dcv",
+            "value": 4
+          }
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "cu-lang",
+        "text": "Phạm Cự Lạng tự tay đẩy lui một trong hai tướng cũ",
+        "condition": {
+          "type": "any",
+          "of": [
+            {
+              "type": "counter-at-least",
+              "counter": "down-by:pham-cu-lang:dinh-dien",
+              "value": 1
+            },
+            {
+              "type": "counter-at-least",
+              "counter": "down-by:pham-cu-lang:nguyen-bac",
+              "value": 1
+            }
+          ]
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "an-dan",
+        "text": "Dương Vân Nga hồi tổng cộng từ 10 HP",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "healed",
+          "value": 10
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "nhe-tay",
+        "text": "Hạ không quá 1 lính, xong trong 9 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "counter-at-most",
+              "counter": "down:dcv",
+              "value": 1
+            },
+            {
+              "type": "turns-at-most",
+              "value": 9
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "binh-phu": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Nguyễn Bặc và Đinh Điền về 0 HP thì rút ra bờ sông, không chết ở trận này.",
+    "Đánh hai tướng, tránh giết lính: quá 4 người thì không thắng được nữa.",
+    "Thắng chương này mở thăng cấp Nhiếp Chính Phó Vương cho Lê Hoàn.",
+    "Xóm nhỏ phía bắc thành có người biết lối vào thung đá sau núi."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "le-hoan",
+      "duong-van-nga"
+    ]
+  },
+  "dialogues": {
+    "pre": "p3-ch01-pre",
+    "post": "p3-ch01-post"
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        6,
+        14
+      ],
+      "name": "Lò rèn ngoài thành",
+      "loot": {
+        "weapon": "giao-sat"
+      }
+    },
+    {
+      "id": "truong-yen",
+      "at": [
+        10,
+        3
+      ],
+      "name": "Xóm Trường Yên",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
+}

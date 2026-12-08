@@ -1,0 +1,486 @@
+{
+  "id": "p6-ch04",
+  "part": 6,
+  "stage": 1,
+  "number": 4,
+  "title": "Phản Công Đông Bộ Đầu (1258)",
+  "context": "Ngày 24 tháng 12 năm Đinh Tỵ (đầu năm 1258), vua Thái Tông và Thái tử ngự lâu thuyền tiến đến Đông Bộ Đầu, đánh tan quân Mông Cổ; quân Mông Cổ rút về, đến trại Quy Hóa bị Hà Bổng đón đánh (Toàn thư). Trận đêm, quân địch thiếu lương và Trần Quốc Tuấn đánh mặt bộ là chi tiết của game.",
+  "seed": 6104,
+  "map": {
+    "legend": {
+      "f": "forest",
+      "F": "fort",
+      "h": "hill",
+      ".": "plain",
+      "r": "river",
+      "=": "road",
+      "w": "shallow-water",
+      "v": "village"
+    },
+    "rows": [
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww",
+      "...www..=..............=..www...",
+      "........=...FFFFFFF....=....vv..",
+      ".fff....=...F..F..F....=........",
+      ".fff....=F..F.....F...F=...fff..",
+      ".fff....=...FFFFFFF....=...fff..",
+      "........=..............=...fff..",
+      ".....hh.================........",
+      "...vv..........=..........hh....",
+      "..........h....=....h...........",
+      ".....fff.......=........fff.....",
+      ".....fff...ff..=..ff....fff.....",
+      ".....fff...ff..=..ff....fff.....",
+      "...........ff..=..ff............",
+      "fff............=.............fff",
+      "fff...........v=v............fff",
+      "fff............=.............fff"
+    ]
+  },
+  "areas": {
+    "lang-nam": {
+      "tiles": [
+        [
+          3,
+          13
+        ]
+      ]
+    }
+  },
+  "turnLimit": 12,
+  "startingSupply": 60,
+  "startingMorale": 65,
+  "player": [
+    {
+      "id": "lau-thuyen-ngu",
+      "unitId": "lau-thuyen-ngu",
+      "at": [
+        15,
+        3
+      ]
+    },
+    {
+      "id": "tran-hung-dao",
+      "unitId": "tran-hung-dao",
+      "at": [
+        15,
+        19
+      ]
+    },
+    {
+      "id": "thuy-1",
+      "unitId": "thuy-quan-tran",
+      "at": [
+        12,
+        3
+      ]
+    },
+    {
+      "id": "thuy-2",
+      "unitId": "thuy-quan-tran",
+      "at": [
+        18,
+        3
+      ]
+    },
+    {
+      "id": "tien-1",
+      "unitId": "thuyen-cung-tran",
+      "at": [
+        15,
+        2
+      ]
+    },
+    {
+      "id": "cq-1",
+      "unitId": "cam-quan-tran",
+      "at": [
+        14,
+        19
+      ]
+    },
+    {
+      "id": "cq-2",
+      "unitId": "cam-quan-tran",
+      "at": [
+        16,
+        19
+      ]
+    },
+    {
+      "id": "ky-1",
+      "unitId": "ky-binh-tran",
+      "at": [
+        13,
+        18
+      ]
+    },
+    {
+      "id": "cung-1",
+      "unitId": "cung-thu-tran",
+      "at": [
+        17,
+        18
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "chu-tuong",
+      "unitId": "chu-tuong-mong",
+      "at": [
+        15,
+        9
+      ],
+      "behavior": "hold",
+      "isBoss": true
+    },
+    {
+      "id": "tien-phong",
+      "unitId": "tuong-tien-phong-mong",
+      "at": [
+        15,
+        13
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "trai-1",
+      "unitId": "trai-mong",
+      "at": [
+        9,
+        9
+      ],
+      "tag": "trai"
+    },
+    {
+      "id": "trai-2",
+      "unitId": "trai-mong",
+      "at": [
+        22,
+        9
+      ],
+      "tag": "trai"
+    },
+    {
+      "id": "trai-3",
+      "unitId": "trai-mong",
+      "at": [
+        15,
+        8
+      ],
+      "tag": "trai"
+    },
+    {
+      "id": "bb-1",
+      "unitId": "bo-binh-mong",
+      "at": [
+        10,
+        8
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "bb-2",
+      "unitId": "bo-binh-mong",
+      "at": [
+        20,
+        8
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "bb-3",
+      "unitId": "bo-binh-mong",
+      "at": [
+        13,
+        8
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "bb-4",
+      "unitId": "bo-binh-mong",
+      "at": [
+        17,
+        8
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "kb-1",
+      "unitId": "ky-binh-mong",
+      "at": [
+        6,
+        9
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "kb-2",
+      "unitId": "ky-binh-mong",
+      "at": [
+        25,
+        9
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "xa-1",
+      "unitId": "ky-xa-mong",
+      "at": [
+        9,
+        13
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "xa-2",
+      "unitId": "ky-xa-mong",
+      "at": [
+        21,
+        13
+      ],
+      "behavior": "hold"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 4,
+      "units": [
+        {
+          "id": "kb-3",
+          "unitId": "ky-binh-mong",
+          "at": [
+            0,
+            9
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "kb-4",
+          "unitId": "ky-binh-mong",
+          "at": [
+            31,
+            9
+          ],
+          "behavior": "charge"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "doi",
+      "trigger": {
+        "turn": 1,
+        "phase": "player"
+      },
+      "effects": [
+        {
+          "type": "morale",
+          "faction": "enemy",
+          "value": -30
+        },
+        {
+          "type": "notice",
+          "text": "Quân Mông Cổ thiếu lương nhiều ngày, Sĩ khí sụt hẳn."
+        }
+      ]
+    },
+    {
+      "id": "tien-phong-som",
+      "trigger": {
+        "defeated": "tien-phong"
+      },
+      "if": {
+        "type": "not",
+        "of": {
+          "type": "turn-reached",
+          "value": 4
+        }
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "tien-phong-som",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "thang",
+      "trigger": {
+        "defeated": "chu-tuong"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p6-ch04-thang"
+        }
+      ]
+    },
+    {
+      "id": "lang-nam",
+      "trigger": {
+        "reached": "lang-nam"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p6-ch04-lang-nam"
+        },
+        {
+          "type": "reveal",
+          "units": [
+            "chu-tuong",
+            "tien-phong",
+            "bb-1",
+            "bb-2",
+            "bb-3",
+            "bb-4",
+            "kb-1",
+            "kb-2",
+            "xa-1",
+            "xa-2"
+          ]
+        }
+      ]
+    }
+  ],
+  "vision": 4,
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong lều chủ tướng",
+      "at": [
+        17,
+        9
+      ],
+      "loot": {
+        "promo": "chien-ma-lenh"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trong rừng",
+      "at": [
+        30,
+        20
+      ],
+      "loot": {
+        "weapon": "giao-ky"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Hạ chủ tướng doanh trại Đông Bộ Đầu",
+      "condition": {
+        "type": "defeat-unit",
+        "unitId": "chu-tuong"
+      }
+    },
+    "secondary": [
+      {
+        "id": "tien-phong",
+        "text": "Hạ tướng tiên phong trong 3 lượt đầu",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "tien-phong-som",
+          "value": 1
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "trai",
+        "text": "Phá cả 3 lều trại Mông Cổ",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "down:trai",
+          "value": 3
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không ai gục, xong trong 8 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 8
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "binh-phu": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Đêm: chỉ thấy địch trong 4 ô. Quân Mông Cổ đói, Sĩ khí thấp ngay từ đầu.",
+    "Lâu thuyền của vua và Thái tử áp bờ từ phía bắc, cánh bộ của Trần Hưng Đạo đánh lên từ phía nam. Lâu thuyền gục là thua.",
+    "Dân làng phía tây biết chỗ quân giặc đóng: ghé làng thì thấy hết địch trong đêm."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "lau-thuyen-ngu",
+      "tran-hung-dao"
+    ]
+  },
+  "dialogues": {
+    "pre": "p6-ch04-pre",
+    "post": "p6-ch04-post"
+  },
+  "finds": [
+    {
+      "id": "lang-nam",
+      "at": [
+        3,
+        13
+      ],
+      "name": "Làng Đông Bộ Đầu",
+      "loot": {
+        "item": "luong-kho"
+      }
+    },
+    {
+      "id": "xom-bac",
+      "at": [
+        29,
+        7
+      ],
+      "name": "Xóm ven sông",
+      "loot": {
+        "materials": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,558 @@
+{
+  "id": "p10-ch12",
+  "part": 10,
+  "stage": 3,
+  "number": 12,
+  "title": "Đại Phá Quân Thanh – Thăng Long Giải Phóng (1789)",
+  "context": "Quân Thanh từ Ngọc Hồi chạy về, thấy toán nghi binh mở cờ gióng trống trên đê Yên Duyên càng hoảng, tìm lối Vịnh Kiều mà trốn; lại gặp quân voi của Đô đốc Bảo từ Đại Áng tới, phải chạy xuống đầm Mực làng Quỳnh Đô. Tôn Sĩ Nghị ngựa không kịp đóng yên, chạy trước qua cầu phao; cầu đứt, quân Thanh rơi xuống sông rất nhiều. Giữa trưa mồng 5 vua Quang Trung vào Thăng Long; có sách chép chiến bào đỏ của vua nhuộm đen khói súng (Hoàng Lê nhất thống chí, hồi 14). Quân Thanh không có đợt phản công cuối như GDD; mục tiêu là vào thành trước giữa trưa.",
+  "seed": 10112,
+  "map": {
+    "legend": {
+      "b": "bridge",
+      "W": "citadel-wall",
+      "d": "dike",
+      "f": "forest",
+      "g": "gate",
+      "h": "hill",
+      "P": "palace",
+      ".": "plain",
+      "r": "river",
+      "=": "road",
+      "L": "smithy",
+      "s": "swamp",
+      "v": "village"
+    },
+    "rows": [
+      "vvvvvvvvvPPPPPPPPPvvvvvvvvv......rrrffff",
+      "vvvvvvvvvPPPPPPPPPvvvvvvvvv......rrrffff",
+      "WWWWWWWWWWWWWgWWWWWWWWWWWWW......rrr....",
+      ".............====================rrr....",
+      "ff...........=...................bbb....",
+      "ff........h..=..........d........rrr....",
+      ".............=....ff....d......v.rrr....",
+      ".............=....ff....d........rrr....",
+      ".............=..........d...ff...rrr....",
+      "...ssssss....=..........d...ff...rrr....",
+      "..ssssssss...=.......h..d........rrrff..",
+      "..ssssssss...=..........d........rrrff..",
+      ".ssssssssss..=..........d........rrrff..",
+      "..ssssssss...=..........d......h.rrr....",
+      "..ssssssss...===========d........rrr....",
+      "...ssssss....=..........d........rrr....",
+      ".............=..........d........rrr....",
+      ".............=..........d...fff..rrr....",
+      ".............=..ff......d...fff..rrr....",
+      "......h......=..ff......d........rrr....",
+      "..fff........=..........d........rrr.fff",
+      "..fff........=..........d........rrr.fff",
+      ".............=....L.....d..vv....rrr.fff",
+      ".............=..........d........rrr.fff",
+      "........ff...=......fff.d..h.....rrr....",
+      "...v....ff...=......fff.d........rrr....",
+      "ff...........=..........d........rrr....",
+      "ff...........=..........d........rrr...."
+    ]
+  },
+  "areas": {
+    "thang-long": {
+      "rect": [
+        13,
+        2,
+        13,
+        2
+      ]
+    },
+    "cau": {
+      "rect": [
+        33,
+        4,
+        35,
+        4
+      ]
+    },
+    "bac": {
+      "rect": [
+        37,
+        0,
+        39,
+        27
+      ]
+    },
+    "dam-muc": {
+      "rect": [
+        1,
+        8,
+        10,
+        16
+      ]
+    },
+    "lang-de": {
+      "tiles": [
+        [
+          27,
+          22
+        ],
+        [
+          28,
+          22
+        ]
+      ]
+    }
+  },
+  "turnLimit": 10,
+  "startingSupply": 60,
+  "startingMorale": 70,
+  "player": [
+    {
+      "id": "nguyen-hue",
+      "unitId": "nguyen-hue",
+      "at": [
+        13,
+        26
+      ],
+      "moveType": "heavy"
+    },
+    {
+      "id": "ngo-van-so",
+      "unitId": "ngo-van-so",
+      "at": [
+        12,
+        26
+      ]
+    },
+    {
+      "id": "phan-van-lan",
+      "unitId": "phan-van-lan",
+      "at": [
+        14,
+        25
+      ]
+    },
+    {
+      "id": "do-doc-long",
+      "unitId": "do-doc-long",
+      "at": [
+        1,
+        6
+      ]
+    },
+    {
+      "id": "do-doc-bao",
+      "unitId": "do-doc-bao",
+      "at": [
+        4,
+        24
+      ]
+    },
+    {
+      "id": "voi-1",
+      "unitId": "voi-tay-son",
+      "at": [
+        3,
+        23
+      ],
+      "auto": true
+    },
+    {
+      "id": "voi-2",
+      "unitId": "voi-tay-son",
+      "at": [
+        5,
+        25
+      ],
+      "auto": true
+    },
+    {
+      "id": "nb-1",
+      "unitId": "bo-binh-tay-son",
+      "at": [
+        26,
+        25
+      ]
+    },
+    {
+      "id": "nb-2",
+      "unitId": "bo-binh-tay-son",
+      "at": [
+        26,
+        24
+      ]
+    },
+    {
+      "id": "hh-1",
+      "unitId": "hoa-ho-tay-son",
+      "at": [
+        14,
+        26
+      ]
+    },
+    {
+      "id": "sung-1",
+      "unitId": "sung-tay-son",
+      "at": [
+        11,
+        26
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "ton-si-nghi",
+      "unitId": "ton-si-nghi",
+      "at": [
+        29,
+        3
+      ],
+      "behavior": "flee",
+      "goalArea": "bac",
+      "onZeroHp": "retreat",
+      "tag": "nghi"
+    },
+    {
+      "id": "tl-1",
+      "unitId": "linh-thanh",
+      "at": [
+        12,
+        3
+      ],
+      "behavior": "hold",
+      "tag": "thanh"
+    },
+    {
+      "id": "tl-2",
+      "unitId": "sung-thanh",
+      "at": [
+        14,
+        3
+      ],
+      "behavior": "hold",
+      "tag": "thanh"
+    },
+    {
+      "id": "tl-3",
+      "unitId": "linh-thanh",
+      "at": [
+        13,
+        4
+      ],
+      "behavior": "hold",
+      "tag": "thanh"
+    },
+    {
+      "id": "ky-1",
+      "unitId": "ky-thanh",
+      "at": [
+        19,
+        5
+      ],
+      "behavior": "charge",
+      "tag": "thanh"
+    },
+    {
+      "id": "ky-2",
+      "unitId": "ky-thanh",
+      "at": [
+        6,
+        5
+      ],
+      "behavior": "charge",
+      "tag": "thanh"
+    },
+    {
+      "id": "lb-1",
+      "unitId": "linh-thanh",
+      "at": [
+        27,
+        7
+      ],
+      "behavior": "charge",
+      "tag": "thanh"
+    },
+    {
+      "id": "ch-1",
+      "unitId": "linh-thanh",
+      "at": [
+        6,
+        13
+      ],
+      "behavior": "flee",
+      "goalArea": "bac",
+      "tag": "thanh"
+    },
+    {
+      "id": "ch-2",
+      "unitId": "linh-thanh",
+      "at": [
+        9,
+        11
+      ],
+      "behavior": "flee",
+      "goalArea": "bac",
+      "tag": "thanh"
+    },
+    {
+      "id": "ch-3",
+      "unitId": "linh-thanh",
+      "at": [
+        15,
+        12
+      ],
+      "behavior": "flee",
+      "goalArea": "bac",
+      "tag": "thanh"
+    },
+    {
+      "id": "ch-4",
+      "unitId": "linh-thanh",
+      "at": [
+        8,
+        15
+      ],
+      "behavior": "flee",
+      "goalArea": "bac",
+      "tag": "thanh"
+    },
+    {
+      "id": "ch-5",
+      "unitId": "linh-thanh",
+      "at": [
+        18,
+        15
+      ],
+      "behavior": "flee",
+      "goalArea": "bac",
+      "tag": "thanh"
+    },
+    {
+      "id": "ch-6",
+      "unitId": "linh-thanh",
+      "at": [
+        14,
+        9
+      ],
+      "behavior": "flee",
+      "goalArea": "bac",
+      "tag": "thanh"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "nghi-binh",
+      "trigger": {
+        "turn": 1,
+        "phase": "player"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p10-ch12-nghi-binh"
+        }
+      ]
+    },
+    {
+      "id": "cau-dut",
+      "trigger": {
+        "defeated": "ton-si-nghi"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p10-ch12-cau"
+        },
+        {
+          "type": "set-tiles",
+          "area": "cau",
+          "terrain": "river"
+        }
+      ]
+    },
+    {
+      "id": "dam",
+      "trigger": {
+        "reached": "dam-muc",
+        "unitId": "do-doc-bao"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Quân voi từ Đại Áng dồn quân Thanh xuống đầm Mực."
+        },
+        {
+          "type": "damage",
+          "area": "dam-muc",
+          "value": 5,
+          "faction": "enemy"
+        }
+      ]
+    },
+    {
+      "id": "lang-de",
+      "trigger": {
+        "reached": "lang-de"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p10-ch12-lang-de"
+        },
+        {
+          "type": "supply",
+          "value": 8
+        },
+        {
+          "type": "morale",
+          "faction": "player",
+          "value": 5
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương làng sau đê",
+      "at": [
+        28,
+        22
+      ],
+      "loot": {
+        "promo": "thien-menh-an"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trong rừng",
+      "at": [
+        0,
+        4
+      ],
+      "loot": {
+        "weapon": "dai-dao"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương bến cầu phao",
+      "at": [
+        31,
+        6
+      ],
+      "loot": {
+        "item": "ruou-khao-quan"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Đưa vua Quang Trung vào thành Thăng Long",
+      "condition": {
+        "type": "reach-tile",
+        "unitId": "nguyen-hue",
+        "area": "thang-long"
+      }
+    },
+    "secondary": [
+      {
+        "id": "thanh",
+        "text": "Hạ ít nhất 6 toán quân Thanh đang tháo chạy",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "down:thanh",
+          "value": 6
+        },
+        "reward": {
+          "materials": 3
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "bao",
+        "text": "Đô đốc Bảo hạ ít nhất 2 địch",
+        "condition": {
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "do-doc-bao"
+          ],
+          "value": 2
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không ai gục, xong trong 8 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 8
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "thien-menh-an": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Vào cổng thành Thăng Long (mép bắc) trước giữa trưa: 10 lượt. Quân Thanh đang chạy về cầu phao phía đông bắc.",
+    "Tôn Sĩ Nghị chạy qua cầu thì cầu đứt. Đô đốc Bảo dẫn voi tới đầm Mực thì quân Thanh trong đầm bị dồn. Nguyễn Huệ hoặc Đô đốc Long gục là thua.",
+    "Làng sau đê phía đông nam ra đón quân: tới đó được thêm lương và Sĩ khí."
+  ],
+  "rewards": {
+    "materials": 5
+  },
+  "deployment": {
+    "forced": [
+      "nguyen-hue",
+      "ngo-van-so",
+      "phan-van-lan",
+      "do-doc-long"
+    ]
+  },
+  "dialogues": {
+    "pre": "p10-ch12-pre",
+    "post": "p10-ch12-post"
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        18,
+        22
+      ],
+      "name": "Lò rèn ven đường",
+      "loot": {
+        "weapon": "giao-ky"
+      }
+    },
+    {
+      "id": "lang-n",
+      "at": [
+        3,
+        25
+      ],
+      "name": "Làng phía tây nam",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
+}

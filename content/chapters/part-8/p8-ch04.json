@@ -1,0 +1,532 @@
+{
+  "id": "p8-ch04",
+  "part": 8,
+  "stage": 1,
+  "number": 4,
+  "title": "Lê Lai Cứu Chúa (1419)",
+  "context": "Năm 1418 nghĩa quân nhiều lần bị vây, Lê Lợi cùng các tướng nương náu trên núi Chí Linh, hết lương (Toàn thư). Chuyện Lê Lai mặc áo vua, cưỡi voi xông vào quân Minh nhận là Lê Lợi để chúa thoát vây là **truyền thuyết** do các sách đời sau chép; Toàn thư không chép chuyện này. Năm 1419 theo GDD.",
+  "seed": 8103,
+  "map": {
+    "legend": {
+      "c": "cave",
+      "f": "forest",
+      "h": "hill",
+      "M": "mountain",
+      ".": "plain",
+      "L": "smithy",
+      "v": "village"
+    },
+    "rows": [
+      "ffff..........hhhh..........ffff",
+      "ffff..........hhhh..........ffff",
+      "ffff..........hhhh..........ffff",
+      "...........hhhhhhhhhhh..........",
+      "..........hhhhhhhhhhhhh.........",
+      "........hhhhhMMhhMMMhhhhh.......",
+      ".......hhhhhMMMhhMMMMhhhhh......",
+      ".......hhhhMMM....MMMMhhhh......",
+      "..fff..hhhMMMM....MMMMMhhh.fff..",
+      "..fff.hhhhMMMM....MMMMMhhh.fff..",
+      "..fff..hhhMMMM....MMMMMhhh.fff..",
+      "..fff..hhhhMMMMhhMMMMMhhhh.fff..",
+      "..fff..hhhhhMMMhhMMMMhhhhh.fff..",
+      "........hhhhhMMhhMMMhhhhh.......",
+      "..........hhhhhhhhhhhhh.........",
+      ".L.........hhhhhhhhhhh..........",
+      ".............................vv.",
+      "...c.....ffff......ffff.........",
+      "ffffff...ffff......ffff.ffffffff",
+      "ffffff...ffff......ffff.ffffffff",
+      "ffffff..................ffffffff",
+      "ffffff..................ffffffff"
+    ]
+  },
+  "areas": {
+    "thoat": {
+      "rect": [
+        13,
+        20,
+        18,
+        21
+      ]
+    },
+    "deo": {
+      "rect": [
+        14,
+        0,
+        17,
+        3
+      ]
+    },
+    "hang-an": {
+      "tiles": [
+        [
+          3,
+          17
+        ]
+      ]
+    }
+  },
+  "turnLimit": 10,
+  "startingSupply": 40,
+  "startingMorale": 55,
+  "player": [
+    {
+      "id": "le-loi",
+      "unitId": "le-loi",
+      "at": [
+        15,
+        8
+      ]
+    },
+    {
+      "id": "le-lai",
+      "unitId": "le-lai",
+      "at": [
+        16,
+        7
+      ]
+    },
+    {
+      "id": "dinh-le",
+      "unitId": "dinh-le",
+      "at": [
+        14,
+        8
+      ]
+    },
+    {
+      "id": "nguyen-xi",
+      "unitId": "nguyen-xi",
+      "at": [
+        17,
+        9
+      ]
+    },
+    {
+      "id": "nq-1",
+      "unitId": "nghia-quan-lam-son",
+      "at": [
+        15,
+        9
+      ]
+    },
+    {
+      "id": "nq-2",
+      "unitId": "nghia-quan-lam-son",
+      "at": [
+        16,
+        4
+      ]
+    },
+    {
+      "id": "cung-1",
+      "unitId": "cung-thu-lam-son",
+      "at": [
+        16,
+        9
+      ]
+    },
+    {
+      "id": "nq-3",
+      "unitId": "nghia-quan-lam-son",
+      "at": [
+        15,
+        5
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "lm-1",
+      "unitId": "linh-minh",
+      "at": [
+        8,
+        1
+      ],
+      "behavior": "charge",
+      "tag": "minh"
+    },
+    {
+      "id": "lm-2",
+      "unitId": "linh-minh",
+      "at": [
+        23,
+        1
+      ],
+      "behavior": "charge",
+      "tag": "minh"
+    },
+    {
+      "id": "no-1",
+      "unitId": "no-minh",
+      "at": [
+        11,
+        0
+      ],
+      "behavior": "in-range",
+      "tag": "minh"
+    },
+    {
+      "id": "no-2",
+      "unitId": "no-minh",
+      "at": [
+        20,
+        0
+      ],
+      "behavior": "in-range",
+      "tag": "minh"
+    },
+    {
+      "id": "lm-3",
+      "unitId": "linh-minh",
+      "at": [
+        1,
+        7
+      ],
+      "behavior": "charge",
+      "tag": "minh"
+    },
+    {
+      "id": "lm-4",
+      "unitId": "linh-minh",
+      "at": [
+        30,
+        7
+      ],
+      "behavior": "charge",
+      "tag": "minh"
+    },
+    {
+      "id": "tuong",
+      "unitId": "tuong-minh",
+      "at": [
+        16,
+        0
+      ],
+      "behavior": "charge",
+      "tag": "minh"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 2,
+      "units": [
+        {
+          "id": "lm-5",
+          "unitId": "linh-minh",
+          "at": [
+            0,
+            4
+          ],
+          "behavior": "charge",
+          "tag": "minh"
+        },
+        {
+          "id": "lm-6",
+          "unitId": "linh-minh",
+          "at": [
+            31,
+            4
+          ],
+          "behavior": "charge",
+          "tag": "minh"
+        },
+        {
+          "id": "ky-1",
+          "unitId": "ky-minh",
+          "at": [
+            5,
+            0
+          ],
+          "behavior": "charge",
+          "tag": "minh"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "units": [
+        {
+          "id": "lm-7",
+          "unitId": "linh-minh",
+          "at": [
+            9,
+            0
+          ],
+          "behavior": "charge",
+          "tag": "minh"
+        },
+        {
+          "id": "lm-8",
+          "unitId": "linh-minh",
+          "at": [
+            22,
+            0
+          ],
+          "behavior": "charge",
+          "tag": "minh"
+        },
+        {
+          "id": "no-3",
+          "unitId": "no-minh",
+          "at": [
+            18,
+            0
+          ],
+          "behavior": "in-range",
+          "tag": "minh"
+        },
+        {
+          "id": "ky-2",
+          "unitId": "ky-minh",
+          "at": [
+            31,
+            0
+          ],
+          "behavior": "charge",
+          "tag": "minh"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "units": [
+        {
+          "id": "lm-9",
+          "unitId": "linh-minh",
+          "at": [
+            0,
+            13
+          ],
+          "behavior": "charge",
+          "tag": "minh"
+        },
+        {
+          "id": "lm-10",
+          "unitId": "linh-minh",
+          "at": [
+            31,
+            13
+          ],
+          "behavior": "charge",
+          "tag": "minh"
+        },
+        {
+          "id": "ky-3",
+          "unitId": "ky-minh",
+          "at": [
+            15,
+            0
+          ],
+          "behavior": "charge",
+          "tag": "minh"
+        },
+        {
+          "id": "no-4",
+          "unitId": "no-minh",
+          "at": [
+            12,
+            0
+          ],
+          "behavior": "in-range",
+          "tag": "minh"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "ao",
+      "trigger": {
+        "turn": 2,
+        "phase": "player"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p8-ch04-ao-vua"
+        }
+      ]
+    },
+    {
+      "id": "thoat",
+      "trigger": {
+        "reached": "thoat",
+        "unitId": "le-loi"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Lê Lợi đã xuống chân núi. Lê Lai còn phải giữ đèo cho tới hết lượt 8."
+        }
+      ]
+    },
+    {
+      "id": "hang-an",
+      "trigger": {
+        "reached": "hang-an"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p8-ch04-hang-an"
+        },
+        {
+          "type": "supply",
+          "value": 8
+        },
+        {
+          "type": "morale",
+          "faction": "player",
+          "value": 5
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong hang",
+      "at": [
+        3,
+        17
+      ],
+      "loot": {
+        "promo": "an-trien"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương ở bản đông",
+      "at": [
+        30,
+        16
+      ],
+      "loot": {
+        "weapon": "giao-ky"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương trên núi",
+      "at": [
+        16,
+        12
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Đưa Lê Lợi xuống chân núi phía nam và cầm cự hết lượt 8",
+      "condition": {
+        "type": "all",
+        "of": [
+          {
+            "type": "reach-tile",
+            "unitId": "le-loi",
+            "area": "thoat"
+          },
+          {
+            "type": "turn-reached",
+            "value": 9
+          }
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "muoi-hai",
+        "text": "Hạ ít nhất 12 đơn vị địch",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "down:minh",
+          "value": 12
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "lai",
+        "text": "Lê Lai đứng trong đèo phía bắc khi hết lượt ít nhất 3 lượt",
+        "condition": {
+          "type": "unit-action",
+          "unitId": "le-lai",
+          "action": "stand-on",
+          "area": "deo",
+          "turns": 3
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không đơn vị nào gục",
+        "condition": {
+          "type": "no-unit-lost"
+        },
+        "reward": {
+          "items": {
+            "an-trien": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Quân Minh vây núi từ ba phía, càng về sau càng đông. Đưa Lê Lợi xuống chân núi phía nam rồi giữ cho tới hết lượt 8.",
+    "Lê Lai đứng kề ai thì người ấy không bị địch nhắm tới. Lê Lợi hoặc Đinh Lễ gục là thua.",
+    "Hang đá góc tây nam là chỗ nghĩa quân giấu lương: tới đó được thêm lương và Sĩ khí."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "le-loi",
+      "le-lai",
+      "dinh-le"
+    ]
+  },
+  "dialogues": {
+    "pre": "p8-ch04-pre",
+    "post": "p8-ch04-post"
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        1,
+        15
+      ],
+      "name": "Lò rèn chân núi",
+      "loot": {
+        "weapon": "kiem-sat"
+      }
+    },
+    {
+      "id": "ban-dong",
+      "at": [
+        29,
+        16
+      ],
+      "name": "Bản phía đông",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
+}

@@ -1,0 +1,484 @@
+{
+  "id": "p9-ch09",
+  "part": 9,
+  "stage": 3,
+  "number": 9,
+  "title": "Khúc Ca Cuối Lộc Khê Hầu (1634)",
+  "context": "Tháng 10 năm 1634 Đào Duy Từ bệnh nặng, chúa Sãi thân tới thăm; ông khóc nói gặp được chúa thánh minh mà chưa báo đáp được chút nào, rồi mất, thọ 63 tuổi. Ông giúp việc nước 8 năm, binh thư Hổ trướng khu cơ của ông còn lưu truyền (Đại Nam thực lục, Tiền biên). Trận giữ phòng tuyến mùa mưa trong chương này là **hư cấu**: sử không chép trận nào năm 1634.",
+  "seed": 9108,
+  "map": {
+    "legend": {
+      "f": "forest",
+      "F": "fort",
+      "h": "hill",
+      ".": "plain",
+      "R": "rampart",
+      "L": "smithy",
+      "v": "village"
+    },
+    "rows": [
+      "hhh............ff............hhh",
+      "hhh....ff....................hhh",
+      "h......ff..............ff......h",
+      ".......................ff.......",
+      "................................",
+      "....ff............ff........v...",
+      "....ff..........................",
+      "................................",
+      "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+      "................................",
+      "................................",
+      "........ff............ff........",
+      "........ff.....FF.....ff........",
+      "...............FF...............",
+      "................................",
+      "................................",
+      "................................",
+      ".....vv..................vv.....",
+      "............ff..................",
+      "fff.........ff...............fff",
+      "fff...............L..........fff",
+      "fff..........................fff"
+    ]
+  },
+  "areas": {
+    "truong": {
+      "rect": [
+        15,
+        12,
+        16,
+        13
+      ]
+    },
+    "lang-y": {
+      "tiles": [
+        [
+          5,
+          17
+        ],
+        [
+          6,
+          17
+        ]
+      ]
+    }
+  },
+  "turnLimit": 10,
+  "startingSupply": 55,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "dao-duy-tu",
+      "unitId": "dao-duy-tu",
+      "at": [
+        15,
+        12
+      ]
+    },
+    {
+      "id": "nguyen-huu-dat",
+      "unitId": "nguyen-huu-dat",
+      "at": [
+        12,
+        9
+      ]
+    },
+    {
+      "id": "nguyen-huu-tien",
+      "unitId": "nguyen-huu-tien",
+      "at": [
+        18,
+        10
+      ]
+    },
+    {
+      "id": "phao-1",
+      "unitId": "phao-thu-dang-trong",
+      "at": [
+        8,
+        9
+      ]
+    },
+    {
+      "id": "phao-2",
+      "unitId": "phao-thu-dang-trong",
+      "at": [
+        23,
+        9
+      ]
+    },
+    {
+      "id": "hm-1",
+      "unitId": "hoa-mai-dang-trong",
+      "at": [
+        14,
+        9
+      ]
+    },
+    {
+      "id": "hm-2",
+      "unitId": "hoa-mai-dang-trong",
+      "at": [
+        17,
+        9
+      ]
+    },
+    {
+      "id": "bb-1",
+      "unitId": "bo-binh-dang-trong",
+      "at": [
+        5,
+        9
+      ]
+    },
+    {
+      "id": "bb-2",
+      "unitId": "bo-binh-dang-trong",
+      "at": [
+        26,
+        9
+      ]
+    },
+    {
+      "id": "voi-1",
+      "unitId": "voi-dang-trong",
+      "at": [
+        16,
+        15
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "tien-phong",
+      "unitId": "tuong-trinh",
+      "at": [
+        16,
+        2
+      ],
+      "behavior": "charge",
+      "tag": "trinh"
+    },
+    {
+      "id": "tc-1",
+      "unitId": "linh-trinh",
+      "at": [
+        9,
+        2
+      ],
+      "behavior": "charge",
+      "tag": "trinh"
+    },
+    {
+      "id": "tc-2",
+      "unitId": "linh-trinh",
+      "at": [
+        22,
+        2
+      ],
+      "behavior": "charge",
+      "tag": "trinh"
+    },
+    {
+      "id": "tc-3",
+      "unitId": "sung-trinh",
+      "at": [
+        13,
+        1
+      ],
+      "behavior": "in-range",
+      "tag": "trinh"
+    },
+    {
+      "id": "tc-4",
+      "unitId": "no-trinh",
+      "at": [
+        19,
+        1
+      ],
+      "behavior": "in-range",
+      "tag": "trinh"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 3,
+      "units": [
+        {
+          "id": "tc-5",
+          "unitId": "linh-trinh",
+          "at": [
+            4,
+            0
+          ],
+          "behavior": "charge",
+          "tag": "trinh"
+        },
+        {
+          "id": "tc-6",
+          "unitId": "linh-trinh",
+          "at": [
+            27,
+            0
+          ],
+          "behavior": "charge",
+          "tag": "trinh"
+        },
+        {
+          "id": "tc-7",
+          "unitId": "voi-trinh",
+          "at": [
+            16,
+            0
+          ],
+          "behavior": "charge",
+          "tag": "trinh"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "units": [
+        {
+          "id": "tc-8",
+          "unitId": "ky-trinh",
+          "at": [
+            0,
+            4
+          ],
+          "behavior": "charge",
+          "tag": "trinh"
+        },
+        {
+          "id": "tc-9",
+          "unitId": "ky-trinh",
+          "at": [
+            31,
+            4
+          ],
+          "behavior": "charge",
+          "tag": "trinh"
+        },
+        {
+          "id": "tc-10",
+          "unitId": "sung-trinh",
+          "at": [
+            15,
+            0
+          ],
+          "behavior": "in-range",
+          "tag": "trinh"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "units": [
+        {
+          "id": "tc-11",
+          "unitId": "linh-trinh",
+          "at": [
+            10,
+            0
+          ],
+          "behavior": "charge",
+          "tag": "trinh"
+        },
+        {
+          "id": "tc-12",
+          "unitId": "linh-trinh",
+          "at": [
+            21,
+            0
+          ],
+          "behavior": "charge",
+          "tag": "trinh"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "mua",
+      "trigger": {
+        "turn": 4,
+        "phase": "player"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p9-ch09-mua"
+        }
+      ]
+    },
+    {
+      "id": "binh-thu",
+      "trigger": {
+        "turn": 8,
+        "phase": "player"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p9-ch09-binh-thu"
+        }
+      ]
+    },
+    {
+      "id": "lang-y",
+      "trigger": {
+        "reached": "lang-y"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p9-ch09-lang-y"
+        },
+        {
+          "type": "supply",
+          "value": 8
+        },
+        {
+          "type": "morale",
+          "faction": "player",
+          "value": 5
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương làng thầy thuốc",
+      "at": [
+        6,
+        17
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trong rừng",
+      "at": [
+        31,
+        21
+      ],
+      "loot": {
+        "promo": "an-trien"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương ngoài lũy",
+      "at": [
+        28,
+        5
+      ],
+      "loot": {
+        "weapon": "no-cung"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Giữ phòng tuyến hết lượt 9",
+      "condition": {
+        "type": "turn-reached",
+        "value": 10
+      }
+    },
+    "secondary": [
+      {
+        "id": "o-truong",
+        "text": "Đào Duy Từ ở trong trướng (đồn giữa) suốt trận",
+        "condition": {
+          "type": "unit-action",
+          "unitId": "dao-duy-tu",
+          "action": "stand-on",
+          "area": "truong",
+          "turns": 9
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "dat",
+        "text": "Nguyễn Hữu Dật hạ tướng tiên phong Trịnh",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "down-by:nguyen-huu-dat:tien-phong",
+          "value": 1
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không ai gục",
+        "condition": {
+          "type": "no-unit-lost"
+        },
+        "reward": {
+          "items": {
+            "thien-menh-an": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Đào Duy Từ đang bệnh: để ông ở trong đồn giữa, chỉ huy từ xa (hỏa khí, pháo trong 2 ô quanh ông bắn mạnh hơn).",
+    "Quân Trịnh đánh ba đợt vào lũy. Tướng tiên phong đi đầu: để Nguyễn Hữu Dật ra đòn kết liễu. Đào Duy Từ gục là thua.",
+    "Làng phía tây nam có thầy thuốc: tới đó được thêm lương và Sĩ khí."
+  ],
+  "rewards": {
+    "materials": 3
+  },
+  "deployment": {
+    "forced": [
+      "dao-duy-tu",
+      "nguyen-huu-dat",
+      "nguyen-huu-tien"
+    ]
+  },
+  "dialogues": {
+    "pre": "p9-ch09-pre",
+    "post": "p9-ch09-post"
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        18,
+        20
+      ],
+      "name": "Lò rèn sau lũy",
+      "loot": {
+        "weapon": "kiem-sat"
+      }
+    },
+    {
+      "id": "lang-d",
+      "at": [
+        25,
+        17
+      ],
+      "name": "Làng phía đông",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
+}

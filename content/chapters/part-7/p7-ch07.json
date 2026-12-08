@@ -1,0 +1,532 @@
+{
+  "id": "p7-ch07",
+  "part": 7,
+  "stage": 2,
+  "number": 7,
+  "title": "Dẹp Loạn Nông Cống (1390)",
+  "context": "Tháng 9 năm 1389 Nguyễn Kỵ người Nông Cống tụ họp bè đảng đi cướp, tự xưng Lỗ Vương (Toàn thư). Toàn thư không chép ai dẹp, dẹp lúc nào; trận ở đây và vai của Trần Khát Chân là suy diễn. GDD ghi \"Phạm Sư Ôn ở Nông Cống 1391\" là nhầm: Phạm Sư Ôn nổi ở Quốc Oai tháng 12 năm 1389 và bị Hoàng Phụng Thế dẹp.",
+  "seed": 7107,
+  "map": {
+    "legend": {
+      "x": "cliff",
+      "f": "forest",
+      "F": "fort",
+      "h": "hill",
+      "M": "mountain",
+      ".": "plain",
+      "=": "road",
+      "L": "smithy",
+      "v": "village"
+    },
+    "rows": [
+      "ffffhhhhhffffMhhhhhMffffhhhhhhhM",
+      "ffffhhhhhffffMhhhhhMffffhhhhhhhM",
+      "MMhhhFhhhhhhhMhhhhhMhhhhhhhFhhhM",
+      "MMhhhhhhhhhhhhhhFhhhhhhhhhhhhfff",
+      "MMhhhhhfffhhhhhhhhhhhhhffhhhhfff",
+      "MMhhhhhfffhhhhhhhhhhhhhffhhhhfff",
+      "................................",
+      "xxxxxhhxxxxxxxxhhhxxxxxxxxhhxxxx",
+      "..........ff....=...ff..........",
+      "..ff......ff....=...ff.......fff",
+      "..ff............=............fff",
+      ".......ff.......=......ff.......",
+      "....h..ff....ff.=..h...ff.......",
+      "ff..............=......ff...h...",
+      "ff..............=...............",
+      "................=.............v.",
+      "................=...............",
+      "================================",
+      "................................",
+      "......vv...L........vv..........",
+      "ffff.........ffff.........ffffff",
+      "ffff.........ffff.........ffffff"
+    ]
+  },
+  "areas": {
+    "gac-gl-1": {
+      "rect": [
+        0,
+        2,
+        10,
+        10
+      ]
+    },
+    "gac-gl-2": {
+      "rect": [
+        11,
+        2,
+        20,
+        10
+      ]
+    },
+    "gac-gl-3": {
+      "rect": [
+        21,
+        2,
+        31,
+        10
+      ]
+    },
+    "lang-tieu": {
+      "tiles": [
+        [
+          30,
+          15
+        ]
+      ]
+    },
+    "loi-tat": {
+      "tiles": [
+        [
+          30,
+          7
+        ]
+      ]
+    }
+  },
+  "turnLimit": 12,
+  "startingSupply": 60,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "tran-khat-chan",
+      "unitId": "tran-khat-chan",
+      "at": [
+        16,
+        16
+      ]
+    },
+    {
+      "id": "ho-nguyen-trung",
+      "unitId": "ho-nguyen-trung",
+      "at": [
+        15,
+        17
+      ]
+    },
+    {
+      "id": "pham-nguu-tat",
+      "unitId": "pham-nguu-tat",
+      "at": [
+        15,
+        16
+      ]
+    },
+    {
+      "id": "pham-to-thu",
+      "unitId": "pham-to-thu",
+      "at": [
+        17,
+        16
+      ]
+    },
+    {
+      "id": "ha-duc-lan",
+      "unitId": "ha-duc-lan",
+      "at": [
+        17,
+        17
+      ]
+    },
+    {
+      "id": "luong-nguyen-buu",
+      "unitId": "luong-nguyen-buu",
+      "at": [
+        12,
+        16
+      ]
+    },
+    {
+      "id": "sung-1",
+      "unitId": "hoa-khi-thu-p7",
+      "at": [
+        14,
+        17
+      ]
+    },
+    {
+      "id": "sung-2",
+      "unitId": "hoa-khi-thu-p7",
+      "at": [
+        18,
+        17
+      ]
+    },
+    {
+      "id": "cq-1",
+      "unitId": "cam-quan-p7",
+      "at": [
+        13,
+        16
+      ]
+    },
+    {
+      "id": "ky-1",
+      "unitId": "ky-binh-p7",
+      "at": [
+        19,
+        16
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "nguyen-ky",
+      "unitId": "nguyen-ky",
+      "at": [
+        16,
+        1
+      ],
+      "behavior": "hold",
+      "isBoss": true
+    },
+    {
+      "id": "don-1",
+      "unitId": "don-lo-vuong",
+      "at": [
+        5,
+        2
+      ],
+      "tag": "don"
+    },
+    {
+      "id": "don-2",
+      "unitId": "don-lo-vuong",
+      "at": [
+        27,
+        2
+      ],
+      "tag": "don"
+    },
+    {
+      "id": "don-3",
+      "unitId": "don-lo-vuong",
+      "at": [
+        16,
+        3
+      ],
+      "tag": "don"
+    },
+    {
+      "id": "cg-1",
+      "unitId": "cung-lo-vuong",
+      "at": [
+        6,
+        3
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "cg-2",
+      "unitId": "cung-lo-vuong",
+      "at": [
+        17,
+        4
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "cg-3",
+      "unitId": "cung-lo-vuong",
+      "at": [
+        26,
+        3
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "gl-1",
+      "unitId": "giac-lo-vuong",
+      "at": [
+        5,
+        8
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-gl-1"
+    },
+    {
+      "id": "gl-2",
+      "unitId": "giac-lo-vuong",
+      "at": [
+        15,
+        8
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-gl-2"
+    },
+    {
+      "id": "gl-3",
+      "unitId": "giac-lo-vuong",
+      "at": [
+        26,
+        8
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-gl-3"
+    },
+    {
+      "id": "gl-4",
+      "unitId": "giac-lo-vuong",
+      "at": [
+        9,
+        11
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "gl-5",
+      "unitId": "giac-lo-vuong",
+      "at": [
+        22,
+        11
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "gl-6",
+      "unitId": "giac-lo-vuong",
+      "at": [
+        15,
+        1
+      ],
+      "behavior": "hold"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 4,
+      "units": [
+        {
+          "id": "gl-7",
+          "unitId": "giac-lo-vuong",
+          "at": [
+            0,
+            12
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "gl-8",
+          "unitId": "giac-lo-vuong",
+          "at": [
+            31,
+            12
+          ],
+          "behavior": "charge"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "units": [
+        {
+          "id": "gl-9",
+          "unitId": "giac-lo-vuong",
+          "at": [
+            8,
+            0
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "cg-4",
+          "unitId": "cung-lo-vuong",
+          "at": [
+            24,
+            0
+          ],
+          "behavior": "in-range"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "don",
+      "trigger": {
+        "counter": "down:don",
+        "atLeast": 3
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Ba đồn núi đã vỡ. Lỗ Vương hết chỗ dựa."
+        }
+      ]
+    },
+    {
+      "id": "ky",
+      "trigger": {
+        "defeated": "nguyen-ky"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p7-ch07-lo-vuong"
+        }
+      ]
+    },
+    {
+      "id": "lang-tieu",
+      "trigger": {
+        "reached": "lang-tieu"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p7-ch07-lang-tieu"
+        },
+        {
+          "type": "set-tiles",
+          "area": "loi-tat",
+          "terrain": "hill"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong đồn núi",
+      "at": [
+        28,
+        1
+      ],
+      "loot": {
+        "promo": "an-trien"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương sau rừng",
+      "at": [
+        0,
+        13
+      ],
+      "loot": {
+        "weapon": "dai-dao"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương trên sườn núi",
+      "at": [
+        10,
+        0
+      ],
+      "loot": {
+        "item": "ruou-khao-quan"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Hạ thủ lĩnh Nguyễn Kỵ (Lỗ Vương)",
+      "condition": {
+        "type": "defeat-unit",
+        "unitId": "nguyen-ky"
+      }
+    },
+    "secondary": [
+      {
+        "id": "ven-toan",
+        "text": "Không để mất đơn vị quân nào",
+        "condition": {
+          "type": "no-unit-lost"
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "don",
+        "text": "Phá cả 3 đồn núi",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "down:don",
+          "value": 3
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "trung",
+        "text": "Hồ Nguyên Trừng hạ ít nhất 2 mục tiêu, xong trong 9 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "feat-at-least",
+              "feat": "kill",
+              "units": [
+                "ho-nguyen-trung"
+              ],
+              "value": 2
+            },
+            {
+              "type": "turns-at-most",
+              "value": 9
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "binh-phu": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Ba đồn núi và Lỗ Vương đứng trên cao. Hỏa khí và hỏa pháo của Hồ Nguyên Trừng bắn từ xa, phá đồn mạnh hơn hẳn.",
+    "Vách đá chắn ngang chân núi, chỉ có ba lối dốc lên. Quân giặc giữ các sườn núi, chỉ ra đánh khi quân ta bước vào khu của họ.",
+    "Lều tiều phu phía đông biết một lối mòn lên vách đá sau đồn đông."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "tran-khat-chan",
+      "ho-nguyen-trung"
+    ]
+  },
+  "dialogues": {
+    "pre": "p7-ch07-pre",
+    "post": "p7-ch07-post"
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        11,
+        19
+      ],
+      "name": "Lò rèn Nông Cống",
+      "loot": {
+        "weapon": "giao-sat"
+      }
+    },
+    {
+      "id": "lang-nc",
+      "at": [
+        20,
+        19
+      ],
+      "name": "Làng dưới chân núi",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
+}

@@ -1,0 +1,698 @@
+{
+  "$comment": "Phần 10 (thiết kế 10 phần): quân địch. Chỉ số là số tạm. Quân Trịnh năm 1786 dùng lại đơn vị của Phần 9.",
+  "units": [
+    {
+      "id": "linh-phu-nguyen",
+      "name": "Lính phủ chúa Nguyễn",
+      "label": "Lính",
+      "part": 10,
+      "isHistorical": false,
+      "archetypes": [
+        "vanguard"
+      ],
+      "moveType": "foot",
+      "weaponId": "giao-sat",
+      "level": 6,
+      "stats": {
+        "hp": 21,
+        "atk": 8,
+        "def": 5,
+        "res": 1,
+        "dex": 6,
+        "spd": 6,
+        "lck": 2,
+        "mov": 5
+      }
+    },
+    {
+      "id": "cung-phu-nguyen",
+      "name": "Cung thủ phủ chúa Nguyễn",
+      "label": "Cung",
+      "part": 10,
+      "isHistorical": false,
+      "archetypes": [
+        "ranged"
+      ],
+      "moveType": "foot",
+      "weaponId": "cung-go",
+      "level": 6,
+      "stats": {
+        "hp": 19,
+        "atk": 8,
+        "def": 3,
+        "res": 1,
+        "dex": 8,
+        "spd": 6,
+        "lck": 2,
+        "mov": 5
+      }
+    },
+    {
+      "id": "cuong-hao",
+      "name": "Gia binh cường hào",
+      "label": "Hào",
+      "part": 10,
+      "isHistorical": false,
+      "archetypes": [
+        "vanguard"
+      ],
+      "moveType": "foot",
+      "weaponId": "dao-phu",
+      "level": 5,
+      "stats": {
+        "hp": 20,
+        "atk": 8,
+        "def": 4,
+        "res": 0,
+        "dex": 5,
+        "spd": 6,
+        "lck": 2,
+        "mov": 5
+      }
+    },
+    {
+      "id": "cai-doi-nguyen",
+      "name": "Cai đội phủ chúa Nguyễn",
+      "label": "Cai",
+      "part": 10,
+      "isHistorical": false,
+      "archetypes": [
+        "lord"
+      ],
+      "moveType": "foot",
+      "weaponId": "kiem-sat",
+      "level": 8,
+      "stats": {
+        "hp": 26,
+        "atk": 9,
+        "def": 6,
+        "res": 2,
+        "dex": 7,
+        "spd": 7,
+        "lck": 3,
+        "mov": 5
+      }
+    },
+    {
+      "id": "nguyen-khac-tuyen",
+      "name": "Nguyễn Khắc Tuyên",
+      "label": "Tuyên",
+      "part": 10,
+      "isHistorical": true,
+      "archetypes": [
+        "lord"
+      ],
+      "moveType": "foot",
+      "weaponId": "kiem-sat",
+      "level": 9,
+      "stats": {
+        "hp": 27,
+        "atk": 9,
+        "def": 6,
+        "res": 3,
+        "dex": 8,
+        "spd": 7,
+        "lck": 4,
+        "mov": 5
+      }
+    },
+    {
+      "id": "sung-nguyen",
+      "name": "Lính súng chúa Nguyễn",
+      "label": "Súng",
+      "part": 10,
+      "isHistorical": false,
+      "archetypes": [
+        "ranged"
+      ],
+      "moveType": "foot",
+      "weaponId": "hoa-sung",
+      "level": 9,
+      "stats": {
+        "hp": 21,
+        "atk": 10,
+        "def": 4,
+        "res": 1,
+        "dex": 8,
+        "spd": 5,
+        "lck": 2,
+        "mov": 4
+      }
+    },
+    {
+      "id": "thuyen-chua-nguyen",
+      "name": "Chiến thuyền chúa Nguyễn",
+      "label": "Thuyền",
+      "part": 10,
+      "isHistorical": false,
+      "archetypes": [
+        "vanguard"
+      ],
+      "moveType": "boat-light",
+      "weaponId": "thuyen-nhe",
+      "level": 9,
+      "stats": {
+        "hp": 23,
+        "atk": 9,
+        "def": 5,
+        "res": 1,
+        "dex": 6,
+        "spd": 6,
+        "lck": 2,
+        "mov": 6
+      }
+    },
+    {
+      "id": "tuong-gia-dinh",
+      "name": "Tướng giữ thành Gia Định",
+      "label": "Tướng",
+      "part": 10,
+      "isHistorical": false,
+      "archetypes": [
+        "lord"
+      ],
+      "moveType": "foot",
+      "weaponId": "dai-dao",
+      "level": 11,
+      "stats": {
+        "hp": 31,
+        "atk": 11,
+        "def": 8,
+        "res": 3,
+        "dex": 9,
+        "spd": 7,
+        "lck": 4,
+        "mov": 5
+      }
+    },
+    {
+      "id": "linh-xiem",
+      "name": "Lính Xiêm",
+      "label": "Xiêm",
+      "part": 10,
+      "isHistorical": false,
+      "archetypes": [
+        "vanguard"
+      ],
+      "moveType": "foot",
+      "weaponId": "giao-sat",
+      "level": 10,
+      "stats": {
+        "hp": 25,
+        "atk": 10,
+        "def": 6,
+        "res": 1,
+        "dex": 7,
+        "spd": 6,
+        "lck": 2,
+        "mov": 5
+      }
+    },
+    {
+      "id": "thuyen-xiem",
+      "name": "Chiến thuyền Xiêm",
+      "label": "Thuyền",
+      "part": 10,
+      "isHistorical": false,
+      "archetypes": [
+        "vanguard"
+      ],
+      "moveType": "boat-light",
+      "weaponId": "thuyen-nhe",
+      "level": 10,
+      "stats": {
+        "hp": 24,
+        "atk": 10,
+        "def": 5,
+        "res": 1,
+        "dex": 6,
+        "spd": 6,
+        "lck": 2,
+        "mov": 6
+      }
+    },
+    {
+      "id": "lau-thuyen-xiem",
+      "name": "Thuyền lớn Xiêm",
+      "label": "Lâu",
+      "part": 10,
+      "isHistorical": false,
+      "archetypes": [
+        "wall"
+      ],
+      "moveType": "boat-heavy",
+      "weaponId": "lau-thuyen",
+      "level": 11,
+      "stats": {
+        "hp": 32,
+        "atk": 11,
+        "def": 8,
+        "res": 2,
+        "dex": 7,
+        "spd": 4,
+        "lck": 3,
+        "mov": 4
+      }
+    },
+    {
+      "id": "chieu-tang",
+      "name": "Chiêu Tăng",
+      "label": "Tăng",
+      "part": 10,
+      "isHistorical": true,
+      "archetypes": [
+        "lord"
+      ],
+      "moveType": "boat-heavy",
+      "weaponId": "lau-thuyen-chu",
+      "level": 13,
+      "stats": {
+        "hp": 36,
+        "atk": 12,
+        "def": 9,
+        "res": 3,
+        "dex": 9,
+        "spd": 5,
+        "lck": 4,
+        "mov": 4
+      }
+    },
+    {
+      "id": "chieu-suong",
+      "name": "Chiêu Sương",
+      "label": "Sương",
+      "part": 10,
+      "isHistorical": true,
+      "archetypes": [
+        "lord"
+      ],
+      "moveType": "boat-heavy",
+      "weaponId": "lau-thuyen-chu",
+      "level": 13,
+      "stats": {
+        "hp": 36,
+        "atk": 12,
+        "def": 9,
+        "res": 3,
+        "dex": 9,
+        "spd": 5,
+        "lck": 4,
+        "mov": 4
+      }
+    },
+    {
+      "id": "hoang-dinh-the",
+      "name": "Hoàng Đình Thể",
+      "label": "Thể",
+      "part": 10,
+      "isHistorical": true,
+      "archetypes": [
+        "lord"
+      ],
+      "moveType": "foot",
+      "weaponId": "dai-dao",
+      "level": 13,
+      "stats": {
+        "hp": 34,
+        "atk": 12,
+        "def": 9,
+        "res": 3,
+        "dex": 9,
+        "spd": 7,
+        "lck": 4,
+        "mov": 5
+      }
+    },
+    {
+      "id": "pham-ngo-cau",
+      "name": "Phạm Ngô Cầu",
+      "label": "Cầu",
+      "part": 10,
+      "isHistorical": true,
+      "archetypes": [
+        "lord"
+      ],
+      "moveType": "foot",
+      "weaponId": "kiem-sat",
+      "level": 12,
+      "stats": {
+        "hp": 30,
+        "atk": 10,
+        "def": 8,
+        "res": 3,
+        "dex": 8,
+        "spd": 6,
+        "lck": 4,
+        "mov": 5
+      }
+    },
+    {
+      "id": "hoang-phung-co",
+      "name": "Hoàng Phùng Cơ",
+      "label": "Cơ",
+      "part": 10,
+      "isHistorical": true,
+      "archetypes": [
+        "lord"
+      ],
+      "moveType": "heavy",
+      "weaponId": "dai-dao",
+      "level": 14,
+      "stats": {
+        "hp": 36,
+        "atk": 13,
+        "def": 9,
+        "res": 3,
+        "dex": 9,
+        "spd": 5,
+        "lck": 4,
+        "mov": 4
+      }
+    },
+    {
+      "id": "trinh-khai",
+      "name": "Trịnh Khải",
+      "label": "Khải",
+      "part": 10,
+      "isHistorical": true,
+      "archetypes": [
+        "lord"
+      ],
+      "moveType": "heavy",
+      "weaponId": "kiem-sat",
+      "level": 12,
+      "stats": {
+        "hp": 32,
+        "atk": 10,
+        "def": 8,
+        "res": 4,
+        "dex": 8,
+        "spd": 5,
+        "lck": 4,
+        "mov": 4
+      }
+    },
+    {
+      "id": "thuy-binh-trinh",
+      "name": "Thủy binh Trịnh",
+      "label": "Thủy",
+      "part": 10,
+      "isHistorical": false,
+      "archetypes": [
+        "vanguard"
+      ],
+      "moveType": "foot",
+      "weaponId": "giao-sat",
+      "level": 9,
+      "stats": {
+        "hp": 23,
+        "atk": 9,
+        "def": 5,
+        "res": 1,
+        "dex": 7,
+        "spd": 6,
+        "lck": 2,
+        "mov": 5
+      }
+    },
+    {
+      "id": "linh-thanh",
+      "name": "Lính Thanh",
+      "label": "Thanh",
+      "part": 10,
+      "isHistorical": false,
+      "archetypes": [
+        "vanguard"
+      ],
+      "moveType": "foot",
+      "weaponId": "giao-sat",
+      "level": 12,
+      "stats": {
+        "hp": 27,
+        "atk": 11,
+        "def": 7,
+        "res": 1,
+        "dex": 8,
+        "spd": 7,
+        "lck": 2,
+        "mov": 5
+      }
+    },
+    {
+      "id": "sung-thanh",
+      "name": "Lính súng Thanh",
+      "label": "Súng",
+      "part": 10,
+      "isHistorical": false,
+      "archetypes": [
+        "ranged"
+      ],
+      "moveType": "foot",
+      "weaponId": "hoa-sung",
+      "level": 12,
+      "stats": {
+        "hp": 23,
+        "atk": 11,
+        "def": 5,
+        "res": 1,
+        "dex": 9,
+        "spd": 6,
+        "lck": 2,
+        "mov": 4
+      }
+    },
+    {
+      "id": "ky-thanh",
+      "name": "Kỵ binh Thanh",
+      "label": "Kỵ",
+      "part": 10,
+      "isHistorical": false,
+      "archetypes": [
+        "flanker"
+      ],
+      "moveType": "cavalry",
+      "weaponId": "giao-ky",
+      "level": 12,
+      "stats": {
+        "hp": 27,
+        "atk": 12,
+        "def": 6,
+        "res": 1,
+        "dex": 8,
+        "spd": 9,
+        "lck": 2,
+        "mov": 6
+      }
+    },
+    {
+      "id": "phao-thanh",
+      "name": "Pháo đài Thanh",
+      "label": "Pháo",
+      "part": 10,
+      "isHistorical": false,
+      "archetypes": [
+        "ranged"
+      ],
+      "moveType": "foot",
+      "weaponId": "hoa-phao",
+      "level": 12,
+      "structure": true,
+      "stats": {
+        "hp": 30,
+        "atk": 12,
+        "def": 7,
+        "res": 2,
+        "dex": 9,
+        "spd": 0,
+        "lck": 2,
+        "mov": 0
+      }
+    },
+    {
+      "id": "do-tham-thanh",
+      "name": "Toán do thám Thanh",
+      "label": "Thám",
+      "part": 10,
+      "isHistorical": false,
+      "archetypes": [
+        "flanker"
+      ],
+      "moveType": "cavalry",
+      "weaponId": "giao-ky",
+      "level": 10,
+      "stats": {
+        "hp": 22,
+        "atk": 9,
+        "def": 4,
+        "res": 1,
+        "dex": 8,
+        "spd": 10,
+        "lck": 3,
+        "mov": 7
+      }
+    },
+    {
+      "id": "huong-binh-le",
+      "name": "Hương binh nhà Lê",
+      "label": "Hương",
+      "part": 10,
+      "isHistorical": false,
+      "archetypes": [
+        "vanguard"
+      ],
+      "moveType": "foot",
+      "weaponId": "giao-sat",
+      "level": 9,
+      "stats": {
+        "hp": 22,
+        "atk": 8,
+        "def": 5,
+        "res": 1,
+        "dex": 6,
+        "spd": 6,
+        "lck": 2,
+        "mov": 5
+      }
+    },
+    {
+      "id": "tuong-ha-hoi",
+      "name": "Tướng giữ đồn Hà Hồi",
+      "label": "Đồn",
+      "part": 10,
+      "isHistorical": false,
+      "archetypes": [
+        "lord"
+      ],
+      "moveType": "foot",
+      "weaponId": "dai-dao",
+      "level": 13,
+      "stats": {
+        "hp": 32,
+        "atk": 11,
+        "def": 8,
+        "res": 3,
+        "dex": 9,
+        "spd": 7,
+        "lck": 3,
+        "mov": 5
+      }
+    },
+    {
+      "id": "hua-the-hanh",
+      "name": "Hứa Thế Hanh",
+      "label": "Hanh",
+      "part": 10,
+      "isHistorical": true,
+      "archetypes": [
+        "lord"
+      ],
+      "moveType": "foot",
+      "weaponId": "dai-dao",
+      "level": 16,
+      "stats": {
+        "hp": 38,
+        "atk": 14,
+        "def": 10,
+        "res": 4,
+        "dex": 10,
+        "spd": 7,
+        "lck": 4,
+        "mov": 5
+      }
+    },
+    {
+      "id": "sam-nghi-dong",
+      "name": "Sầm Nghi Đống",
+      "label": "Đống",
+      "part": 10,
+      "isHistorical": true,
+      "archetypes": [
+        "lord"
+      ],
+      "moveType": "foot",
+      "weaponId": "kiem-sat",
+      "level": 15,
+      "stats": {
+        "hp": 35,
+        "atk": 13,
+        "def": 9,
+        "res": 4,
+        "dex": 9,
+        "spd": 7,
+        "lck": 4,
+        "mov": 5
+      }
+    },
+    {
+      "id": "ton-si-nghi",
+      "name": "Tôn Sĩ Nghị",
+      "label": "Nghị",
+      "part": 10,
+      "isHistorical": true,
+      "archetypes": [
+        "lord"
+      ],
+      "moveType": "cavalry",
+      "weaponId": "kiem-sat",
+      "level": 17,
+      "stats": {
+        "hp": 38,
+        "atk": 13,
+        "def": 10,
+        "res": 5,
+        "dex": 10,
+        "spd": 9,
+        "lck": 5,
+        "mov": 6
+      }
+    },
+    {
+      "id": "linh-dien-chau",
+      "name": "Quân Điền Châu",
+      "label": "Điền",
+      "part": 10,
+      "isHistorical": false,
+      "archetypes": [
+        "vanguard"
+      ],
+      "moveType": "foot",
+      "weaponId": "giao-sat",
+      "level": 12,
+      "stats": {
+        "hp": 26,
+        "atk": 11,
+        "def": 7,
+        "res": 1,
+        "dex": 8,
+        "spd": 7,
+        "lck": 2,
+        "mov": 5
+      }
+    },
+    {
+      "id": "don-thanh",
+      "name": "Đồn lũy quân Thanh",
+      "label": "Đồn",
+      "part": 10,
+      "isHistorical": false,
+      "archetypes": [
+        "wall"
+      ],
+      "moveType": "foot",
+      "weaponId": "quat-lenh",
+      "level": 1,
+      "structure": true,
+      "passive": true,
+      "stats": {
+        "hp": 28,
+        "atk": 0,
+        "def": 8,
+        "res": 2,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "mov": 0
+      }
+    }
+  ]
+}

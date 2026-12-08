@@ -1,0 +1,696 @@
+{
+  "$comment": "Sinh từ docs/design/chapter-dialogues/part-7.md bằng pnpm story:build. Không sửa tay.",
+  "scenes": [
+    {
+      "id": "p7-ch01-pre",
+      "title": "Tin dữ từ Đồ Bàn",
+      "setting": "Mùa hạ năm 1377, ở một làng ven biên phía nam.",
+      "lines": [
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Vua đã mất ở Đồ Bàn. Quân Chiêm thắng trận, ắt kéo ra cướp. Làng nào ở gần đường sông thì sẽ bị trước.",
+          "note": "Toàn thư năm 1377 chép Duệ Tông tử trận ở Đồ Bàn, tháng 6 quân Chiêm vào kinh thành. Việc Trần Khát Chân giữ làng biên năm này là **suy diễn**: Toàn thư chép ông lần đầu năm 1389."
+        },
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Ông cha ta ba đời làm tướng. Chưa đời nào để giặc đốt làng trước mắt mình.",
+          "note": "Toàn thư chép Khát Chân người Hà Lãng, Vĩnh Linh, ba đời làm thượng tướng quân."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch01-don-bien",
+      "title": "Đồn biên",
+      "setting": "Đồn đất nhỏ phía đông làng biên. Mấy người lính già đang vót tên.",
+      "lines": [
+        {
+          "speaker": "Lính già",
+          "text": "Đồn này chỉ còn chúng tôi. Quân Chiêm qua đầm là cướp làng, chúng tôi xin ra giữ làng cùng tướng quân."
+        },
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Giữ làng cho chắc, để ta đánh chỗ giặc dồn đông.",
+          "note": "Đồn biên và lính già là hư cấu của game."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch01-voi",
+      "title": "Voi chiến",
+      "setting": "Tiếng chiêng vang từ đầm lầy, một con voi lớn dẫn đầu toán sau.",
+      "lines": [
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Voi không qua được rừng nhanh. Kéo chúng vào chỗ cây dày rồi hãy đánh."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch01-post",
+      "title": "Khói ở phía bắc",
+      "setting": "Quân Chiêm lui về phía nam, nhưng phía bắc vẫn có khói.",
+      "lines": [
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Toán này chỉ là cánh lẻ. Đại quân của họ đã theo đường sông ra bắc. Về kinh!"
+        }
+      ]
+    },
+    {
+      "id": "p7-ch02-pre",
+      "title": "Kinh thành trên sông",
+      "setting": "Tháng 6 năm 1378, thuyền Chiêm theo sông Đại Hoàng tiến về kinh thành.",
+      "lines": [
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Năm ngoái họ đã vào được kinh thành một lần. Năm nay họ nhắm vào các bến cổng ven sông.",
+          "note": "Toàn thư chép năm 1377 và năm 1378 quân Chiêm đều vào cướp kinh thành; năm 1378 theo đường sông Đại Hoàng, Đỗ Tử Bình chống không nổi. Việc Khát Chân giữ thành là **suy diễn**."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch02-lua",
+      "title": "Thuyền lửa",
+      "setting": "Những chiếc thuyền chất củi khô trôi về phía bến.",
+      "lines": [
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Thuyền lửa! Đừng để chúng chạm bến cổng. Cung thủ, bắn trước khi chúng vào sát.",
+          "note": "thuyền lửa là **chi tiết của game**."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch02-xuong-thuyen",
+      "title": "Xưởng thuyền",
+      "setting": "Xưởng thuyền góc tây kinh thành. Hai chiến thuyền mới xảm xong, thợ đã chạy hết.",
+      "lines": [
+        {
+          "speaker": "Thợ cả",
+          "text": "Thuyền xảm xong hôm qua, chưa kịp hạ thủy thì giặc tới. Tướng quân cho người chèo ra thì chúng tôi đẩy xuống nước ngay."
+        },
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Đẩy xuống! Có thêm thuyền thì thuyền lửa của giặc khó áp bến.",
+          "note": "Xưởng thuyền và hai chiến thuyền là hư cấu của game."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch02-post",
+      "title": "Kinh thành còn đó",
+      "setting": "Thuyền Chiêm quay ra sông lớn, mang theo của cướp được ở ngoài thành.",
+      "lines": [
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Giữ được thành mà không giữ được dân ngoài thành. Chừng nào còn đánh theo lối giữ, họ còn đến."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch03-pre",
+      "title": "Tin từ Nghệ An",
+      "setting": "Mùa xuân năm 1380, quân Chiêm và người Tân Bình, Thuận Hóa ra cướp Nghệ An, Diễn Châu.",
+      "lines": [
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Họ vây một thành nhỏ ở Nghệ An. Người giữ thành là một viên quan văn, chưa chịu mở cổng.",
+          "note": "Toàn thư năm 1380 chép Chiêm Thành xúi người Tân Bình, Thuận Hóa ra cướp Nghệ An, Diễn Châu. Trận vây thành là **hư cấu**."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch03-duong-mon",
+      "title": "Người trong rừng",
+      "setting": "Một người áo ngắn từ bìa rừng tây bắc vẫy cờ nhỏ.",
+      "lines": [
+        {
+          "speaker": "Lương Nguyên Bưu",
+          "text": "Tôi người Tuyên Quang, quen đường rừng. Dải rừng hai bên đi vòng ra sau lưng giặc được.",
+          "note": "Toàn thư chép Lương Nguyên Bưu người Tuyên Quang, về sau làm Hành khiển. Vai trinh sát và việc ông có mặt ở đây là **suy diễn**."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch03-tho-san",
+      "title": "Làng thợ săn",
+      "setting": "Làng nhỏ ven rừng tây nam thành Nghệ An. Thợ săn đang cột chó, giương nỏ.",
+      "lines": [
+        {
+          "speaker": "Thợ săn",
+          "text": "Quân Chiêm chặt cây rừng chúng tôi làm thang leo thành. Rừng này chúng tôi thuộc từng gốc, xin theo quan quân đánh vòng sau lưng giặc."
+        },
+        {
+          "speaker": "Lương Nguyên Bưu",
+          "text": "Có người dẫn đường thì đội ta đi nhanh hơn.",
+          "note": "Làng thợ săn là hư cấu của game."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch03-giai-vay",
+      "title": "Mở cổng",
+      "setting": "Tướng Chiêm gục, quân vây tan.",
+      "lines": [
+        {
+          "speaker": "Hà Đức Lân",
+          "text": "Thành nhỏ, lương sắp cạn. Tướng quân đến muộn nửa ngày nữa thì tôi đã phải mở cổng."
+        },
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Ông giữ được tới hôm nay là đủ."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch03-post",
+      "title": "Hai người đi theo",
+      "setting": "Sau trận, ở cổng thành Nghệ An.",
+      "lines": [
+        {
+          "speaker": "Hà Đức Lân",
+          "text": "Tôi là người cầm sổ sách, không quen cầm gươm. Nhưng quân đi đâu thì phải có người lo lương."
+        },
+        {
+          "speaker": "Lương Nguyên Bưu",
+          "text": "Còn tôi lo đường. Tướng quân đi đâu, tôi đi trước một ngày.",
+          "note": "Hà Đức Lân, Lương Nguyên Bưu về sau đều làm Hành khiển và cùng chết với Khát Chân năm 1399 (Toàn thư). Việc họ theo ông từ năm 1380 là **suy diễn**."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch04-pre",
+      "title": "Nước mắt ở bến",
+      "setting": "Tháng 11 năm 1389, Thượng hoàng Nghệ Tông sai Trần Khát Chân đem quân đi chặn Chế Bồng Nga.",
+      "lines": [
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Thần xin vâng mệnh. Chỉ e đất này không phải đất để đánh.",
+          "note": "Toàn thư chép Khát Chân vâng mệnh, khảng khái nhỏ nước mắt; Thượng hoàng cũng khóc. Lời thoại là viết thêm."
+        },
+        {
+          "speaker": "Phạm Ngưu Tất",
+          "text": "Tướng quân đi đâu, chúng tôi đi đấy."
+        },
+        {
+          "speaker": "Phạm Tổ Thu",
+          "text": "Chú tôi bảo: theo Khát Chân thì không sợ lùi sai.",
+          "note": "Toàn thư chép Phạm Tổ Thu là cháu Phạm Khả Vĩnh; Ngưu Tất và Tổ Thu theo Khát Chân từ trận này là **suy diễn**."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch04-bong-nga",
+      "title": "Vua Chiêm cưỡi voi",
+      "setting": "Một con voi lớn mang lọng vàng tiến qua cánh đồng.",
+      "lines": [
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Chế Bồng Nga. Đánh thẳng vào ông ta lúc này là nộp mạng. Ta không cần thắng ở đây, ta cần về được Hải Triều.",
+          "note": "Toàn thư chép Khát Chân đến Hoàng Giang xem thế đất thấy không đánh được, lui về giữ sông Hải Triều."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch04-mo-cong",
+      "title": "Mở cống",
+      "setting": "Cống đê bật mở, nước tràn vào ruộng.",
+      "lines": [
+        {
+          "speaker": "Lương Nguyên Bưu",
+          "text": "Ruộng ngập rồi! Voi lún tới gối.",
+          "note": "cống đê là **chi tiết của game**. Toàn thư năm 1389 chép ở Cổ Vô quân Chiêm đắp ngăn thượng lưu sông rồi phá đê, quân Quý Ly thua."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch04-lang-de",
+      "title": "Làng đê",
+      "setting": "Làng nhỏ sau đê Hoàng Giang. Dân làng chưa kịp chạy, đang gánh gạo ra bờ đê.",
+      "lines": [
+        {
+          "speaker": "Bô lão",
+          "text": "Quân Chiêm đến thì làng này cũng mất. Gạo đây, quan quân ăn no mà giữ đê."
+        },
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Cảm ơn các cụ. Giữ được hôm nay là có ngày đánh trả.",
+          "note": "Làng đê là hư cấu của game."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch04-post",
+      "title": "Sông Hải Triều",
+      "setting": "Quân Long Tiệp đóng đồn bên sông Hải Triều.",
+      "lines": [
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Đất này lưng tựa sông, thuyền họ phải tới gần mới thấy ta. Ở đây ta chờ."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch05-pre",
+      "title": "Đồn bên sông",
+      "setting": "Tháng giêng năm 1390, hơn 100 chiến thuyền Chiêm đậu dưới sông Hải Triều.",
+      "lines": [
+        {
+          "speaker": "Hồ Nguyên Trừng",
+          "text": "Súng đã đặt dọc bờ. Chỉ thiếu một điều: thuyền nào là của vua Chiêm.",
+          "note": "Hồ Nguyên Trừng có mặt ở Hải Triều là **hư cấu**; tài chế súng của ông được sử Minh ghi về sau."
+        },
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Hơn trăm thuyền giống nhau. Bắn bừa thì lộ súng mà không trúng ai."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch05-ba-lau-ke",
+      "title": "Người bỏ trốn",
+      "setting": "Lương Nguyên Bưu về báo có một người Chiêm lẩn ra khỏi doanh, xin hàng.",
+      "lines": [
+        {
+          "speaker": "Lương Nguyên Bưu",
+          "text": "Hắn là tiểu thần của vua Chiêm, vừa bị trách phạt, sợ chết nên trốn. Hắn đang nấp gần doanh của họ.",
+          "note": "Toàn thư chép Ba Lậu Kê là tiểu thần của Chế Bồng Nga, bị trách phạt, sợ bị giết, trốn sang quân ta. Cuộc đón trong đêm là **hư cấu**."
+        },
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Đón hắn về trước khi họ biết."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch05-thuyen-xanh",
+      "title": "Thuyền sơn xanh",
+      "setting": "Ba Lậu Kê đã về tới đồn quân ta.",
+      "lines": [
+        {
+          "speaker": "Ba Lậu Kê",
+          "text": "Chiếc thuyền sơn xanh là thuyền của quốc vương.",
+          "note": "Toàn thư chép Ba Lậu Kê chỉ chiếc thuyền sơn màu xanh là thuyền của vua Chiêm."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch05-lang-chai",
+      "title": "Làng chài",
+      "setting": "Mấy túp lều chài ven bãi cạn phía nam. Ông lão chài ngồi vá lưới bên bếp lửa.",
+      "lines": [
+        {
+          "speaker": "Lão chài",
+          "text": "Đêm nào tôi cũng thả lưới quanh bến này, thuộc từng bụi lau. Quan quân cầm đuốc của tôi mà đi, bọn gác Chiêm đứng đâu tôi chỉ cho."
+        },
+        {
+          "speaker": "Lương Nguyên Bưu",
+          "text": "Có người thuộc bến thì đêm nay không còn mù đường.",
+          "note": "Làng chài và lão chài là hư cấu của game."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch05-post",
+      "title": "Đêm trước trận",
+      "setting": "Trong đồn, đèn tắt dần.",
+      "lines": [
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Sáng mai, khi thuyền xanh tới gần, các cây súng cùng bắn một lúc. Ai bắn trước hiệu lệnh, chém."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch06-pre",
+      "title": "Sáng Hải Triều",
+      "setting": "Ngày 23 tháng giêng năm 1390, thuyền Chiêm tiến sát đồn để xem quân ta.",
+      "lines": [
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Đưa Ba Lậu Kê lên gò. Hắn chỉ thuyền nào, súng nhắm thuyền ấy.",
+          "note": "Toàn thư chép Chế Bồng Nga đem hơn 100 chiến thuyền đến xem đồn quân ta. Gò đất trên đê là **chi tiết của game**."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch06-chi-thuyen",
+      "title": "\"Thuyền ấy\"",
+      "setting": "Từ trên gò, Ba Lậu Kê giơ tay chỉ.",
+      "lines": [
+        {
+          "speaker": "Ba Lậu Kê",
+          "text": "Thuyền ấy! Sơn xanh, ở giữa đoàn."
+        },
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Mọi súng, nhắm thuyền xanh!"
+        }
+      ]
+    },
+    {
+      "id": "p7-ch06-sung",
+      "title": "Súng nổ",
+      "setting": "Các cây súng cùng nổ, thuyền xanh nghiêng đi.",
+      "lines": [
+        {
+          "speaker": "Phạm Ngưu Tất",
+          "text": "Trúng rồi! Thuyền họ rối cả.",
+          "note": "Toàn thư chép các cây súng cùng nhả đạn, bắn trúng thuyền Bồng Nga, xuyên suốt ván thuyền, Bồng Nga chết; chú thích bản dịch giải là hỏa súng."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch06-kho-hoa-duoc",
+      "title": "Kho hỏa dược",
+      "setting": "Đồn đất nhỏ bờ đông. Một hỏa khí thủ ngồi canh mấy thùng thuốc súng phủ rơm cho khỏi ướt.",
+      "lines": [
+        {
+          "speaker": "Hỏa khí thủ",
+          "text": "Đội tôi lạc từ đêm qua, chỉ còn mình tôi giữ kho. Thuốc còn khô, xin cho tôi ra bờ bắn cùng."
+        },
+        {
+          "speaker": "Hồ Nguyên Trừng",
+          "text": "Thuốc khô là quý. Ra bờ, nhắm thuyền lớn mà bắn.",
+          "note": "Đồn bờ đông và kho hỏa dược là hư cấu của game."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch06-post",
+      "title": "Đầu vua Chiêm",
+      "setting": "Nguyên Diệu cắt đầu Chế Bồng Nga chạy sang đồn quân ta, bị Phạm Nhũ Lặc, Dương Ngang giết.",
+      "lines": [
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Lê Khát Khiêm, đem đầu về hành tại Bình Than dâng Thượng hoàng.",
+          "note": "Toàn thư chép Khát Chân sai quân giám Lê Khát Khiêm bỏ đầu vào hòm đem về Bình Than. Tướng Chiêm La Ngai đem quân về."
+        },
+        {
+          "speaker": "Hà Đức Lân",
+          "text": "Mười mấy năm giặc ra vào như chỗ không người. Hôm nay mới hết.",
+          "note": "sau trận Khát Chân được phong Long Tiệp phụng thần nội vệ thượng tướng quân, tước Vũ Tiết Quan nội hầu (Toàn thư). Trong game: mở lớp Long Tiệp thượng tướng quân."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch07-pre",
+      "title": "Lỗ Vương",
+      "setting": "Năm 1390, trên núi Nông Cống, Thanh Hóa, vẫn còn toán của Nguyễn Kỵ.",
+      "lines": [
+        {
+          "speaker": "Hà Đức Lân",
+          "text": "Hắn tự xưng Lỗ Vương từ mùa thu năm trước, cướp bóc khắp vùng. Dân không dám ra đồng.",
+          "note": "Toàn thư năm 1389 chép Nguyễn Kỵ người Nông Cống tụ họp bè đảng đi cướp, tự xưng Lỗ Vương. Toàn thư không chép ai dẹp; trận này là **suy diễn**."
+        },
+        {
+          "speaker": "Hồ Nguyên Trừng",
+          "text": "Đồn trên núi thì để pháo nói chuyện."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch07-lo-vuong",
+      "title": "Đồn cuối",
+      "setting": "Nguyễn Kỵ gục bên đồn núi.",
+      "lines": [
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Người bị ép theo hắn thì cho về làng. Không hỏi tội.",
+          "note": "lệnh tha người bị ép theo giặc phỏng theo các chiếu năm 1389–1390 trong Toàn thư; ở đây là **suy diễn**."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch07-lang-tieu",
+      "title": "Lều tiều phu",
+      "setting": "Lều tranh dưới chân vách đá phía đông. Ông tiều phu đang bó củi.",
+      "lines": [
+        {
+          "speaker": "Tiều phu",
+          "text": "Đồn trên kia bắt dân làng gánh gạo lên núi. Sau vách này có lối mòn tôi đi kiếm củi, đường hẹp nhưng lên thẳng sau đồn đông."
+        },
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Dẫn đường cho quân ta. Đánh sau lưng thì đồn núi cũng phải vỡ.",
+          "note": "Lều tiều phu và lối mòn là hư cấu của game."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch07-post",
+      "title": "Hai con đường",
+      "setting": "Ở chân núi, Hồ Nguyên Trừng thu xếp pháo về kinh.",
+      "lines": [
+        {
+          "speaker": "Hồ Nguyên Trừng",
+          "text": "Cha tôi gọi tôi về. Ông muốn súng đúc ở kinh, dưới mắt ông."
+        },
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Súng của ngươi đã cứu Hải Triều. Đừng để nó quay vào người nhà."
+        },
+        {
+          "speaker": "Hồ Nguyên Trừng",
+          "text": "Tôi chỉ đúc súng, tướng quân. Súng quay về đâu là việc của người cầm.",
+          "note": "Hồ Nguyên Trừng là con trưởng Lê Quý Ly; năm 1399 ông làm Tư đồ, đứng về phía cha. Cuộc chia tay là **hư cấu**."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch08-pre",
+      "title": "Động An Tôn",
+      "setting": "Động An Tôn, Thanh Hóa, tháng giêng năm 1397. Thành đất đã đắp, chân thành còn thiếu đá.",
+      "lines": [
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Thượng thư Đỗ Tỉnh cần đá xanh trong núi. Ba mỏ, mỗi mỏ có thú giữ hang."
+        },
+        {
+          "speaker": "Phạm Ngưu Tất",
+          "text": "Mỏ tây bắc có hổ, mỏ đông bắc có gấu, mỏ nam có lợn rừng với báo."
+        },
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Quân đi trước, dân phu theo sau. Đừng ai đi lẻ.",
+          "note": "Việc Đỗ Tỉnh xem đất, xây thành ở động An Tôn có trong Toàn thư năm 1397; Trần Khát Chân hộ dân phu lấy đá là hư cấu của game."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch08-post",
+      "title": "Thành xong trong ba tháng",
+      "setting": "Chân thành Tây Đô, những khối đá xanh xếp thành hàng.",
+      "lines": [
+        {
+          "speaker": "Dân phu",
+          "text": "Đá đủ rồi. Tháng ba là xong."
+        },
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Thành đá vững thật. Chỉ không biết người dời đô về đây muốn giữ ai.",
+          "note": "Toàn thư chép tháng 3 năm 1397 công việc hoàn tất. Câu nói của Trần Khát Chân là hư cấu, dẫn sang chương sau."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch09-pre",
+      "title": "Thành đá",
+      "setting": "Năm 1397, thành đá ở An Tôn, Thanh Hóa vừa xây xong.",
+      "lines": [
+        {
+          "speaker": "Lương Nguyên Bưu",
+          "text": "Quý Ly sắp dời đô về đây. Tôn thất họ Trần ở Thanh Hóa đều bị để mắt.",
+          "note": "Toàn thư năm 1397 chép Quý Ly sai Đỗ Tỉnh xây thành ở An Tôn, Thanh Hóa, có ý dời đô."
+        },
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Có một đứa trẻ, cháu chắt của Chiêu Minh Vương. Đưa nó ra khỏi đây trước khi ai đó nhớ ra nó.",
+          "note": "Trần Nguyên Hãn là dòng dõi Trần Quang Khải (Chiêu Minh Vương). Cuộc đưa cậu bé đi là **hư cấu**; mối nối với Khát Chân là **hư cấu**."
+        },
+        {
+          "speaker": "Trần Nguyên Hãn",
+          "text": "Cháu đi được. Cháu không khóc đâu."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch09-cong-ngam",
+      "title": "Cống ngầm",
+      "setting": "Góc tây nam trong thành Tây Đô. Một bà lão múc nước bên giếng, nhìn quanh rồi hạ giọng.",
+      "lines": [
+        {
+          "speaker": "Bà lão",
+          "text": "Cạnh giếng có cống ngầm thoát nước ra ngoài tường. Thợ xây thành để lại, lính tuần không canh. Người lớn cúi người thì chui lọt."
+        },
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Đa tạ bà. Đi lối này thì khỏi qua cổng.",
+          "note": "Bà lão và cống ngầm là hư cấu của game."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch09-ra-rung",
+      "title": "Bìa rừng",
+      "setting": "Cả đoàn ra tới bìa rừng, thành đá khuất sau lưng.",
+      "lines": [
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Từ đây có người đưa cháu về quê ngoại. Nhớ lấy: tên cháu là của ông cha, đừng để ai bắt cháu đổi."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch09-post",
+      "title": "Về kinh",
+      "setting": "Đoàn người tách làm hai ở ngã ba đường.",
+      "lines": [
+        {
+          "speaker": "Phạm Tổ Thu",
+          "text": "Tướng quân cứu một đứa trẻ, nhưng triều đình thì ai cứu?"
+        },
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Chưa biết. Nhưng ta không ngồi yên."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch10-pre",
+      "title": "Lời thề ngầm",
+      "setting": "Mùa hạ năm 1399, Thuận Tông đã bị ép đi tu rồi bị giết; Quý Ly nắm hết quyền.",
+      "lines": [
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Thái bảo Trần Hãng và các quan đã thuận. Cần ba người đưa thư tới ba phủ trong đêm nay.",
+          "note": "Toàn thư năm 1399 chép Trần Hãng, Trần Khát Chân và nhiều người mưu giết Quý Ly. Cuộc đưa thư là **hư cấu**."
+        },
+        {
+          "speaker": "Hà Đức Lân",
+          "text": "Tôi đi phủ tây. Người gác ở đó quen mặt tôi.",
+          "note": "Toàn thư chép Hà Đức Lân từng bị giáng làm Hộ bộ thượng thư vì nói kín rằng phép khai ruộng chỉ để cướp ruộng của dân."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch10-danh-sach",
+      "title": "Danh sách",
+      "setting": "Trên bàn một viên quan phe Quý Ly có tờ giấy ghi nhiều tên.",
+      "lines": [
+        {
+          "speaker": "Lương Nguyên Bưu",
+          "text": "Tên chúng ta đều ở đây. Họ đã biết nhiều hơn ta tưởng.",
+          "note": "Danh Sách Thanh Trừng là **hư cấu**."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch10-chua",
+      "title": "Chùa nhỏ",
+      "setting": "Ngôi chùa nhỏ nép trong ngõ góc tây nam kinh thành. Vị sư già gõ mõ khuya.",
+      "lines": [
+        {
+          "speaker": "Sư già",
+          "text": "Đêm nào lính tuần cũng đi qua cổng chùa. Chốt nào thắp đèn, chốt nào đứng tối, bần tăng thuộc cả."
+        },
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Xin thầy chỉ cho. Đêm nay không được để ai thấy.",
+          "note": "Ngôi chùa và vị sư là hư cấu của game."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch10-post",
+      "title": "Đốn Sơn",
+      "setting": "Thư đã tới đủ ba phủ.",
+      "lines": [
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Quý Ly sắp hội thề ở Đốn Sơn, sẽ ngồi trên lầu nhà ta. Đó là lúc."
+        },
+        {
+          "speaker": "Phạm Ngưu Tất",
+          "text": "Tôi sẽ đứng gần nhất."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch11-pre",
+      "title": "Lầu nhà Khát Chân",
+      "setting": "Năm 1399, Quý Ly ngồi trên lầu nhà Trần Khát Chân xem hội thề, như lệ thiên tử ngự (Toàn thư).",
+      "lines": [
+        {
+          "speaker": "Phạm Tổ Thu",
+          "text": "Tướng quân, chỉ cần một cái gật đầu.",
+          "note": "Toàn thư chép Phạm Tổ Thu và thích khách Phạm Ngưu Tất cầm gươm định xông lên, Khát Chân trừng mắt ngăn lại."
+        },
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "…"
+        },
+        {
+          "speaker": "Phạm Ngưu Tất",
+          "text": "Chết uổng cả lũ thôi.",
+          "note": "câu Ngưu Tất nói khi vứt gươm, theo Toàn thư."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch11-truy",
+      "title": "Việc đã lộ",
+      "setting": "Quân cấm vệ vây kín Đốn Sơn.",
+      "lines": [
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Ta ngăn tay các ngươi, thì tội là của ta. Đưa thằng bé xuống bến. Đi!",
+          "note": "Trần Nguyên Hãn có mặt ở Đốn Sơn và trận mở đường là **hư cấu**."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch11-den-son",
+      "title": "Đồn núi phía đông",
+      "setting": "Đồn nhỏ trên sườn núi phía đông Đốn Sơn. Mấy gia nhân nhà Trần Khát Chân nấp sau hàng rào tre.",
+      "lines": [
+        {
+          "speaker": "Gia nhân",
+          "text": "Chúng con nghe tin quan lớn bị bắt, trốn lên đây. Xin ở lại chặn đường cấm vệ để quan lớn đưa cậu Hãn đi."
+        },
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Các ngươi giữ được chừng nào hay chừng ấy, rồi tản vào rừng mà sống.",
+          "note": "Đồn núi và gia nhân là hư cấu của game."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch11-ben",
+      "title": "Bến sông",
+      "setting": "Chiếc thuyền nhỏ chở Nguyên Hãn rời bến.",
+      "lines": [
+        {
+          "speaker": "Trần Nguyên Hãn",
+          "text": "Ông ơi!"
+        },
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Đi đi. Nhớ lấy những gì cháu thấy hôm nay."
+        }
+      ]
+    },
+    {
+      "id": "p7-ch11-post",
+      "title": "Đốn Sơn",
+      "setting": "Trần Khát Chân bị bắt.",
+      "lines": [
+        {
+          "speaker": "Trần Khát Chân",
+          "text": "Ba đời nhà ta làm tướng nhà Trần. Đến ta là hết, nhưng chưa phải hết người.",
+          "note": "Toàn thư chép Trần Hãng, Trần Khát Chân, Phạm Khả Vĩnh, Hà Đức Lân, Lương Nguyên Bưu, Phạm Ông Thiện, Phạm Ngưu Tất cùng các liêu thuộc hơn 370 người bị giết; tịch thu gia sản, con gái bắt làm nô tỳ, con trai từ 1 tuổi trở lên bị chôn sống hoặc dìm nước. Toàn thư cũng chép người đời truyền rằng khi sắp bị hành hình Khát Chân lên núi Đốn Sơn gào thét ba tiếng: đây là **truyền thuyết**, game không dựng. Ngô Sĩ Liên viết sau khi Trần Hãng, Trần Khát Chân chết, 7, 8 năm không ai còn làm được việc ấy nữa. Trần Nguyên Hãn về sau theo Lê Lợi: Phần 8."
+        }
+      ]
+    }
+  ]
+}

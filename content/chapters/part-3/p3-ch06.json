@@ -1,0 +1,550 @@
+{
+  "id": "p3-ch06",
+  "part": 3,
+  "stage": 2,
+  "number": 6,
+  "title": "Phục Kích Ải Chi Lăng",
+  "context": "Tin lời trá hàng, Hầu Nhân Bảo tiến vào. Lê Đại Hành đặt phục binh ở Chi Lăng, đánh tan quân Tống, chém Hầu Nhân Bảo (Toàn thư, năm 981). Đá lăn chặn hai đầu ải là diễn giải của game.",
+  "seed": 2306,
+  "map": {
+    "legend": {
+      "x": "cliff",
+      "f": "forest",
+      "F": "fort",
+      "g": "gate",
+      "h": "hill",
+      "M": "mountain",
+      ".": "plain",
+      "=": "road",
+      "v": "village"
+    },
+    "rows": [
+      "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM",
+      "MM.......MMMMMMMMMMMMMMMMhhhhhhM",
+      "MM.....vvMMMMMMMMMMMMMMMMh....hM",
+      "MM......vMMMMMMMMMMMMMMMMhhhhhhM",
+      "MM.......MMMMMfffffffMMMMMMMMMMM",
+      "MMMM=MMMMMMMMMfffffffMMM........",
+      "....=.....MMMMMhhhhhMMMM..ff....",
+      ".ff.=.....xxxxxhxxxxxxxx..ff....",
+      ".ff.=.....xxxxxhxxxxxxxx..FFFFF.",
+      "....=................ff...F...F.",
+      "....=......f..............g...F.",
+      "==========================g...F=",
+      "..........................F...F.",
+      "..........xxxxxxxxxhxxxx..FFFFF.",
+      "......fff.xxxxxxxxxhxxxx.....fff",
+      "......fff.MMMMMhhhhhMMMM.....fff",
+      "..........MMMMfffffffMMM....=fff",
+      "MMMMMMMMMMMMMMfffffffMMMMMMM=MMM",
+      "MMMMMMMMMMMMMMMMMMMMMMMMM...=..M",
+      "MMMMMMMMMMMMMMMMMMMMMMMMM..v...M",
+      "MMMMMMMMMMMMMMMMMMMMMMMMM......M",
+      "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM"
+    ]
+  },
+  "areas": {
+    "thung-lung": {
+      "rect": [
+        15,
+        9,
+        18,
+        12
+      ]
+    },
+    "dau-tay": {
+      "tiles": [
+        [
+          10,
+          9
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          12
+        ]
+      ]
+    },
+    "dau-dong": {
+      "tiles": [
+        [
+          23,
+          9
+        ],
+        [
+          23,
+          10
+        ],
+        [
+          23,
+          11
+        ],
+        [
+          23,
+          12
+        ]
+      ]
+    },
+    "ban-muong": {
+      "tiles": [
+        [
+          8,
+          3
+        ]
+      ]
+    }
+  },
+  "turnLimit": 12,
+  "startingSupply": 60,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "le-hoan",
+      "unitId": "le-hoan-p3",
+      "at": [
+        3,
+        11
+      ]
+    },
+    {
+      "id": "pham-cu-lang",
+      "unitId": "pham-cu-lang",
+      "at": [
+        6,
+        10
+      ]
+    },
+    {
+      "id": "duong-van-nga",
+      "unitId": "duong-van-nga",
+      "at": [
+        2,
+        12
+      ]
+    },
+    {
+      "id": "hong-hien",
+      "unitId": "hong-hien",
+      "at": [
+        2,
+        10
+      ]
+    },
+    {
+      "id": "td-bo-1",
+      "unitId": "quan-thap-dao-bo",
+      "at": [
+        5,
+        11
+      ]
+    },
+    {
+      "id": "td-cung-1",
+      "unitId": "quan-thap-dao-cung",
+      "at": [
+        3,
+        9
+      ]
+    },
+    {
+      "id": "td-cung-2",
+      "unitId": "quan-thap-dao-cung",
+      "at": [
+        4,
+        13
+      ]
+    },
+    {
+      "id": "td-ky-1",
+      "unitId": "quan-thap-dao-ky",
+      "at": [
+        1,
+        11
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "ton-toan-hung",
+      "unitId": "ton-toan-hung",
+      "at": [
+        16,
+        10
+      ],
+      "behavior": "charge",
+      "isBoss": true,
+      "onZeroHp": "retreat"
+    },
+    {
+      "id": "tong-1",
+      "unitId": "quan-tong",
+      "at": [
+        12,
+        10
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "tong-2",
+      "unitId": "quan-tong",
+      "at": [
+        12,
+        11
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "tong-3",
+      "unitId": "quan-tong",
+      "at": [
+        14,
+        9
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "tong-cung-1",
+      "unitId": "cung-tong",
+      "at": [
+        18,
+        12
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "tong-ky-1",
+      "unitId": "ky-tong",
+      "at": [
+        20,
+        10
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "hau-nhan-bao",
+      "unitId": "hau-nhan-bao",
+      "at": [
+        28,
+        10
+      ],
+      "behavior": "hold",
+      "isBoss": true
+    },
+    {
+      "id": "than-binh-1",
+      "unitId": "quan-tong",
+      "at": [
+        27,
+        9
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "than-binh-2",
+      "unitId": "quan-tong",
+      "at": [
+        27,
+        12
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "tong-4",
+      "unitId": "quan-tong",
+      "at": [
+        25,
+        6
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "tong-cung-2",
+      "unitId": "cung-tong",
+      "at": [
+        29,
+        3
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "tong-5",
+      "unitId": "quan-tong",
+      "at": [
+        26,
+        19
+      ],
+      "behavior": "in-range"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "co-hang",
+      "trigger": {
+        "turn": 3
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p3-ch06-co"
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "hau-nhan-bao"
+          ],
+          "behavior": "march",
+          "goalArea": "thung-lung"
+        },
+        {
+          "type": "notice",
+          "text": "Quân ta dựng cờ hàng. Hầu Nhân Bảo dẫn thân binh vào thung lũng nhận hàng."
+        }
+      ]
+    },
+    {
+      "id": "da-lan",
+      "trigger": {
+        "reached": "thung-lung",
+        "unitId": "hau-nhan-bao"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Đá lăn từ vách núi chặn hai đầu ải! Phục binh khép lại."
+        },
+        {
+          "type": "set-tiles",
+          "area": "dau-dong",
+          "terrain": "cliff"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "phuc-1",
+              "unitId": "quan-thap-dao-bo",
+              "at": [
+                15,
+                6
+              ],
+              "auto": true
+            },
+            {
+              "id": "phuc-2",
+              "unitId": "quan-thap-dao-cung",
+              "at": [
+                18,
+                6
+              ],
+              "auto": true
+            },
+            {
+              "id": "phuc-3",
+              "unitId": "quan-thap-dao-bo",
+              "at": [
+                15,
+                15
+              ],
+              "auto": true
+            },
+            {
+              "id": "phuc-4",
+              "unitId": "quan-thap-dao-cung",
+              "at": [
+                18,
+                15
+              ],
+              "auto": true
+            }
+          ]
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "hau-nhan-bao"
+          ],
+          "behavior": "charge"
+        },
+        {
+          "type": "morale",
+          "faction": "enemy",
+          "value": -15
+        }
+      ]
+    },
+    {
+      "id": "ban-muong",
+      "trigger": {
+        "reached": "ban-muong"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p3-ch06-ban-muong"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "tho-binh-1",
+              "unitId": "dan-binh",
+              "at": [
+                7,
+                3
+              ],
+              "auto": true,
+              "behavior": "charge"
+            },
+            {
+              "id": "tho-binh-2",
+              "unitId": "dan-binh",
+              "at": [
+                7,
+                2
+              ],
+              "auto": true,
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trên đỉnh dốc",
+      "at": [
+        17,
+        4
+      ],
+      "loot": {
+        "promo": "chien-ma-lenh"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Lương Tống giấu ở bản",
+      "at": [
+        28,
+        20
+      ],
+      "supply": 8
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương trên đồi",
+      "at": [
+        27,
+        2
+      ],
+      "loot": {
+        "weapon": "giao-ky"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Hạ Hầu Nhân Bảo",
+      "condition": {
+        "type": "defeat-unit",
+        "unitId": "hau-nhan-bao"
+      }
+    },
+    "secondary": [
+      {
+        "id": "nhanh",
+        "text": "Xong trong 8 lượt",
+        "condition": {
+          "type": "turns-at-most",
+          "value": 8
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "tu-tay",
+        "text": "Lê Hoàn tự tay hạ Hầu Nhân Bảo",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "down-by:le-hoan:hau-nhan-bao",
+          "value": 1
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "toan-hung",
+        "text": "Đẩy lui cả Tôn Toàn Hưng, không đơn vị nào gục",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "defeat-unit",
+              "unitId": "ton-toan-hung"
+            },
+            {
+              "type": "no-unit-lost"
+            }
+          ]
+        },
+        "reward": {
+          "weapons": [
+            "dai-dao"
+          ]
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Lượt 3 quân ta dựng cờ hàng; Hầu Nhân Bảo tiến vào thung lũng giữa bản đồ.",
+    "Nhân Bảo vào tới thung lũng giữa hẻm thì đá lăn chặn đầu hẻm phía đông và phục binh trên hai sườn đồi xông xuống.",
+    "Tôn Toàn Hưng về 0 HP thì rút lui.",
+    "Bản Mường phía tây bắc có thổ binh sẵn lòng giúp."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "le-hoan"
+    ]
+  },
+  "dialogues": {
+    "pre": "p3-ch06-pre",
+    "post": "p3-ch06-post"
+  },
+  "finds": [
+    {
+      "id": "ban-muong",
+      "at": [
+        8,
+        3
+      ],
+      "name": "Bản Mường",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
+}

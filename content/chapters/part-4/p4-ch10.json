@@ -1,0 +1,516 @@
+{
+  "id": "p4-ch10",
+  "part": 4,
+  "stage": 3,
+  "number": 10,
+  "title": "Loạn Tam Vương (1028)",
+  "context": "Tháng 3 năm 1028 Lý Thái Tổ băng. Ba vương Đông Chinh, Dực Thánh, Vũ Đức đem quân phủ phục sẵn trong cấm thành chờ đánh úp Thái tử. Lê Phụng Hiểu xông tới cửa Quảng Phúc chém Vũ Đức Vương; hai vương kia chạy thoát (Toàn thư).",
+  "seed": 4110,
+  "map": {
+    "legend": {
+      "W": "citadel-wall",
+      "f": "forest",
+      "g": "gate",
+      "P": "palace",
+      ".": "plain",
+      "=": "road",
+      "L": "smithy",
+      "v": "village"
+    },
+    "rows": [
+      "..................=.............",
+      "......WWWWWWWWWWWW=WWWWWWWWWWWWW",
+      "ffff..W...........=............W",
+      "ffff..W.fffv......=.......fffv.W",
+      "ffff..W.fff.......=.......fff..W",
+      "......W...........=............W",
+      "......W......WWWWWgWWWWWW......W",
+      "......W......W........ffW......W",
+      "......W......W........ffW......W",
+      "......W......W..PPPPPP..W......W",
+      "=============g..PPPPPP..g======g",
+      "......g......W..PPPPPP..W......W",
+      "......W......Wff........W......W",
+      "......W......Wff.......LW......W",
+      "......W......W..........W......W",
+      "......W......WWWWWgWWWWWW......W",
+      "ffff..W.fff.......=.......fff..W",
+      "ffff..W.fff.......=.......fff..W",
+      "ffff..W.fffv......=.......fffv.W",
+      "......W...........=............W",
+      "......WWWWWWWWWWWWWWWWWWWWWWWWWW",
+      "................................"
+    ]
+  },
+  "areas": {
+    "quang-phuc": {
+      "rect": [
+        0,
+        7,
+        8,
+        14
+      ]
+    },
+    "can-nguyen": {
+      "rect": [
+        16,
+        9,
+        21,
+        11
+      ]
+    },
+    "lau-trong": {
+      "tiles": [
+        [
+          29,
+          3
+        ]
+      ]
+    }
+  },
+  "turnLimit": 14,
+  "startingSupply": 60,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "ly-phat-ma",
+      "unitId": "ly-phat-ma",
+      "at": [
+        18,
+        10
+      ]
+    },
+    {
+      "id": "ly-nhan-nghia",
+      "unitId": "ly-nhan-nghia",
+      "at": [
+        17,
+        9
+      ]
+    },
+    {
+      "id": "le-phung-hieu",
+      "unitId": "le-phung-hieu",
+      "at": [
+        16,
+        10
+      ]
+    },
+    {
+      "id": "dt-bo-1",
+      "unitId": "quan-dien-tien",
+      "at": [
+        15,
+        9
+      ]
+    },
+    {
+      "id": "dt-bo-2",
+      "unitId": "quan-dien-tien",
+      "at": [
+        15,
+        11
+      ]
+    },
+    {
+      "id": "dt-cung-1",
+      "unitId": "cung-dien-tien",
+      "at": [
+        19,
+        11
+      ]
+    },
+    {
+      "id": "dt-bo-3",
+      "unitId": "quan-dien-tien",
+      "at": [
+        20,
+        10
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "vu-duc-vuong",
+      "unitId": "vu-duc-vuong",
+      "at": [
+        4,
+        10
+      ],
+      "behavior": "guard-area",
+      "guardArea": "quang-phuc",
+      "isBoss": true
+    },
+    {
+      "id": "duc-thanh-vuong",
+      "unitId": "duc-thanh-vuong",
+      "at": [
+        3,
+        8
+      ],
+      "behavior": "charge",
+      "onZeroHp": "retreat"
+    },
+    {
+      "id": "dong-chinh-vuong",
+      "unitId": "dong-chinh-vuong",
+      "at": [
+        18,
+        3
+      ],
+      "behavior": "charge",
+      "onZeroHp": "retreat"
+    },
+    {
+      "id": "pb-1",
+      "unitId": "phu-binh-tam-vuong",
+      "at": [
+        8,
+        9
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "pb-2",
+      "unitId": "phu-binh-tam-vuong",
+      "at": [
+        8,
+        12
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "pb-3",
+      "unitId": "phu-binh-tam-vuong",
+      "at": [
+        5,
+        11
+      ],
+      "behavior": "guard-area",
+      "guardArea": "quang-phuc"
+    },
+    {
+      "id": "pbc-1",
+      "unitId": "cung-phu-binh",
+      "at": [
+        2,
+        12
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "pb-4",
+      "unitId": "phu-binh-tam-vuong",
+      "at": [
+        16,
+        4
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "pb-5",
+      "unitId": "phu-binh-tam-vuong",
+      "at": [
+        20,
+        4
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "pbc-2",
+      "unitId": "cung-phu-binh",
+      "at": [
+        12,
+        3
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "pb-10",
+      "unitId": "phu-binh-tam-vuong",
+      "at": [
+        18,
+        0
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "pbc-4",
+      "unitId": "cung-phu-binh",
+      "at": [
+        1,
+        6
+      ],
+      "behavior": "in-range"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 3,
+      "units": [
+        {
+          "id": "pb-6",
+          "unitId": "phu-binh-tam-vuong",
+          "at": [
+            0,
+            9
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "pb-7",
+          "unitId": "phu-binh-tam-vuong",
+          "at": [
+            0,
+            12
+          ],
+          "behavior": "charge"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "units": [
+        {
+          "id": "pb-8",
+          "unitId": "phu-binh-tam-vuong",
+          "at": [
+            17,
+            0
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "pbc-3",
+          "unitId": "cung-phu-binh",
+          "at": [
+            19,
+            0
+          ],
+          "behavior": "in-range"
+        },
+        {
+          "id": "pb-9",
+          "unitId": "phu-binh-tam-vuong",
+          "at": [
+            0,
+            14
+          ],
+          "behavior": "charge"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "vu-duc",
+      "trigger": {
+        "defeated": "vu-duc-vuong"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p4-ch10-quang-phuc"
+        },
+        {
+          "type": "morale",
+          "faction": "enemy",
+          "value": -20
+        }
+      ]
+    },
+    {
+      "id": "chinh-chay",
+      "trigger": {
+        "defeated": "dong-chinh-vuong"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Đông Chinh Vương bỏ chạy khỏi cấm thành."
+        }
+      ]
+    },
+    {
+      "id": "thanh-chay",
+      "trigger": {
+        "defeated": "duc-thanh-vuong"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Dực Thánh Vương bỏ chạy khỏi cấm thành."
+        }
+      ]
+    },
+    {
+      "id": "lau-trong",
+      "trigger": {
+        "reached": "lau-trong"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p4-ch10-lau-trong"
+        },
+        {
+          "type": "morale",
+          "faction": "enemy",
+          "value": -10
+        },
+        {
+          "type": "morale",
+          "faction": "player",
+          "value": 5
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong kho điện",
+      "at": [
+        23,
+        14
+      ],
+      "loot": {
+        "promo": "thien-menh-an"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương ngoài cửa Quảng Phúc",
+      "at": [
+        0,
+        3
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Giữ Thái tử Phật Mã, hạ Vũ Đức Vương",
+      "condition": {
+        "type": "all",
+        "of": [
+          {
+            "type": "protect-unit",
+            "unitId": "ly-phat-ma"
+          },
+          {
+            "type": "defeat-unit",
+            "unitId": "vu-duc-vuong"
+          }
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "hai-vuong",
+        "text": "Đẩy lui cả Đông Chinh Vương và Dực Thánh Vương",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "defeat-unit",
+              "unitId": "dong-chinh-vuong"
+            },
+            {
+              "type": "defeat-unit",
+              "unitId": "duc-thanh-vuong"
+            }
+          ]
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "phung-hieu",
+        "text": "Lê Phụng Hiểu tự tay hạ Vũ Đức Vương",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "down-by:le-phung-hieu:vu-duc-vuong",
+          "value": 1
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không ai gục, xong trong 10 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 10
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "thien-menh-an": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Vũ Đức Vương giữ quanh cửa Quảng Phúc phía tây. Đông Chinh Vương đánh từ cửa bắc Long Thành.",
+    "Đông Chinh Vương và Dực Thánh Vương về 0 HP thì chạy thoát, đúng như sử chép.",
+    "Đánh trống ở lầu trống góc đông bắc thì quân ba vương núng thế."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "ly-phat-ma",
+      "le-phung-hieu",
+      "ly-nhan-nghia"
+    ]
+  },
+  "dialogues": {
+    "pre": "p4-ch10-pre",
+    "post": "p4-ch10-post"
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        23,
+        13
+      ],
+      "name": "Lò rèn cấm quân",
+      "loot": {
+        "weapon": "kiem-sat"
+      }
+    },
+    {
+      "id": "lau-trong",
+      "at": [
+        29,
+        3
+      ],
+      "name": "Lầu trống",
+      "loot": {
+        "materials": 1
+      }
+    }
+  ]
+}

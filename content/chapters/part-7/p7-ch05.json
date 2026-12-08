@@ -1,0 +1,538 @@
+{
+  "id": "p7-ch05",
+  "part": 7,
+  "stage": 2,
+  "number": 5,
+  "title": "Trinh Sát Bến Hải Triều (1390)",
+  "context": "Tháng giêng năm 1390 Chế Bồng Nga cùng Nguyên Diệu đem hơn 100 chiến thuyền đến xem đồn quân ta ở Hải Triều. Tiểu thần của Bồng Nga là Ba Lậu Kê bị trách phạt, sợ bị giết, trốn sang quân ta và chỉ chiếc thuyền sơn xanh là thuyền của vua Chiêm (Toàn thư). Cuộc đón người trong đêm, tiểu tướng Chiêm và Hồ Nguyên Trừng có mặt ở Hải Triều là hư cấu.",
+  "seed": 7105,
+  "map": {
+    "legend": {
+      "d": "dike",
+      "f": "forest",
+      "h": "hill",
+      ".": "plain",
+      "l": "reeds",
+      "r": "river",
+      "w": "shallow-water",
+      "L": "smithy",
+      "v": "village"
+    },
+    "rows": [
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "wwwwww..wwwwwwwwwwwwwwww..wwwwww",
+      "............f...f.......ll...d..",
+      "...f......llf...........ll...d..",
+      "..........ll.........h.......d..",
+      ".................ff..........d..",
+      ".................ff..........d..",
+      "...............h.............d..",
+      "................................",
+      "....................lll......d..",
+      ".........ff.........lll......d..",
+      ".........ff..................d..",
+      "........................ff...d..",
+      "......h.................ff...d..",
+      ".............ll.................",
+      ".......f.....ll.................",
+      ".......f...........fff.....h..L.",
+      "ff.lll.........vv..fff..........",
+      "ff............wwww.fff..........",
+      "ff............wwww.fff.........."
+    ]
+  },
+  "areas": {
+    "trai-ta": {
+      "rect": [
+        30,
+        4,
+        31,
+        15
+      ]
+    },
+    "trai-chiem": {
+      "rect": [
+        0,
+        4,
+        9,
+        14
+      ]
+    },
+    "gac-g-1": {
+      "rect": [
+        4,
+        4,
+        10,
+        8
+      ]
+    },
+    "gac-g-2": {
+      "rect": [
+        5,
+        10,
+        11,
+        14
+      ]
+    },
+    "gac-g-3": {
+      "rect": [
+        9,
+        5,
+        14,
+        10
+      ]
+    },
+    "gac-g-4": {
+      "rect": [
+        11,
+        10,
+        17,
+        15
+      ]
+    },
+    "gac-g-5": {
+      "rect": [
+        12,
+        4,
+        17,
+        8
+      ]
+    },
+    "lang-chai": {
+      "tiles": [
+        [
+          15,
+          19
+        ],
+        [
+          16,
+          19
+        ]
+      ]
+    }
+  },
+  "turnLimit": 10,
+  "startingSupply": 55,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "tran-khat-chan",
+      "unitId": "tran-khat-chan",
+      "at": [
+        22,
+        8
+      ]
+    },
+    {
+      "id": "luong-nguyen-buu",
+      "unitId": "luong-nguyen-buu",
+      "at": [
+        19,
+        5
+      ]
+    },
+    {
+      "id": "pham-nguu-tat",
+      "unitId": "pham-nguu-tat",
+      "at": [
+        22,
+        9
+      ]
+    },
+    {
+      "id": "pham-to-thu",
+      "unitId": "pham-to-thu",
+      "at": [
+        23,
+        7
+      ]
+    },
+    {
+      "id": "ho-nguyen-trung",
+      "unitId": "ho-nguyen-trung",
+      "at": [
+        30,
+        8
+      ]
+    },
+    {
+      "id": "ha-duc-lan",
+      "unitId": "ha-duc-lan",
+      "at": [
+        30,
+        9
+      ]
+    },
+    {
+      "id": "sung-1",
+      "unitId": "hoa-khi-thu-p7",
+      "at": [
+        31,
+        7
+      ]
+    },
+    {
+      "id": "cq-1",
+      "unitId": "cam-quan-p7",
+      "at": [
+        24,
+        10
+      ]
+    },
+    {
+      "id": "ba-lau-ke",
+      "unitId": "ba-lau-ke",
+      "at": [
+        7,
+        4
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "tieu-tuong",
+      "unitId": "tuong-chiem-p7",
+      "at": [
+        2,
+        7
+      ],
+      "behavior": "hold",
+      "onZeroHp": "capture"
+    },
+    {
+      "id": "trai-1",
+      "unitId": "trai-chiem-p7",
+      "at": [
+        1,
+        9
+      ]
+    },
+    {
+      "id": "trai-2",
+      "unitId": "trai-chiem-p7",
+      "at": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "g-1",
+      "unitId": "linh-chiem-p7",
+      "at": [
+        7,
+        6
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-g-1"
+    },
+    {
+      "id": "g-2",
+      "unitId": "linh-chiem-p7",
+      "at": [
+        8,
+        12
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-g-2"
+    },
+    {
+      "id": "g-3",
+      "unitId": "cung-chiem-p7",
+      "at": [
+        11,
+        8
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-g-3"
+    },
+    {
+      "id": "g-4",
+      "unitId": "linh-chiem-p7",
+      "at": [
+        14,
+        12
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-g-4"
+    },
+    {
+      "id": "g-5",
+      "unitId": "linh-chiem-p7",
+      "at": [
+        14,
+        5
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-g-5"
+    },
+    {
+      "id": "g-6",
+      "unitId": "voi-chiem-p7",
+      "at": [
+        1,
+        12
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "tc-1",
+      "unitId": "thuyen-chiem-p7",
+      "at": [
+        9,
+        1
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "tc-2",
+      "unitId": "thuyen-chiem-p7",
+      "at": [
+        18,
+        1
+      ],
+      "behavior": "hold"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "lo",
+      "trigger": {
+        "turn": 4,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Trong doanh Chiêm có tiếng trống: họ biết Ba Lậu Kê đã bỏ trốn!"
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "g-1",
+            "g-2",
+            "g-3",
+            "g-4",
+            "g-5",
+            "g-6",
+            "tc-1",
+            "tc-2"
+          ],
+          "behavior": "charge"
+        },
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "lc-1",
+              "unitId": "linh-chiem-p7",
+              "at": [
+                0,
+                6
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "lc-2",
+              "unitId": "linh-chiem-p7",
+              "at": [
+                0,
+                11
+              ],
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gap",
+      "trigger": {
+        "turn": 1,
+        "phase": "player"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p7-ch05-ba-lau-ke"
+        }
+      ]
+    },
+    {
+      "id": "ve",
+      "trigger": {
+        "reached": "trai-ta",
+        "unitId": "ba-lau-ke"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p7-ch05-thuyen-xanh"
+        }
+      ]
+    },
+    {
+      "id": "lang-chai",
+      "trigger": {
+        "reached": "lang-chai"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p7-ch05-lang-chai"
+        },
+        {
+          "type": "set-vision",
+          "value": 6
+        }
+      ]
+    }
+  ],
+  "vision": 4,
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương ở làng chài",
+      "at": [
+        16,
+        19
+      ],
+      "loot": {
+        "weapon": "no-cung"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trong bãi lau",
+      "at": [
+        3,
+        19
+      ],
+      "loot": {
+        "promo": "an-trien"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương trên đồi",
+      "at": [
+        21,
+        6
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Đưa Ba Lậu Kê về doanh quân ta (bờ đê phía đông)",
+      "condition": {
+        "type": "reach-tile",
+        "unitId": "ba-lau-ke",
+        "area": "trai-ta"
+      }
+    },
+    "secondary": [
+      {
+        "id": "bat",
+        "text": "Bắt sống tiểu tướng Chiêm (hư cấu)",
+        "condition": {
+          "type": "defeat-unit",
+          "unitId": "tieu-tuong"
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "buu",
+        "text": "Lương Nguyên Bưu đứng kề Ba Lậu Kê khi hết lượt ít nhất 2 lượt",
+        "condition": {
+          "type": "adjacent-turns",
+          "a": "luong-nguyen-buu",
+          "b": "ba-lau-ke",
+          "turns": 2
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không ai gục, xong trong 6 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 6
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "binh-phu": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Đêm: chỉ thấy địch trong 4 ô (Lương Nguyên Bưu thấy trong 4 ô dù tầm nhìn thấp hơn). Lính gác Chiêm chỉ đánh khi quân ta bước vào khu của họ.",
+    "Lượt 4 doanh Chiêm biết Ba Lậu Kê bỏ trốn và đổ ra đuổi. Ba Lậu Kê gục là thua.",
+    "Làng chài phía nam có đuốc và người thuộc bến: tới đó thì nhìn xa hơn trong đêm."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "tran-khat-chan",
+      "luong-nguyen-buu",
+      "ba-lau-ke"
+    ]
+  },
+  "dialogues": {
+    "pre": "p7-ch05-pre",
+    "post": "p7-ch05-post"
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        30,
+        18
+      ],
+      "name": "Lò rèn sau đê",
+      "loot": {
+        "weapon": "kiem-sat"
+      }
+    },
+    {
+      "id": "lang-c",
+      "at": [
+        15,
+        19
+      ],
+      "name": "Làng chài",
+      "loot": {
+        "item": "thuoc-nam"
+      }
+    }
+  ]
+}

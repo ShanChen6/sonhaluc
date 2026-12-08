@@ -1,0 +1,399 @@
+{
+  "id": "p8-ch13",
+  "part": 8,
+  "stage": 3,
+  "number": 13,
+  "title": "Hội Thề Đông Quan (1427)",
+  "context": "Tháng 12 năm 1427 Lê Lợi cùng Vương Thông hội thề ở phía nam thành Đông Quan, hẹn ngày rút quân. Tướng sĩ đòi giết, Nguyễn Trãi can, vua dụ không giết kẻ đã hàng; nghĩa quân cấp 500 thuyền, lương thảo đường bộ, ngựa cho quân Minh về nước; ngày 17 Vương Thông đi (Toàn thư). Toàn thư không chép trận đánh nào lúc rút quân: toán quân Minh không chịu rút trong chương này là **hư cấu** để có trận cuối.",
+  "seed": 8112,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "f": "forest",
+      "h": "hill",
+      "W": "citadel-wall",
+      "P": "palace",
+      "G": "gate",
+      "R": "river",
+      "w": "shallow-water",
+      "=": "road"
+    },
+    "rows": [
+      "RRRRRRRRRRRRRRRRRRRRRR",
+      "RRRRRRRRRRRRRRRRRRRRRR",
+      "..w....f....=....f..w.",
+      ".......ff...=...ff....",
+      "..f....f....=....f....",
+      "..........hh=.........",
+      "..WWWW......=......f..",
+      "..WPPW.....h=h........",
+      "..WPPG======.....ff...",
+      "..WWWW.....f..f.......",
+      "wwwwwwwwwwwwwwwwwwwwww",
+      "RRRRRRRRRRRRRRRRRRRRRR"
+    ]
+  },
+  "areas": {
+    "ai-bac": {
+      "rect": [
+        11,
+        2,
+        13,
+        2
+      ]
+    },
+    "ben-tay": {
+      "rect": [
+        0,
+        2,
+        1,
+        3
+      ]
+    },
+    "ben-bac": {
+      "rect": [
+        18,
+        0,
+        21,
+        1
+      ]
+    },
+    "dong-quan": {
+      "rect": [
+        3,
+        7,
+        4,
+        8
+      ]
+    }
+  },
+  "turnLimit": 12,
+  "startingSupply": 60,
+  "startingMorale": 70,
+  "player": [
+    {
+      "id": "le-loi",
+      "unitId": "le-loi",
+      "at": [
+        7,
+        9
+      ]
+    },
+    {
+      "id": "nguyen-trai",
+      "unitId": "nguyen-trai",
+      "at": [
+        8,
+        9
+      ]
+    },
+    {
+      "id": "tran-nguyen-han",
+      "unitId": "tran-nguyen-han",
+      "at": [
+        9,
+        7
+      ]
+    },
+    {
+      "id": "nguyen-xi",
+      "unitId": "nguyen-xi",
+      "at": [
+        10,
+        9
+      ]
+    },
+    {
+      "id": "pham-van-xao",
+      "unitId": "pham-van-xao",
+      "at": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "xe-1",
+      "unitId": "xe-luong-cap",
+      "at": [
+        7,
+        8
+      ]
+    },
+    {
+      "id": "xe-2",
+      "unitId": "xe-luong-cap",
+      "at": [
+        8,
+        8
+      ]
+    },
+    {
+      "id": "thuyen-1",
+      "unitId": "doan-thuyen-cap",
+      "at": [
+        2,
+        1
+      ]
+    },
+    {
+      "id": "thuyen-2",
+      "unitId": "doan-thuyen-cap",
+      "at": [
+        3,
+        1
+      ]
+    },
+    {
+      "id": "tq-1",
+      "unitId": "thuy-quan-lam-son",
+      "at": [
+        4,
+        1
+      ]
+    },
+    {
+      "id": "td-1",
+      "unitId": "thiet-dot-lam-son",
+      "at": [
+        9,
+        8
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "rut-1",
+      "unitId": "linh-minh",
+      "at": [
+        3,
+        7
+      ],
+      "behavior": "flee",
+      "goalArea": "ben-tay",
+      "tag": "rut"
+    },
+    {
+      "id": "rut-2",
+      "unitId": "linh-minh",
+      "at": [
+        4,
+        7
+      ],
+      "behavior": "flee",
+      "goalArea": "ben-tay",
+      "tag": "rut"
+    },
+    {
+      "id": "rut-3",
+      "unitId": "no-minh",
+      "at": [
+        4,
+        8
+      ],
+      "behavior": "flee",
+      "goalArea": "ben-tay",
+      "tag": "rut"
+    },
+    {
+      "id": "kr-chi-huy",
+      "unitId": "quan-minh-khong-rut",
+      "at": [
+        17,
+        4
+      ],
+      "behavior": "hold",
+      "tag": "kr"
+    },
+    {
+      "id": "kr-1",
+      "unitId": "quan-minh-khong-rut",
+      "at": [
+        16,
+        3
+      ],
+      "behavior": "charge",
+      "tag": "kr"
+    },
+    {
+      "id": "kr-2",
+      "unitId": "quan-minh-khong-rut",
+      "at": [
+        18,
+        5
+      ],
+      "behavior": "charge",
+      "tag": "kr"
+    },
+    {
+      "id": "kr-3",
+      "unitId": "quan-minh-khong-rut",
+      "at": [
+        7,
+        3
+      ],
+      "behavior": "charge",
+      "tag": "minh"
+    },
+    {
+      "id": "kr-4",
+      "unitId": "quan-minh-khong-rut",
+      "at": [
+        8,
+        4
+      ],
+      "behavior": "charge",
+      "tag": "minh"
+    },
+    {
+      "id": "kr-5",
+      "unitId": "thuyen-minh",
+      "at": [
+        12,
+        0
+      ],
+      "behavior": "charge",
+      "tag": "minh"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 4,
+      "units": [
+        {
+          "id": "kr-6",
+          "unitId": "quan-minh-khong-rut",
+          "at": [
+            21,
+            6
+          ],
+          "behavior": "charge",
+          "tag": "minh"
+        },
+        {
+          "id": "kr-7",
+          "unitId": "thuyen-minh",
+          "at": [
+            21,
+            1
+          ],
+          "behavior": "charge",
+          "tag": "minh"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "the",
+      "trigger": {
+        "turn": 1,
+        "phase": "player"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p8-ch13-hoi-the"
+        }
+      ]
+    }
+  ],
+  "talks": [
+    {
+      "by": "nguyen-trai",
+      "target": "kr-chi-huy",
+      "tag": "kr",
+      "join": true,
+      "scene": "p8-ch13-khong-rut"
+    }
+  ],
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Đưa hai xe lương tới ải phía bắc và hai đoàn thuyền tới bến phía đông bắc",
+      "condition": {
+        "type": "all",
+        "of": [
+          {
+            "type": "units-in-area",
+            "area": "ai-bac",
+            "units": [
+              "xe-1",
+              "xe-2"
+            ]
+          },
+          {
+            "type": "units-in-area",
+            "area": "ben-bac",
+            "units": [
+              "thuyen-1",
+              "thuyen-2"
+            ]
+          }
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "khong-giet",
+        "text": "Không hạ người Minh nào đang rút về nước",
+        "condition": {
+          "type": "counter-at-most",
+          "counter": "down:rut",
+          "value": 0
+        },
+        "reward": {
+          "materials": 3
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "trai",
+        "text": "Nguyễn Trãi khuyên toán quân cố thủ ở phía đông bỏ giáo",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "talk:kr-chi-huy",
+          "value": 1
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không ai gục, xe và thuyền nguyên vẹn",
+        "condition": {
+          "type": "no-unit-lost"
+        },
+        "reward": {
+          "items": {
+            "thien-menh-an": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Xe lương đi theo đường lớn lên ải phía bắc; thuyền đi ngược sông phía bắc về bến đông bắc. Cả bốn phải đứng trong vùng đích cùng lúc.",
+    "Quân Minh đang rút (ra từ thành Đông Quan, đi về phía tây bắc) không đánh ai: hạ họ là mất nhiệm vụ phụ. Nguyễn Trãi đứng kề tên chỉ huy cố thủ phía đông và chọn Đối thoại: cả toán bỏ giáo theo ta."
+  ],
+  "rewards": {
+    "materials": 4
+  },
+  "deployment": {
+    "forced": [
+      "le-loi",
+      "nguyen-trai",
+      "tran-nguyen-han",
+      "nguyen-xi",
+      "pham-van-xao"
+    ]
+  },
+  "dialogues": {
+    "pre": "p8-ch13-pre",
+    "post": "p8-ch13-post"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "$comment": "Đồ dùng trong trận (docs/design/v10/npc-cua-hang-thao-luyen.md mục 2.4). Số tạm.",
+  "items": [
+    {
+      "id": "thuoc-tri-thuong",
+      "name": "Thuốc trị thương",
+      "effect": {
+        "type": "heal",
+        "value": 10
+      },
+      "uses": 3
+    },
+    {
+      "id": "thuoc-nam",
+      "name": "Thuốc nam",
+      "effect": {
+        "type": "heal",
+        "value": 20
+      },
+      "uses": 3
+    },
+    {
+      "id": "luong-kho",
+      "name": "Lương khô",
+      "effect": {
+        "type": "supply",
+        "value": 5
+      },
+      "uses": 1
+    },
+    {
+      "id": "ruou-khao-quan",
+      "name": "Rượu khao quân",
+      "effect": {
+        "type": "morale",
+        "value": 5
+      },
+      "uses": 1
+    }
+  ]
+}

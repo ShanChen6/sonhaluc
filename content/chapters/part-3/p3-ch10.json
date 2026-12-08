@@ -1,0 +1,560 @@
+{
+  "id": "p3-ch10",
+  "part": 3,
+  "stage": 3,
+  "number": 10,
+  "title": "Hạ Thành Indrapura",
+  "context": "Năm 982 quân Đại Cồ Việt đánh vào kinh thành Chiêm Thành, chém vua Chiêm Bế Mi Thuế tại trận, bắt được rất nhiều người, phá san thành trì rồi về (Toàn thư).",
+  "seed": 2310,
+  "map": {
+    "legend": {
+      "W": "citadel-wall",
+      "f": "forest",
+      "g": "gate",
+      "h": "hill",
+      "P": "palace",
+      ".": "plain",
+      "l": "reeds",
+      "r": "river",
+      "=": "road",
+      "w": "shallow-water",
+      "L": "smithy",
+      "v": "village"
+    },
+    "rows": [
+      "rrrrrww.........................",
+      "rrrrrww..fff..L..............hh.",
+      "rrrrrww..fff....................",
+      "rrrrrww..fff.....WWWWWWWWWWWWWWW",
+      "rrrrrww..........W.............W",
+      "rrrrrww..........W.vv..v.......W",
+      "rrrrrww......hh..g.............W",
+      "rrrrrww..........W.......WWWWWWW",
+      "rrrrrww...h......W.......W.....W",
+      "rrrrrll..........W.......W.PPP.W",
+      "rrrrrll..........W......=g.PPP.W",
+      "rrrrrll==========g=======W.PPP.W",
+      "rrrrrll..........W.......W.PPP.W",
+      "rrrrrww..........W..ff...W.....W",
+      "rrrrrww.ff.......W..ff...WWWWWWW",
+      "rrrrrww.ff.......g.............W",
+      "rrrrrww..........W.v...v.......W",
+      "rrrrrww.....fff..W.............W",
+      "rrrrrww.....fff..WWWWWWWWWWWWWWW",
+      "rrrrrww.vv..fff.......hh........",
+      "rrrrrww..v..................v...",
+      "rrrrrww........................."
+    ]
+  },
+  "areas": {
+    "truoc-cong": {
+      "rect": [
+        13,
+        5,
+        16,
+        16
+      ]
+    },
+    "xom-phu": {
+      "tiles": [
+        [
+          9,
+          19
+        ]
+      ]
+    }
+  },
+  "turnLimit": 18,
+  "startingSupply": 70,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "le-hoan",
+      "unitId": "le-hoan-p3",
+      "at": [
+        9,
+        11
+      ]
+    },
+    {
+      "id": "pham-cu-lang",
+      "unitId": "pham-cu-lang",
+      "at": [
+        10,
+        10
+      ]
+    },
+    {
+      "id": "duong-van-nga",
+      "unitId": "duong-van-nga",
+      "at": [
+        8,
+        12
+      ]
+    },
+    {
+      "id": "ngo-tu-canh",
+      "unitId": "ngo-tu-canh",
+      "at": [
+        10,
+        12
+      ]
+    },
+    {
+      "id": "tu-muc",
+      "unitId": "tu-muc",
+      "at": [
+        9,
+        9
+      ]
+    },
+    {
+      "id": "td-bo-1",
+      "unitId": "quan-thap-dao-bo",
+      "at": [
+        10,
+        11
+      ]
+    },
+    {
+      "id": "td-cung-1",
+      "unitId": "quan-thap-dao-cung",
+      "at": [
+        8,
+        10
+      ]
+    },
+    {
+      "id": "td-ky-1",
+      "unitId": "quan-thap-dao-ky",
+      "at": [
+        8,
+        11
+      ]
+    },
+    {
+      "id": "thuy-1",
+      "unitId": "thuy-quan-dai-co-viet",
+      "at": [
+        3,
+        9
+      ]
+    },
+    {
+      "id": "thuy-2",
+      "unitId": "thuy-quan-dai-co-viet",
+      "at": [
+        3,
+        13
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "chiem-1",
+      "unitId": "quan-chiem",
+      "at": [
+        14,
+        7
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "chiem-2",
+      "unitId": "quan-chiem",
+      "at": [
+        14,
+        14
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "chiem-3",
+      "unitId": "quan-chiem",
+      "at": [
+        15,
+        11
+      ],
+      "behavior": "guard-area",
+      "guardArea": "truoc-cong"
+    },
+    {
+      "id": "chiem-cung-1",
+      "unitId": "cung-chiem",
+      "at": [
+        16,
+        8
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "chiem-cung-2",
+      "unitId": "cung-chiem",
+      "at": [
+        16,
+        13
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "chiem-thuyen-1",
+      "unitId": "thuyen-chien-chiem",
+      "at": [
+        2,
+        2
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "chiem-thuyen-2",
+      "unitId": "thuyen-chien-chiem",
+      "at": [
+        2,
+        19
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "be-mi-thue",
+      "unitId": "be-mi-thue",
+      "at": [
+        28,
+        10
+      ],
+      "behavior": "hold",
+      "isBoss": true
+    },
+    {
+      "id": "ve-1",
+      "unitId": "quan-chiem",
+      "at": [
+        26,
+        9
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "ve-2",
+      "unitId": "quan-chiem",
+      "at": [
+        26,
+        12
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "trong-cung",
+      "unitId": "cung-chiem",
+      "at": [
+        24,
+        11
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "cong-1",
+      "unitId": "cong-thanh-chiem",
+      "at": [
+        17,
+        6
+      ],
+      "tag": "cong"
+    },
+    {
+      "id": "cong-2",
+      "unitId": "cong-thanh-chiem",
+      "at": [
+        17,
+        11
+      ],
+      "tag": "cong"
+    },
+    {
+      "id": "cong-3",
+      "unitId": "cong-thanh-chiem",
+      "at": [
+        17,
+        15
+      ],
+      "tag": "cong"
+    },
+    {
+      "id": "chiem-4",
+      "unitId": "quan-chiem",
+      "at": [
+        20,
+        7
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "chiem-cung-3",
+      "unitId": "cung-chiem",
+      "at": [
+        21,
+        15
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "chiem-5",
+      "unitId": "quan-chiem",
+      "at": [
+        22,
+        4
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "chiem-thuyen-3",
+      "unitId": "thuyen-chien-chiem",
+      "at": [
+        1,
+        11
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "gac-xom",
+      "unitId": "quan-chiem",
+      "at": [
+        10,
+        18
+      ],
+      "behavior": "in-range"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "pha-cong",
+      "trigger": {
+        "counter": "down:cong",
+        "atLeast": 1
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p3-ch10-cong"
+        },
+        {
+          "type": "notice",
+          "text": "Một cổng thành Chiêm đã vỡ. Bế Mi Thuế ra đánh."
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "be-mi-thue",
+            "ve-1",
+            "ve-2"
+          ],
+          "behavior": "charge"
+        }
+      ]
+    },
+    {
+      "id": "ba-cong",
+      "trigger": {
+        "counter": "down:cong",
+        "atLeast": 3
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Cả ba cổng đã vỡ: quân trong thành rối loạn."
+        },
+        {
+          "type": "morale",
+          "faction": "enemy",
+          "value": -20
+        },
+        {
+          "type": "morale",
+          "faction": "player",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "id": "xom-phu",
+      "trigger": {
+        "reached": "xom-phu"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p3-ch10-xom-phu"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "phu-viet-1",
+              "unitId": "dan-binh",
+              "at": [
+                8,
+                19
+              ],
+              "auto": true,
+              "behavior": "charge"
+            },
+            {
+              "id": "phu-viet-2",
+              "unitId": "dan-binh",
+              "at": [
+                9,
+                20
+              ],
+              "auto": true,
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Kho báu trong cung",
+      "at": [
+        30,
+        13
+      ],
+      "loot": {
+        "promo": "thien-menh-an"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Kho lương trong thành",
+      "at": [
+        19,
+        17
+      ],
+      "supply": 10
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương bên đồi",
+      "at": [
+        30,
+        0
+      ],
+      "loot": {
+        "weapon": "dai-dao"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Hạ vua Chiêm Bế Mi Thuế",
+      "condition": {
+        "type": "defeat-unit",
+        "unitId": "be-mi-thue"
+      }
+    },
+    "secondary": [
+      {
+        "id": "cu-lang",
+        "text": "Phạm Cự Lạng hạ ít nhất 3 địch",
+        "condition": {
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "pham-cu-lang"
+          ],
+          "value": 3
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "tu-tay",
+        "text": "Lê Hoàn tự tay hạ Bế Mi Thuế",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "down-by:le-hoan:be-mi-thue",
+          "value": 1
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ba-cong",
+        "text": "Phá cả 3 cổng thành, thắng trong 12 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "counter-at-least",
+              "counter": "down:cong",
+              "value": 3
+            },
+            {
+              "type": "turns-at-most",
+              "value": 12
+            }
+          ]
+        },
+        "reward": {
+          "weapons": [
+            "dai-dao"
+          ]
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Thành có ba cổng. Phá một cổng là Bế Mi Thuế ra đánh; phá cả ba thì quân Chiêm mất Sĩ khí.",
+    "Thuyền Chiêm trên sông phía tây đánh vào sườn. Bế Mi Thuế ngồi trong nội thành phía đông.",
+    "Lính Chiêm canh một xóm phu người Việt bị bắt ở phía tây nam: giải phóng họ thì có thêm người đánh."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "le-hoan"
+    ]
+  },
+  "dialogues": {
+    "pre": "p3-ch10-pre",
+    "post": "p3-ch10-post"
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        14,
+        1
+      ],
+      "name": "Lò rèn ngoài thành",
+      "loot": {
+        "weapon": "giao-sat"
+      }
+    },
+    {
+      "id": "xom-phu",
+      "at": [
+        9,
+        19
+      ],
+      "name": "Xóm phu người Việt",
+      "loot": {
+        "item": "thuoc-nam"
+      }
+    }
+  ]
+}

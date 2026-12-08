@@ -1,0 +1,655 @@
+{
+  "id": "p2-ch07",
+  "part": 2,
+  "stage": 2,
+  "number": 7,
+  "title": "Kế Sách \"Hòa Thân\"",
+  "context": "Ngô Nhật Khánh giữ Đường Lâm, Ngô Xương Xí giữ Bình Kiều, đều là dòng dõi Ngô Vương. Toàn thư chép Nhật Khánh về hàng; Bộ Lĩnh lấy mẹ Nhật Khánh làm vợ, gả con gái cho Nhật Khánh để ràng buộc. Việc gặp cả hai trên một bản đồ là sắp đặt của game.",
+  "seed": 2206,
+  "map": {
+    "legend": {
+      "W": "citadel-wall",
+      "f": "forest",
+      "F": "fort",
+      "g": "gate",
+      "G": "gate-closed",
+      "h": "hill",
+      "P": "palace",
+      ".": "plain",
+      "l": "reeds",
+      "=": "road",
+      "L": "smithy",
+      "s": "swamp",
+      "v": "village"
+    },
+    "rows": [
+      ".............fff.............fff",
+      ".vv...........P..............fff",
+      ".v..........hhhhh...WWWWGWWWWfff",
+      "..............=.....WF......Wfff",
+      "..............=.....W...PPP.Wfff",
+      "..............=....=g...PPP.W...",
+      "..............=....=W...PPP.W...",
+      "====================W.......W...",
+      ".....=.............=W......FW...",
+      ".....=...ffff......=WWWWWWWWW...",
+      ".....=...ffff......=............",
+      ".....=...ffff..hhh.=..ffff......",
+      ".....=.........hhh.=..ffff....Lv",
+      "..WWWgWWWW.....hhh.=............",
+      "..W......W.........=............",
+      "..W......W.........==========...",
+      "..W.PPP..W......................",
+      "..W.PPP..W.sssss.........lllllll",
+      "..W......W.sssss.........ll...ll",
+      "..WF.....W.sssss.........ll.v.ll",
+      "..WWWWWWWW...............ll...ll",
+      ".........................lllllll"
+    ]
+  },
+  "areas": {
+    "trong": {
+      "rect": [
+        21,
+        3,
+        27,
+        8
+      ]
+    },
+    "su-gia-vung": {
+      "rect": [
+        25,
+        17,
+        31,
+        21
+      ]
+    },
+    "den-tho": {
+      "tiles": [
+        [
+          14,
+          1
+        ]
+      ]
+    },
+    "cong-bac": {
+      "tiles": [
+        [
+          24,
+          2
+        ]
+      ]
+    }
+  },
+  "turnLimit": 10,
+  "startingSupply": 60,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "dinh-bo-linh",
+      "unitId": "dinh-bo-linh",
+      "at": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "dinh-lien",
+      "unitId": "dinh-lien",
+      "at": [
+        3,
+        6
+      ]
+    },
+    {
+      "id": "pham-phong-at",
+      "unitId": "pham-phong-at",
+      "at": [
+        4,
+        7
+      ]
+    },
+    {
+      "id": "nguyen-bac",
+      "unitId": "nguyen-bac",
+      "at": [
+        2,
+        8
+      ]
+    },
+    {
+      "id": "dinh-dien",
+      "unitId": "dinh-dien",
+      "at": [
+        3,
+        8
+      ]
+    },
+    {
+      "id": "luu-co",
+      "unitId": "luu-co",
+      "at": [
+        2,
+        7
+      ]
+    },
+    {
+      "id": "trinh-tu",
+      "unitId": "trinh-tu",
+      "at": [
+        1,
+        7
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "nhat-khanh",
+      "unitId": "ngo-nhat-khanh",
+      "at": [
+        25,
+        5
+      ],
+      "behavior": "hold",
+      "isBoss": true,
+      "tag": "duong-lam"
+    },
+    {
+      "id": "lam-1",
+      "unitId": "quan-duong-lam",
+      "at": [
+        19,
+        4
+      ],
+      "behavior": "hold",
+      "tag": "duong-lam"
+    },
+    {
+      "id": "lam-2",
+      "unitId": "quan-duong-lam",
+      "at": [
+        19,
+        6
+      ],
+      "behavior": "hold",
+      "tag": "duong-lam"
+    },
+    {
+      "id": "lam-3",
+      "unitId": "cung-duong-lam",
+      "at": [
+        22,
+        6
+      ],
+      "behavior": "in-range",
+      "tag": "duong-lam"
+    },
+    {
+      "id": "lam-4",
+      "unitId": "quan-duong-lam",
+      "at": [
+        24,
+        3
+      ],
+      "behavior": "hold",
+      "tag": "duong-lam"
+    },
+    {
+      "id": "xuong-xi",
+      "unitId": "ngo-xuong-xi",
+      "at": [
+        5,
+        16
+      ],
+      "behavior": "hold",
+      "isBoss": true,
+      "tag": "binh-kieu"
+    },
+    {
+      "id": "kieu-1",
+      "unitId": "quan-binh-kieu",
+      "at": [
+        5,
+        14
+      ],
+      "behavior": "hold",
+      "tag": "binh-kieu"
+    },
+    {
+      "id": "kieu-2",
+      "unitId": "quan-binh-kieu",
+      "at": [
+        4,
+        12
+      ],
+      "behavior": "hold",
+      "tag": "binh-kieu"
+    },
+    {
+      "id": "kieu-3",
+      "unitId": "quan-binh-kieu",
+      "at": [
+        6,
+        12
+      ],
+      "behavior": "hold",
+      "tag": "binh-kieu"
+    },
+    {
+      "id": "giac-1",
+      "unitId": "giac-bien",
+      "at": [
+        27,
+        18
+      ],
+      "behavior": "guard-area",
+      "guardArea": "su-gia-vung"
+    },
+    {
+      "id": "giac-2",
+      "unitId": "giac-bien",
+      "at": [
+        28,
+        20
+      ],
+      "behavior": "guard-area",
+      "guardArea": "su-gia-vung"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "ha-nhat-khanh",
+      "trigger": {
+        "defeated": "nhat-khanh"
+      },
+      "if": {
+        "type": "not",
+        "of": {
+          "type": "counter-at-least",
+          "counter": "talk:nhat-khanh",
+          "value": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "ngo-ha",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "ha-lam-1",
+      "trigger": {
+        "defeated": "lam-1"
+      },
+      "if": {
+        "type": "not",
+        "of": {
+          "type": "counter-at-least",
+          "counter": "talk:nhat-khanh",
+          "value": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "ngo-ha",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "ha-lam-2",
+      "trigger": {
+        "defeated": "lam-2"
+      },
+      "if": {
+        "type": "not",
+        "of": {
+          "type": "counter-at-least",
+          "counter": "talk:nhat-khanh",
+          "value": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "ngo-ha",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "ha-lam-3",
+      "trigger": {
+        "defeated": "lam-3"
+      },
+      "if": {
+        "type": "not",
+        "of": {
+          "type": "counter-at-least",
+          "counter": "talk:nhat-khanh",
+          "value": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "ngo-ha",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "ha-lam-4",
+      "trigger": {
+        "defeated": "lam-4"
+      },
+      "if": {
+        "type": "not",
+        "of": {
+          "type": "counter-at-least",
+          "counter": "talk:nhat-khanh",
+          "value": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "ngo-ha",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "ha-xuong-xi",
+      "trigger": {
+        "defeated": "xuong-xi"
+      },
+      "if": {
+        "type": "not",
+        "of": {
+          "type": "counter-at-least",
+          "counter": "talk:xuong-xi",
+          "value": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "ngo-ha",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "ha-kieu-1",
+      "trigger": {
+        "defeated": "kieu-1"
+      },
+      "if": {
+        "type": "not",
+        "of": {
+          "type": "counter-at-least",
+          "counter": "talk:xuong-xi",
+          "value": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "ngo-ha",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "ha-kieu-2",
+      "trigger": {
+        "defeated": "kieu-2"
+      },
+      "if": {
+        "type": "not",
+        "of": {
+          "type": "counter-at-least",
+          "counter": "talk:xuong-xi",
+          "value": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "ngo-ha",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "ha-kieu-3",
+      "trigger": {
+        "defeated": "kieu-3"
+      },
+      "if": {
+        "type": "not",
+        "of": {
+          "type": "counter-at-least",
+          "counter": "talk:xuong-xi",
+          "value": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "ngo-ha",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "qua-tay",
+      "trigger": {
+        "counter": "ngo-ha",
+        "atLeast": 4
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Máu họ Ngô đã đổ quá nhiều: không còn đường hòa thân. Hãy rút quân làm lại."
+        }
+      ]
+    },
+    {
+      "id": "den-tho",
+      "trigger": {
+        "reached": "den-tho"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p2-ch07-den-tho"
+        },
+        {
+          "type": "set-tiles",
+          "area": "cong-bac",
+          "terrain": "gate"
+        },
+        {
+          "type": "morale",
+          "faction": "player",
+          "value": 5
+        }
+      ]
+    }
+  ],
+  "talks": [
+    {
+      "by": "dinh-bo-linh",
+      "target": "nhat-khanh",
+      "tag": "duong-lam",
+      "join": false,
+      "scene": "p2-ch07-nhat-khanh"
+    },
+    {
+      "by": "dinh-bo-linh",
+      "target": "xuong-xi",
+      "tag": "binh-kieu",
+      "join": false,
+      "scene": "p2-ch07-xuong-xi"
+    },
+    {
+      "by": "luu-co",
+      "target": "xuong-xi",
+      "tag": "binh-kieu",
+      "join": false,
+      "scene": "p2-ch07-xuong-xi"
+    }
+  ],
+  "items": [
+    {
+      "id": "su-gia",
+      "tag": "su-gia",
+      "name": "Sứ giả họ Ngô bị giặc trói",
+      "at": [
+        29,
+        19
+      ]
+    },
+    {
+      "id": "ruong-hiem",
+      "tag": "ruong",
+      "name": "Rương của giặc biển",
+      "at": [
+        31,
+        21
+      ],
+      "loot": {
+        "promo": "binh-phu"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Đối thoại thu phục Ngô Nhật Khánh và Ngô Xương Xí, hạ không quá 3 lính họ Ngô",
+      "condition": {
+        "type": "all",
+        "of": [
+          {
+            "type": "counter-at-least",
+            "counter": "talk:nhat-khanh",
+            "value": 1
+          },
+          {
+            "type": "counter-at-least",
+            "counter": "talk:xuong-xi",
+            "value": 1
+          },
+          {
+            "type": "counter-at-most",
+            "counter": "ngo-ha",
+            "value": 3
+          }
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "su-gia",
+        "text": "Cứu sứ giả họ Ngô bị giặc trói ở góc đông nam",
+        "condition": {
+          "type": "collect",
+          "itemTag": "su-gia",
+          "count": 1
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "muu-si",
+        "text": "Lưu Cơ đứng kề Đinh Bộ Lĩnh khi hết lượt ít nhất 2 lượt",
+        "condition": {
+          "type": "adjacent-turns",
+          "a": "luu-co",
+          "b": "dinh-bo-linh",
+          "turns": 2
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "khong-mau",
+        "text": "Không hạ lính họ Ngô nào, xong trong 8 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "counter-at-most",
+              "counter": "ngo-ha",
+              "value": 0
+            },
+            {
+              "type": "turns-at-most",
+              "value": 8
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "an-trien": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Đinh Bộ Lĩnh đứng kề Ngô Nhật Khánh hoặc Ngô Xương Xí rồi chọn \"Đối thoại\". Lưu Cơ cũng thuyết được Ngô Xương Xí.",
+    "Lính họ Ngô đứng giữ chỗ, chỉ đánh người tới gần: đi vòng, đừng giết quá 3 người.",
+    "Trên đồi phía bắc có đền thờ Ngô Vương. Người giữ đền quen người trong trại Đường Lâm.",
+    "Hai người họ Ngô không theo đội sang chương sau."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "dinh-bo-linh",
+      "luu-co"
+    ]
+  },
+  "dialogues": {
+    "pre": "p2-ch07-pre",
+    "post": "p2-ch07-post"
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        30,
+        12
+      ],
+      "name": "Lò rèn ven đường",
+      "loot": {
+        "weapon": "kiem-sat"
+      }
+    },
+    {
+      "id": "xom-tay",
+      "at": [
+        1,
+        1
+      ],
+      "name": "Xóm tây",
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ]
+}

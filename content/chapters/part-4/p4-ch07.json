@@ -1,0 +1,508 @@
+{
+  "id": "p4-ch07",
+  "part": 4,
+  "stage": 2,
+  "number": 7,
+  "title": "Dẹp Loạn Cử Long (1011)",
+  "context": "Năm 1011, giặc Cử Long ở Ái Châu hung hăng, hai triều Đinh, Lê không dẹp nổi. Lý Thái Tổ đem sáu quân đi đánh, đốt bộ lạc, bắt kẻ đầu sỏ đem về (Toàn thư). Đá chắn đường và ba trại là chi tiết của game; đầu sỏ không định danh.",
+  "seed": 4107,
+  "map": {
+    "legend": {
+      "f": "forest",
+      "h": "hill",
+      "M": "mountain",
+      ".": "plain",
+      "=": "road",
+      "L": "smithy",
+      "v": "village"
+    },
+    "rows": [
+      "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM",
+      ".L.......MM..........MM.........",
+      "..fff....MM...vv.....MM.........",
+      "..fff....MM...v..fff.MM.........",
+      "..fff....MM......fff.MM..hh.....",
+      ".........MM......fff.MM.........",
+      ".........MM.ff.......MM....=....",
+      ".....hh..MM.ff.......MM....=....",
+      ".........MM..........MM....=....",
+      ".........MM..........MM....=.ff.",
+      "==========.======....MM....=.ff.",
+      "................=....MM....=.ff.",
+      ".........MM.....=.hh.MM....=....",
+      ".........MM.....=....MM....=....",
+      ".........MM.....======.=====....",
+      "...ffff..MM.fff.................",
+      "...ffff..MM.fff......MM.......h.",
+      "...ffff..MM.fff......MM.fff.....",
+      ".vv......MM.fff......MM.fff.....",
+      ".........MM..........MM.fff.....",
+      ".........MM..........MM.......v.",
+      "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM"
+    ]
+  },
+  "areas": {
+    "ban-san": {
+      "tiles": [
+        [
+          15,
+          2
+        ]
+      ]
+    },
+    "loi-san": {
+      "tiles": [
+        [
+          21,
+          3
+        ],
+        [
+          22,
+          3
+        ]
+      ]
+    }
+  },
+  "turnLimit": 15,
+  "startingSupply": 70,
+  "startingMorale": 65,
+  "player": [
+    {
+      "id": "ly-cong-uan",
+      "unitId": "ly-cong-uan-p4",
+      "at": [
+        2,
+        10
+      ]
+    },
+    {
+      "id": "le-phung-hieu",
+      "unitId": "le-phung-hieu",
+      "at": [
+        3,
+        10
+      ]
+    },
+    {
+      "id": "ly-nhan-nghia",
+      "unitId": "ly-nhan-nghia",
+      "at": [
+        1,
+        10
+      ]
+    },
+    {
+      "id": "dao-cam-moc",
+      "unitId": "dao-cam-moc",
+      "at": [
+        2,
+        9
+      ]
+    },
+    {
+      "id": "van-hanh",
+      "unitId": "van-hanh",
+      "at": [
+        2,
+        11
+      ]
+    },
+    {
+      "id": "dt-bo-1",
+      "unitId": "quan-dien-tien",
+      "at": [
+        3,
+        9
+      ]
+    },
+    {
+      "id": "dt-bo-2",
+      "unitId": "quan-dien-tien",
+      "at": [
+        3,
+        11
+      ]
+    },
+    {
+      "id": "dt-ky-1",
+      "unitId": "ky-dien-tien",
+      "at": [
+        4,
+        10
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "da-1",
+      "unitId": "da-chan",
+      "at": [
+        9,
+        10
+      ]
+    },
+    {
+      "id": "da-2",
+      "unitId": "da-chan",
+      "at": [
+        10,
+        11
+      ]
+    },
+    {
+      "id": "da-3",
+      "unitId": "da-chan",
+      "at": [
+        21,
+        14
+      ]
+    },
+    {
+      "id": "da-4",
+      "unitId": "da-chan",
+      "at": [
+        22,
+        15
+      ]
+    },
+    {
+      "id": "trai-1",
+      "unitId": "trai-cu-long",
+      "at": [
+        16,
+        4
+      ],
+      "tag": "trai"
+    },
+    {
+      "id": "trai-2",
+      "unitId": "trai-cu-long",
+      "at": [
+        28,
+        4
+      ],
+      "tag": "trai"
+    },
+    {
+      "id": "trai-3",
+      "unitId": "trai-cu-long",
+      "at": [
+        29,
+        18
+      ],
+      "tag": "trai"
+    },
+    {
+      "id": "dau-so",
+      "unitId": "thu-linh-cu-long",
+      "at": [
+        27,
+        9
+      ],
+      "behavior": "hold",
+      "isBoss": true,
+      "onZeroHp": "capture"
+    },
+    {
+      "id": "cl-1",
+      "unitId": "quan-cu-long",
+      "at": [
+        7,
+        5
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "cl-2",
+      "unitId": "quan-cu-long",
+      "at": [
+        7,
+        15
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "cl-3",
+      "unitId": "quan-cu-long",
+      "at": [
+        13,
+        11
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "cl-4",
+      "unitId": "quan-cu-long",
+      "at": [
+        18,
+        15
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "cl-5",
+      "unitId": "quan-cu-long",
+      "at": [
+        26,
+        10
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "cl-6",
+      "unitId": "quan-cu-long",
+      "at": [
+        28,
+        16
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "clc-1",
+      "unitId": "cung-cu-long",
+      "at": [
+        15,
+        8
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "clc-2",
+      "unitId": "cung-cu-long",
+      "at": [
+        17,
+        2
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "clc-3",
+      "unitId": "cung-cu-long",
+      "at": [
+        26,
+        7
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "cl-7",
+      "unitId": "quan-cu-long",
+      "at": [
+        24,
+        3
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "clc-4",
+      "unitId": "cung-cu-long",
+      "at": [
+        30,
+        14
+      ],
+      "behavior": "in-range"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "pha-trai",
+      "trigger": {
+        "counter": "down:trai",
+        "atLeast": 3
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Cả ba trại Cử Long đã phá. Quân Cử Long rối loạn."
+        },
+        {
+          "type": "morale",
+          "faction": "enemy",
+          "value": -15
+        }
+      ]
+    },
+    {
+      "id": "da-vo",
+      "trigger": {
+        "defeated": "da-1"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p4-ch07-da"
+        }
+      ]
+    },
+    {
+      "id": "ban-san",
+      "trigger": {
+        "reached": "ban-san"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "loi-san",
+          "terrain": "plain"
+        },
+        {
+          "type": "scene",
+          "id": "p4-ch07-ban-san"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong trại",
+      "at": [
+        29,
+        2
+      ],
+      "loot": {
+        "promo": "binh-phu"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương thợ săn",
+      "at": [
+        13,
+        18
+      ],
+      "loot": {
+        "weapon": "no-cung"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương bỏ lại",
+      "at": [
+        3,
+        3
+      ],
+      "supply": 6
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Bắt sống đầu sỏ Cử Long",
+      "condition": {
+        "type": "defeat-unit",
+        "unitId": "dau-so"
+      }
+    },
+    "secondary": [
+      {
+        "id": "trai",
+        "text": "Phá cả 3 trại Cử Long",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "down:trai",
+          "value": 3
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "phung-hieu",
+        "text": "Lê Phụng Hiểu hạ ít nhất 2 địch",
+        "condition": {
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "le-phung-hieu"
+          ],
+          "value": 2
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không ai gục, xong trong 12 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 12
+            }
+          ]
+        },
+        "reward": {
+          "weapons": [
+            "dai-dao"
+          ]
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Hai khe núi bị đá chắn: kỵ binh không qua được núi, bộ binh qua núi rất chậm. Lê Phụng Hiểu đánh đá mạnh hơn.",
+    "Đầu sỏ về 0 HP thì bị bắt sống.",
+    "Bản thợ săn ở thung giữa biết lối mòn vượt núi phía bắc, khỏi phá đá ở khe thứ hai."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "ly-cong-uan"
+    ]
+  },
+  "dialogues": {
+    "pre": "p4-ch07-pre",
+    "post": "p4-ch07-post"
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        1,
+        1
+      ],
+      "name": "Lò rèn bản ngoài",
+      "loot": {
+        "weapon": "giao-sat"
+      }
+    },
+    {
+      "id": "ban-san",
+      "at": [
+        15,
+        2
+      ],
+      "name": "Bản thợ săn",
+      "loot": {
+        "item": "luong-kho"
+      }
+    },
+    {
+      "id": "xom-nam",
+      "at": [
+        30,
+        20
+      ],
+      "name": "Xóm phía nam",
+      "loot": {
+        "item": "thuoc-nam"
+      }
+    }
+  ]
+}

@@ -1,0 +1,622 @@
+{
+  "id": "p5-ch11",
+  "part": 5,
+  "stage": 3,
+  "number": 11,
+  "title": "\"Dùng Biện Sĩ Bàn Hòa\" (1077)",
+  "context": "Quân Tống đóng ở bờ bắc sông Như Nguyệt, lương cạn, người chết vì bệnh nhiều. Lý Thường Kiệt sai người sang bàn hòa; Quách Quỳ lui quân, nhưng lấy châu Quảng Nguyên của ta (Toàn thư chép quân Tống lui; việc sai sứ chép trong sách Tống và Việt sử lược). Ba lý lẽ và đường đi của sứ giả là chi tiết của game.",
+  "seed": 5110,
+  "map": {
+    "legend": {
+      "x": "cliff",
+      "f": "forest",
+      "F": "fort",
+      "g": "gate",
+      "h": "hill",
+      "P": "palace",
+      ".": "plain",
+      "=": "road",
+      "v": "village"
+    },
+    "rows": [
+      ".....................x..........",
+      ".....................x..FFFFFFF.",
+      ".....ffffffffffffffffx..FFPPPFF.",
+      ".....................x..FFPPPFF.",
+      ".....ffffffffff......x..FFPPPFF.",
+      "....x................x..F.....F.",
+      "....x........hh......x..FFFgFFF.",
+      "....x......................=....",
+      "......................======....",
+      "..v.x...=========.....=.........",
+      "....x...=.......=.....=.hh......",
+      "....x...=.......=.....=.........",
+      "....xxxxxxxxxxxxxxxxx.=..fff....",
+      "........=.......=======..fff....",
+      "........=.fff............fff....",
+      "..vv....=.fff...................",
+      "........=.fff...................",
+      "=========.........fff.......fff.",
+      "..................fff.......fff.",
+      ".fff..hh..........fff.......fff.",
+      ".fff...........vv...............",
+      ".fff............................"
+    ]
+  },
+  "areas": {
+    "truoc-trai": {
+      "rect": [
+        26,
+        7,
+        28,
+        7
+      ]
+    },
+    "nguoi-dan": {
+      "tiles": [
+        [
+          2,
+          9
+        ]
+      ]
+    },
+    "loi-rung": {
+      "tiles": [
+        [
+          21,
+          3
+        ]
+      ]
+    }
+  },
+  "turnLimit": 12,
+  "startingSupply": 60,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "su-gia",
+      "unitId": "su-gia-ly",
+      "at": [
+        1,
+        17
+      ]
+    },
+    {
+      "id": "ly-thuong-kiet",
+      "unitId": "ly-thuong-kiet",
+      "at": [
+        2,
+        17
+      ]
+    },
+    {
+      "id": "cq-1",
+      "unitId": "cam-quan-ly",
+      "at": [
+        1,
+        16
+      ]
+    },
+    {
+      "id": "cq-2",
+      "unitId": "cam-quan-ly",
+      "at": [
+        3,
+        17
+      ]
+    },
+    {
+      "id": "cung-1",
+      "unitId": "cung-thu-ly",
+      "at": [
+        2,
+        18
+      ]
+    },
+    {
+      "id": "ky-1",
+      "unitId": "ky-binh-ly",
+      "at": [
+        0,
+        16
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "quach-quy",
+      "unitId": "quach-quy",
+      "at": [
+        27,
+        3
+      ],
+      "behavior": "hold",
+      "isBoss": true,
+      "onZeroHp": "retreat"
+    },
+    {
+      "id": "ve-1",
+      "unitId": "canh-tong",
+      "at": [
+        26,
+        5
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "ve-2",
+      "unitId": "canh-tong",
+      "at": [
+        28,
+        5
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "si-1",
+      "unitId": "si-quan-tong",
+      "at": [
+        9,
+        13
+      ],
+      "behavior": "hold",
+      "tag": "si-1"
+    },
+    {
+      "id": "si-1-b",
+      "unitId": "linh-tong",
+      "at": [
+        9,
+        14
+      ],
+      "behavior": "hold",
+      "tag": "si-1"
+    },
+    {
+      "id": "si-2",
+      "unitId": "si-quan-tong",
+      "at": [
+        15,
+        10
+      ],
+      "behavior": "hold",
+      "tag": "si-2"
+    },
+    {
+      "id": "si-2-b",
+      "unitId": "linh-tong",
+      "at": [
+        15,
+        11
+      ],
+      "behavior": "hold",
+      "tag": "si-2"
+    },
+    {
+      "id": "si-3",
+      "unitId": "si-quan-tong",
+      "at": [
+        22,
+        11
+      ],
+      "behavior": "hold",
+      "tag": "si-3"
+    },
+    {
+      "id": "si-3-b",
+      "unitId": "no-tong",
+      "at": [
+        23,
+        11
+      ],
+      "behavior": "hold",
+      "tag": "si-3"
+    },
+    {
+      "id": "tuan-1",
+      "unitId": "ky-tong-p5",
+      "at": [
+        12,
+        7
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "tuan-2",
+      "unitId": "ky-tong-p5",
+      "at": [
+        28,
+        11
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "tuan-3",
+      "unitId": "linh-tong",
+      "at": [
+        5,
+        15
+      ],
+      "behavior": "charge"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 4,
+      "units": [
+        {
+          "id": "tuan-4",
+          "unitId": "ky-tong-p5",
+          "at": [
+            31,
+            9
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "tuan-5",
+          "unitId": "linh-tong",
+          "at": [
+            18,
+            21
+          ],
+          "behavior": "charge"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "ve-trai-1",
+      "trigger": {
+        "counter": "talk:si-1",
+        "atLeast": 1
+      },
+      "effects": [
+        {
+          "type": "remove",
+          "units": [
+            "si-1",
+            "si-1-b"
+          ],
+          "text": "Viên quan Tống thu quân về trại, đem lời sứ giả báo lên Quách Quỳ."
+        }
+      ]
+    },
+    {
+      "id": "ve-trai-2",
+      "trigger": {
+        "counter": "talk:si-2",
+        "atLeast": 1
+      },
+      "effects": [
+        {
+          "type": "remove",
+          "units": [
+            "si-2",
+            "si-2-b"
+          ],
+          "text": "Viên quan Tống thu quân về trại, đem lời sứ giả báo lên Quách Quỳ."
+        }
+      ]
+    },
+    {
+      "id": "ve-trai-3",
+      "trigger": {
+        "counter": "talk:si-3",
+        "atLeast": 1
+      },
+      "effects": [
+        {
+          "type": "remove",
+          "units": [
+            "si-3",
+            "si-3-b"
+          ],
+          "text": "Viên quan Tống thu quân về trại, đem lời sứ giả báo lên Quách Quỳ."
+        }
+      ]
+    },
+    {
+      "id": "giet-tuan-1",
+      "trigger": {
+        "defeated": "tuan-1"
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "giet",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "giet-tuan-2",
+      "trigger": {
+        "defeated": "tuan-2"
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "giet",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "giet-tuan-3",
+      "trigger": {
+        "defeated": "tuan-3"
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "giet",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "giet-tuan-4",
+      "trigger": {
+        "defeated": "tuan-4"
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "giet",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "giet-tuan-5",
+      "trigger": {
+        "defeated": "tuan-5"
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "giet",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "giet-ve-1",
+      "trigger": {
+        "defeated": "ve-1"
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "giet",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "giet-ve-2",
+      "trigger": {
+        "defeated": "ve-2"
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "giet",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "du-ly",
+      "trigger": {
+        "counter": "talked",
+        "atLeast": 3
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Ba lý lẽ đã tới tai Quách Quỳ. Đưa sứ giả tới trước trại."
+        }
+      ]
+    },
+    {
+      "id": "giet-quy",
+      "trigger": {
+        "defeated": "quach-quy"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Quách Quỳ bị đánh bỏ chạy. Không còn ai để bàn hòa."
+        }
+      ]
+    },
+    {
+      "id": "nguoi-dan",
+      "trigger": {
+        "reached": "nguoi-dan"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p5-ch11-nguoi-dan"
+        },
+        {
+          "type": "set-tiles",
+          "area": "loi-rung",
+          "terrain": "forest"
+        }
+      ]
+    }
+  ],
+  "talks": [
+    {
+      "by": "su-gia",
+      "target": "si-1",
+      "tag": "si-1",
+      "scene": "p5-ch11-ly-le"
+    },
+    {
+      "by": "su-gia",
+      "target": "si-2",
+      "tag": "si-2",
+      "scene": "p5-ch11-ly-le"
+    },
+    {
+      "by": "su-gia",
+      "target": "si-3",
+      "tag": "si-3",
+      "scene": "p5-ch11-ly-le"
+    }
+  ],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong rừng bắc",
+      "at": [
+        6,
+        2
+      ],
+      "loot": {
+        "promo": "an-trien"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương bên đường",
+      "at": [
+        30,
+        19
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Sứ giả thuyết đủ 3 viên quan Tống, rồi tới trước trại Quách Quỳ, không đánh Quách Quỳ",
+      "condition": {
+        "type": "all",
+        "of": [
+          {
+            "type": "counter-at-least",
+            "counter": "talked",
+            "value": 3
+          },
+          {
+            "type": "reach-tile",
+            "unitId": "su-gia",
+            "area": "truoc-trai"
+          },
+          {
+            "type": "not",
+            "of": {
+              "type": "defeat-unit",
+              "unitId": "quach-quy"
+            }
+          }
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "tam-luot",
+        "text": "Xong trong 10 lượt",
+        "condition": {
+          "type": "turns-at-most",
+          "value": 10
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "ho-tong",
+        "text": "Lý Thường Kiệt đứng kề sứ giả khi hết lượt ít nhất 3 lượt",
+        "condition": {
+          "type": "adjacent-turns",
+          "a": "ly-thuong-kiet",
+          "b": "su-gia",
+          "turns": 3
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "it-mau",
+        "text": "Không ai gục, hạ không quá 2 quân Tống",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "counter-at-most",
+              "counter": "giet",
+              "value": 2
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "thien-menh-an": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Sứ giả đứng kề một viên quan Tống thì dùng Đối thoại: viên quan thu quân về trại. Đủ 3 người rồi mới đưa sứ giả tới ba ô trước trại Quách Quỳ.",
+    "Đánh Quách Quỳ về 0 HP là hỏng việc bàn hòa. Sứ giả gục là thua.",
+    "Người dẫn đường ở xóm phía tây bắc biết lối rừng tới sát trại Quách Quỳ, tránh lính tuần trên đường cái."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "su-gia",
+      "ly-thuong-kiet"
+    ]
+  },
+  "dialogues": {
+    "pre": "p5-ch11-pre",
+    "post": "p5-ch11-post"
+  },
+  "finds": [
+    {
+      "id": "nguoi-dan",
+      "at": [
+        2,
+        9
+      ],
+      "name": "Nhà người dẫn đường",
+      "loot": {
+        "item": "luong-kho"
+      }
+    },
+    {
+      "id": "xom-nam",
+      "at": [
+        16,
+        20
+      ],
+      "name": "Xóm phía nam",
+      "loot": {
+        "materials": 1
+      }
+    }
+  ]
+}

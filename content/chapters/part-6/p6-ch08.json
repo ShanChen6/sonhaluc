@@ -1,0 +1,561 @@
+{
+  "id": "p6-ch08",
+  "part": 6,
+  "stage": 2,
+  "number": 8,
+  "title": "Khí Phách Trần Bình Trọng (1285)",
+  "context": "Năm 1285 Bảo Nghĩa Vương Trần Bình Trọng đánh nhau với giặc ở bãi Đà Mạc, bị bắt; giặc hỏi có muốn làm vương đất Bắc không, ông thét: \"Ta thà làm ma nước Nam chứ không thèm làm vương đất Bắc\", rồi bị giết (Toàn thư). Trận giữ bãi 8 lượt, lũy tre và việc câu giờ cho hai vua là cách game dựng trận.",
+  "seed": 6107,
+  "map": {
+    "legend": {
+      "f": "forest",
+      "F": "fort",
+      "h": "hill",
+      ".": "plain",
+      "R": "rampart",
+      "r": "river",
+      "w": "shallow-water",
+      "s": "swamp",
+      "v": "village"
+    },
+    "rows": [
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww",
+      "s.s....s....s..s..s..ss...s...s.",
+      "......s...ff......s.ffss........",
+      "..........ff........ff....s...s.",
+      "......ss....s..ss....ssss.ss.ss.",
+      ".ssRRRRRRs..RRRRRRRR...RRRRRR...",
+      "....s...s..s....s..s..s......s..",
+      ".....s.s..ss.s..s..s.ss......s..",
+      "........h..............h........",
+      "................................",
+      "......RRRRRRR......RRRRRRR......",
+      "ffff........................ffff",
+      "ffff........................ffff",
+      "ffff........................ffff",
+      "..............FFFF..............",
+      ".ffffvv.....h.F..F.h.....vvffff.",
+      ".ffff.........F..F.........ffff.",
+      ".ffff.........FFFF.........ffff."
+    ]
+  },
+  "areas": {
+    "lang-tre": {
+      "tiles": [
+        [
+          6,
+          19
+        ]
+      ]
+    },
+    "luy-moi": {
+      "tiles": [
+        [
+          9,
+          17
+        ],
+        [
+          10,
+          17
+        ],
+        [
+          11,
+          17
+        ],
+        [
+          12,
+          17
+        ],
+        [
+          13,
+          17
+        ],
+        [
+          14,
+          17
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          18,
+          17
+        ],
+        [
+          19,
+          17
+        ],
+        [
+          20,
+          17
+        ],
+        [
+          21,
+          17
+        ],
+        [
+          22,
+          17
+        ]
+      ]
+    }
+  },
+  "turnLimit": 8,
+  "startingSupply": 50,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "tran-binh-trong",
+      "unitId": "tran-binh-trong",
+      "at": [
+        15,
+        16
+      ]
+    },
+    {
+      "id": "cq-1",
+      "unitId": "cam-quan-tran",
+      "at": [
+        13,
+        13
+      ]
+    },
+    {
+      "id": "cq-2",
+      "unitId": "cam-quan-tran",
+      "at": [
+        18,
+        13
+      ]
+    },
+    {
+      "id": "cq-3",
+      "unitId": "cam-quan-tran",
+      "at": [
+        10,
+        10
+      ]
+    },
+    {
+      "id": "cq-4",
+      "unitId": "cam-quan-tran",
+      "at": [
+        21,
+        10
+      ]
+    },
+    {
+      "id": "cung-1",
+      "unitId": "cung-thu-tran",
+      "at": [
+        14,
+        12
+      ]
+    },
+    {
+      "id": "cung-2",
+      "unitId": "cung-thu-tran",
+      "at": [
+        17,
+        12
+      ]
+    },
+    {
+      "id": "dan-1",
+      "unitId": "dan-binh-tran",
+      "at": [
+        5,
+        10
+      ]
+    },
+    {
+      "id": "dan-2",
+      "unitId": "dan-binh-tran",
+      "at": [
+        26,
+        10
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "tn-1",
+      "unitId": "thuyen-nguyen",
+      "at": [
+        6,
+        2
+      ],
+      "behavior": "charge",
+      "tag": "nguyen"
+    },
+    {
+      "id": "tn-2",
+      "unitId": "thuyen-nguyen",
+      "at": [
+        15,
+        1
+      ],
+      "behavior": "charge",
+      "tag": "nguyen"
+    },
+    {
+      "id": "tn-3",
+      "unitId": "thuyen-nguyen",
+      "at": [
+        25,
+        2
+      ],
+      "behavior": "charge",
+      "tag": "nguyen"
+    },
+    {
+      "id": "ln-1",
+      "unitId": "linh-nguyen",
+      "at": [
+        4,
+        5
+      ],
+      "behavior": "charge",
+      "tag": "nguyen"
+    },
+    {
+      "id": "ln-2",
+      "unitId": "linh-nguyen",
+      "at": [
+        14,
+        5
+      ],
+      "behavior": "charge",
+      "tag": "nguyen"
+    },
+    {
+      "id": "ln-3",
+      "unitId": "linh-nguyen",
+      "at": [
+        27,
+        5
+      ],
+      "behavior": "charge",
+      "tag": "nguyen"
+    },
+    {
+      "id": "cn-1",
+      "unitId": "cung-nguyen",
+      "at": [
+        17,
+        4
+      ],
+      "behavior": "in-range",
+      "tag": "nguyen"
+    },
+    {
+      "id": "kb-1",
+      "unitId": "ky-nguyen",
+      "at": [
+        31,
+        10
+      ],
+      "behavior": "charge",
+      "tag": "nguyen"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 2,
+      "units": [
+        {
+          "id": "ln-4",
+          "unitId": "linh-nguyen",
+          "at": [
+            0,
+            4
+          ],
+          "behavior": "charge",
+          "tag": "nguyen"
+        },
+        {
+          "id": "ln-5",
+          "unitId": "linh-nguyen",
+          "at": [
+            31,
+            4
+          ],
+          "behavior": "charge",
+          "tag": "nguyen"
+        },
+        {
+          "id": "cn-2",
+          "unitId": "cung-nguyen",
+          "at": [
+            8,
+            4
+          ],
+          "behavior": "in-range",
+          "tag": "nguyen"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "units": [
+        {
+          "id": "kb-2",
+          "unitId": "ky-nguyen",
+          "at": [
+            31,
+            13
+          ],
+          "behavior": "charge",
+          "tag": "nguyen"
+        },
+        {
+          "id": "kb-3",
+          "unitId": "ky-nguyen",
+          "at": [
+            0,
+            13
+          ],
+          "behavior": "charge",
+          "tag": "nguyen"
+        },
+        {
+          "id": "pho-1",
+          "unitId": "pho-tuong-nguyen",
+          "at": [
+            16,
+            4
+          ],
+          "behavior": "charge",
+          "tag": "nguyen"
+        },
+        {
+          "id": "ln-6",
+          "unitId": "linh-nguyen",
+          "at": [
+            22,
+            4
+          ],
+          "behavior": "charge",
+          "tag": "nguyen"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "units": [
+        {
+          "id": "ln-7",
+          "unitId": "linh-nguyen",
+          "at": [
+            3,
+            4
+          ],
+          "behavior": "charge",
+          "tag": "nguyen"
+        },
+        {
+          "id": "ln-8",
+          "unitId": "linh-nguyen",
+          "at": [
+            28,
+            4
+          ],
+          "behavior": "charge",
+          "tag": "nguyen"
+        },
+        {
+          "id": "cn-3",
+          "unitId": "cung-nguyen",
+          "at": [
+            12,
+            4
+          ],
+          "behavior": "in-range",
+          "tag": "nguyen"
+        },
+        {
+          "id": "kb-4",
+          "unitId": "ky-nguyen",
+          "at": [
+            31,
+            11
+          ],
+          "behavior": "charge",
+          "tag": "nguyen"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "muoi",
+      "trigger": {
+        "counter": "down:nguyen",
+        "atLeast": 10
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Đã hạ mười toán giặc. Bãi Đà Mạc vẫn chưa vỡ."
+        }
+      ]
+    },
+    {
+      "id": "cuoi",
+      "trigger": {
+        "turn": 8,
+        "phase": "player"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p6-ch08-cuoi"
+        }
+      ]
+    },
+    {
+      "id": "lang-tre",
+      "trigger": {
+        "reached": "lang-tre"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p6-ch08-lang-tre"
+        },
+        {
+          "type": "set-tiles",
+          "area": "luy-moi",
+          "terrain": "rampart"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong đồn",
+      "at": [
+        15,
+        19
+      ],
+      "loot": {
+        "promo": "an-trien"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương bỏ lại",
+      "at": [
+        30,
+        21
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Giữ bãi Đà Mạc hết lượt 8",
+      "condition": {
+        "type": "turn-reached",
+        "value": 9
+      }
+    },
+    "secondary": [
+      {
+        "id": "muoi",
+        "text": "Hạ ít nhất 10 đơn vị địch",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "down:nguyen",
+          "value": 10
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "trong",
+        "text": "Trần Bình Trọng hạ ít nhất 3 địch",
+        "condition": {
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "tran-binh-trong"
+          ],
+          "value": 3
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không đơn vị nào gục",
+        "condition": {
+          "type": "no-unit-lost"
+        },
+        "reward": {
+          "items": {
+            "binh-phu": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Giặc đổ bộ từ sông phía bắc rồi tràn qua bãi lầy; hai hàng lũy tre giúp quân ta giữ chỗ.",
+    "Trần Bình Trọng gục trước lượt 8 là thua. Chương này kết đúng như sử chép.",
+    "Làng tre phía tây nam có tre chặt sẵn: tới đó dân dựng thêm một hàng lũy trước đồn."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "tran-binh-trong"
+    ]
+  },
+  "dialogues": {
+    "pre": "p6-ch08-pre",
+    "post": "p6-ch08-post"
+  },
+  "finds": [
+    {
+      "id": "lang-tre",
+      "at": [
+        6,
+        19
+      ],
+      "name": "Làng tre Đà Mạc",
+      "loot": {
+        "item": "luong-kho"
+      }
+    },
+    {
+      "id": "xom-dong",
+      "at": [
+        26,
+        19
+      ],
+      "name": "Xóm phía đông",
+      "loot": {
+        "materials": 1
+      }
+    }
+  ]
+}

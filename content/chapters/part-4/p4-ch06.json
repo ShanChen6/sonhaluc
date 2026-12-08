@@ -1,0 +1,692 @@
+{
+  "id": "p4-ch06",
+  "part": 4,
+  "stage": 2,
+  "number": 6,
+  "title": "Rồng Bay Trên Thành Đại La",
+  "context": "Năm 1010, ở kinh thành Thăng Long dựng điện Càn Nguyên, cung Thúy Hoa, kho tàng, đắp thành, đào hào, trong thành làm chùa Hưng Thiên (Toàn thư). Giặc cướp quấy nhiễu và trận nước lên là chi tiết của game; đê đầu tiên sử chép là đê Cơ Xá năm 1108, nên game dùng thành đất.",
+  "seed": 4106,
+  "map": {
+    "legend": {
+      "f": "forest",
+      "h": "hill",
+      "m": "mudflat",
+      ".": "plain",
+      "l": "reeds",
+      "r": "river",
+      "=": "road",
+      "w": "shallow-water",
+      "v": "village"
+    },
+    "rows": [
+      "..............wwwww.............",
+      "..ffff.....fff.......fff.....hh.",
+      "..ffff..v..fff.......fff........",
+      "..ffff.............hh...==......",
+      "........................=.......",
+      "....fff.........=.......=.......",
+      ".h..fff.........=.......=...fff.",
+      "................=.......=...fff.",
+      ".........=......=.......=...fff.",
+      "================================",
+      "............ff..................",
+      ".vv.........ff..............vvv.",
+      "mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+      "mmmmmlllmmmmmmm.mmmmmmmmlllmmmmm",
+      "mmmmmlllmmmmmmmmmmmmmmmmlllmmmmm",
+      "mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+      "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr"
+    ]
+  },
+  "areas": {
+    "nen-can-nguyen": {
+      "tiles": [
+        [
+          16,
+          4
+        ]
+      ]
+    },
+    "nen-thuy-hoa": {
+      "tiles": [
+        [
+          20,
+          7
+        ]
+      ]
+    },
+    "nen-kho": {
+      "tiles": [
+        [
+          9,
+          7
+        ]
+      ]
+    },
+    "nen-chua": {
+      "tiles": [
+        [
+          26,
+          3
+        ]
+      ]
+    },
+    "nen-thanh": {
+      "tiles": [
+        [
+          15,
+          13
+        ]
+      ]
+    },
+    "bai-thap": {
+      "rect": [
+        0,
+        12,
+        31,
+        16
+      ]
+    },
+    "xom-chai": {
+      "tiles": [
+        [
+          29,
+          11
+        ]
+      ]
+    }
+  },
+  "turnLimit": 10,
+  "startingSupply": 60,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "ly-cong-uan",
+      "unitId": "ly-cong-uan-p4",
+      "at": [
+        2,
+        9
+      ]
+    },
+    {
+      "id": "dao-cam-moc",
+      "unitId": "dao-cam-moc",
+      "at": [
+        1,
+        8
+      ]
+    },
+    {
+      "id": "van-hanh",
+      "unitId": "van-hanh",
+      "at": [
+        1,
+        9
+      ]
+    },
+    {
+      "id": "le-phung-hieu",
+      "unitId": "le-phung-hieu",
+      "at": [
+        3,
+        10
+      ]
+    },
+    {
+      "id": "ly-nhan-nghia",
+      "unitId": "ly-nhan-nghia",
+      "at": [
+        1,
+        10
+      ]
+    },
+    {
+      "id": "dt-bo-1",
+      "unitId": "quan-dien-tien",
+      "at": [
+        3,
+        8
+      ]
+    },
+    {
+      "id": "dt-cung-1",
+      "unitId": "cung-dien-tien",
+      "at": [
+        2,
+        10
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "giac-1",
+      "unitId": "giac-cuop-dai-la",
+      "at": [
+        26,
+        6
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "giac-2",
+      "unitId": "giac-cuop-dai-la",
+      "at": [
+        28,
+        9
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "giac-c1",
+      "unitId": "cung-cuop-dai-la",
+      "at": [
+        30,
+        4
+      ],
+      "behavior": "in-range"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 3,
+      "units": [
+        {
+          "id": "giac-3",
+          "unitId": "giac-cuop-dai-la",
+          "at": [
+            16,
+            0
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "giac-4",
+          "unitId": "giac-cuop-dai-la",
+          "at": [
+            10,
+            0
+          ],
+          "behavior": "charge"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "units": [
+        {
+          "id": "giac-5",
+          "unitId": "giac-cuop-dai-la",
+          "at": [
+            31,
+            9
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "giac-c2",
+          "unitId": "cung-cuop-dai-la",
+          "at": [
+            31,
+            5
+          ],
+          "behavior": "in-range"
+        },
+        {
+          "id": "giac-6",
+          "unitId": "giac-cuop-dai-la",
+          "at": [
+            31,
+            13
+          ],
+          "behavior": "charge"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "units": [
+        {
+          "id": "giac-7",
+          "unitId": "giac-cuop-dai-la",
+          "at": [
+            4,
+            0
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "giac-8",
+          "unitId": "giac-cuop-dai-la",
+          "at": [
+            22,
+            0
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "giac-9",
+          "unitId": "giac-cuop-dai-la",
+          "at": [
+            31,
+            10
+          ],
+          "behavior": "charge"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "xay-can-nguyen",
+      "trigger": {
+        "reached": "nen-can-nguyen"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "nen-can-nguyen",
+          "terrain": "palace"
+        },
+        {
+          "type": "counter",
+          "name": "xay",
+          "add": 1
+        },
+        {
+          "type": "notice",
+          "text": "Dựng xong điện Càn Nguyên."
+        }
+      ]
+    },
+    {
+      "id": "xay-thuy-hoa",
+      "trigger": {
+        "reached": "nen-thuy-hoa"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "nen-thuy-hoa",
+          "terrain": "palace"
+        },
+        {
+          "type": "counter",
+          "name": "xay",
+          "add": 1
+        },
+        {
+          "type": "notice",
+          "text": "Dựng xong cung Thúy Hoa."
+        }
+      ]
+    },
+    {
+      "id": "xay-kho",
+      "trigger": {
+        "reached": "nen-kho"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "nen-kho",
+          "terrain": "fort"
+        },
+        {
+          "type": "counter",
+          "name": "xay",
+          "add": 1
+        },
+        {
+          "type": "notice",
+          "text": "Dựng xong kho tàng."
+        }
+      ]
+    },
+    {
+      "id": "xay-chua",
+      "trigger": {
+        "reached": "nen-chua"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "nen-chua",
+          "terrain": "palace"
+        },
+        {
+          "type": "counter",
+          "name": "xay",
+          "add": 1
+        },
+        {
+          "type": "notice",
+          "text": "Dựng xong chùa Hưng Thiên."
+        }
+      ]
+    },
+    {
+      "id": "xay-thanh",
+      "trigger": {
+        "reached": "nen-thanh"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "nen-thanh",
+          "terrain": "rampart"
+        },
+        {
+          "type": "counter",
+          "name": "xay",
+          "add": 1
+        },
+        {
+          "type": "notice",
+          "text": "Dựng xong thành đất."
+        }
+      ]
+    },
+    {
+      "id": "thanh-som",
+      "trigger": {
+        "reached": "nen-thanh"
+      },
+      "if": {
+        "type": "not",
+        "of": {
+          "type": "turn-reached",
+          "value": 7
+        }
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "thanh-som",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "lu-7",
+      "trigger": {
+        "turn": 7
+      },
+      "if": {
+        "type": "not",
+        "of": {
+          "type": "counter-at-least",
+          "counter": "thanh-som",
+          "value": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p4-ch06-lu"
+        },
+        {
+          "type": "damage",
+          "area": "bai-thap",
+          "value": 8,
+          "text": "Nước sông lên tràn bãi thấp."
+        }
+      ]
+    },
+    {
+      "id": "lu-8",
+      "trigger": {
+        "turn": 8
+      },
+      "if": {
+        "type": "not",
+        "of": {
+          "type": "counter-at-least",
+          "counter": "thanh-som",
+          "value": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "damage",
+          "area": "bai-thap",
+          "value": 6,
+          "text": "Nước vẫn chưa rút."
+        }
+      ]
+    },
+    {
+      "id": "chan-lu",
+      "trigger": {
+        "turn": 7
+      },
+      "if": {
+        "type": "counter-at-least",
+        "counter": "thanh-som",
+        "value": 1
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Nước sông lên, nhưng thành đất đã chắn bãi thấp."
+        }
+      ]
+    },
+    {
+      "id": "xom-chai",
+      "trigger": {
+        "reached": "xom-chai"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p4-ch06-xom-chai"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "phu-1",
+              "unitId": "dan-binh",
+              "at": [
+                30,
+                11
+              ],
+              "auto": true,
+              "behavior": "charge"
+            },
+            {
+              "id": "phu-2",
+              "unitId": "dan-binh",
+              "at": [
+                28,
+                11
+              ],
+              "auto": true,
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "nen-can-nguyen",
+      "tag": "nen",
+      "name": "Nền điện Càn Nguyên",
+      "at": [
+        16,
+        4
+      ]
+    },
+    {
+      "id": "nen-thuy-hoa",
+      "tag": "nen",
+      "name": "Nền cung Thúy Hoa",
+      "at": [
+        20,
+        7
+      ]
+    },
+    {
+      "id": "nen-kho",
+      "tag": "nen",
+      "name": "Nền kho tàng",
+      "at": [
+        9,
+        7
+      ]
+    },
+    {
+      "id": "nen-chua",
+      "tag": "nen",
+      "name": "Nền chùa Hưng Thiên",
+      "at": [
+        26,
+        3
+      ]
+    },
+    {
+      "id": "nen-thanh",
+      "tag": "nen",
+      "name": "Nền thành đất",
+      "at": [
+        15,
+        13
+      ]
+    },
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương chôn dưới gò",
+      "at": [
+        30,
+        1
+      ],
+      "loot": {
+        "promo": "an-trien"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trong bãi sậy",
+      "at": [
+        6,
+        13
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Dựng đủ 5 công trình của kinh thành",
+      "condition": {
+        "type": "counter-at-least",
+        "counter": "xay",
+        "value": 5
+      }
+    },
+    "secondary": [
+      {
+        "id": "thanh",
+        "text": "Đắp thành đất trước lượt 7",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "thanh-som",
+          "value": 1
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "an-dan",
+        "text": "Vạn Hạnh hồi tổng cộng từ 16 HP",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "healed",
+          "value": 16
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "nhanh",
+        "text": "Không ai gục, xong trong 8 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 8
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "an-trien": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Đứng vào một nền công trình là dựng xong công trình ấy.",
+    "Lượt 7 nước sông lên: quân đứng trên bãi thấp sát sông mất máu, trừ khi thành đất (nền ở bãi phía nam) đã đắp trước đó.",
+    "Xóm chài phía đông ven sông có dân phu muốn góp sức dựng kinh thành."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "ly-cong-uan"
+    ]
+  },
+  "dialogues": {
+    "pre": "p4-ch06-pre",
+    "post": "p4-ch06-post"
+  },
+  "finds": [
+    {
+      "id": "xom-chai",
+      "at": [
+        29,
+        11
+      ],
+      "name": "Xóm chài ven sông",
+      "loot": {
+        "item": "luong-kho"
+      }
+    },
+    {
+      "id": "lang-bac",
+      "at": [
+        8,
+        2
+      ],
+      "name": "Làng Long Đỗ",
+      "loot": {
+        "materials": 1
+      }
+    }
+  ]
+}

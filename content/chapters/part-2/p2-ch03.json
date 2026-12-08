@@ -1,0 +1,437 @@
+{
+  "id": "p2-ch03",
+  "part": 2,
+  "stage": 1,
+  "number": 3,
+  "title": "Thoát Vòng Vây Người Chú",
+  "context": "Người chú của Bộ Lĩnh giận cháu cầm đầu bọn trẻ, đem người đuổi đánh. Toàn thư chép cậu chạy tới cầu Đàm Gia thì cầu gãy, người chú định đâm thì thấy hai con rồng vàng che, sợ mà lui. Chuyện rồng vàng là truyền thuyết; game chỉ giữ chuyện cầu gãy.",
+  "seed": 2202,
+  "map": {
+    "legend": {
+      "b": "bridge",
+      "c": "cave",
+      "C": "cave-sealed",
+      "x": "cliff",
+      "f": "forest",
+      "h": "hill",
+      "M": "mountain",
+      ".": "plain",
+      "l": "reeds",
+      "r": "river",
+      "=": "road",
+      "w": "shallow-water",
+      "s": "swamp",
+      "v": "village"
+    },
+    "rows": [
+      "M......MM.........rr............",
+      "Mc.lll.MM.........rr........vvv.",
+      "M..lll====........rr.........v..",
+      ".......MM=ffff....rr............",
+      "xxCxxxxxx=ffff....rr..lll.......",
+      "xxCxxxxxx=ffff...srr..lll.......",
+      "xxCxxxxxx=ffff...srr..lll.......",
+      "xxCxxxxxx=.......srr............",
+      ".........=........rr............",
+      ".........=........rr............",
+      "..ffff...=........rr............",
+      "..ffff...=========bb============",
+      "..ffff............rr............",
+      "..................rr............",
+      "..........v.......rrs...........",
+      "....hhh...........rrs.....ffff..",
+      "....hhh...........rrs.....ffff..",
+      ".........llll.....rr......ffff..",
+      ".........llll.....rr..lll.......",
+      "ssss.....llll.....ww..lll.......",
+      "ssss..............ww............",
+      "ssss..............rr............"
+    ]
+  },
+  "areas": {
+    "bridge": {
+      "tiles": [
+        [
+          18,
+          11
+        ],
+        [
+          19,
+          11
+        ]
+      ]
+    },
+    "hang": {
+      "tiles": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "hang-tay": {
+      "rect": [
+        0,
+        0,
+        8,
+        3
+      ]
+    },
+    "chua-hoang": {
+      "tiles": [
+        [
+          10,
+          14
+        ]
+      ]
+    },
+    "loi-sau": {
+      "rect": [
+        2,
+        4,
+        2,
+        7
+      ]
+    }
+  },
+  "turnLimit": 12,
+  "startingSupply": 35,
+  "startingMorale": 55,
+  "player": [
+    {
+      "id": "dinh-bo-linh",
+      "unitId": "dinh-bo-linh",
+      "at": [
+        24,
+        11
+      ],
+      "weaponId": "gay-tre"
+    },
+    {
+      "id": "nguyen-bac",
+      "unitId": "nguyen-bac",
+      "at": [
+        25,
+        11
+      ]
+    },
+    {
+      "id": "dinh-dien",
+      "unitId": "dinh-dien",
+      "at": [
+        24,
+        10
+      ]
+    },
+    {
+      "id": "tre-1",
+      "unitId": "tre-chan-trau",
+      "at": [
+        23,
+        10
+      ],
+      "tag": "tre"
+    },
+    {
+      "id": "tre-2",
+      "unitId": "tre-chan-trau",
+      "at": [
+        23,
+        12
+      ],
+      "tag": "tre"
+    },
+    {
+      "id": "tre-3",
+      "unitId": "tre-chan-trau",
+      "at": [
+        25,
+        12
+      ],
+      "tag": "tre"
+    }
+  ],
+  "enemies": [
+    {
+      "id": "nguoi-chu",
+      "unitId": "nguoi-chu-sach-bong",
+      "at": [
+        30,
+        3
+      ],
+      "behavior": "hold",
+      "isBoss": true,
+      "onZeroHp": "retreat"
+    },
+    {
+      "id": "bong-1",
+      "unitId": "trai-trang-sach-bong",
+      "at": [
+        28,
+        9
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "bong-2",
+      "unitId": "trai-trang-sach-bong",
+      "at": [
+        29,
+        12
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "bong-3",
+      "unitId": "trai-trang-sach-bong",
+      "at": [
+        28,
+        14
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "bong-cung",
+      "unitId": "cung-sach-bong",
+      "at": [
+        30,
+        7
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "chan-1",
+      "unitId": "trai-trang-sach-bong",
+      "at": [
+        5,
+        1
+      ],
+      "behavior": "guard-area",
+      "guardArea": "hang-tay"
+    },
+    {
+      "id": "chan-2",
+      "unitId": "cung-sach-bong",
+      "at": [
+        4,
+        3
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "chan-3",
+      "unitId": "trai-trang-sach-bong",
+      "at": [
+        7,
+        3
+      ],
+      "behavior": "guard-area",
+      "guardArea": "hang-tay"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 2,
+      "units": [
+        {
+          "id": "bong-4",
+          "unitId": "trai-trang-sach-bong",
+          "at": [
+            31,
+            9
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "bong-5",
+          "unitId": "trai-trang-sach-bong",
+          "at": [
+            31,
+            14
+          ],
+          "behavior": "charge"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "chu-xuat",
+      "trigger": {
+        "turn": 3,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Người chú cầm giáo đích thân đuổi theo."
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "nguoi-chu"
+          ],
+          "behavior": "charge"
+        }
+      ]
+    },
+    {
+      "id": "cau-gay",
+      "trigger": {
+        "turn": 4
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p2-ch03-t4"
+        },
+        {
+          "type": "set-tiles",
+          "area": "bridge",
+          "terrain": "shallow-water"
+        },
+        {
+          "type": "notice",
+          "text": "Cầu tre ở Đàm Gia gãy. Muốn qua sông phải lội chỗ nước nông phía nam."
+        }
+      ]
+    },
+    {
+      "id": "chua-hoang",
+      "trigger": {
+        "reached": "chua-hoang"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "loi-sau",
+          "terrain": "cave"
+        },
+        {
+          "type": "scene",
+          "id": "p2-ch03-chua-hoang"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "guom",
+      "tag": "guom",
+      "name": "Thanh Gươm Gia Truyền (hư cấu)",
+      "at": [
+        2,
+        20
+      ]
+    },
+    {
+      "id": "luong",
+      "tag": "luong",
+      "name": "Gói lương giấu trong lau",
+      "at": [
+        4,
+        2
+      ],
+      "supply": 6
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Đưa Đinh Bộ Lĩnh tới hang phía tây bắc",
+      "condition": {
+        "type": "reach-tile",
+        "unitId": "dinh-bo-linh",
+        "area": "hang"
+      }
+    },
+    "secondary": [
+      {
+        "id": "guom",
+        "text": "Nhặt Thanh Gươm Gia Truyền ở bãi phía tây nam",
+        "condition": {
+          "type": "collect",
+          "itemTag": "guom",
+          "count": 1
+        },
+        "reward": {
+          "weapons": [
+            "kiem-sat"
+          ]
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "dien",
+        "text": "Đinh Điền hạ ít nhất 2 trai tráng",
+        "condition": {
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "dinh-dien"
+          ],
+          "value": 2
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "tre",
+        "text": "Không trẻ chăn trâu nào gục, xong trong 8 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "counter-at-most",
+              "counter": "down:tre",
+              "value": 0
+            },
+            {
+              "type": "turns-at-most",
+              "value": 8
+            }
+          ]
+        },
+        "reward": {
+          "weapons": [
+            "cung-go"
+          ]
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Lượt 4 cầu tre Đàm Gia gãy: qua sông trước đó, hoặc lội chỗ cạn ở phía nam.",
+    "Người chú ra đuổi từ lượt 3. Đánh ông về 0 HP thì ông bỏ về, không cần thắng ông.",
+    "Người nhà sách Bông chặn sẵn trước cửa hang. Ông sư ở ngôi chùa hoang phía nam biết lối khác vào hang."
+  ],
+  "rewards": {
+    "materials": 1
+  },
+  "deployment": {
+    "forced": [
+      "dinh-bo-linh"
+    ]
+  },
+  "dialogues": {
+    "pre": "p2-ch03-pre",
+    "post": "p2-ch03-post"
+  },
+  "finds": [
+    {
+      "id": "chua-hoang",
+      "at": [
+        10,
+        14
+      ],
+      "name": "Chùa hoang",
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ]
+}

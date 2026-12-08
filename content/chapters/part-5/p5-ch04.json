@@ -1,0 +1,711 @@
+{
+  "id": "p5-ch04",
+  "part": 5,
+  "stage": 1,
+  "number": 4,
+  "title": "Tiên Phát Chế Nhân: Khâm – Liêm (1075)",
+  "context": "Cuối năm 1075 vua sai Lý Thường Kiệt, Tông Đản đem hơn 10 vạn quân đánh Tống; quân thủy, quân bộ đều tiến. Lý Thường Kiệt đánh các châu Khâm, Liêm (Toàn thư). Tướng giữ hai châu không định danh; kho lương và tin báo giữa hai thành là chi tiết của game.",
+  "seed": 5103,
+  "map": {
+    "legend": {
+      "W": "citadel-wall",
+      "f": "forest",
+      "F": "fort",
+      "g": "gate",
+      "h": "hill",
+      ".": "plain",
+      "r": "river",
+      "=": "road",
+      "w": "shallow-water",
+      "L": "smithy",
+      "v": "village"
+    },
+    "rows": [
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww",
+      "wwwwwww.......fff...........wwww",
+      "........L.....fff...WWWgWWW.....",
+      ".vv..............hh.W.....W..fff",
+      "...fff..............W..F..W..fff",
+      "...fff....==========g.....W..fff",
+      "...fff....=.........W.....W.....",
+      "..........=.........WWW=WWW.....",
+      "........hh=..fff....==========..",
+      ".hh.......=..fff..........=.....",
+      "..........=..fff.......WWWgWWWhh",
+      "..........=............W.....W..",
+      "=======================g.....W..",
+      ".......................W..F..W..",
+      ".................ffff..W.....W..",
+      ".....fff....vv...ffff..WWWWWWW..",
+      ".....fff.........ffff.........v.",
+      ".....fff........................"
+    ]
+  },
+  "areas": {
+    "kham": {
+      "tiles": [
+        [
+          23,
+          8
+        ]
+      ]
+    },
+    "liem": {
+      "tiles": [
+        [
+          26,
+          17
+        ]
+      ]
+    },
+    "lang-bien": {
+      "tiles": [
+        [
+          13,
+          19
+        ]
+      ]
+    }
+  },
+  "turnLimit": 14,
+  "startingSupply": 70,
+  "startingMorale": 65,
+  "player": [
+    {
+      "id": "ly-thuong-kiet",
+      "unitId": "ly-thuong-kiet",
+      "at": [
+        2,
+        6
+      ]
+    },
+    {
+      "id": "ly-ke-nguyen",
+      "unitId": "ly-ke-nguyen",
+      "at": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "thuy-1",
+      "unitId": "thuy-quan-p5",
+      "at": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "tien-1",
+      "unitId": "thuyen-cung-ly",
+      "at": [
+        3,
+        1
+      ]
+    },
+    {
+      "id": "thuy-2",
+      "unitId": "thuy-quan-p5",
+      "at": [
+        2,
+        0
+      ]
+    },
+    {
+      "id": "tong-dan",
+      "unitId": "tong-dan",
+      "at": [
+        2,
+        16
+      ]
+    },
+    {
+      "id": "hoang-kim-man",
+      "unitId": "hoang-kim-man",
+      "at": [
+        1,
+        17
+      ]
+    },
+    {
+      "id": "luu-ky",
+      "unitId": "luu-ky",
+      "at": [
+        1,
+        15
+      ]
+    },
+    {
+      "id": "cq-1",
+      "unitId": "cam-quan-ly",
+      "at": [
+        3,
+        16
+      ]
+    },
+    {
+      "id": "cung-1",
+      "unitId": "cung-thu-ly",
+      "at": [
+        0,
+        16
+      ]
+    },
+    {
+      "id": "ky-1",
+      "unitId": "ky-binh-ly",
+      "at": [
+        3,
+        17
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "thu-kham",
+      "unitId": "thu-tuong-tong",
+      "at": [
+        23,
+        8
+      ],
+      "behavior": "hold",
+      "isBoss": true
+    },
+    {
+      "id": "k-1",
+      "unitId": "linh-tong",
+      "at": [
+        22,
+        7
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "k-2",
+      "unitId": "cung-tong-p5",
+      "at": [
+        24,
+        9
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "k-3",
+      "unitId": "linh-tong",
+      "at": [
+        19,
+        8
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "k-4",
+      "unitId": "thuyen-tong",
+      "at": [
+        15,
+        2
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "k-5",
+      "unitId": "thuyen-tong",
+      "at": [
+        11,
+        1
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "thu-liem",
+      "unitId": "thu-tuong-tong",
+      "at": [
+        26,
+        17
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "l-1",
+      "unitId": "linh-tong",
+      "at": [
+        25,
+        15
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "l-2",
+      "unitId": "cung-tong-p5",
+      "at": [
+        27,
+        18
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "l-3",
+      "unitId": "linh-tong",
+      "at": [
+        21,
+        15
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "l-4",
+      "unitId": "linh-tong",
+      "at": [
+        14,
+        17
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "kho-1",
+      "unitId": "kho-luong-tong",
+      "at": [
+        17,
+        10
+      ],
+      "tag": "kho"
+    },
+    {
+      "id": "kho-2",
+      "unitId": "kho-luong-tong",
+      "at": [
+        9,
+        14
+      ],
+      "tag": "kho"
+    },
+    {
+      "id": "kho-3",
+      "unitId": "kho-luong-tong",
+      "at": [
+        30,
+        10
+      ],
+      "tag": "kho"
+    },
+    {
+      "id": "l-5",
+      "unitId": "linh-tong",
+      "at": [
+        25,
+        12
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "k-6",
+      "unitId": "thuyen-tong",
+      "at": [
+        24,
+        3
+      ],
+      "behavior": "charge"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "lay-kham",
+      "trigger": {
+        "reached": "kham"
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "lay-kham",
+          "add": 1
+        },
+        {
+          "type": "notice",
+          "text": "Đã vào sở trị châu Khâm."
+        }
+      ]
+    },
+    {
+      "id": "lay-liem",
+      "trigger": {
+        "reached": "liem"
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "lay-liem",
+          "add": 1
+        },
+        {
+          "type": "notice",
+          "text": "Đã vào sở trị châu Liêm."
+        }
+      ]
+    },
+    {
+      "id": "bao-liem",
+      "trigger": {
+        "turn": 1,
+        "every": 1,
+        "phase": "enemy"
+      },
+      "if": {
+        "type": "all",
+        "of": [
+          {
+            "type": "counter-at-least",
+            "counter": "lay-kham",
+            "value": 1
+          },
+          {
+            "type": "counter-at-most",
+            "counter": "lay-liem",
+            "value": 0
+          },
+          {
+            "type": "counter-at-most",
+            "counter": "bao-liem",
+            "value": 0
+          }
+        ]
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "bao-liem",
+          "add": 1
+        },
+        {
+          "type": "counter",
+          "name": "lo-tin",
+          "add": 1
+        },
+        {
+          "type": "notice",
+          "text": "Tin thành mất đã tới châu Liêm: quân cứu viện kéo về giữ thành."
+        },
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "vl-1",
+              "unitId": "linh-tong",
+              "at": [
+                31,
+                16
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "vl-2",
+              "unitId": "no-tong",
+              "at": [
+                31,
+                17
+              ],
+              "behavior": "in-range"
+            },
+            {
+              "id": "vl-3",
+              "unitId": "linh-tong",
+              "at": [
+                31,
+                18
+              ],
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bao-kham",
+      "trigger": {
+        "turn": 1,
+        "every": 1,
+        "phase": "enemy"
+      },
+      "if": {
+        "type": "all",
+        "of": [
+          {
+            "type": "counter-at-least",
+            "counter": "lay-liem",
+            "value": 1
+          },
+          {
+            "type": "counter-at-most",
+            "counter": "lay-kham",
+            "value": 0
+          },
+          {
+            "type": "counter-at-most",
+            "counter": "bao-kham",
+            "value": 0
+          }
+        ]
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "bao-kham",
+          "add": 1
+        },
+        {
+          "type": "counter",
+          "name": "lo-tin",
+          "add": 1
+        },
+        {
+          "type": "notice",
+          "text": "Tin thành mất đã tới châu Khâm: quân cứu viện kéo về giữ thành."
+        },
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "vk-1",
+              "unitId": "linh-tong",
+              "at": [
+                29,
+                6
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "vk-2",
+              "unitId": "no-tong",
+              "at": [
+                30,
+                6
+              ],
+              "behavior": "in-range"
+            },
+            {
+              "id": "vk-3",
+              "unitId": "thuyen-tong",
+              "at": [
+                28,
+                2
+              ],
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gap",
+      "trigger": {
+        "counter": "lay-kham",
+        "atLeast": 1
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p5-ch04-thanh"
+        }
+      ]
+    },
+    {
+      "id": "lang-bien",
+      "trigger": {
+        "reached": "lang-bien"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p5-ch04-lang-bien"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "dan-bien-1",
+              "unitId": "dan-binh-khe-dong",
+              "at": [
+                12,
+                19
+              ],
+              "auto": true,
+              "behavior": "charge"
+            },
+            {
+              "id": "dan-bien-2",
+              "unitId": "dan-binh-khe-dong",
+              "at": [
+                13,
+                20
+              ],
+              "auto": true,
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong sở trị Khâm",
+      "at": [
+        25,
+        7
+      ],
+      "loot": {
+        "promo": "an-trien"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trong sở trị Liêm",
+      "at": [
+        28,
+        15
+      ],
+      "loot": {
+        "weapon": "no-cung"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương trong rừng",
+      "at": [
+        30,
+        8
+      ],
+      "supply": 6
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Chiếm cả sở trị châu Khâm và châu Liêm trong 14 lượt",
+      "condition": {
+        "type": "all",
+        "of": [
+          {
+            "type": "counter-at-least",
+            "counter": "lay-kham",
+            "value": 1
+          },
+          {
+            "type": "counter-at-least",
+            "counter": "lay-liem",
+            "value": 1
+          }
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "kho",
+        "text": "Phá 3 kho lương của Tống",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "down:kho",
+          "value": 3
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "tong-dan",
+        "text": "Tông Đản hạ ít nhất 2 địch",
+        "condition": {
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "tong-dan"
+          ],
+          "value": 2
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "cat-tin",
+        "text": "Chiếm hai thành trong cùng một lượt (không thành nào kịp báo tin), không ai gục",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "counter-at-most",
+              "counter": "lo-tin",
+              "value": 0
+            },
+            {
+              "type": "no-unit-lost"
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "an-trien": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Cánh thủy (phía bắc) đánh châu Khâm ven biển, cánh bộ (phía nam) đánh châu Liêm. Đứng vào ô đồn giữa thành là chiếm sở trị.",
+    "Chiếm một thành mà hết lượt chưa chiếm thành kia thì tin báo tới, thành kia có quân cứu viện. Chiếm cả hai trong cùng một lượt thì không thành nào kịp báo.",
+    "Làng biên giới trên đường nam có trai tráng khe động sẵn lòng theo cánh bộ."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "ly-thuong-kiet",
+      "tong-dan",
+      "ly-ke-nguyen"
+    ]
+  },
+  "dialogues": {
+    "pre": "p5-ch04-pre",
+    "post": "p5-ch04-post"
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        8,
+        6
+      ],
+      "name": "Lò rèn bến biển",
+      "loot": {
+        "weapon": "giao-sat"
+      }
+    },
+    {
+      "id": "lang-bien",
+      "at": [
+        13,
+        19
+      ],
+      "name": "Làng biên giới",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
+}

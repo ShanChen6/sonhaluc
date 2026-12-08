@@ -1,0 +1,1227 @@
+{
+  "id": "p3-ch11",
+  "part": 3,
+  "stage": 3,
+  "number": 11,
+  "title": "Đào Kênh Đồng Cổ – Bà Hòa (983)",
+  "context": "Khi đi đánh Chiêm Thành, vua qua núi Đồng Cổ tới sông Bà Hòa: đường núi hiểm trở, người ngựa mỏi mệt, đường biển sóng to, bèn sai người đào kênh; năm 983 đào xong, thuyền bè đi lại thuận tiện (Toàn thư). Hổ trên núi, đá lở và cách chia kênh thành năm đoạn là chi tiết của game.",
+  "seed": 3111,
+  "areas": {
+    "kenh-a": {
+      "rect": [
+        9,
+        11,
+        11,
+        11
+      ]
+    },
+    "kenh-b": {
+      "rect": [
+        12,
+        11,
+        14,
+        11
+      ]
+    },
+    "kenh-c": {
+      "rect": [
+        15,
+        11,
+        17,
+        11
+      ]
+    },
+    "kenh-d": {
+      "rect": [
+        18,
+        11,
+        20,
+        11
+      ]
+    },
+    "kenh-e": {
+      "rect": [
+        21,
+        11,
+        23,
+        11
+      ]
+    },
+    "nui-bac": {
+      "tiles": [
+        [
+          11,
+          3
+        ],
+        [
+          12,
+          3
+        ],
+        [
+          13,
+          3
+        ],
+        [
+          14,
+          3
+        ],
+        [
+          15,
+          3
+        ],
+        [
+          16,
+          3
+        ],
+        [
+          17,
+          3
+        ],
+        [
+          18,
+          3
+        ],
+        [
+          19,
+          3
+        ],
+        [
+          20,
+          3
+        ],
+        [
+          21,
+          3
+        ],
+        [
+          11,
+          4
+        ],
+        [
+          12,
+          4
+        ],
+        [
+          13,
+          4
+        ],
+        [
+          14,
+          4
+        ],
+        [
+          15,
+          4
+        ],
+        [
+          16,
+          4
+        ],
+        [
+          17,
+          4
+        ],
+        [
+          18,
+          4
+        ],
+        [
+          19,
+          4
+        ],
+        [
+          20,
+          4
+        ],
+        [
+          21,
+          4
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          12,
+          5
+        ],
+        [
+          13,
+          5
+        ],
+        [
+          14,
+          5
+        ],
+        [
+          15,
+          5
+        ],
+        [
+          16,
+          5
+        ],
+        [
+          17,
+          5
+        ],
+        [
+          18,
+          5
+        ],
+        [
+          19,
+          5
+        ],
+        [
+          20,
+          5
+        ],
+        [
+          21,
+          5
+        ],
+        [
+          11,
+          6
+        ],
+        [
+          12,
+          6
+        ],
+        [
+          13,
+          6
+        ],
+        [
+          14,
+          6
+        ],
+        [
+          15,
+          6
+        ],
+        [
+          16,
+          6
+        ],
+        [
+          17,
+          6
+        ],
+        [
+          18,
+          6
+        ],
+        [
+          19,
+          6
+        ],
+        [
+          20,
+          6
+        ],
+        [
+          21,
+          6
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          12,
+          7
+        ],
+        [
+          13,
+          7
+        ],
+        [
+          14,
+          7
+        ],
+        [
+          15,
+          7
+        ],
+        [
+          16,
+          7
+        ],
+        [
+          17,
+          7
+        ],
+        [
+          18,
+          7
+        ],
+        [
+          19,
+          7
+        ],
+        [
+          20,
+          7
+        ],
+        [
+          21,
+          7
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          12,
+          8
+        ],
+        [
+          13,
+          8
+        ],
+        [
+          14,
+          8
+        ],
+        [
+          15,
+          8
+        ],
+        [
+          16,
+          8
+        ],
+        [
+          17,
+          8
+        ],
+        [
+          18,
+          8
+        ],
+        [
+          19,
+          8
+        ],
+        [
+          20,
+          8
+        ],
+        [
+          21,
+          8
+        ],
+        [
+          11,
+          9
+        ],
+        [
+          12,
+          9
+        ],
+        [
+          13,
+          9
+        ],
+        [
+          14,
+          9
+        ],
+        [
+          15,
+          9
+        ],
+        [
+          16,
+          9
+        ],
+        [
+          17,
+          9
+        ],
+        [
+          18,
+          9
+        ],
+        [
+          19,
+          9
+        ],
+        [
+          20,
+          9
+        ],
+        [
+          21,
+          9
+        ],
+        [
+          11,
+          10
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          13,
+          10
+        ],
+        [
+          14,
+          10
+        ],
+        [
+          15,
+          10
+        ],
+        [
+          16,
+          10
+        ],
+        [
+          17,
+          10
+        ],
+        [
+          18,
+          10
+        ],
+        [
+          19,
+          10
+        ],
+        [
+          20,
+          10
+        ],
+        [
+          21,
+          10
+        ]
+      ]
+    },
+    "nui-nam": {
+      "tiles": [
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          13,
+          12
+        ],
+        [
+          14,
+          12
+        ],
+        [
+          15,
+          12
+        ],
+        [
+          16,
+          12
+        ],
+        [
+          17,
+          12
+        ],
+        [
+          18,
+          12
+        ],
+        [
+          19,
+          12
+        ],
+        [
+          20,
+          12
+        ],
+        [
+          21,
+          12
+        ],
+        [
+          11,
+          13
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          14,
+          13
+        ],
+        [
+          15,
+          13
+        ],
+        [
+          16,
+          13
+        ],
+        [
+          17,
+          13
+        ],
+        [
+          18,
+          13
+        ],
+        [
+          19,
+          13
+        ],
+        [
+          20,
+          13
+        ],
+        [
+          21,
+          13
+        ],
+        [
+          11,
+          14
+        ],
+        [
+          12,
+          14
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          15,
+          14
+        ],
+        [
+          16,
+          14
+        ],
+        [
+          17,
+          14
+        ],
+        [
+          18,
+          14
+        ],
+        [
+          19,
+          14
+        ],
+        [
+          20,
+          14
+        ],
+        [
+          21,
+          14
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          12,
+          15
+        ],
+        [
+          13,
+          15
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          16,
+          15
+        ],
+        [
+          17,
+          15
+        ],
+        [
+          18,
+          15
+        ],
+        [
+          19,
+          15
+        ],
+        [
+          20,
+          15
+        ],
+        [
+          21,
+          15
+        ],
+        [
+          11,
+          16
+        ],
+        [
+          12,
+          16
+        ],
+        [
+          13,
+          16
+        ],
+        [
+          14,
+          16
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          17,
+          16
+        ],
+        [
+          18,
+          16
+        ],
+        [
+          19,
+          16
+        ],
+        [
+          20,
+          16
+        ],
+        [
+          21,
+          16
+        ],
+        [
+          11,
+          17
+        ],
+        [
+          12,
+          17
+        ],
+        [
+          13,
+          17
+        ],
+        [
+          14,
+          17
+        ],
+        [
+          15,
+          17
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          18,
+          17
+        ],
+        [
+          19,
+          17
+        ],
+        [
+          20,
+          17
+        ],
+        [
+          21,
+          17
+        ],
+        [
+          11,
+          18
+        ],
+        [
+          12,
+          18
+        ],
+        [
+          13,
+          18
+        ],
+        [
+          14,
+          18
+        ],
+        [
+          15,
+          18
+        ],
+        [
+          16,
+          18
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          19,
+          18
+        ],
+        [
+          20,
+          18
+        ],
+        [
+          21,
+          18
+        ],
+        [
+          11,
+          19
+        ],
+        [
+          12,
+          19
+        ],
+        [
+          13,
+          19
+        ],
+        [
+          14,
+          19
+        ],
+        [
+          15,
+          19
+        ],
+        [
+          16,
+          19
+        ],
+        [
+          17,
+          19
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          19,
+          19
+        ],
+        [
+          20,
+          19
+        ],
+        [
+          21,
+          19
+        ]
+      ]
+    },
+    "rung-tay": {
+      "rect": [
+        1,
+        15,
+        5,
+        19
+      ]
+    },
+    "da-lo": {
+      "rect": [
+        15,
+        11,
+        17,
+        11
+      ]
+    }
+  },
+  "turnLimit": 12,
+  "startingSupply": 60,
+  "startingMorale": 55,
+  "map": {
+    "rows": [
+      "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMwww",
+      ".............................www",
+      "...vvvvvv..MMMMMMMMMMM.......www",
+      "...v....v..MMMMMMMMMMM.......www",
+      "...v.F..v..MMMMMMMMMMM.......www",
+      "...v....v..MMMMMcMMMMM.......www",
+      "...vvv=vv..MMMffffMMMM.......www",
+      "......=....MMMffffMMMM.......www",
+      "......====.MMMffffMMMM.......www",
+      "rrrrrrrr.=.MMMMMMMMMMM...wwwwwww",
+      "rrrrrrrr.=.MMMMMMMMMMM...wwwwwww",
+      "rrrrrrrr...hhhhhhhhhhh...wwwwwww",
+      "rrrrrrrr...MMMMMMMMMMM...wwwwwww",
+      "rrrrrrrr...MMMMMMMMMMM...wwwwwww",
+      "...........MMMffffMMMM.......www",
+      ".fffff.....MMMffffMMMM..vvvv.www",
+      ".fffff..L..MMMffffMMMM..v..v.www",
+      ".fffff.....MMMMcMMMMMM..v..v.www",
+      ".fffff.....MMMMMMMMMMM..vvvv.www",
+      ".fffff....==============.....www",
+      "...........MMMMMMMMMMM.......www",
+      "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMwww"
+    ],
+    "legend": {
+      "c": "cave",
+      "f": "forest",
+      "F": "fort",
+      "h": "hill",
+      "M": "mountain",
+      ".": "plain",
+      "r": "river",
+      "=": "road",
+      "w": "shallow-water",
+      "L": "smithy",
+      "v": "village"
+    }
+  },
+  "player": [
+    {
+      "id": "le-hoan",
+      "unitId": "le-hoan-p3",
+      "at": [
+        5,
+        4
+      ]
+    },
+    {
+      "id": "pham-cu-lang",
+      "unitId": "pham-cu-lang",
+      "at": [
+        6,
+        4
+      ]
+    },
+    {
+      "id": "ngo-tu-canh",
+      "unitId": "ngo-tu-canh",
+      "at": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "tu-muc",
+      "unitId": "tu-muc",
+      "at": [
+        6,
+        5
+      ]
+    },
+    {
+      "id": "td-bo-1",
+      "unitId": "quan-thap-dao-bo",
+      "at": [
+        7,
+        6
+      ]
+    },
+    {
+      "id": "td-cung-1",
+      "unitId": "quan-thap-dao-cung",
+      "at": [
+        4,
+        6
+      ]
+    },
+    {
+      "id": "phu-1",
+      "unitId": "dan-phu-dao-kenh",
+      "at": [
+        8,
+        8
+      ]
+    },
+    {
+      "id": "phu-2",
+      "unitId": "dan-phu-dao-kenh",
+      "at": [
+        9,
+        7
+      ]
+    },
+    {
+      "id": "phu-3",
+      "unitId": "dan-phu-dao-kenh",
+      "at": [
+        7,
+        8
+      ]
+    }
+  ],
+  "enemies": [],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "kenh-a",
+      "trigger": {
+        "counter": "presence:kenh-a",
+        "atLeast": 2
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "kenh-a",
+          "terrain": "river"
+        },
+        {
+          "type": "counter",
+          "name": "kenh-xong",
+          "add": 1
+        },
+        {
+          "type": "notice",
+          "text": "Đoạn kênh thứ 1 đã đào xong."
+        }
+      ]
+    },
+    {
+      "id": "kenh-b",
+      "trigger": {
+        "counter": "presence:kenh-b",
+        "atLeast": 2
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "kenh-b",
+          "terrain": "river"
+        },
+        {
+          "type": "counter",
+          "name": "kenh-xong",
+          "add": 1
+        },
+        {
+          "type": "notice",
+          "text": "Đoạn kênh thứ 2 đã đào xong."
+        }
+      ]
+    },
+    {
+      "id": "kenh-c",
+      "trigger": {
+        "counter": "presence:kenh-c",
+        "atLeast": 2
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "kenh-c",
+          "terrain": "river"
+        },
+        {
+          "type": "counter",
+          "name": "kenh-xong",
+          "add": 1
+        },
+        {
+          "type": "notice",
+          "text": "Đoạn kênh thứ 3 đã đào xong."
+        }
+      ]
+    },
+    {
+      "id": "kenh-d",
+      "trigger": {
+        "counter": "presence:kenh-d",
+        "atLeast": 2
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "kenh-d",
+          "terrain": "river"
+        },
+        {
+          "type": "counter",
+          "name": "kenh-xong",
+          "add": 1
+        },
+        {
+          "type": "notice",
+          "text": "Đoạn kênh thứ 4 đã đào xong."
+        }
+      ]
+    },
+    {
+      "id": "kenh-e",
+      "trigger": {
+        "counter": "presence:kenh-e",
+        "atLeast": 2
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "kenh-e",
+          "terrain": "river"
+        },
+        {
+          "type": "counter",
+          "name": "kenh-xong",
+          "add": 1
+        },
+        {
+          "type": "notice",
+          "text": "Đoạn kênh thứ 5 đã đào xong."
+        }
+      ]
+    },
+    {
+      "id": "da-lo-1",
+      "trigger": {
+        "turn": 5,
+        "phase": "player"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Đá lở ở khe núi giữa!"
+        },
+        {
+          "type": "damage",
+          "area": "da-lo",
+          "value": 5,
+          "text": "Đá lở"
+        }
+      ]
+    },
+    {
+      "id": "da-lo-2",
+      "trigger": {
+        "turn": 8,
+        "phase": "player"
+      },
+      "effects": [
+        {
+          "type": "damage",
+          "area": "da-lo",
+          "value": 5,
+          "text": "Đá lở"
+        }
+      ]
+    },
+    {
+      "id": "thong",
+      "trigger": {
+        "counter": "kenh-xong",
+        "atLeast": 5
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p3-ch11-thong"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ruong-hiem",
+      "tag": "ruong",
+      "name": "Hòm đồ trong hang núi",
+      "at": [
+        16,
+        5
+      ],
+      "loot": {
+        "promo": "an-trien"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Đào xong 5 đoạn kênh qua núi (đứng ở mỗi đoạn 2 lượt)",
+      "condition": {
+        "type": "counter-at-least",
+        "counter": "kenh-xong",
+        "value": 5
+      }
+    },
+    "secondary": [
+      {
+        "id": "ho",
+        "text": "Đuổi cả hai con hổ trên núi",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "down:ho",
+          "value": 2
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "lang",
+        "text": "Phạm Cự Lạng đuổi được một con hổ",
+        "condition": {
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "pham-cu-lang"
+          ],
+          "value": 1
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "phu",
+        "text": "Không dân phu nào gục, xong trong 10 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 10
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "an-trien": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Năm đoạn kênh nối từ sông Bà Hòa (tây) qua khe núi ra biển (đông). Đứng ở một đoạn 2 lượt là đào xong đoạn đó; đoạn đào xong thành lòng kênh.",
+    "Hổ trên núi chỉ vồ ai bước vào lãnh thổ của chúng; khe núi nằm sát mép lãnh thổ.",
+    "Lượt 5 và 8 đá lở ở đoạn giữa: đứng ở đó thì mất máu."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "le-hoan"
+    ]
+  },
+  "dialogues": {
+    "pre": "p3-ch11-pre",
+    "post": "p3-ch11-post"
+  },
+  "wild": [
+    {
+      "id": "ho-1",
+      "unitId": "ho",
+      "at": [
+        16,
+        7
+      ],
+      "territory": "nui-bac",
+      "onZeroHp": "retreat",
+      "tag": "ho"
+    },
+    {
+      "id": "ho-2",
+      "unitId": "ho",
+      "at": [
+        16,
+        15
+      ],
+      "territory": "nui-nam",
+      "onZeroHp": "retreat",
+      "tag": "ho"
+    },
+    {
+      "id": "lon-1",
+      "unitId": "lon-rung",
+      "at": [
+        3,
+        17
+      ],
+      "territory": "rung-tay",
+      "onZeroHp": "retreat",
+      "tag": "lon"
+    }
+  ],
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        8,
+        16
+      ],
+      "name": "Lò rèn của dân phu",
+      "loot": {
+        "weapon": "dao-phu"
+      }
+    },
+    {
+      "id": "lang-bien",
+      "at": [
+        24,
+        15
+      ],
+      "name": "Làng chài ven biển",
+      "loot": {
+        "supply": 8
+      }
+    },
+    {
+      "id": "hang-nam",
+      "at": [
+        15,
+        17
+      ],
+      "name": "Hang núi phía nam",
+      "loot": {
+        "materials": 2
+      }
+    }
+  ]
+}

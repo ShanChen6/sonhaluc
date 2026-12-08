@@ -1,0 +1,549 @@
+{
+  "id": "p9-ch07",
+  "part": 9,
+  "stage": 2,
+  "number": 7,
+  "title": "Đỉnh Cao: Lũy Thầy (1631)",
+  "context": "Tháng 8 năm 1631 lũy Nhật Lệ (về sau gọi là Lũy Thầy) đắp xong. Đào Duy Từ và Nguyễn Hữu Dật xem hình thế từ cửa biển Nhật Lệ tới núi Đâu Mâu, đắp lũy cao 1 trượng 5 thước, ngoài đóng gỗ lim, trong đắp đất, dài hơn 3.000 trượng; cách vài trượng lập một pháo đài đặt súng lớn; lại đặt xích sắt chắn các cửa biển Nhật Lệ, Minh Linh. Cùng năm lập ty Nội pháo tượng đúc súng (Đại Nam thực lục, Tiền biên). Trận quân Trịnh thử lũy là hư cấu.",
+  "seed": 9106,
+  "map": {
+    "legend": {
+      "B": "ferry",
+      "f": "forest",
+      "h": "hill",
+      "M": "mountain",
+      ".": "plain",
+      "R": "rampart",
+      "r": "river",
+      "w": "shallow-water",
+      "L": "smithy",
+      "v": "village"
+    },
+    "rows": [
+      "rrrww.......................hMMM",
+      "rrrww............h..ff......hMMM",
+      "rrrww.....ff........ff.......MMM",
+      "rrrww.....ff....................",
+      "rrrww.....................ff....",
+      "rrrww..........ff.........ff....",
+      "rrrww...........................",
+      "rrrww...........................",
+      "rrrRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+      "rrrw............................",
+      "rrrw............................",
+      "rrrw............................",
+      "rrrwB...ff.................ff...",
+      "rrrw....ff........ff.......ff...",
+      "rrrw..v...........ff............",
+      "rrrw...................vv.......",
+      "rrrw............................",
+      "rrrw.........ff.................",
+      "rrrw.........ff.................",
+      "rrrw.......vL................fff",
+      "rrrw.........................fff",
+      "rrrw.........................fff"
+    ]
+  },
+  "areas": {
+    "dai-1": {
+      "tiles": [
+        [
+          7,
+          8
+        ]
+      ]
+    },
+    "dai-2": {
+      "tiles": [
+        [
+          14,
+          8
+        ]
+      ]
+    },
+    "dai-3": {
+      "tiles": [
+        [
+          21,
+          8
+        ]
+      ]
+    },
+    "dai-4": {
+      "tiles": [
+        [
+          28,
+          8
+        ]
+      ]
+    },
+    "cua-bien": {
+      "rect": [
+        0,
+        9,
+        2,
+        21
+      ]
+    },
+    "xuong-phao": {
+      "tiles": [
+        [
+          11,
+          19
+        ],
+        [
+          12,
+          19
+        ]
+      ]
+    }
+  },
+  "turnLimit": 10,
+  "startingSupply": 55,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "dao-duy-tu",
+      "unitId": "dao-duy-tu",
+      "at": [
+        14,
+        12
+      ]
+    },
+    {
+      "id": "nguyen-huu-dat",
+      "unitId": "nguyen-huu-dat",
+      "at": [
+        15,
+        12
+      ]
+    },
+    {
+      "id": "nguyen-huu-tien",
+      "unitId": "nguyen-huu-tien",
+      "at": [
+        16,
+        11
+      ]
+    },
+    {
+      "id": "phao-1",
+      "unitId": "phao-thu-dang-trong",
+      "at": [
+        7,
+        14
+      ]
+    },
+    {
+      "id": "phao-2",
+      "unitId": "phao-thu-dang-trong",
+      "at": [
+        13,
+        14
+      ]
+    },
+    {
+      "id": "phao-3",
+      "unitId": "phao-thu-dang-trong",
+      "at": [
+        20,
+        14
+      ]
+    },
+    {
+      "id": "phao-4",
+      "unitId": "phao-thu-dang-trong",
+      "at": [
+        27,
+        15
+      ]
+    },
+    {
+      "id": "hm-1",
+      "unitId": "hoa-mai-dang-trong",
+      "at": [
+        10,
+        11
+      ]
+    },
+    {
+      "id": "bb-1",
+      "unitId": "bo-binh-dang-trong",
+      "at": [
+        18,
+        10
+      ]
+    },
+    {
+      "id": "tb-1",
+      "unitId": "thuy-binh-dang-trong",
+      "at": [
+        1,
+        13
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "tham-1",
+      "unitId": "do-tham-trinh",
+      "at": [
+        15,
+        1
+      ],
+      "behavior": "charge",
+      "tag": "trinh"
+    },
+    {
+      "id": "tham-2",
+      "unitId": "do-tham-trinh",
+      "at": [
+        7,
+        2
+      ],
+      "behavior": "charge",
+      "tag": "trinh"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 4,
+      "units": [
+        {
+          "id": "tt-1",
+          "unitId": "thuyen-trinh",
+          "at": [
+            0,
+            0
+          ],
+          "behavior": "charge",
+          "tag": "trinh"
+        },
+        {
+          "id": "tt-2",
+          "unitId": "thuyen-trinh",
+          "at": [
+            1,
+            1
+          ],
+          "behavior": "charge",
+          "tag": "trinh"
+        },
+        {
+          "id": "tt-3",
+          "unitId": "lau-thuyen-trinh",
+          "at": [
+            0,
+            2
+          ],
+          "behavior": "charge",
+          "tag": "trinh"
+        },
+        {
+          "id": "tt-4",
+          "unitId": "linh-trinh",
+          "at": [
+            10,
+            0
+          ],
+          "behavior": "charge",
+          "tag": "trinh"
+        },
+        {
+          "id": "tt-5",
+          "unitId": "linh-trinh",
+          "at": [
+            20,
+            0
+          ],
+          "behavior": "charge",
+          "tag": "trinh"
+        },
+        {
+          "id": "tt-6",
+          "unitId": "no-trinh",
+          "at": [
+            15,
+            0
+          ],
+          "behavior": "in-range",
+          "tag": "trinh"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "units": [
+        {
+          "id": "tt-7",
+          "unitId": "thuyen-trinh",
+          "at": [
+            1,
+            0
+          ],
+          "behavior": "charge",
+          "tag": "trinh"
+        },
+        {
+          "id": "tt-8",
+          "unitId": "ky-trinh",
+          "at": [
+            27,
+            0
+          ],
+          "behavior": "charge",
+          "tag": "trinh"
+        },
+        {
+          "id": "tt-9",
+          "unitId": "linh-trinh",
+          "at": [
+            8,
+            0
+          ],
+          "behavior": "charge",
+          "tag": "trinh"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "thu",
+      "trigger": {
+        "turn": 4,
+        "phase": "player"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p9-ch07-thu-luy"
+        }
+      ]
+    },
+    {
+      "id": "xich",
+      "trigger": {
+        "counter": "collected:xich",
+        "atLeast": 1
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Xích sắt đã chắn ngang cửa biển Nhật Lệ."
+        },
+        {
+          "type": "set-tiles",
+          "area": "cua-bien",
+          "terrain": "stake-hidden"
+        }
+      ]
+    },
+    {
+      "id": "xuong-phao",
+      "trigger": {
+        "reached": "xuong-phao"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p9-ch07-xuong-phao"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "xp-1",
+              "unitId": "phao-thu-dang-trong",
+              "at": [
+                12,
+                18
+              ],
+              "auto": true,
+              "behavior": "in-range"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "xich",
+      "tag": "xich",
+      "name": "Cuộn xích sắt",
+      "at": [
+        4,
+        12
+      ]
+    },
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương ở xưởng pháo",
+      "at": [
+        11,
+        19
+      ],
+      "loot": {
+        "weapon": "hoa-sung"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương làng sau lũy",
+      "at": [
+        24,
+        15
+      ],
+      "loot": {
+        "promo": "thien-menh-an"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương trong rừng",
+      "at": [
+        29,
+        19
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Đặt 4 pháo thủ lên 4 pháo đài trên lũy và giữ lũy hết lượt 8",
+      "condition": {
+        "type": "all",
+        "of": [
+          {
+            "type": "units-in-area",
+            "area": "dai-1",
+            "units": [
+              "phao-1"
+            ]
+          },
+          {
+            "type": "units-in-area",
+            "area": "dai-2",
+            "units": [
+              "phao-2"
+            ]
+          },
+          {
+            "type": "units-in-area",
+            "area": "dai-3",
+            "units": [
+              "phao-3"
+            ]
+          },
+          {
+            "type": "units-in-area",
+            "area": "dai-4",
+            "units": [
+              "phao-4"
+            ]
+          },
+          {
+            "type": "turn-reached",
+            "value": 9
+          }
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "xich",
+        "text": "Kéo xích sắt chắn cửa biển (lấy cuộn xích ở bến)",
+        "condition": {
+          "type": "collect",
+          "itemTag": "xich",
+          "count": 1
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "tien",
+        "text": "Nguyễn Hữu Tiến hạ ít nhất 2 địch",
+        "condition": {
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "nguyen-huu-tien"
+          ],
+          "value": 2
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không ai gục",
+        "condition": {
+          "type": "no-unit-lost"
+        },
+        "reward": {
+          "items": {
+            "an-trien": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Bốn pháo đài là bốn ô lũy có đánh dấu trên hàng lũy. Mỗi pháo thủ phải đứng đúng pháo đài của mình khi hết lượt 8.",
+    "Lượt 4 quân Trịnh thử lũy bằng thuyền ở cửa biển phía tây và bộ binh phía bắc. Lấy cuộn xích ở bến thì cửa biển thành bãi cọc chặn thuyền.",
+    "Xưởng đúc pháo phía nam còn một khẩu pháo và người bắn: tới đó là có thêm pháo thủ."
+  ],
+  "rewards": {
+    "materials": 3
+  },
+  "deployment": {
+    "forced": [
+      "dao-duy-tu",
+      "nguyen-huu-dat",
+      "nguyen-huu-tien"
+    ]
+  },
+  "dialogues": {
+    "pre": "p9-ch07-pre",
+    "post": "p9-ch07-post"
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        12,
+        19
+      ],
+      "name": "Lò đúc pháo",
+      "loot": {
+        "weapon": "kiem-sat"
+      }
+    },
+    {
+      "id": "lang-s",
+      "at": [
+        6,
+        14
+      ],
+      "name": "Làng gần bến",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
+}

@@ -1,0 +1,594 @@
+{
+  "id": "p4-ch02",
+  "part": 4,
+  "stage": 1,
+  "number": 2,
+  "title": "Trung Thần Giữa Triều Loạn",
+  "context": "Những năm 1005–1009 dưới triều Ngọa Triều Long Đĩnh, người ngay bị tù đày (Toàn thư chép vua tàn bạo, giết người làm vui). Ba vị quan bị giam và cuộc giải cứu đêm là hư cấu.",
+  "seed": 4102,
+  "map": {
+    "legend": {
+      "W": "citadel-wall",
+      "f": "forest",
+      "g": "gate",
+      "G": "gate-closed",
+      "h": "hill",
+      ".": "plain",
+      "=": "road",
+      "w": "shallow-water",
+      "s": "swamp",
+      "v": "village"
+    },
+    "rows": [
+      "..ffff..........................",
+      "..ffff....vv..................hh",
+      "..ffff..=======.................",
+      "........=.......WWWWWWWWWWWWWWW.",
+      ".hh.....=..fff..W....W....W...W.",
+      "........=..fff..W....W....W...W.",
+      ".....v..=..fff..WWWGWWWGWWWGWWW.",
+      "........=.......W.............W.",
+      "........=.......W.............W.",
+      "================g.............W.",
+      "........=.......W.............W.",
+      ".....v..=.......W.......WWgWWWW.",
+      "........=..fff..W.......W.....W.",
+      "........=..fff..W.......W.....W.",
+      "..ffff..=..fff..W.......W.....W.",
+      "..ffff..=.......WWWWWWWWWWWWWWW.",
+      "..ffff..=.........ssssssssssssss",
+      "..ffff..=.vv......wwwwwwwwwwwwww",
+      "........=.......................",
+      "........=============.ffff..fff.",
+      "..............v.......ffff..fff.",
+      "......................ffff......"
+    ]
+  },
+  "areas": {
+    "thoat": {
+      "rect": [
+        0,
+        7,
+        1,
+        12
+      ]
+    },
+    "khoa-1": {
+      "tiles": [
+        [
+          19,
+          7
+        ]
+      ]
+    },
+    "khoa-2": {
+      "tiles": [
+        [
+          23,
+          7
+        ]
+      ]
+    },
+    "khoa-3": {
+      "tiles": [
+        [
+          27,
+          7
+        ]
+      ]
+    },
+    "cua-1": {
+      "tiles": [
+        [
+          19,
+          6
+        ]
+      ]
+    },
+    "cua-2": {
+      "tiles": [
+        [
+          23,
+          6
+        ]
+      ]
+    },
+    "cua-3": {
+      "tiles": [
+        [
+          27,
+          6
+        ]
+      ]
+    },
+    "canh-cong": {
+      "rect": [
+        12,
+        7,
+        18,
+        11
+      ]
+    },
+    "canh-trong": {
+      "rect": [
+        21,
+        8,
+        29,
+        14
+      ]
+    },
+    "muong": {
+      "tiles": [
+        [
+          14,
+          20
+        ]
+      ]
+    },
+    "lo-tuong": {
+      "tiles": [
+        [
+          20,
+          15
+        ],
+        [
+          20,
+          16
+        ]
+      ]
+    }
+  },
+  "turnLimit": 14,
+  "startingSupply": 50,
+  "startingMorale": 55,
+  "player": [
+    {
+      "id": "ly-cong-uan",
+      "unitId": "ly-cong-uan-p4",
+      "at": [
+        3,
+        9
+      ]
+    },
+    {
+      "id": "dao-cam-moc",
+      "unitId": "dao-cam-moc",
+      "at": [
+        2,
+        10
+      ]
+    },
+    {
+      "id": "dt-bo-1",
+      "unitId": "quan-dien-tien",
+      "at": [
+        3,
+        8
+      ]
+    },
+    {
+      "id": "dt-cung-1",
+      "unitId": "cung-dien-tien",
+      "at": [
+        2,
+        8
+      ]
+    },
+    {
+      "id": "dt-bo-2",
+      "unitId": "quan-dien-tien",
+      "at": [
+        4,
+        10
+      ]
+    },
+    {
+      "id": "tt-1",
+      "unitId": "trung-than",
+      "at": [
+        18,
+        4
+      ]
+    },
+    {
+      "id": "tt-2",
+      "unitId": "trung-than",
+      "at": [
+        23,
+        4
+      ]
+    },
+    {
+      "id": "tt-3",
+      "unitId": "trung-than",
+      "at": [
+        28,
+        4
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "ng-1",
+      "unitId": "linh-nguc-hoa-lu",
+      "at": [
+        17,
+        8
+      ],
+      "behavior": "hold",
+      "tag": "canh-cong"
+    },
+    {
+      "id": "ng-2",
+      "unitId": "linh-nguc-hoa-lu",
+      "at": [
+        17,
+        10
+      ],
+      "behavior": "hold",
+      "tag": "canh-cong"
+    },
+    {
+      "id": "ng-3",
+      "unitId": "linh-nguc-hoa-lu",
+      "at": [
+        22,
+        9
+      ],
+      "behavior": "hold",
+      "tag": "canh-trong"
+    },
+    {
+      "id": "ng-4",
+      "unitId": "ve-binh-ngoa-trieu",
+      "at": [
+        28,
+        9
+      ],
+      "behavior": "hold",
+      "tag": "canh-trong"
+    },
+    {
+      "id": "ng-5",
+      "unitId": "linh-nguc-hoa-lu",
+      "at": [
+        23,
+        13
+      ],
+      "behavior": "hold",
+      "tag": "canh-trong"
+    },
+    {
+      "id": "tuan-1",
+      "unitId": "ve-binh-ngoa-trieu",
+      "at": [
+        10,
+        4
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "ng-6",
+      "unitId": "linh-nguc-hoa-lu",
+      "at": [
+        27,
+        13
+      ],
+      "behavior": "hold",
+      "tag": "canh-trong"
+    },
+    {
+      "id": "tuan-2",
+      "unitId": "ve-binh-ngoa-trieu",
+      "at": [
+        12,
+        18
+      ],
+      "behavior": "hold"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "bao-canh-cong",
+      "trigger": {
+        "reached": "canh-cong"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Lính ngục thấy bóng người: báo động!"
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "ng-1",
+            "ng-2",
+            "tuan-1",
+            "tuan-2"
+          ],
+          "behavior": "charge"
+        },
+        {
+          "type": "counter",
+          "name": "bao-dong",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "bao-canh-trong",
+      "trigger": {
+        "reached": "canh-trong"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Lính ngục thấy bóng người: báo động!"
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "ng-3",
+            "ng-4",
+            "ng-5",
+            "ng-6"
+          ],
+          "behavior": "charge"
+        },
+        {
+          "type": "counter",
+          "name": "bao-dong",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "vien-binh",
+      "trigger": {
+        "counter": "bao-dong",
+        "atLeast": 1
+      },
+      "effects": [
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "vb-1",
+              "unitId": "ve-binh-ngoa-trieu",
+              "at": [
+                10,
+                21
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "vb-2",
+              "unitId": "ve-binh-ngoa-trieu",
+              "at": [
+                16,
+                0
+              ],
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mo-1",
+      "trigger": {
+        "reached": "khoa-1"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "cua-1",
+          "terrain": "gate"
+        },
+        {
+          "type": "notice",
+          "text": "Cửa buồng giam thứ 1 đã mở."
+        }
+      ]
+    },
+    {
+      "id": "mo-2",
+      "trigger": {
+        "reached": "khoa-2"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "cua-2",
+          "terrain": "gate"
+        },
+        {
+          "type": "notice",
+          "text": "Cửa buồng giam thứ 2 đã mở."
+        }
+      ]
+    },
+    {
+      "id": "mo-3",
+      "trigger": {
+        "reached": "khoa-3"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "cua-3",
+          "terrain": "gate"
+        },
+        {
+          "type": "notice",
+          "text": "Cửa buồng giam thứ 3 đã mở."
+        }
+      ]
+    },
+    {
+      "id": "gap",
+      "trigger": {
+        "reached": "khoa-1"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p4-ch02-gap"
+        }
+      ]
+    },
+    {
+      "id": "muong",
+      "trigger": {
+        "reached": "muong"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "lo-tuong",
+          "terrain": "plain"
+        },
+        {
+          "type": "scene",
+          "id": "p4-ch02-muong"
+        }
+      ]
+    }
+  ],
+  "vision": 3,
+  "items": [
+    {
+      "id": "danh-sach",
+      "tag": "danh-sach",
+      "name": "Danh Sách Trung Thần (hư cấu)",
+      "at": [
+        29,
+        14
+      ]
+    },
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong phòng canh",
+      "at": [
+        25,
+        14
+      ],
+      "loot": {
+        "promo": "binh-phu"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Đưa cả 3 trung thần ra vùng thoát phía tây",
+      "condition": {
+        "type": "units-in-area",
+        "area": "thoat",
+        "units": [
+          "tt-1",
+          "tt-2",
+          "tt-3"
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "danh-sach",
+        "text": "Lấy Danh Sách Trung Thần trong phòng canh",
+        "condition": {
+          "type": "collect",
+          "itemTag": "danh-sach",
+          "count": 1
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "ke-vai",
+        "text": "Đào Cam Mộc đứng kề Lý Công Uẩn khi hết lượt ít nhất 2 lượt",
+        "condition": {
+          "type": "adjacent-turns",
+          "a": "dao-cam-moc",
+          "b": "ly-cong-uan",
+          "turns": 2
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "lang-le",
+        "text": "Không vùng canh nào báo động, không ai gục",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "counter-at-most",
+              "counter": "bao-dong",
+              "value": 0
+            },
+            {
+              "type": "no-unit-lost"
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "chien-ma-lenh": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Đêm: chỉ thấy địch trong 3 ô. Bước vào vùng quanh cổng ngục hoặc sân trong là lính ngục báo động và vệ binh kéo tới.",
+    "Đứng vào ô ngay dưới cửa buồng giam là mở khóa. Trung thần yếu: đưa họ ra theo đường cổng tây.",
+    "Một người phu quét dọn ở xóm phía nam ngục biết chỗ tường hở bên mương."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "ly-cong-uan",
+      "dao-cam-moc"
+    ]
+  },
+  "dialogues": {
+    "pre": "p4-ch02-pre",
+    "post": "p4-ch02-post"
+  },
+  "finds": [
+    {
+      "id": "muong",
+      "at": [
+        14,
+        20
+      ],
+      "name": "Nhà người phu đổ phân",
+      "loot": {
+        "item": "thuoc-nam"
+      }
+    },
+    {
+      "id": "quan-bac",
+      "at": [
+        10,
+        1
+      ],
+      "name": "Quán rượu phía bắc",
+      "loot": {
+        "item": "ruou-khao-quan"
+      }
+    }
+  ]
+}

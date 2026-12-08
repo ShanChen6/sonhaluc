@@ -1,0 +1,459 @@
+{
+  "$comment": "Sinh từ docs/design/support-dialogues.md bằng pnpm story:build. Không sửa tay.",
+  "part": 7,
+  "pairs": [
+    {
+      "id": "pham-nguu-tat--tran-khat-chan",
+      "units": [
+        "tran-khat-chan",
+        "pham-nguu-tat"
+      ],
+      "names": [
+        "Trần Khát Chân",
+        "Phạm Ngưu Tất"
+      ],
+      "axis": "Trục tướng & thích khách",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            4,
+            5
+          ],
+          "title": "Người không nói nhiều",
+          "setting": "Năm 1389, trên đường lui về Hải Triều.",
+          "lines": [
+            {
+              "speaker": "Trần Khát Chân",
+              "text": "Ngươi theo sát ta suốt từ Hoàng Giang. Ta chưa nghe ngươi nói câu nào."
+            },
+            {
+              "speaker": "Phạm Ngưu Tất",
+              "text": "Nói nhiều thì tay chậm, tướng quân."
+            },
+            {
+              "speaker": "Trần Khát Chân",
+              "text": "Vậy ngươi nói gì khi tay rảnh?"
+            },
+            {
+              "speaker": "Phạm Ngưu Tất",
+              "text": "Khi ấy tôi mài gươm.",
+              "note": "Toàn thư gọi Phạm Ngưu Tất là thích khách, có mặt ở Đốn Sơn 1399; việc ông theo Khát Chân từ năm 1389 là **suy diễn**."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            6,
+            7
+          ],
+          "title": "Tiếng súng",
+          "setting": "Năm 1390, sau trận Hải Triều.",
+          "lines": [
+            {
+              "speaker": "Phạm Ngưu Tất",
+              "text": "Súng nổ một tiếng, vua Chiêm chết. Gươm của tôi mài mười năm không làm được việc ấy."
+            },
+            {
+              "speaker": "Trần Khát Chân",
+              "text": "Súng giết được người ở xa. Còn người ở gần thì vẫn cần gươm, và cần người biết khi nào không rút gươm."
+            },
+            {
+              "speaker": "Phạm Ngưu Tất",
+              "text": "Tôi chỉ biết rút, chưa biết khi nào không rút."
+            },
+            {
+              "speaker": "Trần Khát Chân",
+              "text": "Thì hãy nhìn ta."
+            }
+          ]
+        },
+        {
+          "rank": "A",
+          "chapterRange": [
+            10,
+            11
+          ],
+          "title": "Trên lầu",
+          "setting": "Năm 1399, đêm trước hội thề Đốn Sơn.",
+          "lines": [
+            {
+              "speaker": "Phạm Ngưu Tất",
+              "text": "Ngày mai Quý Ly ngồi trên lầu nhà tướng quân. Chỉ cần tướng quân gật đầu."
+            },
+            {
+              "speaker": "Trần Khát Chân",
+              "text": "Nếu ta không gật?"
+            },
+            {
+              "speaker": "Phạm Ngưu Tất",
+              "text": "Thì tôi vứt gươm. Nhưng tướng quân phải biết, khi ấy ai cũng chết."
+            },
+            {
+              "speaker": "Trần Khát Chân",
+              "text": "Ta biết.",
+              "note": "Toàn thư chép Khát Chân trừng mắt ngăn Tổ Thu và Ngưu Tất; Ngưu Tất vứt gươm nói \"Chết uổng cả lũ thôi\". Toàn thư không chép vì sao Khát Chân ngăn; lời thoại không đoán thay lý do."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ha-duc-lan--tran-khat-chan",
+      "units": [
+        "tran-khat-chan",
+        "ha-duc-lan"
+      ],
+      "names": [
+        "Trần Khát Chân",
+        "Hà Đức Lân"
+      ],
+      "axis": "Trục tướng & quan giữ sổ",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            3,
+            4
+          ],
+          "title": "Sổ lương",
+          "setting": "Năm 1380, sau trận Nghệ An.",
+          "lines": [
+            {
+              "speaker": "Hà Đức Lân",
+              "text": "Tướng quân, sổ lương của quân ta thiếu ba trăm thạch so với số ghi ở kinh."
+            },
+            {
+              "speaker": "Trần Khát Chân",
+              "text": "Ai ăn mất?"
+            },
+            {
+              "speaker": "Hà Đức Lân",
+              "text": "Chưa biết. Nhưng tôi biết ai ghi sai. Người ghi sai thì chưa chắc là người ăn."
+            },
+            {
+              "speaker": "Trần Khát Chân",
+              "text": "Ông cẩn thận hơn ta tưởng một viên quan văn."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            6,
+            7
+          ],
+          "title": "Phép khai ruộng",
+          "setting": "Năm 1390, sau khi dẹp Lỗ Vương.",
+          "lines": [
+            {
+              "speaker": "Hà Đức Lân",
+              "text": "Dân Nông Cống theo giặc vì mất ruộng. Ai lấy ruộng của họ thì không ai ghi."
+            },
+            {
+              "speaker": "Trần Khát Chân",
+              "text": "Ông lại muốn ghi."
+            },
+            {
+              "speaker": "Hà Đức Lân",
+              "text": "Ghi thì ta biết. Không ghi thì giặc nào cũng chỉ là giặc.",
+              "note": "năm 1397 Hà Đức Lân nói kín rằng phép khai ruộng của Quý Ly chỉ để cướp ruộng dân, bị giáng làm Hộ bộ thượng thư (Toàn thư). Lời thoại năm 1390 là **suy diễn** dựa trên chuyện này."
+            }
+          ]
+        },
+        {
+          "rank": "A",
+          "chapterRange": [
+            10,
+            11
+          ],
+          "title": "Một dòng chữ",
+          "setting": "Năm 1399, ở phủ Hà Đức Lân.",
+          "lines": [
+            {
+              "speaker": "Hà Đức Lân",
+              "text": "Cả đời tôi ghi sổ. Lần này tôi ghi tên mình vào một tờ giấy mà ai cũng biết là ghi để chết."
+            },
+            {
+              "speaker": "Trần Khát Chân",
+              "text": "Ông có thể không ghi."
+            },
+            {
+              "speaker": "Hà Đức Lân",
+              "text": "Có thể. Nhưng người chép sử sau này sẽ thiếu một dòng.",
+              "note": "Toàn thư chép hành khiển Hà Đức Lân bị giết cùng Trần Khát Chân năm 1399."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ho-nguyen-trung--tran-khat-chan",
+      "units": [
+        "tran-khat-chan",
+        "ho-nguyen-trung"
+      ],
+      "names": [
+        "Trần Khát Chân",
+        "Hồ Nguyên Trừng"
+      ],
+      "axis": "Trục tướng nhà Trần & con trưởng Quý Ly",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            5,
+            6
+          ],
+          "title": "Súng dọc bờ",
+          "setting": "Năm 1390, ở đồn Hải Triều.",
+          "lines": [
+            {
+              "speaker": "Hồ Nguyên Trừng",
+              "text": "Súng bắn được một lần, rồi phải nhồi lại rất lâu. Trận này chỉ có một lần."
+            },
+            {
+              "speaker": "Trần Khát Chân",
+              "text": "Vậy một lần ấy phải trúng."
+            },
+            {
+              "speaker": "Hồ Nguyên Trừng",
+              "text": "Phải biết bắn vào đâu. Súng không biết phân biệt vua với lính chèo.",
+              "note": "Hồ Nguyên Trừng có mặt ở Hải Triều là **hư cấu**."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            7,
+            7
+          ],
+          "title": "Người cầm súng",
+          "setting": "Năm 1390, Hồ Nguyên Trừng sắp về kinh.",
+          "lines": [
+            {
+              "speaker": "Trần Khát Chân",
+              "text": "Cha ngươi mỗi năm một lớn quyền. Có ngày ông ấy sẽ cần súng của ngươi để làm việc khác."
+            },
+            {
+              "speaker": "Hồ Nguyên Trừng",
+              "text": "Tướng quân nghĩ tôi sẽ bắn vào ai?"
+            },
+            {
+              "speaker": "Trần Khát Chân",
+              "text": "Ta mong không ai cả."
+            },
+            {
+              "speaker": "Hồ Nguyên Trừng",
+              "text": "Tôi cũng mong vậy. Nhưng tôi là con của cha tôi.",
+              "note": "năm 1399 Hồ Nguyên Trừng làm Tư đồ, ở phía cha (Toàn thư). Cuộc trò chuyện là **hư cấu**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pham-nguu-tat--pham-to-thu",
+      "units": [
+        "pham-nguu-tat",
+        "pham-to-thu"
+      ],
+      "names": [
+        "Phạm Ngưu Tất",
+        "Phạm Tổ Thu"
+      ],
+      "axis": "Trục hai người họ Phạm",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            4,
+            5
+          ],
+          "title": "Cùng họ",
+          "setting": "Năm 1389, ở đồn Hải Triều.",
+          "lines": [
+            {
+              "speaker": "Phạm Tổ Thu",
+              "text": "Anh cũng họ Phạm. Có họ hàng gì với chú tôi không?"
+            },
+            {
+              "speaker": "Phạm Ngưu Tất",
+              "text": "Họ Phạm thì nhiều. Tôi không có chú làm thượng tướng quân."
+            },
+            {
+              "speaker": "Phạm Tổ Thu",
+              "text": "Chú tôi bảo người không có chỗ dựa thì đánh liều nhất."
+            },
+            {
+              "speaker": "Phạm Ngưu Tất",
+              "text": "Chú cậu nói đúng.",
+              "note": "Toàn thư chép Tổ Thu là cháu Phạm Khả Vĩnh; Ngưu Tất không chép quê quán. Hai người là bộ đôi trong game theo GDD; quan hệ giữa họ là **suy diễn**."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            9,
+            10
+          ],
+          "title": "Chú tôi",
+          "setting": "Năm 1399, Thuận Tông vừa bị giết.",
+          "lines": [
+            {
+              "speaker": "Phạm Tổ Thu",
+              "text": "Người ta nói chú tôi là người thắt cổ vua. Theo lệnh Quý Ly."
+            },
+            {
+              "speaker": "Phạm Ngưu Tất",
+              "text": "Và giờ chú cậu cũng ở trong hội."
+            },
+            {
+              "speaker": "Phạm Tổ Thu",
+              "text": "Tôi không biết chú tôi chuộc tội hay chỉ sợ đến lượt mình."
+            },
+            {
+              "speaker": "Phạm Ngưu Tất",
+              "text": "Có khi cả hai. Người ta ít khi làm việc lớn vì một lý do.",
+              "note": "Toàn thư năm 1399 chép Quý Ly sai Phạm Khả Vĩnh thắt cổ Thuận Tông; Khả Vĩnh cũng bị giết trong vụ Đốn Sơn. Ngô Sĩ Liên viết Trần Hãng đáng lẽ nên hiệp sức với Khả Vĩnh."
+            }
+          ]
+        },
+        {
+          "rank": "A",
+          "chapterRange": [
+            11,
+            11
+          ],
+          "title": "Hai thanh gươm",
+          "setting": "Năm 1399, ở Đốn Sơn, việc đã lộ.",
+          "lines": [
+            {
+              "speaker": "Phạm Tổ Thu",
+              "text": "Anh vứt gươm trước mặt cả triều. Họ nhớ mặt anh rồi."
+            },
+            {
+              "speaker": "Phạm Ngưu Tất",
+              "text": "Họ nhớ mặt cả hai ta từ lúc ta bước lên lầu."
+            },
+            {
+              "speaker": "Phạm Tổ Thu",
+              "text": "Vậy thì nhặt lại gươm đi. Còn một đứa trẻ phải ra tới bến."
+            },
+            {
+              "speaker": "Phạm Ngưu Tất",
+              "text": "Lần này tướng quân không ngăn ta nữa.",
+              "note": "trận mở đường đưa Trần Nguyên Hãn thoát là **hư cấu**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ha-duc-lan--luong-nguyen-buu",
+      "units": [
+        "ha-duc-lan",
+        "luong-nguyen-buu"
+      ],
+      "names": [
+        "Hà Đức Lân",
+        "Lương Nguyên Bưu"
+      ],
+      "axis": "Trục hai viên Hành khiển",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            3,
+            4
+          ],
+          "title": "Đường mòn",
+          "setting": "Năm 1380, sau trận Nghệ An.",
+          "lines": [
+            {
+              "speaker": "Hà Đức Lân",
+              "text": "Ông dẫn quân qua rừng mà không lạc. Người Tuyên Quang đều thế cả sao?"
+            },
+            {
+              "speaker": "Lương Nguyên Bưu",
+              "text": "Tổ tiên tôi làm phụ đạo ở vùng núi từ đời Lý. Ở nhà tôi, trẻ con biết đường rừng trước khi biết chữ."
+            },
+            {
+              "speaker": "Hà Đức Lân",
+              "text": "Còn tôi biết chữ trước khi biết đường. Có lẽ vì vậy tôi hay lạc.",
+              "note": "Toàn thư chép tiên tổ Lương Nguyên Bưu là Thế Sung làm Toát Thông Vương kiêm phụ đạo ở triều Lý."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            10,
+            11
+          ],
+          "title": "Cùng một phủ",
+          "setting": "Năm 1399, hai người cùng làm Hành khiển.",
+          "lines": [
+            {
+              "speaker": "Lương Nguyên Bưu",
+              "text": "Hai mươi năm trước ông cầm sổ lương, tôi cầm đường. Giờ cả hai cùng ngồi ghế Hành khiển."
+            },
+            {
+              "speaker": "Hà Đức Lân",
+              "text": "Ghế cao thì nhìn thấy xa hơn. Tôi thấy ghế ta đang ngồi là của người khác cho mượn."
+            },
+            {
+              "speaker": "Lương Nguyên Bưu",
+              "text": "Vậy ta trả lại cho đúng chủ.",
+              "note": "Toàn thư chép Lương Nguyên Bưu làm Hành khiển tri Đại tông chính, Hà Đức Lân làm Hành khiển; cả hai bị giết năm 1399. Việc họ quen nhau từ năm 1380 là **suy diễn**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ho-nguyen-trung--luong-nguyen-buu",
+      "units": [
+        "luong-nguyen-buu",
+        "ho-nguyen-trung"
+      ],
+      "names": [
+        "Lương Nguyên Bưu",
+        "Hồ Nguyên Trừng"
+      ],
+      "axis": "Trục người đi trước & người bắn sau",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            5,
+            7
+          ],
+          "title": "Khoảng cách",
+          "setting": "Năm 1390, giữa hai trận ở Hải Triều.",
+          "lines": [
+            {
+              "speaker": "Lương Nguyên Bưu",
+              "text": "Tôi đi trước, nhìn thấy giặc rồi về báo. Ông đứng sau, bắn vào chỗ tôi chỉ."
+            },
+            {
+              "speaker": "Hồ Nguyên Trừng",
+              "text": "Ông chỉ sai một ô thì đạn của tôi rơi vào chỗ không người."
+            },
+            {
+              "speaker": "Lương Nguyên Bưu",
+              "text": "Còn ông bắn sớm một nhịp thì tôi chưa kịp chạy về."
+            },
+            {
+              "speaker": "Hồ Nguyên Trừng",
+              "text": "Thế thì ta cần tin nhau. Lạ thật, súng là thứ người ta làm ra để khỏi phải tin ai."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

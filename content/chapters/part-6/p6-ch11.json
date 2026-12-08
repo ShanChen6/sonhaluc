@@ -1,0 +1,532 @@
+{
+  "id": "p6-ch11",
+  "part": 6,
+  "stage": 3,
+  "number": 11,
+  "title": "Trận Tây Kết: Chém Toa Đô (1285)",
+  "context": "Tháng 5 năm 1285 quân ta đánh bại giặc ở Tây Kết, chém đầu Nguyên soái Toa Đô; nửa đêm Ô Mã Nhi trốn qua cửa sông, chỉ còn một chiếc thuyền vượt biển thoát (Toàn thư). Toàn thư chép trận tháng 4 ở bến Tây Kết có Chiêu Thành Vương, Hoài Văn hầu Quốc Toản, tướng quân Nguyễn Khoái; Hưng Đạo, Quang Khải, Nhật Duật, Phạm Ngũ Lão có mặt là suy diễn. Toàn thư chép Dã Tượng có dự công dẹp Toa Đô. Ba cửa lạch là chi tiết của game.",
+  "seed": 6110,
+  "map": {
+    "legend": {
+      "b": "bridge",
+      "f": "forest",
+      "F": "fort",
+      "h": "hill",
+      ".": "plain",
+      "r": "river",
+      "=": "road",
+      "w": "shallow-water",
+      "s": "swamp",
+      "v": "village"
+    },
+    "rows": [
+      "fff.........rr..........ww..wrrr",
+      "fff....fff..rr.fff......ww..wrrr",
+      "fff....fff..rr.fff......ww..wrrr",
+      "............rr..............wrrr",
+      "............rr........h.....wrrr",
+      ".....=======bb........h.ww..wrrr",
+      ".....=......rr..........wwffwrrr",
+      "...hh=......rr..........wwffwrrr",
+      ".....=......rr...FFFFF..wwffwrrr",
+      ".....=......rr...F...F..ww..wrrr",
+      "============rr===F...F......wrrr",
+      ".....=......rr...F...F..s...wrrr",
+      ".vv..=......rr...F...F..ww..wrrr",
+      ".....=..hh..rr...FFFFF..ww..wrrr",
+      ".....=......rr..........wwffwrrr",
+      ".....=......rr..h.......wwffwrrr",
+      ".....=======bb..........ww..wrrr",
+      "............rr..............wrrr",
+      ".fff........rr.....fff......wrrr",
+      ".fff....fff.rr.....fff..ww..wrrr",
+      ".fff....fff.rr...v......wwvvwrrr",
+      "........fff.rr..........ww..wrrr"
+    ]
+  },
+  "areas": {
+    "bien": {
+      "rect": [
+        28,
+        0,
+        28,
+        21
+      ]
+    },
+    "khoi": {
+      "tiles": [
+        [
+          31,
+          0
+        ]
+      ]
+    },
+    "xom-bien": {
+      "tiles": [
+        [
+          26,
+          20
+        ]
+      ]
+    },
+    "khe-nam": {
+      "tiles": [
+        [
+          24,
+          17
+        ],
+        [
+          25,
+          17
+        ],
+        [
+          24,
+          18
+        ],
+        [
+          25,
+          18
+        ]
+      ]
+    }
+  },
+  "turnLimit": 12,
+  "startingSupply": 60,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "tran-hung-dao",
+      "unitId": "tran-hung-dao",
+      "at": [
+        3,
+        10
+      ]
+    },
+    {
+      "id": "da-tuong",
+      "unitId": "da-tuong",
+      "at": [
+        4,
+        11
+      ]
+    },
+    {
+      "id": "tran-quoc-toan",
+      "unitId": "tran-quoc-toan",
+      "at": [
+        2,
+        8
+      ]
+    },
+    {
+      "id": "nguyen-khoai",
+      "unitId": "nguyen-khoai",
+      "at": [
+        4,
+        9
+      ]
+    },
+    {
+      "id": "tran-quang-khai",
+      "unitId": "tran-quang-khai",
+      "at": [
+        2,
+        12
+      ]
+    },
+    {
+      "id": "tran-nhat-duat",
+      "unitId": "tran-nhat-duat",
+      "at": [
+        1,
+        10
+      ]
+    },
+    {
+      "id": "pham-ngu-lao",
+      "unitId": "pham-ngu-lao",
+      "at": [
+        4,
+        13
+      ]
+    },
+    {
+      "id": "cq-1",
+      "unitId": "cam-quan-tran",
+      "at": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "cung-1",
+      "unitId": "cung-thu-tran",
+      "at": [
+        1,
+        11
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "toa-do",
+      "unitId": "toa-do",
+      "at": [
+        19,
+        10
+      ],
+      "behavior": "hold",
+      "isBoss": true,
+      "goalArea": "bien"
+    },
+    {
+      "id": "o-ma-nhi",
+      "unitId": "o-ma-nhi",
+      "at": [
+        30,
+        8
+      ],
+      "behavior": "hold",
+      "onZeroHp": "retreat",
+      "goalArea": "khoi"
+    },
+    {
+      "id": "ln-1",
+      "unitId": "linh-nguyen",
+      "at": [
+        15,
+        5
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "ln-2",
+      "unitId": "linh-nguyen",
+      "at": [
+        15,
+        16
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "ln-3",
+      "unitId": "linh-nguyen",
+      "at": [
+        18,
+        6
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "ln-4",
+      "unitId": "linh-nguyen",
+      "at": [
+        18,
+        14
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "cn-1",
+      "unitId": "cung-nguyen",
+      "at": [
+        17,
+        10
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "cn-2",
+      "unitId": "cung-nguyen",
+      "at": [
+        20,
+        12
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "kn-1",
+      "unitId": "ky-nguyen",
+      "at": [
+        21,
+        4
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "kn-2",
+      "unitId": "ky-nguyen",
+      "at": [
+        21,
+        17
+      ],
+      "behavior": "charge"
+    },
+    {
+      "id": "pho-1",
+      "unitId": "pho-tuong-nguyen",
+      "at": [
+        19,
+        11
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "ln-5",
+      "unitId": "linh-nguyen",
+      "at": [
+        10,
+        5
+      ],
+      "behavior": "in-range"
+    },
+    {
+      "id": "ln-6",
+      "unitId": "linh-nguyen",
+      "at": [
+        10,
+        16
+      ],
+      "behavior": "in-range"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 3,
+      "units": [
+        {
+          "id": "kn-3",
+          "unitId": "ky-nguyen",
+          "at": [
+            22,
+            0
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "kn-4",
+          "unitId": "ky-nguyen",
+          "at": [
+            22,
+            21
+          ],
+          "behavior": "charge"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "chay",
+      "trigger": {
+        "turn": 4,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p6-ch11-chay"
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "toa-do"
+          ],
+          "behavior": "flee",
+          "goalArea": "bien"
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "o-ma-nhi"
+          ],
+          "behavior": "flee",
+          "goalArea": "khoi"
+        }
+      ]
+    },
+    {
+      "id": "thoat",
+      "trigger": {
+        "reached": "bien",
+        "unitId": "toa-do"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Toa Đô đã chạy ra tới bờ biển. Không còn chặn được nữa."
+        }
+      ]
+    },
+    {
+      "id": "som",
+      "trigger": {
+        "defeated": "toa-do"
+      },
+      "if": {
+        "type": "not",
+        "of": {
+          "type": "turn-reached",
+          "value": 8
+        }
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "toa-do-som",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "chem",
+      "trigger": {
+        "defeated": "toa-do"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p6-ch11-chem"
+        }
+      ]
+    },
+    {
+      "id": "xom-bien",
+      "trigger": {
+        "reached": "xom-bien"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p6-ch11-xom-bien"
+        },
+        {
+          "type": "set-tiles",
+          "area": "khe-nam",
+          "terrain": "shallow-water"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong doanh Toa Đô",
+      "at": [
+        20,
+        9
+      ],
+      "loot": {
+        "promo": "thien-menh-an"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trong rừng",
+      "at": [
+        0,
+        0
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Hạ Nguyên soái Toa Đô trước khi ông chạy ra bờ biển",
+      "condition": {
+        "type": "defeat-unit",
+        "unitId": "toa-do"
+      }
+    },
+    "secondary": [
+      {
+        "id": "som",
+        "text": "Hạ Toa Đô trước lượt 8",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "toa-do-som",
+          "value": 1
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "tuong",
+        "text": "Dã Tượng húc lùi kỵ binh ít nhất 2 lần",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "tuong-binh-xung-kich",
+          "value": 2
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không đơn vị nào gục",
+        "condition": {
+          "type": "no-unit-lost"
+        },
+        "reward": {
+          "items": {
+            "binh-phu": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Lượt 4 Toa Đô bỏ doanh chạy ra bãi biển qua ba khe giữa dải nước phía đông; chặn các khe ấy. Toa Đô chạm bờ biển là không bắt được nữa.",
+    "Ô Mã Nhi cũng chạy ra biển: sử chép ông thoát được. Dã Tượng húc kỵ binh lùi 1 ô.",
+    "Dân xóm ven biển phía đông nam có thể khơi nước lấp khe phía nam."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "tran-hung-dao",
+      "da-tuong",
+      "tran-quang-khai"
+    ]
+  },
+  "dialogues": {
+    "pre": "p6-ch11-pre",
+    "post": "p6-ch11-post"
+  },
+  "finds": [
+    {
+      "id": "xom-bien",
+      "at": [
+        26,
+        20
+      ],
+      "name": "Xóm ven biển",
+      "loot": {
+        "item": "luong-kho"
+      }
+    },
+    {
+      "id": "lang-tay",
+      "at": [
+        1,
+        12
+      ],
+      "name": "Làng Tây Kết",
+      "loot": {
+        "materials": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,884 @@
+{
+  "id": "p5-ch03",
+  "part": 5,
+  "stage": 1,
+  "number": 3,
+  "title": "Vượt Biển Sang Khâm Châu (1075)",
+  "context": "Cuối năm 1075 Lý Thường Kiệt, Tông Đản đem hơn 10 vạn quân, thủy bộ cùng tiến đánh Tống; Lý Thường Kiệt theo đường biển đánh Khâm Châu, Liêm Châu (Toàn thư; Việt sử tiêu án). Chuyến vượt vịnh trong gió ngược, cá mập và thuyền tuần Tống là chi tiết của game.",
+  "seed": 5103,
+  "areas": {
+    "bai-do-bo": {
+      "rect": [
+        12,
+        4,
+        18,
+        4
+      ]
+    },
+    "gan-bo": {
+      "rect": [
+        10,
+        4,
+        20,
+        6
+      ]
+    },
+    "bien-1": {
+      "tiles": [
+        [
+          10,
+          6
+        ],
+        [
+          11,
+          6
+        ],
+        [
+          12,
+          6
+        ],
+        [
+          13,
+          6
+        ],
+        [
+          14,
+          6
+        ],
+        [
+          15,
+          6
+        ],
+        [
+          16,
+          6
+        ],
+        [
+          17,
+          6
+        ],
+        [
+          10,
+          7
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          12,
+          7
+        ],
+        [
+          13,
+          7
+        ],
+        [
+          14,
+          7
+        ],
+        [
+          15,
+          7
+        ],
+        [
+          16,
+          7
+        ],
+        [
+          17,
+          7
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          12,
+          8
+        ],
+        [
+          13,
+          8
+        ],
+        [
+          14,
+          8
+        ],
+        [
+          15,
+          8
+        ],
+        [
+          16,
+          8
+        ],
+        [
+          17,
+          8
+        ],
+        [
+          10,
+          9
+        ],
+        [
+          11,
+          9
+        ],
+        [
+          12,
+          9
+        ],
+        [
+          13,
+          9
+        ],
+        [
+          14,
+          9
+        ],
+        [
+          15,
+          9
+        ],
+        [
+          16,
+          9
+        ],
+        [
+          17,
+          9
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          10
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          13,
+          10
+        ],
+        [
+          14,
+          10
+        ],
+        [
+          15,
+          10
+        ],
+        [
+          16,
+          10
+        ],
+        [
+          17,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          12,
+          11
+        ],
+        [
+          13,
+          11
+        ],
+        [
+          14,
+          11
+        ],
+        [
+          15,
+          11
+        ],
+        [
+          16,
+          11
+        ],
+        [
+          17,
+          11
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          13,
+          12
+        ],
+        [
+          14,
+          12
+        ],
+        [
+          15,
+          12
+        ],
+        [
+          16,
+          12
+        ],
+        [
+          17,
+          12
+        ],
+        [
+          10,
+          13
+        ],
+        [
+          11,
+          13
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          14,
+          13
+        ],
+        [
+          15,
+          13
+        ],
+        [
+          16,
+          13
+        ],
+        [
+          17,
+          13
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          11,
+          14
+        ],
+        [
+          12,
+          14
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          15,
+          14
+        ],
+        [
+          16,
+          14
+        ],
+        [
+          17,
+          14
+        ]
+      ]
+    },
+    "bien-2": {
+      "tiles": [
+        [
+          18,
+          13
+        ],
+        [
+          19,
+          13
+        ],
+        [
+          20,
+          13
+        ],
+        [
+          21,
+          13
+        ],
+        [
+          22,
+          13
+        ],
+        [
+          23,
+          13
+        ],
+        [
+          24,
+          13
+        ],
+        [
+          25,
+          13
+        ],
+        [
+          26,
+          13
+        ],
+        [
+          18,
+          14
+        ],
+        [
+          19,
+          14
+        ],
+        [
+          20,
+          14
+        ],
+        [
+          21,
+          14
+        ],
+        [
+          22,
+          14
+        ],
+        [
+          23,
+          14
+        ],
+        [
+          24,
+          14
+        ],
+        [
+          25,
+          14
+        ],
+        [
+          26,
+          14
+        ],
+        [
+          18,
+          15
+        ],
+        [
+          19,
+          15
+        ],
+        [
+          20,
+          15
+        ],
+        [
+          21,
+          15
+        ],
+        [
+          22,
+          15
+        ],
+        [
+          23,
+          15
+        ],
+        [
+          24,
+          15
+        ],
+        [
+          25,
+          15
+        ],
+        [
+          26,
+          15
+        ],
+        [
+          18,
+          16
+        ],
+        [
+          19,
+          16
+        ],
+        [
+          20,
+          16
+        ],
+        [
+          21,
+          16
+        ],
+        [
+          22,
+          16
+        ],
+        [
+          23,
+          16
+        ],
+        [
+          24,
+          16
+        ],
+        [
+          25,
+          16
+        ],
+        [
+          26,
+          16
+        ],
+        [
+          18,
+          17
+        ],
+        [
+          19,
+          17
+        ],
+        [
+          20,
+          17
+        ],
+        [
+          21,
+          17
+        ],
+        [
+          22,
+          17
+        ],
+        [
+          23,
+          17
+        ],
+        [
+          24,
+          17
+        ],
+        [
+          25,
+          17
+        ],
+        [
+          26,
+          17
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          19,
+          18
+        ],
+        [
+          20,
+          18
+        ],
+        [
+          21,
+          18
+        ],
+        [
+          22,
+          18
+        ],
+        [
+          23,
+          18
+        ],
+        [
+          24,
+          18
+        ],
+        [
+          25,
+          18
+        ],
+        [
+          26,
+          18
+        ]
+      ]
+    },
+    "canh-tay": {
+      "rect": [
+        2,
+        4,
+        10,
+        7
+      ]
+    },
+    "canh-dong": {
+      "rect": [
+        21,
+        4,
+        29,
+        7
+      ]
+    },
+    "gio": {
+      "rect": [
+        0,
+        12,
+        31,
+        13
+      ]
+    }
+  },
+  "turnLimit": 10,
+  "startingSupply": 60,
+  "startingMorale": 60,
+  "map": {
+    "rows": [
+      "hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh",
+      "...ffffff.............vvFFFvv...",
+      "...ffffff.............vvvvvvv...",
+      "............mmmmmmm.............",
+      "rrrrrrrrrrrrwwwwwwwrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrhhhrrrrrrrrrrrrhhrrrrrrrrr",
+      "rrrrrfffffrrrrrrrrrmfhhfmrrrrrrr",
+      "rrrrrrhhhrrrrrrrrrrmfhhfmrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrmfhhfmrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrmfhhfmrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrhhrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrllllr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrllllr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrllllr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrwwwwwwwrrrrrrrrrrrrrrrrrrrrr",
+      ".....vvvv.......................",
+      "................................",
+      "hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh"
+    ],
+    "legend": {
+      "f": "forest",
+      "F": "fort",
+      "h": "hill",
+      "m": "mudflat",
+      ".": "plain",
+      "l": "reeds",
+      "r": "river",
+      "w": "shallow-water",
+      "v": "village"
+    }
+  },
+  "player": [
+    {
+      "id": "ly-ke-nguyen",
+      "unitId": "ly-ke-nguyen",
+      "at": [
+        14,
+        18
+      ]
+    },
+    {
+      "id": "ly-thuong-kiet",
+      "unitId": "ly-thuong-kiet",
+      "at": [
+        14,
+        18
+      ],
+      "aboard": "ly-ke-nguyen"
+    },
+    {
+      "id": "thuy-1",
+      "unitId": "thuy-quan-p5",
+      "at": [
+        12,
+        18
+      ]
+    },
+    {
+      "id": "thuy-2",
+      "unitId": "thuy-quan-p5",
+      "at": [
+        16,
+        18
+      ]
+    },
+    {
+      "id": "tien-1",
+      "unitId": "thuyen-cung-ly",
+      "at": [
+        18,
+        18
+      ]
+    },
+    {
+      "id": "cq-1",
+      "unitId": "cam-quan-ly",
+      "at": [
+        12,
+        18
+      ],
+      "aboard": "thuy-1"
+    },
+    {
+      "id": "cung-1",
+      "unitId": "cung-thu-ly",
+      "at": [
+        16,
+        18
+      ],
+      "aboard": "thuy-2"
+    }
+  ],
+  "enemies": [
+    {
+      "id": "tuan-1",
+      "unitId": "thuyen-tong",
+      "at": [
+        6,
+        5
+      ],
+      "behavior": "guard-area",
+      "guardArea": "canh-tay",
+      "tag": "tong"
+    },
+    {
+      "id": "tuan-2",
+      "unitId": "thuyen-tong",
+      "at": [
+        25,
+        5
+      ],
+      "behavior": "guard-area",
+      "guardArea": "canh-dong",
+      "tag": "tong"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "gio-1",
+      "trigger": {
+        "turn": 3,
+        "phase": "player"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Gió ngược nổi lên ở giữa vịnh."
+        },
+        {
+          "type": "damage",
+          "area": "gio",
+          "value": 4,
+          "text": "Sóng đánh"
+        }
+      ]
+    },
+    {
+      "id": "gio-2",
+      "trigger": {
+        "turn": 6,
+        "phase": "player"
+      },
+      "effects": [
+        {
+          "type": "damage",
+          "area": "gio",
+          "value": 4,
+          "text": "Sóng đánh"
+        }
+      ]
+    },
+    {
+      "id": "len-bo",
+      "trigger": {
+        "reached": "bai-do-bo"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p5-ch03-len-bo"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ruong-hiem",
+      "tag": "ruong",
+      "name": "Hòm hàng trôi dạt trên đảo",
+      "at": [
+        7,
+        8
+      ],
+      "loot": {
+        "promo": "chien-ma-lenh"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Đưa thuyền Lý Kế Nguyên chở Lý Thường Kiệt tới bãi đổ bộ Khâm Châu",
+      "condition": {
+        "type": "reach-tile",
+        "unitId": "ly-ke-nguyen",
+        "area": "bai-do-bo"
+      }
+    },
+    "secondary": [
+      {
+        "id": "du",
+        "text": "Cả 4 thuyền tới gần bãi đổ bộ",
+        "condition": {
+          "type": "units-in-area",
+          "area": "gan-bo",
+          "units": [
+            "ly-ke-nguyen",
+            "thuy-1",
+            "thuy-2",
+            "tien-1"
+          ]
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "lang-le",
+        "text": "Không đánh thuyền tuần Tống nào (vào lặng lẽ)",
+        "condition": {
+          "type": "counter-at-most",
+          "counter": "down:tong",
+          "value": 0
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "nhanh",
+        "text": "Không thuyền nào chìm, xong trong 8 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 8
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "chien-ma-lenh": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Cá mập chỉ đánh ai vào vùng biển của chúng, và gặm được thuyền nhẹ. Bật vùng nguy hiểm để thấy.",
+    "Thuyền tuần Tống canh hai bên bãi: lại gần vùng canh là chúng đuổi theo.",
+    "Lượt 3 và 6 gió ngược ở dải biển giữa: thuyền ở đó bị sóng đánh mất máu."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "ly-thuong-kiet",
+      "ly-ke-nguyen"
+    ]
+  },
+  "dialogues": {
+    "pre": "p5-ch03-pre",
+    "post": "p5-ch03-post"
+  },
+  "wild": [
+    {
+      "id": "map-1",
+      "unitId": "ca-map",
+      "at": [
+        13,
+        10
+      ],
+      "territory": "bien-1",
+      "onZeroHp": "retreat",
+      "tag": "map"
+    },
+    {
+      "id": "map-2",
+      "unitId": "ca-map",
+      "at": [
+        22,
+        16
+      ],
+      "territory": "bien-2",
+      "onZeroHp": "retreat",
+      "tag": "map"
+    },
+    {
+      "id": "map-3",
+      "unitId": "ca-map",
+      "at": [
+        15,
+        12
+      ],
+      "territory": "bien-1",
+      "onZeroHp": "retreat",
+      "tag": "map"
+    }
+  ],
+  "finds": [
+    {
+      "id": "lang-dao",
+      "at": [
+        22,
+        8
+      ],
+      "name": "Lều dân chài trên đảo",
+      "loot": {
+        "supply": 8
+      }
+    }
+  ]
+}

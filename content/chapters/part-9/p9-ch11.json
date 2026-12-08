@@ -1,0 +1,411 @@
+{
+  "id": "p9-ch11",
+  "part": 9,
+  "stage": 3,
+  "number": 11,
+  "title": "Chiến Dịch Vượt Sông Gianh (1655)",
+  "context": "Năm 1655 quân Trịnh ở Bắc Bố Chính sang cướp. Nguyễn Hữu Dật bàn chia quân ba đạo: thượng đạo đánh Phạm Tất Đồng, hạ đạo đánh úp Lê Hữu Đức ở Hoành Sơn, nhân lúc Trịnh Đào bỏ Hà Trung đi cứu thì lấy dinh Hà Trung (\"điệu hổ ly sơn\"). Nguyễn Hữu Tiến làm tiết chế, Hữu Dật làm đốc chiến; quân ta lấy được Hà Trung, Phạm Tất Đồng đem châu ra hàng; Hữu Dật phục ở gò Bạch Thạch, tự tay bắn trúng cánh tay Trịnh Đào. Cuối năm quân Nguyễn tiến tới đất Nghệ An, giữ bảy huyện phía nam sông Lam tới năm 1660 (Đại Nam thực lục, Tiền biên). Gộp các trận vào một bàn cờ là cách kể của game.",
+  "seed": 9110,
+  "map": {
+    "legend": {
+      ".": "plain",
+      "f": "forest",
+      "h": "hill",
+      "M": "mountain",
+      "#": "rampart",
+      "K": "fort",
+      "G": "gate",
+      "R": "river",
+      "F": "ferry"
+    },
+    "rows": [
+      "hh..f....h.......f..MM",
+      "h.....####.......f...M",
+      "..f..#KKKK#.....h.....",
+      ".....#KKKK#...........",
+      "......#G##.....f......",
+      "..h.........f.........",
+      "....f.....f.......hh..",
+      "......................",
+      "RRRRRRRRRRFRRRRRRRFRRR",
+      "..f.....f.........f..."
+    ]
+  },
+  "areas": {
+    "ha-trung": {
+      "rect": [
+        6,
+        2,
+        9,
+        3
+      ]
+    },
+    "bac": {
+      "rect": [
+        0,
+        0,
+        21,
+        0
+      ]
+    },
+    "bach-thach": {
+      "rect": [
+        16,
+        4,
+        20,
+        6
+      ]
+    }
+  },
+  "turnLimit": 12,
+  "startingSupply": 60,
+  "startingMorale": 65,
+  "player": [
+    {
+      "id": "nguyen-huu-tien",
+      "unitId": "nguyen-huu-tien",
+      "at": [
+        10,
+        9
+      ]
+    },
+    {
+      "id": "nguyen-huu-dat",
+      "unitId": "nguyen-huu-dat",
+      "at": [
+        18,
+        9
+      ]
+    },
+    {
+      "id": "bb-1",
+      "unitId": "bo-binh-dang-trong",
+      "at": [
+        9,
+        9
+      ]
+    },
+    {
+      "id": "bb-2",
+      "unitId": "bo-binh-dang-trong",
+      "at": [
+        11,
+        9
+      ]
+    },
+    {
+      "id": "voi-1",
+      "unitId": "voi-dang-trong",
+      "at": [
+        12,
+        9
+      ]
+    },
+    {
+      "id": "hm-1",
+      "unitId": "hoa-mai-dang-trong",
+      "at": [
+        17,
+        9
+      ]
+    },
+    {
+      "id": "hm-2",
+      "unitId": "hoa-mai-dang-trong",
+      "at": [
+        19,
+        9
+      ]
+    },
+    {
+      "id": "cung-1",
+      "unitId": "cung-thu-dang-trong",
+      "at": [
+        2,
+        9
+      ]
+    },
+    {
+      "id": "bb-3",
+      "unitId": "bo-binh-dang-trong",
+      "at": [
+        3,
+        9
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "trinh-dao-p",
+      "unitId": "trinh-dao",
+      "at": [
+        8,
+        2
+      ],
+      "behavior": "hold",
+      "isBoss": true,
+      "onZeroHp": "retreat",
+      "tag": "trinh"
+    },
+    {
+      "id": "le-huu-duc",
+      "unitId": "le-huu-duc",
+      "at": [
+        14,
+        3
+      ],
+      "behavior": "hold",
+      "onZeroHp": "retreat",
+      "tag": "trinh"
+    },
+    {
+      "id": "pham-tat-dong",
+      "unitId": "pham-tat-dong",
+      "at": [
+        3,
+        6
+      ],
+      "behavior": "hold",
+      "tag": "tat-dong"
+    },
+    {
+      "id": "tdg-1",
+      "unitId": "linh-trinh",
+      "at": [
+        2,
+        5
+      ],
+      "behavior": "hold",
+      "tag": "tat-dong"
+    },
+    {
+      "id": "tdg-2",
+      "unitId": "no-trinh",
+      "at": [
+        4,
+        5
+      ],
+      "behavior": "hold",
+      "tag": "tat-dong"
+    },
+    {
+      "id": "ht-1",
+      "unitId": "linh-trinh",
+      "at": [
+        7,
+        3
+      ],
+      "behavior": "hold",
+      "tag": "trinh"
+    },
+    {
+      "id": "ht-2",
+      "unitId": "sung-trinh",
+      "at": [
+        9,
+        3
+      ],
+      "behavior": "hold",
+      "tag": "trinh"
+    },
+    {
+      "id": "ht-3",
+      "unitId": "linh-trinh",
+      "at": [
+        8,
+        5
+      ],
+      "behavior": "charge",
+      "tag": "trinh"
+    },
+    {
+      "id": "hd-1",
+      "unitId": "ky-trinh",
+      "at": [
+        15,
+        3
+      ],
+      "behavior": "charge",
+      "tag": "trinh"
+    },
+    {
+      "id": "hd-2",
+      "unitId": "linh-trinh",
+      "at": [
+        13,
+        4
+      ],
+      "behavior": "charge",
+      "tag": "trinh"
+    },
+    {
+      "id": "hd-3",
+      "unitId": "voi-trinh",
+      "at": [
+        12,
+        2
+      ],
+      "behavior": "hold",
+      "tag": "trinh"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 4,
+      "units": [
+        {
+          "id": "vien-1",
+          "unitId": "linh-trinh",
+          "at": [
+            0,
+            0
+          ],
+          "behavior": "charge",
+          "tag": "trinh"
+        },
+        {
+          "id": "vien-2",
+          "unitId": "ky-trinh",
+          "at": [
+            19,
+            0
+          ],
+          "behavior": "charge",
+          "tag": "trinh"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "ha-trung",
+      "trigger": {
+        "reached": "ha-trung"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p9-ch11-ha-trung"
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "trinh-dao-p"
+          ],
+          "behavior": "flee",
+          "goalArea": "bac"
+        }
+      ]
+    }
+  ],
+  "talks": [
+    {
+      "by": "nguyen-huu-dat",
+      "target": "pham-tat-dong",
+      "tag": "tat-dong",
+      "scene": "p9-ch11-tat-dong"
+    }
+  ],
+  "items": [],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Lấy dinh Hà Trung và đánh lui Lê Hữu Đức",
+      "condition": {
+        "type": "all",
+        "of": [
+          {
+            "type": "area-reached",
+            "area": "ha-trung"
+          },
+          {
+            "type": "defeat-unit",
+            "unitId": "le-huu-duc"
+          }
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "tat-dong",
+        "text": "Nguyễn Hữu Dật chiêu hàng Phạm Tất Đồng",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "talk:pham-tat-dong",
+          "value": 1
+        },
+        "reward": {
+          "materials": 2
+        }
+      },
+      {
+        "id": "dao",
+        "text": "Đánh trúng Trịnh Đào trước khi ông chạy thoát",
+        "condition": {
+          "type": "defeat-unit",
+          "unitId": "trinh-dao-p"
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "tien",
+        "text": "Nguyễn Hữu Tiến hạ ít nhất 3 địch",
+        "condition": {
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "nguyen-huu-tien"
+          ],
+          "value": 3
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không ai gục, xong trong 10 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 10
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "thien-menh-an": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Quân ta vượt sông Gianh từ phía nam. Phạm Tất Đồng giữ phía tây: Nguyễn Hữu Dật đứng kề và chọn Đối thoại thì cả toán sang phe ta.",
+    "Vào dinh Hà Trung (đồn phía bắc) thì Trịnh Đào bỏ chạy lên mép bắc. Nguyễn Hữu Tiến gục là thua."
+  ],
+  "rewards": {
+    "materials": 4
+  },
+  "deployment": {
+    "forced": [
+      "nguyen-huu-tien",
+      "nguyen-huu-dat"
+    ]
+  },
+  "dialogues": {
+    "pre": "p9-ch11-pre",
+    "post": "p9-ch11-post"
+  }
+}

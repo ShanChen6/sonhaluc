@@ -1,0 +1,515 @@
+{
+  "id": "p10-ch11",
+  "part": 10,
+  "stage": 3,
+  "number": 11,
+  "title": "Khúc Khải Hoàn Đống Đa (Sáng Mùng 5)",
+  "context": "Đô đốc Long đốc hữu quân đi qua huyện Chương Đức, đóng ở làng Nhân Mục, huyện Thanh Trì. Sáng mồng 5, trong khi vua đánh Ngọc Hồi, Long đánh trại Khương Thượng của thái thú Điền Châu Sầm Nghi Đống; quân Thanh tan vỡ, Long tiến trước vào thành. Sầm Nghi Đống thắt cổ chết; Cương mục chép ông chết ở Loa Sơn, tục gọi gò Đống Đa (Hoàng Lê nhất thống chí, hồi 14 và chú thích). Tên thật của Đô đốc Long, sử chưa thống nhất; game chỉ gọi theo HLNTC.",
+  "seed": 10111,
+  "map": {
+    "legend": {
+      "c": "cave",
+      "f": "forest",
+      "F": "fort",
+      "g": "gate",
+      "h": "hill",
+      ".": "plain",
+      "R": "rampart",
+      "=": "road",
+      "L": "smithy",
+      "v": "village"
+    },
+    "rows": [
+      "ff..............................",
+      "ff.......ff.................ff..",
+      ".........ff.............vv..ff..",
+      "....vv.........ff...............",
+      "......h........ff...............",
+      "................................",
+      ".......f........................",
+      ".......f............RRRRRRR.....",
+      "....................RFFFFFR.....",
+      "....................RFFFFFR..hh.",
+      "====================gFFFFFR..h..",
+      "....................RFFFFFR.....",
+      "....................RFFFFFR.....",
+      ".............h......RRRRRRR.....",
+      "....ff.........................c",
+      "....ff..........................",
+      "...........ff..............fff..",
+      "...v.......ff..............fff..",
+      ".................ff.............",
+      ".................ff.............",
+      "fff...........L...............ff",
+      "fff...........................ff"
+    ]
+  },
+  "areas": {
+    "trai": {
+      "rect": [
+        21,
+        8,
+        25,
+        12
+      ]
+    },
+    "gac-ng-1": {
+      "rect": [
+        12,
+        4,
+        18,
+        9
+      ]
+    },
+    "gac-ng-2": {
+      "rect": [
+        12,
+        11,
+        18,
+        16
+      ]
+    },
+    "lang-bac": {
+      "tiles": [
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          3
+        ]
+      ]
+    }
+  },
+  "turnLimit": 12,
+  "startingSupply": 60,
+  "startingMorale": 65,
+  "player": [
+    {
+      "id": "do-doc-long",
+      "unitId": "do-doc-long",
+      "at": [
+        2,
+        10
+      ]
+    },
+    {
+      "id": "ky-1",
+      "unitId": "ky-binh-tay-son",
+      "at": [
+        1,
+        9
+      ]
+    },
+    {
+      "id": "ky-2",
+      "unitId": "ky-binh-tay-son",
+      "at": [
+        2,
+        11
+      ]
+    },
+    {
+      "id": "ky-3",
+      "unitId": "ky-binh-tay-son",
+      "at": [
+        1,
+        11
+      ]
+    },
+    {
+      "id": "voi-1",
+      "unitId": "voi-tay-son",
+      "at": [
+        3,
+        10
+      ]
+    },
+    {
+      "id": "voi-2",
+      "unitId": "voi-tay-son",
+      "at": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "bb-1",
+      "unitId": "bo-binh-tay-son",
+      "at": [
+        2,
+        8
+      ]
+    },
+    {
+      "id": "bb-2",
+      "unitId": "bo-binh-tay-son",
+      "at": [
+        3,
+        9
+      ]
+    },
+    {
+      "id": "hh-1",
+      "unitId": "hoa-ho-tay-son",
+      "at": [
+        4,
+        11
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "sam-nghi-dong",
+      "unitId": "sam-nghi-dong",
+      "at": [
+        23,
+        10
+      ],
+      "behavior": "hold",
+      "isBoss": true,
+      "tag": "thanh"
+    },
+    {
+      "id": "dc-1",
+      "unitId": "linh-dien-chau",
+      "at": [
+        22,
+        9
+      ],
+      "behavior": "hold",
+      "tag": "thanh"
+    },
+    {
+      "id": "dc-2",
+      "unitId": "linh-dien-chau",
+      "at": [
+        22,
+        11
+      ],
+      "behavior": "hold",
+      "tag": "thanh"
+    },
+    {
+      "id": "dc-3",
+      "unitId": "linh-dien-chau",
+      "at": [
+        24,
+        9
+      ],
+      "behavior": "hold",
+      "tag": "thanh"
+    },
+    {
+      "id": "dc-4",
+      "unitId": "linh-dien-chau",
+      "at": [
+        24,
+        11
+      ],
+      "behavior": "hold",
+      "tag": "thanh"
+    },
+    {
+      "id": "dc-5",
+      "unitId": "sung-thanh",
+      "at": [
+        25,
+        8
+      ],
+      "behavior": "hold",
+      "tag": "thanh"
+    },
+    {
+      "id": "dc-6",
+      "unitId": "sung-thanh",
+      "at": [
+        25,
+        12
+      ],
+      "behavior": "hold",
+      "tag": "thanh"
+    },
+    {
+      "id": "ng-1",
+      "unitId": "linh-dien-chau",
+      "at": [
+        15,
+        7
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-ng-1",
+      "tag": "thanh"
+    },
+    {
+      "id": "ng-2",
+      "unitId": "linh-dien-chau",
+      "at": [
+        15,
+        13
+      ],
+      "behavior": "guard-area",
+      "guardArea": "gac-ng-2",
+      "tag": "thanh"
+    },
+    {
+      "id": "ng-3",
+      "unitId": "ky-thanh",
+      "at": [
+        28,
+        14
+      ],
+      "behavior": "charge",
+      "tag": "thanh"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 4,
+      "units": [
+        {
+          "id": "vien-1",
+          "unitId": "linh-thanh",
+          "at": [
+            31,
+            3
+          ],
+          "behavior": "charge",
+          "tag": "thanh"
+        },
+        {
+          "id": "vien-2",
+          "unitId": "linh-thanh",
+          "at": [
+            31,
+            17
+          ],
+          "behavior": "charge",
+          "tag": "thanh"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "sang",
+      "trigger": {
+        "turn": 3,
+        "phase": "player"
+      },
+      "effects": [
+        {
+          "type": "set-vision",
+          "value": null
+        },
+        {
+          "type": "notice",
+          "text": "Trời sáng mồng 5: thấy rõ trại Khương Thượng."
+        }
+      ]
+    },
+    {
+      "id": "trai",
+      "trigger": {
+        "reached": "trai"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p10-ch11-trai"
+        }
+      ]
+    },
+    {
+      "id": "lang-bac",
+      "trigger": {
+        "reached": "lang-bac"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p10-ch11-lang-bac"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "lb-1",
+              "unitId": "bo-binh-tay-son",
+              "at": [
+                4,
+                4
+              ],
+              "auto": true,
+              "behavior": "charge"
+            },
+            {
+              "id": "lb-2",
+              "unitId": "bo-binh-tay-son",
+              "at": [
+                5,
+                4
+              ],
+              "auto": true,
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vision": 4,
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong trại Thanh",
+      "at": [
+        25,
+        11
+      ],
+      "loot": {
+        "promo": "chien-ma-lenh"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trong hang",
+      "at": [
+        31,
+        14
+      ],
+      "loot": {
+        "weapon": "giao-ky"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương làng phía bắc",
+      "at": [
+        5,
+        3
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Phá trại Khương Thượng, hạ Sầm Nghi Đống",
+      "condition": {
+        "type": "defeat-unit",
+        "unitId": "sam-nghi-dong"
+      }
+    },
+    "secondary": [
+      {
+        "id": "nhanh",
+        "text": "Vào trại trong 8 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "area-reached",
+              "area": "trai"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 8
+            }
+          ]
+        },
+        "reward": {
+          "materials": 3
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "long",
+        "text": "Đô đốc Long hạ ít nhất 3 địch",
+        "condition": {
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "do-doc-long"
+          ],
+          "value": 3
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không ai gục, xong trong 9 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 9
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "chien-ma-lenh": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Đêm tàn: hai lượt đầu chỉ thấy địch trong 4 ô. Trại Khương Thượng có lũy bao quanh, kỵ binh và voi chỉ vào được qua cổng phía tây.",
+    "Lượt 4 quân Thanh từ phía đông tới cứu. Đô đốc Long gục là thua.",
+    "Làng phía tây bắc có trai tráng bỏ trốn quân Thanh bắt phu: tới đó họ theo đánh."
+  ],
+  "rewards": {
+    "materials": 4
+  },
+  "deployment": {
+    "forced": [
+      "do-doc-long"
+    ]
+  },
+  "dialogues": {
+    "pre": "p10-ch11-pre",
+    "post": "p10-ch11-post"
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        14,
+        20
+      ],
+      "name": "Lò rèn phía nam",
+      "loot": {
+        "weapon": "kiem-sat"
+      }
+    },
+    {
+      "id": "lang-n",
+      "at": [
+        3,
+        17
+      ],
+      "name": "Làng phía nam",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
+}

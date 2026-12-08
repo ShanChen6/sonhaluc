@@ -1,0 +1,546 @@
+{
+  "id": "p3-ch05",
+  "part": 3,
+  "stage": 2,
+  "number": 5,
+  "title": "Kế \"Trá Hàng\" Lạng Sơn",
+  "context": "Quân bộ Tống của Hầu Nhân Bảo tiến tới Lạng Sơn. Lê Đại Hành sai người sang trá hàng để dụ Nhân Bảo (Toàn thư). Sử không chép tên người trá hàng; đường đi đêm và tấm bản đồ là chi tiết của game.",
+  "seed": 2305,
+  "map": {
+    "legend": {
+      "x": "cliff",
+      "f": "forest",
+      "F": "fort",
+      "g": "gate",
+      "h": "hill",
+      "M": "mountain",
+      ".": "plain",
+      "=": "road",
+      "v": "village"
+    },
+    "rows": [
+      "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM",
+      "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM",
+      "..ff......fffff....h.....xxfffff",
+      "..ffv.....fffff...fff....xxfffff",
+      "..........fffff...fff....xxfffff",
+      ".....xxxhhxxxxxxxxxxxxxxxxxxxhxx",
+      ".....xxxhhxxxxxxxxxxxxxxxxxxxhxx",
+      ".............................g..",
+      "......fff.......hh.....h...FFFFF",
+      "......fff..................F...F",
+      "===============............F...F",
+      "..............=============g...F",
+      ".........hh................F...F",
+      "..................fff......FFFFF",
+      "..................fff...........",
+      ".....xxxxxxhhxxxxxxxxxxxxxxxxhxx",
+      ".....xxxxxxhhxxxxxxxxxxxxxxxxhxx",
+      "...fff........fff...............",
+      "...fff.hh.....fff....ffff.......",
+      "...fff........fff....ffff.....v.",
+      "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM",
+      "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM"
+    ]
+  },
+  "areas": {
+    "trai": {
+      "rect": [
+        28,
+        9,
+        30,
+        12
+      ]
+    },
+    "canh-1": {
+      "rect": [
+        11,
+        2,
+        15,
+        4
+      ]
+    },
+    "canh-2": {
+      "rect": [
+        13,
+        7,
+        17,
+        14
+      ]
+    },
+    "canh-3": {
+      "rect": [
+        20,
+        7,
+        25,
+        14
+      ]
+    },
+    "canh-4": {
+      "rect": [
+        18,
+        17,
+        23,
+        19
+      ]
+    },
+    "leu-thuoc": {
+      "tiles": [
+        [
+          4,
+          3
+        ]
+      ]
+    },
+    "loi-de": {
+      "tiles": [
+        [
+          25,
+          3
+        ],
+        [
+          26,
+          3
+        ]
+      ]
+    }
+  },
+  "turnLimit": 12,
+  "startingSupply": 60,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "tra-hang",
+      "unitId": "quan-tra-hang",
+      "at": [
+        2,
+        10
+      ]
+    },
+    {
+      "id": "le-hoan",
+      "unitId": "le-hoan-p3",
+      "at": [
+        1,
+        9
+      ]
+    },
+    {
+      "id": "pham-cu-lang",
+      "unitId": "pham-cu-lang",
+      "at": [
+        3,
+        9
+      ]
+    },
+    {
+      "id": "hong-hien",
+      "unitId": "hong-hien",
+      "at": [
+        0,
+        9
+      ]
+    },
+    {
+      "id": "duong-van-nga",
+      "unitId": "duong-van-nga",
+      "at": [
+        0,
+        11
+      ]
+    },
+    {
+      "id": "td-bo-1",
+      "unitId": "quan-thap-dao-bo",
+      "at": [
+        2,
+        11
+      ]
+    },
+    {
+      "id": "td-cung-1",
+      "unitId": "quan-thap-dao-cung",
+      "at": [
+        1,
+        12
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "canh-1-0",
+      "unitId": "quan-tong",
+      "at": [
+        13,
+        3
+      ],
+      "behavior": "hold",
+      "tag": "canh-1"
+    },
+    {
+      "id": "canh-1-1",
+      "unitId": "quan-tong",
+      "at": [
+        14,
+        2
+      ],
+      "behavior": "hold",
+      "tag": "canh-1"
+    },
+    {
+      "id": "canh-2-0",
+      "unitId": "quan-tong",
+      "at": [
+        15,
+        9
+      ],
+      "behavior": "hold",
+      "tag": "canh-2"
+    },
+    {
+      "id": "canh-2-1",
+      "unitId": "cung-tong",
+      "at": [
+        16,
+        12
+      ],
+      "behavior": "hold",
+      "tag": "canh-2"
+    },
+    {
+      "id": "canh-3-0",
+      "unitId": "quan-tong",
+      "at": [
+        22,
+        10
+      ],
+      "behavior": "hold",
+      "tag": "canh-3"
+    },
+    {
+      "id": "canh-3-1",
+      "unitId": "ky-tong",
+      "at": [
+        23,
+        12
+      ],
+      "behavior": "hold",
+      "tag": "canh-3"
+    },
+    {
+      "id": "hau-nhan-bao",
+      "unitId": "hau-nhan-bao",
+      "at": [
+        29,
+        10
+      ],
+      "behavior": "hold",
+      "isBoss": true
+    },
+    {
+      "id": "than-binh-1",
+      "unitId": "quan-tong",
+      "at": [
+        28,
+        9
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "than-binh-2",
+      "unitId": "quan-tong",
+      "at": [
+        30,
+        12
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "canh-4-0",
+      "unitId": "quan-tong",
+      "at": [
+        20,
+        18
+      ],
+      "behavior": "hold",
+      "tag": "canh-4"
+    },
+    {
+      "id": "canh-4-1",
+      "unitId": "cung-tong",
+      "at": [
+        22,
+        17
+      ],
+      "behavior": "hold",
+      "tag": "canh-4"
+    },
+    {
+      "id": "than-binh-3",
+      "unitId": "cung-tong",
+      "at": [
+        29,
+        8
+      ],
+      "behavior": "hold"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "bao-dong-1",
+      "trigger": {
+        "reached": "canh-1"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Lính canh Tống thấy bóng người: trạm canh báo động."
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "canh-1-0",
+            "canh-1-1"
+          ],
+          "behavior": "charge"
+        },
+        {
+          "type": "counter",
+          "name": "bao-dong",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "bao-dong-2",
+      "trigger": {
+        "reached": "canh-2"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Lính canh Tống thấy bóng người: trạm canh báo động."
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "canh-2-0",
+            "canh-2-1"
+          ],
+          "behavior": "charge"
+        },
+        {
+          "type": "counter",
+          "name": "bao-dong",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "bao-dong-3",
+      "trigger": {
+        "reached": "canh-3"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Lính canh Tống thấy bóng người: trạm canh báo động."
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "canh-3-0",
+            "canh-3-1"
+          ],
+          "behavior": "charge"
+        },
+        {
+          "type": "counter",
+          "name": "bao-dong",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "bao-dong-4",
+      "trigger": {
+        "reached": "canh-4"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Lính canh Tống thấy bóng người: trạm canh báo động."
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "canh-4-0",
+            "canh-4-1"
+          ],
+          "behavior": "charge"
+        },
+        {
+          "type": "counter",
+          "name": "bao-dong",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "toi-trai",
+      "trigger": {
+        "reached": "trai",
+        "unitId": "tra-hang"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p3-ch05-thu"
+        }
+      ]
+    },
+    {
+      "id": "leu-thuoc",
+      "trigger": {
+        "reached": "leu-thuoc"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "loi-de",
+          "terrain": "plain"
+        },
+        {
+          "type": "scene",
+          "id": "p3-ch05-leu-thuoc"
+        }
+      ]
+    }
+  ],
+  "vision": 3,
+  "items": [
+    {
+      "id": "ban-do",
+      "tag": "ban-do",
+      "name": "Bản Đồ Hành Quân Tống (hư cấu)",
+      "at": [
+        30,
+        19
+      ]
+    },
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong rừng",
+      "at": [
+        2,
+        2
+      ],
+      "loot": {
+        "item": "thuoc-nam"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương của lính canh",
+      "at": [
+        19,
+        3
+      ],
+      "loot": {
+        "promo": "binh-phu"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Đưa người trá hàng tới trại Hầu Nhân Bảo",
+      "condition": {
+        "type": "reach-tile",
+        "unitId": "tra-hang",
+        "area": "trai"
+      }
+    },
+    "secondary": [
+      {
+        "id": "ban-do",
+        "text": "Lấy Bản Đồ Hành Quân Tống ở xóm góc đông nam",
+        "condition": {
+          "type": "collect",
+          "itemTag": "ban-do",
+          "count": 1
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "cu-lang",
+        "text": "Phạm Cự Lạng hạ ít nhất 2 lính Tống",
+        "condition": {
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "pham-cu-lang"
+          ],
+          "value": 2
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "lang-le",
+        "text": "Không trạm canh nào báo động",
+        "condition": {
+          "type": "counter-at-most",
+          "counter": "bao-dong",
+          "value": 0
+        },
+        "reward": {
+          "items": {
+            "binh-phu": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Đêm: chỉ thấy địch trong 3 ô. Bước vào vùng quanh một trạm canh là trạm đó kéo ra đánh.",
+    "Người trá hàng phải tự đi tới trại; người khác dọn đường hoặc giữ chân lính canh.",
+    "Ba ngả đường: bắc, giữa, nam. Người hái thuốc ở lều phía bắc biết lối dê đi vòng ra sau trại."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "tra-hang",
+      "le-hoan"
+    ]
+  },
+  "dialogues": {
+    "pre": "p3-ch05-pre",
+    "post": "p3-ch05-post"
+  },
+  "finds": [
+    {
+      "id": "leu-thuoc",
+      "at": [
+        4,
+        3
+      ],
+      "name": "Lều người hái thuốc",
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ]
+}

@@ -1,0 +1,518 @@
+{
+  "id": "p1-ch05",
+  "part": 1,
+  "stage": 1,
+  "number": 5,
+  "title": "Trấn Giữ Ái Châu",
+  "context": "Sau năm 931 Dương Đình Nghệ gả con gái cho Ngô Quyền và giao ông giữ Ái Châu. Ngô Quyền vỗ về các bản quanh vùng. Ba tù trưởng và toán cướp trong trận là hư cấu, không định danh.",
+  "seed": 934,
+  "map": {
+    "rows": [
+      "MMhffffff............ffffffhMMMM",
+      "MMh.....f.....fff....f......MMMM",
+      "MMM.F=..f.....fff....f..F.h.MMMM",
+      "MMM..==.f.v....f..ss....=...MMMM",
+      "MMM...=..........hss....=.fhMMMM",
+      "MMhff.=f..sss....=....ff=...hhhh",
+      "MMh...=...sssf...=..hh..=.....hh",
+      "MM....=..........=..v...=.ff..hh",
+      "hh....=...ss..l..========.....hh",
+      "rrrrrrwwrrrrrs.l.....rrrbrrrBrrr",
+      "rrrrrrwwrrrrrrrrwwrrrrrrbrrrBrrr",
+      "...ll.=.....rrrrwwrrrr..=.l.....",
+      "......=......v..==.ss...=.......",
+      "......==================....f...",
+      "...F..=....L..........f==...f...",
+      "......=..sss.......ff.f..F....ff",
+      "..ff..=..sss....v..ff.........ff",
+      "..ff..=.....hh.............h.fff",
+      ".vff..=.....hh...............fff",
+      "......=...............fffffff.ff",
+      "fffff.=.hhh.......ssss....ffffff",
+      "fffff.=.hhh..vv...ssss....ffffff"
+    ],
+    "legend": {
+      "b": "bridge",
+      "B": "ferry",
+      "f": "forest",
+      "F": "fort",
+      "h": "hill",
+      "M": "mountain",
+      ".": "plain",
+      "l": "reeds",
+      "r": "river",
+      "=": "road",
+      "w": "shallow-water",
+      "L": "smithy",
+      "s": "swamp",
+      "v": "village"
+    }
+  },
+  "areas": {
+    "ban-1": {
+      "rect": [
+        3,
+        1,
+        7,
+        4
+      ]
+    },
+    "ban-2": {
+      "rect": [
+        21,
+        1,
+        27,
+        4
+      ]
+    },
+    "ban-3": {
+      "rect": [
+        22,
+        14,
+        28,
+        18
+      ]
+    }
+  },
+  "turnLimit": 15,
+  "startingSupply": 70,
+  "startingMorale": 70,
+  "player": [
+    {
+      "id": "ngo-quyen",
+      "unitId": "ngo-quyen",
+      "at": [
+        4,
+        15
+      ]
+    },
+    {
+      "id": "duong-tam-kha",
+      "unitId": "duong-tam-kha",
+      "at": [
+        5,
+        14
+      ]
+    },
+    {
+      "id": "dinh-cong-tru",
+      "unitId": "dinh-cong-tru",
+      "at": [
+        3,
+        13
+      ]
+    },
+    {
+      "id": "duong-nhu-ngoc",
+      "unitId": "duong-nhu-ngoc",
+      "at": [
+        4,
+        16
+      ]
+    },
+    {
+      "id": "no-thu",
+      "unitId": "no-thu-ai-chau",
+      "at": [
+        2,
+        14
+      ]
+    },
+    {
+      "id": "nghia-binh-1",
+      "unitId": "nghia-binh-ai-chau",
+      "at": [
+        3,
+        15
+      ]
+    },
+    {
+      "id": "lang-1",
+      "unitId": "lang-ven-de",
+      "at": [
+        10,
+        3
+      ],
+      "tag": "lang"
+    },
+    {
+      "id": "lang-2",
+      "unitId": "lang-ven-de",
+      "at": [
+        20,
+        7
+      ],
+      "tag": "lang"
+    },
+    {
+      "id": "lang-3",
+      "unitId": "lang-ven-de",
+      "at": [
+        16,
+        16
+      ],
+      "tag": "lang"
+    }
+  ],
+  "enemies": [
+    {
+      "id": "tu-truong-1",
+      "unitId": "tu-truong",
+      "at": [
+        4,
+        2
+      ],
+      "behavior": "guard-area",
+      "guardArea": "ban-1",
+      "tag": "ban-1",
+      "onZeroHp": "retreat"
+    },
+    {
+      "id": "ban-1a",
+      "unitId": "quan-tu-truong",
+      "at": [
+        5,
+        2
+      ],
+      "behavior": "guard-area",
+      "guardArea": "ban-1",
+      "tag": "ban-1"
+    },
+    {
+      "id": "ban-1b",
+      "unitId": "quan-tu-truong",
+      "at": [
+        4,
+        3
+      ],
+      "behavior": "guard-area",
+      "guardArea": "ban-1",
+      "tag": "ban-1"
+    },
+    {
+      "id": "tu-truong-2",
+      "unitId": "tu-truong",
+      "at": [
+        24,
+        2
+      ],
+      "behavior": "guard-area",
+      "guardArea": "ban-2",
+      "tag": "ban-2",
+      "onZeroHp": "retreat"
+    },
+    {
+      "id": "ban-2a",
+      "unitId": "quan-tu-truong",
+      "at": [
+        23,
+        2
+      ],
+      "behavior": "guard-area",
+      "guardArea": "ban-2",
+      "tag": "ban-2"
+    },
+    {
+      "id": "ban-2b",
+      "unitId": "quan-tu-truong",
+      "at": [
+        25,
+        3
+      ],
+      "behavior": "guard-area",
+      "guardArea": "ban-2",
+      "tag": "ban-2"
+    },
+    {
+      "id": "tu-truong-3",
+      "unitId": "tu-truong",
+      "at": [
+        25,
+        15
+      ],
+      "behavior": "guard-area",
+      "guardArea": "ban-3",
+      "tag": "ban-3",
+      "onZeroHp": "retreat"
+    },
+    {
+      "id": "ban-3a",
+      "unitId": "quan-tu-truong",
+      "at": [
+        24,
+        15
+      ],
+      "behavior": "guard-area",
+      "guardArea": "ban-3",
+      "tag": "ban-3"
+    },
+    {
+      "id": "ban-3b",
+      "unitId": "quan-tu-truong",
+      "at": [
+        26,
+        16
+      ],
+      "behavior": "guard-area",
+      "guardArea": "ban-3",
+      "tag": "ban-3"
+    },
+    {
+      "id": "cuop-1",
+      "unitId": "toan-cuop",
+      "at": [
+        14,
+        14
+      ],
+      "behavior": "raid",
+      "tag": "cuop"
+    },
+    {
+      "id": "cuop-2",
+      "unitId": "toan-cuop",
+      "at": [
+        15,
+        15
+      ],
+      "behavior": "raid",
+      "tag": "cuop"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 3,
+      "units": [
+        {
+          "id": "cuop-3",
+          "unitId": "toan-cuop",
+          "at": [
+            31,
+            7
+          ],
+          "behavior": "raid",
+          "tag": "cuop"
+        },
+        {
+          "id": "cuop-4",
+          "unitId": "toan-cuop",
+          "at": [
+            28,
+            8
+          ],
+          "behavior": "raid",
+          "tag": "cuop"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "units": [
+        {
+          "id": "cuop-5",
+          "unitId": "toan-cuop",
+          "at": [
+            16,
+            21
+          ],
+          "behavior": "raid",
+          "tag": "cuop"
+        },
+        {
+          "id": "cuop-6",
+          "unitId": "toan-cuop",
+          "at": [
+            31,
+            12
+          ],
+          "behavior": "raid",
+          "tag": "cuop"
+        },
+        {
+          "id": "cuop-7",
+          "unitId": "toan-cuop",
+          "at": [
+            12,
+            0
+          ],
+          "behavior": "raid",
+          "tag": "cuop"
+        }
+      ]
+    }
+  ],
+  "events": [],
+  "talks": [
+    {
+      "by": "ngo-quyen",
+      "target": "tu-truong-1",
+      "tag": "ban-1",
+      "scene": "p1-ch05-tu-truong-1"
+    },
+    {
+      "by": "ngo-quyen",
+      "target": "tu-truong-2",
+      "tag": "ban-2",
+      "scene": "p1-ch05-tu-truong-2"
+    },
+    {
+      "by": "ngo-quyen",
+      "target": "tu-truong-3",
+      "tag": "ban-3",
+      "scene": "p1-ch05-tu-truong-3"
+    }
+  ],
+  "items": [
+    {
+      "id": "ruong-hiem",
+      "tag": "ruong",
+      "name": "Rương của toán cướp",
+      "at": [
+        27,
+        0
+      ],
+      "loot": {
+        "weapon": "dao-phu"
+      }
+    },
+    {
+      "id": "ruong-nui",
+      "tag": "ruong",
+      "name": "Rương thầy mo",
+      "at": [
+        31,
+        15
+      ],
+      "loot": {
+        "item": "ruou-khao-quan"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Dùng Ngô Quyền Đối thoại, thu phục cả 3 tù trưởng trong 15 lượt",
+      "condition": {
+        "type": "counter-at-least",
+        "counter": "talked",
+        "value": 3
+      }
+    },
+    "secondary": [
+      {
+        "id": "lang",
+        "text": "Giữ 3 làng không bị toán cướp phá",
+        "condition": {
+          "type": "counter-at-most",
+          "counter": "down:lang",
+          "value": 0
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "an-dan",
+        "text": "Dương Như Ngọc hồi tổng cộng từ 10 HP",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "healed",
+          "value": 10
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "khong-danh",
+        "text": "Không hạ người nào của ba bản, xong trong 12 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "turns-at-most",
+              "value": 12
+            },
+            {
+              "type": "counter-at-most",
+              "counter": "down:ban-1",
+              "value": 0
+            },
+            {
+              "type": "counter-at-most",
+              "counter": "down:ban-2",
+              "value": 0
+            },
+            {
+              "type": "counter-at-most",
+              "counter": "down:ban-3",
+              "value": 0
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "binh-phu": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Ngô Quyền đứng kề một tù trưởng rồi chọn \"Đối thoại\": tù trưởng và quân bản theo về phe ta.",
+    "Đánh tù trưởng tới 0 HP thì ông bỏ đi, không thu phục được nữa.",
+    "Toán cướp nhắm vào làng: chia quân giữ làng trong lúc Ngô Quyền đi thuyết phục.",
+    "Dương Như Ngọc dùng \"An Dân\" hồi HP cho đồng minh đứng kề."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "ngo-quyen",
+      "duong-nhu-ngoc"
+    ]
+  },
+  "dialogues": {
+    "pre": "p1-ch05-pre",
+    "post": "p1-ch05-post"
+  },
+  "finds": [
+    {
+      "id": "nha-truong-lang",
+      "at": [
+        1,
+        18
+      ],
+      "name": "Nhà trưởng làng",
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    },
+    {
+      "id": "kho-ben",
+      "at": [
+        28,
+        9
+      ],
+      "name": "Kho bến đò",
+      "loot": {
+        "item": "luong-kho"
+      }
+    },
+    {
+      "id": "xom-nam",
+      "at": [
+        13,
+        21
+      ],
+      "name": "Xóm cuối bãi",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
+}

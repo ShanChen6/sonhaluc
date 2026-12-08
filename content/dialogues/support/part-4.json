@@ -1,0 +1,516 @@
+{
+  "$comment": "Sinh từ docs/design/support-dialogues.md bằng pnpm story:build. Không sửa tay.",
+  "part": 4,
+  "pairs": [
+    {
+      "id": "dao-cam-moc--ly-cong-uan",
+      "units": [
+        "ly-cong-uan",
+        "dao-cam-moc"
+      ],
+      "names": [
+        "Lý Công Uẩn",
+        "Đào Cam Mộc"
+      ],
+      "axis": "Trục người thuyết & người được thuyết",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            2,
+            3
+          ],
+          "title": "Chi hậu",
+          "setting": "Những năm Ngọa Triều trị vì, sau đêm cứu người ở ngục Hoa Lư.",
+          "lines": [
+            {
+              "speaker": "Lý Công Uẩn",
+              "text": "Ông là Chi hậu, ngày ngày đứng gần vua. Sao lại liều mạng vì ba người tù?"
+            },
+            {
+              "speaker": "Đào Cam Mộc",
+              "text": "Vì đứng gần vua nên tôi thấy rõ hơn ai hết: triều này không sống lâu được.",
+              "note": "Đào Cam Mộc giữ chức Chi hậu dưới triều Ngọa Triều (Toàn thư). Lời thoại là viết thêm."
+            },
+            {
+              "speaker": "Lý Công Uẩn",
+              "text": "Câu ấy mà lọt ra ngoài thì ông mất đầu."
+            },
+            {
+              "speaker": "Đào Cam Mộc",
+              "text": "Tôi chỉ nói với người không đem nó đi tâu."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            4,
+            4
+          ],
+          "title": "Lời thử",
+          "setting": "Năm 1009, sáng hôm sau đêm lên ngôi.",
+          "lines": [
+            {
+              "speaker": "Đào Cam Mộc",
+              "text": "Hôm qua bệ hạ quát đòi bắt tôi nộp quan. Tôi tưởng mình chết thật."
+            },
+            {
+              "speaker": "Lý Công Uẩn",
+              "text": "Ta phải thử. Người nói khích ta lên ngôi, nếu không thật lòng, thì là người muốn ta chết.",
+              "note": "Toàn thư chép Công Uẩn giả cách mắng Đào Cam Mộc vì còn ngờ ông có mưu khác."
+            },
+            {
+              "speaker": "Đào Cam Mộc",
+              "text": "Thử như thế là phải. Làm vua thì phải biết ngờ."
+            },
+            {
+              "speaker": "Lý Công Uẩn",
+              "text": "Ngờ thì biết. Còn tin ai, ta phải học. Ta bắt đầu từ ông."
+            }
+          ]
+        },
+        {
+          "rank": "A",
+          "chapterRange": [
+            9,
+            9
+          ],
+          "title": "Ngôi phải định sớm",
+          "setting": "Năm 1014, ở trại quân sau trận Vị Long. Đào Cam Mộc ho nhiều.",
+          "lines": [
+            {
+              "speaker": "Lý Công Uẩn",
+              "text": "Ông theo ta từ ngục Hoa Lư tới biên giới. Về kinh rồi nghỉ đi."
+            },
+            {
+              "speaker": "Đào Cam Mộc",
+              "text": "Thần sẽ nghỉ, và có lẽ không dậy nữa. Chỉ xin bệ hạ một điều: các hoàng tử nhiều, quân phủ của các vương mạnh. Ngôi phải định cho rõ.",
+              "note": "Toàn thư chép Đào Cam Mộc mất tháng giêng năm 1015, được tặng Thái sư á vương. Lời dặn là **viết thêm**; năm 1028 ba vương quả có làm loạn."
+            },
+            {
+              "speaker": "Lý Công Uẩn",
+              "text": "Phật Mã là con trưởng, ta đã lập làm thái tử."
+            },
+            {
+              "speaker": "Đào Cam Mộc",
+              "text": "Lập thì đã lập. Còn giữ được hay không, là ở người đứng cạnh thái tử ngày bệ hạ không còn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ly-cong-uan--van-hanh",
+      "units": [
+        "ly-cong-uan",
+        "van-hanh"
+      ],
+      "names": [
+        "Lý Công Uẩn",
+        "Vạn Hạnh"
+      ],
+      "axis": "Trục thầy & trò – lời sấm & lòng dân",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            3,
+            3
+          ],
+          "title": "Đứa bé ở chùa Lục Tổ",
+          "setting": "Năm 1009, trong rừng Cổ Pháp, giữa hai tấm bia.",
+          "lines": [
+            {
+              "speaker": "Vạn Hạnh",
+              "text": "Ngày ông còn nhỏ đi học, ta đã nói đứa bé này không phải người thường.",
+              "note": "Toàn thư chép lúc Công Uẩn còn nhỏ, sư Vạn Hạnh ở chùa Lục Tổ thấy và khen như vậy."
+            },
+            {
+              "speaker": "Lý Công Uẩn",
+              "text": "Thầy nói với mọi đứa trẻ như thế chăng?"
+            },
+            {
+              "speaker": "Vạn Hạnh",
+              "text": "Không. Chỉ với đứa trẻ ba tuổi đã phải làm con nuôi nhà người khác mà vẫn cười.",
+              "note": "Toàn thư chép Công Uẩn mới 3 tuổi, mẹ ẵm đến nhà Lý Khánh Văn, Khánh Văn nhận làm con nuôi."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            5,
+            6
+          ],
+          "title": "Tám ngôi chùa",
+          "setting": "Năm 1010, ở Thăng Long, khi vua xuống chiếu dựng tám chùa ở phủ Thiên Đức.",
+          "lines": [
+            {
+              "speaker": "Vạn Hạnh",
+              "text": "Bệ hạ dựng chùa cho quê thầy, thầy mừng. Nhưng thầy cũng nghe dân nói tiền kho hai vạn quan là mồ hôi của họ.",
+              "note": "Toàn thư chép năm 1010 phát tiền kho 2 vạn quan thuê thợ làm 8 chùa ở phủ Thiên Đức; Lê Văn Hưu chê việc này."
+            },
+            {
+              "speaker": "Lý Công Uẩn",
+              "text": "Thầy là người tu, mà lại khuyên trẫm bớt dựng chùa?"
+            },
+            {
+              "speaker": "Vạn Hạnh",
+              "text": "Người tu mà không nghe tiếng dân thì tu cho ai? Năm nay bệ hạ tha thuế ba năm, thế mới là việc phúc."
+            }
+          ]
+        },
+        {
+          "rank": "A",
+          "chapterRange": [
+            8,
+            8
+          ],
+          "title": "Gió lặng",
+          "setting": "Năm 1012, sau lời khấn ở Vũng Biện.",
+          "lines": [
+            {
+              "speaker": "Lý Công Uẩn",
+              "text": "Thầy bảo trời nghe lời trẫm khấn. Trẫm không tin trời dễ dãi thế."
+            },
+            {
+              "speaker": "Vạn Hạnh",
+              "text": "Ta cũng không tin. Gió lặng vì đến lúc lặng. Nhưng quân sĩ thấy vua tự nhận lỗi thay họ, thì lòng họ lặng trước gió."
+            },
+            {
+              "speaker": "Lý Công Uẩn",
+              "text": "Vậy lời sấm năm ấy cũng thế sao?"
+            },
+            {
+              "speaker": "Vạn Hạnh",
+              "text": "Lời sấm chỉ nói họ Lý sẽ lên. Lên rồi giữ được bao lâu, sấm không nói. Đó là phần của ông.",
+              "note": "Toàn thư chép Vạn Hạnh mất năm 1025 (năm Ất Sửu), không bệnh mà mất. Lời thoại là viết thêm."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "le-phung-hieu--ly-cong-uan",
+      "units": [
+        "ly-cong-uan",
+        "le-phung-hieu"
+      ],
+      "names": [
+        "Lý Công Uẩn",
+        "Lê Phụng Hiểu"
+      ],
+      "axis": "Trục người nhổ cây & người dựng đô",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            4,
+            5
+          ],
+          "title": "Ruộng Cổ Bi",
+          "setting": "Trên đường thủy ra Đại La năm 1010, Thái Tổ hỏi viên tướng trẻ người Băng Sơn về lời đồn quanh ông.",
+          "lines": [
+            {
+              "speaker": "Lý Công Uẩn",
+              "text": "Người ta kể khanh nhổ cây mà đánh cả thôn Đàm Xá để đòi ruộng cho thôn Cổ Bi."
+            },
+            {
+              "speaker": "Lê Phụng Hiểu",
+              "text": "Thần ăn của họ một bữa cơm, thì phải trả họ một trận.",
+              "note": "theo lời chú về Lê Phụng Hiểu trong Toàn thư, năm 1028."
+            },
+            {
+              "speaker": "Lý Công Uẩn",
+              "text": "Sức ấy dùng để giành ruộng thì phí. Dùng để giữ nước thì vừa."
+            },
+            {
+              "speaker": "Lê Phụng Hiểu",
+              "text": "Vậy xin bệ hạ chỉ cho thần chỗ cần đánh."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            7,
+            7
+          ],
+          "title": "Khe đá Cử Long",
+          "setting": "Năm 1011, sau khi đập vỡ tảng đá chắn khe núi.",
+          "lines": [
+            {
+              "speaker": "Lê Phụng Hiểu",
+              "text": "Đá thì đập được. Còn người Cử Long trong bản, bệ hạ dặn để yên, thần giữ đúng."
+            },
+            {
+              "speaker": "Lý Công Uẩn",
+              "text": "Khanh mạnh mà biết dừng tay. Hiếm."
+            },
+            {
+              "speaker": "Lê Phụng Hiểu",
+              "text": "Mẹ thần dặn: tay to thì phải biết chỗ đặt.",
+              "note": "lời mẹ dặn là **viết thêm**."
+            }
+          ]
+        },
+        {
+          "rank": "A",
+          "chapterRange": [
+            9,
+            9
+          ],
+          "title": "Lời gửi",
+          "setting": "Năm 1014, sau khi Dực Thánh Vương và Vũ Đức Vương phá quân Man.",
+          "lines": [
+            {
+              "speaker": "Lý Công Uẩn",
+              "text": "Ta có nhiều con. Ngôi chỉ có một. Khi ta không còn, khanh hãy giữ lấy người nối ngôi."
+            },
+            {
+              "speaker": "Lê Phụng Hiểu",
+              "text": "Thần xin lấy thân mình mà giữ.",
+              "note": "lời dặn là **viết thêm**; Toàn thư không chép Thái Tổ dặn riêng ông. Năm 1028 ông chém Vũ Đức Vương, giữ ngôi cho Thái tử."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ly-cong-uan--ly-nhan-nghia",
+      "units": [
+        "ly-cong-uan",
+        "ly-nhan-nghia"
+      ],
+      "names": [
+        "Lý Công Uẩn",
+        "Lý Nhân Nghĩa"
+      ],
+      "axis": "Trục vua & sứ thần",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            5,
+            6
+          ],
+          "title": "Trước chuyến sứ",
+          "setting": "Năm 1010–1011, ở Thăng Long, khi Lý Nhân Nghĩa được chọn sang Tống đáp lễ.",
+          "lines": [
+            {
+              "speaker": "Lý Công Uẩn",
+              "text": "Khanh sang Tống, họ sẽ hỏi vì sao họ Lý thay họ Lê."
+            },
+            {
+              "speaker": "Lý Nhân Nghĩa",
+              "text": "Thần sẽ nói: họ Lê tự đổ, họ Lý chỉ đỡ lấy cho khỏi vỡ.",
+              "note": "Toàn thư chép năm 1011 sai viên ngoại lang Lý Nhân Nghĩa và Đào Khánh Văn sang Tống đáp lễ. Lời thoại là viết thêm."
+            },
+            {
+              "speaker": "Lý Công Uẩn",
+              "text": "Câu ấy khéo. Đừng khéo quá, kẻo họ không tin."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            7,
+            8
+          ],
+          "title": "Người không về",
+          "setting": "Năm 1011–1012, sau khi Lý Nhân Nghĩa đi sứ về.",
+          "lines": [
+            {
+              "speaker": "Lý Nhân Nghĩa",
+              "text": "Đào Khánh Văn trốn ở lại nước Tống. Người Tống bắt trả về, đã bị đánh trượng chết.",
+              "note": "theo Toàn thư năm 1011."
+            },
+            {
+              "speaker": "Lý Công Uẩn",
+              "text": "Khanh có trách mình không?"
+            },
+            {
+              "speaker": "Lý Nhân Nghĩa",
+              "text": "Có. Thần đi cùng mà không thấy lòng người đi cùng mình. Từ nay thần xin ở gần bệ hạ, việc gì cũng tự mắt thấy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "le-phung-hieu--ly-nhan-nghia",
+      "units": [
+        "ly-nhan-nghia",
+        "le-phung-hieu"
+      ],
+      "names": [
+        "Lý Nhân Nghĩa",
+        "Lê Phụng Hiểu"
+      ],
+      "axis": "Trục lời & gươm – hai người giữ cửa",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            6,
+            6
+          ],
+          "title": "Hai cách giữ cửa",
+          "setting": "Năm 1010, trên tường thành đất mới đắp ở Thăng Long.",
+          "lines": [
+            {
+              "speaker": "Lê Phụng Hiểu",
+              "text": "Ông giữ cửa bằng lời, tôi giữ cửa bằng đao. Không biết bên nào bền hơn."
+            },
+            {
+              "speaker": "Lý Nhân Nghĩa",
+              "text": "Lời mở được cửa không cần phá. Đao thì để khi lời hết đường."
+            },
+            {
+              "speaker": "Lê Phụng Hiểu",
+              "text": "Vậy ông nói trước. Ông nói không xong thì gọi tôi."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            10,
+            10
+          ],
+          "title": "Đêm Quảng Phúc",
+          "setting": "Năm 1028, trong điện Càn Nguyên, trước khi mở cửa ra đánh.",
+          "lines": [
+            {
+              "speaker": "Lý Nhân Nghĩa",
+              "text": "Ta đã nói hết lời với Thái tử. Giờ đến lượt đao của ông."
+            },
+            {
+              "speaker": "Lê Phụng Hiểu",
+              "text": "Ông nói đúng mười tám năm trước: lời hết đường thì gọi tôi."
+            },
+            {
+              "speaker": "Lý Nhân Nghĩa",
+              "text": "Nhớ, đây là anh em ruột của Thái tử. Đánh để giữ ngôi, đừng đánh vì hận."
+            },
+            {
+              "speaker": "Lê Phụng Hiểu",
+              "text": "Kẻ nào đã quên di mệnh tiên đế, thì tôi không nhớ hắn là ai nữa.",
+              "note": "Toàn thư chép Lý Nhân Nghĩa khuyên Thái tử đánh, Lê Phụng Hiểu chém Vũ Đức Vương. Lời thoại là viết thêm."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "le-phung-hieu--ly-phat-ma",
+      "units": [
+        "ly-phat-ma",
+        "le-phung-hieu"
+      ],
+      "names": [
+        "Lý Phật Mã",
+        "Lê Phụng Hiểu"
+      ],
+      "axis": "Trục thái tử & thanh gươm",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            10,
+            10
+          ],
+          "title": "Con trưởng",
+          "setting": "Năm 1028, trong điện Càn Nguyên, khi phủ binh ba vương bắt đầu vây.",
+          "lines": [
+            {
+              "speaker": "Lý Phật Mã",
+              "text": "Ta từng đánh Chiêm ở Bố Chính, đánh Phong Châu, Diễn Châu. Chưa bao giờ phải đánh anh em mình.",
+              "note": "Toàn thư chép Khai Thiên Vương Phật Mã đánh Chiêm Thành ở trại Bố Chính năm 1020, đánh Phong Châu năm 1024, Diễn Châu năm 1026, Thất Nguyên năm 1027."
+            },
+            {
+              "speaker": "Lê Phụng Hiểu",
+              "text": "Thì điện hạ cứ đứng hầu tiên đế. Việc phải đánh, để thần."
+            },
+            {
+              "speaker": "Lý Phật Mã",
+              "text": "Ngươi không sợ đời sau nói ngươi giết vương tôn?"
+            },
+            {
+              "speaker": "Lê Phụng Hiểu",
+              "text": "Đời sau sẽ nói thần giữ di mệnh. Nếu họ nói khác, thần cũng chịu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dao-cam-moc--van-hanh",
+      "units": [
+        "van-hanh",
+        "dao-cam-moc"
+      ],
+      "names": [
+        "Vạn Hạnh",
+        "Đào Cam Mộc"
+      ],
+      "axis": "Trục hai người cùng một ý",
+      "conversations": [
+        {
+          "rank": "C",
+          "chapterRange": [
+            3,
+            4
+          ],
+          "title": "Không khác gì ý của Vạn Hạnh",
+          "setting": "Năm 1009, ở Hoa Lư, trước đêm lên ngôi.",
+          "lines": [
+            {
+              "speaker": "Đào Cam Mộc",
+              "text": "Thân vệ bảo lời tôi không khác gì ý của thầy. Hóa ra thầy nói trước tôi.",
+              "note": "Toàn thư chép Công Uẩn nói với Cam Mộc: \"Tôi đã hiểu rõ ý ông, không khác gì ý của Vạn Hạnh\"."
+            },
+            {
+              "speaker": "Vạn Hạnh",
+              "text": "Ta nói bằng sấm, ông nói bằng thời thế. Người nghe thì chỉ một."
+            },
+            {
+              "speaker": "Đào Cam Mộc",
+              "text": "Sấm thì có thể sai. Thời thế thì không chờ ai."
+            },
+            {
+              "speaker": "Vạn Hạnh",
+              "text": "Vậy ta để sấm cho dân bàn, còn thời thế để ông lo."
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "chapterRange": [
+            6,
+            6
+          ],
+          "title": "Người tu & người làm quan",
+          "setting": "Năm 1010, ở Thăng Long, khi Đào Cam Mộc được gả công chúa An Quốc, phong Nghĩa Tín Hầu.",
+          "lines": [
+            {
+              "speaker": "Vạn Hạnh",
+              "text": "Chi hậu thành phò mã, thành hầu. Ông vui chứ?",
+              "note": "Toàn thư chép vua gả con gái trưởng là công chúa An Quốc cho Đào Cam Mộc, phong Nghĩa Tín Hầu."
+            },
+            {
+              "speaker": "Đào Cam Mộc",
+              "text": "Vui. Nhưng tôi sợ người ta nói tôi khuyên vua lên ngôi để được cái này."
+            },
+            {
+              "speaker": "Vạn Hạnh",
+              "text": "Người ta sẽ nói. Ông chỉ cần nhớ đêm ấy ông đã không biết mình sống hay chết."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,626 @@
+{
+  "id": "p9-ch08",
+  "part": 9,
+  "stage": 3,
+  "number": 8,
+  "title": "Đại Chiến Cửa Biển Nhật Lệ (1633)",
+  "context": "Tháng 12 năm 1633 Trịnh Tráng thống lĩnh đại quân thủy bộ đánh thẳng tới cửa biển Nhật Lệ, hẹn hoàng tử Anh làm nội ứng. Chúa sai đại tướng Nguyễn Mỹ Thắng, đốc chiến Nguyễn Hữu Dật chống cự; trấn thủ Nguyễn Phúc Kiều xin đóng cọc gỗ chặn cửa biển; Hữu Dật xin đắp lũy Trường Sa che lũy chính. Quân Trịnh bắn súng làm hiệu mà không thấy Anh tiếp ứng, lui xa lũy chờ; hơn một tuần quân Trịnh chán nản, quân ta xông ra, quân Trịnh vỡ chạy, chết quá nửa (Đại Nam thực lục, Tiền biên). Đào Duy Từ, Nguyễn Hữu Tiến, Mạc Cảnh Huống có mặt là suy diễn; GDD ghi Joao da Cruz nhưng ông tới Đàng Trong muộn hơn nhiều nên game bỏ.",
+  "seed": 9107,
+  "map": {
+    "legend": {
+      "f": "forest",
+      "h": "hill",
+      "M": "mountain",
+      ".": "plain",
+      "R": "rampart",
+      "r": "river",
+      "w": "shallow-water",
+      "L": "smithy",
+      "v": "village"
+    },
+    "rows": [
+      "rrrww........................MMM",
+      "rrrww....ff.................hMMM",
+      "rrrww....ff........ff........MMM",
+      "rrrww.......h......ff...........",
+      "rrrww........f..................",
+      "rrrww........f..........ff......",
+      "rrrww...................ff......",
+      "rrrww...........................",
+      "rrrRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+      "rrrw............................",
+      "rrrw............................",
+      "rrrw............................",
+      "rrrw.....ff.........ff..........",
+      "rrrw.....ff.........ff..........",
+      "rrrw............................",
+      "rrrw....v..........v............",
+      "rrrw......................vv....",
+      "rrrw..........ff................",
+      "rrrw..........ff............ffff",
+      "rrrw...................L....ffff",
+      "rrrw........................ffff",
+      "rrrw........................ffff"
+    ]
+  },
+  "areas": {
+    "truong-sa": {
+      "rect": [
+        4,
+        13,
+        6,
+        14
+      ]
+    },
+    "coc": {
+      "rect": [
+        0,
+        8,
+        2,
+        10
+      ]
+    },
+    "bai-coc": {
+      "tiles": [
+        [
+          3,
+          9
+        ],
+        [
+          3,
+          10
+        ]
+      ]
+    },
+    "luy": {
+      "rect": [
+        3,
+        8,
+        31,
+        8
+      ]
+    },
+    "lang-chai": {
+      "tiles": [
+        [
+          26,
+          16
+        ],
+        [
+          27,
+          16
+        ]
+      ]
+    }
+  },
+  "turnLimit": 12,
+  "startingSupply": 60,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "dao-duy-tu",
+      "unitId": "dao-duy-tu",
+      "at": [
+        15,
+        11
+      ]
+    },
+    {
+      "id": "nguyen-huu-dat",
+      "unitId": "nguyen-huu-dat",
+      "at": [
+        16,
+        11
+      ]
+    },
+    {
+      "id": "nguyen-huu-tien",
+      "unitId": "nguyen-huu-tien",
+      "at": [
+        17,
+        12
+      ]
+    },
+    {
+      "id": "mac-canh-huong",
+      "unitId": "mac-canh-huong",
+      "at": [
+        11,
+        9
+      ]
+    },
+    {
+      "id": "nguyen-phuc-kieu",
+      "unitId": "nguyen-phuc-kieu",
+      "at": [
+        5,
+        10
+      ]
+    },
+    {
+      "id": "phao-1",
+      "unitId": "phao-thu-dang-trong",
+      "at": [
+        8,
+        9
+      ]
+    },
+    {
+      "id": "phao-2",
+      "unitId": "phao-thu-dang-trong",
+      "at": [
+        20,
+        9
+      ]
+    },
+    {
+      "id": "hm-1",
+      "unitId": "hoa-mai-dang-trong",
+      "at": [
+        14,
+        9
+      ]
+    },
+    {
+      "id": "hm-2",
+      "unitId": "hoa-mai-dang-trong",
+      "at": [
+        26,
+        9
+      ]
+    },
+    {
+      "id": "bb-1",
+      "unitId": "bo-binh-dang-trong",
+      "at": [
+        17,
+        10
+      ]
+    },
+    {
+      "id": "voi-1",
+      "unitId": "voi-dang-trong",
+      "at": [
+        22,
+        11
+      ]
+    },
+    {
+      "id": "tb-1",
+      "unitId": "thuy-binh-dang-trong",
+      "at": [
+        1,
+        12
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "tuong-nl",
+      "unitId": "tuong-trinh",
+      "at": [
+        16,
+        2
+      ],
+      "behavior": "charge",
+      "isBoss": true,
+      "tag": "trinh"
+    },
+    {
+      "id": "nl-1",
+      "unitId": "linh-trinh",
+      "at": [
+        10,
+        4
+      ],
+      "behavior": "charge",
+      "tag": "trinh"
+    },
+    {
+      "id": "nl-2",
+      "unitId": "linh-trinh",
+      "at": [
+        21,
+        4
+      ],
+      "behavior": "charge",
+      "tag": "trinh"
+    },
+    {
+      "id": "nl-3",
+      "unitId": "sung-trinh",
+      "at": [
+        15,
+        4
+      ],
+      "behavior": "in-range",
+      "tag": "trinh"
+    },
+    {
+      "id": "nl-4",
+      "unitId": "no-trinh",
+      "at": [
+        23,
+        2
+      ],
+      "behavior": "in-range",
+      "tag": "trinh"
+    },
+    {
+      "id": "nl-5",
+      "unitId": "voi-trinh",
+      "at": [
+        17,
+        1
+      ],
+      "behavior": "charge",
+      "tag": "trinh"
+    },
+    {
+      "id": "nl-6",
+      "unitId": "thuyen-trinh",
+      "at": [
+        1,
+        1
+      ],
+      "behavior": "charge",
+      "tag": "trinh"
+    },
+    {
+      "id": "nl-7",
+      "unitId": "lau-thuyen-trinh",
+      "at": [
+        2,
+        3
+      ],
+      "behavior": "charge",
+      "tag": "trinh"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 3,
+      "units": [
+        {
+          "id": "nl-8",
+          "unitId": "linh-trinh",
+          "at": [
+            7,
+            0
+          ],
+          "behavior": "charge",
+          "tag": "trinh"
+        },
+        {
+          "id": "nl-9",
+          "unitId": "ky-trinh",
+          "at": [
+            27,
+            3
+          ],
+          "behavior": "charge",
+          "tag": "trinh"
+        },
+        {
+          "id": "nl-10",
+          "unitId": "thuyen-trinh",
+          "at": [
+            0,
+            2
+          ],
+          "behavior": "charge",
+          "tag": "trinh"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "units": [
+        {
+          "id": "nl-11",
+          "unitId": "linh-trinh",
+          "at": [
+            13,
+            0
+          ],
+          "behavior": "charge",
+          "tag": "trinh"
+        },
+        {
+          "id": "nl-12",
+          "unitId": "sung-trinh",
+          "at": [
+            20,
+            0
+          ],
+          "behavior": "in-range",
+          "tag": "trinh"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "coc",
+      "trigger": {
+        "reached": "bai-coc",
+        "unitId": "nguyen-phuc-kieu"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "coc",
+          "terrain": "stake-hidden"
+        },
+        {
+          "type": "notice",
+          "text": "Nguyễn Phúc Kiều cho đóng cọc gỗ chặn cửa biển."
+        }
+      ]
+    },
+    {
+      "id": "truong-sa",
+      "trigger": {
+        "reached": "truong-sa",
+        "unitId": "nguyen-huu-dat"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "truong-sa",
+          "terrain": "rampart"
+        },
+        {
+          "type": "notice",
+          "text": "Lũy Trường Sa đã đắp, che sườn lũy chính."
+        }
+      ]
+    },
+    {
+      "id": "hieu",
+      "trigger": {
+        "turn": 5,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p9-ch08-tin-hieu"
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "tuong-nl",
+            "nl-1",
+            "nl-2",
+            "nl-3",
+            "nl-4",
+            "nl-5",
+            "nl-6",
+            "nl-7",
+            "nl-8",
+            "nl-9",
+            "nl-10",
+            "nl-11",
+            "nl-12"
+          ],
+          "behavior": "hold"
+        },
+        {
+          "type": "morale",
+          "faction": "enemy",
+          "value": -15
+        }
+      ]
+    },
+    {
+      "id": "xong-ra",
+      "trigger": {
+        "turn": 7,
+        "phase": "player"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Quân Trịnh đã chán nản. Xông ra đánh!"
+        },
+        {
+          "type": "morale",
+          "faction": "player",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-chai",
+      "trigger": {
+        "reached": "lang-chai"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p9-ch08-lang-chai"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "lc-1",
+              "unitId": "dan-binh-ven-song",
+              "at": [
+                26,
+                15
+              ],
+              "auto": true,
+              "behavior": "charge"
+            },
+            {
+              "id": "lc-2",
+              "unitId": "dan-binh-ven-song",
+              "at": [
+                27,
+                15
+              ],
+              "auto": true,
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương làng chài",
+      "at": [
+        27,
+        16
+      ],
+      "loot": {
+        "promo": "thien-menh-an"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trên bãi cát",
+      "at": [
+        6,
+        14
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương trong rừng",
+      "at": [
+        28,
+        18
+      ],
+      "loot": {
+        "weapon": "dai-dao"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Giữ lũy tới lượt 7, rồi xông ra hạ tướng Trịnh",
+      "condition": {
+        "type": "all",
+        "of": [
+          {
+            "type": "turn-reached",
+            "value": 7
+          },
+          {
+            "type": "defeat-unit",
+            "unitId": "tuong-nl"
+          }
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "muoi",
+        "text": "Hạ ít nhất 10 quân Trịnh",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "down:trinh",
+          "value": 10
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "dat",
+        "text": "Nguyễn Hữu Dật đắp lũy Trường Sa (tới bãi cát phía tây nam)",
+        "condition": {
+          "type": "reach-tile",
+          "unitId": "nguyen-huu-dat",
+          "area": "truong-sa"
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không ai gục, xong trong 11 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 11
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "thien-menh-an": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Giữ sau lũy: quân bộ không qua được lũy, phải đánh vào ô lũy. Nguyễn Phúc Kiều tới bãi cửa biển thì đóng cọc chặn thuyền; Nguyễn Hữu Dật tới bãi cát tây nam thì đắp lũy Trường Sa.",
+    "Lượt 5 quân Trịnh đợi nội ứng không được, đứng chờ ngoài lũy. Từ lượt 7 xông ra hạ tướng Trịnh. Đào Duy Từ gục là thua.",
+    "Làng chài phía đông nam có dân binh ven sông: tới đó họ ra giữ lũy cùng."
+  ],
+  "rewards": {
+    "materials": 3
+  },
+  "deployment": {
+    "forced": [
+      "dao-duy-tu",
+      "nguyen-huu-dat",
+      "nguyen-huu-tien",
+      "mac-canh-huong",
+      "nguyen-phuc-kieu"
+    ]
+  },
+  "dialogues": {
+    "pre": "p9-ch08-pre",
+    "post": "p9-ch08-post"
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        23,
+        19
+      ],
+      "name": "Lò rèn sau lũy",
+      "loot": {
+        "weapon": "giao-sat"
+      }
+    },
+    {
+      "id": "lang-s",
+      "at": [
+        8,
+        15
+      ],
+      "name": "Làng sau lũy",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
+}

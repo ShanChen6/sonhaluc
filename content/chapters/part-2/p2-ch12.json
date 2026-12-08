@@ -1,0 +1,452 @@
+{
+  "id": "p2-ch12",
+  "part": 2,
+  "stage": 3,
+  "number": 12,
+  "title": "Đêm Định Mệnh Ở Hoa Lư",
+  "context": "Năm 979 viên chi hậu nội nhân Đỗ Thích giết Đinh Tiên Hoàng và Nam Việt vương Liễn khi hai cha con say ngủ trong sân cung. Đỗ Thích nấp trong máng nước ở cung; trời mưa, y thò tay hứng nước uống thì bị cung nữ trông thấy. Định quốc công Nguyễn Bặc bắt được y (Toàn thư).",
+  "seed": 2211,
+  "map": {
+    "legend": {
+      "W": "citadel-wall",
+      "f": "forest",
+      "F": "fort",
+      "g": "gate",
+      "G": "gate-closed",
+      "M": "mountain",
+      "P": "palace",
+      ".": "plain",
+      "=": "road",
+      "w": "shallow-water",
+      "L": "smithy"
+    },
+    "rows": [
+      "fffffffffffffff=ffffffffffffffff",
+      "MM.............=..............M.",
+      "...WWWWWWWWWWWWgWWWWWWWWWWWWW..M",
+      "...Wff.........=......Wff...W...",
+      "...Wff.........=......Wff...W...",
+      "...W..ww.......=......W.....W...",
+      "...W......WWWWWgWWWWWWWWWGWWW...",
+      "...W......W....=.....W......W...",
+      "...W......W.ww.=..ww.W......W...",
+      "...W......W...PPPP...W......W...",
+      "===g======g===PPPP===g======g===",
+      "...W......W...PPPP...W......W...",
+      "...W......W...PPPP...W...fffW...",
+      "...W......W.ww.=...wwW...fffW...",
+      "...W..w...W....=.....W......W...",
+      "...W......WWWWWgWWWWWW..ww..W...",
+      "...W.FFF.......=............W...",
+      "...W.FFF.......=.........L..W...",
+      "...W...........=............W...",
+      "M..WWWWWWWWWWWWgWWWWWWWWWWWWW...",
+      "...............=..............MM",
+      "fffffffffffffff=ffffffffffffffff"
+    ]
+  },
+  "areas": {
+    "noi-cung": {
+      "rect": [
+        4,
+        3,
+        27,
+        18
+      ]
+    },
+    "dien": {
+      "rect": [
+        14,
+        9,
+        17,
+        12
+      ]
+    },
+    "cong": {
+      "tiles": [
+        [
+          15,
+          2
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          28,
+          10
+        ],
+        [
+          15,
+          19
+        ]
+      ]
+    },
+    "trai-linh": {
+      "rect": [
+        5,
+        16,
+        7,
+        17
+      ]
+    },
+    "cua-vuon": {
+      "tiles": [
+        [
+          25,
+          6
+        ]
+      ]
+    }
+  },
+  "turnLimit": 8,
+  "startingSupply": 50,
+  "startingMorale": 45,
+  "player": [
+    {
+      "id": "ve-vuong",
+      "unitId": "ve-vuong-dinh-toan",
+      "at": [
+        15,
+        10
+      ]
+    },
+    {
+      "id": "nguyen-bac",
+      "unitId": "nguyen-bac",
+      "at": [
+        16,
+        8
+      ]
+    },
+    {
+      "id": "dinh-dien",
+      "unitId": "dinh-dien",
+      "at": [
+        16,
+        13
+      ]
+    },
+    {
+      "id": "luu-co",
+      "unitId": "luu-co",
+      "at": [
+        14,
+        8
+      ]
+    },
+    {
+      "id": "pham-hap",
+      "unitId": "pham-hap",
+      "at": [
+        14,
+        13
+      ]
+    },
+    {
+      "id": "pham-phong-at",
+      "unitId": "pham-phong-at",
+      "at": [
+        18,
+        10
+      ]
+    },
+    {
+      "id": "trinh-tu",
+      "unitId": "trinh-tu",
+      "at": [
+        13,
+        10
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "loan-0",
+      "unitId": "ke-thua-loan",
+      "at": [
+        26,
+        9
+      ],
+      "behavior": "in-range"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "loan-1",
+      "trigger": {
+        "turn": 2,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Ngoài thành có kẻ thừa lúc rối ren định lẻn vào cung."
+        },
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "loan-1",
+              "unitId": "ke-thua-loan",
+              "at": [
+                0,
+                9
+              ],
+              "behavior": "flee",
+              "goalArea": "dien",
+              "tag": "lan-vao"
+            },
+            {
+              "id": "loan-2",
+              "unitId": "ke-thua-loan",
+              "at": [
+                31,
+                11
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "loan-3",
+              "unitId": "ke-thua-loan",
+              "at": [
+                15,
+                0
+              ],
+              "behavior": "flee",
+              "goalArea": "dien",
+              "tag": "lan-vao"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loan-2",
+      "trigger": {
+        "turn": 4,
+        "phase": "enemy"
+      },
+      "effects": [
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "loan-4",
+              "unitId": "ke-thua-loan",
+              "at": [
+                15,
+                21
+              ],
+              "behavior": "flee",
+              "goalArea": "dien",
+              "tag": "lan-vao"
+            },
+            {
+              "id": "loan-5",
+              "unitId": "ke-thua-loan",
+              "at": [
+                0,
+                11
+              ],
+              "behavior": "charge"
+            },
+            {
+              "id": "loan-6",
+              "unitId": "ke-thua-loan",
+              "at": [
+                31,
+                9
+              ],
+              "behavior": "flee",
+              "goalArea": "dien",
+              "tag": "lan-vao"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mua",
+      "trigger": {
+        "turn": 5
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p2-ch12-mua"
+        },
+        {
+          "type": "spawn",
+          "faction": "enemy",
+          "units": [
+            {
+              "id": "do-thich",
+              "unitId": "do-thich",
+              "at": [
+                20,
+                14
+              ],
+              "behavior": "flee",
+              "goalArea": "cong",
+              "isBoss": true,
+              "onZeroHp": "capture"
+            }
+          ]
+        },
+        {
+          "type": "reveal",
+          "units": [
+            "do-thich"
+          ]
+        },
+        {
+          "type": "notice",
+          "text": "Trời đổ mưa. Đỗ Thích thò tay ra khỏi máng nước hứng nước uống, bị lộ chỗ nấp và tìm đường chạy ra cổng."
+        }
+      ]
+    },
+    {
+      "id": "vuon-ngu",
+      "trigger": {
+        "reached": "trai-linh"
+      },
+      "effects": [
+        {
+          "type": "set-tiles",
+          "area": "cua-vuon",
+          "terrain": "gate"
+        },
+        {
+          "type": "scene",
+          "id": "p2-ch12-vuon"
+        }
+      ]
+    }
+  ],
+  "vision": 2,
+  "items": [
+    {
+      "id": "mat-lenh",
+      "tag": "mat-lenh",
+      "name": "Mật Lệnh (hư cấu)",
+      "at": [
+        4,
+        3
+      ]
+    },
+    {
+      "id": "ruong-hiem",
+      "tag": "ruong",
+      "name": "Hòm trong vườn ngự",
+      "at": [
+        26,
+        4
+      ],
+      "loot": {
+        "promo": "chien-ma-lenh"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Giữ Vệ vương Đinh Toàn và bắt sống Đỗ Thích trước bình minh",
+      "condition": {
+        "type": "defeat-unit",
+        "unitId": "do-thich"
+      }
+    },
+    "secondary": [
+      {
+        "id": "mat-lenh",
+        "text": "Tìm Mật Lệnh ở góc tây bắc nội cung",
+        "condition": {
+          "type": "collect",
+          "itemTag": "mat-lenh",
+          "count": 1
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "bac-bat",
+        "text": "Nguyễn Bặc là người bắt được Đỗ Thích",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "down-by:nguyen-bac:do-thich",
+          "value": 1
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "cong",
+        "text": "Không để kẻ thừa loạn nào lẻn tới điện giữa, Sĩ khí không xuống dưới 30",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "counter-at-most",
+              "counter": "escaped:lan-vao",
+              "value": 0
+            },
+            {
+              "type": "morale-min-at-least",
+              "value": 30
+            }
+          ]
+        },
+        "reward": {
+          "weapons": [
+            "no-cung"
+          ]
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Đêm tối: chỉ thấy người trong 2 ô quanh quân ta. Đỗ Thích đang nấp đâu đó trong cung.",
+    "Lượt 5 trời mưa, Đỗ Thích lộ chỗ nấp ở máng nước và chạy ra một trong bốn cổng thành. Để y thoát thì không còn bắt được.",
+    "Vệ vương Đinh Toàn gục là thua.",
+    "Lính canh ở trại tây nam giữ chìa khóa vườn ngự phía đông bắc."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "ve-vuong",
+      "nguyen-bac"
+    ]
+  },
+  "dialogues": {
+    "pre": [
+      "p2-ch12-yen",
+      "p2-ch12-pre"
+    ],
+    "post": "p2-ch12-post"
+  },
+  "finds": [
+    {
+      "id": "kho-vu-khi",
+      "at": [
+        25,
+        17
+      ],
+      "name": "Kho khí giới của cung",
+      "loot": {
+        "weapon": "kiem-sat"
+      }
+    }
+  ]
+}

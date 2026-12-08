@@ -1,0 +1,452 @@
+{
+  "id": "p9-ch06",
+  "part": 9,
+  "stage": 2,
+  "number": 6,
+  "title": "Lấy Nam Bố Chính (1630)",
+  "context": "Tháng 9 năm 1630 Đào Duy Từ khuyên chúa đánh lấy châu Nam Bố Chính trước, giữ sông Gianh cho vững cõi Nam. Chúa sai Nguyễn Đình Hùng đem quân tập kích; hai bên chống nhau, Đình Hùng ra sức đánh, chém tướng giữ châu, lập dinh Bố Chính (Đại Nam thực lục, Tiền biên). GDD đặt ở đây trận \"phản công vượt sông Gianh năm 1633\" không có trong sử; game dùng trận năm 1630. Đào Duy Từ, Nguyễn Hữu Dật, Mạc Cảnh Huống ra trận là suy diễn.",
+  "seed": 9105,
+  "map": {
+    "legend": {
+      "c": "cave",
+      "f": "forest",
+      "F": "fort",
+      "g": "gate",
+      "h": "hill",
+      ".": "plain",
+      "R": "rampart",
+      "r": "river",
+      "w": "shallow-water",
+      "L": "smithy",
+      "v": "village"
+    },
+    "rows": [
+      "fff.......v...ff..........fff...",
+      "fff...........ff..........fff...",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "www..wwwwwwwwwwwwwww...wwwwwwwww",
+      "................................",
+      "..................hh............",
+      "......RRRRRRR.........ff........",
+      "..ff..RFFFFFR.........ff...vv...",
+      "..ff..RFFFFFR..ff...............",
+      "..ff..RFFFFFR..ff...............",
+      "......RFFFFFR.................c.",
+      "......RRRgRRR...........h.......",
+      "................................",
+      ".L...h.....................fff..",
+      "...........................fff..",
+      "....fff.....ff.............fff..",
+      "....fff.....ff......h...........",
+      "............ff..................",
+      "fff.........................ffff",
+      "fff.........................ffff"
+    ]
+  },
+  "areas": {
+    "don": {
+      "rect": [
+        7,
+        9,
+        11,
+        12
+      ]
+    },
+    "bo-song": {
+      "rect": [
+        0,
+        5,
+        31,
+        5
+      ]
+    },
+    "lang-dong": {
+      "tiles": [
+        [
+          27,
+          9
+        ],
+        [
+          28,
+          9
+        ]
+      ]
+    }
+  },
+  "turnLimit": 12,
+  "startingSupply": 55,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "nguyen-dinh-hung",
+      "unitId": "nguyen-dinh-hung",
+      "at": [
+        16,
+        18
+      ]
+    },
+    {
+      "id": "dao-duy-tu",
+      "unitId": "dao-duy-tu",
+      "at": [
+        17,
+        20
+      ]
+    },
+    {
+      "id": "nguyen-huu-dat",
+      "unitId": "nguyen-huu-dat",
+      "at": [
+        18,
+        20
+      ]
+    },
+    {
+      "id": "mac-canh-huong",
+      "unitId": "mac-canh-huong",
+      "at": [
+        15,
+        18
+      ]
+    },
+    {
+      "id": "bb-1",
+      "unitId": "bo-binh-dang-trong",
+      "at": [
+        14,
+        19
+      ]
+    },
+    {
+      "id": "bb-2",
+      "unitId": "bo-binh-dang-trong",
+      "at": [
+        19,
+        19
+      ]
+    },
+    {
+      "id": "hm-1",
+      "unitId": "hoa-mai-dang-trong",
+      "at": [
+        17,
+        19
+      ]
+    },
+    {
+      "id": "voi-1",
+      "unitId": "voi-dang-trong",
+      "at": [
+        20,
+        17
+      ]
+    },
+    {
+      "id": "cung-1",
+      "unitId": "cung-thu-dang-trong",
+      "at": [
+        13,
+        20
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "tuong-nbc",
+      "unitId": "tuong-trinh",
+      "at": [
+        9,
+        10
+      ],
+      "behavior": "hold",
+      "isBoss": true,
+      "tag": "trinh"
+    },
+    {
+      "id": "nbc-1",
+      "unitId": "linh-trinh",
+      "at": [
+        8,
+        10
+      ],
+      "behavior": "hold",
+      "tag": "trinh"
+    },
+    {
+      "id": "nbc-2",
+      "unitId": "sung-trinh",
+      "at": [
+        10,
+        11
+      ],
+      "behavior": "hold",
+      "tag": "trinh"
+    },
+    {
+      "id": "nbc-3",
+      "unitId": "linh-trinh",
+      "at": [
+        9,
+        14
+      ],
+      "behavior": "charge",
+      "tag": "trinh"
+    },
+    {
+      "id": "nbc-4",
+      "unitId": "no-trinh",
+      "at": [
+        7,
+        12
+      ],
+      "behavior": "in-range",
+      "tag": "trinh"
+    },
+    {
+      "id": "nbc-5",
+      "unitId": "linh-trinh",
+      "at": [
+        17,
+        9
+      ],
+      "behavior": "charge",
+      "tag": "trinh"
+    },
+    {
+      "id": "nbc-6",
+      "unitId": "ky-trinh",
+      "at": [
+        21,
+        7
+      ],
+      "behavior": "charge",
+      "tag": "trinh"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 4,
+      "units": [
+        {
+          "id": "bac-1",
+          "unitId": "thuyen-trinh",
+          "at": [
+            0,
+            3
+          ],
+          "behavior": "charge",
+          "tag": "trinh"
+        },
+        {
+          "id": "bac-2",
+          "unitId": "thuyen-trinh",
+          "at": [
+            31,
+            3
+          ],
+          "behavior": "charge",
+          "tag": "trinh"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "don",
+      "trigger": {
+        "reached": "don"
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Quân ta đã vào đồn Nam Bố Chính."
+        }
+      ]
+    },
+    {
+      "id": "lang-dong",
+      "trigger": {
+        "reached": "lang-dong"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p9-ch06-lang-dong"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "ld-1",
+              "unitId": "dan-binh-ven-song",
+              "at": [
+                27,
+                10
+              ],
+              "auto": true,
+              "behavior": "charge"
+            },
+            {
+              "id": "ld-2",
+              "unitId": "dan-binh-ven-song",
+              "at": [
+                28,
+                10
+              ],
+              "auto": true,
+              "behavior": "charge"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong đồn",
+      "at": [
+        11,
+        9
+      ],
+      "loot": {
+        "promo": "chien-ma-lenh"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trong hang",
+      "at": [
+        30,
+        12
+      ],
+      "loot": {
+        "weapon": "no-cung"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương bên bờ sông",
+      "at": [
+        31,
+        6
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Hạ tướng Trịnh giữ Nam Bố Chính",
+      "condition": {
+        "type": "defeat-unit",
+        "unitId": "tuong-nbc"
+      }
+    },
+    "secondary": [
+      {
+        "id": "don",
+        "text": "Vào được đồn",
+        "condition": {
+          "type": "area-reached",
+          "area": "don"
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "hung",
+        "text": "Nguyễn Đình Hùng hạ ít nhất 2 địch",
+        "condition": {
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "nguyen-dinh-hung"
+          ],
+          "value": 2
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không ai gục, xong trong 9 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 9
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "chien-ma-lenh": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Đồn Nam Bố Chính ở phía tây, cổng mở về nam. Sông Gianh ở phía bắc: lượt 4 có thuyền Trịnh tới.",
+    "Nguyễn Đình Hùng gục là thua. Hỏa mai đứng gần Đào Duy Từ bắn mạnh hơn.",
+    "Làng phía đông có dân binh ven sông muốn theo: tới đó họ ra đánh cùng."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "nguyen-dinh-hung",
+      "dao-duy-tu",
+      "nguyen-huu-dat",
+      "mac-canh-huong"
+    ]
+  },
+  "dialogues": {
+    "pre": "p9-ch06-pre",
+    "post": "p9-ch06-post"
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        1,
+        15
+      ],
+      "name": "Lò rèn phía tây",
+      "loot": {
+        "weapon": "giao-sat"
+      }
+    },
+    {
+      "id": "lang-d",
+      "at": [
+        28,
+        9
+      ],
+      "name": "Làng phía đông",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
+}

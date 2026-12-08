@@ -1,0 +1,3368 @@
+{
+  "$comment": "Cây binh chủng chung cho các phần theo docs/design/v10/cay-thang-cap.md. Nhánh có `units` chỉ dành cho nhân vật đó (bảng mục 3). Bậc 2 cần cấp 10 và vật phẩm thăng cấp (Binh Phù bộ binh/cung, Chiến Mã Lệnh kỵ, Ấn Triện mưu sĩ/thầy thuốc/thủy quân/nhạc công); bậc 3 cần Thiên Mệnh Ấn. Chủ tướng thăng theo cốt truyện (requires). Số tạm.",
+  "classes": [
+    {
+      "id": "kiem-si",
+      "name": "Kiếm sĩ",
+      "tier": 1,
+      "weaponTypes": [
+        "sword"
+      ],
+      "promotesTo": [
+        {
+          "classId": "ngo-vuong",
+          "minLevel": 1,
+          "requires": "cleared:p1-ch09",
+          "units": [
+            "ngo-quyen"
+          ]
+        },
+        {
+          "classId": "kiem-thanh",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "dinh-dien"
+          ]
+        },
+        {
+          "classId": "cam-ve-quan",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "dinh-dien"
+          ]
+        },
+        {
+          "classId": "kiem-thanh",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "trinh-tu"
+          ]
+        },
+        {
+          "classId": "du-ky-cung-thu",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "trinh-tu"
+          ]
+        },
+        {
+          "classId": "cam-ve-quan",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "ngo-tu-canh"
+          ]
+        },
+        {
+          "classId": "te-tuu",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "ngo-tu-canh"
+          ]
+        },
+        {
+          "classId": "cam-ve-quan",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "tu-muc"
+          ]
+        },
+        {
+          "classId": "te-tuu",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "tu-muc"
+          ]
+        },
+        {
+          "classId": "cam-ve-quan",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "ly-phat-ma"
+          ]
+        },
+        {
+          "classId": "thiet-ky-xung-phong",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "ly-phat-ma"
+          ]
+        },
+        {
+          "classId": "thai-uy-dai-tuong-quan",
+          "minLevel": 1,
+          "requires": "cleared:p5-ch04",
+          "units": [
+            "ly-thuong-kiet"
+          ]
+        },
+        {
+          "classId": "quoc-cong-tiet-che",
+          "minLevel": 1,
+          "requires": "cleared:p6-ch06",
+          "units": [
+            "tran-hung-dao"
+          ]
+        },
+        {
+          "classId": "kiem-thanh",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "dang-van"
+          ]
+        },
+        {
+          "classId": "cam-ve-quan",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "dang-van"
+          ]
+        },
+        {
+          "classId": "long-tiep-thuong-tuong-quan",
+          "minLevel": 1,
+          "requires": "cleared:p7-ch06",
+          "units": [
+            "tran-khat-chan"
+          ]
+        },
+        {
+          "classId": "kiem-thanh",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "luong-nguyen-buu"
+          ]
+        },
+        {
+          "classId": "du-ky-cung-thu",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "luong-nguyen-buu"
+          ]
+        },
+        {
+          "classId": "binh-dinh-vuong",
+          "minLevel": 1,
+          "requires": "cleared:p8-ch01",
+          "units": [
+            "le-loi"
+          ]
+        },
+        {
+          "classId": "cam-ve-quan",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "le-sat"
+          ]
+        },
+        {
+          "classId": "kiem-thanh",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "le-sat"
+          ]
+        },
+        {
+          "classId": "bac-binh-vuong",
+          "minLevel": 1,
+          "requires": "cleared:p10-ch06",
+          "units": [
+            "nguyen-hue"
+          ]
+        },
+        {
+          "classId": "kiem-thanh",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "nguyen-huu-chinh"
+          ]
+        },
+        {
+          "classId": "cam-ve-quan",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "nguyen-huu-chinh"
+          ]
+        },
+        {
+          "classId": "kiem-thanh",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "nguyen-van-tuyet"
+          ]
+        },
+        {
+          "classId": "du-ky-cung-thu",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "nguyen-van-tuyet"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "son-cuoc",
+      "name": "Sơn cước",
+      "tier": 1,
+      "weaponTypes": [
+        "axe"
+      ],
+      "promotesTo": [
+        {
+          "classId": "manh-tuong-son-lam",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "duong-tam-kha"
+          ]
+        },
+        {
+          "classId": "thiet-giap-tuong-quan",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "duong-tam-kha"
+          ]
+        },
+        {
+          "classId": "van-thang-vuong",
+          "minLevel": 1,
+          "requires": "cleared:p2-ch08",
+          "units": [
+            "dinh-bo-linh"
+          ]
+        },
+        {
+          "classId": "manh-tuong-son-lam",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "le-phung-hieu"
+          ]
+        },
+        {
+          "classId": "cam-ve-quan",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "le-phung-hieu"
+          ]
+        },
+        {
+          "classId": "manh-tuong-son-lam",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "tong-dan"
+          ]
+        },
+        {
+          "classId": "du-ky-cung-thu",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "tong-dan"
+          ]
+        },
+        {
+          "classId": "manh-tuong-son-lam",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "nguyen-xi"
+          ]
+        },
+        {
+          "classId": "quan-tuong",
+          "minLevel": 10,
+          "item": "chien-ma-lenh",
+          "units": [
+            "nguyen-xi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "khinh-ky",
+      "name": "Khinh kỵ",
+      "tier": 1,
+      "weaponTypes": [
+        "spear",
+        "sword"
+      ],
+      "promotesTo": [
+        {
+          "classId": "thiet-ky-xung-phong",
+          "minLevel": 10,
+          "item": "chien-ma-lenh",
+          "units": [
+            "dinh-cong-tru"
+          ]
+        },
+        {
+          "classId": "du-ky-cung-thu",
+          "minLevel": 10,
+          "item": "chien-ma-lenh",
+          "units": [
+            "dinh-cong-tru"
+          ]
+        },
+        {
+          "classId": "thiet-ky-xung-phong",
+          "minLevel": 10,
+          "item": "chien-ma-lenh",
+          "units": [
+            "pham-phong-at"
+          ]
+        },
+        {
+          "classId": "cam-ve-quan",
+          "minLevel": 10,
+          "item": "chien-ma-lenh",
+          "units": [
+            "pham-phong-at"
+          ]
+        },
+        {
+          "classId": "thiet-ky-xung-phong",
+          "minLevel": 10,
+          "item": "chien-ma-lenh",
+          "units": [
+            "pham-cu-lang"
+          ]
+        },
+        {
+          "classId": "thiet-giap-tuong-quan",
+          "minLevel": 10,
+          "item": "chien-ma-lenh",
+          "units": [
+            "pham-cu-lang"
+          ]
+        },
+        {
+          "classId": "thiet-ky-xung-phong",
+          "minLevel": 10,
+          "item": "chien-ma-lenh",
+          "units": [
+            "ly-nhan-nghia"
+          ]
+        },
+        {
+          "classId": "cam-ve-quan",
+          "minLevel": 10,
+          "item": "chien-ma-lenh",
+          "units": [
+            "ly-nhan-nghia"
+          ]
+        },
+        {
+          "classId": "thiet-ky-xung-phong",
+          "minLevel": 10,
+          "item": "chien-ma-lenh",
+          "units": [
+            "tran-quang-khai"
+          ]
+        },
+        {
+          "classId": "dai-quan-su",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "tran-quang-khai"
+          ]
+        },
+        {
+          "classId": "thiet-ky-xung-phong",
+          "minLevel": 10,
+          "item": "chien-ma-lenh",
+          "units": [
+            "tran-quoc-toan"
+          ]
+        },
+        {
+          "classId": "kiem-thanh",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "tran-quoc-toan"
+          ]
+        },
+        {
+          "classId": "thiet-ky-xung-phong",
+          "minLevel": 10,
+          "item": "chien-ma-lenh",
+          "units": [
+            "tran-nguyen-han"
+          ]
+        },
+        {
+          "classId": "do-doc-thuy-su",
+          "minLevel": 10,
+          "item": "an-trien",
+          "units": [
+            "tran-nguyen-han"
+          ]
+        },
+        {
+          "classId": "thiet-ky-xung-phong",
+          "minLevel": 10,
+          "item": "chien-ma-lenh",
+          "units": [
+            "nguyen-huu-tien"
+          ]
+        },
+        {
+          "classId": "than-thuong-tuong",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "nguyen-huu-tien"
+          ]
+        },
+        {
+          "classId": "thiet-ky-xung-phong",
+          "minLevel": 10,
+          "item": "chien-ma-lenh",
+          "units": [
+            "phan-van-lan"
+          ]
+        },
+        {
+          "classId": "than-thuong-tuong",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "phan-van-lan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cung-thu",
+      "name": "Cung thủ",
+      "tier": 1,
+      "weaponTypes": [
+        "bow"
+      ],
+      "promotesTo": [
+        {
+          "classId": "than-tien-thu",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "no-thu-ai-chau"
+          ]
+        },
+        {
+          "classId": "no-lien-chau-ve",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "no-thu-ai-chau"
+          ]
+        },
+        {
+          "classId": "than-tien-thu",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "pham-van-xao"
+          ]
+        },
+        {
+          "classId": "no-lien-chau-ve",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "pham-van-xao"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thay-thuoc",
+      "name": "Thầy thuốc",
+      "tier": 1,
+      "weaponTypes": [
+        "staff"
+      ],
+      "promotesTo": [
+        {
+          "classId": "thanh-y",
+          "minLevel": 10,
+          "item": "an-trien",
+          "units": [
+            "duong-nhu-ngoc"
+          ]
+        },
+        {
+          "classId": "dai-quan-su",
+          "minLevel": 10,
+          "item": "an-trien",
+          "units": [
+            "duong-nhu-ngoc"
+          ]
+        },
+        {
+          "classId": "phap-su-dan-gian",
+          "minLevel": 10,
+          "item": "an-trien",
+          "units": [
+            "van-hanh"
+          ]
+        },
+        {
+          "classId": "thanh-y",
+          "minLevel": 10,
+          "item": "an-trien",
+          "units": [
+            "van-hanh"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thuan-binh",
+      "name": "Thuẫn binh",
+      "tier": 1,
+      "weaponTypes": [
+        "spear"
+      ],
+      "promotesTo": [
+        {
+          "classId": "thiet-giap-tuong-quan",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "nguyen-bac"
+          ]
+        },
+        {
+          "classId": "than-thuong-tuong",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "nguyen-bac"
+          ]
+        },
+        {
+          "classId": "thiet-giap-tuong-quan",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "hoang-kim-man"
+          ]
+        },
+        {
+          "classId": "than-thuong-tuong",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "hoang-kim-man"
+          ]
+        },
+        {
+          "classId": "thiet-giap-tuong-quan",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "luu-ky"
+          ]
+        },
+        {
+          "classId": "than-thuong-tuong",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "luu-ky"
+          ]
+        },
+        {
+          "classId": "thiet-giap-tuong-quan",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "pham-nguu-tat"
+          ]
+        },
+        {
+          "classId": "cam-ve-quan",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "pham-nguu-tat"
+          ]
+        },
+        {
+          "classId": "thiet-giap-tuong-quan",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "pham-to-thu"
+          ]
+        },
+        {
+          "classId": "cam-ve-quan",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "pham-to-thu"
+          ]
+        },
+        {
+          "classId": "cam-ve-quan",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "le-lai"
+          ]
+        },
+        {
+          "classId": "thiet-giap-tuong-quan",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "le-lai"
+          ]
+        },
+        {
+          "classId": "thiet-giap-tuong-quan",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "mac-canh-huong"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "muu-si",
+      "name": "Mưu sĩ",
+      "tier": 1,
+      "weaponTypes": [
+        "staff"
+      ],
+      "promotesTo": [
+        {
+          "classId": "dai-quan-su",
+          "minLevel": 10,
+          "item": "an-trien",
+          "units": [
+            "luu-co"
+          ]
+        },
+        {
+          "classId": "te-tuu",
+          "minLevel": 10,
+          "item": "an-trien",
+          "units": [
+            "luu-co"
+          ]
+        },
+        {
+          "classId": "dai-quan-su",
+          "minLevel": 10,
+          "item": "an-trien",
+          "units": [
+            "hong-hien"
+          ]
+        },
+        {
+          "classId": "phap-su-dan-gian",
+          "minLevel": 10,
+          "item": "an-trien",
+          "units": [
+            "hong-hien"
+          ]
+        },
+        {
+          "classId": "te-tuu",
+          "minLevel": 10,
+          "item": "an-trien",
+          "units": [
+            "dao-cam-moc"
+          ]
+        },
+        {
+          "classId": "dai-quan-su",
+          "minLevel": 10,
+          "item": "an-trien",
+          "units": [
+            "dao-cam-moc"
+          ]
+        },
+        {
+          "classId": "te-tuu",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "tran-nhat-duat"
+          ]
+        },
+        {
+          "classId": "du-ky-cung-thu",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "tran-nhat-duat"
+          ]
+        },
+        {
+          "classId": "dai-quan-su",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "tran-khac-chung"
+          ]
+        },
+        {
+          "classId": "te-tuu",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "tran-khac-chung"
+          ]
+        },
+        {
+          "classId": "dai-quan-su",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "ha-duc-lan"
+          ]
+        },
+        {
+          "classId": "te-tuu",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "ha-duc-lan"
+          ]
+        },
+        {
+          "classId": "te-tuu",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "nguyen-trai"
+          ]
+        },
+        {
+          "classId": "dai-quan-su",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "nguyen-trai"
+          ]
+        },
+        {
+          "classId": "loc-khe-hau",
+          "minLevel": 1,
+          "requires": "cleared:p9-ch03",
+          "units": [
+            "dao-duy-tu"
+          ]
+        },
+        {
+          "classId": "dai-quan-su",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "nguyen-huu-dat"
+          ]
+        },
+        {
+          "classId": "te-tuu",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "nguyen-huu-dat"
+          ]
+        },
+        {
+          "classId": "dai-quan-su",
+          "minLevel": 10,
+          "item": "an-trien",
+          "units": [
+            "ngo-thi-nham"
+          ]
+        },
+        {
+          "classId": "te-tuu",
+          "minLevel": 10,
+          "item": "an-trien",
+          "units": [
+            "ngo-thi-nham"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thuong-binh",
+      "name": "Thương binh",
+      "tier": 1,
+      "weaponTypes": [
+        "spear"
+      ],
+      "promotesTo": [
+        {
+          "classId": "thap-dao-tuong-quan",
+          "minLevel": 1,
+          "requires": "cleared:p2-ch10",
+          "units": [
+            "le-hoan"
+          ]
+        },
+        {
+          "classId": "than-thuong-tuong",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "ly-cong-uan"
+          ]
+        },
+        {
+          "classId": "thiet-ky-xung-phong",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "ly-cong-uan"
+          ]
+        },
+        {
+          "classId": "than-thuong-tuong",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "pham-ngu-lao"
+          ]
+        },
+        {
+          "classId": "cau-liem-ve",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "pham-ngu-lao"
+          ]
+        },
+        {
+          "classId": "than-thuong-tuong",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "nguyen-khoai"
+          ]
+        },
+        {
+          "classId": "cau-liem-ve",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "nguyen-khoai"
+          ]
+        },
+        {
+          "classId": "than-thuong-tuong",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "dinh-le"
+          ]
+        },
+        {
+          "classId": "thiet-ky-xung-phong",
+          "minLevel": 10,
+          "item": "chien-ma-lenh",
+          "units": [
+            "dinh-le"
+          ]
+        },
+        {
+          "classId": "than-thuong-tuong",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "ly-trien"
+          ]
+        },
+        {
+          "classId": "thiet-ky-xung-phong",
+          "minLevel": 10,
+          "item": "chien-ma-lenh",
+          "units": [
+            "ly-trien"
+          ]
+        },
+        {
+          "classId": "than-thuong-tuong",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "le-nhan-chu"
+          ]
+        },
+        {
+          "classId": "thiet-ky-xung-phong",
+          "minLevel": 10,
+          "item": "chien-ma-lenh",
+          "units": [
+            "le-nhan-chu"
+          ]
+        },
+        {
+          "classId": "than-thuong-tuong",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "vo-van-nham"
+          ]
+        },
+        {
+          "classId": "thiet-giap-tuong-quan",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "vo-van-nham"
+          ]
+        },
+        {
+          "classId": "than-thuong-tuong",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "ngo-van-so"
+          ]
+        },
+        {
+          "classId": "thiet-giap-tuong-quan",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "ngo-van-so"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nhac-cong",
+      "name": "Nhạc công",
+      "tier": 1,
+      "weaponTypes": [
+        "staff"
+      ],
+      "promotesTo": [
+        {
+          "classId": "nhac-su-trieu-dinh",
+          "minLevel": 10,
+          "item": "an-trien",
+          "units": [
+            "duong-van-nga"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kiem-thanh",
+      "name": "Kiếm thánh",
+      "tier": 2,
+      "weaponTypes": [
+        "sword"
+      ],
+      "promotesTo": [
+        {
+          "classId": "ngoai-giap-tuong-quan",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "dinh-dien"
+          ]
+        },
+        {
+          "classId": "thai-su-khai-quoc",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "trinh-tu"
+          ]
+        },
+        {
+          "classId": "hoai-van-vuong",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "tran-quoc-toan"
+          ]
+        },
+        {
+          "classId": "dai-do-doc-tay-son",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "nguyen-van-tuyet"
+          ]
+        }
+      ],
+      "promotionBonus": {
+        "hp": 3,
+        "atk": 2,
+        "def": 1,
+        "dex": 2,
+        "spd": 3,
+        "lck": 1
+      }
+    },
+    {
+      "id": "cam-ve-quan",
+      "name": "Cấm vệ quân",
+      "tier": 2,
+      "weaponTypes": [
+        "sword",
+        "axe",
+        "spear"
+      ],
+      "promotesTo": [
+        {
+          "classId": "ngoai-giap-tuong-quan",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "dinh-dien"
+          ]
+        },
+        {
+          "classId": "than-ve-tuong-quan",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "pham-phong-at"
+          ]
+        },
+        {
+          "classId": "do-thong-thuong-tuong-quan",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "le-phung-hieu"
+          ]
+        },
+        {
+          "classId": "trung-quan-ho-gia",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "ly-nhan-nghia"
+          ]
+        },
+        {
+          "classId": "ly-thai-tong-hoang-de",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "ly-phat-ma"
+          ]
+        },
+        {
+          "classId": "trung-tuc-vuong",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "le-lai"
+          ]
+        }
+      ],
+      "promotionBonus": {
+        "hp": 4,
+        "atk": 2,
+        "def": 2,
+        "res": 1,
+        "dex": 1,
+        "spd": 1
+      }
+    },
+    {
+      "id": "thiet-giap-tuong-quan",
+      "name": "Thiết giáp tướng quân",
+      "tier": 2,
+      "weaponTypes": [
+        "spear",
+        "sword",
+        "axe"
+      ],
+      "promotesTo": [
+        {
+          "classId": "binh-vuong-chien-than",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "duong-tam-kha"
+          ]
+        },
+        {
+          "classId": "dinh-quoc-cong",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "nguyen-bac"
+          ]
+        },
+        {
+          "classId": "thai-uy-dai-tuong",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "pham-cu-lang"
+          ]
+        },
+        {
+          "classId": "tran-bien-phien-than",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "hoang-kim-man"
+          ]
+        },
+        {
+          "classId": "tran-bien-phien-than",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "luu-ky"
+          ]
+        },
+        {
+          "classId": "trung-tuc-vuong",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "le-lai"
+          ]
+        }
+      ],
+      "promotionBonus": {
+        "hp": 6,
+        "atk": 1,
+        "def": 4,
+        "res": 1
+      }
+    },
+    {
+      "id": "than-thuong-tuong",
+      "name": "Thần thương tướng",
+      "tier": 2,
+      "weaponTypes": [
+        "spear"
+      ],
+      "promotesTo": [
+        {
+          "classId": "dinh-quoc-cong",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "nguyen-bac"
+          ]
+        },
+        {
+          "classId": "dien-tien-chi-huy-su",
+          "minLevel": 1,
+          "requires": "cleared:p4-ch02",
+          "units": [
+            "ly-cong-uan-p4"
+          ]
+        },
+        {
+          "classId": "tran-bien-phien-than",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "hoang-kim-man"
+          ]
+        },
+        {
+          "classId": "tran-bien-phien-than",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "luu-ky"
+          ]
+        },
+        {
+          "classId": "dien-suy-thuong-tuong",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "pham-ngu-lao"
+          ]
+        },
+        {
+          "classId": "tiet-che-dang-trong",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "nguyen-huu-tien"
+          ]
+        }
+      ],
+      "promotionBonus": {
+        "hp": 4,
+        "atk": 3,
+        "def": 2,
+        "dex": 1,
+        "spd": 1
+      }
+    },
+    {
+      "id": "manh-tuong-son-lam",
+      "name": "Mãnh tướng sơn lâm",
+      "tier": 2,
+      "weaponTypes": [
+        "axe",
+        "sword"
+      ],
+      "promotesTo": [
+        {
+          "classId": "binh-vuong-chien-than",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "duong-tam-kha"
+          ]
+        },
+        {
+          "classId": "do-thong-thuong-tuong-quan",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "le-phung-hieu"
+          ]
+        },
+        {
+          "classId": "khe-dong-do-thong",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "tong-dan"
+          ]
+        },
+        {
+          "classId": "cuong-quoc-cong",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "nguyen-xi"
+          ]
+        }
+      ],
+      "promotionBonus": {
+        "hp": 5,
+        "atk": 3,
+        "def": 1,
+        "dex": 1,
+        "spd": 1
+      }
+    },
+    {
+      "id": "thiet-ky-xung-phong",
+      "name": "Thiết kỵ xung phong",
+      "tier": 2,
+      "weaponTypes": [
+        "spear",
+        "sword"
+      ],
+      "promotesTo": [
+        {
+          "classId": "hoan-chau-thu-su",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "dinh-cong-tru"
+          ]
+        },
+        {
+          "classId": "than-ve-tuong-quan",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "pham-phong-at"
+          ]
+        },
+        {
+          "classId": "thai-uy-dai-tuong",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "pham-cu-lang"
+          ]
+        },
+        {
+          "classId": "trung-quan-ho-gia",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "ly-nhan-nghia"
+          ]
+        },
+        {
+          "classId": "ly-thai-tong-hoang-de",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "ly-phat-ma"
+          ]
+        },
+        {
+          "classId": "chieu-minh-dai-vuong",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "tran-quang-khai"
+          ]
+        },
+        {
+          "classId": "hoai-van-vuong",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "tran-quoc-toan"
+          ]
+        },
+        {
+          "classId": "ta-tuong-quoc",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "tran-nguyen-han"
+          ]
+        },
+        {
+          "classId": "tiet-che-dang-trong",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "nguyen-huu-tien"
+          ]
+        }
+      ],
+      "promotionBonus": {
+        "hp": 4,
+        "atk": 2,
+        "def": 2,
+        "dex": 1,
+        "spd": 1
+      }
+    },
+    {
+      "id": "du-ky-cung-thu",
+      "name": "Du kỵ cung thủ",
+      "tier": 2,
+      "weaponTypes": [
+        "sword",
+        "bow"
+      ],
+      "promotesTo": [
+        {
+          "classId": "hoan-chau-thu-su",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "dinh-cong-tru"
+          ]
+        },
+        {
+          "classId": "thai-su-khai-quoc",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "trinh-tu"
+          ]
+        },
+        {
+          "classId": "khe-dong-do-thong",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "tong-dan"
+          ]
+        },
+        {
+          "classId": "pho-ma-du-kich-tuong",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "than-canh-phuc"
+          ]
+        },
+        {
+          "classId": "chieu-van-dai-vuong",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "tran-nhat-duat"
+          ]
+        },
+        {
+          "classId": "dai-do-doc-tay-son",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "nguyen-van-tuyet"
+          ]
+        }
+      ],
+      "promotionBonus": {
+        "hp": 3,
+        "atk": 2,
+        "def": 1,
+        "dex": 2,
+        "spd": 2
+      }
+    },
+    {
+      "id": "than-tien-thu",
+      "name": "Thần tiễn thủ",
+      "tier": 2,
+      "weaponTypes": [
+        "bow",
+        "crossbow"
+      ],
+      "promotionBonus": {
+        "hp": 3,
+        "atk": 2,
+        "def": 1,
+        "dex": 3,
+        "spd": 1
+      },
+      "promotesTo": [
+        {
+          "classId": "dai-tu-ma",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "pham-van-xao"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "no-lien-chau-ve",
+      "name": "Nỏ liên châu vệ",
+      "tier": 2,
+      "weaponTypes": [
+        "crossbow"
+      ],
+      "promotionBonus": {
+        "hp": 4,
+        "atk": 3,
+        "def": 2,
+        "dex": 1
+      },
+      "promotesTo": [
+        {
+          "classId": "dai-tu-ma",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "pham-van-xao"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thanh-y",
+      "name": "Thánh y",
+      "tier": 2,
+      "weaponTypes": [
+        "staff"
+      ],
+      "promotesTo": [
+        {
+          "classId": "ngo-vuong-hau",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "duong-nhu-ngoc"
+          ]
+        },
+        {
+          "classId": "quoc-su-co-phap",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "van-hanh"
+          ]
+        }
+      ],
+      "promotionBonus": {
+        "hp": 3,
+        "res": 3,
+        "dex": 1,
+        "spd": 1,
+        "lck": 1
+      }
+    },
+    {
+      "id": "dai-quan-su",
+      "name": "Đại quân sư",
+      "tier": 2,
+      "weaponTypes": [
+        "staff",
+        "sword"
+      ],
+      "promotesTo": [
+        {
+          "classId": "ngo-vuong-hau",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "duong-nhu-ngoc"
+          ]
+        },
+        {
+          "classId": "do-ho-phu-si-su",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "luu-co"
+          ]
+        },
+        {
+          "classId": "nghia-tin-hau",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "dao-cam-moc"
+          ]
+        },
+        {
+          "classId": "chieu-minh-dai-vuong",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "tran-quang-khai"
+          ]
+        },
+        {
+          "classId": "uc-trai-dai-quan-su",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "nguyen-trai"
+          ]
+        },
+        {
+          "classId": "chieu-quan-cong",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "nguyen-huu-dat"
+          ]
+        },
+        {
+          "classId": "binh-bo-thuong-thu",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "ngo-thi-nham"
+          ]
+        }
+      ],
+      "promotionBonus": {
+        "hp": 3,
+        "atk": 2,
+        "def": 1,
+        "res": 2,
+        "dex": 1
+      }
+    },
+    {
+      "id": "te-tuu",
+      "name": "Tế tửu Quốc Tử Giám",
+      "tier": 2,
+      "weaponTypes": [
+        "staff"
+      ],
+      "promotesTo": [
+        {
+          "classId": "do-ho-phu-si-su",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "luu-co"
+          ]
+        },
+        {
+          "classId": "nghia-tin-hau",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "dao-cam-moc"
+          ]
+        },
+        {
+          "classId": "chieu-van-dai-vuong",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "tran-nhat-duat"
+          ]
+        },
+        {
+          "classId": "uc-trai-dai-quan-su",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "nguyen-trai"
+          ]
+        },
+        {
+          "classId": "chieu-quan-cong",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "nguyen-huu-dat"
+          ]
+        },
+        {
+          "classId": "binh-bo-thuong-thu",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "ngo-thi-nham"
+          ]
+        }
+      ],
+      "promotionBonus": {
+        "hp": 3,
+        "atk": 1,
+        "def": 1,
+        "res": 3,
+        "lck": 1
+      }
+    },
+    {
+      "id": "phap-su-dan-gian",
+      "name": "Pháp sư dân gian",
+      "tier": 2,
+      "weaponTypes": [
+        "staff"
+      ],
+      "promotionBonus": {
+        "hp": 3,
+        "atk": 2,
+        "res": 3,
+        "dex": 1
+      },
+      "promotesTo": [
+        {
+          "classId": "quoc-su-co-phap",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "van-hanh"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "do-doc-thuy-su",
+      "name": "Đô đốc thủy sư",
+      "tier": 2,
+      "weaponTypes": [
+        "boat-light",
+        "spear",
+        "bow"
+      ],
+      "promotesTo": [
+        {
+          "classId": "bach-dang-thuy-su",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "nguyen-tat-to"
+          ]
+        },
+        {
+          "classId": "thuy-su-do-doc",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "ly-ke-nguyen"
+          ]
+        },
+        {
+          "classId": "thuy-than-do-thong",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "yet-kieu"
+          ]
+        },
+        {
+          "classId": "phieu-ky-dai-tuong-quan",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "tran-khanh-du"
+          ]
+        },
+        {
+          "classId": "ta-tuong-quoc",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "tran-nguyen-han"
+          ]
+        }
+      ],
+      "promotionBonus": {
+        "hp": 4,
+        "atk": 2,
+        "def": 2,
+        "dex": 1,
+        "spd": 1
+      }
+    },
+    {
+      "id": "yet-kieu-thuy-quy",
+      "name": "Yết Kiêu thủy quỷ",
+      "tier": 2,
+      "weaponTypes": [
+        "boat-light",
+        "spear"
+      ],
+      "promotesTo": [
+        {
+          "classId": "bach-dang-thuy-su",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "nguyen-tat-to"
+          ]
+        },
+        {
+          "classId": "thuy-su-do-doc",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "ly-ke-nguyen"
+          ]
+        },
+        {
+          "classId": "thuy-than-do-thong",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "yet-kieu"
+          ]
+        },
+        {
+          "classId": "phieu-ky-dai-tuong-quan",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "tran-khanh-du"
+          ]
+        }
+      ],
+      "promotionBonus": {
+        "hp": 3,
+        "atk": 3,
+        "def": 1,
+        "dex": 2,
+        "spd": 2
+      }
+    },
+    {
+      "id": "nhac-su-trieu-dinh",
+      "name": "Nhạc sư triều đình",
+      "tier": 2,
+      "weaponTypes": [
+        "staff"
+      ],
+      "promotesTo": [
+        {
+          "classId": "hoang-thai-hau",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "duong-van-nga"
+          ]
+        }
+      ],
+      "promotionBonus": {
+        "hp": 3,
+        "res": 2,
+        "spd": 2,
+        "lck": 2
+      }
+    },
+    {
+      "id": "ngo-vuong",
+      "name": "Ngô Vương",
+      "tier": 2,
+      "weaponTypes": [
+        "sword",
+        "spear"
+      ],
+      "promotesTo": [
+        {
+          "classId": "bach-dang-thanh-vuong",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "ngo-quyen"
+          ]
+        }
+      ],
+      "promotionBonus": {
+        "hp": 4,
+        "atk": 2,
+        "def": 2,
+        "res": 1,
+        "dex": 1,
+        "spd": 1,
+        "mov": 1
+      }
+    },
+    {
+      "id": "van-thang-vuong",
+      "name": "Vạn Thắng Vương",
+      "tier": 2,
+      "weaponTypes": [
+        "axe",
+        "sword"
+      ],
+      "promotesTo": [
+        {
+          "classId": "dinh-tien-hoang-de",
+          "minLevel": 1,
+          "requires": "cleared:p2-ch09",
+          "units": [
+            "dinh-bo-linh"
+          ]
+        }
+      ],
+      "promotionBonus": {
+        "hp": 4,
+        "atk": 2,
+        "def": 2,
+        "res": 1,
+        "dex": 1,
+        "spd": 1,
+        "mov": 1
+      }
+    },
+    {
+      "id": "thap-dao-tuong-quan",
+      "name": "Thập đạo tướng quân",
+      "tier": 2,
+      "weaponTypes": [
+        "spear",
+        "sword",
+        "boat-light"
+      ],
+      "promotesTo": [
+        {
+          "classId": "nhiep-chinh-pho-vuong",
+          "minLevel": 1,
+          "requires": "cleared:p3-ch01",
+          "units": [
+            "le-hoan-p3"
+          ]
+        }
+      ],
+      "promotionBonus": {
+        "hp": 3,
+        "atk": 2,
+        "def": 1,
+        "dex": 1,
+        "spd": 1
+      }
+    },
+    {
+      "id": "nhiep-chinh-pho-vuong",
+      "name": "Nhiếp chính phó vương",
+      "tier": 2,
+      "weaponTypes": [
+        "spear",
+        "sword",
+        "boat-light"
+      ],
+      "promotesTo": [
+        {
+          "classId": "le-dai-hanh-hoang-de",
+          "minLevel": 1,
+          "requires": "cleared:p3-ch03",
+          "units": [
+            "le-hoan-p3"
+          ]
+        }
+      ],
+      "promotionBonus": {
+        "hp": 3,
+        "atk": 1,
+        "def": 2,
+        "res": 1,
+        "lck": 1
+      }
+    },
+    {
+      "id": "bach-dang-thanh-vuong",
+      "name": "Bạch Đằng Thánh Vương",
+      "tier": 3,
+      "weaponTypes": [
+        "sword",
+        "spear"
+      ],
+      "promotionBonus": {
+        "hp": 5,
+        "atk": 3,
+        "def": 2,
+        "res": 2,
+        "dex": 2,
+        "spd": 1,
+        "lck": 2
+      }
+    },
+    {
+      "id": "binh-vuong-chien-than",
+      "name": "Bình Vương chiến thần",
+      "tier": 3,
+      "weaponTypes": [
+        "axe",
+        "sword",
+        "spear"
+      ],
+      "promotionBonus": {
+        "hp": 5,
+        "atk": 3,
+        "def": 3,
+        "res": 1,
+        "dex": 1
+      }
+    },
+    {
+      "id": "hoan-chau-thu-su",
+      "name": "Hoan Châu thứ sử",
+      "tier": 3,
+      "weaponTypes": [
+        "spear",
+        "sword",
+        "bow"
+      ],
+      "promotionBonus": {
+        "hp": 5,
+        "atk": 2,
+        "def": 2,
+        "res": 2,
+        "dex": 1,
+        "spd": 1
+      }
+    },
+    {
+      "id": "ngo-vuong-hau",
+      "name": "Ngô Vương hậu",
+      "tier": 3,
+      "weaponTypes": [
+        "staff",
+        "sword"
+      ],
+      "promotionBonus": {
+        "hp": 4,
+        "atk": 1,
+        "def": 1,
+        "res": 3,
+        "lck": 2
+      }
+    },
+    {
+      "id": "bach-dang-thuy-su",
+      "name": "Bạch Đằng thủy sư",
+      "tier": 3,
+      "weaponTypes": [
+        "boat-light",
+        "spear",
+        "bow"
+      ],
+      "promotionBonus": {
+        "hp": 5,
+        "atk": 3,
+        "def": 2,
+        "dex": 1,
+        "spd": 1
+      }
+    },
+    {
+      "id": "dinh-tien-hoang-de",
+      "name": "Đinh Tiên Hoàng Đế",
+      "tier": 3,
+      "weaponTypes": [
+        "axe",
+        "sword",
+        "spear"
+      ],
+      "promotionBonus": {
+        "hp": 4,
+        "atk": 2,
+        "def": 2,
+        "res": 2,
+        "dex": 1,
+        "lck": 2
+      }
+    },
+    {
+      "id": "ngoai-giap-tuong-quan",
+      "name": "Ngoại giáp tướng quân",
+      "tier": 3,
+      "weaponTypes": [
+        "sword",
+        "spear",
+        "axe"
+      ],
+      "promotionBonus": {
+        "hp": 5,
+        "atk": 3,
+        "def": 2,
+        "dex": 1,
+        "spd": 1
+      }
+    },
+    {
+      "id": "dinh-quoc-cong",
+      "name": "Định quốc công",
+      "tier": 3,
+      "weaponTypes": [
+        "spear",
+        "sword",
+        "axe"
+      ],
+      "promotionBonus": {
+        "hp": 6,
+        "atk": 2,
+        "def": 3,
+        "res": 2
+      }
+    },
+    {
+      "id": "do-ho-phu-si-su",
+      "name": "Đô hộ phủ sĩ sư",
+      "tier": 3,
+      "weaponTypes": [
+        "staff",
+        "sword"
+      ],
+      "promotionBonus": {
+        "hp": 4,
+        "atk": 2,
+        "def": 1,
+        "res": 3,
+        "lck": 1
+      }
+    },
+    {
+      "id": "thai-su-khai-quoc",
+      "name": "Thái sư khai quốc",
+      "tier": 3,
+      "weaponTypes": [
+        "sword",
+        "bow"
+      ],
+      "promotionBonus": {
+        "hp": 4,
+        "atk": 2,
+        "def": 1,
+        "res": 2,
+        "dex": 2,
+        "spd": 1
+      }
+    },
+    {
+      "id": "than-ve-tuong-quan",
+      "name": "Thân vệ tướng quân",
+      "tier": 3,
+      "weaponTypes": [
+        "spear",
+        "sword",
+        "axe"
+      ],
+      "promotionBonus": {
+        "hp": 5,
+        "atk": 2,
+        "def": 3,
+        "res": 1,
+        "dex": 1
+      }
+    },
+    {
+      "id": "le-dai-hanh-hoang-de",
+      "name": "Lê Đại Hành Hoàng Đế",
+      "tier": 3,
+      "weaponTypes": [
+        "spear",
+        "sword",
+        "bow",
+        "boat-light"
+      ],
+      "promotionBonus": {
+        "hp": 4,
+        "atk": 2,
+        "def": 2,
+        "res": 1,
+        "dex": 1,
+        "lck": 1,
+        "mov": 1
+      }
+    },
+    {
+      "id": "hoang-thai-hau",
+      "name": "Hoàng thái hậu",
+      "tier": 3,
+      "weaponTypes": [
+        "staff"
+      ],
+      "promotionBonus": {
+        "hp": 4,
+        "res": 3,
+        "spd": 1,
+        "lck": 3
+      }
+    },
+    {
+      "id": "thai-uy-dai-tuong",
+      "name": "Thái úy đại tướng",
+      "tier": 3,
+      "weaponTypes": [
+        "spear",
+        "sword",
+        "axe"
+      ],
+      "promotionBonus": {
+        "hp": 5,
+        "atk": 3,
+        "def": 2,
+        "res": 1,
+        "dex": 1
+      }
+    },
+    {
+      "id": "dien-tien-chi-huy-su",
+      "name": "Điện tiền chỉ huy sứ",
+      "tier": 2,
+      "weaponTypes": [
+        "spear",
+        "sword"
+      ],
+      "promotesTo": [
+        {
+          "classId": "ly-thai-to-hoang-de",
+          "minLevel": 1,
+          "requires": "cleared:p4-ch04",
+          "units": [
+            "ly-cong-uan-p4"
+          ]
+        }
+      ],
+      "promotionBonus": {
+        "hp": 3,
+        "atk": 1,
+        "def": 2,
+        "res": 1,
+        "spd": 1
+      }
+    },
+    {
+      "id": "ly-thai-to-hoang-de",
+      "name": "Lý Thái Tổ Hoàng Đế",
+      "tier": 3,
+      "weaponTypes": [
+        "spear",
+        "sword",
+        "bow"
+      ],
+      "promotionBonus": {
+        "hp": 4,
+        "atk": 2,
+        "def": 2,
+        "res": 2,
+        "dex": 1,
+        "lck": 1,
+        "mov": 1
+      }
+    },
+    {
+      "id": "quoc-su-co-phap",
+      "name": "Quốc sư Cổ Pháp",
+      "tier": 3,
+      "weaponTypes": [
+        "staff"
+      ],
+      "promotionBonus": {
+        "hp": 3,
+        "res": 3,
+        "dex": 1,
+        "lck": 2
+      }
+    },
+    {
+      "id": "nghia-tin-hau",
+      "name": "Nghĩa Tín Hầu",
+      "tier": 3,
+      "weaponTypes": [
+        "staff",
+        "sword"
+      ],
+      "promotionBonus": {
+        "hp": 3,
+        "atk": 1,
+        "res": 2,
+        "dex": 2,
+        "lck": 1
+      }
+    },
+    {
+      "id": "do-thong-thuong-tuong-quan",
+      "name": "Đô thống thượng tướng quân",
+      "tier": 3,
+      "weaponTypes": [
+        "axe",
+        "sword",
+        "spear"
+      ],
+      "promotionBonus": {
+        "hp": 5,
+        "atk": 3,
+        "def": 2,
+        "spd": 1
+      }
+    },
+    {
+      "id": "trung-quan-ho-gia",
+      "name": "Trung quân hộ giá",
+      "tier": 3,
+      "weaponTypes": [
+        "spear",
+        "sword"
+      ],
+      "promotionBonus": {
+        "hp": 4,
+        "atk": 1,
+        "def": 3,
+        "res": 1,
+        "spd": 1
+      }
+    },
+    {
+      "id": "ly-thai-tong-hoang-de",
+      "name": "Lý Thái Tông Hoàng Đế",
+      "tier": 3,
+      "weaponTypes": [
+        "sword",
+        "spear"
+      ],
+      "promotionBonus": {
+        "hp": 4,
+        "atk": 2,
+        "def": 2,
+        "res": 1,
+        "dex": 1,
+        "spd": 1
+      }
+    },
+    {
+      "id": "nghia-binh",
+      "name": "Nghĩa binh",
+      "tier": 1,
+      "weaponTypes": [
+        "spear",
+        "bow"
+      ],
+      "promotesTo": [
+        {
+          "classId": "nghia-quan-thong-linh",
+          "minLevel": 10,
+          "item": "binh-phu"
+        },
+        {
+          "classId": "nghia-quan-thong-linh",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "nguyen-nhac"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nghia-quan-thong-linh",
+      "name": "Nghĩa quân Thống lĩnh",
+      "tier": 2,
+      "weaponTypes": [
+        "spear",
+        "bow",
+        "sword"
+      ],
+      "promotionBonus": {
+        "hp": 3,
+        "atk": 2,
+        "def": 2,
+        "dex": 1,
+        "spd": 1
+      }
+    },
+    {
+      "id": "phu-viet",
+      "name": "Phủ việt",
+      "tier": 1,
+      "weaponTypes": [
+        "axe"
+      ],
+      "promotesTo": [
+        {
+          "classId": "tran-thu",
+          "minLevel": 10,
+          "item": "binh-phu"
+        }
+      ]
+    },
+    {
+      "id": "tran-thu",
+      "name": "Trấn thủ",
+      "tier": 2,
+      "weaponTypes": [
+        "axe",
+        "spear"
+      ],
+      "promotionBonus": {
+        "hp": 5,
+        "atk": 2,
+        "def": 3,
+        "res": 1
+      }
+    },
+    {
+      "id": "giao-binh",
+      "name": "Giáo binh",
+      "tier": 1,
+      "weaponTypes": [
+        "spear"
+      ],
+      "promotesTo": [
+        {
+          "classId": "giao-tuong",
+          "minLevel": 10,
+          "item": "binh-phu"
+        }
+      ]
+    },
+    {
+      "id": "giao-tuong",
+      "name": "Giáo tướng",
+      "tier": 2,
+      "weaponTypes": [
+        "spear",
+        "sword"
+      ],
+      "promotionBonus": {
+        "hp": 4,
+        "atk": 2,
+        "def": 2,
+        "dex": 1,
+        "spd": 1
+      }
+    },
+    {
+      "id": "thuy-binh",
+      "name": "Thủy binh",
+      "tier": 1,
+      "weaponTypes": [
+        "boat-light",
+        "spear"
+      ],
+      "promotesTo": [
+        {
+          "classId": "do-doc-thuy-su",
+          "minLevel": 10,
+          "item": "an-trien",
+          "units": [
+            "nguyen-tat-to"
+          ]
+        },
+        {
+          "classId": "yet-kieu-thuy-quy",
+          "minLevel": 10,
+          "item": "an-trien",
+          "units": [
+            "nguyen-tat-to"
+          ]
+        },
+        {
+          "classId": "thuy-quan-doi-truong",
+          "minLevel": 10,
+          "item": "an-trien"
+        },
+        {
+          "classId": "do-doc-thuy-su",
+          "minLevel": 10,
+          "item": "an-trien",
+          "units": [
+            "ly-ke-nguyen"
+          ]
+        },
+        {
+          "classId": "yet-kieu-thuy-quy",
+          "minLevel": 10,
+          "item": "an-trien",
+          "units": [
+            "ly-ke-nguyen"
+          ]
+        },
+        {
+          "classId": "yet-kieu-thuy-quy",
+          "minLevel": 10,
+          "item": "an-trien",
+          "units": [
+            "yet-kieu"
+          ]
+        },
+        {
+          "classId": "do-doc-thuy-su",
+          "minLevel": 10,
+          "item": "an-trien",
+          "units": [
+            "yet-kieu"
+          ]
+        },
+        {
+          "classId": "do-doc-thuy-su",
+          "minLevel": 10,
+          "item": "an-trien",
+          "units": [
+            "tran-khanh-du"
+          ]
+        },
+        {
+          "classId": "yet-kieu-thuy-quy",
+          "minLevel": 10,
+          "item": "an-trien",
+          "units": [
+            "tran-khanh-du"
+          ]
+        },
+        {
+          "classId": "thuy-quan-doi-truong",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "nguyen-lu"
+          ]
+        },
+        {
+          "classId": "do-doc-thuy-su",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "nguyen-lu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thuy-quan-doi-truong",
+      "name": "Thủy quân đội trưởng",
+      "tier": 2,
+      "weaponTypes": [
+        "boat-light",
+        "bow"
+      ],
+      "promotionBonus": {
+        "hp": 3,
+        "atk": 2,
+        "def": 1,
+        "dex": 2,
+        "spd": 2
+      }
+    },
+    {
+      "id": "su-quan",
+      "name": "Sứ quân",
+      "tier": 1,
+      "weaponTypes": [
+        "spear",
+        "sword",
+        "staff"
+      ]
+    },
+    {
+      "id": "muc-dong",
+      "name": "Mục đồng",
+      "tier": 1,
+      "weaponTypes": [
+        "spear",
+        "sword"
+      ]
+    },
+    {
+      "id": "thap-dao-bo",
+      "name": "Bộ binh thập đạo",
+      "tier": 1,
+      "weaponTypes": [
+        "spear"
+      ],
+      "promotesTo": [
+        {
+          "classId": "thap-dao-hieu-uy",
+          "minLevel": 10,
+          "item": "binh-phu"
+        }
+      ]
+    },
+    {
+      "id": "thap-dao-cung",
+      "name": "Cung thủ thập đạo",
+      "tier": 1,
+      "weaponTypes": [
+        "bow"
+      ],
+      "promotesTo": [
+        {
+          "classId": "thap-dao-hieu-uy",
+          "minLevel": 10,
+          "item": "binh-phu"
+        }
+      ]
+    },
+    {
+      "id": "thap-dao-ky",
+      "name": "Kỵ binh thập đạo",
+      "tier": 1,
+      "weaponTypes": [
+        "spear"
+      ],
+      "promotesTo": [
+        {
+          "classId": "thap-dao-hieu-uy",
+          "minLevel": 10,
+          "item": "chien-ma-lenh"
+        }
+      ]
+    },
+    {
+      "id": "thap-dao-hieu-uy",
+      "name": "Hiệu úy thập đạo",
+      "tier": 2,
+      "weaponTypes": [
+        "spear",
+        "bow",
+        "sword"
+      ],
+      "promotionBonus": {
+        "hp": 3,
+        "atk": 2,
+        "def": 2,
+        "dex": 1,
+        "spd": 1
+      }
+    },
+    {
+      "id": "thai-uy-dai-tuong-quan",
+      "name": "Thái úy đại tướng quân",
+      "tier": 2,
+      "weaponTypes": [
+        "sword",
+        "spear",
+        "boat-light"
+      ],
+      "promotionBonus": {
+        "hp": 3,
+        "atk": 2,
+        "def": 1,
+        "dex": 1,
+        "spd": 1
+      },
+      "promotesTo": [
+        {
+          "classId": "viet-quoc-cong",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "ly-thuong-kiet"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "viet-quoc-cong",
+      "name": "Việt quốc công",
+      "tier": 3,
+      "weaponTypes": [
+        "sword",
+        "spear",
+        "boat-light"
+      ],
+      "promotionBonus": {
+        "hp": 4,
+        "atk": 2,
+        "def": 2,
+        "res": 2,
+        "dex": 1,
+        "lck": 1,
+        "mov": 1
+      }
+    },
+    {
+      "id": "khe-dong-do-thong",
+      "name": "Khê động đô thống",
+      "tier": 3,
+      "weaponTypes": [
+        "axe",
+        "sword",
+        "bow"
+      ],
+      "promotionBonus": {
+        "hp": 5,
+        "atk": 3,
+        "def": 2,
+        "dex": 1
+      }
+    },
+    {
+      "id": "pho-ma-du-kich-tuong",
+      "name": "Phò mã du kích tướng",
+      "tier": 3,
+      "weaponTypes": [
+        "bow",
+        "sword"
+      ],
+      "promotionBonus": {
+        "hp": 4,
+        "atk": 2,
+        "def": 1,
+        "dex": 2,
+        "spd": 2
+      }
+    },
+    {
+      "id": "thuy-su-do-doc",
+      "name": "Thủy sư đô đốc",
+      "tier": 3,
+      "weaponTypes": [
+        "boat-light",
+        "spear",
+        "bow"
+      ],
+      "promotionBonus": {
+        "hp": 5,
+        "atk": 3,
+        "def": 2,
+        "dex": 1,
+        "spd": 1
+      }
+    },
+    {
+      "id": "tran-bien-phien-than",
+      "name": "Trấn biên phiên thần",
+      "tier": 3,
+      "weaponTypes": [
+        "spear",
+        "sword",
+        "axe"
+      ],
+      "promotionBonus": {
+        "hp": 6,
+        "atk": 2,
+        "def": 3,
+        "res": 1
+      }
+    },
+    {
+      "id": "quan-tuong",
+      "name": "Quản tượng",
+      "tier": 1,
+      "weaponTypes": [
+        "spear"
+      ],
+      "promotesTo": [
+        {
+          "classId": "thiet-tuong-chien-tuong",
+          "minLevel": 10,
+          "item": "chien-ma-lenh",
+          "units": [
+            "da-tuong"
+          ]
+        },
+        {
+          "classId": "tuong-no-thu",
+          "minLevel": 10,
+          "item": "chien-ma-lenh",
+          "units": [
+            "da-tuong"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quoc-cong-tiet-che",
+      "name": "Quốc công tiết chế",
+      "tier": 2,
+      "weaponTypes": [
+        "sword",
+        "spear",
+        "staff"
+      ],
+      "promotionBonus": {
+        "hp": 3,
+        "atk": 2,
+        "def": 1,
+        "res": 1,
+        "dex": 1
+      },
+      "promotesTo": [
+        {
+          "classId": "hung-dao-dai-vuong",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "tran-hung-dao"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hung-dao-dai-vuong",
+      "name": "Hưng Đạo Đại Vương",
+      "tier": 3,
+      "weaponTypes": [
+        "sword",
+        "spear",
+        "staff"
+      ],
+      "promotionBonus": {
+        "hp": 4,
+        "atk": 2,
+        "def": 2,
+        "res": 2,
+        "dex": 1,
+        "lck": 1,
+        "mov": 1
+      }
+    },
+    {
+      "id": "thuy-than-do-thong",
+      "name": "Thủy thần đô thống",
+      "tier": 3,
+      "weaponTypes": [
+        "spear",
+        "boat-light"
+      ],
+      "promotionBonus": {
+        "hp": 4,
+        "atk": 2,
+        "def": 1,
+        "dex": 2,
+        "spd": 2
+      }
+    },
+    {
+      "id": "thiet-tuong-chien-tuong",
+      "name": "Thiết tượng chiến tướng",
+      "tier": 2,
+      "weaponTypes": [
+        "spear"
+      ],
+      "promotionBonus": {
+        "hp": 4,
+        "atk": 2,
+        "def": 2
+      },
+      "promotesTo": [
+        {
+          "classId": "tuong-binh-dai-tuong",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "da-tuong"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tuong-no-thu",
+      "name": "Tượng nỏ thủ",
+      "tier": 2,
+      "weaponTypes": [
+        "spear",
+        "crossbow"
+      ],
+      "promotionBonus": {
+        "hp": 3,
+        "atk": 2,
+        "def": 1,
+        "dex": 2
+      },
+      "promotesTo": [
+        {
+          "classId": "tuong-binh-dai-tuong",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "da-tuong"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tuong-binh-dai-tuong",
+      "name": "Tượng binh đại tướng",
+      "tier": 3,
+      "weaponTypes": [
+        "spear",
+        "crossbow"
+      ],
+      "promotionBonus": {
+        "hp": 6,
+        "atk": 3,
+        "def": 3
+      }
+    },
+    {
+      "id": "chieu-minh-dai-vuong",
+      "name": "Chiêu Minh Đại Vương",
+      "tier": 3,
+      "weaponTypes": [
+        "spear",
+        "sword",
+        "staff"
+      ],
+      "promotionBonus": {
+        "hp": 4,
+        "atk": 2,
+        "def": 2,
+        "res": 2,
+        "dex": 1
+      }
+    },
+    {
+      "id": "cau-liem-ve",
+      "name": "Câu liêm vệ",
+      "tier": 2,
+      "weaponTypes": [
+        "spear"
+      ],
+      "promotionBonus": {
+        "hp": 3,
+        "atk": 2,
+        "def": 2,
+        "dex": 1
+      },
+      "promotesTo": [
+        {
+          "classId": "dien-suy-thuong-tuong",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "pham-ngu-lao"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dien-suy-thuong-tuong",
+      "name": "Điện súy thượng tướng",
+      "tier": 3,
+      "weaponTypes": [
+        "spear",
+        "sword"
+      ],
+      "promotionBonus": {
+        "hp": 5,
+        "atk": 3,
+        "def": 2,
+        "dex": 1
+      }
+    },
+    {
+      "id": "chieu-van-dai-vuong",
+      "name": "Chiêu Văn Đại Vương",
+      "tier": 3,
+      "weaponTypes": [
+        "staff",
+        "bow"
+      ],
+      "promotionBonus": {
+        "hp": 4,
+        "atk": 2,
+        "def": 1,
+        "res": 3,
+        "dex": 1
+      }
+    },
+    {
+      "id": "hoai-van-vuong",
+      "name": "Hoài Văn Vương",
+      "tier": 3,
+      "weaponTypes": [
+        "spear",
+        "sword"
+      ],
+      "promotionBonus": {
+        "hp": 4,
+        "atk": 3,
+        "def": 1,
+        "dex": 1,
+        "spd": 2
+      }
+    },
+    {
+      "id": "phieu-ky-dai-tuong-quan",
+      "name": "Phiêu kỵ đại tướng quân",
+      "tier": 3,
+      "weaponTypes": [
+        "boat-light",
+        "spear",
+        "bow"
+      ],
+      "promotionBonus": {
+        "hp": 5,
+        "atk": 3,
+        "def": 2,
+        "dex": 1,
+        "spd": 1
+      }
+    },
+    {
+      "id": "long-tiep-thuong-tuong-quan",
+      "name": "Long Tiệp thượng tướng quân",
+      "tier": 2,
+      "weaponTypes": [
+        "sword",
+        "firearm"
+      ],
+      "promotionBonus": {
+        "hp": 3,
+        "atk": 2,
+        "def": 2,
+        "dex": 1
+      },
+      "promotesTo": [
+        {
+          "classId": "binh-chiem-dai-tuong",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "tran-khat-chan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "binh-chiem-dai-tuong",
+      "name": "Bình Chiêm đại tướng",
+      "tier": 3,
+      "weaponTypes": [
+        "sword",
+        "firearm",
+        "spear"
+      ],
+      "promotionBonus": {
+        "hp": 4,
+        "atk": 3,
+        "def": 2,
+        "res": 1,
+        "dex": 1,
+        "mov": 1
+      }
+    },
+    {
+      "id": "cong-thanh-su",
+      "name": "Công thành sư",
+      "tier": 1,
+      "weaponTypes": [
+        "siege",
+        "firearm"
+      ],
+      "promotesTo": [
+        {
+          "classId": "than-co-phao-thu",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "ho-nguyen-trung"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "than-co-phao-thu",
+      "name": "Thần cơ pháo thủ",
+      "tier": 2,
+      "weaponTypes": [
+        "siege",
+        "firearm"
+      ],
+      "promotionBonus": {
+        "hp": 3,
+        "atk": 3,
+        "def": 1,
+        "dex": 2
+      }
+    },
+    {
+      "id": "hoa-khi-thu",
+      "name": "Hỏa khí thủ",
+      "tier": 1,
+      "weaponTypes": [
+        "firearm"
+      ],
+      "promotesTo": [
+        {
+          "classId": "than-co-xa-thu",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "hoa-khi-thu-p7",
+            "thuyen-sung-p7"
+          ]
+        },
+        {
+          "classId": "phao-binh-cong-thanh",
+          "minLevel": 10,
+          "item": "binh-phu",
+          "units": [
+            "hoa-khi-thu-p7"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "than-co-xa-thu",
+      "name": "Thần cơ xạ thủ",
+      "tier": 2,
+      "weaponTypes": [
+        "firearm",
+        "sword"
+      ],
+      "promotionBonus": {
+        "hp": 3,
+        "atk": 2,
+        "def": 1,
+        "dex": 2,
+        "mov": 1
+      }
+    },
+    {
+      "id": "phao-binh-cong-thanh",
+      "name": "Pháo binh công thành",
+      "tier": 2,
+      "weaponTypes": [
+        "siege",
+        "firearm"
+      ],
+      "promotionBonus": {
+        "hp": 3,
+        "atk": 3,
+        "def": 2,
+        "dex": 1
+      }
+    },
+    {
+      "id": "binh-dinh-vuong",
+      "name": "Bình Định Vương",
+      "tier": 2,
+      "weaponTypes": [
+        "sword",
+        "spear"
+      ],
+      "promotionBonus": {
+        "hp": 3,
+        "atk": 2,
+        "def": 1,
+        "res": 1,
+        "dex": 1
+      },
+      "promotesTo": [
+        {
+          "classId": "le-thai-to-hoang-de",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "le-loi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "le-thai-to-hoang-de",
+      "name": "Lê Thái Tổ hoàng đế",
+      "tier": 3,
+      "weaponTypes": [
+        "sword",
+        "spear",
+        "bow"
+      ],
+      "promotionBonus": {
+        "hp": 4,
+        "atk": 2,
+        "def": 2,
+        "res": 2,
+        "dex": 1,
+        "lck": 1,
+        "mov": 1
+      }
+    },
+    {
+      "id": "uc-trai-dai-quan-su",
+      "name": "Ức Trai đại quân sư",
+      "tier": 3,
+      "weaponTypes": [
+        "staff",
+        "sword"
+      ],
+      "promotionBonus": {
+        "hp": 4,
+        "atk": 1,
+        "def": 1,
+        "res": 4,
+        "dex": 2
+      }
+    },
+    {
+      "id": "trung-tuc-vuong",
+      "name": "Trung Túc Vương",
+      "tier": 3,
+      "weaponTypes": [
+        "sword",
+        "spear",
+        "axe"
+      ],
+      "promotionBonus": {
+        "hp": 6,
+        "atk": 2,
+        "def": 3,
+        "res": 1
+      }
+    },
+    {
+      "id": "ta-tuong-quoc",
+      "name": "Tả tướng quốc",
+      "tier": 3,
+      "weaponTypes": [
+        "spear",
+        "sword",
+        "boat-light"
+      ],
+      "promotionBonus": {
+        "hp": 4,
+        "atk": 3,
+        "def": 2,
+        "dex": 1,
+        "spd": 1
+      }
+    },
+    {
+      "id": "cuong-quoc-cong",
+      "name": "Cương Quốc Công",
+      "tier": 3,
+      "weaponTypes": [
+        "axe",
+        "sword",
+        "spear"
+      ],
+      "promotionBonus": {
+        "hp": 5,
+        "atk": 3,
+        "def": 2,
+        "spd": 1
+      }
+    },
+    {
+      "id": "dai-tu-ma",
+      "name": "Đại tư mã",
+      "tier": 3,
+      "weaponTypes": [
+        "bow",
+        "crossbow",
+        "sword"
+      ],
+      "promotionBonus": {
+        "hp": 4,
+        "atk": 2,
+        "def": 2,
+        "dex": 2
+      }
+    },
+    {
+      "id": "loc-khe-hau",
+      "name": "Lộc Khê Hầu",
+      "tier": 2,
+      "weaponTypes": [
+        "staff",
+        "sword"
+      ],
+      "promotionBonus": {
+        "hp": 3,
+        "atk": 1,
+        "def": 1,
+        "res": 3,
+        "dex": 2
+      },
+      "promotesTo": [
+        {
+          "classId": "ho-truong-to-su",
+          "minLevel": 10,
+          "item": "thien-menh-an",
+          "units": [
+            "dao-duy-tu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ho-truong-to-su",
+      "name": "Hổ Trướng Khu Cơ tổ sư",
+      "tier": 3,
+      "weaponTypes": [
+        "staff",
+        "sword",
+        "firearm"
+      ],
+      "promotionBonus": {
+        "hp": 4,
+        "atk": 2,
+        "def": 2,
+        "res": 3,
+        "dex": 2,
+        "lck": 1
+      }
+    },
+    {
+      "id": "chieu-quan-cong",
+      "name": "Chiêu Quận Công",
+      "tier": 3,
+      "weaponTypes": [
+        "staff",
+        "sword",
+        "firearm"
+      ],
+      "promotionBonus": {
+        "hp": 4,
+        "atk": 2,
+        "def": 1,
+        "res": 3,
+        "dex": 2
+      }
+    },
+    {
+      "id": "tiet-che-dang-trong",
+      "name": "Tiết chế Đàng Trong",
+      "tier": 3,
+      "weaponTypes": [
+        "spear",
+        "sword"
+      ],
+      "promotionBonus": {
+        "hp": 5,
+        "atk": 3,
+        "def": 2,
+        "dex": 1,
+        "spd": 1
+      }
+    },
+    {
+      "id": "bac-binh-vuong",
+      "name": "Bắc Bình Vương",
+      "tier": 2,
+      "weaponTypes": [
+        "sword",
+        "firearm"
+      ],
+      "promotionBonus": {
+        "hp": 4,
+        "atk": 2,
+        "def": 2,
+        "res": 1,
+        "dex": 1,
+        "spd": 1
+      },
+      "promotesTo": [
+        {
+          "classId": "quang-trung-hoang-de",
+          "minLevel": 1,
+          "requires": "cleared:p10-ch07",
+          "units": [
+            "nguyen-hue"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quang-trung-hoang-de",
+      "name": "Quang Trung Hoàng Đế",
+      "tier": 3,
+      "weaponTypes": [
+        "sword",
+        "firearm",
+        "spear"
+      ],
+      "promotionBonus": {
+        "hp": 5,
+        "atk": 3,
+        "def": 2,
+        "res": 2,
+        "dex": 2,
+        "spd": 1,
+        "lck": 1
+      }
+    },
+    {
+      "id": "binh-bo-thuong-thu",
+      "name": "Binh bộ Thượng thư",
+      "tier": 3,
+      "weaponTypes": [
+        "staff",
+        "sword"
+      ],
+      "promotionBonus": {
+        "hp": 4,
+        "atk": 1,
+        "def": 2,
+        "res": 3,
+        "dex": 2,
+        "lck": 1
+      }
+    },
+    {
+      "id": "dai-do-doc-tay-son",
+      "name": "Đại đô đốc Tây Sơn",
+      "tier": 3,
+      "weaponTypes": [
+        "sword",
+        "bow"
+      ],
+      "promotionBonus": {
+        "hp": 4,
+        "atk": 3,
+        "def": 1,
+        "dex": 2,
+        "spd": 2
+      }
+    }
+  ]
+}

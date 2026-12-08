@@ -1,0 +1,593 @@
+{
+  "id": "p7-ch06",
+  "part": 7,
+  "stage": 2,
+  "number": 6,
+  "title": "Đại Chiến Sông Hải Triều (1390)",
+  "context": "Ngày 23 tháng giêng năm 1390, Trần Khát Chân đại thắng quân Chiêm ở sông Hải Triều. Ba Lậu Kê chỉ thuyền sơn xanh, Khát Chân sai các cây súng cùng bắn, trúng chết Chế Bồng Nga; Nguyên Diệu chém lấy đầu chạy sang đồn quân ta, bị Phạm Nhũ Lặc và Dương Ngang giết; tướng Chiêm La Ngai rút quân về (Toàn thư; chú thích của bản dịch giải \"súng\" là hỏa súng). Hồ Nguyên Trừng có mặt là hư cấu.",
+  "seed": 7106,
+  "map": {
+    "legend": {
+      "d": "dike",
+      "f": "forest",
+      "F": "fort",
+      "h": "hill",
+      ".": "plain",
+      "l": "reeds",
+      "r": "river",
+      "=": "road",
+      "w": "shallow-water",
+      "L": "smithy",
+      "v": "village"
+    },
+    "rows": [
+      "lllrrrrrrrrrrrrrrrrrrrrrrrrrrlll",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "llllrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "llllwwwwwwwwwwwwwwwwwwwwwwwwwwww",
+      ".......dddddddddhddddddddd......",
+      "..............................h.",
+      "================================",
+      "..ff...............ff.....ff....",
+      "...........ff......ff...........",
+      ".......h...ff...................",
+      ".......................h....F...",
+      ".....L..........................",
+      "fff......vv...fff............fff",
+      "fff...........fff.....v......fff",
+      "fff...........fff............fff"
+    ]
+  },
+  "areas": {
+    "go": {
+      "tiles": [
+        [
+          16,
+          11
+        ]
+      ]
+    },
+    "kho-hoa-duoc": {
+      "tiles": [
+        [
+          28,
+          17
+        ]
+      ]
+    }
+  },
+  "turnLimit": 12,
+  "startingSupply": 60,
+  "startingMorale": 65,
+  "player": [
+    {
+      "id": "tran-khat-chan",
+      "unitId": "tran-khat-chan",
+      "at": [
+        5,
+        12
+      ]
+    },
+    {
+      "id": "ba-lau-ke",
+      "unitId": "ba-lau-ke",
+      "at": [
+        6,
+        13
+      ]
+    },
+    {
+      "id": "ho-nguyen-trung",
+      "unitId": "ho-nguyen-trung",
+      "at": [
+        8,
+        12
+      ]
+    },
+    {
+      "id": "pham-nguu-tat",
+      "unitId": "pham-nguu-tat",
+      "at": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "pham-to-thu",
+      "unitId": "pham-to-thu",
+      "at": [
+        7,
+        13
+      ]
+    },
+    {
+      "id": "ha-duc-lan",
+      "unitId": "ha-duc-lan",
+      "at": [
+        4,
+        14
+      ]
+    },
+    {
+      "id": "luong-nguyen-buu",
+      "unitId": "luong-nguyen-buu",
+      "at": [
+        9,
+        13
+      ]
+    },
+    {
+      "id": "sung-1",
+      "unitId": "hoa-khi-thu-p7",
+      "at": [
+        10,
+        12
+      ]
+    },
+    {
+      "id": "sung-2",
+      "unitId": "hoa-khi-thu-p7",
+      "at": [
+        8,
+        14
+      ]
+    },
+    {
+      "id": "ts-1",
+      "unitId": "thuyen-sung-p7",
+      "at": [
+        4,
+        7
+      ]
+    },
+    {
+      "id": "ts-2",
+      "unitId": "thuyen-sung-p7",
+      "at": [
+        6,
+        6
+      ]
+    },
+    {
+      "id": "thuy-1",
+      "unitId": "thuy-quan-p7",
+      "at": [
+        3,
+        9
+      ]
+    },
+    {
+      "id": "thuy-2",
+      "unitId": "thuy-quan-p7",
+      "at": [
+        7,
+        9
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "tc-1",
+      "unitId": "thuyen-chiem-p7",
+      "at": [
+        13,
+        5
+      ],
+      "behavior": "charge",
+      "tag": "chiem"
+    },
+    {
+      "id": "tc-2",
+      "unitId": "thuyen-chiem-p7",
+      "at": [
+        16,
+        8
+      ],
+      "behavior": "charge",
+      "tag": "chiem"
+    },
+    {
+      "id": "tc-3",
+      "unitId": "thuyen-chiem-p7",
+      "at": [
+        17,
+        3
+      ],
+      "behavior": "charge",
+      "tag": "chiem"
+    },
+    {
+      "id": "tc-4",
+      "unitId": "thuyen-chiem-p7",
+      "at": [
+        20,
+        6
+      ],
+      "behavior": "hold",
+      "tag": "chiem"
+    },
+    {
+      "id": "tc-5",
+      "unitId": "thuyen-chiem-p7",
+      "at": [
+        22,
+        1
+      ],
+      "behavior": "hold",
+      "tag": "chiem"
+    },
+    {
+      "id": "tc-6",
+      "unitId": "thuyen-chiem-p7",
+      "at": [
+        23,
+        4
+      ],
+      "behavior": "hold",
+      "tag": "chiem"
+    },
+    {
+      "id": "tc-7",
+      "unitId": "thuyen-chiem-p7",
+      "at": [
+        25,
+        8
+      ],
+      "behavior": "hold",
+      "tag": "chiem"
+    },
+    {
+      "id": "tc-8",
+      "unitId": "thuyen-chiem-p7",
+      "at": [
+        27,
+        2
+      ],
+      "behavior": "hold",
+      "tag": "chiem"
+    },
+    {
+      "id": "tc-9",
+      "unitId": "thuyen-chiem-p7",
+      "at": [
+        28,
+        5
+      ],
+      "behavior": "hold",
+      "tag": "chiem"
+    },
+    {
+      "id": "tc-10",
+      "unitId": "thuyen-chiem-p7",
+      "at": [
+        18,
+        9
+      ],
+      "behavior": "charge",
+      "tag": "chiem"
+    },
+    {
+      "id": "bong-nga",
+      "unitId": "thuyen-xanh-bong-nga",
+      "at": [
+        26,
+        6
+      ],
+      "behavior": "hold",
+      "isBoss": true
+    },
+    {
+      "id": "nguyen-dieu",
+      "unitId": "nguyen-dieu",
+      "at": [
+        24,
+        7
+      ],
+      "behavior": "hold",
+      "onZeroHp": "retreat"
+    },
+    {
+      "id": "la-ngai",
+      "unitId": "la-ngai",
+      "at": [
+        29,
+        3
+      ],
+      "behavior": "hold",
+      "onZeroHp": "retreat"
+    },
+    {
+      "id": "lt-1",
+      "unitId": "lau-thuyen-chiem-p7",
+      "at": [
+        27,
+        4
+      ],
+      "behavior": "hold"
+    },
+    {
+      "id": "lt-2",
+      "unitId": "lau-thuyen-chiem-p7",
+      "at": [
+        29,
+        7
+      ],
+      "behavior": "hold"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 4,
+      "units": [
+        {
+          "id": "tc-11",
+          "unitId": "thuyen-chiem-p7",
+          "at": [
+            31,
+            1
+          ],
+          "behavior": "charge"
+        },
+        {
+          "id": "tc-12",
+          "unitId": "thuyen-chiem-p7",
+          "at": [
+            31,
+            8
+          ],
+          "behavior": "charge"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "chi",
+      "trigger": {
+        "reached": "go",
+        "unitId": "ba-lau-ke"
+      },
+      "effects": [
+        {
+          "type": "reveal",
+          "units": [
+            "bong-nga"
+          ]
+        },
+        {
+          "type": "scene",
+          "id": "p7-ch06-chi-thuyen"
+        },
+        {
+          "type": "set-behavior",
+          "units": [
+            "tc-5",
+            "tc-6",
+            "tc-7",
+            "tc-8",
+            "tc-9"
+          ],
+          "behavior": "charge"
+        },
+        {
+          "type": "counter",
+          "name": "chi-thuyen",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "som",
+      "trigger": {
+        "defeated": "bong-nga"
+      },
+      "if": {
+        "type": "not",
+        "of": {
+          "type": "turn-reached",
+          "value": 10
+        }
+      },
+      "effects": [
+        {
+          "type": "counter",
+          "name": "bong-nga-som",
+          "add": 1
+        }
+      ]
+    },
+    {
+      "id": "thang",
+      "trigger": {
+        "defeated": "bong-nga"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p7-ch06-sung"
+        }
+      ]
+    },
+    {
+      "id": "kho-hoa-duoc",
+      "trigger": {
+        "reached": "kho-hoa-duoc"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p7-ch06-kho-hoa-duoc"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "sung-3",
+              "unitId": "hoa-khi-thu-p7",
+              "at": [
+                28,
+                16
+              ],
+              "auto": true,
+              "behavior": "in-range"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vision": 4,
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương trong đồn bờ đông",
+      "at": [
+        28,
+        17
+      ],
+      "loot": {
+        "weapon": "hoa-sung"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trong bãi lau",
+      "at": [
+        1,
+        10
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    },
+    {
+      "id": "ruong-3",
+      "tag": "ruong",
+      "name": "Rương làng ven sông",
+      "at": [
+        22,
+        20
+      ],
+      "loot": {
+        "promo": "chien-ma-lenh"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Bắn trúng thuyền sơn xanh, hạ Chế Bồng Nga",
+      "condition": {
+        "type": "defeat-unit",
+        "unitId": "bong-nga"
+      }
+    },
+    "secondary": [
+      {
+        "id": "som",
+        "text": "Hạ Chế Bồng Nga trước lượt 10",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "bong-nga-som",
+          "value": 1
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "trung",
+        "text": "Hồ Nguyên Trừng hạ ít nhất 2 thuyền",
+        "condition": {
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "ho-nguyen-trung"
+          ],
+          "value": 2
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "ven-toan",
+        "text": "Không ai gục, xong trong 9 lượt",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 9
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "thien-menh-an": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Thuyền Chiêm nhiều và giống nhau. Đưa Ba Lậu Kê lên gò giữa đê (ô đồi trên bờ, giữa bản đồ) để ông chỉ thuyền sơn xanh: thuyền ấy luôn hiện trên bàn cờ từ lúc đó.",
+    "Hỏa khí thủ bắn xa 2 ô từ bờ sông; Hồ Nguyên Trừng bắn 2–3 ô, đánh thuyền lớn rất mạnh. Ba Lậu Kê gục là thua.",
+    "Đồn nhỏ bờ đông còn một kho hỏa dược và một hỏa khí thủ: tới đó là có thêm người bắn."
+  ],
+  "rewards": {
+    "materials": 3
+  },
+  "deployment": {
+    "forced": [
+      "tran-khat-chan",
+      "ba-lau-ke",
+      "ho-nguyen-trung"
+    ]
+  },
+  "dialogues": {
+    "pre": "p7-ch06-pre",
+    "post": "p7-ch06-post"
+  },
+  "finds": [
+    {
+      "id": "lo-ren",
+      "at": [
+        5,
+        18
+      ],
+      "name": "Lò rèn bờ nam",
+      "loot": {
+        "weapon": "giao-sat"
+      }
+    },
+    {
+      "id": "lang-vs",
+      "at": [
+        9,
+        19
+      ],
+      "name": "Làng ven sông",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
+}

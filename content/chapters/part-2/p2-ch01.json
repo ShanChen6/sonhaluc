@@ -1,0 +1,671 @@
+{
+  "id": "p2-ch01",
+  "part": 2,
+  "stage": 1,
+  "number": 1,
+  "title": "Giữ Đàn Trâu Đào Áo",
+  "context": "Đinh Bộ Lĩnh mồ côi cha từ nhỏ, cùng mẹ về quê ở sách Đào Áo, chăn trâu với trẻ trong làng (Toàn thư). Chuyện lùa trâu về chuồng trước khi tối, giữ đàn khỏi hổ và lợn rừng, là hư cấu của game.",
+  "seed": 2101,
+  "areas": {
+    "chuong": {
+      "rect": [
+        26,
+        18,
+        28,
+        19
+      ]
+    },
+    "rung-ho": {
+      "tiles": [
+        [
+          17,
+          14
+        ],
+        [
+          18,
+          14
+        ],
+        [
+          19,
+          14
+        ],
+        [
+          20,
+          14
+        ],
+        [
+          21,
+          14
+        ],
+        [
+          22,
+          14
+        ],
+        [
+          23,
+          14
+        ],
+        [
+          17,
+          15
+        ],
+        [
+          18,
+          15
+        ],
+        [
+          19,
+          15
+        ],
+        [
+          20,
+          15
+        ],
+        [
+          21,
+          15
+        ],
+        [
+          22,
+          15
+        ],
+        [
+          23,
+          15
+        ],
+        [
+          17,
+          16
+        ],
+        [
+          18,
+          16
+        ],
+        [
+          19,
+          16
+        ],
+        [
+          20,
+          16
+        ],
+        [
+          21,
+          16
+        ],
+        [
+          22,
+          16
+        ],
+        [
+          23,
+          16
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          18,
+          17
+        ],
+        [
+          19,
+          17
+        ],
+        [
+          20,
+          17
+        ],
+        [
+          21,
+          17
+        ],
+        [
+          22,
+          17
+        ],
+        [
+          23,
+          17
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          19,
+          18
+        ],
+        [
+          20,
+          18
+        ],
+        [
+          21,
+          18
+        ],
+        [
+          22,
+          18
+        ],
+        [
+          23,
+          18
+        ],
+        [
+          17,
+          19
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          19,
+          19
+        ],
+        [
+          20,
+          19
+        ],
+        [
+          21,
+          19
+        ],
+        [
+          22,
+          19
+        ],
+        [
+          23,
+          19
+        ],
+        [
+          17,
+          20
+        ],
+        [
+          18,
+          20
+        ],
+        [
+          19,
+          20
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          21,
+          20
+        ],
+        [
+          22,
+          20
+        ],
+        [
+          23,
+          20
+        ]
+      ]
+    },
+    "dam-lon": {
+      "tiles": [
+        [
+          11,
+          11
+        ],
+        [
+          12,
+          11
+        ],
+        [
+          13,
+          11
+        ],
+        [
+          14,
+          11
+        ],
+        [
+          15,
+          11
+        ],
+        [
+          16,
+          11
+        ],
+        [
+          17,
+          11
+        ],
+        [
+          18,
+          11
+        ],
+        [
+          19,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          13,
+          12
+        ],
+        [
+          14,
+          12
+        ],
+        [
+          15,
+          12
+        ],
+        [
+          16,
+          12
+        ],
+        [
+          17,
+          12
+        ],
+        [
+          18,
+          12
+        ],
+        [
+          19,
+          12
+        ],
+        [
+          11,
+          13
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          14,
+          13
+        ],
+        [
+          15,
+          13
+        ],
+        [
+          16,
+          13
+        ],
+        [
+          17,
+          13
+        ],
+        [
+          18,
+          13
+        ],
+        [
+          19,
+          13
+        ],
+        [
+          11,
+          14
+        ],
+        [
+          12,
+          14
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          15,
+          14
+        ],
+        [
+          16,
+          14
+        ],
+        [
+          17,
+          14
+        ],
+        [
+          18,
+          14
+        ],
+        [
+          19,
+          14
+        ]
+      ]
+    }
+  },
+  "turnLimit": 10,
+  "startingSupply": 30,
+  "startingMorale": 55,
+  "map": {
+    "rows": [
+      "hhhhhhhhhhhhhhhhhhhhhhhhffffffff",
+      "hhhhhhhhhhhhhhhhhhhhhhhhffffffff",
+      "........................ffffffff",
+      "......................v.ffffffff",
+      "...===..................ffffffff",
+      ".....=..................ffffffff",
+      ".....=..MMM.............ffffffff",
+      ".....=..Mc..............ffffffff",
+      ".....=..MMM.............ffffffff",
+      ".....=..........................",
+      "rrrrrbrrrrrrrrrrrrrrrwwrrrrrbrrr",
+      ".....=......sssssss.............",
+      ".....=......sslllss.............",
+      ".....=======sssssss======.......",
+      "ffffffff................=.......",
+      "ffffffff..........fffff.=.......",
+      "ffffffff.hhhh.....fffff.=vvv....",
+      "ffffffff.hhhh.....fffff.=v.v....",
+      "ffffffff.hhhh.....fffff.===.....",
+      "ffffffff..........fffff.........",
+      "ffffffff........................",
+      "ffffffff........................"
+    ],
+    "legend": {
+      "b": "bridge",
+      "c": "cave",
+      "f": "forest",
+      "h": "hill",
+      "M": "mountain",
+      ".": "plain",
+      "l": "reeds",
+      "r": "river",
+      "=": "road",
+      "w": "shallow-water",
+      "s": "swamp",
+      "v": "village"
+    }
+  },
+  "player": [
+    {
+      "id": "dinh-bo-linh",
+      "unitId": "dinh-bo-linh",
+      "at": [
+        14,
+        6
+      ]
+    },
+    {
+      "id": "nguyen-bac",
+      "unitId": "nguyen-bac",
+      "at": [
+        16,
+        6
+      ]
+    },
+    {
+      "id": "dinh-dien",
+      "unitId": "dinh-dien",
+      "at": [
+        15,
+        7
+      ]
+    },
+    {
+      "id": "tre-1",
+      "unitId": "tre-chan-trau",
+      "at": [
+        11,
+        5
+      ]
+    },
+    {
+      "id": "tre-2",
+      "unitId": "tre-chan-trau",
+      "at": [
+        19,
+        6
+      ]
+    },
+    {
+      "id": "trau-1",
+      "unitId": "trau-nha",
+      "at": [
+        12,
+        4
+      ],
+      "auto": true,
+      "behavior": "flee",
+      "goalArea": "chuong",
+      "tag": "trau"
+    },
+    {
+      "id": "trau-2",
+      "unitId": "trau-nha",
+      "at": [
+        15,
+        5
+      ],
+      "auto": true,
+      "behavior": "flee",
+      "goalArea": "chuong",
+      "tag": "trau"
+    },
+    {
+      "id": "trau-3",
+      "unitId": "trau-nha",
+      "at": [
+        18,
+        4
+      ],
+      "auto": true,
+      "behavior": "flee",
+      "goalArea": "chuong",
+      "tag": "trau"
+    },
+    {
+      "id": "trau-4",
+      "unitId": "trau-nha",
+      "at": [
+        13,
+        7
+      ],
+      "auto": true,
+      "behavior": "flee",
+      "goalArea": "chuong",
+      "tag": "trau"
+    },
+    {
+      "id": "trau-5",
+      "unitId": "trau-nha",
+      "at": [
+        17,
+        8
+      ],
+      "auto": true,
+      "behavior": "flee",
+      "goalArea": "chuong",
+      "tag": "trau"
+    }
+  ],
+  "enemies": [],
+  "reinforcements": [],
+  "events": [],
+  "items": [
+    {
+      "id": "ruong-hiem",
+      "tag": "ruong",
+      "name": "Hòm gỗ giấu trong rừng",
+      "at": [
+        30,
+        2
+      ],
+      "loot": {
+        "promo": "binh-phu"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Lùa ít nhất 4 con trâu về chuồng ở làng Đào Áo",
+      "condition": {
+        "type": "counter-at-least",
+        "counter": "escaped:trau",
+        "value": 4
+      }
+    },
+    "secondary": [
+      {
+        "id": "ho",
+        "text": "Đuổi con hổ rình ở rừng phía nam",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "down:ho",
+          "value": 1
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "bac",
+        "text": "Nguyễn Bặc đuổi được một con thú",
+        "condition": {
+          "type": "feat-at-least",
+          "feat": "kill",
+          "units": [
+            "nguyen-bac"
+          ],
+          "value": 1
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "du",
+        "text": "Cả 5 con trâu về chuồng, không ai gục",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "counter-at-least",
+              "counter": "escaped:trau",
+              "value": 5
+            },
+            {
+              "type": "no-unit-lost"
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "binh-phu": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Trâu tự đi về chuồng theo lối ngắn nhất, qua bãi lầy và ven rừng. Hổ, lợn rừng chỉ vồ con nào bước vào lãnh thổ của chúng.",
+    "Đứng chặn giữa trâu và lãnh thổ thú, hoặc đuổi thú đi trước khi đàn tới.",
+    "Trâu bị thương nặng thì chạy mất, không tính là về chuồng."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "dinh-bo-linh"
+    ]
+  },
+  "dialogues": {
+    "pre": "p2-ch01-pre",
+    "post": "p2-ch01-post"
+  },
+  "wild": [
+    {
+      "id": "ho-1",
+      "unitId": "ho",
+      "at": [
+        20,
+        17
+      ],
+      "territory": "rung-ho",
+      "onZeroHp": "retreat",
+      "tag": "ho"
+    },
+    {
+      "id": "lon-1",
+      "unitId": "lon-rung",
+      "at": [
+        13,
+        12
+      ],
+      "territory": "dam-lon",
+      "onZeroHp": "retreat",
+      "tag": "lon"
+    },
+    {
+      "id": "lon-2",
+      "unitId": "lon-rung",
+      "at": [
+        18,
+        13
+      ],
+      "territory": "dam-lon",
+      "onZeroHp": "retreat",
+      "tag": "lon"
+    }
+  ],
+  "finds": [
+    {
+      "id": "hang-nho",
+      "at": [
+        9,
+        7
+      ],
+      "name": "Hang đá trẻ chăn trâu hay chơi",
+      "loot": {
+        "materials": 1
+      }
+    },
+    {
+      "id": "nha-ba",
+      "at": [
+        22,
+        3
+      ],
+      "name": "Nhà bà cụ đầu xóm",
+      "loot": {
+        "supply": 5
+      }
+    }
+  ]
+}

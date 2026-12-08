@@ -34,7 +34,8 @@ export default defineConfig({
         url: `http://localhost:${PORT}`,
         timeout: 300_000,
         reuseExistingServer: !process.env.CI,
-        env: { NEXT_TELEMETRY_DISABLED: "1" },
+        // Tài khoản và bản lưu trong bộ nhớ của server thử (không cần database).
+        env: { NEXT_TELEMETRY_DISABLED: "1", SHL_MEMORY_STORE: "1" },
         stdout: "ignore",
         stderr: "pipe",
       },

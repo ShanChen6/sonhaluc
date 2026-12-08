@@ -1,0 +1,158 @@
+{
+  "$comment": "Hằng số tạm (combat-spec.md). Cân bằng ở M6; đổi số ở đây, không sửa code.",
+  "hit": {
+    "min": 5,
+    "max": 100,
+    "dexMult": 2,
+    "avoidSpdMult": 2
+  },
+  "crit": {
+    "mult": 3
+  },
+  "followUpSpdGap": 4,
+  "effectiveMult": 1.5,
+  "triangle": {
+    "damage": 1,
+    "hit": 15
+  },
+  "rangedPenalty": {
+    "hit": 20,
+    "narrowTerrainTags": [
+      "narrow"
+    ]
+  },
+  "brokenWeapon": {
+    "mightMult": 0.5,
+    "hitMult": 0.5
+  },
+  "morale": {
+    "start": 50,
+    "low": 30,
+    "high": 70,
+    "lowMult": 0.9,
+    "highMult": 1.1,
+    "lowHitPenalty": 10,
+    "events": {
+      "defeatCommander": 10,
+      "captureKeyPoint": 8,
+      "commandOrSupportRankUp": 5,
+      "defeatUnit": 2,
+      "keyUnitLost": -15,
+      "depotLost": -10,
+      "fortificationLost": -8,
+      "unitLost": -4,
+      "outOfSupply": -5
+    }
+  },
+  "supply": {
+    "upkeep": {
+      "foot": 1,
+      "cavalry": 2,
+      "heavy": 2,
+      "boat-light": 2,
+      "boat-heavy": 2,
+      "amphibious": 2,
+      "siege": 3
+    },
+    "outOfSupplyPenaltyPerTurn": 1,
+    "outOfSupplyPenaltyMax": 3
+  },
+  "ai": {
+    "damage": 1,
+    "kill": 40,
+    "priority": 10,
+    "risk": 0.5,
+    "riskBoss": 0.2,
+    "terrain": 2,
+    "goal": 5
+  },
+  "aiDifficulty": {
+    "$comment": "ai-spec.md mục 3: độ khó chỉ đổi trọng số AI, không đổi chỉ số địch. Số tạm, chỉnh 05/12/2026 theo mô phỏng bot.",
+    "easy": {
+      "kill": 20,
+      "priority": 0,
+      "risk": 0.1,
+      "riskBoss": 0.05,
+      "terrain": 0
+    },
+    "normal": {},
+    "hard": {
+      "kill": 60,
+      "priority": 15,
+      "risk": 0.3,
+      "riskBoss": 0.2
+    }
+  },
+  "shield": {
+    "$comment": "Khiên binh (Shan 07/12/2026): giảm % sát thương cung, nỏ, hỏa khí. Số tạm.",
+    "rangedReduction": 50
+  },
+  "naval": {
+    "$comment": "Thủy chiến (Shan 07/12/2026). Số tạm. swimAvoid/swimDef: trừ cho người (không phải thuyền) đứng dưới nước. currentStep: xuôi dòng bớt, ngược dòng thêm bấy nhiêu điểm di chuyển mỗi ô nước (tối thiểu 1).",
+    "swimAvoid": 20,
+    "swimDef": 2,
+    "sabotageDamage": 6,
+    "currentStep": 1
+  },
+  "boarding": {
+    "$comment": "Chở quân trên thuyền (Shan 07/12/2026). Số chỗ theo kiểu thuyền; mỗi người trên thuyền làm thuyền đi ít đi movPenalty ô, tối thiểu 1. Số tạm.",
+    "capacity": {
+      "boat-light": 1,
+      "boat-heavy": 2
+    },
+    "movPenalty": 1
+  },
+  "progress": {
+    "$comment": "combat-spec.md mục Lên cấp. Số tạm.",
+    "expPerLevel": 100,
+    "maxLevel": 20,
+    "expHit": 10,
+    "expKill": 30,
+    "expKillLevelMult": 2,
+    "expMiss": 1,
+    "expChapterClear": 20,
+    "expMin": 1,
+    "expMax": 100,
+    "repairCost": 1,
+    "moneyChapterClear": 300,
+    "moneyObjective": 100,
+    "bagSize": 5,
+    "sellPercent": 50,
+    "legacyExpPerSeal": 10,
+    "legacyExpMax": 30,
+    "legacyStat": 1
+  },
+  "support": {
+    "$comment": "combat-spec.md mục Support. Số tạm.",
+    "range": 2,
+    "maxPairs": 3,
+    "thresholds": {
+      "C": 10,
+      "B": 25,
+      "A": 45
+    },
+    "pointsAdjacentEndTurn": 1,
+    "pointsSameTarget": 2,
+    "pointsChapterClear": 3,
+    "bonus": {
+      "C": {
+        "hit": 5,
+        "avoid": 5,
+        "crit": 0,
+        "reduce": 0
+      },
+      "B": {
+        "hit": 10,
+        "avoid": 10,
+        "crit": 5,
+        "reduce": 0
+      },
+      "A": {
+        "hit": 15,
+        "avoid": 15,
+        "crit": 10,
+        "reduce": 1
+      }
+    }
+  }
+}

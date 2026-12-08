@@ -1,0 +1,576 @@
+{
+  "id": "p6-ch06",
+  "part": 6,
+  "stage": 1,
+  "number": 6,
+  "title": "Hội Nghị Bình Than (1282)",
+  "context": "Tháng 10 năm 1282 vua Nhân Tông họp vương hầu, trăm quan ở Bình Than bàn kế đánh giữ; Trần Khánh Dư được tha tội, làm Phó đô tướng quân; Trần Quốc Toản còn nhỏ không được dự, bóp nát quả cam vua ban, về dựng cờ \"Phá cường địch, báo hoàng ân\" (Toàn thư). Buổi tập trận là chi tiết của game; chuyện Phạm Ngũ Lão đan sọt bên đường là truyền thuyết; chuyện Quốc Tuấn và Quang Khải tắm cho nhau Toàn thư chép mà không ghi năm.",
+  "seed": 6105,
+  "map": {
+    "legend": {
+      "B": "ferry",
+      "f": "forest",
+      "F": "fort",
+      "h": "hill",
+      ".": "plain",
+      "r": "river",
+      "=": "road",
+      "w": "shallow-water",
+      "v": "village"
+    },
+    "rows": [
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "wwwwwwwwwwBBBBBBBBBBBBwwwwwwwwww",
+      "......wwwwBBBBBBBBBBBBwwww......",
+      "........=..............=........",
+      "ff......=...FFFFFFFF...=.....fff",
+      "ff...hh.=...F......F...=..hh.fff",
+      "ff......=...FFFFFFFF...=.....fff",
+      "........=..............=........",
+      "........=..............=........",
+      "..============================..",
+      "...............=............vv..",
+      "...vv..........=................",
+      "....fff........=...hh....fff....",
+      "....fff........=.........fff....",
+      "....fff....ff..=.........fff....",
+      "...........ff..=................",
+      "fff............=.v..............",
+      "fff............================.",
+      "fff...........................v."
+    ]
+  },
+  "areas": {
+    "ben-tam": {
+      "rect": [
+        10,
+        4,
+        21,
+        5
+      ]
+    },
+    "quan-nuoc": {
+      "tiles": [
+        [
+          17,
+          19
+        ]
+      ]
+    }
+  },
+  "turnLimit": 14,
+  "startingSupply": 60,
+  "startingMorale": 60,
+  "player": [
+    {
+      "id": "tran-hung-dao",
+      "unitId": "tran-hung-dao",
+      "at": [
+        2,
+        12
+      ]
+    },
+    {
+      "id": "cq-1",
+      "unitId": "cam-quan-tran",
+      "at": [
+        3,
+        11
+      ]
+    },
+    {
+      "id": "cq-2",
+      "unitId": "cam-quan-tran",
+      "at": [
+        3,
+        13
+      ]
+    },
+    {
+      "id": "ky-1",
+      "unitId": "ky-binh-tran",
+      "at": [
+        1,
+        11
+      ]
+    },
+    {
+      "id": "cung-1",
+      "unitId": "cung-thu-tran",
+      "at": [
+        1,
+        13
+      ]
+    },
+    {
+      "id": "dan-1",
+      "unitId": "dan-binh-tran",
+      "at": [
+        4,
+        12
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "vh-1",
+      "unitId": "vuong-hau-tran",
+      "at": [
+        10,
+        7
+      ],
+      "behavior": "hold",
+      "tag": "vh1"
+    },
+    {
+      "id": "vh1-a",
+      "unitId": "cam-quan-tran",
+      "at": [
+        9,
+        7
+      ],
+      "behavior": "hold",
+      "tag": "vh1"
+    },
+    {
+      "id": "vh1-b",
+      "unitId": "cung-thu-tran",
+      "at": [
+        10,
+        6
+      ],
+      "behavior": "in-range",
+      "tag": "vh1"
+    },
+    {
+      "id": "vh-2",
+      "unitId": "vuong-hau-tran",
+      "at": [
+        13,
+        13
+      ],
+      "behavior": "hold",
+      "tag": "vh2"
+    },
+    {
+      "id": "vh2-a",
+      "unitId": "cam-quan-tran",
+      "at": [
+        12,
+        13
+      ],
+      "behavior": "hold",
+      "tag": "vh2"
+    },
+    {
+      "id": "vh2-b",
+      "unitId": "dan-binh-tran",
+      "at": [
+        13,
+        14
+      ],
+      "behavior": "hold",
+      "tag": "vh2"
+    },
+    {
+      "id": "vh-3",
+      "unitId": "vuong-hau-tran",
+      "at": [
+        20,
+        8
+      ],
+      "behavior": "hold",
+      "tag": "vh3"
+    },
+    {
+      "id": "vh3-a",
+      "unitId": "cam-quan-tran",
+      "at": [
+        21,
+        8
+      ],
+      "behavior": "hold",
+      "tag": "vh3"
+    },
+    {
+      "id": "vh3-b",
+      "unitId": "ky-binh-tran",
+      "at": [
+        20,
+        9
+      ],
+      "behavior": "charge",
+      "tag": "vh3"
+    },
+    {
+      "id": "tran-quang-khai",
+      "unitId": "tran-quang-khai",
+      "at": [
+        27,
+        11
+      ],
+      "behavior": "hold",
+      "isBoss": true,
+      "tag": "qk"
+    },
+    {
+      "id": "qk-a",
+      "unitId": "ky-binh-tran",
+      "at": [
+        27,
+        10
+      ],
+      "behavior": "hold",
+      "tag": "qk"
+    },
+    {
+      "id": "qk-b",
+      "unitId": "cam-quan-tran",
+      "at": [
+        26,
+        11
+      ],
+      "behavior": "hold",
+      "tag": "qk"
+    },
+    {
+      "id": "qk-c",
+      "unitId": "cung-thu-tran",
+      "at": [
+        28,
+        11
+      ],
+      "behavior": "in-range",
+      "tag": "qk"
+    },
+    {
+      "id": "pham-ngu-lao",
+      "unitId": "pham-ngu-lao",
+      "at": [
+        16,
+        20
+      ],
+      "behavior": "hold",
+      "tag": "ngu-lao"
+    }
+  ],
+  "reinforcements": [],
+  "events": [
+    {
+      "id": "quoc-toan",
+      "trigger": {
+        "turn": 3,
+        "phase": "player"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p6-ch06-quoc-toan"
+        },
+        {
+          "type": "spawn",
+          "faction": "player",
+          "units": [
+            {
+              "id": "tran-quoc-toan",
+              "unitId": "tran-quoc-toan",
+              "at": [
+                0,
+                10
+              ]
+            },
+            {
+              "id": "gia-no-1",
+              "unitId": "ky-binh-tran",
+              "at": [
+                0,
+                11
+              ]
+            },
+            {
+              "id": "gia-no-2",
+              "unitId": "dan-binh-tran",
+              "at": [
+                0,
+                12
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "giai-hoa",
+      "trigger": {
+        "counter": "talk:tran-quang-khai",
+        "atLeast": 1
+      },
+      "effects": [
+        {
+          "type": "notice",
+          "text": "Hai vương giải hòa. (Toàn thư chép chuyện tắm cho nhau mà không ghi năm.)"
+        }
+      ]
+    },
+    {
+      "id": "quan-nuoc",
+      "trigger": {
+        "reached": "quan-nuoc"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p6-ch06-quan-nuoc"
+        },
+        {
+          "type": "supply",
+          "value": 6
+        },
+        {
+          "type": "morale",
+          "faction": "player",
+          "value": 5
+        }
+      ]
+    }
+  ],
+  "practice": true,
+  "talks": [
+    {
+      "by": "tran-hung-dao",
+      "target": "vh-1",
+      "tag": "vh1",
+      "join": true,
+      "scene": "p6-ch06-hau-a"
+    },
+    {
+      "by": "tran-hung-dao",
+      "target": "vh-2",
+      "tag": "vh2",
+      "join": true,
+      "scene": "p6-ch06-hau-b"
+    },
+    {
+      "by": "tran-hung-dao",
+      "target": "vh-3",
+      "tag": "vh3",
+      "join": true,
+      "scene": "p6-ch06-hau-c"
+    },
+    {
+      "by": "tran-hung-dao",
+      "target": "pham-ngu-lao",
+      "join": true,
+      "scene": "p6-ch06-ngu-lao"
+    },
+    {
+      "by": "tran-hung-dao",
+      "target": "tran-quang-khai",
+      "tag": "qk",
+      "join": true,
+      "scene": "p6-ch06-giai-hoa"
+    }
+  ],
+  "items": [
+    {
+      "id": "ruong-1",
+      "tag": "ruong",
+      "name": "Rương quà của các vương hầu",
+      "at": [
+        16,
+        8
+      ],
+      "loot": {
+        "promo": "binh-phu"
+      }
+    },
+    {
+      "id": "ruong-2",
+      "tag": "ruong",
+      "name": "Rương trong rừng",
+      "at": [
+        30,
+        8
+      ],
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Đối thoại giải hòa với Trần Quang Khải sau khi thuyết được ít nhất 2 vương hầu",
+      "condition": {
+        "type": "all",
+        "of": [
+          {
+            "type": "counter-at-least",
+            "counter": "talk:tran-quang-khai",
+            "value": 1
+          },
+          {
+            "type": "any",
+            "of": [
+              {
+                "type": "all",
+                "of": [
+                  {
+                    "type": "counter-at-least",
+                    "counter": "talk:vh-1",
+                    "value": 1
+                  },
+                  {
+                    "type": "counter-at-least",
+                    "counter": "talk:vh-2",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "type": "all",
+                "of": [
+                  {
+                    "type": "counter-at-least",
+                    "counter": "talk:vh-1",
+                    "value": 1
+                  },
+                  {
+                    "type": "counter-at-least",
+                    "counter": "talk:vh-3",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "type": "all",
+                "of": [
+                  {
+                    "type": "counter-at-least",
+                    "counter": "talk:vh-2",
+                    "value": 1
+                  },
+                  {
+                    "type": "counter-at-least",
+                    "counter": "talk:vh-3",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "secondary": [
+      {
+        "id": "ngu-lao",
+        "text": "Thu phục Phạm Ngũ Lão (Đối thoại với người đan sọt bên đường)",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "talk:pham-ngu-lao",
+          "value": 1
+        },
+        "reward": {
+          "materials": 2
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "vh",
+        "text": "Thuyết được cả 3 vương hầu",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "counter-at-least",
+              "counter": "talk:vh-1",
+              "value": 1
+            },
+            {
+              "type": "counter-at-least",
+              "counter": "talk:vh-2",
+              "value": 1
+            },
+            {
+              "type": "counter-at-least",
+              "counter": "talk:vh-3",
+              "value": 1
+            }
+          ]
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "nhanh",
+        "text": "Xong trong 10 lượt, không ai rời sân",
+        "condition": {
+          "type": "all",
+          "of": [
+            {
+              "type": "no-unit-lost"
+            },
+            {
+              "type": "turns-at-most",
+              "value": 10
+            }
+          ]
+        },
+        "reward": {
+          "items": {
+            "chien-ma-lenh": 1
+          }
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Trận tập: không mất Độ bền, ai về 0 HP thì rời sân. Đứng kề một vương hầu và chọn Đối thoại để thuyết ông: cả đội của ông sang phe ta.",
+    "Trần Quang Khải giữ đầu bãi phía đông. Lượt 3 Trần Quốc Toản dựng cờ kéo tới từ phía tây. Người đan sọt ngồi bên đường phía nam không tránh đường.",
+    "Quán nước phía nam có bà chủ quán hay chuyện: ghé quán thì quân ta phấn chấn."
+  ],
+  "rewards": {
+    "materials": 2
+  },
+  "deployment": {
+    "forced": [
+      "tran-hung-dao"
+    ]
+  },
+  "dialogues": {
+    "pre": "p6-ch06-pre",
+    "post": "p6-ch06-post"
+  },
+  "finds": [
+    {
+      "id": "quan-nuoc",
+      "at": [
+        17,
+        19
+      ],
+      "name": "Quán nước bên đường",
+      "loot": {
+        "item": "ruou-khao-quan"
+      }
+    },
+    {
+      "id": "lang-tay",
+      "at": [
+        3,
+        14
+      ],
+      "name": "Làng Bình Than",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ]
+}

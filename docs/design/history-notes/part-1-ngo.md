@@ -34,3 +34,9 @@ Nguồn: Toàn thư, Ngoại kỷ, các năm Đinh Dậu [937] – Bính Dần [
 ## Không định danh
 - **Thủy tướng ven sông**, **Nghĩa binh Ái Châu**: lính thường, không có Support.
 - Ch.1–3 và Ch.7: đối thủ là chỉ huy đồn, bến vô danh, vì Toàn thư không chép các trận này.
+
+## Thiết kế 10 phần (05/12/2026)
+- Phần 1 nay có 10 chương từ Đường Lâm (hư cấu) tới năm 944 ([v10/phan-1.md](../v10/phan-1.md)). Thêm trận Đại La năm 931 (Dương Đình Nghệ đuổi Lý Tiến, giết Trần Bảo) và việc Ngô Quyền giữ Ái Châu.
+- Nhân vật mới: **Dương Như Ngọc** (tên Dương hậu theo truyền thống dân gian, ghi truyền thuyết), **Nguyễn Tất Tố** (theo thần tích địa phương, ghi truyền thuyết), **Dương Đình Nghệ** (khách ở Ch.3). Nỏ thủ Ái Châu không định danh.
+- Lời gửi gắm của Ngô Quyền cho Dương Tam Kha nay đặt đúng năm 944 (cảnh sau Ch.10).
+- Bốn chương loạn nhà Ngô (944–951) cất ở [v10/luu-tru-phan-1-cu.md](../v10/luu-tru-phan-1-cu.md), chờ viết Phần 2.

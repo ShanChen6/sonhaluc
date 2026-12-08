@@ -1,0 +1,507 @@
+{
+  "id": "p1-ch09",
+  "part": 1,
+  "stage": 3,
+  "number": 9,
+  "title": "Quyết Chiến Bạch Đằng",
+  "context": "Cuối năm 938 Lưu Hoằng Tháo đem thủy quân vào sông Bạch Đằng. Ngô Quyền cho thuyền nhẹ ra khiêu chiến lúc triều lên rồi giả thua; nước triều rút, thuyền địch mắc cọc lật úp. Hoằng Tháo bị bắt giết.",
+  "seed": 938,
+  "map": {
+    "legend": {
+      "b": "bridge",
+      "f": "forest",
+      "F": "fort",
+      "h": "hill",
+      "m": "mudflat",
+      ".": "plain",
+      "l": "reeds",
+      "r": "river",
+      "L": "smithy",
+      "S": "stake-field",
+      "s": "swamp",
+      "T": "tidal-flat",
+      "v": "village"
+    },
+    "rows": [
+      "hhhh....rr...........hhhh......hhhh.hhhh",
+      "hhhhvv..rr...........hhhh......hhhh.hhhh",
+      "....vvL.rr..fffffffff.....fffff.....hhhh",
+      "lll.....bb..fffffffff.....fffff.....rrrr",
+      "lll.....rr..fffffffff.....fffff.vv..rrrr",
+      "lll.....rr..fffffffff...............rrrr",
+      "....TTTTrrllll......................rrrr",
+      "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTrrrr",
+      "rrrrrrrrrrrrrrSSSSSSrrrrTTTTrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrSSSSSSrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrSSSSSSrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrSSSSSSrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrSSSSSSrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrSSSSSSrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrSSSSSSrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrSSSSSSrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrSSSSSSrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrSSSSSSrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrrrrrrrrrSSSSSSrrrrrrrrrrrrrrrrrrrr",
+      "rrrrrrTTTTTrrrSSSSSSrrrrrrrrrrrrrrrrrrrr",
+      "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTrrrr",
+      ".....................llll.TTTTTT....rrrr",
+      "fffff.....fffffffffff...............rrrr",
+      "fffff.....fffffffffff.....hhhhh.ffffrrrr",
+      "fffff.vv..fffffffffff.....hhFhh.ffffrrrr",
+      "fffff.v.....hhhhh.........hhhhh.ffffmmmm",
+      "fffff.......hhhhh.sssssss.hhhhh.ffffmmmm",
+      "fffff.......hhhhh.sssssss.......ffffmmmm"
+    ],
+    "current": "E",
+    "environment": {
+      "kind": "tide",
+      "pattern": [
+        "high",
+        "high",
+        "high",
+        "high",
+        "low",
+        "low",
+        "low",
+        "low"
+      ],
+      "startTurn": 1,
+      "overrides": {
+        "stake-field": {
+          "high": "stake-hidden",
+          "low": "stake-revealed"
+        },
+        "tidal-flat": {
+          "high": "shallow-water",
+          "low": "mudflat"
+        }
+      },
+      "trapTile": "stake-field",
+      "trapMoveTypes": [
+        "boat-heavy"
+      ],
+      "trapDamagePct": 40
+    }
+  },
+  "areas": {
+    "vong-gac": {
+      "rect": [
+        27,
+        23,
+        29,
+        25
+      ]
+    }
+  },
+  "turnLimit": 23,
+  "startingSupply": 80,
+  "startingMorale": 65,
+  "player": [
+    {
+      "id": "ngo-quyen",
+      "unitId": "ngo-quyen",
+      "at": [
+        23,
+        12
+      ],
+      "moveType": "boat-light",
+      "weaponId": "thuyen-chi-huy"
+    },
+    {
+      "id": "thuy-tuong-1",
+      "unitId": "thuy-tuong-ven-song",
+      "at": [
+        23,
+        10
+      ]
+    },
+    {
+      "id": "thuy-tuong-2",
+      "unitId": "thuy-tuong-ven-song",
+      "at": [
+        23,
+        16
+      ]
+    },
+    {
+      "id": "duong-tam-kha",
+      "unitId": "duong-tam-kha",
+      "at": [
+        24,
+        5
+      ]
+    },
+    {
+      "id": "nghia-binh-1",
+      "unitId": "nghia-binh-ai-chau",
+      "at": [
+        22,
+        5
+      ],
+      "weaponId": "cung-go"
+    },
+    {
+      "id": "dinh-cong-tru",
+      "unitId": "dinh-cong-tru",
+      "at": [
+        24,
+        23
+      ]
+    },
+    {
+      "id": "no-thu",
+      "unitId": "no-thu-ai-chau",
+      "at": [
+        22,
+        22
+      ]
+    },
+    {
+      "id": "nguyen-tat-to",
+      "unitId": "nguyen-tat-to",
+      "at": [
+        23,
+        14
+      ],
+      "moveType": "amphibious"
+    }
+  ],
+  "enemies": [
+    {
+      "id": "luu-hoang-thao",
+      "unitId": "luu-hoang-thao",
+      "at": [
+        34,
+        13
+      ],
+      "behavior": "charge",
+      "isBoss": true
+    },
+    {
+      "id": "lau-1",
+      "unitId": "lau-thuyen-nam-han",
+      "at": [
+        30,
+        10
+      ],
+      "behavior": "charge",
+      "tag": "ho-tong"
+    },
+    {
+      "id": "thuy-lau-1-1",
+      "unitId": "linh-tuan-nam-han",
+      "at": [
+        30,
+        10
+      ],
+      "behavior": "charge",
+      "aboard": "lau-1"
+    },
+    {
+      "id": "lau-2",
+      "unitId": "lau-thuyen-nam-han",
+      "at": [
+        30,
+        14
+      ],
+      "behavior": "charge",
+      "tag": "ho-tong"
+    },
+    {
+      "id": "thuy-lau-2-1",
+      "unitId": "linh-tuan-nam-han",
+      "at": [
+        30,
+        14
+      ],
+      "behavior": "charge",
+      "aboard": "lau-2"
+    },
+    {
+      "id": "lau-3",
+      "unitId": "lau-thuyen-nam-han",
+      "at": [
+        32,
+        17
+      ],
+      "behavior": "charge",
+      "tag": "ho-tong"
+    },
+    {
+      "id": "thuy-lau-3-1",
+      "unitId": "linh-tuan-nam-han",
+      "at": [
+        32,
+        17
+      ],
+      "behavior": "charge",
+      "aboard": "lau-3"
+    },
+    {
+      "id": "nhe-1",
+      "unitId": "thuyen-nhe-nam-han",
+      "at": [
+        29,
+        12
+      ],
+      "behavior": "charge",
+      "tag": "ho-tong"
+    },
+    {
+      "id": "tai-1",
+      "unitId": "thuyen-van-tai-nam-han",
+      "at": [
+        35,
+        10
+      ],
+      "behavior": "charge",
+      "tag": "ho-tong"
+    },
+    {
+      "id": "thuy-tai-1-1",
+      "unitId": "linh-tuan-nam-han",
+      "at": [
+        35,
+        10
+      ],
+      "behavior": "charge",
+      "aboard": "tai-1"
+    },
+    {
+      "id": "thuy-tai-1-2",
+      "unitId": "linh-tuan-nam-han",
+      "at": [
+        35,
+        10
+      ],
+      "behavior": "charge",
+      "aboard": "tai-1"
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 2,
+      "units": [
+        {
+          "id": "lau-4",
+          "unitId": "lau-thuyen-nam-han",
+          "at": [
+            38,
+            14
+          ],
+          "behavior": "charge",
+          "tag": "ho-tong"
+        },
+        {
+          "id": "thuy-lau-4-1",
+          "unitId": "linh-tuan-nam-han",
+          "at": [
+            38,
+            14
+          ],
+          "behavior": "charge",
+          "aboard": "lau-4"
+        },
+        {
+          "id": "nhe-2",
+          "unitId": "thuyen-nhe-nam-han",
+          "at": [
+            38,
+            17
+          ],
+          "behavior": "charge",
+          "tag": "ho-tong"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "units": [
+        {
+          "id": "nhe-3",
+          "unitId": "thuyen-nhe-nam-han",
+          "at": [
+            38,
+            9
+          ],
+          "behavior": "charge",
+          "tag": "ho-tong"
+        },
+        {
+          "id": "tai-2",
+          "unitId": "thuyen-van-tai-nam-han",
+          "at": [
+            39,
+            11
+          ],
+          "behavior": "charge",
+          "tag": "ho-tong"
+        },
+        {
+          "id": "thuy-tai-2-1",
+          "unitId": "linh-tuan-nam-han",
+          "at": [
+            39,
+            11
+          ],
+          "behavior": "charge",
+          "aboard": "tai-2"
+        },
+        {
+          "id": "thuy-tai-2-2",
+          "unitId": "linh-tuan-nam-han",
+          "at": [
+            39,
+            11
+          ],
+          "behavior": "charge",
+          "aboard": "tai-2"
+        },
+        {
+          "id": "nhe-4",
+          "unitId": "thuyen-nhe-nam-han",
+          "at": [
+            39,
+            16
+          ],
+          "behavior": "charge",
+          "tag": "ho-tong"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ruong-hiem",
+      "tag": "ruong",
+      "name": "Hòm bạc trên bãi",
+      "at": [
+        38,
+        26
+      ],
+      "loot": {
+        "money": 500
+      }
+    }
+  ],
+  "objectives": {
+    "primary": {
+      "id": "main",
+      "text": "Hạ chủ tướng Lưu Hoằng Tháo",
+      "condition": {
+        "type": "defeat-unit",
+        "unitId": "luu-hoang-thao"
+      }
+    },
+    "secondary": [
+      {
+        "id": "ho-tong",
+        "text": "Đánh chìm cả 10 thuyền hộ tống",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "down:ho-tong",
+          "value": 10
+        },
+        "reward": {
+          "items": {
+            "an-trien": 1
+          }
+        }
+      }
+    ],
+    "character": [
+      {
+        "id": "stakes",
+        "text": "Dụ ít nhất 3 thuyền địch mắc cọc khi nước rút",
+        "condition": {
+          "type": "counter-at-least",
+          "counter": "stake-trap",
+          "value": 3
+        },
+        "reward": {
+          "materials": 1
+        }
+      }
+    ],
+    "mastery": [
+      {
+        "id": "morale",
+        "text": "Kết thúc trận với Sĩ khí từ 75 trở lên",
+        "condition": {
+          "type": "morale-at-least",
+          "value": 75
+        },
+        "reward": {
+          "weapons": [
+            "kiem-sat"
+          ]
+        }
+      }
+    ]
+  },
+  "hints": [
+    "Lượt 1–4 triều lên: cọc chìm, hãy nhử thuyền địch vào bãi cọc. Lượt 5–8 triều rút: cọc nhô lên khóa chân thuyền lớn.",
+    "Thuyền nhẹ bị lâu thuyền khắc chế: đừng đánh tay đôi khi nước còn lên.",
+    "Thắng chương này mở thăng cấp Ngô Vương cho Ngô Quyền.",
+    "Trên núi bờ nam có chòi canh nhìn ra cửa biển: lên được đó thì quân ta thêm vững dạ.",
+    "Thuyền lớn của địch chở lính: áp sát thuyền ta là chúng nhảy sang đánh (áp mạn). Thuyền ta chở quân cũng áp mạn được, hạ thuyền thường thì cướp được thuyền."
+  ],
+  "rewards": {
+    "materials": 2,
+    "weapons": [
+      "no-cung"
+    ]
+  },
+  "deployment": {
+    "forced": [
+      "ngo-quyen"
+    ]
+  },
+  "dialogues": {
+    "pre": "p1-ch09-pre",
+    "post": "p1-ch09-post"
+  },
+  "finds": [
+    {
+      "id": "do-lang",
+      "at": [
+        5,
+        1
+      ],
+      "name": "Nhà ngư dân",
+      "loot": {
+        "item": "thuoc-tri-thuong"
+      }
+    },
+    {
+      "id": "lang-ben-nam",
+      "at": [
+        6,
+        24
+      ],
+      "name": "Làng bờ nam",
+      "loot": {
+        "item": "luong-kho"
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "vong-gac",
+      "trigger": {
+        "reached": "vong-gac"
+      },
+      "effects": [
+        {
+          "type": "scene",
+          "id": "p1-ch09-vong-gac"
+        },
+        {
+          "type": "morale",
+          "faction": "player",
+          "value": 5
+        }
+      ]
+    }
+  ]
+}
