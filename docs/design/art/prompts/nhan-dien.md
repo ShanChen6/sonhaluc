@@ -123,22 +123,27 @@ Avoid: text, letters, numbers, watermark, photorealistic, 3d render, anime.
 
 ## 4. Ảnh hero trang landing (nền gỗ tối, 08/12/2026)
 
-Shan 08/12/2026: thumbnail sách bản đồ không hợp làm hero và lệch màu trang. Trang landing nay theo chất nền Cờ Lau (`.scene-go`: nền mực `#17110e`, khung gỗ `#2b1f15`–`#1a120c` viền đồng `#6b4a22`, sơn mài `#8f241d`, thếp vàng `#d4a24c`). Ảnh hero đặt **bên trái** chữ (máy tính) hoặc **trên** chữ (điện thoại), không chứa chữ; logo do code đặt. Mép ảnh phải tan vào nền gỗ để không thành khung chữ nhật.
+Shan 08/12/2026: thumbnail sách bản đồ không hợp làm hero và lệch màu trang; hero phải đại diện **cả dự án** (mười phần), không lấy riêng một trận. Trang landing theo chất nền Cờ Lau (`.scene-go`: nền mực `#17110e`, khung gỗ `#2b1f15`–`#1a120c` viền đồng `#6b4a22`, sơn mài `#8f241d`, thếp vàng `#d4a24c`). Ảnh không chứa chữ; logo, khẩu hiệu và nút do code đặt đè lên giữa.
 
 ```text
-Key art for a Vietnamese historical strategy game, in the style of a carved and lacquered
-wooden folk panel: a scene of the Bạch Đằng river battle of 938 seen from a low hill, rows of
-sharpened wooden stakes rising from the ebbing tide, small war boats with woven sails, a
-commander's red banner on the near bank, limestone mountains and auspicious cloud scrolls behind.
-Rendered like a Đông Hồ woodblock print painted on dark lacquered wood: flat shapes, bold dark
-outlines, limited palette of lacquer red (#9b2d20), gilded gold (#d9a441), aged paper cream
-(#ecdcb6) and muted jade teal (#24474b), visible wood grain showing through. The whole image
-sits on a very dark ink-brown background (#17110e) and fades softly into it on all four edges,
-with no frame. Calm empty space on the right third. 4:3.
+Key art for a Vietnamese historical strategy game spanning the 10th to the 18th century: one
+continuous panoramic landscape of Vietnam unrolled like a horizontal hand scroll, a winding river
+leading from northern limestone mountains on the left to the southern coast on the right. Along
+the river, small scenes from different eras blend into one another without borders: rows of
+wooden stakes in a tidal estuary, a field of white reed flowers with a reed banner, a walled
+citadel with a curved gate tower, war boats on a wide river, red banners on a hill fort, jungle
+mountains with a hidden camp, a long earthen rampart by the sea, and peach blossom trees in early
+spring at the far end. Tiny figures only, no recognizable faces. Rendered like a Đông Hồ woodblock
+print painted on dark lacquered wood: flat shapes, bold dark outlines, limited palette of lacquer
+red (#8f241d), gilded gold (#d4a24c), aged paper cream (#ecdcb6) and muted jade teal (#3e8a7a),
+gold auspicious cloud scrolls drifting between the scenes, visible wood grain. The whole image
+sits on a very dark ink-brown background (#17110e) and fades softly into it on all edges, no frame.
+21:9.
 
-Avoid: any text or letters, watermark, photorealistic, 3d render, glossy CGI, neon, bright sky,
-Chinese or Japanese palace architecture, samurai armour, firearms.
+Avoid: any text or letters, watermark, photorealistic, 3d render, glossy CGI, neon, modern
+buildings, Chinese or Japanese palace architecture, samurai armour, a single dominant battle.
 ```
 
-- Thông số: 4:3, tạo 2048×1536, xuất `webp` 1600×1200 vào `public/brand/hero.webp`. Bản dọc cho điện thoại: cùng prompt, đổi `Calm empty space on the right third. 4:3` thành `Calm empty space at the bottom. 3:4`.
-- Kiểm tra: cọc nhô khỏi nước lúc **triều rút**, thuyền địch mắc cọc; không có hỏa khí (năm 938); mép ảnh tối dần, khớp màu nền khi đặt lên trang.
+- Thông số: 21:9, tạo 3072×1316, xuất `webp` 2560×1097 vào `public/brand/hero.webp`; code phủ lớp tối phía dưới cho chữ dễ đọc. Bản dọc điện thoại: thay `horizontal hand scroll … left … right` bằng `vertical scroll, north at the top, south at the bottom`, và `21:9` bằng `9:16` → `public/brand/hero-doc.webp`.
+- Tám cảnh ứng với các phần: cọc Bạch Đằng (I), cờ lau (II), thành Thăng Long (IV), thuyền chiến sông Như Nguyệt (V), đồn Đông A (VI), trại Lam Sơn (VIII), lũy Thầy (IX), hoa đào Đống Đa (X).
+- Kiểm tra: cảnh liền một mạch theo dòng sông, không cảnh nào nổi trội; không hỏa khí lớn; không chữ; mép tối dần khớp nền.
