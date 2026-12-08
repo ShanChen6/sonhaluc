@@ -19,6 +19,20 @@ const EPIC_TITLE: Readonly<Record<number, string>> = {
   10: "Áo Vải Cờ Đào",
 };
 
+// Màu nhấn từng phần theo docs/design/art-direction.md (bảng màu 10 phần, đề xuất chưa chốt).
+const ACCENT: Readonly<Record<number, string>> = {
+  1: "#2c4a6e",
+  2: "#7a8a4a",
+  3: "#9a4a32",
+  4: "#c49a45",
+  5: "#3e8a7a",
+  6: "#b0331f",
+  7: "#5e4a6b",
+  8: "#3f6b3a",
+  9: "#8a6236",
+  10: "#c8493c",
+};
+
 const parts = PARTS.map((p) => {
   const chapters = PART_INDEX[p.part] ?? [];
   return {
@@ -89,11 +103,14 @@ export default function Home() {
             sẽ thay khối logo khi Shan tạo xong. */}
         <section aria-labelledby="ten-game" className="mx-auto max-w-6xl px-4 pt-10 pb-16 sm:px-6 lg:pt-16">
           <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:gap-14">
-            <h1 id="ten-game" className="mx-auto w-full max-w-sm sm:max-w-md lg:max-w-none">
+            <h1
+              id="ten-game"
+              className="mx-auto w-full max-w-sm bg-[radial-gradient(closest-side_at_50%_30%,rgb(62_138_122/0.3),transparent)] sm:max-w-md lg:max-w-none"
+            >
               <Logo priority className="h-auto w-full drop-shadow-[0_12px_30px_rgb(0_0_0/0.6)]" />
             </h1>
             <div className="text-center lg:text-left">
-              <p className="text-sm tracking-[0.3em] text-vang uppercase">Game chiến thuật theo lượt</p>
+              <p className="kicker">Game chiến thuật theo lượt</p>
               <p className="chu-thep-vang mt-4 text-3xl leading-tight font-bold text-balance sm:text-4xl">
                 Từ Bạch Đằng đến Đống Đa
               </p>
@@ -132,7 +149,8 @@ export default function Home() {
 
         <section aria-labelledby="cac-phan" className="scroll-mt-16 px-3 py-4 sm:px-6">
           <div className="khung-go mx-auto max-w-6xl px-5 py-10 sm:px-10 md:py-14">
-            <h2 id="cac-phan" className="section-title">
+            <p className="kicker">Mười cuộc trường chinh</p>
+            <h2 id="cac-phan" className="section-title mt-2">
               Mười phần sử thi
             </h2>
             <p className="mt-3 max-w-2xl text-tren-go-nhat">
@@ -140,7 +158,7 @@ export default function Home() {
             </p>
             <ol className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
               {parts.map((p) => (
-                <li key={p.part} className="part-card">
+                <li key={p.part} className="part-card" style={{ "--phan": ACCENT[p.part] } as React.CSSProperties}>
                   <div className="flex items-baseline justify-between gap-3">
                     <span className="font-bold text-vang" aria-hidden="true">
                       {p.roman}
@@ -164,7 +182,8 @@ export default function Home() {
 
         <section aria-labelledby="loi-choi" className="scroll-mt-16 px-3 py-4 sm:px-6">
           <div className="khung-go mx-auto max-w-6xl px-5 py-10 sm:px-10 md:py-14">
-            <h2 id="loi-choi" className="section-title">
+            <p className="kicker">Trên bàn cờ</p>
+            <h2 id="loi-choi" className="section-title mt-2">
               Lối chơi
             </h2>
             <div className="mt-10 grid gap-x-10 gap-y-8 md:grid-cols-2">
@@ -184,26 +203,30 @@ export default function Home() {
         </section>
 
         <section aria-labelledby="su-lieu" className="scroll-mt-16 px-3 py-4 sm:px-6">
-          <div className="khung-go mx-auto max-w-6xl px-5 py-10 sm:px-10 md:py-14">
-            <h2 id="su-lieu" className="section-title">
-              Viết theo sử
-            </h2>
-            <p className="mt-5 max-w-3xl leading-relaxed">
-              Cốt truyện được đối chiếu với ba bộ sử: <cite>Đại Việt sử ký toàn thư</cite>,{" "}
-              <cite>Hoàng Lê nhất thống chí</cite> và <cite>Đại Nam thực lục</cite>. Lời thoại riêng tư giữa các nhân
-              vật là hư cấu, nhưng không bao giờ đổi kết cục của một trận đánh hay số phận của một con người mà sử đã
-              chép.
-            </p>
-            <blockquote className="mt-8 max-w-3xl border-l-4 border-son pl-5 text-lg text-vang-nhat italic">
-              Truyền thuyết vẫn được kể, như chuyện Lê Lai liều mình cứu chúa hay Yết Kiêu lặn đục thuyền giặc, nhưng
-              luôn mang nhãn truyền thuyết.
-            </blockquote>
+          <div className="khung-go mx-auto max-w-6xl p-3 sm:p-5">
+            <div className="trang-giay px-5 py-10 sm:px-10 md:py-12">
+              <p className="kicker">Sử sách làm gốc</p>
+              <h2 id="su-lieu" className="section-title mt-2">
+                Viết theo sử
+              </h2>
+              <p className="mt-5 max-w-3xl leading-relaxed">
+                Cốt truyện được đối chiếu với ba bộ sử: <cite>Đại Việt sử ký toàn thư</cite>,{" "}
+                <cite>Hoàng Lê nhất thống chí</cite> và <cite>Đại Nam thực lục</cite>. Lời thoại riêng tư giữa các nhân
+                vật là hư cấu, nhưng không bao giờ đổi kết cục của một trận đánh hay số phận của một con người mà sử đã
+                chép.
+              </p>
+              <blockquote className="mt-8 max-w-3xl border-l-4 border-son pl-5 text-lg italic">
+                Truyền thuyết vẫn được kể, như chuyện Lê Lai liều mình cứu chúa hay Yết Kiêu lặn đục thuyền giặc, nhưng
+                luôn mang nhãn truyền thuyết.
+              </blockquote>
+            </div>
           </div>
         </section>
 
         <section aria-labelledby="bat-dau" className="px-3 py-4 pb-16 text-center sm:px-6">
           <div className="khung-go mx-auto max-w-6xl px-5 py-12 sm:px-10 md:py-16">
-            <h2 id="bat-dau" className="section-title">
+            <p className="kicker">Cuốn sách đang chờ</p>
+            <h2 id="bat-dau" className="section-title mt-2">
               Mở sách
             </h2>
             <p className="mt-4 text-tren-go-nhat">
