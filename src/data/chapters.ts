@@ -281,19 +281,28 @@ function instantiate(p: Placement, faction: Faction, areas: Record<string, Pos[]
   };
 }
 
-/** Chỉ số quân địch theo độ khó (rules.enemyDifficulty). Không đổi công trình, quân đứng yên, phe ta, thú hoang. */
-function forDifficulty(u: UnitState, difficulty: Difficulty | undefined): UnitState {
-  const k = difficulty ? RULESET.rules.enemyDifficulty?.[difficulty] : undefined;
+type EnemyScale = { hpMult: number; atk: number };
+
+/** Hệ số quân địch: độ khó (rules.enemyDifficulty) nhân/cộng với chỉnh riêng của chương (`enemyScale`). */
+function enemyScaleOf(def: ChapterDef, difficulty: Difficulty | undefined): EnemyScale | undefined {
+  const d = difficulty ? RULESET.rules.enemyDifficulty?.[difficulty] : undefined;
+  const c = def.enemyScale;
+  if (!d && !c) return undefined;
+  return { hpMult: (d?.hpMult ?? 1) * (c?.hpMult ?? 1), atk: (d?.atk ?? 0) + (c?.atk ?? 0) };
+}
+
+/** Áp hệ số quân địch. Không đổi công trình, quân đứng yên, phe ta, thú hoang. */
+function forDifficulty(u: UnitState, k: EnemyScale | undefined): UnitState {
   if (!k || u.faction !== "enemy" || u.structure || u.passive || (k.hpMult === 1 && k.atk === 0)) return u;
   const hp = Math.max(1, Math.round(u.stats.hp * k.hpMult));
   const stats = { ...u.stats, hp, atk: Math.max(0, u.stats.atk + k.atk) };
   return { ...u, stats, hp };
 }
 
-function toEffect(e: NonNullable<ChapterDef["events"]>[number]["effects"][number], areas: Record<string, Pos[]>, practice?: boolean, difficulty?: Difficulty): Effect {
+function toEffect(e: NonNullable<ChapterDef["events"]>[number]["effects"][number], areas: Record<string, Pos[]>, practice?: boolean, scale?: EnemyScale): Effect {
   switch (e.type) {
     case "spawn":
-      return { type: "spawn", units: e.units.map((p) => forDifficulty(instantiate(p, e.faction, areas, practice), difficulty)), ...(e.exact ? { exact: true } : {}) };
+      return { type: "spawn", units: e.units.map((p) => forDifficulty(instantiate(p, e.faction, areas, practice), scale)), ...(e.exact ? { exact: true } : {}) };
     case "set-tiles":
       return { type: "set-tiles", tiles: areas[e.area] ?? [], terrain: e.terrain };
     case "damage":
@@ -381,10 +390,10 @@ export function fixedWeaponIds(def: ChapterDef): Set<string> {
 }
 
 /**
- * Thua khi quá giới hạn lượt: TẮT tạm (Shan 07/12/2026), bật lại khi cân bằng. `turnLimit` vẫn giữ trong file chương;
- * nhiệm vụ tinh thông "xong trong N lượt" vẫn tính.
+ * Thua khi quá giới hạn lượt. Tắt từ 07/12 tới khi cân bằng; bật lại 08/12/2026 sau khi nới giới hạn theo bot
+ * (docs/implementation/balance-report.md). Đổi về false nếu cần tắt lần nữa.
  */
-const TURN_LIMIT_ENFORCED = false;
+const TURN_LIMIT_ENFORCED = true;
 
 /** Bỏ đoạn "trong N lượt" khỏi lời nhiệm vụ chính khi không tính giới hạn lượt. */
 const withoutLimit = (o: Objectives): Objectives => (TURN_LIMIT_ENFORCED ? o : { ...o, primary: { ...o.primary, text: o.primary.text.replace(/,? trong \d+ lượt/, "") } });
@@ -393,6 +402,7 @@ export function loadChapter(id: string, opts: LoadOptions = {}): LoadedChapter {
   const { progress = emptyProgress(), difficulty = "normal" } = opts;
   const def = opts.def ?? chapterById(id);
   const areas = Object.fromEntries(Object.entries(def.areas).map(([k, v]) => [k, areaTiles(v)]));
+  const scale = enemyScaleOf(def, difficulty);
   const setup: BattleSetup = {
     grid: gridFromRows(def.map.rows, def.map.legend),
     set: RULESET,
@@ -401,12 +411,12 @@ export function loadChapter(id: string, opts: LoadOptions = {}): LoadedChapter {
     areas,
     environment: def.map.environment as TideRule | undefined,
     ...(def.map.current ? { current: def.map.current } : {}),
-    reinforcements: def.reinforcements.map((w) => ({ turn: w.turn, units: w.units.map((p) => forDifficulty(instantiate(p, "enemy", areas, def.practice), difficulty)) })),
+    reinforcements: def.reinforcements.map((w) => ({ turn: w.turn, units: w.units.map((p) => forDifficulty(instantiate(p, "enemy", areas, def.practice), scale)) })),
     items: def.items.map((it) => ({ ...it, at: [it.at[0], it.at[1]] as Pos })),
     ...(def.finds?.length ? { finds: def.finds.map((f) => ({ ...f, at: [f.at[0], f.at[1]] as Pos })) } : {}),
     lootDefs: LOOT_DEFS,
     difficulty,
-    script: (def.events ?? []).map((e): ScriptEvent => ({ id: e.id, trigger: e.trigger, ...(e.if ? { if: e.if } : {}), effects: e.effects.map((x) => toEffect(x, areas, def.practice, difficulty)) })),
+    script: (def.events ?? []).map((e): ScriptEvent => ({ id: e.id, trigger: e.trigger, ...(e.if ? { if: e.if } : {}), effects: e.effects.map((x) => toEffect(x, areas, def.practice, scale)) })),
     ...(def.vision ? { vision: def.vision } : {}),
     ...(def.practice ? { practice: true } : {}),
     ...(def.fire ? { fire: def.fire } : {}),
@@ -439,7 +449,7 @@ export function loadChapter(id: string, opts: LoadOptions = {}): LoadedChapter {
   setup.supports = linksFor(supportsOf(def.part), progress, players.map((u) => u.id));
   const units = [
     ...players,
-    ...def.enemies.map((p) => instantiate(p, "enemy", areas, def.practice)).map((u, i) => forDifficulty(def.training ? scaleToLevel(u, unitDef(def.enemies[i]!.unitId)) : u, difficulty)),
+    ...def.enemies.map((p) => instantiate(p, "enemy", areas, def.practice)).map((u, i) => forDifficulty(def.training ? scaleToLevel(u, unitDef(def.enemies[i]!.unitId)) : u, scale)),
     ...(def.wild ?? []).map((p) => instantiate(p, "wild", areas)),
   ];
   return {

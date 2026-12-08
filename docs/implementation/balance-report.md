@@ -12,7 +12,7 @@ Số liệu từ `pnpm sim` (scripts/sim.ts + scripts/bot.ts), 3 lần/chương,
 
 Có thể **quá dễ** (bot thắng 3/3, sớm hơn giới hạn, không gục ai): p2-ch01, p3-ch06, p6-ch02, p6-ch03, p7-ch03, p8-ch05, p8-ch12, p9-ch08.
 
-Bot **thắng nhưng quá giới hạn lượt** (giới hạn có thể chặt, cần người thử trước khi bật lại thua do hết lượt): p1-ch05 (25/15), p2-ch02 (9/7), p2-ch03 (15/12), p2-ch04 (24/14), p2-ch05 (18/14), p2-ch12 (8.7/8), p3-ch09 (22.5/14), p6-ch06 (23.7/14), p7-ch07 (15/12), p7-ch08 (15.3/12), p8-ch09 (13/12), p9-ch10 (12/10), p9-ch11 (19/12).
+Bot **thắng nhưng quá giới hạn lượt** (đã nới, xem dưới): p1-ch05 (25/15), p2-ch02 (9/7), p2-ch03 (15/12), p2-ch04 (24/14), p2-ch05 (18/14), p2-ch12 (8.7/8), p3-ch09 (22.5/14), p6-ch06 (23.7/14), p7-ch07 (15/12), p7-ch08 (15.3/12), p8-ch09 (13/12), p9-ch10 (12/10), p9-ch11 (19/12).
 
 Thua vì **quân chủ chốt gục** dù còn lượt (đáng xem có quá khó không): p1-ch03, p1-ch09, p2-ch09, p3-ch12, p4-ch01, p4-ch10, p5-ch05, p5-ch07, p5-ch11, p6-ch07, p7-ch05, p7-ch11, p8-ch10, p8-ch13, p9-ch01, p9-ch04, p10-ch02, p10-ch03, p10-ch11.
 
@@ -30,7 +30,15 @@ Cùng cách chạy, độ Dễ (địch −15% HP, −1 công): bot thắng **12
 
 Vài chương Dễ thắng ít hơn Thường (p2-ch05, p2-ch12, p8-ch03, p10-ch07, p6-ch16): 3 lần/chương quá ít nên dao động lớn, chưa phải lỗi.
 
+## Đã chỉnh (08/12/2026, Shan chọn "chỉnh ngay theo số liệu bot")
+
+- **Giới hạn lượt** (33 chương, chỉ tăng, không giảm): lấy số lớn nhất giữa giới hạn cũ, lượt TB bot thắng + 1, và 1,5 × số lượt đi thẳng + 4. Chương thủ đủ lượt (`turn-reached`) giữ nguyên. Lời nhiệm vụ "trong N lượt" đổi theo.
+- **`enemyScale`** (trường mới trong file chương, cộng dồn với độ khó): `{ "hpMult": 1, "atk": -1 }` ở 20 chương: p1-ch01, p1-ch03, p1-ch09, p2-ch09, p3-ch12, p4-ch01, p4-ch10, p5-ch05, p5-ch07, p5-ch11, p6-ch07, p7-ch05, p7-ch11, p8-ch10, p8-ch13, p9-ch01, p9-ch04, p10-ch02, p10-ch03, p10-ch11.
+- **Bật lại thua do hết lượt** (`TURN_LIMIT_ENFORCED = true`).
+- Chạy lại bot với giới hạn thật (không nới): thắng 87/357, 43/119 chương (trước khi chỉnh, dù được gấp đôi lượt: 88/357, 40/119). p4-ch01 từ 0/3 lên 3/3.
+
 ## Chưa làm
 
-- Chưa đổi số nào trong chương: giới hạn lượt và chỉ số quân vẫn là số tạm. Thua do hết lượt vẫn **tắt** (`TURN_LIMIT_ENFORCED=false`).
-- Hệ số độ khó (`enemyDifficulty` trong content/rules/constants.json) là số tạm.
+- Chương có vẻ quá dễ (danh sách trên) chưa tăng độ khó.
+- Chương câu đố cần người chơi thử, bot không đo được.
+- Hệ số độ khó (`enemyDifficulty`) và `enemyScale` vẫn là số tạm.

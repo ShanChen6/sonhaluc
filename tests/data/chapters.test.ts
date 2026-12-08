@@ -60,17 +60,25 @@ test("Ch.8 Bạch Đằng bắt đầu khi nước lên: bãi cọc là cọc �
   assert.ok(setup.environment);
 });
 
-test("giới hạn lượt đang tắt: quá lượt không thua, nhiệm vụ chính không ghi số lượt", () => {
+test("giới hạn lượt đang bật: trận mang turnLimit của chương, nhiệm vụ chính giữ số lượt", () => {
   const { setup, objectives } = loadChapter("p1-ch01");
-  assert.equal(setup.turnLimit, undefined);
-  assert.ok(!/trong \d+ lượt/.test(objectives.primary.text));
+  assert.equal(setup.turnLimit, chapterById("p1-ch01").turnLimit);
+  assert.match(objectives.primary.text, new RegExp(`trong ${setup.turnLimit} lượt`));
+});
+
+test("enemyScale của chương cộng dồn với độ khó", () => {
+  const def = chapterById("p1-ch01");
+  const plain = loadChapter("p1-ch01", { def: { ...def, enemyScale: undefined }, difficulty: "normal" }).initial();
+  const scaled = loadChapter("p1-ch01", { def: { ...def, enemyScale: { hpMult: 1, atk: -2 } }, difficulty: "hard" }).initial();
+  const a = plain.units.find((u) => u.id === "p1-ch01-boss")!;
+  const b = scaled.units.find((u) => u.id === "p1-ch01-boss")!;
+  assert.equal(b.stats.atk, a.stats.atk - 1);
 });
 
 // Người chơi chỉ bấm hết lượt; AI địch phải luôn ra lệnh hợp lệ tới khi trận kết thúc.
 for (const c of loadedChapters()) for (const difficulty of ["easy", "normal", "hard"] as const) {
   test(`${c.id} (${difficulty}): AI địch luôn ra lệnh hợp lệ tới hết trận`, () => {
     const loaded = loadChapter(c.id, { difficulty });
-    // Giới hạn lượt đang tắt trong game (chờ cân bằng): bật lại ở đây để trận đứng yên có hồi kết.
     const setup = { ...loaded.setup, turnLimit: c.turnLimit };
     const initial = loaded.initial;
     assert.equal(setup.difficulty, difficulty);

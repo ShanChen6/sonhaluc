@@ -652,7 +652,7 @@
       ]
     }
   },
-  "turnLimit": 12,
+  "turnLimit": 16,
   "startingSupply": 40,
   "startingMorale": 55,
   "map": {
