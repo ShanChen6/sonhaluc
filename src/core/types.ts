@@ -194,6 +194,8 @@ export interface Rules {
   aiDifficulty: Record<Difficulty, Partial<AiWeights>>;
   /** Chỉ số quân địch theo độ khó: máu nhân `hpMult` (làm tròn, tối thiểu 1), sức tấn công cộng `atk`. */
   enemyDifficulty?: Partial<Record<Difficulty, { hpMult: number; atk: number }>>;
+  /** Nhân vật gục ở trận thắng trước vào trận sau với hpPercent% HP (bị thương, không chết hẳn). */
+  wounded?: { hpPercent: number };
   /** Khiên binh đỡ đòn đánh xa: giảm `rangedReduction`% sát thương của cung, nỏ, hỏa khí. */
   shield?: { rangedReduction: number };
   /** Chở quân trên thuyền: số chỗ theo kiểu di chuyển của thuyền, mỗi người trên thuyền làm thuyền đi ít đi `movPenalty` ô (tối thiểu 1). */

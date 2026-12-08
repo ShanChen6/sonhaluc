@@ -6,6 +6,7 @@ Ngày theo giờ Việt Nam (UTC+7).
 
 | Ngày | Quyết định | Chi tiết |
 | :--- | :--- | :--- |
+| 08/12/2026 | **Không có permadeath; gục trong trận = bị thương** (đóng câu hỏi mở số 3). Chết theo cốt truyện vẫn do kịch bản quyết định. Nhân vật gục (kể cả rút lui, bị bắt) ở trận thắng thì trận kế tiếp vào trận với 70% HP (`rules.wounded`, số tạm), thắng trận đó mà không gục thì lành. Trận tập (`practice`) không tính | [combat-spec.md](combat-spec.md#bị-thương) |
 | 08/12/2026 | **Chỉnh số liệu theo bot và bật lại thua do hết lượt** (Shan chọn): nới giới hạn lượt 33 chương, chương có `enemyScale` (−1 công địch) ở 20 chương chủ tướng hay gục; mọi số vẫn là số tạm | [balance-report.md](balance-report.md) |
 | 08/12/2026 | **Độ khó đổi chỉ số quân địch**: Dễ địch ít máu, sức yếu hơn; Khó địch nhiều máu, sức mạnh hơn (số tạm, chỉnh theo mô phỏng); số lượng quân không đổi; trọng số AI vẫn khác theo độ khó | [ai-spec.md](ai-spec.md) mục 3 |
 | 08/12/2026 | **Làm tài khoản và lưu tiến trình lên máy chủ ngay** (đóng câu hỏi mở số 2): đăng nhập Google/GitHub hoặc tên + mật khẩu; bản lưu và trận dở được đẩy lên tài khoản, lần đầu đăng nhập thì gắn bản đang chơi trên máy | [accounts.md](accounts.md) |

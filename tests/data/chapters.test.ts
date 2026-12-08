@@ -7,6 +7,7 @@ import { posKey } from "../../src/core/grid/grid";
 import { reachable } from "../../src/core/grid/pathfinding";
 import type { Condition } from "../../src/core/objectives/objectives";
 import { applyCommand, type BattleState } from "../../src/core/turn/battle";
+import { emptyProgress, settleVictory } from "../../src/core/progress/campaign";
 import { benchFor, canStandAt, chapterById, chapterLabel, chaptersOf, chapterUnlocked, loadedChapters, hasLegacy, loadChapter, openSlots, PARTS, partSealed, partUnlocked, rewardsFor, sceneById, sceneIds, sealsBesides } from "../../src/data/chapters";
 
 test("mỗi chương nạp được, có người phải bảo vệ, không còn quân sư", () => {
@@ -311,4 +312,20 @@ test("độ khó đổi chỉ số quân địch (Shan chốt 08/12/2026): Dễ 
   assert.ok(of(easy).stats.atk < foe.stats.atk && of(hard).stats.atk > foe.stats.atk);
   const me = normal.find((u) => u.faction === "player")!;
   assert.deepEqual(hard.find((u) => u.id === me.id)!.stats, me.stats);
+});
+
+test("gục ở trận thắng = bị thương: trận sau vào trận thiếu HP, thắng trận sau không gục thì lành", () => {
+  const loaded = loadChapter("p1-ch01");
+  const s0 = loaded.initial();
+  const hero = s0.units.find((u) => u.faction === "player" && !u.transient && !u.structure)!;
+  const fell = { ...s0, outcome: "victory" as const, units: s0.units.map((u) => (u.id === hero.id ? { ...u, hp: 0 } : u)) };
+  const rep = settleVictory(RULESET.rules, emptyProgress(), loaded.setup, s0, fell);
+  assert.equal(rep.progress.roster[hero.id]?.wounded, true);
+  assert.equal(rep.units.find((u) => u.unitId === hero.id)?.wounded, true);
+  const next = loadChapter("p1-ch01", { progress: rep.progress }).initial().units.find((u) => u.id === hero.id)!;
+  assert.equal(next.hp, Math.round((next.stats.hp * RULESET.rules.wounded!.hpPercent) / 100));
+  const again = loadChapter("p1-ch01", { progress: rep.progress });
+  const a0 = again.initial();
+  const healed = settleVictory(RULESET.rules, rep.progress, again.setup, a0, { ...a0, outcome: "victory" });
+  assert.equal(healed.progress.roster[hero.id]?.wounded, undefined);
 });

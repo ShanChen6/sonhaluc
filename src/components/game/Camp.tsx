@@ -72,6 +72,8 @@ export interface RosterRow {
   bagSize: number;
   /** Món trong kho chung cho vào túi được. */
   takeOptions: { key: string; label: string }[];
+  /** Gục ở trận trước: vào trận với ít HP hơn. */
+  wounded: boolean;
 }
 
 /** Một mặt hàng ở cửa hàng hoặc một món bán lại được. */
@@ -263,6 +265,12 @@ export function Prep({
                 <span className="font-normal text-dam">
                   · {u.className} · Cấp {u.level} · EXP {u.exp}/100
                 </span>
+                {u.wounded && (
+                  <span className="font-normal text-son" data-testid="wounded">
+                    {" "}
+                    · Bị thương (vào trận {RULESET.rules.wounded?.hpPercent ?? 100}% HP)
+                  </span>
+                )}
               </span>
               <StatLine stats={u.stats} />
               <span className="text-sm">
@@ -421,6 +429,7 @@ export function Report({
             <li key={u.unitId} className="rounded border border-dam/30 p-3 text-sm">
               <span className="font-semibold">{u.name}</span> · +{u.clearExp} EXP hoàn thành chương · Cấp {u.levelBefore}
               {u.level > u.levelBefore ? ` → ${u.level}` : ""} · EXP {u.exp}/100
+              {u.wounded && <span className="block text-son">Bị thương: trận sau vào trận với {RULESET.rules.wounded?.hpPercent ?? 100}% HP.</span>}
               {u.levelUps.map((g, i) => (
                 <span key={i} className="block text-son">
                   Lên cấp:{" "}

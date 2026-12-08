@@ -445,7 +445,7 @@ export function loadChapter(id: string, opts: LoadOptions = {}): LoadedChapter {
     legacy.add(u.id);
     const stats = legacyBoost(u.stats, RULESET.rules.progress.legacyStat);
     return { ...u, stats, hp: stats.hp };
-  });
+  }).map((u) => woundedStart(u, progress));
   setup.supports = linksFor(supportsOf(def.part), progress, players.map((u) => u.id));
   const units = [
     ...players,
@@ -459,6 +459,13 @@ export function loadChapter(id: string, opts: LoadOptions = {}): LoadedChapter {
     legacy,
     initial: (lootSeed?: number) => createBattle(units, { seed: def.seed, morale: def.startingMorale, playerSupply: def.startingSupply, ...(lootSeed !== undefined ? { lootSeed } : {}) }, setup),
   };
+}
+
+/** Nhân vật bị thương ở trận thắng trước vào trận với ít HP hơn (rules.wounded). */
+function woundedStart(u: UnitState, progress: Progress): UnitState {
+  const pct = RULESET.rules.wounded?.hpPercent;
+  if (!pct || !progress.roster[u.id]?.wounded) return u;
+  return { ...u, hp: Math.max(1, Math.round((u.stats.hp * pct) / 100)) };
 }
 
 /** Binh chủng hiện tại của một đơn vị phe ta: theo đội hình, còn lại theo UnitDef. */

@@ -259,6 +259,7 @@ export default function GameFlow() {
           stats: u.stats,
           className: cls?.name ?? "—",
           weaponName: u.weapon.name,
+          wounded: !!progress.roster[u.id]?.wounded,
           durability: u.durability,
           maxDurability: u.weapon.durability,
           fixedWeapon: isFixed,

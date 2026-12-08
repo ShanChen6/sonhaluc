@@ -36,6 +36,8 @@ export interface RosterEntry {
   legacy?: boolean;
   /** Túi đồ ngoài vũ khí đang cầm (tối đa `bagSize - 1` ô). */
   bag?: BagEntry[];
+  /** Gục ở trận thắng gần nhất: trận sau vào trận với ít HP hơn (rules.wounded). Không chết hẳn. */
+  wounded?: boolean;
 }
 
 export interface Inventory {
@@ -119,6 +121,8 @@ export interface UnitReport {
   clearExp: number;
   /** Chỉ số tăng do lên cấp ở thưởng cuối chương (lên cấp trong trận đã hiện ở nhật ký). */
   levelUps: StatGains[];
+  /** Gục trong trận này: bị thương, trận sau vào trận thiếu HP. */
+  wounded?: boolean;
 }
 
 export interface VictoryReport {
@@ -152,6 +156,8 @@ export function settleVictory(
     const r = gainExp(rules, u, clearExp, rng);
     const prev = progress.roster[u.id];
     const keepWeapon = opts.fixedWeapon?.has(u.id);
+    // Gục (kể cả rút lui, bị bắt) là bị thương; thoát khỏi bản đồ theo nhiệm vụ thì không.
+    const wounded = !setup.practice && u.hp <= 0 && u.gone !== "escaped";
     roster[u.id] = {
       ...prev,
       unitId: prev?.unitId ?? opts.unitIdOf?.(u.id),
@@ -161,8 +167,10 @@ export function settleVictory(
       weapon: keepWeapon ? prev?.weapon : { weaponId: u.weapon.id, durability: u.durability },
       ...(u.bag ? { bag: bagEntries(u.bag) } : prev?.bag ? { bag: prev.bag } : {}),
       ...(prev?.legacy || opts.legacy?.has(u.id) ? { legacy: true } : {}),
+      wounded: wounded || undefined,
     };
-    units.push({ unitId: u.id, name: u.name, levelBefore: start?.level ?? 1, level: r.unit.level ?? 1, exp: r.unit.exp ?? 0, clearExp, levelUps: r.levelUps });
+    if (!wounded) delete roster[u.id]!.wounded;
+    units.push({ unitId: u.id, name: u.name, levelBefore: start?.level ?? 1, level: r.unit.level ?? 1, exp: r.unit.exp ?? 0, clearExp, levelUps: r.levelUps, ...(wounded ? { wounded: true } : {}) });
   }
   const supports = { ...progress.supports };
   const supportGains: VictoryReport["supportGains"] = [];

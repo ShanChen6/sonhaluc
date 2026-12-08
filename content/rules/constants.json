@@ -83,6 +83,7 @@
       "riskBoss": 0.2
     }
   },
+  "wounded": { "$comment": "Gục trong trận = bị thương (Shan 08/12/2026): trận thắng kế tiếp vào trận với hpPercent% HP, rồi lành. Số tạm.", "hpPercent": 70 },
   "enemyDifficulty": {
     "$comment": "Chỉ số quân địch theo độ khó (Shan chốt 08/12/2026): máu nhân hpMult (làm tròn), sức tấn công cộng atk. Số tạm, chỉnh theo mô phỏng bot (pnpm sim).",
     "easy": { "hpMult": 0.85, "atk": -1 },
