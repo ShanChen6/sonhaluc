@@ -17,6 +17,17 @@ export interface ProtoUnit {
   amphibious?: boolean;
   lord?: boolean;
   boat?: boolean;
+  /** Kiểu di chuyển trong content/terrain (foot, cavalry, boat-light…). */
+  moveType: string;
+  mov: number;
+}
+
+/** Một loại địa hình lấy từ content/terrain/terrain.json (luật thật của game). */
+export interface TerrainInfo {
+  name: string;
+  moveCost: Record<string, number | null>;
+  avoid: number;
+  defBonus: number;
 }
 
 interface Props {
@@ -25,13 +36,33 @@ interface Props {
   legend: Record<string, string>;
   units: ProtoUnit[];
   stakeAreas: [number, number, number, number][];
+  terrain: Record<string, TerrainInfo>;
   navLinks?: ReactNode;
 }
 
 interface MenuItem {
   label: string;
   run: () => void;
+  /** Quân bị nhắm khi chọn mục này (hiện dấu mục tiêu). */
+  target?: string;
 }
+
+interface TileInfo {
+  name: string;
+  cost: number | null;
+  moveType: string;
+  avoid: number;
+  defBonus: number;
+}
+
+const MOVE_TYPE: Record<string, string> = {
+  foot: "bộ binh",
+  cavalry: "kỵ binh",
+  heavy: "giáp nặng",
+  "boat-light": "thuyền nhẹ",
+  "boat-heavy": "thuyền lớn",
+  amphibious: "lội nước",
+};
 
 interface Duel {
   attacker: ProtoUnit;
@@ -43,7 +74,6 @@ interface Duel {
   log: string;
 }
 
-const MOVE = 5;
 const HIGH_TIDE = 0.02;
 const LOW_TIDE = -0.3;
 
@@ -104,15 +134,16 @@ const hash = (x: number, y: number, k = 0) => {
   return ((h ^ (h >>> 16)) >>> 0) / 4294967295;
 };
 
-export default function SaBan3D({ title, rows, legend, units, stakeAreas, navLinks }: Props) {
+export default function SaBan3D({ title, rows, legend, units, stakeAreas, terrain, navLinks }: Props) {
   const host = useRef<HTMLDivElement>(null);
   const [fps, setFps] = useState(0);
   const [lowTide, setLowTide] = useState(false);
   const [selected, setSelected] = useState<string | null>(null);
   const [duel, setDuel] = useState<Duel | null>(null);
   const [menu, setMenu] = useState<MenuItem[] | null>(null);
+  const [tile, setTile] = useState<TileInfo | null>(null);
   const [hint, setHint] = useState("Chọn một quân ta (xanh) để xem vùng đi. Bàn phím: mũi tên di ô, Enter chọn, Esc hủy, E kết thúc lượt.");
-  const api = useRef<{ setTide: (low: boolean) => void; endTurn: () => void; key: (e: KeyboardEvent) => void } | null>(null);
+  const api = useRef<{ setTide: (low: boolean) => void; endTurn: () => void; key: (e: KeyboardEvent) => void; mark: (id: string | null) => void } | null>(null);
 
   useEffect(() => {
     let disposed = false;
@@ -126,7 +157,9 @@ export default function SaBan3D({ title, rows, legend, units, stakeAreas, navLin
         legend,
         units,
         stakeAreas,
+        terrain,
         onFps: setFps,
+        onTile: setTile,
         onSelect: setSelected,
         onHint: setHint,
         onDuel: setDuel,
@@ -138,7 +171,7 @@ export default function SaBan3D({ title, rows, legend, units, stakeAreas, navLin
       disposed = true;
       cleanup();
     };
-  }, [rows, legend, units, stakeAreas]);
+  }, [rows, legend, units, stakeAreas, terrain]);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -188,6 +221,17 @@ export default function SaBan3D({ title, rows, legend, units, stakeAreas, navLin
           {selected ? `${units.find((u) => u.id === selected)?.name}: ` : ""}
           {hint}
         </p>
+        {tile && !duel && (
+          <div className="khung-go pointer-events-none absolute top-3 left-3 px-3 py-2 text-sm text-tren-go" aria-live="off">
+            <p className="font-bold text-vang-nhat">{tile.name}</p>
+            <p className="tabular-nums text-tren-go-nhat">
+              {tile.cost === null ? `Không đi được (${MOVE_TYPE[tile.moveType] ?? tile.moveType})` : `Tốn ${tile.cost} bước (${MOVE_TYPE[tile.moveType] ?? tile.moveType})`}
+            </p>
+            <p className="tabular-nums text-tren-go-nhat">
+              Né +{tile.avoid} · Thủ +{tile.defBonus}
+            </p>
+          </div>
+        )}
         {menu && !duel && (
           <div
             role="menu"
@@ -209,7 +253,12 @@ export default function SaBan3D({ title, rows, legend, units, stakeAreas, navLin
                 type="button"
                 role="menuitem"
                 autoFocus={i === 0}
-                onClick={m.run}
+                onClick={() => {
+                  api.current?.mark(null);
+                  m.run();
+                }}
+                onFocus={() => api.current?.mark(m.target ?? null)}
+                onMouseEnter={() => api.current?.mark(m.target ?? null)}
                 className="min-h-11 rounded px-3 text-left text-tren-go hover:bg-white/10 focus-visible:bg-white/10"
               >
                 {m.label}
@@ -275,7 +324,9 @@ interface BuildOpts {
   onHint: (s: string) => void;
   onDuel: (d: Duel | null) => void;
   onMenu: (m: MenuItem[] | null) => void;
-  api: { current: { setTide: (low: boolean) => void; endTurn: () => void; key: (e: KeyboardEvent) => void } | null };
+  onTile: (t: TileInfo | null) => void;
+  terrain: Record<string, TerrainInfo>;
+  api: { current: { setTide: (low: boolean) => void; endTurn: () => void; key: (e: KeyboardEvent) => void; mark: (id: string | null) => void } | null };
 }
 
 type Three = typeof THREE;
@@ -493,10 +544,10 @@ function buildScene(
   let tideTarget = HIGH_TIDE;
 
   // ---------- Quân ----------
-  const units = o.units.map((u) => ({ ...u }));
+  const units = o.units.map((u) => ({ ...u, boat: u.boat || u.moveType.startsWith("boat") }));
   const figures = new Map<string, THREE.Group>();
   for (const u of units) {
-    const g = u.boat ? makeBoat(T) : makeFigure(T, u.side, u.lord ?? false, 1.5);
+    const g = u.boat ? makeBoat(T, u.side) : makeFigure(T, u.side, u.lord ?? false, 1.5, u.moveType === "cavalry");
     g.position.set(wx(u.x), u.boat ? 0.02 : topOf(u.x, u.y), wz(u.y));
     g.rotation.y = u.side === "ta" ? 0 : Math.PI;
     g.userData.id = u.id;
@@ -531,21 +582,24 @@ function buildScene(
   };
 
   const occupied = (x: number, y: number) => units.find((u) => u.x === x && u.y === y);
-  const passable = (u: ProtoUnit, x: number, y: number) => {
-    const t = terrainAt(x, y);
-    if (BLOCKED.has(t)) return false;
-    return t !== "river" || u.amphibious || u.boat;
+  /** Chi phí đi vào ô theo bảng địa hình thật; null = không đi được. */
+  const costOf = (u: ProtoUnit, x: number, y: number): number | null => {
+    const info = o.terrain[terrainAt(x, y)];
+    if (!info) return BLOCKED.has(terrainAt(x, y)) ? null : 1;
+    return info.moveCost[u.moveType] ?? null;
   };
   const overlayY = (x: number, y: number) => Math.max(topOf(x, y), water.position.y) + 0.02;
 
   const showRange = (u: (typeof units)[number]) => {
+    // Dijkstra: mỗi ô tốn số bước theo địa hình và kiểu di chuyển (rừng 2, đầm lầy với kỵ binh 4…).
+    // Không đi xuyên qua bất kỳ quân nào, kể cả đồng đội.
     const dist = new Map<number, number>([[u.y * W + u.x, 0]]);
     prev = new Map();
     const q: [number, number][] = [[u.x, u.y]];
     while (q.length) {
+      q.sort((a, b) => dist.get(a[1] * W + a[0])! - dist.get(b[1] * W + b[0])!);
       const [x, y] = q.shift()!;
       const d = dist.get(y * W + x)!;
-      if (d >= MOVE) continue;
       for (const [dx, dy] of [
         [1, 0],
         [-1, 0],
@@ -554,15 +608,17 @@ function buildScene(
       ] as const) {
         const nx = x + dx;
         const ny = y + dy;
-        if (nx < 0 || ny < 0 || nx >= W || ny >= H || dist.has(ny * W + nx) || !passable(u, nx, ny)) continue;
-        const other = occupied(nx, ny);
-        if (other && other.side !== u.side) continue;
-        dist.set(ny * W + nx, d + 1);
+        if (nx < 0 || ny < 0 || nx >= W || ny >= H) continue;
+        const c = costOf(u, nx, ny);
+        if (c === null || d + c > u.mov) continue;
+        if ((dist.get(ny * W + nx) ?? Infinity) <= d + c) continue;
+        if (occupied(nx, ny)) continue;
+        dist.set(ny * W + nx, d + c);
         prev.set(ny * W + nx, y * W + x);
         q.push([nx, ny]);
       }
     }
-    moveSet = new Set([...dist.keys()].filter((k) => !occupied(k % W, Math.floor(k / W)) || k === u.y * W + u.x));
+    moveSet = new Set(dist.keys());
     atkSet = new Set();
     for (const k of moveSet)
       for (const [dx, dy] of [
@@ -636,8 +692,9 @@ function buildScene(
       tr.castShadow = true;
       s.add(tr);
     }
-    const a = makeFigure(T, att.side, att.lord ?? false, 2.2);
-    const d = def.boat ? makeBoat(T) : makeFigure(T, def.side, false, 2.2);
+    const a = att.boat ? makeBoat(T, att.side) : makeFigure(T, att.side, att.lord ?? false, 2.2, att.moveType === "cavalry");
+    if (att.boat) a.scale.setScalar(2.4);
+    const d = def.boat ? makeBoat(T, def.side) : makeFigure(T, def.side, false, 2.2, def.moveType === "cavalry");
     if (def.boat) d.scale.setScalar(2.4);
     a.position.set(-2.6, 0, 0);
     d.position.set(2.6, 0, 0);
@@ -748,6 +805,7 @@ function buildScene(
     o.onMenu([
       ...foes.map((f) => ({
         label: `Đánh ${f.name}`,
+        target: f.id,
         run: () => {
           const g = figures.get(u.id)!;
           g.rotation.y = Math.atan2(-(f.y - u.y), f.x - u.x);
@@ -830,7 +888,40 @@ function buildScene(
     } else return;
     e.preventDefault();
   };
-  o.api.current = { setTide: (low) => (tideTarget = low ? LOW_TIDE : HIGH_TIDE), endTurn: () => newTurn(), key: onKey };
+  // Dấu mục tiêu: mũi tên đỏ lơ lửng + vòng đỏ dưới chân quân đang bị nhắm.
+  const marker = new T.Group();
+  const arrow = new T.Mesh(new T.ConeGeometry(0.24, 0.48, 4), new T.MeshBasicMaterial({ color: "#ff3b2b", depthTest: false, fog: false, toneMapped: false }));
+  arrow.rotation.x = Math.PI;
+  const ring = new T.Mesh(
+    new T.RingGeometry(0.5, 0.62, 32),
+    new T.MeshBasicMaterial({ color: "#ff4a3a", transparent: true, opacity: 0.9, side: T.DoubleSide, depthWrite: false }),
+  );
+  ring.rotation.x = -Math.PI / 2;
+  marker.add(arrow, ring);
+  marker.visible = false;
+  arrow.renderOrder = 10;
+  scene.add(marker);
+  let markedId: string | null = null;
+  const mark = (id: string | null) => (markedId = id);
+  // Khung thông tin ô dưới con trỏ.
+  let lastTile = -1;
+  const showTile = () => {
+    const k = cur.y * W + cur.x;
+    const who = selected ?? occupied(cur.x, cur.y);
+    const mt = who?.moveType ?? "foot";
+    const key = k * 31 + mt.length;
+    if (key === lastTile) return;
+    lastTile = key;
+    const info = o.terrain[terrainAt(cur.x, cur.y)];
+    o.onTile({
+      name: info?.name ?? terrainAt(cur.x, cur.y),
+      cost: who ? costOf(who, cur.x, cur.y) : (info?.moveCost.foot ?? null),
+      moveType: mt,
+      avoid: info?.avoid ?? 0,
+      defBonus: info?.defBonus ?? 0,
+    });
+  };
+  o.api.current = { setTide: (low) => (tideTarget = low ? LOW_TIDE : HIGH_TIDE), endTurn: () => newTurn(), key: onKey, mark };
   {
     const lord = o.units.find((v) => v.lord) ?? o.units.find((v) => v.side === "ta");
     if (lord) setCursor(lord.x, lord.y);
@@ -912,6 +1003,15 @@ function buildScene(
     clearRange();
     o.onHint(there ? `${there.name} (quân địch).` : "Chọn một quân ta (xanh) để xem vùng đi.");
   };
+  const onMove = (e: PointerEvent) => {
+    if (duelScene || e.buttons) return;
+    const r = renderer.domElement.getBoundingClientRect();
+    ndc.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
+    ray.setFromCamera(ndc, camera);
+    const hit = ray.intersectObject(tiles)[0];
+    if (hit?.instanceId !== undefined) setCursor(hit.instanceId % W, Math.floor(hit.instanceId / W));
+  };
+  renderer.domElement.addEventListener("pointermove", onMove);
   renderer.domElement.addEventListener("pointerdown", onDown);
   // Móc cho kiểm thử: đổi tọa độ ô sang tọa độ màn hình.
   (window as unknown as { __thu3d?: unknown }).__thu3d = {
@@ -1000,6 +1100,18 @@ function buildScene(
       return;
     }
     cursor.position.set(wx(cur.x), overlayY(cur.x, cur.y) + 0.01, wz(cur.y));
+    showTile();
+    const hoverFoe = selected && !menuOpen ? occupied(cur.x, cur.y) : undefined;
+    const tgt = units.find((v) => v.id === markedId) ?? (hoverFoe && hoverFoe.side !== selected?.side && atkSet.has(cur.y * W + cur.x) ? hoverFoe : undefined);
+    marker.visible = !!tgt;
+    if (tgt) {
+      const g = figures.get(tgt.id)!;
+      marker.position.set(g.position.x, g.position.y, g.position.z);
+      arrow.position.y = 1.85 + Math.sin(elapsed * 4) * 0.1;
+      arrow.rotation.y = elapsed * 2;
+      ring.position.y = 0.1;
+      ring.scale.setScalar(1 + Math.sin(elapsed * 6) * 0.08);
+    }
     (cursor.material as THREE.MeshBasicMaterial).opacity = 0.65 + Math.sin(elapsed * 5) * 0.3;
     if (pan) {
       const k = Math.min(1, dt * 5);
@@ -1028,6 +1140,7 @@ function buildScene(
     renderer.setAnimationLoop(null);
     ro.disconnect();
     renderer.domElement.removeEventListener("pointerdown", onDown);
+    renderer.domElement.removeEventListener("pointermove", onMove);
     renderer.domElement.removeEventListener("pointerup", onUp);
     controls.dispose();
     renderer.dispose();
@@ -1038,7 +1151,7 @@ function buildScene(
 
 // ---------- Hình người, thuyền tạm (khối đơn giản) ----------
 
-function makeFigure(T: Three, side: "ta" | "dich", lord: boolean, scale: number): THREE.Group {
+function makeFigure(T: Three, side: "ta" | "dich", lord: boolean, scale: number, horse = false): THREE.Group {
   const cloth = side === "ta" ? (lord ? "#24406b" : "#2f5a8a") : lord ? "#6e1a10" : "#8f2a1c";
   const g = new T.Group();
   const mat = (c: string) => new T.MeshStandardMaterial({ color: c, roughness: 0.8 });
@@ -1083,11 +1196,38 @@ function makeFigure(T: Three, side: "ta" | "dich", lord: boolean, scale: number)
     flag.position.x = -0.01;
     g.add(pole, flag);
   }
+  if (horse) {
+    // Kỵ binh: thân ngựa khối tạm, người ngồi cao hơn.
+    const hm = mat("#6b4a2e");
+    const hb = new T.Mesh(new T.BoxGeometry(0.5, 0.2, 0.2), hm);
+    hb.position.y = 0.34;
+    const hn = new T.Mesh(new T.BoxGeometry(0.12, 0.26, 0.12), hm);
+    hn.position.set(0.26, 0.5, 0);
+    hn.rotation.z = -0.4;
+    const hh = new T.Mesh(new T.BoxGeometry(0.2, 0.1, 0.1), hm);
+    hh.position.set(0.36, 0.62, 0);
+    for (const [lx, lz] of [
+      [0.18, 0.07],
+      [0.18, -0.07],
+      [-0.18, 0.07],
+      [-0.18, -0.07],
+    ] as const) {
+      const leg = new T.Mesh(new T.BoxGeometry(0.06, 0.26, 0.06), hm);
+      leg.position.set(lx, 0.15, lz);
+      leg.castShadow = true;
+      g.add(leg);
+    }
+    for (const m of [hb, hn, hh]) m.castShadow = true;
+    g.add(hb, hn, hh);
+    for (const c of g.children) if (c !== base && !c.name.startsWith("leg") && !([hb, hn, hh] as THREE.Object3D[]).includes(c) && c.position.y > 0.3) c.position.y += 0.22;
+    g.getObjectByName("legL")!.visible = false;
+    g.getObjectByName("legR")!.visible = false;
+  }
   g.scale.setScalar(scale);
   return g;
 }
 
-function makeBoat(T: Three): THREE.Group {
+function makeBoat(T: Three, side: "ta" | "dich" = "dich"): THREE.Group {
   const g = new T.Group();
   const hull = new T.Mesh(new T.BoxGeometry(0.9, 0.16, 0.36), new T.MeshStandardMaterial({ color: "#5a3d22", roughness: 0.8 }));
   hull.position.y = 0.06;
@@ -1099,7 +1239,7 @@ function makeBoat(T: Three): THREE.Group {
   sail.rotation.y = Math.PI / 2;
   const mast = new T.Mesh(new T.CylinderGeometry(0.015, 0.015, 0.7), new T.MeshStandardMaterial({ color: "#3b2a1a" }));
   mast.position.y = 0.4;
-  const ring = new T.Mesh(new T.TorusGeometry(0.42, 0.025, 6, 24), new T.MeshBasicMaterial({ color: "#c8493c" }));
+  const ring = new T.Mesh(new T.TorusGeometry(0.42, 0.025, 6, 24), new T.MeshBasicMaterial({ color: side === "ta" ? "#4f86c6" : "#c8493c" }));
   ring.rotation.x = Math.PI / 2;
   ring.position.y = 0.02;
   for (const m of [hull, sail, mast]) m.castShadow = true;

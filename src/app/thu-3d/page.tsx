@@ -2,7 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ch01 from "../../../content/chapters/part-1/p1-ch01.json";
 import ch08 from "../../../content/chapters/part-1/p1-ch08.json";
-import SaBan3D, { type ProtoUnit } from "@/components/thu-3d/SaBan3D";
+import terrainFile from "../../../content/terrain/terrain.json";
+import partUnits from "../../../content/units/part-1.json";
+import enemyUnits from "../../../content/units/enemies-part-1.json";
+import SaBan3D, { type ProtoUnit, type TerrainInfo } from "@/components/thu-3d/SaBan3D";
 
 export const metadata: Metadata = {
   title: "Thử sa bàn 3D · Sơn Hà Lục",
@@ -49,6 +52,18 @@ const LABEL: Readonly<Record<string, string>> = {
   "hao-truong-duong-lam": "Hào trưởng",
 };
 
+// Kiểu di chuyển và số bước lấy từ dữ liệu quân thật (content/units), chi phí ô từ content/terrain.
+const DEFS = new Map<string, { moveType: string; mov: number }>(
+  [...partUnits.units, ...enemyUnits.units].map((u) => [u.id, { moveType: u.moveType, mov: u.stats.mov }]),
+);
+const TERRAIN: Record<string, TerrainInfo> = Object.fromEntries(
+  terrainFile.terrain.map((t) => [
+    t.id,
+    { name: t.name, moveCost: t.moveCost as Record<string, number | null>, avoid: t.avoid ?? 0, defBonus: t.defBonus ?? 0 },
+  ]),
+);
+const def = (unitId: string) => DEFS.get(unitId) ?? { moveType: "foot", mov: 5 };
+
 const toUnits = (c: RawChapter): ProtoUnit[] => [
   ...c.player.map((u) => ({
     id: u.id,
@@ -56,8 +71,9 @@ const toUnits = (c: RawChapter): ProtoUnit[] => [
     side: "ta" as const,
     x: u.at[0] ?? 0,
     y: u.at[1] ?? 0,
-    amphibious: u.moveType === "amphibious",
     lord: u.id === "ngo-quyen",
+    ...def(u.unitId),
+    ...(u.moveType ? { moveType: u.moveType } : {}),
   })),
   ...c.enemies.map((u) => ({
     id: u.id,
@@ -65,7 +81,7 @@ const toUnits = (c: RawChapter): ProtoUnit[] => [
     side: "dich" as const,
     x: u.at[0] ?? 0,
     y: u.at[1] ?? 0,
-    boat: u.unitId === "thuyen-do-tham",
+    ...def(u.unitId),
   })),
 ];
 
@@ -83,6 +99,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ c
       legend={chapter.map.legend}
       units={toUnits(chapter)}
       stakeAreas={stakeAreas}
+      terrain={TERRAIN}
       navLinks={
         <nav aria-label="Chọn chương thử" className="flex gap-2 text-sm">
           {Object.entries(CHAPTERS).map(([k, c]) => (
