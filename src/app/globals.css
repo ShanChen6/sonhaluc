@@ -172,6 +172,19 @@ html:has(body > .scene-go:first-child) {
     @apply absolute inset-x-0 top-0 h-1;
     background: var(--phan);
   }
+  /* Slider hero. */
+  .slide-eyebrow {
+    @apply text-sm font-semibold tracking-[0.2em] uppercase;
+    color: color-mix(in srgb, var(--phan) 45%, var(--color-tren-go));
+  }
+  .slide-cho {
+    background:
+      radial-gradient(ellipse at 70% 40%, color-mix(in srgb, var(--phan) 55%, transparent), transparent 70%),
+      var(--color-go-panel);
+  }
+  .slider-nut {
+    @apply flex size-11 shrink-0 items-center justify-center rounded-full border border-vien-dong bg-go-lo/85 text-tren-go transition-colors hover:border-vang-khung hover:bg-go-nhat focus-visible:outline-2 focus-visible:outline-vang disabled:opacity-40;
+  }
   .kicker {
     @apply text-sm tracking-[0.25em] text-ngoc uppercase;
   }

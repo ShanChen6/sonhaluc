@@ -18,3 +18,13 @@ test("trang landing hiện tên game và đủ 10 phần", async ({ page }) => {
   expect(overflow).toBeLessThanOrEqual(0);
   expect(errors).toEqual([]);
 });
+
+test("slider hero: nút sau chuyển sang Phần I, có nút tạm dừng", async ({ page, isMobile }) => {
+  await page.goto("/");
+  const carousel = page.getByRole("region", { name: "Các phần của Sơn Hà Lục" });
+  await expect(carousel.getByRole("group", { name: /^1 \/ 11/ })).toBeVisible();
+  await carousel.getByRole("button", { name: "Slide sau" }).click();
+  await expect(carousel.getByRole("group", { name: /^2 \/ 11: Sóng Dậy Bạch Đằng Giang/ })).toBeVisible();
+  if (!isMobile) await expect(carousel.getByRole("button", { name: /Tới slide 2/ })).toHaveAttribute("aria-current", "true");
+  await expect(carousel.getByRole("button", { name: /Tạm dừng|Tiếp tục/ })).toBeVisible();
+});

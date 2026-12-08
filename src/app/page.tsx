@@ -1,5 +1,8 @@
 import Image from "next/image";
+import { existsSync } from "node:fs";
+import { join } from "node:path";
 import { Logo } from "@/components/brand/Logo";
+import { HeroSlider, type HeroSlide } from "@/components/landing/HeroSlider";
 import Link from "next/link";
 import { PARTS } from "@/data/chapters";
 import { PART_INDEX } from "@/data/partIndex";
@@ -42,6 +45,46 @@ const parts = PARTS.map((p) => {
     side: chapters.filter((c) => c.side).length,
   };
 });
+// Một câu giới thiệu mỗi phần cho slide hero.
+const BLURB: Readonly<Record<number, string>> = {
+  1: "Cắm cọc trên sông Bạch Đằng năm 938, khép lại nghìn năm Bắc thuộc.",
+  2: "Cậu bé cờ lau dẹp loạn mười hai sứ quân, dựng nước Đại Cồ Việt.",
+  3: "Phá quân Tống ở Chi Lăng và Bạch Đằng, rồi nam chinh Chiêm Thành.",
+  4: "Lên ngôi ở Hoa Lư, dời đô ra thành Đại La, đặt tên Thăng Long.",
+  5: "Đánh Ung Châu, giữ phòng tuyến sông Như Nguyệt trước quân Tống.",
+  6: "Ba lần kháng chiến chống quân Nguyên Mông dưới cờ nhà Trần.",
+  7: "Giữ cõi trong những năm cuối nhà Trần, giữa lúc Chiêm Thành mạnh lên.",
+  8: "Mười năm khởi nghĩa Lam Sơn, từ núi rừng Thanh Hóa tới thành Đông Quan.",
+  9: "Đắp lũy dài ở Quảng Bình, giữ vững đất Đàng Trong.",
+  10: "Áo vải cờ đào, đại phá quân Thanh mùa xuân năm Kỷ Dậu 1789.",
+};
+
+/** Slide hero: tranh chung rồi mỗi phần một slide. Ảnh phần ở public/brand/hero/phan-N.webp (chưa có thì để trống). */
+const slides: HeroSlide[] = [
+  {
+    key: "chung",
+    image: "/brand/hero.webp",
+    alt: "Tranh sơn mài dải sông núi Việt Nam từ bắc vào nam: cọc Bạch Đằng, đồng cờ lau, thành Thăng Long, thuyền chiến, đồn trên núi, trại trong rừng, lũy ven biển và cây hoa đào",
+    eyebrow: "Mười phần · 931–1789",
+    title: "Sơn Hà Lục",
+    body: "Tám thế kỷ sử Việt trong một cuốn sách, mỗi phần theo một nhân vật lịch sử.",
+    accent: "#d4a24c",
+  },
+  ...parts.map((p): HeroSlide => {
+    const file = `/brand/hero/phan-${p.part}.webp`;
+    return {
+      key: `phan-${p.part}`,
+      image: existsSync(join(process.cwd(), "public", file)) ? file : undefined,
+      alt: `Tranh Phần ${p.roman}: ${p.epic}`,
+      eyebrow: `Phần ${p.roman} · ${p.years}`,
+      title: p.epic ?? p.name,
+      subtitle: p.name,
+      body: BLURB[p.part] ?? "",
+      accent: ACCENT[p.part] ?? "#d4a24c",
+    };
+  }),
+];
+
 const totalMain = parts.reduce((n, p) => n + p.main, 0);
 const totalSide = parts.reduce((n, p) => n + p.side, 0);
 
@@ -102,24 +145,9 @@ export default function Home() {
         {/* Hero: tranh sông núi mười phần (Shan tạo, prompt docs/design/art/prompts/nhan-dien.md mục 4) trải ngang,
             huy hiệu và chữ đặt bên dưới, chồng lên mép tranh. */}
         <section aria-labelledby="ten-game" className="pb-16">
-          <div className="relative mx-auto max-w-[1920px] overflow-hidden">
-            <Image
-              src="/brand/hero.webp"
-              alt="Tranh sơn mài dải sông núi Việt Nam từ bắc vào nam: cọc Bạch Đằng, đồng cờ lau, thành Thăng Long, thuyền chiến, đồn trên núi, trại trong rừng, lũy ven biển và cây hoa đào"
-              width={1916}
-              height={821}
-              priority
-              unoptimized
-              className="aspect-[4/3] h-auto w-full object-cover object-[center_55%] sm:aspect-[1916/821] sm:max-h-[min(560px,62vh)]"
-            />
-            {/* Mép tranh tan vào nền mực. */}
-            <div
-              aria-hidden="true"
-              className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_bottom,transparent_55%,var(--color-go)),linear-gradient(to_right,var(--color-go),transparent_8%,transparent_92%,var(--color-go))]"
-            />
-          </div>
+          <HeroSlider slides={slides} />
 
-          <div className="relative mx-auto -mt-16 max-w-3xl px-4 text-center sm:-mt-24 sm:px-6">
+          <div className="relative mx-auto mt-10 max-w-3xl px-4 text-center sm:px-6">
             <h1 id="ten-game" className="mx-auto w-full max-w-[16rem] sm:max-w-[18rem]">
               <Logo priority className="h-auto w-full drop-shadow-[0_12px_30px_rgb(0_0_0/0.75)]" />
             </h1>
