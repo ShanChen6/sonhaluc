@@ -249,6 +249,30 @@ export function repair(progress: Progress, unitId: string, current: WeaponItem, 
   };
 }
 
+/** Một lần dùng của món thuốc: trừ 1 lượt dùng, hết thì bỏ khỏi danh sách. */
+function spendOne<T extends BagEntry>(list: readonly T[], index: number): T[] {
+  const g = list[index] as GoodsItem;
+  return g.uses > 1 ? list.map((x, i) => (i === index ? ({ ...g, uses: g.uses - 1 } as T) : x)) : list.filter((_, i) => i !== index);
+}
+
+/**
+ * Chữa bị thương ngoài trận bằng một lượt thuốc hồi máu (`isHeal(itemId)`): lấy trong túi nhân vật trước, rồi tới kho đồ dùng.
+ * Không có thuốc hay không bị thương thì giữ nguyên.
+ */
+export function treatWound(progress: Progress, unitId: string, isHeal: (itemId: string) => boolean): Progress {
+  const entry = progress.roster[unitId];
+  if (!entry?.wounded) return progress;
+  const { wounded: _w, ...healed } = entry;
+  void _w;
+  const bag = entry.bag ?? [];
+  const bi = bag.findIndex((b) => !isWeaponEntry(b) && isHeal(b.itemId));
+  if (bi >= 0) return { ...progress, roster: { ...progress.roster, [unitId]: { ...healed, bag: spendOne(bag, bi) } } };
+  const goods = progress.inventory.goods ?? [];
+  const gi = goods.findIndex((g) => isHeal(g.itemId));
+  if (gi < 0) return progress;
+  return { ...progress, roster: { ...progress.roster, [unitId]: healed }, inventory: { ...progress.inventory, goods: spendOne(goods, gi) } };
+}
+
 /** Thăng cấp: đổi binh chủng, cộng chỉ số, tiêu một vật phẩm thăng cấp nếu nhánh cần. */
 export function applyPromotion(progress: Progress, unitId: string, classId: string, stats: Stats, item?: string): Progress {
   const entry = progress.roster[unitId];
