@@ -123,7 +123,7 @@ Avoid: text, letters, numbers, watermark, photorealistic, 3d render, anime.
 
 ## 4. Ảnh hero trang landing (nền gỗ tối, 08/12/2026)
 
-Shan 08/12/2026: thumbnail sách bản đồ không hợp làm hero và lệch màu trang. Trang landing nay nền **gỗ tối dân gian** (`.scene-go`: gỗ gụ/mun `#1b120c`–`#3d2817`, sơn son `#9b2d20`, thếp vàng `#d9a441`). Ảnh hero đặt **bên trái** chữ (máy tính) hoặc **trên** chữ (điện thoại), không chứa chữ; logo do code đặt. Mép ảnh phải tan vào nền gỗ để không thành khung chữ nhật.
+Shan 08/12/2026: thumbnail sách bản đồ không hợp làm hero và lệch màu trang. Trang landing nay theo chất nền Cờ Lau (`.scene-go`: nền mực `#17110e`, khung gỗ `#2b1f15`–`#1a120c` viền đồng `#6b4a22`, sơn mài `#8f241d`, thếp vàng `#d4a24c`). Ảnh hero đặt **bên trái** chữ (máy tính) hoặc **trên** chữ (điện thoại), không chứa chữ; logo do code đặt. Mép ảnh phải tan vào nền gỗ để không thành khung chữ nhật.
 
 ```text
 Key art for a Vietnamese historical strategy game, in the style of a carved and lacquered
@@ -133,7 +133,7 @@ commander's red banner on the near bank, limestone mountains and auspicious clou
 Rendered like a Đông Hồ woodblock print painted on dark lacquered wood: flat shapes, bold dark
 outlines, limited palette of lacquer red (#9b2d20), gilded gold (#d9a441), aged paper cream
 (#ecdcb6) and muted jade teal (#24474b), visible wood grain showing through. The whole image
-sits on a very dark rosewood background (#1b120c) and fades softly into it on all four edges,
+sits on a very dark ink-brown background (#17110e) and fades softly into it on all four edges,
 with no frame. Calm empty space on the right third. 4:3.
 
 Avoid: any text or letters, watermark, photorealistic, 3d render, glossy CGI, neon, bright sky,

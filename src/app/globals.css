@@ -14,10 +14,17 @@
   --color-vang-nhat: #f3d58a;
   --color-giay-cu: #ecdcb6;
 
-  /* Gỗ tối dân gian (landing, 08/12/2026): nền gỗ mun/gụ, sơn son, thếp vàng. */
-  --color-go: #1b120c;
-  --color-go-vua: #2a1b11;
-  --color-go-nhat: #3d2817;
+  /* Gỗ tối dân gian theo chất nền Cờ Lau (landing, 08/12/2026): nền mực, khung gỗ viền đồng, sơn mài, thếp vàng. */
+  --color-go: #17110e;
+  --color-go-lo: #1a120c;
+  --color-go-panel: #211611;
+  --color-go-vua: #2b1f15;
+  --color-go-nhat: #3d2c1d;
+  --color-vien-go: #6b4a22;
+  --color-vien-dong: #8f6a32;
+  --color-vang-khung: #c9a25a;
+  --color-tren-go: #ecd9ab;
+  --color-tren-go-nhat: #c2ad8b;
 }
 
 html {
@@ -61,19 +68,10 @@ body {
   }
 }
 
-/* Nền gỗ tối có vân (trang landing). Vân gỗ là nhiễu SVG kéo dãn theo chiều ngang. */
+/* Nền trang landing: mực gỗ sẫm như Cờ Lau; các mục nằm trong khung gỗ (.khung-go). */
 .scene-go {
   background-color: var(--color-go);
-  background-image:
-    radial-gradient(ellipse at 50% 0%, rgb(120 66 28 / 0.28), transparent 60%),
-    radial-gradient(ellipse at 50% 120%, rgb(0 0 0 / 0.55), transparent 60%),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='2560' height='640'%3E%3Cfilter id='v'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.005 0.09' numOctaves='3' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.55 0 0 0 0 0.33 0 0 0 0 0.16 0 0 0 0.42 -0.1'/%3E%3C/filter%3E%3Crect width='2560' height='640' filter='url(%23v)'/%3E%3C/svg%3E");
-  background-size:
-    100% 100%,
-    100% 100%,
-    2560px 640px;
-  background-position: center top;
-  color: var(--color-giay-cu);
+  color: var(--color-tren-go);
 }
 
 /* Trang landing. */
@@ -85,23 +83,45 @@ body {
     @apply inline-flex min-h-11 items-center rounded px-3 text-giay-cu/90 transition-colors hover:bg-vang/10 hover:text-vang-nhat focus-visible:outline-2 focus-visible:outline-vang;
   }
   .section-title {
-    @apply text-3xl font-bold text-vang-nhat sm:text-4xl;
+    @apply text-3xl font-bold sm:text-4xl;
+    background: linear-gradient(180deg, #fff4d6 0%, #d4a24c 38%, #b77a26 62%, #f3d48a 100%);
+    background-clip: text;
+    color: transparent;
   }
   .part-card {
-    @apply relative flex flex-col rounded-sm border border-vang/35 bg-go-vua/85 p-5 shadow-lg shadow-black/40 outline outline-1 -outline-offset-[6px] outline-son/45 transition-colors hover:border-vang/70;
-  }
-  /* Khung kép kiểu tranh dân gian: viền vàng ngoài, chỉ son trong. */
-  .khung {
-    @apply rounded-sm border-2 border-vang/50 bg-go-vua/70 p-1 shadow-2xl shadow-black/50;
-  }
-  .khung > * {
-    @apply rounded-sm border border-son/60;
-  }
-  .scene-go .btn-ghost {
-    @apply border-vang/60 text-vang-nhat hover:bg-vang/10 focus-visible:outline-vang;
+    @apply relative flex flex-col rounded-lg border border-vien-go bg-go-panel p-5 transition-colors hover:border-vang-khung;
   }
   .scene-go .btn {
-    @apply border border-vang/70 focus-visible:outline-vang;
+    @apply border-[1.5px] border-vang focus-visible:outline-vang;
+    background: linear-gradient(180deg, #b4382c, #8f241d 55%, #5e1712);
+    color: #fff4d6;
+    text-shadow: 0 1px 2px rgb(0 0 0 / 0.6);
+    box-shadow:
+      inset 0 1px 0 rgb(255 217 160 / 0.25),
+      0 6px 18px -8px rgb(143 36 29 / 0.8);
+  }
+  .scene-go .btn:hover {
+    filter: brightness(1.1);
+  }
+  .scene-go .btn-ghost {
+    @apply border-vien-dong bg-go-lo/85 text-tren-go hover:border-vang-khung hover:bg-go-nhat focus-visible:outline-vang;
+  }
+  /* Khung gỗ viền đồng có chỉ vàng trong, như .ui-frame--raised của Cờ Lau. */
+  .khung-go {
+    @apply relative rounded-xl border-[1.5px] border-vien-go text-tren-go;
+    background: linear-gradient(180deg, var(--color-go-vua), var(--color-go-panel) 40%, var(--color-go-lo));
+    box-shadow:
+      inset 0 1px 0 rgb(255 255 255 / 0.05),
+      0 8px 24px -14px rgb(0 0 0 / 0.8);
+  }
+  .khung-go::after {
+    content: "";
+    @apply pointer-events-none absolute inset-1 rounded-lg border border-vang-khung/45;
+  }
+  .chu-thep-vang {
+    background: linear-gradient(180deg, #fff4d6 0%, #d4a24c 38%, #b77a26 62%, #f3d48a 100%);
+    background-clip: text;
+    color: transparent;
   }
   .seal {
     @apply flex size-11 shrink-0 items-center justify-center rounded border-2 border-son bg-son/15 text-lg font-bold text-vang-nhat;
