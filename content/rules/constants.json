@@ -67,7 +67,7 @@
     "goal": 5
   },
   "aiDifficulty": {
-    "$comment": "ai-spec.md mục 3: độ khó chỉ đổi trọng số AI, không đổi chỉ số địch. Số tạm, chỉnh 05/12/2026 theo mô phỏng bot.",
+    "$comment": "ai-spec.md mục 3: trọng số AI theo độ khó. Chỉ số địch đổi ở enemyDifficulty (Shan chốt 08/12/2026).",
     "easy": {
       "kill": 20,
       "priority": 0,
@@ -82,6 +82,12 @@
       "risk": 0.3,
       "riskBoss": 0.2
     }
+  },
+  "enemyDifficulty": {
+    "$comment": "Chỉ số quân địch theo độ khó (Shan chốt 08/12/2026): máu nhân hpMult (làm tròn), sức tấn công cộng atk. Số tạm, chỉnh theo mô phỏng bot (pnpm sim).",
+    "easy": { "hpMult": 0.85, "atk": -1 },
+    "normal": { "hpMult": 1, "atk": 0 },
+    "hard": { "hpMult": 1.1, "atk": 1 }
   },
   "shield": {
     "$comment": "Khiên binh (Shan 07/12/2026): giảm % sát thương cung, nỏ, hỏa khí. Số tạm.",

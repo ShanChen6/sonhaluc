@@ -6,6 +6,7 @@ Ngày theo giờ Việt Nam (UTC+7).
 
 | Ngày | Quyết định | Chi tiết |
 | :--- | :--- | :--- |
+| 08/12/2026 | **Độ khó đổi chỉ số quân địch**: Dễ địch ít máu, sức yếu hơn; Khó địch nhiều máu, sức mạnh hơn (số tạm, chỉnh theo mô phỏng); số lượng quân không đổi; trọng số AI vẫn khác theo độ khó | [ai-spec.md](ai-spec.md) mục 3 |
 | 08/12/2026 | **Làm tài khoản và lưu tiến trình lên máy chủ ngay** (đóng câu hỏi mở số 2): đăng nhập Google/GitHub hoặc tên + mật khẩu; bản lưu và trận dở được đẩy lên tài khoản, lần đầu đăng nhập thì gắn bản đang chơi trên máy | [accounts.md](accounts.md) |
 | 08/12/2026 | **Trận phi chiến đấu và phe thú hoang**: mỗi phần 1–2 trận không lấy đánh địch làm mục tiêu (lùa trâu, đào kênh, vượt biển, kiếm lương…), thêm vào làm chương chính (bản lưu cũ tự đổi id). Thú hoang thù cả hai phe nhưng **không chủ động tấn công**: chỉ vồ ai bước vào lãnh thổ của nó; đuổi được thú thì có lương; chưa cho thuần thú | [tran-phi-chien.md](../design/v10/tran-phi-chien.md), [combat-spec.md](combat-spec.md#phe-thú-hoang-shan-chốt-08122026) |
 | 07/12/2026 | **Người dưới nước và thủy chiến**: người lội nước bơi chậm (sông sâu 4, nông 2 điểm/ô); ai đứng dưới nước bị trừ né/thủ, không đánh trả. Thêm dòng chảy (xuôi rẻ, ngược đắt, triều lên đảo chiều), áp mạn cướp thuyền, đục thuyền, thuyền chìm thì người rơi xuống nước. Thuyền vẽ theo loại, mũi quay theo hướng đi | [combat-spec.md](combat-spec.md) mục Thủy chiến |

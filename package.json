@@ -19,7 +19,8 @@
     "check": "pnpm lint && pnpm typecheck && pnpm knip && pnpm content:check && pnpm test",
     "story:build": "tsx scripts/story.ts",
     "db:generate": "drizzle-kit generate",
-    "db:migrate": "tsx scripts/migrate.mts"
+    "db:migrate": "tsx scripts/migrate.mts",
+    "sim": "tsx scripts/sim.ts"
   },
   "pnpm": {
     "onlyBuiltDependencies": [

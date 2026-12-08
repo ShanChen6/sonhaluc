@@ -281,10 +281,19 @@ function instantiate(p: Placement, faction: Faction, areas: Record<string, Pos[]
   };
 }
 
-function toEffect(e: NonNullable<ChapterDef["events"]>[number]["effects"][number], areas: Record<string, Pos[]>, practice?: boolean): Effect {
+/** Chỉ số quân địch theo độ khó (rules.enemyDifficulty). Không đổi công trình, quân đứng yên, phe ta, thú hoang. */
+function forDifficulty(u: UnitState, difficulty: Difficulty | undefined): UnitState {
+  const k = difficulty ? RULESET.rules.enemyDifficulty?.[difficulty] : undefined;
+  if (!k || u.faction !== "enemy" || u.structure || u.passive || (k.hpMult === 1 && k.atk === 0)) return u;
+  const hp = Math.max(1, Math.round(u.stats.hp * k.hpMult));
+  const stats = { ...u.stats, hp, atk: Math.max(0, u.stats.atk + k.atk) };
+  return { ...u, stats, hp };
+}
+
+function toEffect(e: NonNullable<ChapterDef["events"]>[number]["effects"][number], areas: Record<string, Pos[]>, practice?: boolean, difficulty?: Difficulty): Effect {
   switch (e.type) {
     case "spawn":
-      return { type: "spawn", units: e.units.map((p) => instantiate(p, e.faction, areas, practice)), ...(e.exact ? { exact: true } : {}) };
+      return { type: "spawn", units: e.units.map((p) => forDifficulty(instantiate(p, e.faction, areas, practice), difficulty)), ...(e.exact ? { exact: true } : {}) };
     case "set-tiles":
       return { type: "set-tiles", tiles: areas[e.area] ?? [], terrain: e.terrain };
     case "damage":
@@ -392,12 +401,12 @@ export function loadChapter(id: string, opts: LoadOptions = {}): LoadedChapter {
     areas,
     environment: def.map.environment as TideRule | undefined,
     ...(def.map.current ? { current: def.map.current } : {}),
-    reinforcements: def.reinforcements.map((w) => ({ turn: w.turn, units: w.units.map((p) => instantiate(p, "enemy", areas, def.practice)) })),
+    reinforcements: def.reinforcements.map((w) => ({ turn: w.turn, units: w.units.map((p) => forDifficulty(instantiate(p, "enemy", areas, def.practice), difficulty)) })),
     items: def.items.map((it) => ({ ...it, at: [it.at[0], it.at[1]] as Pos })),
     ...(def.finds?.length ? { finds: def.finds.map((f) => ({ ...f, at: [f.at[0], f.at[1]] as Pos })) } : {}),
     lootDefs: LOOT_DEFS,
     difficulty,
-    script: (def.events ?? []).map((e): ScriptEvent => ({ id: e.id, trigger: e.trigger, ...(e.if ? { if: e.if } : {}), effects: e.effects.map((x) => toEffect(x, areas, def.practice)) })),
+    script: (def.events ?? []).map((e): ScriptEvent => ({ id: e.id, trigger: e.trigger, ...(e.if ? { if: e.if } : {}), effects: e.effects.map((x) => toEffect(x, areas, def.practice, difficulty)) })),
     ...(def.vision ? { vision: def.vision } : {}),
     ...(def.practice ? { practice: true } : {}),
     ...(def.fire ? { fire: def.fire } : {}),
@@ -430,7 +439,7 @@ export function loadChapter(id: string, opts: LoadOptions = {}): LoadedChapter {
   setup.supports = linksFor(supportsOf(def.part), progress, players.map((u) => u.id));
   const units = [
     ...players,
-    ...def.enemies.map((p) => instantiate(p, "enemy", areas, def.practice)).map((u, i) => (def.training ? scaleToLevel(u, unitDef(def.enemies[i]!.unitId)) : u)),
+    ...def.enemies.map((p) => instantiate(p, "enemy", areas, def.practice)).map((u, i) => forDifficulty(def.training ? scaleToLevel(u, unitDef(def.enemies[i]!.unitId)) : u, difficulty)),
     ...(def.wild ?? []).map((p) => instantiate(p, "wild", areas)),
   ];
   return {

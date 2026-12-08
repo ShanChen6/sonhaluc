@@ -292,3 +292,15 @@ test("PART_INDEX (luôn nạp sẵn) khớp đúng chương, thứ tự và ngo�
     assert.deepEqual(PART_INDEX[p.part], expected, `Phần ${p.part}: sửa src/data/partIndex.ts cho khớp`);
   }
 });
+
+test("độ khó đổi chỉ số quân địch (Shan chốt 08/12/2026): Dễ ít máu, sức yếu hơn; Khó ngược lại; phe ta không đổi", () => {
+  const units = (difficulty: "easy" | "normal" | "hard") => loadChapter("p1-ch01", { difficulty }).initial().units;
+  const [easy, normal, hard] = [units("easy"), units("normal"), units("hard")];
+  const foe = normal.find((u) => u.faction === "enemy" && !u.structure && !u.passive)!;
+  const of = (list: typeof normal) => list.find((u) => u.id === foe.id)!;
+  assert.ok(of(easy).stats.hp < foe.stats.hp && of(hard).stats.hp > foe.stats.hp);
+  assert.equal(of(easy).hp, of(easy).stats.hp);
+  assert.ok(of(easy).stats.atk < foe.stats.atk && of(hard).stats.atk > foe.stats.atk);
+  const me = normal.find((u) => u.faction === "player")!;
+  assert.deepEqual(hard.find((u) => u.id === me.id)!.stats, me.stats);
+});
